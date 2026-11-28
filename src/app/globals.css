@@ -592,3 +592,26 @@
 }
 @layer components { .nav-deals { font-weight: 600; color: var(--signal-ink); text-decoration: none; } }
 @layer components { .menu-panel a.menu-deals span:last-child { color: var(--signal-ink); font-weight: 600; } }
+
+/* "In breve" in apertura classifica e "Ti potrebbe servire anche" */
+@layer components {
+  .in-breve { border: 1px solid var(--rule); background: var(--white); padding: var(--s-3) var(--s-4); margin-bottom: var(--s-5, 1.5rem); }
+  .in-breve h2 { font-family: var(--ff-mono); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; margin: 0 0 var(--s-2); }
+  .in-breve dl { display: grid; gap: 0.3rem; margin: 0; }
+  .in-breve dl > div { display: grid; grid-template-columns: 13rem 1fr; gap: var(--s-3); align-items: baseline; font-size: var(--fs-sm); }
+  .in-breve dt { color: var(--steel); }
+  .in-breve dd { margin: 0; font-weight: 600; }
+  .in-breve a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
+  .in-breve a:hover { text-decoration-color: var(--signal); }
+  @media (max-width: 40rem) {
+    .in-breve dl > div { grid-template-columns: 1fr; gap: 0; }
+    .in-breve dt { font-size: var(--fs-xs); }
+  }
+  .pcard { scroll-margin-top: 5rem; }
+
+  .related-cards { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+  .related-cards a { display: grid; gap: 0.3rem; height: 100%; padding: var(--s-3) var(--s-4); border: 1px solid var(--rule); background: var(--white); color: inherit; text-decoration: none; }
+  .related-cards a:hover { border-color: var(--ink); }
+  .related-cards strong { font-size: var(--fs-sm); }
+  .related-cards span { font-size: var(--fs-xs); color: var(--steel); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+}

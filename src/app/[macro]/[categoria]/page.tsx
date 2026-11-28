@@ -18,7 +18,8 @@ import {
 } from "@/lib/catalog";
 import { formatDate } from "@/lib/format";
 import { pageMetadata, rankingJsonLd } from "@/lib/seo";
-import { toCardModel } from "@/lib/view";
+import { shortName, toCardModel } from "@/lib/view";
+import { correlate } from "@/content/correlate";
 import { assignBadges } from "@/lib/insights";
 
 // Deve essere un numero scritto qui: Next.js legge questo valore durante la build senza eseguire il codice.
@@ -79,6 +80,17 @@ export default async function CategoryPage({ params }: Props) {
   const cards = ranked.map((p) => toCardModel(p, category, new Date(), badges.get(p.asin)));
   const updated = lastUpdated(category.slug);
   const related = getCategoriesOf(macro.slug).filter((c) => c.slug !== category.slug);
+  const linked = correlate(category.slug)
+    .map((s) => getCategory(s))
+    .filter((c): c is NonNullable<typeof c> => !!c && isIndexable(c.slug));
+  // "In breve": il primo in classifica e le etichette, in poche righe. Utile a chi ha fretta
+  // e alle AI che cercano una risposta diretta ("qual è il migliore?").
+  const summary = ranked.length >= 4
+    ? [
+        { label: "Il migliore", p: ranked[0]! },
+        ...ranked.filter((p) => badges.has(p.asin)).map((p) => ({ label: badges.get(p.asin)!.label, p })),
+      ]
+    : [];
   const withReview = ranked.filter((p) => p.review && Object.values(p.review).some(Boolean));
   const name = category.name.toLowerCase();
 
@@ -104,6 +116,22 @@ export default async function CategoryPage({ params }: Props) {
       </div>
 
       <div className="container cat-body">
+        {summary.length > 0 && (
+          <section className="in-breve" aria-labelledby="h-breve">
+            <h2 id="h-breve">In breve</h2>
+            <dl>
+              {summary.map(({ label, p }) => (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd>
+                    <a href={`#p-${p.asin}`}>{shortName(p.title)}</a>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
+
         <section aria-label="Classifica">
           {cards.length > 0 ? (
             <RankingBoard products={cards} category={category.slug} />
@@ -193,6 +221,22 @@ export default async function CategoryPage({ params }: Props) {
                 </details>
               ))}
             </div>
+          </section>
+        )}
+
+        {linked.length > 0 && (
+          <section className="block" aria-labelledby="h-servire">
+            <h2 id="h-servire">Ti potrebbe servire anche</h2>
+            <ul className="related-cards">
+              {linked.map((c) => (
+                <li key={c.slug}>
+                  <Link href={categoryPath(c)}>
+                    <strong>I migliori {c.name.toLowerCase()}</strong>
+                    <span>{c.summary}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
 

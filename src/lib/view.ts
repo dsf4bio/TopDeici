@@ -65,3 +65,28 @@ export function toCardModel(p: RankedProduct, category: Category, now = new Date
     ...(price && dealOf(p, now) ? { deal: dealOf(p, now) } : {}),
   };
 }
+
+/**
+ * Nome breve di un prodotto per riepiloghi e link: il titolo Amazon fino al primo separatore
+ * (virgola, trattino, barra, parentesi), con almeno 3 parole e al massimo circa 48 caratteri.
+ */
+export function shortName(title: string): string {
+  const clean = title.replace(/\s+/g, " ").trim();
+  const words = clean.split(" ");
+  let out = "";
+  for (const w of words) {
+    // Un trattino isolato o una parentesi aperta chiudono il nome (se ci sono già 3 parole).
+    if ((w === "-" || w === "–" || /^[(\[]/.test(w)) && out.split(" ").length >= 3) break;
+    const next = out ? `${out} ${w}` : w;
+    const n = next.split(" ").length;
+    if (next.length > 48 && n > 3) break;
+    out = next;
+    // Una virgola o una barra dopo la terza parola chiudono il nome, tenendo la parola stessa.
+    if (/[,|]$/.test(w) && n >= 3) break;
+  }
+  // Niente parole tronche in coda ("con", "per", "da"...); i numeri restano: spesso sono il modello.
+  const tail = /\s+(?:per|con|in|da|di|del|della|dei|a|al|e|ed|senza|su|x)$/i;
+  out = out.replace(/[\s,;:|.\-–(\[]+$/, "");
+  while (tail.test(out) && out.split(" ").length > 2) out = out.replace(tail, "").replace(/[\s,;:|\-–(\[]+$/, "");
+  return out;
+}
