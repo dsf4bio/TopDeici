@@ -1,0 +1,48 @@
+# Avvisa Bing e gli altri motori che usano IndexNow (Yandex, Seznam, Naver…) quando il sito cambia,
+# così le pagine nuove o aggiornate vengono lette subito. Bing alimenta anche ChatGPT e Copilot.
+# Google non usa IndexNow: per Google vale la sitemap in Search Console.
+#
+# La chiave è pubblica per scelta: il file public/820a49a2e58528cef1c66e09288e9194.txt dimostra che il sito è nostro.
+
+name: Avvisa i motori di ricerca (IndexNow)
+
+on:
+  push:
+    branches: [main]
+    paths: ["src/**", "data/**", "public/**"]
+  schedule:
+    - cron: "41 6 * * 1" # ogni lunedì, per includere gli aggiornamenti automatici dei dati
+  workflow_dispatch:
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+
+jobs:
+  avvisa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Attendi la pubblicazione su Vercel
+        if: github.event_name == 'push'
+        run: sleep 240
+      - name: Invia gli indirizzi della sitemap a IndexNow
+        env:
+          HOST: www.topdieci.click
+          KEY: 820a49a2e58528cef1c66e09288e9194
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://$HOST/$KEY.txt" | grep -qx "$KEY" || { echo "File chiave non ancora online"; exit 1; }
+          curl -fsSL "https://$HOST/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's#</\?loc>##g' > urls.txt
+          echo "Indirizzi trovati: $(wc -l < urls.txt)"
+          python3 - <<'PY'
+          import json, os
+          urls = [u.strip() for u in open("urls.txt") if u.strip()][:10000]
+          host, key = os.environ["HOST"], os.environ["KEY"]
+          json.dump({"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt", "urlList": urls}, open("body.json", "w"))
+          PY
+          code=$(curl -s -o risposta.txt -w '%{http_code}' -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" --data @body.json)
+          echo "Risposta IndexNow: $code"; cat risposta.txt || true
+          # 200 = ricevuto, 202 = ricevuto, chiave in verifica
+          [ "$code" = "200" ] || [ "$code" = "202" ]
