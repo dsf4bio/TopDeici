@@ -20,6 +20,7 @@ import { formatDate } from "@/lib/format";
 import { pageMetadata, rankingJsonLd } from "@/lib/seo";
 import { shortName, toCardModel } from "@/lib/view";
 import { correlate } from "@/content/correlate";
+import { deiMigliori, isFemminile, migliori, nomePlurale } from "@/lib/lingua";
 import { assignBadges } from "@/lib/insights";
 
 // Deve essere un numero scritto qui: Next.js legge questo valore durante la build senza eseguire il codice.
@@ -49,9 +50,9 @@ export async function generateMetadata({ params }: Props) {
   const n = ranked.length || 10;
   const leaders = ranked.slice(0, 3).map((p) => p.brand).filter(Boolean);
   return pageMetadata({
-    title: `I ${n} migliori ${category.name.toLowerCase()} su Amazon (${year})`,
+    title: `${migliori(category, n)} su Amazon.it (${year})`,
     description:
-      `La classifica dei ${n} migliori ${category.name.toLowerCase()} su Amazon.it` +
+      `La classifica ${deiMigliori(category, n)} su Amazon.it` +
       (leaders.length ? `: ${[...new Set(leaders)].join(", ")} e gli altri modelli più apprezzati.` : ".") +
       ` ${category.summary}`,
     path: categoryPath(category),
@@ -92,7 +93,7 @@ export default async function CategoryPage({ params }: Props) {
       ]
     : [];
   const withReview = ranked.filter((p) => p.review && Object.values(p.review).some(Boolean));
-  const name = category.name.toLowerCase();
+  const name = nomePlurale(category);
 
   return (
     <>
@@ -104,7 +105,7 @@ export default async function CategoryPage({ params }: Props) {
           ]}
         />
         <h1>
-          I <span className="num">{cards.length || 10}</span> migliori {name}
+          {isFemminile(category) ? "Le" : "I"} <span className="num">{cards.length || 10}</span> migliori {name}
         </h1>
         {updated ? <p className="cat-meta">Aggiornata il {formatDate(updated)}</p> : null}
         <ul className="trust-strip" aria-label="Come abbiamo scelto questi prodotti">
@@ -231,7 +232,7 @@ export default async function CategoryPage({ params }: Props) {
               {linked.map((c) => (
                 <li key={c.slug}>
                   <Link href={categoryPath(c)}>
-                    <strong>I migliori {c.name.toLowerCase()}</strong>
+                    <strong>{migliori(c)}</strong>
                     <span>{c.summary}</span>
                   </Link>
                 </li>
@@ -251,7 +252,7 @@ export default async function CategoryPage({ params }: Props) {
           </ul>
         </section>
       </div>
-      {ranked.length > 0 && <JsonLd data={rankingJsonLd(category, macro, ranked, guide)} />}
+      {ranked.length > 0 && <JsonLd data={rankingJsonLd(category, macro, ranked, guide, updated)} />}
     </>
   );
 }

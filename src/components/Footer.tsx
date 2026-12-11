@@ -11,7 +11,8 @@ export function Footer() {
         <div className="footer-cols">
           <div className="stack">
             <Logo />
-            <p>I 10 migliori prodotti Amazon per ogni categoria, aggiornati ogni giorno.</p>
+            <p>I 10 migliori prodotti su Amazon.it per ogni categoria, aggiornati ogni giorno.</p>
+            <p>Contatti: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>
           </div>
           <nav aria-label="Aree">
             <h2>Aree</h2>

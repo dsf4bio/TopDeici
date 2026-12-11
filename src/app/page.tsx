@@ -7,10 +7,11 @@ import { pageMetadata } from "@/lib/seo";
 export const revalidate = 3600; // 1 ora: i prezzi più vecchi di 24 ore spariscono da soli
 
 export const metadata = pageMetadata({
-  title: "TopDieci — I 10 migliori prodotti Amazon per ogni categoria",
+  title: "TopDieci — I 10 migliori prodotti su Amazon.it per ogni categoria",
   description:
-    "I 10 migliori prodotti Amazon.it per oltre 150 categorie, senza annunci sponsorizzati né doppioni: solo articoli con almeno 4,4 stelle e più di 100 recensioni, con guida all'acquisto e confronto.",
+    "Le classifiche dei 10 migliori prodotti su Amazon.it per quasi 150 categorie, senza annunci sponsorizzati né doppioni: solo articoli con almeno 4,4 stelle e più di 100 recensioni, con guida all'acquisto e confronto.",
   path: "/",
+  absoluteTitle: true,
 });
 
 export default function HomePage() {
