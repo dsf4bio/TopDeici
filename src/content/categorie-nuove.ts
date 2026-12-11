@@ -123,13 +123,102 @@ export const EXTRA_SEARCH: Record<string, { query?: string; searchIndex?: string
   "piscine-fuori-terra": { query: "piscina fuori terra", searchIndex: "GardenAndOutdoor" },
   decespugliatori: { query: "decespugliatore", searchIndex: "GardenAndOutdoor" },
   motoseghe: { query: "motosega batteria", searchIndex: "GardenAndOutdoor" },
+  // Proposte di dicembre 2026 (vedi PROPOSTE_DICEMBRE_2026)
+  "fitness-tracker": { query: "smartband fitness tracker" },
+  "radio-dab": { query: "radio dab" },
+  "cornici-digitali": { query: "cornice digitale wifi" },
+  "stampanti-3d": { query: "stampante 3d" },
+  nas: { query: "nas server" },
+  "ssd-interni": { query: "ssd nvme m.2" },
+  "mini-pc": { query: "mini pc" },
+  "tavolette-grafiche": { query: "tavoletta grafica" },
+  "macchine-cucire": { query: "macchina da cucire" },
+  "aspirapolvere-traino": { query: "aspirapolvere a traino" },
+  piumoni: { query: "piumino letto matrimoniale" },
+  casseforti: { query: "cassaforte elettronica" },
+  "cantinette-vino": { query: "cantinetta vino" },
+  "gasatori-acqua": { query: "gasatore acqua" },
+  multicooker: { query: "multicooker pentola a pressione elettrica" },
+  gelatiere: { query: "gelatiera" },
+  montalatte: { query: "montalatte elettrico" },
+  "panche-allenamento": { query: "panca regolabile palestra" },
+  "tavole-sup": { query: "tavola sup gonfiabile" },
+  binocoli: { query: "binocolo" },
+  "frigoriferi-portatili": { query: "frigorifero portatile compressore", searchIndex: "Automotive" },
+  levigatrici: { query: "levigatrice" },
+  "seghetti-alternativi": { query: "seghetto alternativo" },
+  "bidoni-aspiratutto": { query: "bidone aspiratutto" },
+  "spazzole-asciugacapelli": { query: "spazzola asciugacapelli", searchIndex: "Beauty" },
+  "sveglie-luce": { query: "sveglia luce alba" },
+  "visori-vr": { query: "visore vr" },
+  "microfoni-usb": { query: "microfono usb", searchIndex: "Electronics" },
+  "giochi-da-tavolo": { query: "gioco da tavolo", searchIndex: "ToysAndGames" },
+  tiragraffi: { query: "tiragraffi gatto albero" },
 };
 
 // Categorie pronte ma non ancora pubblicate: oggi su Amazon.it ci sono troppo pochi prodotti
 // con almeno 4,4 stelle e più di 100 recensioni. Per pubblicarne una, spostare la riga in EXTRA.
+// Categorie proposte a dicembre 2026, divise per area. Pronte (descrizione, caratteristiche,
+// query di ricerca e guida all'acquisto) ma senza prodotti: restano fuori dal sito finché
+// non ci sono prodotti verificati che rispettano i criteri. Per pubblicarne una, caricare i prodotti
+// in data/prodotti/<slug>.json e spostare la riga nell'area giusta di EXTRA.
+export const PROPOSTE_DICEMBRE_2026: Record<string, Row[]> = {
+  tecnologia: [
+    ["fitness-tracker", "Fitness tracker e smartband", "Braccialetti per contare passi, sonno e battito cardiaco, più leggeri ed economici di uno smartwatch e con batteria che dura settimane.", "display:Display|autonomia:Autonomia:giorni|gps:GPS|resistenza:Resistenza all'acqua"],
+    ["radio-dab", "Radio DAB+", "Radio digitali DAB+ e FM da cucina, comodino e portatili, per ascoltare le stazioni italiane con un audio pulito e senza fruscii.", "bande:Bande|bluetooth:Bluetooth|alimentazione:Alimentazione|preselezioni:Preselezioni"],
+    ["cornici-digitali", "Cornici digitali", "Cornici con schermo per mostrare le foto di famiglia, anche inviate a distanza dallo smartphone tramite app.", "schermo:Schermo:pollici|risoluzione:Risoluzione|connessione:Connessione|memoria:Memoria:GB"],
+  ],
+  informatica: [
+    ["stampanti-3d", "Stampanti 3D", "Stampanti 3D a filamento e a resina per hobby, prototipi e ricambi fatti in casa, confrontate su volume di stampa, velocità e facilità d'uso.", "tecnologia:Tecnologia|volume:Volume di stampa:mm|velocita:Velocità max:mm/s|livellamento:Livellamento automatico"],
+    ["nas", "NAS per casa e ufficio", "Server di archiviazione di rete per backup automatici, foto di famiglia e file condivisi, accessibili anche da fuori casa.", "alloggiamenti:Alloggiamenti dischi|processore:Processore|ram:RAM:GB|rete:Porta di rete"],
+    ["ssd-interni", "SSD interni", "Unità SSD M.2 NVMe e SATA per velocizzare PC, portatili e console, confrontate su velocità, capacità e resistenza.", "formato:Formato|capacita:Capacità:TB|lettura:Lettura:MB/s|interfaccia:Interfaccia"],
+    ["mini-pc", "Mini PC", "Computer desktop grandi come un libro per ufficio, studio e multimedia, silenziosi e con consumi ridotti.", "processore:Processore|ram:RAM:GB|archiviazione:Archiviazione:GB|porte:Porte video"],
+    ["tavolette-grafiche", "Tavolette grafiche", "Tavolette con penna per disegno digitale, fotoritocco e firma dei documenti, con e senza schermo.", "area:Area attiva|schermo:Schermo|livelli:Livelli di pressione|connessione:Connessione"],
+  ],
+  casa: [
+    ["macchine-cucire", "Macchine da cucire", "Macchine da cucire meccaniche ed elettroniche per orli, riparazioni e piccoli progetti sartoriali, dalle prime cuciture ai lavori più creativi.", "punti:Punti|asola:Asola|infila-ago:Infila-ago automatico|tipo:Tipo"],
+    ["aspirapolvere-traino", "Aspirapolvere a traino", "Aspirapolvere con e senza sacco a filo, per pulizie profonde di tappeti e grandi superfici senza limiti di batteria.", "sacco:Sacco|potenza:Potenza:W|filtro:Filtro|raggio:Raggio d'azione:m"],
+    ["piumoni", "Piumoni e piumini letto", "Piumini in piuma d'oca e in fibra sintetica per l'inverno o per tutto l'anno, confrontati su calore, peso e lavabilità.", "imbottitura:Imbottitura|peso:Grammatura:g/m²|misura:Misura|lavabile:Lavabile in lavatrice"],
+    ["casseforti", "Casseforti", "Casseforti a muro e da mobile con serratura elettronica o a chiave, per documenti, gioielli e contanti.", "serratura:Serratura|capacita:Capacità:L|fissaggio:Fissaggio|ignifuga:Ignifuga"],
+  ],
+  cucina: [
+    ["cantinette-vino", "Cantinette per vino", "Frigoriferi per vino a una o due zone per conservare le bottiglie alla temperatura giusta, da appoggio o da incasso.", "bottiglie:Bottiglie|zone:Zone di temperatura|compressore:Raffreddamento|installazione:Installazione"],
+    ["gasatori-acqua", "Gasatori d'acqua", "Gasatori domestici per avere acqua frizzante dal rubinetto e ridurre bottiglie di plastica e trasporti.", "cilindro:Cilindro CO2|bottiglie:Bottiglie incluse|livelli:Livelli di gasatura|alimentazione:Alimentazione"],
+    ["multicooker", "Multicooker e pentole elettriche", "Pentole a pressione elettriche e slow cooker che cuociono da sole risotti, stufati, legumi e yogurt.", "capacita:Capacità:L|programmi:Programmi|pressione:Cottura a pressione|ritardo:Partenza ritardata"],
+    ["gelatiere", "Gelatiere", "Gelatiere con e senza compressore per fare gelato, sorbetti e frozen yogurt in casa con ingredienti scelti da voi.", "compressore:Compressore|capacita:Capacità:L|tempo:Tempo:min|potenza:Potenza:W"],
+    ["montalatte", "Montalatte elettrici", "Montalatte a induzione e a frusta per cappuccini, latte macchiato e cioccolata calda con schiuma calda o fredda.", "capacita:Capacità schiuma:ml|funzioni:Funzioni|lavastoviglie:Lavabile in lavastoviglie|sistema:Sistema"],
+  ],
+  sport: [
+    ["panche-allenamento", "Panche per allenamento", "Panche regolabili e piane per allenarsi con manubri e bilanciere a casa, confrontate su stabilità, regolazioni e carico.", "regolazioni:Regolazioni schienale|carico:Carico massimo:kg|pieghevole:Pieghevole|peso:Peso:kg"],
+    ["tavole-sup", "Tavole SUP gonfiabili", "Tavole da stand up paddle gonfiabili per mare e lago, complete di pagaia, pompa e zaino per il trasporto.", "lunghezza:Lunghezza:cm|portata:Portata massima:kg|spessore:Spessore:cm|kit:Accessori inclusi"],
+    ["binocoli", "Binocoli", "Binocoli per escursioni, birdwatching, viaggi e osservazione del cielo, confrontati su ingrandimento, luminosità e peso.", "ingrandimento:Ingrandimento|obiettivo:Obiettivo:mm|prismi:Prismi|impermeabile:Impermeabile"],
+    ["frigoriferi-portatili", "Frigoriferi portatili", "Frigoriferi a compressore e borse termoelettriche per campeggio, camper, barca e viaggi in auto.", "capacita:Capacità:L|tecnologia:Tecnologia|alimentazione:Alimentazione|temperatura:Temperatura minima:°C"],
+  ],
+  "giardino-fai-da-te": [
+    ["levigatrici", "Levigatrici", "Levigatrici orbitali, roto-orbitali e a nastro per legno, vernici e piccoli restauri, a filo e a batteria.", "tipo:Tipo|potenza:Potenza|aspirazione:Aspirazione polveri|platorello:Platorello:mm"],
+    ["seghetti-alternativi", "Seghetti alternativi", "Seghetti per tagli dritti e curvi in legno, metallo e plastica, con attenzione a pendolamento, precisione e vibrazioni.", "potenza:Potenza|profondita:Taglio nel legno:mm|pendolamento:Pendolamento|alimentazione:Alimentazione"],
+    ["bidoni-aspiratutto", "Bidoni aspiratutto", "Aspiratori per solidi e liquidi per garage, cantina, laboratorio e auto, utili anche collegati agli elettroutensili.", "capacita:Capacità:L|potenza:Potenza:W|soffiaggio:Funzione soffiaggio|presa:Presa per elettroutensili"],
+  ],
+  bellezza: [
+    ["spazzole-asciugacapelli", "Spazzole asciugacapelli e multistyler", "Spazzole ad aria calda e multistyler per asciugare, dare volume e modellare i capelli in un solo passaggio.", "accessori:Accessori|temperature:Temperature|ioni:Ioni|potenza:Potenza:W"],
+  ],
+  salute: [
+    ["sveglie-luce", "Sveglie a luce", "Sveglie con simulazione dell'alba e del tramonto per svegliarsi in modo graduale, soprattutto nei mesi più bui.", "luminosita:Luminosità|suoni:Suoni|radio:Radio|tramonto:Simulazione tramonto"],
+  ],
+  gaming: [
+    ["visori-vr", "Visori per la realtà virtuale", "Visori VR autonomi e per PC o console, per giochi, fitness e video immersivi, confrontati su schermo, comfort e catalogo.", "tipo:Tipo|risoluzione:Risoluzione per occhio|memoria:Memoria:GB|tracciamento:Tracciamento"],
+    ["microfoni-usb", "Microfoni USB e da streaming", "Microfoni per podcast, streaming, videochiamate e registrazioni a casa, collegabili via USB senza scheda audio.", "capsula:Capsula|diagramma:Diagramma polare|connessione:Connessione|monitoraggio:Uscita cuffie"],
+    ["giochi-da-tavolo", "Giochi da tavolo", "Giochi da tavolo per famiglie, amici e appassionati, scelti per numero di giocatori, durata e facilità delle regole.", "giocatori:Giocatori|eta:Età|durata:Durata:min|tipo:Tipo"],
+  ],
+  animali: [
+    ["tiragraffi", "Tiragraffi e alberi per gatti", "Alberi tiragraffi con cucce, piattaforme e corde in sisal per far giocare e arrampicare il gatto senza rovinare i mobili.", "altezza:Altezza:cm|sisal:Sisal naturale|cucce:Cucce|stabilita:Fissaggio a muro"],
+  ],
+};
+
 export const IN_ATTESA: Row[] = [
   ["lettiere-autopulenti", "Lettiere autopulenti", "Lettiere automatiche che separano e raccolgono i rifiuti da sole, per meno pulizie e meno odori.", "capacita:Capacità cassetto|peso-gatto:Peso gatto:kg|sensori:Sensori|app:App"],
   ["gps-cani", "Localizzatori GPS per cani", "Tracker GPS da collare per sapere sempre dove si trova il cane, con zone sicure e storico delle passeggiate.", "copertura:Copertura|autonomia:Autonomia:giorni|abbonamento:Abbonamento|impermeabile:Impermeabile"],
   ["condizionatori-portatili", "Condizionatori portatili", "Climatizzatori senza installazione per rinfrescare una stanza d'estate, confrontati su potenza, rumore e consumi.", "btu:Potenza:BTU|classe:Classe energetica|rumore:Rumore:dB|deumidificazione:Deumidificazione"],
   ["robot-lavavetri", "Robot lavavetri", "Robot che puliscono finestre e vetrate da soli, utili soprattutto per vetri grandi o difficili da raggiungere.", "aspirazione:Aspirazione|spruzzo:Spruzzo automatico|sicurezza:Cavo di sicurezza|batteria:Batteria tampone"],
+  ...Object.values(PROPOSTE_DICEMBRE_2026).flat(),
 ];
