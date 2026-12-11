@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SITE } from "./config";
 import { productUrl } from "./affiliate";
 import { displayablePrice } from "./format";
+import { migliori } from "./lingua";
 import type { Category, CategoryGuide, MacroCategory, RankedProduct } from "./types";
 
 // Immagine di anteprima per WhatsApp, Facebook, X e gli altri social (1200×630, in public/).
@@ -9,10 +10,17 @@ const OG_IMAGE = { url: "/og-image.png", width: 1200, height: 630, alt: `${SITE.
 
 export const absolute = (pathname: string) => (pathname === "/" ? SITE.url : `${SITE.url}${pathname}`);
 
-export function pageMetadata(opts: { title: string; description: string; path: string; noindex?: boolean }): Metadata {
+export function pageMetadata(opts: {
+  title: string;
+  description: string;
+  path: string;
+  noindex?: boolean;
+  /** Titolo già completo: non aggiunge " | TopDieci" (serve alla homepage, che contiene già il marchio). */
+  absoluteTitle?: boolean;
+}): Metadata {
   const url = absolute(opts.path);
   return {
-    title: opts.title,
+    title: opts.absoluteTitle ? { absolute: opts.title } : opts.title,
     description: opts.description,
     alternates: { canonical: url },
     robots: opts.noindex ? { index: false, follow: true } : { index: true, follow: true },
@@ -35,7 +43,25 @@ export function websiteJsonLd() {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url, logo: `${SITE.url}/icon-512.png` },
+      {
+        "@type": "Organization",
+        "@id": `${SITE.url}/#org`,
+        name: SITE.name,
+        url: SITE.url,
+        logo: `${SITE.url}/icon-512.png`,
+        description: SITE.description,
+        // Il pubblico di riferimento è in Italia: le classifiche riguardano solo prodotti venduti su Amazon.it.
+        areaServed: { "@type": "Country", name: "Italia", identifier: "IT" },
+        knowsLanguage: "it-IT",
+        founder: { "@type": "Person", name: SITE.owner },
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "customer support",
+          email: SITE.contactEmail,
+          availableLanguage: "Italian",
+          areaServed: "IT",
+        },
+      },
       {
         "@type": "WebSite",
         "@id": `${SITE.url}/#website`,
@@ -53,13 +79,34 @@ export function websiteJsonLd() {
  * Classifica come ItemList. Non usiamo AggregateRating: Google lo vieta
  * per valutazioni raccolte da siti terzi, e le stelle qui vengono da Amazon.
  */
-export function rankingJsonLd(category: Category, macro: MacroCategory, ranked: RankedProduct[], guide?: CategoryGuide, now = new Date()) {
+export function rankingJsonLd(
+  category: Category,
+  macro: MacroCategory,
+  ranked: RankedProduct[],
+  guide?: CategoryGuide,
+  updated?: string,
+  now = new Date(),
+) {
   const url = absolute(`/${macro.slug}/${category.slug}`);
+  const name = `${migliori(category, ranked.length)} su Amazon.it`;
   const graph: object[] = [
+    {
+      // La pagina stessa: lingua, sito di appartenenza e data dell'ultima verifica dei dati.
+      "@type": "CollectionPage",
+      "@id": `${url}#pagina`,
+      url,
+      name,
+      description: category.summary,
+      inLanguage: "it-IT",
+      isPartOf: { "@id": `${SITE.url}/#website` },
+      publisher: { "@id": `${SITE.url}/#org` },
+      ...(updated ? { dateModified: updated } : {}),
+      mainEntity: { "@id": `${url}#classifica` },
+    },
     {
       "@type": "ItemList",
       "@id": `${url}#classifica`,
-      name: `I ${ranked.length} migliori ${category.name.toLowerCase()}`,
+      name,
       numberOfItems: ranked.length,
       itemListOrder: "https://schema.org/ItemListOrderDescending",
       itemListElement: ranked.map((p) => {

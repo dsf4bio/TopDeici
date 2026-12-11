@@ -5,8 +5,8 @@ import { getCategories, getCategoriesOf, getMacros } from "@/lib/catalog";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Tutte le categorie",
-  description: "L'elenco completo delle categorie di TopDieci, divise in dieci aree: tecnologia, casa, cucina, sport, auto, fai-da-te, bellezza, ufficio e gaming.",
+  title: "Tutte le classifiche per categoria",
+  description: `L'elenco completo delle ${getCategories().length} classifiche di TopDieci su Amazon.it, divise in ${getMacros().length} aree: tecnologia, informatica, casa, cucina, sport, auto e moto, giardino, animali, bambini, bellezza, salute, ufficio e gaming.`,
   path: "/categorie",
 });
 
@@ -16,7 +16,7 @@ export default function CategoriesPage() {
       <div className="container page-head">
         <Breadcrumb items={[{ name: "Categorie", path: "/categorie" }]} />
         <h1>
-          <span className="num">{getCategories().length}</span> categorie, dieci aree
+          <span className="num">{getCategories().length}</span> categorie, {getMacros().length} aree
         </h1>
         <p className="lede">Scegli un&apos;area o vai direttamente alla categoria che ti interessa.</p>
       </div>

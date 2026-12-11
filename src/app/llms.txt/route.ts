@@ -3,6 +3,7 @@ import { categoryPath, getCategoriesOf, getMacros, getRanking, isIndexable, last
 import { assignBadges } from "@/lib/insights";
 import { absolute } from "@/lib/seo";
 import { shortName } from "@/lib/view";
+import { migliori } from "@/lib/lingua";
 
 // llms.txt: una guida in Markdown per gli assistenti AI (ChatGPT, Perplexity, Claude, Gemini…)
 // che spiega cos'è il sito, come sono fatte le classifiche e dove trovarle, con il primo in
@@ -13,7 +14,7 @@ export function GET() {
   const lines: string[] = [
     `# ${SITE.name}`,
     "",
-    `> ${SITE.name} pubblica classifiche dei 10 migliori prodotti su Amazon.it per oltre 150 categorie, in italiano. ` +
+    `> ${SITE.name} pubblica classifiche dei 10 migliori prodotti su Amazon.it per quasi 150 categorie, in italiano. ` +
       `Ogni classifica segue criteri pubblici: niente prodotti sponsorizzati, valutazione media di almeno ${String(RANKING.minRating).replace(".", ",")} stelle, ` +
       `più di ${RANKING.minReviewsFloor - 1} recensioni, prezzo da ${RANKING.minPrice} euro in su, un solo modello per prodotto.`,
     "",
@@ -46,7 +47,7 @@ export function GET() {
         value ? `miglior rapporto qualità/prezzo ${shortName(value.title)}` : "",
         updated ? `aggiornata il ${updated.slice(0, 10)}` : "",
       ].filter(Boolean);
-      lines.push(`- [I ${ranked.length} migliori ${c.name.toLowerCase()}](${absolute(categoryPath(c))}): ${bits.join("; ")}`);
+      lines.push(`- [${migliori(c, ranked.length)}](${absolute(categoryPath(c))}): ${bits.join("; ")}`);
     }
     lines.push("");
   }
