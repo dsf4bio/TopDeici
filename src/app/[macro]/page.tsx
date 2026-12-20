@@ -47,7 +47,7 @@ export default async function MacroPage({ params }: Props) {
       <section className="section">
         <div className="container grid grid-3">
           {categories.map((c) => (
-            <CategoryTile key={c.slug} category={c} />
+            <CategoryTile key={c.slug} category={c} as="h2" />
           ))}
         </div>
       </section>

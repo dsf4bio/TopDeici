@@ -1,4 +1,5 @@
 import type { CardModel } from "@/lib/view";
+import { hasRealBrand } from "@/lib/seo";
 import { AffiliateLink } from "./AffiliateLink";
 
 export function Stars({ value, label }: { value: number; label: string }) {
@@ -12,6 +13,7 @@ export function Stars({ value, label }: { value: number; label: string }) {
 }
 
 export function ProductCard({ p, category }: { p: CardModel; category: string }) {
+  const brandLine = [hasRealBrand(p.brand) ? p.brand : "", p.model].filter(Boolean).join(" · ");
   const pos = String(p.position).padStart(2, "0");
   const specs = p.specs.filter((s) => s.value !== "—");
   return (
@@ -29,7 +31,7 @@ export function ProductCard({ p, category }: { p: CardModel; category: string })
       <div className="pcard-body">
         <div>
           {p.badge && <p className="pcard-badge" title={p.badge.hint}>{p.badge.label}</p>}
-          <p className="pcard-brand">{p.brand}{p.model ? ` · ${p.model}` : ""}</p>
+          {brandLine && <p className="pcard-brand">{brandLine}</p>}
           <h3 title={p.title}>{p.title}</h3>
         </div>
 
