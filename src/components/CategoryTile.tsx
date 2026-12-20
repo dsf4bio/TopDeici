@@ -2,12 +2,12 @@ import Link from "next/link";
 import { categoryPath, getMacro, getRanking } from "@/lib/catalog";
 import type { Category } from "@/lib/types";
 
-export function CategoryTile({ category, showMacro = false }: { category: Category; showMacro?: boolean }) {
+export function CategoryTile({ category, showMacro = false, as: Heading = "h3" }: { category: Category; showMacro?: boolean; as?: "h2" | "h3" }) {
   const count = getRanking(category.slug).ranked.length;
   return (
     <Link href={categoryPath(category)} className="tile reveal">
       {showMacro && <span className="code">{getMacro(category.macro)?.code}</span>}
-      <h3>{category.name}</h3>
+      <Heading>{category.name}</Heading>
       <p>{category.summary}</p>
       <span className="meta">
         {count > 0 ? (

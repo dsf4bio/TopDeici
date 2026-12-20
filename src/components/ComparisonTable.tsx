@@ -1,6 +1,13 @@
 import type { SpecField } from "@/lib/types";
 import type { CardModel } from "@/lib/view";
+import { hasRealBrand } from "@/lib/seo";
 import { AffiliateLink } from "./AffiliateLink";
+
+// Testo del link: marca e modello; se manca la marca ("Generico"), il titolo del prodotto accorciato.
+function linkText(p: CardModel) {
+  const name = [hasRealBrand(p.brand) ? p.brand : "", p.model].filter(Boolean).join(" ");
+  return name || (p.title.length > 60 ? `${p.title.slice(0, 57).trimEnd()}…` : p.title);
+}
 
 export function ComparisonTable({ products, specs, category }: { products: CardModel[]; specs: SpecField[]; category: string }) {
   const hasPrices = products.some((p) => p.price);
@@ -25,7 +32,7 @@ export function ComparisonTable({ products, specs, category }: { products: CardM
             <tr key={p.asin}>
               <th scope="row">
                 <span className="pos">{String(p.position).padStart(2, "0")}</span>
-                <a href={`#p-${p.asin}`}>{p.brand}{p.model ? ` ${p.model}` : ""}</a>
+                <a href={`#p-${p.asin}`}>{linkText(p)}</a>
               </th>
               {hasPrices && <td className="num">{p.price?.text ?? "su Amazon"}</td>}
               {hasRatings && <td className="num">{p.rating?.text ?? "—"}</td>}

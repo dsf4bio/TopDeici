@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Condizioni d'uso",
-  description: "Condizioni d'uso del sito TopDieci.",
+  description: "Condizioni d'uso di TopDieci: come usare il sito, link affiliati Amazon, limiti di responsabilità e contatti.",
   path: "/termini",
 });
 
