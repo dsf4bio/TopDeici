@@ -34,7 +34,7 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
-  // Il reindirizzamento tra topdieci.click e www.topdieci.click lo gestisce Vercel (Settings > Domains):
+  // Il reindirizzamento tra www.topdieci.click e topdieci.click lo gestisce Vercel (Settings > Domains):
   // farlo anche qui, in senso opposto a quello impostato su Vercel, crea un ciclo infinito di redirect.
 };
 

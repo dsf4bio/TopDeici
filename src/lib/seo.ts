@@ -8,6 +8,15 @@ import type { Category, CategoryGuide, MacroCategory, RankedProduct } from "./ty
 // Immagine di anteprima per WhatsApp, Facebook, X e gli altri social (1200×630, in public/).
 const OG_IMAGE = { url: "/og-image.png", width: 1200, height: 630, alt: `${SITE.name}: i 10 migliori prodotti Amazon per ogni categoria` };
 
+/** "Generico" è il segnaposto che Amazon usa quando manca la marca: non è una marca da mostrare a Google. */
+export const hasRealBrand = (brand?: string) => !!brand && !/^(generico|generic|senza marca|unbranded)$/i.test(brand.trim());
+
+/** Google taglia le descrizioni oltre ~160 caratteri: accorcia all'ultima parola intera. */
+export function fitDescription(text: string, max = 160) {
+  if (text.length <= max) return text;
+  return `${text.slice(0, max - 1).replace(/\s+\S*$/, "").replace(/[\s,;:.\-]+$/, "")}…`;
+}
+
 export const absolute = (pathname: string) => (pathname === "/" ? SITE.url : `${SITE.url}${pathname}`);
 
 export function pageMetadata(opts: {
@@ -21,11 +30,11 @@ export function pageMetadata(opts: {
   const url = absolute(opts.path);
   return {
     title: opts.absoluteTitle ? { absolute: opts.title } : opts.title,
-    description: opts.description,
+    description: fitDescription(opts.description),
     alternates: { canonical: url },
     robots: opts.noindex ? { index: false, follow: true } : { index: true, follow: true },
-    openGraph: { title: opts.title, description: opts.description, url, siteName: SITE.name, locale: SITE.locale, type: "website", images: [OG_IMAGE] },
-    twitter: { card: "summary_large_image", title: opts.title, description: opts.description, images: [OG_IMAGE.url] },
+    openGraph: { title: opts.title, description: fitDescription(opts.description), url, siteName: SITE.name, locale: SITE.locale, type: "website", images: [OG_IMAGE] },
+    twitter: { card: "summary_large_image", title: opts.title, description: fitDescription(opts.description), images: [OG_IMAGE.url] },
   };
 }
 
@@ -130,7 +139,7 @@ export function rankingJsonLd(
           item: {
             "@type": "Product",
             name: p.title,
-            brand: { "@type": "Brand", name: p.brand },
+            ...(hasRealBrand(p.brand) ? { brand: { "@type": "Brand", name: p.brand } } : {}),
             ...(p.model ? { model: p.model } : {}),
             ...(p.image ? { image: p.image } : {}),
             sku: p.asin,
