@@ -17,7 +17,7 @@ import {
   lastUpdated,
 } from "@/lib/catalog";
 import { formatDate } from "@/lib/format";
-import { pageMetadata, rankingJsonLd } from "@/lib/seo";
+import { hasRealBrand, pageMetadata, rankingJsonLd } from "@/lib/seo";
 import { shortName, toCardModel } from "@/lib/view";
 import { correlate } from "@/content/correlate";
 import { deiMigliori, isFemminile, migliori, nomePlurale } from "@/lib/lingua";
@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: Props) {
   const ranked = getRanking(category.slug).ranked;
   const year = new Date().getFullYear();
   const n = ranked.length || 10;
-  const leaders = ranked.slice(0, 3).map((p) => p.brand).filter(Boolean);
+  const leaders = ranked.slice(0, 3).map((p) => p.brand).filter(hasRealBrand);
   return pageMetadata({
     title: `${migliori(category, n)} su Amazon.it (${year})`,
     description:

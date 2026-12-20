@@ -28,7 +28,7 @@ jobs:
         run: sleep 240
       - name: Invia gli indirizzi della sitemap a IndexNow
         env:
-          HOST: www.topdieci.click
+          HOST: topdieci.click
           KEY: 820a49a2e58528cef1c66e09288e9194
         run: |
           set -euo pipefail

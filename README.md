@@ -143,8 +143,8 @@ e l'interfaccia può nasconderli modificando `ProductCard.tsx` e `ComparisonTabl
 
 - [ ] Completare le parti evidenziate in `/privacy`, `/termini`, `/chi-siamo` e `SITE.owner` in `src/lib/config.ts`;
       far rivedere i testi legali da un consulente.
-- [ ] Impostare le variabili d'ambiente su Vercel e collegare il dominio (www.topdieci.click; il dominio senza www
-      viene reindirizzato in `next.config.ts`).
+- [ ] Impostare le variabili d'ambiente su Vercel e collegare il dominio (topdieci.click; il dominio con www
+      viene reindirizzato su Vercel, Settings > Domains).
 - [ ] Caricare i prodotti delle prime categorie e scrivere l'analisi editoriale (`review`) di ogni prodotto.
 - [ ] Scrivere le guide delle altre categorie in `src/content/guide/` (oggi 3 su 100).
 - [ ] Aggiungere un'immagine Open Graph (`src/app/opengraph-image.png`, 1200×630).

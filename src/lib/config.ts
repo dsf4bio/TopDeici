@@ -4,7 +4,7 @@
 export const SITE = {
   name: "TopDieci",
   domain: "topdieci.click",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.topdieci.click").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://topdieci.click").replace(/\/$/, ""),
   locale: "it_IT",
   description:
     "I 10 migliori prodotti su Amazon.it per ogni categoria: quasi 150 classifiche in italiano, aggiornate con regolarità.",
