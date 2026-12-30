@@ -108,17 +108,28 @@ function pick(obj: unknown, dotted: string): unknown {
 const str = (v: unknown) => (typeof v === "string" && v.trim() ? v.trim() : undefined);
 const numOrUndef = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : undefined);
 
+/** Tipi di disponibilità che contano come "disponibile subito" (visti nelle risposte reali di Amazon.it). */
+const IN_STOCK = new Set(["IN_STOCK", "IN_STOCK_SCARCE"]);
+
+/** L'offerta che Amazon mostra nella pagina prodotto (Buy Box); se manca, la prima. */
+function buyBox(raw: unknown): unknown {
+  const listings = pick(raw, "offersV2.listings");
+  if (!Array.isArray(listings)) return undefined;
+  return listings.find((l) => (l as Record<string, unknown>)?.isBuyBoxWinner === true) ?? listings[0];
+}
+
 export function mapItem(raw: unknown): ApiItem | undefined {
   const asin = str(pick(raw, "asin"));
   if (!asin) return undefined;
+  const offer = buyBox(raw);
   return {
     asin,
     title: str(pick(raw, "itemInfo.title.displayValue")),
     brand: str(pick(raw, "itemInfo.byLineInfo.brand.displayValue")) ?? str(pick(raw, "itemInfo.byLineInfo.manufacturer.displayValue")),
     model: str(pick(raw, "itemInfo.manufactureInfo.model.displayValue")),
     image: str(pick(raw, "images.primary.large.url")),
-    price: numOrUndef(pick(raw, "offersV2.listings.price.money.amount")) ?? numOrUndef(pick(raw, "offersV2.listings.price.amount")),
-    listPrice: numOrUndef(pick(raw, "offersV2.listings.price.savingBasis.money.amount")),
+    price: numOrUndef(pick(offer, "price.money.amount")),
+    listPrice: numOrUndef(pick(offer, "price.savingBasis.money.amount")),
     features: (() => {
       const v = pick(raw, "itemInfo.features.displayValues");
       const list = (Array.isArray(v) ? v : []).map(str).filter((x): x is string => Boolean(x));
@@ -133,9 +144,10 @@ export function mapItem(raw: unknown): ApiItem | undefined {
         ? { starRating: stars, reviewCount: count }
         : {};
     })(),
+    // Esauriti, preordini (AVAILABLE_DATE) e spedizioni in settimane o mesi (LEADTIME) non contano come disponibili.
     available: (() => {
-      const type = str(pick(raw, "offersV2.listings.availability.type"));
-      return type ? /^(in_?stock|now|available)/i.test(type) : undefined;
+      const type = str(pick(offer, "availability.type"));
+      return type ? IN_STOCK.has(type.toUpperCase()) : offer ? false : undefined;
     })(),
   };
 }
