@@ -107,7 +107,7 @@ export default async function CategoryPage({ params }: Props) {
         <h1>
           {isFemminile(category) ? "Le" : "I"} <span className="num">{cards.length || 10}</span> migliori {name}
         </h1>
-        {updated ? <p className="cat-meta">Aggiornata il {formatDate(updated)}</p> : null}
+        {updated ? <p className="cat-meta">Stelle e recensioni verificate il {formatDate(updated)}; prezzi aggiornati da Amazon più volte al giorno</p> : null}
         <ul className="trust-strip" aria-label="Come abbiamo scelto questi prodotti">
           <li>Niente sponsorizzati</li>
           <li>4,4★ e 100+ recensioni</li>

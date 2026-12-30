@@ -41,7 +41,12 @@ for (const category of categories) {
   for (const p of products) {
     const item = items.get(p.asin);
     if (!item) {
-      console.warn(`  ${category.slug}/${p.asin}: non restituito dalle API (controlla che sia ancora in vendita)`);
+      // Amazon ha risposto per gli altri prodotti ma non per questo: l'ASIN non è più in vendita (o è cambiato).
+      // Senza prezzo esce dalla classifica; se torna disponibile, il prossimo aggiornamento lo rimette.
+      if (items.size > 0 && p.price) {
+        delete p.price;
+        console.warn(`  ${category.slug}/${p.asin}: non più trovato su Amazon, rimosso dalla classifica`);
+      }
       continue;
     }
     if (item.title) p.title = p.title || item.title; // il titolo editoriale, se c'è, ha la precedenza
