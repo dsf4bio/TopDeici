@@ -76,6 +76,9 @@ async function populate(c: Category) {
       price: { value: item.price!, currency: "EUR", checkedAt: now, source: "api" },
       amazon: { minStars: MIN_STARS, reviewSortRank, salesRank: item.salesRank, checkedAt: now },
       features: item.features ?? before?.features,
+      ...(item.starRating !== undefined && item.reviewCount !== undefined
+        ? { rating: { average: item.starRating, count: item.reviewCount, checkedAt: now, source: "api" as const } }
+        : {}),
     };
   });
   // Restano anche i prodotti curati dalla redazione che questa ricerca non ha restituito.

@@ -1,23 +1,19 @@
 // Client per Amazon Creators API, il successore di PA-API 5 (ritirata nel 2026).
 //
-// Cosa è verificato dalla documentazione pubblica Amazon:
-//   - autenticazione OAuth 2.0 client_credentials, scope "creatorsapi::default", token valido 3600 s;
-//   - host https://creatorsapi.amazon, percorso base /catalog/v1/;
-//   - intestazioni Authorization: Bearer, Content-Type: application/json, x-marketplace;
-//   - corpo con itemIds, resources, partnerTag, marketplace; risorse come "itemInfo.title";
-//   - SearchItems: https://creatorsapi.amazon/catalog/v1/searchItems, parametri keywords, searchIndex,
-//     sortBy (AvgCustomerReviews…), minPrice in centesimi, minReviewsRating (intero < 5), itemCount ≤ 10,
-//     risposta in searchResult.items, prezzo in offersV2.listings.price.money.amount.
+// Verificato sulla documentazione ufficiale (Using cURL, dicembre 2026):
+//   - credenziali 3.x (Login with Amazon): token da https://api.amazon.co.uk/auth/o2/token per la 3.2 (Europa,
+//     Italia compresa), api.amazon.com per la 3.1, api.amazon.co.jp per la 3.3; richiesta JSON con
+//     grant_type client_credentials, client_id, client_secret e scope "creatorsapi::default"; token valido 3600 s;
+//   - credenziali 2.x (Cognito): richiesta form-urlencoded, scope "creatorsapi/default" e intestazione
+//     "Authorization: Bearer <token>, Version <versione>";
+//   - host https://creatorsapi.amazon, percorso /catalog/v1/; intestazioni Authorization, Content-Type, x-marketplace;
+//   - getItems: itemIds, itemIdType "ASIN", marketplace, partnerTag, resources; risposta in itemsResult.items.
 //
-// Cosa devi confermare nella API Reference del tuo account prima del primo uso:
-//   - l'URL del token per la tua regione (in Associates Central, sezione Creators API) → AMAZON_CREATORS_TOKEN_URL;
-//   - il percorso di GetItems (qui "/catalog/v1/getItems");
-//   - la forma della risposta: la funzione mapItem() qui sotto legge i campi in modo difensivo
-//     e lascia vuoto tutto ciò che non trova, senza mai inventare valori.
+// Basta impostare AMAZON_CREATORS_VERSION (es. 3.2): indirizzo e formato del token si scelgono da soli.
+// AMAZON_CREATORS_TOKEN_URL resta facoltativo, per forzare un indirizzo diverso.
 //
-// Le valutazioni e il numero di recensioni non sono disponibili via API. Al loro posto usiamo
-// i filtri di SearchItems (prezzo minimo, stelle minime), l'ordinamento per recensioni e la
-// classifica vendite. La redazione può aggiungere stelle e recensioni con l'import CSV.
+// Stelle e numero di recensioni: la risposta prevede un campo customerReviews. Lo chiediamo; se il tuo account
+// non lo riceve, la richiesta riparte senza e il sito continua a usare i dati inseriti dalla redazione.
 
 import { affiliateTag } from "../affiliate";
 
@@ -36,6 +32,10 @@ export const RESOURCES = [
   "browseNodeInfo.websiteSalesRank",
 ];
 
+/** Risorse con stelle e recensioni: si provano e, se Amazon le rifiuta, si tolgono per il resto dell'esecuzione. */
+const REVIEW_RESOURCES = ["customerReviews.count", "customerReviews.starRating"];
+let reviewResourcesAllowed = process.env.AMAZON_CREATORS_NO_REVIEWS ? false : true;
+
 export type ApiItem = {
   asin: string;
   title?: string;
@@ -48,23 +48,48 @@ export type ApiItem = {
   available?: boolean;
   features?: string[];
   salesRank?: number;
+  /** Media stelle e numero di valutazioni, solo se Amazon li restituisce davvero. */
+  starRating?: number;
+  reviewCount?: number;
 };
 
 let token: { value: string; expires: number } | undefined;
 
+const LWA_TOKEN_URL: Record<string, string> = {
+  "3.1": "https://api.amazon.com/auth/o2/token",
+  "3.2": "https://api.amazon.co.uk/auth/o2/token",
+  "3.3": "https://api.amazon.co.jp/auth/o2/token",
+};
+const COGNITO_TOKEN_URL: Record<string, string> = {
+  "2.2": "https://creatorsapi.auth.eu-south-2.amazoncognito.com/oauth2/token",
+  "2.3": "https://creatorsapi.auth.us-west-2.amazoncognito.com/oauth2/token",
+};
+
+const version = () => (process.env.AMAZON_CREATORS_VERSION || "3.2").trim();
+const isV2 = () => version().startsWith("2.");
+
 async function accessToken(): Promise<string> {
   if (token && token.expires > Date.now() + 60_000) return token.value;
-  const url = process.env.AMAZON_CREATORS_TOKEN_URL;
+  const v = version();
+  const url = process.env.AMAZON_CREATORS_TOKEN_URL || (isV2() ? COGNITO_TOKEN_URL[v] : LWA_TOKEN_URL[v]);
   const id = process.env.AMAZON_CREATORS_CLIENT_ID;
   const secret = process.env.AMAZON_CREATORS_CLIENT_SECRET;
-  if (!url || !id || !secret) throw new Error("Mancano AMAZON_CREATORS_TOKEN_URL, AMAZON_CREATORS_CLIENT_ID o AMAZON_CREATORS_CLIENT_SECRET");
+  if (!id || !secret) throw new Error("Mancano AMAZON_CREATORS_CLIENT_ID o AMAZON_CREATORS_CLIENT_SECRET");
+  if (!url) throw new Error(`Versione credenziali ${v} sconosciuta: imposta AMAZON_CREATORS_TOKEN_URL`);
 
-  const res = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams({ grant_type: "client_credentials", client_id: id, client_secret: secret, scope: "creatorsapi::default" }),
-  });
-  if (!res.ok) throw new Error(`Token Creators API: HTTP ${res.status} ${await res.text()}`);
+  const res = isV2()
+    ? await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({ grant_type: "client_credentials", client_id: id, client_secret: secret, scope: "creatorsapi/default" }),
+      })
+    : await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ grant_type: "client_credentials", client_id: id, client_secret: secret, scope: "creatorsapi::default" }),
+      });
+  // Il testo della risposta può contenere dettagli sensibili: nei log solo lo stato.
+  if (!res.ok) throw new Error(`Token Creators API: HTTP ${res.status} (credenziali o versione ${v} non accettate)`);
   const json = (await res.json()) as { access_token: string; expires_in?: number };
   token = { value: json.access_token, expires: Date.now() + (json.expires_in ?? 3600) * 1000 };
   return token.value;
@@ -99,6 +124,14 @@ export function mapItem(raw: unknown): ApiItem | undefined {
       return list.length ? list.slice(0, 5) : undefined;
     })(),
     salesRank: numOrUndef(pick(raw, "browseNodeInfo.websiteSalesRank.salesRank")),
+    ...(() => {
+      const stars = numOrUndef(pick(raw, "customerReviews.starRating.value")) ?? numOrUndef(pick(raw, "customerReviews.starRating"));
+      const count = numOrUndef(pick(raw, "customerReviews.count"));
+      // Si usano solo se ci sono entrambi e hanno valori plausibili.
+      return stars !== undefined && count !== undefined && stars > 0 && stars <= 5 && count >= 0
+        ? { starRating: stars, reviewCount: count }
+        : {};
+    })(),
     available: (() => {
       const type = str(pick(raw, "offersV2.listings.availability.type"));
       return type ? /^(in_?stock|now|available)/i.test(type) : undefined;
@@ -112,24 +145,34 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 async function call(path: string, body: Record<string, unknown>): Promise<Record<string, unknown>> {
   const marketplace = process.env.AMAZON_CREATORS_MARKETPLACE || "www.amazon.it";
   for (let attempt = 0; ; attempt++) {
+    const resources = [...RESOURCES, ...(reviewResourcesAllowed ? REVIEW_RESOURCES : [])];
+    const bearer = `Bearer ${await accessToken()}` + (isV2() ? `, Version ${version()}` : "");
     const res = await fetch(API_BASE + path, {
       method: "POST",
-      headers: {
-        Authorization: `Bearer ${await accessToken()}`,
-        "Content-Type": "application/json",
-        "x-marketplace": marketplace,
-      },
-      body: JSON.stringify({ partnerTag: affiliateTag(), marketplace, ...body }),
+      headers: { Authorization: bearer, "Content-Type": "application/json", "x-marketplace": marketplace },
+      body: JSON.stringify({ partnerTag: affiliateTag(), marketplace, resources, ...body }),
     });
     if (res.status === 429 && attempt < 3) {
       await sleep(2000 * (attempt + 1));
       continue;
     }
-    if (!res.ok) throw new Error(`${path}: HTTP ${res.status} ${await res.text()}`);
+    if (res.status === 400 && reviewResourcesAllowed) {
+      const text = await res.text();
+      if (/customerReviews|resource/i.test(text)) {
+        console.warn("Stelle e recensioni non disponibili per questo account: si continua senza.");
+        reviewResourcesAllowed = false;
+        continue;
+      }
+      throw new Error(`${path}: HTTP 400 ${text.slice(0, 300)}`);
+    }
+    if (!res.ok) throw new Error(`${path}: HTTP ${res.status} ${(await res.text()).slice(0, 300)}`);
     await sleep(1100); // circa 1 richiesta al secondo
     return (await res.json()) as Record<string, unknown>;
   }
 }
+
+/** true se Amazon sta restituendo stelle e recensioni (dopo almeno una chiamata). */
+export const reviewsAvailable = () => reviewResourcesAllowed;
 
 function itemsOf(json: Record<string, unknown>): ApiItem[] {
   const raw = pick(json, "searchResult.items") ?? pick(json, "itemsResult.items") ?? pick(json, "items");
@@ -140,7 +183,7 @@ function itemsOf(json: Record<string, unknown>): ApiItem[] {
 export async function getItems(asins: string[]): Promise<ApiItem[]> {
   const out: ApiItem[] = [];
   for (let i = 0; i < asins.length; i += 10) {
-    out.push(...itemsOf(await call(GET_ITEMS_PATH, { itemIds: asins.slice(i, i + 10), resources: RESOURCES })));
+    out.push(...itemsOf(await call(GET_ITEMS_PATH, { itemIds: asins.slice(i, i + 10), itemIdType: "ASIN" })));
   }
   return out;
 }
@@ -168,7 +211,6 @@ export async function searchItems(opts: {
       itemPage: opts.page ?? 1,
       availability: "Available",
       condition: "New",
-      resources: RESOURCES,
     }),
   );
 }

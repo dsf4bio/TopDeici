@@ -1,9 +1,13 @@
-# Riempie e aggiorna ogni giorno le classifiche con i prodotti di Amazon.it (Creators API),
+# Aggiorna ogni giorno prezzi e disponibilità dei prodotti in classifica tramite Amazon Creators API,
 # poi fa il commit dei dati: Vercel ripubblica il sito da solo.
 #
 # Prima volta: in GitHub, Settings > Secrets and variables > Actions > New repository secret, crea
-#   AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET, AMAZON_CREATORS_TOKEN_URL
-# poi in Actions > "Aggiorna classifiche Amazon" premi "Run workflow".
+#   AMAZON_CREATORS_CLIENT_ID, AMAZON_CREATORS_CLIENT_SECRET, AMAZON_CREATORS_VERSION (es. 3.2)
+# poi in Actions > "Aggiorna classifiche Amazon" premi "Run workflow" (meglio prima su una sola categoria).
+#
+# Modalità:
+#   aggiorna (predefinita, anche quella giornaliera): prezzo, disponibilità, immagini dei prodotti già scelti
+#   popola: cerca nuovi prodotti su Amazon e rifà gli elenchi. Solo a mano, categoria per categoria.
 
 name: Aggiorna classifiche Amazon
 
@@ -12,6 +16,12 @@ on:
     - cron: "17 4 * * *" # ogni giorno alle 04:17 UTC
   workflow_dispatch:
     inputs:
+      modo:
+        description: "aggiorna = prezzi dei prodotti esistenti; popola = cerca nuovi prodotti"
+        required: true
+        default: aggiorna
+        type: choice
+        options: [aggiorna, popola]
       categorie:
         description: "Solo queste categorie (slug separati da spazio). Vuoto = tutte"
         required: false
@@ -34,12 +44,14 @@ jobs:
         with:
           node-version: 22
       - run: npm install --no-audit --no-fund
-      - name: Cerca i prodotti su Amazon.it
-        run: npm run dati:popola -- ${{ github.event.inputs.categorie }}
+      - name: Dati da Amazon.it
+        run: npm run dati:${MODO} -- ${CATEGORIE}
         env:
+          MODO: ${{ github.event.inputs.modo || 'aggiorna' }}
+          CATEGORIE: ${{ github.event.inputs.categorie }}
           AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
           AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
-          AMAZON_CREATORS_TOKEN_URL: ${{ secrets.AMAZON_CREATORS_TOKEN_URL }}
+          AMAZON_CREATORS_VERSION: ${{ secrets.AMAZON_CREATORS_VERSION }}
       - run: npm run dati:verifica
       - name: Commit dei dati aggiornati
         run: |

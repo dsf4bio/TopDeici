@@ -2,19 +2,19 @@
 // poi segnala i prodotti che non rispettano più i criteri di classifica.
 //
 //   npm run dati:aggiorna            aggiorna tutte le categorie
-//   npm run dati:aggiorna -- monitor solo una categoria
+//   npm run dati:aggiorna -- monitor tv solo alcune categorie
 //
 // Pensato per girare ogni giorno (vedi .github/workflows/aggiorna-dati.yml).
 // I prezzi aggiornati qui hanno fonte "api": sono gli unici che il sito mostra, e solo entro 24 ore.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { getItems } from "../src/lib/amazon/creators-api";
+import { getItems, reviewsAvailable } from "../src/lib/amazon/creators-api";
 import { DATA_DIR, getCategories } from "../src/lib/catalog";
 import { EXCLUSION_LABELS, rankCategory } from "../src/lib/ranking";
 import type { Product } from "../src/lib/types";
 
-const only = process.argv[2];
+const only = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 
 /** Un prezzo al giorno, ultimi 180 giorni: basta per storico e offerte senza gonfiare i file. */
 function addToHistory(history: Product["priceHistory"], value: number, at: string): Product["priceHistory"] {
@@ -23,7 +23,7 @@ function addToHistory(history: Product["priceHistory"], value: number, at: strin
   const kept = (history ?? []).filter((h) => h.at.slice(0, 10) !== day && Date.parse(h.at) >= cutoff);
   return [...kept, { value, at }].sort((a, b) => a.at.localeCompare(b.at));
 }
-const categories = getCategories().filter((c) => !only || c.slug === only);
+const categories = getCategories().filter((c) => only.length === 0 || only.includes(c.slug));
 const now = new Date().toISOString();
 let touched = 0;
 
@@ -47,6 +47,10 @@ for (const category of categories) {
     if (item.brand) p.brand = p.brand || item.brand;
     if (item.image) p.image = item.image;
     if (item.features) p.features = item.features;
+    // Stelle e recensioni, solo se arrivano davvero dalle API: sostituiscono quelle rilevate a mano.
+    if (item.starRating !== undefined && item.reviewCount !== undefined) {
+      p.rating = { average: item.starRating, count: item.reviewCount, checkedAt: now, source: "api" };
+    }
     if (p.amazon) p.amazon = { ...p.amazon, salesRank: item.salesRank ?? p.amazon.salesRank, checkedAt: now };
     if (item.price !== undefined && item.available !== false) {
       p.price = { value: item.price, currency: "EUR", checkedAt: now, source: "api" };
@@ -73,6 +77,7 @@ for (const category of categories) {
 }
 
 console.log(`Aggiornati ${touched} prodotti.`);
+console.log(reviewsAvailable() ? "Stelle e recensioni ricevute dalle API." : "Stelle e recensioni NON disponibili dalle API: restano quelle inserite a mano.");
 }
 
 main().catch((e) => {
