@@ -4,13 +4,7 @@
     "category": "regolabarba",
     "title": "Rifinitore e raschietto OneBlade con 3 pettini, impermeabile, Bivolt",
     "brand": "Philips",
-    "image": "https://m.media-amazon.com/images/I/71XX+0k7cuL._AC_SL500_.jpg",
-    "price": {
-      "value": 30.94,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41YqziV+6LL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 13664,
@@ -27,19 +21,26 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Esclusiva tecnologia OneBlade",
+      "3 pettini click-on per stoppie (1, 3, 5 mm)",
+      "Crea bordi precisi con la lama bifacciale.",
+      "Lama bifacciale: progettata per precisione e controllo",
+      "OneBlade non si rade più vicino alla lama tradizionale, così la pelle rimane confortevole"
+    ]
   },
   {
     "asin": "B0CG6TB95V",
     "category": "regolabarba",
     "title": "Rifinitore All-in-One Philips serie 7000, Multigroom 15 in 1 per viso",
     "brand": "Philips",
-    "image": "https://m.media-amazon.com/images/I/71aq8CpsbgL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41GxRIQOEBL._SL500_.jpg",
     "price": {
-      "value": 80.8,
+      "value": 73.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -59,26 +60,40 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "-Nota:Se non pulite regolarmente il vostro rasoio Philips, attorno alle testine di taglio potrebbero accumularsi peli e depositi. Questi depositi possono influire sulle prestazioni e impedire la rotazione delle testine di taglio",
+      "-15 accessori per tutte le tue esigenze di rasatura: rifinitura della barba, cura del corpo, taglio dei capelli, rifinitura di naso e orecchie. 26 impostazioni di lunghezza (0,5-16 mm) per tutti i tipi di barba.",
+      "-Pettine di precisione: offre 11 impostazioni di lunghezza comprese tra 1 e 3 mm, con intervalli di precisione da 0,2 mm, per ottenere una rifinitura uniforme alla lunghezza desiderata.",
+      "-Lame auto-affilanti in acciaio inossidabile: rimangono affilate come il primo giorno per prestazioni durature. Non necessitano di lubrificazione.",
+      "-Rifinitura più veloce del 30%*: il regolacapelli estremamente ampio, in acciaio inossidabile e da 41 mm, taglia sempre più capelli a ogni passata."
+    ],
+    "priceHistory": [
+      {
+        "value": 73.19,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00827ILWM",
     "category": "regolabarba",
     "title": "WAHL 79524-5201 Rasoio e regolabarba",
     "brand": "WAHL",
-    "price": {
-      "value": 59.91,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 18419,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81nyhHxrN4L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41ajahc68vL._SL500_.jpg",
+    "features": [
+      "Motore resistente: il nostro sistema di taglio dei capelli ultra potente e resistente taglia facilmente i capelli più spessi con il 35% in più di potenza rispetto ai tagliacapelli a motore elettromagnetico Wahl standard",
+      "Lame autoaffilanti: le lame di precisione autoaffilanti di Wahl rimangono affilate più a lungo e affilano continuamente nel tempo; olio tra ogni pochi tagli di capelli per aumentare la longevità del motore e delle lame del tagliacapelli elettrico",
+      "Leva conica regolabile: cambia facilmente la vicinanza del taglio tra le lunghezze del pettine guida, sposta la leva verso l'alto per il taglio più vicino e spostala verso il basso per un taglio più lungo; consente una facile transizione di miscelazione e sbiadimento",
+      "Trimmer abbinato: il Combo Pro viene fornito con un tagliacapelli a grandezza naturale per gli uomini con una varietà di lunghezze di taglio con una lama a T di precisione e un trimmer cromato abbinato che aiuta a pulire intorno alla scollatura, alle basette e alle orecchie",
+      "Kit da 25 pezzi per la toelettatura da uomo: include il tagliacapelli, mini trimmer a batteria (AA richiesto, non incluso), 10 pettini di fissaggio da 0,3 cm a 2,5 cm, olio per lama, custodia morbida, 2 fermagli per capelli, protezione per la lama del tagliacapelli, spazzola per la pulizia, pettine da barbiere e styling, forbici, mantello, guida per il rivestimento delle orecchie e istruzioni in inglese e spagnolo/guida per lo styling"
+    ]
   },
   {
     "asin": "B085FBDBW7",
@@ -86,10 +101,10 @@
     "title": "Panasonic ER-GB80-H503 Regolabarba, Tagliacapelli da Uomo",
     "brand": "Panasonic",
     "price": {
-      "value": 44.9,
+      "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -97,7 +112,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/716SPLWqnXL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41FNBHS2IDL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Prestazioni",
@@ -108,6 +123,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "TAGLIO PRECISO: Le lame giapponesi in acciaio inossidabile a 45°, resistenti e affilatissime, tagliano qualsiasi tipo di pelo per radere barba, corpo e capelli",
+      "REGOLABARBA, CAPELLI E CORPO: Rasoio elettrico di precisione 3 in 1 dotato di 3 pettini separati per una rasatura rapida, semplice e comoda di viso, testa e corpo",
+      "39 IMPOSTAZIONI DI LUNGHEZZA: Il tagliacapelli ricaricabile ha una ghiera facilmente regolabile con 39 impostazioni di lunghezza da 0,5 a 20mm, con intervalli di 0,5 mm, per offrirvi sempre una rifinitura ottima",
+      "TAGLIABARBA PRECISO: L'esclusivo regolabarba a scorrimento consente di modellare con facilità baffi, basette e bordi della barba, mentre le lame a 45° garantiscono una rasatura rapida, confortevole e precisa",
+      "FACILE DA USARE: Il tagliacapelli ergonomico si ricarica completamente in 1 ora, garantendo 50 minuti di utilizzo senza fili, ha un design impermeabile per una facile pulizia sotto l'acqua e può essere utilizzato anche con l'AC"
+    ],
+    "priceHistory": [
+      {
+        "value": 55.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 84.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -116,10 +148,10 @@
     "title": "Panasonic ER-GB62-H503 Regolabarba e Tagliacapelli da Uomo",
     "brand": "Panasonic",
     "price": {
-      "value": 36.99,
+      "value": 40.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -127,7 +159,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71UXcdiVwPL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41AhHcV1fLL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -141,6 +173,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "TAGLIO PRECISO: Le lame giapponesi in acciaio inossidabile a 45°, resistenti e affilatissime, tagliano qualsiasi tipo di pelo e spessore per la rasatura precisa di barba, corpo e capelli",
+      "REGOLABARBA, CAPELLI E CORPO: Questo regolabarba elettrico di precisione 3 in 1 è dotato di 3 pettini separati per una rasatura rapida, semplice e comoda di viso, testa e corpo",
+      "39 IMPOSTAZIONI DI LUNGHEZZA: Il tagliacapelli ricaricabile ha una ghiera facilmente regolabile con 39 impostazioni di lunghezza da 0,5 a 20 mm, con intervalli di 0,5 mm, per offrirvi sempre una rifinitura ottima",
+      "PULIZIA FACILE: Il design impermeabile consente di sciacquare il regolabarba sotto l'acqua corrente per una manutenzione rapida, semplice e igienica",
+      "FACILE DA USARE: Tagliacapelli ergonomico che si ricarica completamente in un'ora, garantendo 50 minuti di utilizzo senza fili, inoltre è dotato di una spia di stato di carica e dell'opzione di funzionamento con cavo alimentato a AC"
+    ],
+    "priceHistory": [
+      {
+        "value": 40.3,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 64.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -149,10 +198,10 @@
     "title": "Braun Serie 5 Regolabarba Uomo, 5 Strumenti Styling, Bt5525, Grigio",
     "brand": "Braun",
     "price": {
-      "value": 74.99,
+      "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -160,7 +209,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71ZTY34sjtL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/416o+cgLzDL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -171,6 +220,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "STILE AVANZATO E MASSIMA PRECISIONE: Il regolabarba uomo Braun Series 5 offre un controllo impeccabile dello stile a portata di mano",
+      "RISULTATI IN UNA SOLA PASSATA: la lama ultra affilata del rasoio elettrico barba ti aiuta a catturare anche i peli più ostinati e a regolare la tua barba in modo uniforme",
+      "MASSIMA PRECISIONE E 100% CONTROLLO: mantieni il pieno controllo ad ogni rifinitura grazie al blocco PrecisionLock e al selettore di precisione con 40 impostazioni di lunghezza a intervalli di 0,5 mm",
+      "ACCESSORI DI ALTA QUALITÀ: regola, rifinisce e rade con strumenti di styling progettati per ottenere linee perfette e rifiniture uniformi",
+      "COSTRUITO PER DURARE: tagliacapelli uomo 100% impermeabile con batteria Li-Ion di lunga durata e fino a 120 minuti di utilizzo senza fili"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 74.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -179,10 +245,10 @@
     "title": "Panasonic ER-GB37-K503 Regolabarba e Tagliacapelli Wet & Dry",
     "brand": "Panasonic",
     "price": {
-      "value": 29.99,
+      "value": 29.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -190,7 +256,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71DTASV68VL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41ER97x9s2L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza di trattamento",
@@ -205,26 +271,33 @@
         "Durata batteria"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "TAGLIO PRECISO: Taglio veloce, uniforme e preciso, anche su barbe folte e dure, grazie alle lame in acciaio inox affilate e resistenti di questo regolabarba ricaricabile, dotate di un bordo acuto a 45°",
+      "FACILE IMPOSTAZIONE DELLA LUNGHEZZA: Il pettine di questi tagliacapelli portatili si regola facilmente grazie alla ghiera di regolazione rapida, che offre 20 impostazioni di lunghezza (0,5-10 mm) per ottenere sempre la lunghezza di barba desiderata",
+      "RASATURA WET/DRY: Rifinitura a umido o a secco senza pettine per una facile rasatura al lavabo o in viaggio, assicurando la versatilità in ogni situazione grazie a questo regolabarba elettrico da uomo",
+      "LAVABILE: Manutenzione facile e igienica grazie al design impermeabile di questo regolabarba ergonomico, che consente di sciacquare l'unità in sicurezza e in modo rapido sotto l'acqua corrente, sia a casa che in viaggio.",
+      "TAGLIACAPELLI CORDLESS: Pratico regolabarba senza fili, fino a 40 minuti di utilizzo con una carica di 8 ore, ottimo per la cura dei peli del viso a casa o fuori casa"
+    ],
+    "priceHistory": [
+      {
+        "value": 29.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B074F32LFP",
     "category": "regolabarba",
     "title": "Panasonic ER-SB40-K803 Regolabarba da Uomo",
     "brand": "Panasonic",
-    "price": {
-      "value": 79.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 2354,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71wlDv+Iq5L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41hFE4EU6uL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Taglio",
@@ -238,7 +311,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "MOTORE ULTRA RAPIDO: Il motore lineare ultrarapido di questo regolabarba a batteria offre un taglio fluido e ad alta velocità per qualsiasi spessore di capelli, con prestazioni costanti a qualsiasi livello di batteria",
+      "LAME ALL'AVANGUARDIA: Le punte delle ampie lame appositamente progettate sollevano la barba dalle radici per catturare facilmente i peli ricci o piatti e garantire una rifinitura accurata, precisa e confortevole",
+      "20 IMPOSTAZIONI DI LUNGHEZZA: Questo tagliacapelli ricaricabile ha una ghiera facilmente regolabile con 20 impostazioni di lunghezza da 0,5 a 10 mm, con intervalli di 0,5 mm, per offrirvi sempre una rifinitura ottima e personalizzabile",
+      "SEMPLICE DA PULIRE: Il grado impermeabile IPX7 consente di sciacquare il tagliacapelli e il suo pettine sotto l'acqua corrente per una manutenzione rapida, semplice e igienica",
+      "FACILE DA USARE: Questo regolabarba ergonomico si ricarica completamente in un'ora, garantendo 60 minuti di utilizzo senza fili. Inoltre, è dotato di un indicatore di batteria a LED, di un interruttore per il blocco in viaggio e consente l'utilizzo con e senza filo"
+    ]
   },
   {
     "asin": "B0DQWW7LNZ",
@@ -246,10 +326,10 @@
     "title": "Braun Rifinitore All-in-One Serie 5 Rasoio Elettrico,Accessori AIO5540",
     "brand": "Braun",
     "price": {
-      "value": 34.99,
+      "value": 42.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -257,7 +337,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81-aS8HJHcL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41TOyyO7XvL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Versatilità",
@@ -272,6 +352,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "RIFINITORE ALL-IN-ONE FACILE DA USARE PER VISO E CORPO: rasoio elettrico barba e capelli di Braun per la cura completa del corpo, include strumenti selezionati per la rifinitura della barba, il taglio dei capelli e la cura del corpo maschile",
+      "VERSATILITÀ AVANZATA: la Lama Ultra Affilata a vita offre precisione, efficienza e comfort nella rasatura di tutte le parti del corpo",
+      "DELICATO SULLA PELLE SENSIBILE: rasatura con tecnologia SkinGuard, progettata per la massima sicurezza e comfort anche sulle aree sensibili del corpo",
+      "100% CONTROLLO: il regolabarba uomo dispone di 14 impostazioni di lunghezza (3-21 mm) per risultati impeccabili",
+      "COSTRUITO PER DURARE: 100% impermeabile con impugnatura AquaGrip per il massimo controllo anche sotto la doccia. Batteria Li-Ion di lunga durata, fino a 120 minuti di autonomia senza cavo"
+    ],
+    "priceHistory": [
+      {
+        "value": 42.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -279,18 +376,35 @@
     "category": "regolabarba",
     "title": "Kensen Regolabarba Uomo Multifunzione, Kit Completo Barba Capelli Corp",
     "brand": "kensen",
-    "image": "https://m.media-amazon.com/images/I/71zKcSdPOgL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41FWq2MVLOL._SL500_.jpg",
     "price": {
-      "value": 45.23,
+      "value": 44.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 172,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
+    },
+    "features": [
+      "【KIT COMPLETO PER LA CURA DELL'UOMO】 Un unico dispositivo per barba, capelli, peli del corpo e dettagli di precisione. Include testina T-Blade, U-Blade regolabile, rasoio corpo e rifinitore naso per soddisfare ogni esigenza quotidiana di grooming maschile.",
+      "【TAGLIO PRECISO E ANTI-IRRITAZIONE】 Lame professionali in acciaio inox 3Cr13 con design arrotondato a R per un taglio uniforme e delicato. Adatto anche alle pelli sensibili, previene graffi, tagli e irritazioni cutanee per il massimo comfort.",
+      "【MOTORE POTENTE A DOPPIA VELOCITÀ】 Due modalità fino a 7000 giri/min per affrontare facilmente barba e capelli folti. Il motore ad alta frequenza assicura un taglio sempre fluido, rapido e senza strappi.",
+      "【210 MINUTI DI AUTONOMIA & USB-C】 Batteria al litio ad alta capacità con 210 minuti di utilizzo continuo dopo una ricarica rapida USB-C di 120 minuti. Dotato di blocco da viaggio intelligente (3s) per la massima praticità in trasferta",
+      "【IMPERMEABILE IPX7 & DISPLAY LED】 Grado di protezione IPX7 per un utilizzo sicuro a secco o sotto la doccia e una rapida pulizia diretta sotto l'acqua. Lo schermo LED mostra in tempo reale la percentuale di batteria residua."
+    ],
+    "priceHistory": [
+      {
+        "value": 44.84,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

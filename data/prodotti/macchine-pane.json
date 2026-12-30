@@ -4,12 +4,12 @@
     "category": "macchine-pane",
     "title": "Moulinex OW2101 Pain Doré Macchina del Pane, 720 W, 1 kg",
     "brand": "Moulinex",
-    "image": "https://m.media-amazon.com/images/I/51GHKSOXmAL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31GCailYAsL._SL500_.jpg",
     "price": {
-      "value": 94,
+      "value": 122.82,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -29,20 +29,27 @@
         "Ricettario"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "MACCHINA PER IL PANE: Pain Doré è la macchina del pane Moulinex che ti consente di preparare in casa non solo pane fresco e fragrante, ma anche pasta per la pizza, pasta fresca, marmellate, dolci e tanto altro. Con ricettario incluso",
+      "ROBOT CUCINA MULTIFUNZIONE: Dotata di ben 12 programmi automatici: pane semplice, pane francese, pane dolce, pane di segale, pane integrale, pane senza glutine e pane veloce, torte, marmellate, porridge, pasta lievitata e cottura semplice",
+      "AUTOMATICA: Versa gli ingredienti nel secchiello per il pane, seleziona il programma e la macchina per il pane Moulinex lavorerà per te, dalla fase d'impasto a quella di cottura; controlla i parametri e i tempi grazie all'ampio pannello con schermo LCD",
+      "3 LIVELLI DI DORATURA E PESO: Scegli il colore della crosta in base alle tue preferenze, da appena dorata a scura e molto croccante; puoi anche selezionare 3 impostazioni di peso, da 500 g a 1 kg di pane, in base al tuo appetito",
+      "PANE SEMPRE FRESCO: Assapora pane sempre fresco grazie all'avvio ritardato fino a 15 ore e alla funzione automatica di mantenimento al caldo per 1 ora"
+    ],
+    "priceHistory": [
+      {
+        "value": 122.82,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01CQYN2PM",
     "category": "macchine-pane",
     "title": "Moulinex OW240E Macchina del Pane, 20 Programmi, Nero",
     "brand": "Moulinex",
-    "image": "https://m.media-amazon.com/images/I/611-yIl-66L._AC_SL500_.jpg",
-    "price": {
-      "value": 98.44,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31Sb-Qr+-XL._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 4314,
@@ -61,38 +68,56 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Materiali: Corpo in plastica con finiture in acciaio inox, secchiello antiaderente amovibile lavabile in lavastoviglie, pala antiaderente inclusa",
+      "Costruzione: 20 programmi automatici di cui 3 senza glutine per pane semplice, integrale, francese, dolce, di segale, pizza, pasta, marmellate e cereali",
+      "Funzionalità: Funzione yogurt con pentola dedicata, avvio ritardato fino a 15 ore, mantenimento al caldo per 1 ora, 3 livelli di doratura selezionabili",
+      "Specifiche Tecniche: Potenza 650 W, capacità 1000 g, 3 impostazioni di peso (500 g, 750 g, 1 kg), dimensioni 31x29x29 cm, peso 4 kg, tensione 220 V",
+      "Informazioni sulla Garanzia: Pulire il corpo macchina con un panno asciutto; secchiello e pala amovibili lavabili in lavastoviglie; garanzia 2 anni; parti di ricambio disponibili per 15 anni"
+    ]
   },
   {
     "asin": "B019HKBGPG",
     "category": "macchine-pane",
     "title": "Unold 68456 Macchina Per Il Pane",
     "brand": "Unold",
-    "image": "https://m.media-amazon.com/images/I/51a4vMK-HgL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41FVNGoNpTL._SL500_.jpg",
     "price": {
-      "value": 173.86,
+      "value": 179.44,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
       "count": 1192,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Macchina per il pane con potenza di 550 W",
+      "Capacità: circa 1 kg, 15 ore di avvio preimpostato",
+      "Prodotto di ottima fattura"
+    ],
+    "priceHistory": [
+      {
+        "value": 179.44,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01CHVXOIO",
     "category": "macchine-pane",
     "title": "Moulinex OW2208 Pain & Plaisir, Macchina del Pane, 17 Prog",
     "brand": "Moulinex",
-    "image": "https://m.media-amazon.com/images/I/71YKzotyXRL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/313gr7NN6QL._SL500_.jpg",
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -113,20 +138,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Macchina per il pane con Potenza 650 W",
+      "Capacità 1000g",
+      "17 programmi automatici",
+      "3 livelli di doratura",
+      "Pannello di controllo con display LCD"
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B082WTBKYP",
     "category": "macchine-pane",
     "title": "Princess Macchina del Pane, 900 g, 15 Programmi, Programma",
     "brand": "Princess",
-    "image": "https://m.media-amazon.com/images/I/71aKrKTQlmL._AC_SL500_.jpg",
-    "price": {
-      "value": 99.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41SUwFRfYfL._SL500_.jpg",
     "rating": {
       "average": 4.4,
       "count": 2552,
@@ -147,76 +179,103 @@
         "Ricettario"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Dieta specifica: impostazione dedicata senza glutine adatta a chi deve gestire intolleranze alimentari o allergie",
+      "Dotazione inclusa: fornita con misurino, cucchiaio dosatore, gancio per impastare ed estrattore per gancio"
+    ]
   },
   {
     "asin": "B01I6H17XW",
     "category": "macchine-pane",
     "title": "Macchina per il pane Tefal PF240E38, nera/acciaio inossida",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/41cFN0RjpNS._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31kyrlIwlHS._SL500_.jpg",
     "price": {
-      "value": 119,
+      "value": 119.2,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 1253,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "TEFAL PAIN & DÃ‰LICES PANIFICADORA PF 240E"
+    ],
+    "priceHistory": [
+      {
+        "value": 119.2,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0921TRBHM",
     "category": "macchine-pane",
     "title": "Panasonic SD-YR2540 Premium Grigio Macchina per il pane co",
     "brand": "Panasonic",
-    "image": "https://m.media-amazon.com/images/I/716dThmKXxL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/415EuEdSPML._SL500_.jpg",
     "price": {
-      "value": 192,
+      "value": 187.08,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 846,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "DUE SENSORI DI TEMPERATORE: questa macchina per il pane ha due sensori integrati per determinare la temperatura interna ed esterna per ottimizzare ogni programma e offrirti la migliore qualità del pane possibile",
+      "Intrecciatura senza mani: questa macchina per il pane dispone di un innovativo gancio per impastare con lamelle appositamente posizionate nella teglia per imitare l'impasto a mano e servirvi ogni volta il miglior pane con la consistenza ideale",
+      "COMPLETAMENTE AUTOMATICA: questa macchina per il pane premium ha sia un dispenser di lievito che di uvetta/noci che aggiunge automaticamente gli ingredienti al momento giusto, in modo da ottenere pane sempre delizioso con meno lavoro",
+      "IMPOSTAZIONI AUTOMATICHE E MANUALI: questa macchina per il pane premium ha fino a 32 programmi, ad es. ad esempio cereali integrali, farro, lievito, brioche, torte, pizza, marmellata. Basta aggiungere acqua alla miscela e voilà! Le impostazioni manuali ti fanno diventare creativo",
+      "PANE GOURMET SENZA GLUTINE: questa versatile macchina per il pane ha quattro programmi automatici facili da usare per deliziosi pane, torte, pasta per pizza e pasta senza glutine"
+    ],
+    "priceHistory": [
+      {
+        "value": 187.08,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09LHRL5G3",
     "category": "macchine-pane",
     "title": "Macchina per il pane Clatronic® preparazione automatica",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/81JYzMyKgzL._AC_SL500_.jpg",
-    "price": {
-      "value": 86.44,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41u5hVkn2rL._SL500_.jpg",
     "rating": {
       "average": 4.4,
       "count": 454,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Cuocere come un professionista: lasciate che il vostro lato creativo sbocci nella cottura con la preparazione completamente automatica dell'impasto e del pane (impastamento, lievitazione, cottura)",
+      "Programmazione con timer: sorprendete la vostra famiglia e i vostri amici con pane fresco e fatto in casa, programmato fino a 13 ore prima",
+      "Rivestimento antiaderente: Scatenate le vostre abilità di cottura con la teglia antiaderente: togliere il pane è un gioco da ragazzi",
+      "Impostazioni individuali: Regolate il risultato di cottura a vostro piacimento: la doratura della crosta e la quantità di impasto possono essere impostate individualmente",
+      "Variabilità: Scoprite molte possibilità di cottura con 12 programmi di cottura e 53 opzioni di combinazione"
+    ]
   },
   {
     "asin": "B078HL7Y3W",
     "category": "macchine-pane",
     "title": "G3 Ferrari G10078 Macchina del pane, 550W, 3 Livelli di do",
     "brand": "G3",
-    "image": "https://m.media-amazon.com/images/I/71pabzFsAGL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/312i-gvWxXL._SL500_.jpg",
     "price": {
-      "value": 77.91,
+      "value": 88.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -237,6 +296,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "3 Pesi impostabile: 500/750/1000g",
+      "Ricettario incluso",
+      "19 Programmi preimpostati",
+      "3 Livelli di doratura",
+      "Specifico programma “Gluten Free”"
+    ],
+    "priceHistory": [
+      {
+        "value": 88.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 114.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -244,12 +320,12 @@
     "category": "macchine-pane",
     "title": "Panasonic SD-R2530KXE Macchina per il Pane Automatica, Pro",
     "brand": "Panasonic",
-    "image": "https://m.media-amazon.com/images/I/71iLwaRVxNL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41BQ0kr5k1L._SL500_.jpg",
     "price": {
       "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -265,6 +341,19 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "SENSORI A DOPPIA TEMPERATURA: Macchina per il pane dotata di 2 sensori integrati che determinano la temperatura interna ed esterna per ottimizzare ogni programma, per qualità del paneda rústico",
+      "IMPASTO ARTIGIANALE: L'innovativa lama impastatrice e le nervature appositamente posizionate nella teglia per il pane riproducono l'impasto artigianale per offrirvi un pane dalla consistenza ottimale",
+      "DISPENSER DI UVETTA E FRUTTA SECCA: Macchina per il pane dotata di un dosatore per uvetta e frutta secca, che aggiunge automaticamente gli ingredienti al momento giusto, per un pane sempre gustoso con meno lavoro",
+      "IMPOSTAZIONI AUTOMATICHE E MANUALI: 30 programmi automatici, come quelli per grano integrale, lievitazione naturale, brioche, torte e pizza, per facilitare la panificazione, basta aggiungere il mix di farine, l'acqua e... voila!",
+      "PANIFICAZIONE SENZA GLUTINE: Macchina per il pane con 4 programmi automatici intuitivi per pane, torte, impasto per pizza e pasta senza glutine"
+    ],
+    "priceHistory": [
+      {
+        "value": 219.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

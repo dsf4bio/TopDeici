@@ -7,8 +7,8 @@
     "price": {
       "value": 600,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -16,7 +16,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81QBpayMXnL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41xsMP-IlgL._SL500_.jpg",
+    "features": [
+      "Le potenti prestazioni e le pratiche caratteristiche di questo barbecue a carbonella Performer sono la scusa per accendere il fuoco ogni giorno. Prepara il cibo sul piano di lavoro, appendi gli accessori per la griglia usando i ganci degli attrezzi e poi pulisci con facilità, ma solo dopo aver mangiato l’ultimo boccone del tuo pasto perfettamente grigliato.",
+      "Dimensioni - coperchio chiuso: 110,5 cm x 106,7 cm x 73,6 cm (altezza x larghezza x profondità). Area di cottura totale: 0,2 mq.",
+      "Contiene fino a 13 hamburger realizzati con una pressa per hamburger.",
+      "Fai scorrere il coperchio nell’apposito supporto Tuck-Away sul lato del barbecue per evitare di metterlo in terra.",
+      "La griglia di cottura è compatibile con gli inserti GBS ed è incernierata per aggiungere facilmente carbonella mentre cuoci alla griglia."
+    ],
+    "priceHistory": [
+      {
+        "value": 600,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00GYUN5ZM",
@@ -24,10 +37,10 @@
     "title": "Weber Barbecue a carbone Go-Anywhere",
     "brand": "Weber",
     "price": {
-      "value": 103.99,
+      "value": 105,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -35,7 +48,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71PkAacSnlL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41mapr-DFEL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Praticità",
@@ -46,6 +59,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Barbecue a carbone portatile per viaggi e campeggio: le gambe pieghevoli bloccano il coperchio nel trasporto e offrono stabilità su ogni superficie. Adatto per camper, balconi e piccoli spazi",
+      "Costruzione resistente: il coperchio e il braciere smaltati in porcellana resistono alla ruggine e alle crepe, mantenendo una ritenzione costante del calore per una cottura all'aperto adeguata",
+      "Controllo preciso del calore: regola la temperatura del barbecue senza sollevare il coperchio. Chiudi completamente il regolatore per interrompere l'ossigeno e spegnere subito la brace",
+      "Cottura ad alta temperatura: la griglia resistente sopporta il calore più intenso per cucinare facilmente hamburger, salsicce, ali di pollo e verdure",
+      "Griglia facile da pulire: realizzata in acciaio triplo placcato, garantisce durata e distribuzione uniforme del calore, e facilmente rimovibile per una pulizia rapida dopo ogni utilizzo."
+    ],
+    "priceHistory": [
+      {
+        "value": 105,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 114.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -54,10 +84,10 @@
     "title": "CAMPINGAZ Party 400 Barbecue and Cooker in 1, Blue/Black, Taglia unica",
     "brand": "CAMPINGAZ",
     "price": {
-      "value": 117.95,
+      "value": 122.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -65,7 +95,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71OvnM4ZnlL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/418pZGDOVYL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Portabilità",
@@ -79,7 +109,18 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Il Party Grill 400 CV è un fornello da campeggio potente e versatile che offre ai campeggiatori la scelta di 5 diverse superfici di cottura, il che lo rende adatto per l'uso in campeggio, nei fine settimana o per i picnic",
+      "Per cucinare molti piatti diversi, il fornello a gas Party Grill 400 offre la scelta tra fiamma di cottura normale, grigliatura su una griglia, una piastra grill reversibile e il coperchio, che può anche essere convertito in un wok",
+      "L'accensione del fornello da campeggio è semplice e veloce in qualsiasi condizione atmosferica grazie all'accensione piezoelettrica, mentre il contenitore dell'acqua integrato raccoglie il grasso che gocciola per una facile pulizia dopo l'uso"
+    ],
+    "priceHistory": [
+      {
+        "value": 122.95,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00U3SXCYA",
@@ -89,8 +130,8 @@
     "price": {
       "value": 163,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -98,7 +139,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71SgiZ1uqmL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/316qzJC8QWL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -109,7 +150,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Sistema di Cottura con Pietra Lavica (in dotazione)",
+      "Bruciatori in acciaio inossidabile, Potenza 7,2 Kw",
+      "Ripiani laterali pieghevoli",
+      "Area di cottura: 51 x 37cm",
+      "Indicatore di temperatura, paravento copribombola in tessuto"
+    ],
+    "priceHistory": [
+      {
+        "value": 163,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07QC3SSQ2",
@@ -117,10 +171,10 @@
     "title": "Tramontina Barbecue a Carbone TCP 400 in Acciaio Inox",
     "brand": "Tramontina",
     "price": {
-      "value": 68.31,
+      "value": 89,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -128,26 +182,33 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61B4MHrMoAL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31vFCZsVBwL._SL500_.jpg",
+    "features": [
+      "🔥 Design unico, la forma a cono offre prestazioni migliori. Progettato per preparare un barbecue completo utilizzando solo 1,5 kg di carbone. Adatto per l'uso con spiedini se preferisci.",
+      "Il corpo e le griglie in acciaio inox offrono una maggiore protezione contro ruggine e corrosione.",
+      "🔥 Bordi arrotolati che lo rendono comodo e facile da trasportare o trasportare.",
+      "🔥 Viene fornito semi-assemblato: le gambe sono conservate all'interno del cono. Facile da usare e riporre.",
+      "🔥 Prodotto in Brasile."
+    ],
+    "priceHistory": [
+      {
+        "value": 89,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0FTZN1YYZ",
     "category": "barbecue",
     "title": "Weber Barbecue a carbone Compact Kettle 47 cm",
     "brand": "Weber",
-    "price": {
-      "value": 79.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 440,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61McjZxy0oL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31M5KwrTHSL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -158,7 +219,14 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Barbecue classico: il barbecue a carbone Weber Compact Kettle offre l'autentico gusto della brace in un design compatto e leggero, ottimo per le grigliate all'aperto e i pasti in famiglia",
+      "Prestazioni elevate: il braciere e il coperchio in acciaio smaltato trattengono il calore per temperature costanti, avvicinando il cibo alla brace per una rosolatura intensa e risultati ricchi di gusto",
+      "Cottura uniforme: la griglia di cottura in acciaio placcato distribuisce il calore sulla superficie di cottura da 1548 cm², offrendo spazio per cucinare per 4-6 persone",
+      "Controllo preciso: Le valvole di aerazione in alluminio consentono di regolare e gestire facilmente la temperatura interna senza mai dover sollevare il coperchio",
+      "Manutenzione semplice: le ruote resistenti, le maniglie termoisolanti, il ripiano inferiore, il raccogli-cenere e il gancio porta-coperchio rendono lo spostamento e la pulizia molto pratici"
+    ]
   },
   {
     "asin": "B08M875TPR",
@@ -166,10 +234,10 @@
     "title": "Campingaz Attitude 2go CV, Barbecue a Gas Portatile da Tavolo",
     "brand": "Campingaz",
     "price": {
-      "value": 188.49,
+      "value": 239,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -177,7 +245,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61ls2vPDiEL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/414zXVOVKfL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Riscaldamento rapido",
@@ -190,7 +258,18 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Barbecue da tavolo che unisce uno stile elegante e urbano con una pioneristica precisione di cottura",
+      "Progettato per una grigliata intuitiva e senza sforzo, beneficia di una distribuzione ottimale del calore grazie al sistema di potenti bruciatori in acciaio inox",
+      "Cassetto raccogli grasso frontale lavabile in lavastoviglie, per una pulizia semplice e veloc"
+    ],
+    "priceHistory": [
+      {
+        "value": 239,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01N2HRTWM",
@@ -198,10 +277,10 @@
     "title": "Char-Broil Barbecue Ibrido Gas2Coal 330 per Gas e Carbone, 3 Bruciatori",
     "brand": "Char-Broil",
     "price": {
-      "value": 379.99,
+      "value": 428.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -209,7 +288,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/616WhXzfBOL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/416W2EYf5tL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -222,7 +301,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Vassoio in carbone brevettato: riduce le fiammate e uniforma il calore per cibi cotti e gustosi.",
+      "Bruciatori in acciaio inossidabile: bruciatori robusti e durevoli, costruiti per durare.",
+      "Accenditore elettronico: accende la griglia con la semplice pressione di un pulsante.",
+      "Indicatore di temperatura montato sul coperchio: monitora la temperatura interna della griglia.",
+      "Fornello laterale: riscalda le salse per completare la griglia."
+    ],
+    "priceHistory": [
+      {
+        "value": 428.8,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00LTO7XTC",
@@ -232,8 +324,8 @@
     "price": {
       "value": 329.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -241,7 +333,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/31T6NplE2VS._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/212Hv7cKD9S._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità di montaggio",
@@ -252,7 +344,18 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Per grigliare in modo facile e veloce",
+      "Barbecue mobile con ruote",
+      "Facile da pulire"
+    ],
+    "priceHistory": [
+      {
+        "value": 329.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DZXC626L",
@@ -260,10 +363,10 @@
     "title": "Charmline 47 x 34 cm Griglia a Carbone Portatile Pieghevole",
     "brand": "Charmline",
     "price": {
-      "value": 59.36,
+      "value": 67.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -271,7 +374,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/7165aKpyZRL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41d0YBUMNuL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Robustezza",
@@ -282,6 +385,19 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Compatto ma Potente: Il griglia portatile può essere utilizzato da 3 o 5 persone. Quando la griglia è ripiegata, misura solo 46,9 x 33,5 x 8,3 cm. Approssimativamente delle dimensioni di due fogli A4. È un ottimo compagno per il barbecue da campeggio.",
+      "Nessun Montaggio Richiesto: Il barbecue è pronto all'uso senza bisogno di essere assemblato. Basta aprire, aprire e aprire di nuovo, quindi piegare, piegare e piegare per riporlo.",
+      "Non Schizzinoso Sul Terreno: Il nostro barbecue ha una struttura molto stabile dopo il dispiegamento. Può essere facilmente fissato su tavoli, spiagge, prati e montagne relativamente piatte.",
+      "Facile da Pulire: Grazie alla griglia liscia e al vassoio per la carbonella, la pulizia è semplice ed efficace.",
+      "Durevole e di Lunga Durata: Realizzata in lega d'acciaio ispessita, la griglia offre una maggiore resistenza e una durata più lunga."
+    ],
+    "priceHistory": [
+      {
+        "value": 67.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

@@ -4,12 +4,12 @@
     "category": "termofori",
     "title": "Termoforo Elettrico, Pad Elettrico con Spegnimento Automat",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/71i8msGEmUL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41V4mFrcFVL._SL500_.jpg",
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -27,7 +27,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Dimensioni perfette: Il tappetino riscaldante di dimensioni perfette, perfetto per dolori muscolari alla schiena, al collo, alle spalle, all'addome, alle gambe, alle braccia e così via.",
+      "Riscaldamento: il prodotto è dotato di cavo di alimentazione lungo 221 cm, ha 6 livelli di regolazione e una funzione di riscaldamento rapido. L'intervallo di temperatura va da 40 ℃ a 60 ℃ (104 ℉ a 140 ℉).",
+      "Funzione di spegnimento automatico:Con funzione timer fornisce 4 timer di spegnimento automatico da 30 a 120 minuti, conserva energia e previene le ustioni causate da un riscaldamento eccessivo, molto sicuro e a risparmio energetico.",
+      "Tessuto delicato sulla pelle e lavabile in lavatrice: flanella di alta qualità, materiale morbido e migliori effetti di isolamento. Scollegare il collegamento del cavo e lavare in lavatrice sotto i 30 ° C è applicabile. Mantenete la piastra riscaldante semplice e facile da pulire.",
+      "Utilizzare con fiducia: I cuscinetti riscaldanti avvolgono un'assicurazione di qualità di 1 anno - un processo di sostituzione gratuito senza problemi"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0B8SK9RXN",
@@ -63,12 +76,12 @@
     "category": "termofori",
     "title": "Cuscino Riscaldante Multiuso Imetec Intellisense Comfort",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/81+dtl5PJBL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/513471A4DoL._SL500_.jpg",
     "price": {
-      "value": 41.04,
+      "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -88,6 +101,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Intellisense Technology, tecnologia italiana Imetec Intellisense grazie alla quale il calore si adatta nelle diverse situazioni di utilizzo",
+      "Doppio tessuto, morbido in micro-peluche e tessuto in felpa",
+      "5 temperature per scegliere il calore desiderato e più adatto alle proprie esigenze, autospegnimento a 3 ore, rapido riscaldamento",
+      "Sistema di sicurezza Electro Block che spegne automaticamente il prodotto in caso di anomalie per l'ottima sicurezza",
+      "Lavabile a 30°C anche in lavatrice, comando separabile per il lavaggio"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 54.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -95,12 +125,12 @@
     "category": "termofori",
     "title": "Imetec Intellisense Essential – Termoforo multiuso 40x35 c",
     "brand": "Imetec",
-    "image": "https://m.media-amazon.com/images/I/81afoU6uIbL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41yfJnzDc+L._SL500_.jpg",
     "price": {
-      "value": 39.99,
+      "value": 43.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -118,19 +148,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Intellisense Technology, esclusiva tecnologia italiana Imetec Intellisense grazie alla quale il calore si adatta nelle diverse situazioni di utilizzo",
+      "Morbido tessuto in micro-peluche particolarmente piacevole al tatto, anallergico e traspirante",
+      "5 temperature per scegliere il calore desiderato e più adatto alle proprie esigenze, autospegnimento dopo 3 ore",
+      "Sistema di sicurezza Electro Block che spegne automaticamente il prodotto in caso di anomalie per garantire la massima sicurezza",
+      "Lavabile a 30°C anche in lavatrice, comando separabile"
+    ],
+    "priceHistory": [
+      {
+        "value": 43.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CBQ7VPMP",
     "category": "termofori",
     "title": "Mowend Termoforo, Termoforo Elettrico con 6 Impostazioni d",
     "brand": "Mowend",
-    "image": "https://m.media-amazon.com/images/I/81DxoIDpatL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41e0aTfysOL._SL500_.jpg",
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -147,19 +190,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Copertura extra large】 Il Termoforo di dimensioni 30 x 60 cm è progettato ergonomicamente per adattarsi alla zona della schiena, delle spalle, dell'addome e del collo, garantendo la massima copertura e una perfetta aderenza per un'efficace terapia del calore. Inoltre, questo Termoforo elettrico è dotato anche di un potere extra lungo di 2,1 metri. cavo per poterti rilassare comodamente sul divano o rilassarti a letto. (Non utilizzare come cuscino del sedile)",
+      "【Tecnologia di riscaldamento rapido】 Il Termoforo offre 6 impostazioni di calore per sentire il calore in pochi secondi, permettendoti di personalizzare la temperatura desiderata per una terapia del calore personalizzata. Inoltre, 4 impostazioni del timer di spegnimento automatico (0,5 H/1 H/1,5 H/2 H) forniscono un comodo controllo sul tempo di utilizzo del riscaldamento.",
+      "【Temperatura uniforme】 Il termoforo utilizza la tecnologia di riscaldamento rapido a tutto tondo, il filo riscaldante denso può fornire rapidamente un calore medio e costante sufficiente per te, anche il bordo dei cuscinetti caldi. Inoltre, il termoforo Mowend è dotato di protezione dal surriscaldamento e spegnimento automatico spegnere il programma dopo due ore, per risparmiare energia ed evitare un riscaldamento eccessivo.",
+      "【Tessuto ultra morbido in cristallo delicato sulla pelle e lavabile in lavatrice】 A differenza del tessuto di flanella, che può tendere a diventare ruvido e formare pelucchi rapidamente, il nostro termoforo è realizzato in tessuto ultra morbido di cristallo, più fine e più spesso, morbido e delicato sulla pelle, uso su entrambi i lati, che ti offre il massimo comfort! Il nostro termoforo elettrico è lavabile in lavatrice e a mano (fino a 30 ℃), è facile da mantenere pulito e durevole.",
+      "【Come regalo ideale per tutte le occasioni】 L'impacco caldo può alleviare il dolore! Ottieni un rapido sollievo dal dolore alla schiena, alle spalle e al collo con il nostro termoforo elettrico. Regalo perfetto per moglie/mamma/papà/nonna! Il nostro impegno è fornire un servizio di prim’ordine e stabilire un marchio affidabile. Quindi non esitate a contattarci in caso di problemi."
+    ],
+    "priceHistory": [
+      {
+        "value": 26.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09CTZV4TM",
     "category": "termofori",
     "title": "Imetec Intellisense Cervical – Termoforo cervicale e spall",
     "brand": "Imetec",
-    "image": "https://m.media-amazon.com/images/I/81GYJGALwIL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/416tIPzSTfL._SL500_.jpg",
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -181,6 +237,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "PENSATO PER CHI PASSA ORE ALLA SCRIVANIA O GUIDA A LUNGO: il calore aiuta ad alleviare le tensioni muscolari che si accumulano su collo e spalle durante la giornata. Utile anche dopo attività sportiva o in caso di torcicollo.",
+      "SEMPRE ADERENTE E COMODO: la chiusura in velcro regolabile avvolge collo e spalle senza scivolare, su qualsiasi corporatura. Puoi tenerlo mentre leggi, guardi la TV o sei seduto alla scrivania e le mani restano libere.",
+      "TESSUTO ANALLERGICO LAVABILE IN LAVATRICE A 30°, SICURO ANCHE PER PELLI SENSIBILI: il micro-peluche è morbido sulla pelle, la parte interna distribuisce il calore in modo uniforme. Si lava normalmente, utile se lo usano più persone in famiglia",
+      "LA TEMPERATURA CHE HAI SCELTO RESTA COSTANTE: la tecnologia Intellisense regola il calore 50 volte al secondo la mantiene stabile per tutto il tempo di utilizzo, non si raffredda. Una volta raggiunta la temperatura scelta, consuma solo l'energia necessaria per mantenerla: pochi centesimi per 3 ore di utilizzo.",
+      "SI SPEGNE DA SOLO DOPO 3 ORE — IDEALE SE TI ADDORMENTI O LO USI LA SERA: il sistema Electro Block interviene automaticamente in caso di anomalie. Pensato anche per chi lo acquista come regalo per genitori o nonni: zero preoccupazioni se dimenticano di spegnerlo."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -188,31 +261,32 @@
     "category": "termofori",
     "title": "Comfytemp 150cm Fascia Riscaldante Mestruali, Ideale per M",
     "brand": "Comfytemp",
-    "image": "https://m.media-amazon.com/images/I/71efZZ0nlBL._AC_SL500_.jpg",
-    "price": {
-      "value": 32.48,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41Z69tEd0hL._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 572,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Cura Quotidiana e Calore Avvolgente: Durante il ciclo mestruale, lunghe riunioni, lezioni in aula o il traffico caotico possono trasformarsi in momenti difficili da sopportare. Questa fascia riscaldante dolori mestruali è studiata per offrire un calore costante e rilassante alla zona addominale, aiutando professioniste impegnate, studentesse, mamme e donne sempre in movimento a sentirsi a proprio agio in ufficio, a lezione, in viaggio o durante il relax a casa.",
+      "Calore Omogeneo e Avvolgente: Il nostro cuscinetto riscaldante mestruale utilizza una tecnologia avanzata al grafene, garantendo un calore più uniforme e delicato rispetto ai tradizionali termofori. Con un semplice \"pulsante unico\" puoi scegliere tra 3 livelli di temperatura regolabili, trovando facilmente il grado ideale per te, sia che tu sia a casa in relax, in viaggio o indaffarata con le faccende quotidiane. Per un comfort ottimale, si consiglia di indossarlo sopra un indumento leggero.",
+      "Design con Doppio Motore Vibrante: Questa cintura ciclo mestruale riscaldante integra due motori che assicurano una vibrazione uniforme su tutto l'addome. Offre 2 livelli di intensità e 3 modalità di massaggio, così puoi personalizzare il ritmo più piacevole. Tieni premuto il tasto vibrazione per regolare l'intensità (luce blu = alta, luce gialla = bassa); premi brevemente per cambiare modalità.",
+      "Comodità senza Fili : Il design senza cavi ti libera dagli ingombri. Questo termoforo lombare è dotato di una batteria ricaricabile da 2500 mAh che garantisce un'autonomia wireless da 2 a 5,5 ore, in base alle impostazioni di calore e vibrazione. Prima del primo utilizzo, carica completamente il dispositivo (circa 2-3 ore). Compatto e leggero, si infila facilmente in borsa, offrendo calore e benessere durante lunghe sessioni di studio, brevi pause al lavoro o serene serate in casa.",
+      "Il Regalo Perfetto: Questa fascia riscaldante per i dolori mestruali è realizzata con un interno morbido e traspirante per garantire freschezza e comfort tutto il giorno. La cintura regolabile si adatta a circonferenze vita da 60 a 150 cm, abbracciando perfettamente diverse silhouette femminili. Inoltre, la funzione di spegnimento automatico dopo 30 minuti offre maggiore sicurezza. Un regalo ideale per moglie, figlia, mamma o migliore amica, per aiutarle ad affrontare il ciclo con dolcezza."
+    ]
   },
   {
     "asin": "B08G1F9FPC",
     "category": "termofori",
     "title": "Cuscino Termoforo Elettrico Riscaldante 60x30cm, per allev",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/81Su-rhFt2L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/418rc+rkJZL._SL500_.jpg",
     "price": {
-      "value": 29.99,
+      "value": 28.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -229,44 +303,87 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "🤗🤗🤗 Cuscinetto riscaldante per dolori e muscoli indolenziti ▶ ️ Questo cuscino elettrico ti aiuterà a liberarti del mal di schiena o dei crampi rilassando i muscoli e alleviando il dolore con una terapia calda e calda.",
+      "🏆🏆🏆 Sicuro da usare con certificato ETL - ▶ ️ Questi termofori sono realizzati in materiale di alta qualità e sono di alta qualità. Puoi usarli in sicurezza se li usi secondo il manuale utente",
+      "👍👍👍 Superficie morbida e confortevole ▶ ️ L'imbottitura è realizzata al 100% in poliestere, quindi è morbida e calda da toccare e coprire collo, spalle, schiena, ginocchia, gambe, piedi, pancia, ecc.",
+      "👌👌👌 Tre livelli di riscaldamento e spegnimento automatico ▶ ️ Il controller dispone di un ampio interruttore con il quale puoi impostare facilmente la temperatura tra tre livelli. Per motivi di sicurezza si spegne automaticamente in 90 minuti. Il controller è ergonomico da usare e comodo da impugnare",
+      "✔️✔️✔️ Lavabile in lavatrice ▶ ️ Puoi staccare il cavo e lavare il pad a mano o in lavatrice seguendo le istruzioni nel manuale utente"
+    ],
+    "priceHistory": [
+      {
+        "value": 28.72,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DGTPQNS9",
     "category": "termofori",
     "title": "Termoforo Elettrico 126x30cm Termoforo Lombare con 6 Livel",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/81vHa1iIvzL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51Nw0XudNqL._SL500_.jpg",
     "price": {
-      "value": 37.99,
+      "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
       "count": 194,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "【Riscaldamento più rapido ed efficace sollievo dal dolore】Riscaldamento rapido entro 30 secondi, il calore viene distribuito rapidamente e uniformemente a tutte le parti del corpo, fornendo calore continuo e ottenendo un effetto di riscaldamento due volte più rapido! Questo cuscinetto riscaldante elettrico migliora la circolazione sanguigna e allevia efficacemente il dolore alla schiena, alla vita, ai crampi mestruali, al collo, alle spalle, alle braccia, alle gambe e ad altre parti del corpo. Hai bisogno di un sollievo urgente dal dolore e dalla rigidità alla schiena e allo stomaco? Questo cuscinetto riscaldante è perfetto per te!",
+      "【Design avvolgente regolabile migliorato】Il nuovo cuscinetto riscaldante grande migliorato è dotato di un anello di regolazione esteso da 20 pollici per mantenere il cuscinetto riscaldante saldamente in posizione. Il design ergonomico si adatta ai contorni del corpo umano e avvolge meglio il corpo, non devi più sopportare un cuscinetto riscaldante rigido! Il cuscinetto riscaldante portatile è abbastanza grande per la maggior parte delle forme e dimensioni del corpo, mantenendo le mani libere durante la lettura, i lavori domestici o l'esercizio fisico.",
+      "【Certificazione personalizzata di calore e sicurezza】Per soddisfare al meglio le tue esigenze, questo cuscinetto riscaldante per la schiena ha 6 impostazioni di temperatura (40 °C - 60 °C) e 4 opzioni di timer di spegnimento automatico (1/2/4/6 ore), che puoi facilmente regolare sulla tua modalità di calore preferita utilizzando un controller LED. Inoltre, questo cuscinetto riscaldante extra large ha anche una funzione di protezione dal surriscaldamento. Una volta che la temperatura supera i 60 °C, il cuscinetto riscaldante per i crampi mestruali si spegnerà automaticamente, il che aiuta a risparmiare energia e prevenire il surriscaldamento.",
+      "【Super morbido, delicato sulla pelle e lavabile in lavatrice】Il cuscinetto riscaldante mestruale è realizzato in tessuto di flanella micro peluche con una consistenza lussuosa e morbida, che ti offre il massimo comfort. Il cuscinetto riscaldante supporta la terapia umida, il calore penetra più in profondità ed emette completamente eccellenti prestazioni termiche. Preparati a sperimentare effetti lenitivi più efficaci e porta la tua terapia del calore al livello successivo! Il controller è lavabile in lavatrice dopo la rimozione, rendendo la pulizia un gioco da ragazzi!",
+      "【Regalo più caldo】Fai ai tuoi cari il regalo più caldo! Questo cuscinetto riscaldante per tutto il corpo fornisce calore ed è un salvavita per alleviare tensione, dolore, crampi e rigidità in molte aree del corpo. Il nostro cuscinetto riscaldante è un regalo perfetto per amici/mogli/padri/uomini/donne per la festa della mamma, il compleanno e il Natale. Il nostro cuscinetto riscaldante per la schiena è dotato di una garanzia di 1 anno. Se hai domande, contattaci e ti risponderemo entro 12 ore."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0H4LQC4M2",
     "category": "termofori",
     "title": "Comfytemp Fascia Riscaldante Portatile Morbida per il Bene",
     "brand": "Comfytemp",
-    "image": "https://m.media-amazon.com/images/I/71GMlGTwXNL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41oEBJRQ0iL._SL500_.jpg",
     "price": {
-      "value": 39.99,
+      "value": 32.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
       "count": 109,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
+    },
+    "features": [
+      "Morbido come una Nuvola: La fascia riscaldante indossabile Comfytemp è avvolta in un soffice pile di flanella, dal contatto ultra-dolce sulla pelle, che si adatta naturalmente alle curve del corpo per una vestibilità più avvolgente e confortevole. Il tessuto, leggero come una nuvola, aiuta a mantenere il calore in modo piacevole senza rigidità, rendendo ogni momento alla scrivania, sul divano o a letto più morbido, rilassante e accogliente.",
+      "Tecnologia a Infrarossi Lontani – Calore più Uniforme: Alimentata da un film riscaldante in carbonio di ultima generazione, questa fascia riscaldante per ciclo distribuisce calore a infrarossi lontani in modo omogeneo sull'addome. A differenza delle soluzioni tradizionali, il calore risulta più stabile e avvolgente, sia che stiate lavorando alla scrivania, rilassandovi sul divano, in viaggio o durante gli spostamenti, per un'esperienza di benessere termico davvero confortevole.",
+      "Senza Fili e Portatile per una Libertà Totale: Pensata per le donne sempre in movimento, questa scalda pancia elettrico senza fili pesa solo 200 g e si nasconde facilmente sotto i vestiti. Riutilizzabile all'infinito, è molto più duratura dei cuscinetti riscaldanti usa e getta. Che siate in ufficio, all'università, in viaggio o fuori casa, regala un comfort discreto in ogni occasione.",
+      "3 Livelli di Calore e 3 Modalità di Vibrazione: Ogni momento richiede il giusto grado di tepore. Questa fascia riscaldante addominale offre 3 livelli di calore regolabili, 3 modalità di vibrazione e 3 intensità, per un totale di 9 combinazioni personalizzabili. Calore avvolgente e massaggio rilassante si combinano per adattarsi alle vostre esigenze. Che preferiate una sensazione leggera o un massaggio più deciso, potrete personalizzare il comfort con la combinazione più adatta a voi.",
+      "Adattabile a Ogni Corporatura: Questa fascia riscaldante dolori mestruali è dotata di un controllo preciso della temperatura tramite NTC e di un sistema di spegnimento automatico dopo 30 minuti, per un'affidabilità quotidiana. La cintura regolabile da 60 a 145 cm si adatta a tutte le silhouette e mantiene la zona riscaldante vicino al basso ventre, evitando spostamenti o scivolamenti."
+    ],
+    "priceHistory": [
+      {
+        "value": 32.58,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

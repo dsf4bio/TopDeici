@@ -5,10 +5,10 @@
     "title": "Acer SB220Q bi 21,5\" Full HD (1920 x 1080) IPS ultra-sottile Zero Frame",
     "brand": "Acer",
     "price": {
-      "value": 309.5,
+      "value": 438.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,45 +16,53 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81QpkIctqPL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51I3UjD-Q1L._SL500_.jpg",
+    "features": [
+      "Schermo widescreen IPS Full HD (1920 x 1080) da 21,5 pollici.Applicazioni specifiche per prodotti - Business, personale",
+      "E la tecnologia di sincronizzazione gratuita Radeon. Nessuna compatibilità con il montaggio VESA",
+      "Velocità di aggiornamento: 75 hertz - Utilizzo della porta HDMI",
+      "Design a telaio zero; Ultradun; Tempo di risposta di 4ms; Pannello IPS",
+      "Porte: 1 x HDMI e 1 x VGA"
+    ],
+    "priceHistory": [
+      {
+        "value": 438.13,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B072XFFQ4K",
     "category": "monitor",
     "title": "BenQ GW2780 monitor piatto per PC 68,6 cm (27\") Full HD LED Nero",
     "brand": "BenQ",
-    "price": {
-      "value": 619.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 4107,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Ax+9kNOzL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41f1y0Lx--L._SL500_.jpg",
+    "features": [
+      "Benq GW2780 Dimensioni schermo: 68,6 cm (27\")",
+      "Risoluzione schermo: 1920 x 1080 pixel",
+      "Tipo HD: Full HD",
+      "Tecnologia di visualizzazione: LED. Schermo: LCD. Tempo di risposta: 5 ms",
+      "Formato immagine: 16:9"
+    ]
   },
   {
     "asin": "B08SWLW1J8",
     "category": "monitor",
     "title": "Samsung Monitor CF39 (C27F396), Curvo (1800R), 27\"",
     "brand": "Samsung",
-    "price": {
-      "value": 233,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 13629,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/91D1pAh6AEL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51i7iWag7pL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -67,26 +75,34 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Samsung monitor cf39, 27\", curvo 1800r",
+      "Modalità salva vista",
+      "Refresh rate 60 hz, response time 4 ms, freesync",
+      "Contrasto dinamico",
+      "Flicker free, eye saver mode, eco saving plus, game mode, image size"
+    ]
   },
   {
     "asin": "B07F8XZN69",
     "category": "monitor",
     "title": "DELL P2419H monitor piatto per PC 61 cm (24\") Full HD LCD Opaco Nero",
     "brand": "DELL",
-    "price": {
-      "value": 329,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 7216,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71XxgvdrFFL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41ZIEFYKwIL._SL500_.jpg",
+    "features": [
+      "Diagonale dello schermo 60,5 cm",
+      "Risoluzione dello schermo 1920 x 1080 pixel",
+      "16,7 milioni di colori",
+      "ComfortView.",
+      "Antireflessione con cappotto duro 3h"
+    ]
   },
   {
     "asin": "B0886LBL8R",
@@ -96,8 +112,8 @@
     "price": {
       "value": 259.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -105,7 +121,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81OIPIq7H-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41xWktsiLzL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -116,7 +132,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Il pannello IPS da 27” con un rapporto di 16:9 e design senza cornice rende questo monitor un’opera d’arte adatta a creare altre opere d’arte",
+      "Calibrato e testato in fabbrica, viene verificato da Calman per garantire una precisione del colore assoluta (ΔE < 2) offrendo una visione accurata e precisa",
+      "Offre una gamma colori 100% sRGB e 100% Rec. 709 assicurando che ogni dettaglio delle vostre foto sia puro, chiaro e soprattutto realistico",
+      "I preset ProArt offrono diverse modalità per una rapida regolazione della gamma colori, che si tratti di color grading o foto/video editing il monitor sarà sempre al tuo fianco per migliorare il tuo lavoro",
+      "Sfrutta le molteplici possibilità di connessione, DisplayPort 1.2, Mini DisplayPort, DVI-D, HDMI (v 1.4) e hub USB integrato supportano al meglio il tuo lavoro"
+    ],
+    "priceHistory": [
+      {
+        "value": 259.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07CPCHSV5",
@@ -124,10 +153,10 @@
     "title": "HP - PC 27f Monitor 27” FHD 1920 x 1080 a 60 Hz, IPS, Antiriflesso",
     "brand": "HP",
     "price": {
-      "value": 259,
+      "value": 299,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -135,7 +164,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81xvOHYQhyL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41jVGtOP11L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -146,26 +175,33 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Schermo: Display 27” FHD 1920 x 1080 a 60 Hz, IPS con retroilluminazione LED, Antiriflesso, Borderless",
+      "Tecnologia: AMD FreeSync",
+      "Tempo di risposta: 5 ms da grigio a grigio (con overdrive)",
+      "Connessioni: VGA e HDMI",
+      "Contenuto della confezione:Moitor; Cavo di alimentazione CA; documentazione; cavo HDMI; cavo VGA; scheda di garanzia; guida all'installazione; adattatore di alimentazione"
+    ],
+    "priceHistory": [
+      {
+        "value": 299,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B086BLZZC8",
     "category": "monitor",
     "title": "LG 27ML600S Monitor 27\" Full HD LED IPS, 1920x1080, 1ms",
     "brand": "LG",
-    "price": {
-      "value": 329,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 4921,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61mPAJbNH+L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41lMsP-tw6L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -178,7 +214,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Monitor 27\" FullHD 1920 x 1080, AntiGlare, Flicker Safe",
+      "AMD FreeSync 75Hz, 250 cd/m2, colore calibrato",
+      "Pannello IPS per una visione ottimale da qualsiasi angolazione (16.7 M colori - NTSC 72%)",
+      "1ms Motion Blur Reduction",
+      "Schermo Multitasking; ScreenSplit; Speaker stereo 10 W"
+    ]
   },
   {
     "asin": "B06ZZV3QHL",
@@ -188,8 +231,8 @@
     "price": {
       "value": 127.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -197,7 +240,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71N0T28sdiL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41U66OWTYlL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -212,19 +255,32 @@
         "Qualità del suono"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Monitor 27Full HD 1920 x 1080 dotato di pannello IPS per angoli di visione molto ampi",
+      "Low Blue Mode per proteggere i tuoi occhi",
+      "3 Side Frameless: cornici sottili per un'ampia superficie di visione e adatti per display multipli",
+      "Connessioni: HDMI, DVI, VGA e audio integrato",
+      "Predisposizione VESA per poter montare il monitor a muro"
+    ],
+    "priceHistory": [
+      {
+        "value": 127.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DJTDVCVT",
     "category": "monitor",
     "title": "ASUS VY279HGR, Eye Care Monitor da 27\" FHD IPS (1920 x 1080), Nero",
     "brand": "ASUS",
-    "image": "https://m.media-amazon.com/images/I/81MrlTKJ8CL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/516pUK7R9cL._SL500_.jpg",
     "price": {
-      "value": 99,
+      "value": 119.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -242,19 +298,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Monitor Consumer da 27\"",
+      "Risoluzione Full HD 1920x1080 (16:9)",
+      "Schermo piatto WLED/IPS",
+      "Tempo di risposta da 1 ms (MPRT) e Refresh rate di 120 Hz",
+      "La tecnologia Eye Care Plus include la modalità Color Augmentation che aiuta gli utenti con deficit della visione a distinguere meglio i colori"
+    ],
+    "priceHistory": [
+      {
+        "value": 119.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0F1YT4FCL",
     "category": "monitor",
     "title": "AOC 27B31H - Monitor Full HD da 27 pollici, 120 Hz, sincronizzazione a",
     "brand": "AOC",
-    "image": "https://m.media-amazon.com/images/I/613VQyejdaL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41r0BAmfpHL._SL500_.jpg",
     "price": {
-      "value": 85,
+      "value": 89,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -273,6 +342,23 @@
         "Connettività"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Frequenze di aggiornamento di 120 Hz per immagini estremamente fluide e brillanti",
+      "Sincronizza la frequenza di aggiornamento del display con la scheda grafica per eliminare lo strappo e lo stuttering dello schermo.",
+      "Riduce lo sfarfallio dello schermo per ridurre al minimo l'affaticamento degli occhi durante l'uso prolungato.",
+      "Riduce le emissioni di luce blu per diminuire l'affaticamento degli occhi e migliorare il comfort.",
+      "Risposta rapida di 1 ms (MPRT) per immagini nitide e un gameplay fluido"
+    ],
+    "priceHistory": [
+      {
+        "value": 89,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

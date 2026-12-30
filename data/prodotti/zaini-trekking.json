@@ -5,10 +5,10 @@
     "title": "Osprey Tempest 20 Zaino da Hiking per Donna, Stealth Black - Wm/L",
     "brand": "Osprey",
     "price": {
-      "value": 142.7,
+      "value": 145,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/710MtWiYjAL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41CS-1DBsZL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Capienza",
@@ -27,7 +27,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Rivestimento DWR privo di PFC",
+      "Schienale AirScape regolabile",
+      "Fissaggio Stow-on-the-Go per bastoncini da trekking",
+      "Tasche laterali a rete elasticizzate",
+      "Doppie tasche chiuse da zip sul cinturone ventrale"
+    ],
+    "priceHistory": [
+      {
+        "value": 145,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0D4QYQTFH",
@@ -37,8 +50,8 @@
     "price": {
       "value": 62.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -46,7 +59,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71boQgxhFxL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/313kC-kiWtL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Prestazioni",
@@ -57,6 +70,21 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Tasche laterali elasticizzate per borracce; anelli per bastoncini da trekking con cinghia di compressione in alto; fessura di attacco per la luce di segnalazione alla base del pannello frontale",
+      "Cinghia sternale regolabile con fischietto di emergenza; tasca interna per l'idratazione con due porte di uscita sopra le spalle; tasca con cerniera sul pannello frontale",
+      "Cintura rimovibile da 20 mm"
+    ],
+    "priceHistory": [
+      {
+        "value": 62.81,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 80,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -65,10 +93,10 @@
     "title": "Osprey Aether Zaino da trekking uomo, 65L Large/X-Large, Black",
     "brand": "Osprey",
     "price": {
-      "value": 197.05,
+      "value": 225.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -76,7 +104,24 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Pk1wOAwAL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31LVHnjAbsL._SL500_.jpg",
+    "features": [
+      "Rivestimento DWR privo di PFC",
+      "Schienale AirScape regolabile",
+      "Coppia di punti d'accesso laterali verticali con zip",
+      "Tasca anteriore con rapido accesso",
+      "Raincover integrata e rimovibile"
+    ],
+    "priceHistory": [
+      {
+        "value": 225.95,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 300,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
+    }
   },
   {
     "asin": "B0BKQ1NBFT",
@@ -84,10 +129,10 @@
     "title": "SKYSPER Zaino da Hiking 20L",
     "brand": "SKYSPER",
     "price": {
-      "value": 39.99,
+      "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -95,7 +140,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71uStKsIazL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41IOWBLJSjL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Capienza",
@@ -106,7 +151,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Materiale robusto e ben fatto: lo zaino da trekking SKYSPER da 20 l è realizzato in poliestere 600D ad alta densità e tessuto scozzese in nylon 210D, impermeabile, resistente agli strappi e all'usura. Tutti i punti di stress e gli spallacci dello zaino sono rinforzati con nodi sul grembo per garantire una lunga durata",
+      "Ergonomico e leggero: 26,2 x 18,8 x 42,9 cm, 0,5 kg. Il sistema di trasporto scanalato traspirante mantiene la schiena comoda e rilassata durante il viaggio. La rete traspirante sul retro può ridurre la sudorazione per un maggiore comfort. I nostri zaini da viaggio sono progettati in modo da poter alleggerire il carico sulla schiena durante un'escursione o un viaggio. Il design riflettente aumenta anche la visibilità, rendendolo più sicuro di notte",
+      "Aspetto unico e design di sicurezza: il piccolo zaino da trekking presenta più scomparti e una cerniera antifurto per evitare che documenti e oggetti importanti vengano rubati. Il piccolo zaino viene fornito con una guida di soccorso di emergenza all'aperto che fornisce ulteriori informazioni di sicurezza per gli amanti della vita all'aria aperta.",
+      "Regolabili: lo zaino da trekking è progettato per avere comodi supporti per bastoni da trekking. I plugin front-end aperti possono anche essere adattati a diversi attrezzi da trekking ed estensioni multifunzionali. Lo zaino da 20 litri dispone anche di cinghie staccabili e di una cinghia toracica regolabile, che consente di soddisfare le esigenze di una varietà di situazioni. Viene fornito con fischietto di sicurezza, che lo rende lo zaino da trekking perfetto per attività all'aperto",
+      "Ampiamente usato: lo zaino da trekking da donna è ideale per un comodo viaggio in aereo all'estero, escursioni giornaliere in città, escursioni giornaliere, gite nel fine settimana e uso quotidiano, ecc. È perfetto per brevi escursioni, spostamenti da lavoro a casa e commissioni. Lo zaino da escursione giornaliera è la perfetta combinazione di funzionalità e moda, con un design semplice e liscio"
+    ],
+    "priceHistory": [
+      {
+        "value": 44.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C7L61JPS",
@@ -143,13 +201,7 @@
     "category": "zaini-trekking",
     "title": "Salomon Trailblazer 20 Zaino per Escursioni Unisex, Versatilità, Facil",
     "brand": "Salomon",
-    "image": "https://m.media-amazon.com/images/I/81YoNL3pfcL._AC_SL500_.jpg",
-    "price": {
-      "value": 59.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41THxQEYXhL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 3687,
@@ -166,19 +218,24 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Con Tessuti E Finiture Di Alta Qualità E Fit Straordinario, Questo Zaino È Equipaggiato Per L'Escursionismo E La Città",
+      "I 20 Litri Di Capacità E Le Tasche Stretch Laterali Consentono Di Tenere A Portata Di Mano L'Equipaggiamento Per Qualsiasi Occasione, Da Una Giornata Di Trekking Al Solito Tragitto Per Andare Al Lavoro",
+      "Con Spallacci, Cintura Lombare E Schienale Imbottiti, Questo Zaino Ultra Confortevole Si Adatta Perfettamente Al Tuo Corpo"
+    ]
   },
   {
     "asin": "B08JQYGMGX",
     "category": "zaini-trekking",
     "title": "Deuter Futura Pro 36 - Zaino da escursionismo",
     "brand": "Deuter",
-    "image": "https://m.media-amazon.com/images/I/91bciV9e-4L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41YPQUmc-fL._SL500_.jpg",
     "price": {
-      "value": 155.09,
+      "value": 176,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -196,25 +253,51 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "L’ottima ventilazione offerta dal sistema dorsale a rete Aircomfort garantisce il massimo comfort. Allo stesso tempo, grazie al telaio elastico in acciaio a molle lo zaino permette di scaricare il peso sulle alette lombari in modo ottimale",
+      "Il sistema dorsale Active Comfort Fit assicura comodità di trasporto grazie agli spallacci mobili e alla costruzione stabile",
+      "Le alette lombari mobili VariFlex avvolgono perfettamente i fianchi distribuendo comodamente il peso",
+      "Predisposizione per il sistema/la sacca di idratazione (deuter Streamer 3.0, non incluso)",
+      "Asola per fissaggio del supporto per il casco (disponibile come accessorio)"
+    ],
+    "priceHistory": [
+      {
+        "value": 176,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C7L3RCFP",
     "category": "zaini-trekking",
     "title": "Deuter Speed Lite 13 - Zaino da escursionismo leggero",
     "brand": "Deuter",
-    "image": "https://m.media-amazon.com/images/I/81MQsPmZuDL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/414YJCqSYiL._SL500_.jpg",
     "price": {
-      "value": 45.87,
+      "value": 49.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
       "count": 302,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Leggero (370 g)",
+      "Asola per fissaggio del supporto per il casco (disponibile come accessorio)",
+      "Compatibile con il sistema/la sacca di idratazione da 2 litri (deuter Streamer 2.0 - non incluso)",
+      "Garantisce un’ampia libertà di movimento e un punto di scarico del peso ottimale grazie al taglio a V",
+      "Materiale principale da fonti 100% riciclate e dotato di certificazione bluesign"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.54,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

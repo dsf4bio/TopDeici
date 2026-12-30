@@ -5,10 +5,10 @@
     "title": "Philips Sonicare For Kids HX6322/04 Spazzolino Elettrico Sonico per",
     "brand": "Philips",
     "price": {
-      "value": 34.99,
+      "value": 51.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/614asYMr1jL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41xaIA+Q4uL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -27,6 +27,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "L'azione di pulizia dinamica diffonde il fluido tra i denti",
+      "Due impostazioni adatte ai bambini consentono di ottenere una pulizia profonda e delicata",
+      "31.000 movimenti al minuto per una pulizia fluida e dinamica",
+      "Tecnologia Sonicare brevettata - 31.000 movimenti per un'azione di pulizia fluido dinamica",
+      "Benefici: una maggiore efficacia pulente(a) che si riscontra anche sotto il margine gengivale e negli spazi interdentali, ed una minore abrasività(b) rispetto ad uno spazzolino manuale"
+    ],
+    "priceHistory": [
+      {
+        "value": 51.49,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -35,10 +52,10 @@
     "title": "Oral-B Spazzolino Elettrico Ricaricabile Junior",
     "brand": "Oral-B",
     "price": {
-      "value": 111.48,
+      "value": 111.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -46,7 +63,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81OHRgXfhdL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Sx6dpCCQL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -59,7 +76,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Aiuta a proteggere le gengive delicate dei bambini con il controllo della pressione di spazzolamento gengivale",
+      "Testina rotonda extra delicata con setole sottili",
+      "Vibra ogni 30 secondi ricordando al bambino di cambiare l’area della bocca che sta spazzolando",
+      "2 modalità di spazzolamento: Pulizia Quotidiana e Denti Sensibili",
+      "Può essere utilizzato con l’app Disney Magic Timer di Oral-B per rendere lo spazzolamento divertente"
+    ],
+    "priceHistory": [
+      {
+        "value": 111.81,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BN8VNG4B",
@@ -67,10 +97,10 @@
     "title": "Oral-B Pro - Spazzolino da denti a batteria",
     "brand": "Oral-B",
     "price": {
-      "value": 49,
+      "value": 46.46,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -78,7 +108,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61RfauSugkL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41mnG9QVS+L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -91,6 +121,22 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Spazzolino da denti alimentato",
+      "Aiuta a rimuovere più placca rispetto a uno spazzolino manuale",
+      "Indicatore di sostituzione della testina: le setole passano dal verde al giallo in base ai singoli usi che ricordano quando cambiare per mantenere l'efficacia della pulizia al 100%",
+      "Contenuto : 1 manico spazzolino da denti, 2 batterie"
+    ],
+    "priceHistory": [
+      {
+        "value": 46.46,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -101,8 +147,8 @@
     "price": {
       "value": 69.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -110,7 +156,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Ga4MUBthL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/415B1HIip+L._SL500_.jpg",
+    "features": [
+      "TECNOLOGIA A ULTRASUONI EFFICACE PER IL TUO WONDERSMILE — Lo spazzolino a ultrasuoni offre 4 diversi programmi con 3 livelli di intensità ciascuno. Adatto anche a denti sensibili, otturazioni o corone. *Vincitore del test 2026 su zahnpflege-vergleich",
+      "40.000 VIBRAZIONI AL MINUTO — La nostra testina si muove fino a 40.000 vibrazioni al minuto. Macchie, residui e placca vengono rimossi in modo delicato ed efficace.",
+      "SICUREZZA PREMIUM CERTIFICATA — Testato in modo indipendente secondo i più alti standard di qualità, durata e sicurezza d’uso.",
+      "BATTERIA POTENTE DA 60 GIORNI — La batteria Wonderbrush Power colpisce per la sua autonomia. Con una sola ricarica puoi spazzolare fino a 60 giorni. Perfetto anche per viaggi lunghi senza bisogno della base di ricarica.",
+      "SCOPRI IL SET RISPARMIO — per una cura ottimale di denti e gengive consigliamo il set conveniente composto da spazzolino a ultrasuoni e idropulsore orale."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0G2CYQ99M",
@@ -118,10 +177,10 @@
     "title": "MyVariations Spazzolino elettrico sonico [5 modalità] [1 mese di",
     "brand": "MyVariations",
     "price": {
-      "value": 54.99,
+      "value": 69,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -129,7 +188,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51931GO1mTL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31Jok84NbBL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Pulizia"
@@ -139,26 +198,33 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【AUTONOMIA DI UN MESE INTERO】: Goditi uno spazzolino da denti elettrico con una batteria dalla durata eccezionale di 30 giorni (2 spazzolature da 2 min al giorno).",
+      "Tecnologia sonica potente e delicata: grazie a 40.000 vibrazioni al minuto, pulisci i denti in profondità rispettando le gengive. La tecnologia sonica crea delle micro bolle d'acqua per una pulizia ottimale senza danneggiare le gengive.",
+      "⏲️【 TIMER DA 2 MIN INTEGRATO 】: Spazzolati i denti in modo efficace con il timer intelligente da 2 minuti e le notifiche ogni 30 secondi per cambiare lato. La spazzola si ferma automaticamente dopo 2 minuti.",
+      "【5 MODALITÀ DI SPAZZOLATURA】: Scegli tra 5 modalità di spazzolatura adatte a tutte le tue esigenze, sia per gengive sensibili che per una pulizia profonda. Un solo pulsante per controllare tutto facilmente.",
+      "【 RACCOMANDATO DAI DENTISTI 】: Raccomandato ufficialmente dai chirurgi-dentisti dell'Unione Francese per la Salute Bucco-Dentaria, la più grande associazione di chirurgi-dentisti in Francia."
+    ],
+    "priceHistory": [
+      {
+        "value": 69,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07STDTG5G",
     "category": "spazzolini-elettrici",
     "title": "Oral-B PRO 1 - Spazzolino elettrico",
     "brand": "Oral-B",
-    "price": {
-      "value": 77.94,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 13855,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71gTQqOr4GL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21W36HQaTKL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Efficacia",
@@ -169,7 +235,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Testato da Stiftung Warentest come buono (1.9) Test eseguito il 01/2019.",
+      "Protezione gengive: Le setole ultrasottili assicurano una pulizia delicata.",
+      "Rimozione della placca fino al 100% in più rispetto a uno spazzolino manuale tradizionale.",
+      "3 modalità di pulizia: Pulizia quotidiana, sbiancante, protezione gengive.",
+      "Contenuto della confezione: 1 manico con stazione di ricarica, 1 spazzola di ricambio."
+    ]
   },
   {
     "asin": "B0GQ1X66C7",
@@ -177,10 +250,10 @@
     "title": "Oral-B Spazzolino da denti elettrico, confezione duo",
     "brand": "Oral-B",
     "price": {
-      "value": 126.29,
+      "value": 220.18,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -188,7 +261,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61lOYfqFXmL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51EbMxL6YML._SL500_.jpg",
     "opinions": {
       "positive": [
         "Efficacia",
@@ -202,7 +275,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "[LA TECNOLOGIA PIÙ AVANZATA DI ORAL-B]: Denti 100% più puliti in una settimana rispetto a uno spazzolino manuale grazie alla tecnologia iO di Oral-B : efficace contro la placca dentale e delicato sulle gengive",
+      "[NON PERDERE NESSUNA ZONA DI SPAZZOLAMENTO]: Niente più denti da dietro scarsamente spazzolati grazie all'applicazione Oral-B alimentata dall'IA che rileva in tempo reale i luoghi della bocca dove non sei ancora passato",
+      "[PROTECTION DES GENCIVES]: Proteggi le tue gengive con il sensore di pressione visibile: emette un segnale rosso quando ti lavi troppo vigorosamente, emette un segnale verde quando la pressione è ideale",
+      "[SCHERMO DI DISPLAY INTERATTIVO]: lo schermo sullo spazzolino ti consente di scegliere le modalità di spazzolatura, monitorare il tuo tempo di spazzolatura, il livello della batteria, e ti dice quando sostituire lo spazzolino al momento giusto",
+      "[5 modalità di spazzolatura]: personalizza la tua spazzolatura scegliendo tra 5 modalità silenziose: pulizia, pulizia intensa, morbidezza, cura delle gengive e bianchezza"
+    ],
+    "priceHistory": [
+      {
+        "value": 220.18,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C142LDKV",
@@ -210,10 +296,10 @@
     "title": "Oral-B Spazzolino elettrico Pro Kids, regalo di Natale per bambini",
     "brand": "Oral-B",
     "price": {
-      "value": 36.7,
+      "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -221,7 +307,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81+D-bgAjLL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51JpqgBZrHL._SL500_.jpg",
+    "features": [
+      "Lo spazzolino essenziale per ottenere una pulizia migliore e più delicata per i bambini a partire dai 3 anni in su",
+      "Testina rotonda per bocche piccole",
+      "Delicato sulle gengive con setole extra morbide",
+      "2 modalità di spazzolatura: Daily Clean e modalità Sensitive Plus unica per un'esperienza incredibilmente delicata",
+      "Personalizza il manico del pennello con 4 divertenti adesivi intercambiabili"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0G5YCDL21",
@@ -229,10 +328,10 @@
     "title": "Philips Sonicare Serie 2100 - Spazzolino elettrico sonico",
     "brand": "Philips",
     "price": {
-      "value": 34.99,
+      "value": 23.44,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -240,7 +339,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/713dSMlt7OL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41OkospMzAL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -251,6 +350,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Fino a 3 volte più efficace nella rimozione della placca¹: la testina Intercare con setole extra lunghe, delicata ma performante, rimuove più placca tra gli spazi interdentali e nelle zone difficili da raggiungere",
+      "Goditi una pulizia impeccabile con 31.000 movimenti al minuto. L’azione fluida di Sonicare favorisce le prestazioni delle setole, permettendo al fluido di penetrare in profondità tra gli spazi interdentali e lungo il margine gengivale",
+      "Scegli tra i livelli di intensità Media o Bassa per una pulizia personalizzata: un’azione delicata o potente, sei tu a scegliere",
+      "La funzionalità Easy Start facilita il passaggio dallo spazzolino manuale a quello elettrico, aumentando gradualmente e delicatamente la potenza di spazzolamento durante le prime 14 sessioni",
+      "Ottimizza la tua routine di igiene orale: ogni 30 secondi il BrushPacer ti segnala di passare all'area successiva, mentre dopo 2 minuti lo SmarTimer indica la fine della sessione"
+    ],
+    "priceHistory": [
+      {
+        "value": 23.44,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 34.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -259,10 +375,10 @@
     "title": "Philips Sonicare AdvancedClean Limited Edition, Spazzolino elettrico",
     "brand": "Philips",
     "price": {
-      "value": 119.3,
+      "value": 127.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -270,7 +386,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/710Osj1pukL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/419SvRVjwRL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Pulizia",
@@ -279,6 +395,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "L'azione fluida di Sonicare favorisce le prestazioni delle setole, permettendo all’emulsione di acqua e dentifricio di penetrare in profondità tra denti e gengive. Il sensore di pressione con anello luminoso integrato ti avvisa se stai esercitando troppa pressione.",
+      "La tecnologia sonica avanzata ti assicura una pulizia efficace ma delicata, convogliando il fluido tra i denti e lungo il bordo gengivale con 31.000 movimenti delle setole al minuto",
+      "Lo schermo smart fornisce feedback su pressione, durata della pulizia e stato della batteria, ti avvisa quando è il momento di sostituire la testina e mostra messaggi utili per migliorare le tue abitudini di igiene orale",
+      "Personalizza la tua igiene orale con 5 modalità: Clean per la pulizia quotidiana, Sensitive per un'azione delicata sulle gengive, White per rimuovere le macchie, Gum Pro per una pulizia efficace delle gengive e Deep Clean per una pulizia profonda",
+      "Lo spazzolino sonico del marchio n.1 tra quelli raccomandati dai dentisti di tutto il mondo¹. Affidati all’esperienza Philips per prenderti cura al meglio di denti e gengive"
+    ],
+    "priceHistory": [
+      {
+        "value": 127.8,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

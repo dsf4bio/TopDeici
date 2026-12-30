@@ -7,8 +7,8 @@
     "price": {
       "value": 256.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,26 +16,33 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71DFePXeKXS._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/317MTNgeKaS._SL500_.jpg",
+    "features": [
+      "Esperienza di ascolto analogico puro - I componenti premium consentono a questo giradischi ad alta fedeltà con trasmissione a cinghia di ricreare l'esecuzione nel modo in cui l'artista intendeva",
+      "Cartuccia ad alte prestazioni: l'Audio Technica AT95E con uno stilo a punta ellittica diamantata è progettato per tracciare i solchi del disco con maggiore precisione e accuratezza per un audio ad alta definizione",
+      "Tracciamento del registro superiore: goditi la riproduzione perfetta utilizzando il bilanciato braccio in alluminio S-Type che assicura che lo stilo sia appoggiato in profondità nella scanalatura del tuo record, producendo ogni dettaglio audio indistinguibile dalla registrazione originale",
+      "Base in legno MDF ad alta massa: il bellissimo mobile con finitura bianca è realizzato in legno massiccio ingegnerizzato (MDF), incorpora piedini isolanti, un piatto in alluminio e un tappetino in gomma che si traduce in un isolamento superiore da vibrazioni indesiderate",
+      "Chiarezza del segnale accattivante: incorpora un preamplificatore Texas Instruments integrato di alta qualità, terminale di terra e uscite di linea RCA placcate in oro che garantiscono un suono caldo e vero"
+    ],
+    "priceHistory": [
+      {
+        "value": 256.96,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07MVPRSHZ",
     "category": "giradischi",
     "title": "Audio-Technica AT-LP60XBT - Giradischi completamente automatico",
     "brand": "Audio-Technica",
-    "price": {
-      "value": 153.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 3170,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51vjNLnU9JL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/316rvfOZOAL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del suono",
@@ -46,26 +53,30 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "AT-LP60XBTBK"
+    ]
   },
   {
     "asin": "B0996S6F6Z",
     "category": "giradischi",
     "title": "Fluance RT85 Reference - Giradischi in vinile ad alta fedeltà",
     "brand": "Fluance",
-    "price": {
-      "value": 667.44,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 1836,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61BRVLHA0QL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31k+JzAFlqL._SL500_.jpg",
+    "features": [
+      "Prestazioni analogiche pure: l'esperienza di ascolto definitiva dei dischi in vinile per una musica magnificamente calda e naturale, trasportandoti al centro della performance",
+      "Precisione musicale spettacolare: immergiti nel suono ad alta risoluzione dettagliato della testina ellittica Ortofon 2M Blue che offre una migliore linearità, una migliore separazione dei canali e una distorsione ridotta",
+      "Piano in acrilico ad alta densità: la maggiore massa del piano in acrilico ammortizza le vibrazioni indesiderate, risultando in un suono più tridimensionale con bassi più serrati, una gamma media più completa e una chiarezza generale migliorata",
+      "CONTROLLO DELLA VELOCITÀ PER UNA LETTURA DI PRECISIONE - Il motore isolato previene vibrazioni e rumori indesiderati mentre il meccanismo di controllo della velocità garantisce una velocità costante del piatto (0,07 % pianti/scintillio)",
+      "Base in legno MDF ad alta massa - Godetevi l'armadio magnificamente progettato con finitura in vero legno e un piano metallico altamente preciso con piedini di dissipazione di risonanza regolabili, garantendo un'isolamento superiore dalle microvibrazioni indesiderate (Nota: il preamplificatore phono non è incluso)"
+    ]
   },
   {
     "asin": "B08CRRSYB8",
@@ -73,10 +84,10 @@
     "title": "Audio-Technica LP120xBTUSB Giradischi a Trazione Diretta (Bluetooth &",
     "brand": "Audio-Technica",
     "price": {
-      "value": 299,
+      "value": 349,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -84,7 +95,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71gmZaVG5LL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41IJA+Y8sgL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -95,6 +106,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Audio ad alta fedeltà con tecnologia wireless Bluetooth",
+      "Velocità di 33/45/78 giri",
+      "Si collega senza fili ad altoparlanti e altri dispositivi dotati di tecnologia wireless Bluetooth o a sistemi audio cablati e ad altoparlanti alimentati tramite il cavo di uscita dual RCA incluso",
+      "Converti i dischi in vinile in file audio digitali scaricando e usando il software di registrazione gratuito Audacity compatibile con Mac e PC (o un software a tua scelta)",
+      "Include: cavo USB, cavo di uscita RCA staccabile (dual RCA maschio/maschio), alimentatore CA, adattatore per 45 giri, contrappeso, tappetino in feltro e protezione antipolvere cernierata rimovibile"
+    ],
+    "priceHistory": [
+      {
+        "value": 349,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 399,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -102,19 +130,13 @@
     "category": "giradischi",
     "title": "Audio-Technica AT-LP60XBK Giradischi",
     "brand": "Audio-Technica",
-    "price": {
-      "value": 143.19,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 1069,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Hhv4rAIYL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41GBa2kDK7L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -127,7 +149,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Funzionamento completamente automatico del giradischi con trasmissione a cinghia a due velocità: 33-1/3, 45 RPM",
+      "Cartuccia fono Integral Dual Magnet con puntina diamantata sostituibile (ATN3600L)",
+      "L'adattatore CA gestisce la conversione CA/CC all'esterno dello chassis, riducendo il rumore nella catena del segnale",
+      "Preamplificatore phono commutabile integrato per uscita phono o a livello di linea",
+      "Include: cavo di uscita RCA staccabile (maschio da 3,5 mm a doppio RCA maschio), adattatore 45 giri/min e copertura antipolvere incernierata rimovibile"
+    ]
   },
   {
     "asin": "B07MVY92KZ",
@@ -135,10 +164,10 @@
     "title": "Audio-Technica AT-LP120X Piatto Audio Giradischi a Trasmissione",
     "brand": "Audio-Technica",
     "price": {
-      "value": 294.6,
+      "value": 294.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -146,7 +175,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51n89Vf4iOL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Ny7HaGjAL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -157,6 +186,22 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Funzionamento completamente manuale",
+      "Controllo antiscivolo regolabile dinamico.",
+      "Velocità selezionabili da 33/45/78 rpm",
+      "Converte i dischi in vinile in file digitali tramite uscita USB"
+    ],
+    "priceHistory": [
+      {
+        "value": 294.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 349,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -167,8 +212,8 @@
     "price": {
       "value": 599,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -176,26 +221,33 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51DCsU4cLOL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/21KaP6l-ZvL._SL500_.jpg",
+    "features": [
+      "Rifinito in ogni aspetto: la sospensione del motore, di nuova progettazione, riduce ulteriormente le vibrazioni; tre piedini in metallo smorzati e regolabili in altezza assicurano un appoggio livellato su qualsiasi superficie",
+      "Piatto in acciaio da 1,7 kg con smorzamento TPE: l’anello TPE smorza le risonanze e agisce da volano, per una rotazione più silenziosa e meno wow e flutter; feltro incluso",
+      "Motore a controllo elettronico: la velocità si cambia con l’interruttore a bilanciere sul lato inferiore, 33 e 45 giri/min, 78 giri/min con la cinghia in dotazione; sul lato superiore nessun interruttore e nessun LED",
+      "Braccio in carbonio da 8,6 pollici in un unico pezzo, molto rigido e leggero, con testina Ortofon 2M Red a magnete mobile preimpostata; prese RCA dorate e cavo phono semibilanciato Connect it E inclusi",
+      "Pro-Ject Audio Systems: prodotto in Europa da un costruttore di giradischi con decenni di esperienza; il Debut Carbon EVO affina il noto design Debut in ogni aspetto"
+    ],
+    "priceHistory": [
+      {
+        "value": 599,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DBMH42H8",
     "category": "giradischi",
     "title": "Audio-Technica AT-LP70XBT Giradischi wireless completamente automatico",
     "brand": "Audio-Technica",
-    "price": {
-      "value": 243.89,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 405,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/7148nT5si-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41edZeHKcjL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -208,7 +260,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Funzionamento completamente automatico con trasmissione a cinghia a due velocità: 33-1/3 e 45 giri al minuto",
+      "Collegamento in modalità wireless ad altoparlanti e altri dispositivi dotati di tecnologia wireless Bluetooth oppure possibilità di scegliere la modalità cablata per collegamento a sistemi audio e altoparlanti tramite cavo di uscita doppio RCA in dotazione",
+      "Compatibile con il codec audio Qualcomm aptX Adaptive di alta qualità",
+      "Cartuccia phono AT-VM95C Integral Dual Moving Magnet a corpo fisso compatibile con qualsiasi stilo di ricambio della serie VM95, a garanzia di un'ampia scelta di opzioni per qualsiasi budget e applicazione",
+      "Inoltre, dal momento che il braccio a J è dotato di cartuccia AT-VM95C integrata, non è necessario effettuare alcuna operazione di installazione, bilanciamento o altra configurazione del braccio"
+    ]
   },
   {
     "asin": "B0DLLLBPJM",
@@ -216,10 +275,10 @@
     "title": "Victrola Journey+ Signature - Giradischi Bluetooth",
     "brand": "Victrola",
     "price": {
-      "value": 228.65,
+      "value": 227.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -227,7 +286,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81+hiVXKUfL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51Pcx3tf1hL._SL500_.jpg",
+    "features": [
+      "Giradischi a 3 velocità (33 1/3, 45, 78 RPM) con altoparlanti integrati offre un'esperienza di ascolto nitida e chiara.",
+      "Riproduci facilmente musica dal tuo dispositivo intelligente, senza fili disordinati!",
+      "Con la tecnologia Vinyl Stream, ora puoi riprodurre i tuoi dischi preferiti tramite qualsiasi altoparlante Bluetooth!",
+      "Aux-in da 3,5 mm significa che è possibile collegare qualsiasi dispositivo non abilitato Bluetooth per un facile ascolto e l'uscita RCA consente di connettersi ai sistemi audio esistenti",
+      "Il jack per cuffie integrato consente di collegare e ascoltare in privato"
+    ],
+    "priceHistory": [
+      {
+        "value": 227.89,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00NQL8Z16",
@@ -235,10 +307,10 @@
     "title": "Victrola Nostalgic Classic Wood - Giradischi Bluetooth 6 in 1",
     "brand": "Victrola",
     "price": {
-      "value": 378.94,
+      "value": 414.08,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -246,6 +318,19 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61AkWuMt9KL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51ex-fl6kpL._SL500_.jpg",
+    "features": [
+      "Giradischi a tre velocità (33 1/3, 45, 78 giri/min) riproduce tutti i tuoi dischi in vinile e album preferiti. Tecnologia innovativa: il centro musicale include un cavo per dispositivi Apple",
+      "Bluetooth integrato per riprodurre musica in modalità wireless dal dispositivo abilitato Bluetooth. Nessun cavo necessario.",
+      "Lettore CD integrato, lettore di cassette e radio FM.",
+      "Ingresso AUX da 3,5 mm per musica da qualsiasi dispositivo non Bluetooth (cavo incluso), ingresso AUX RCA e jack per cuffie",
+      "Altoparlanti stereo integrati"
+    ],
+    "priceHistory": [
+      {
+        "value": 414.08,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

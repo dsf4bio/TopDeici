@@ -4,12 +4,12 @@
     "category": "culle-co-sleeping",
     "title": "BabyBjörn Lettino da Viaggio Light, Verde scuro",
     "brand": "BabyBjörn",
-    "image": "https://m.media-amazon.com/images/I/81OUDB+jETL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31E2VKtK39L._SL500_.jpg",
     "price": {
       "value": 219.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -29,20 +29,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Pratico da portare con sé",
+      "Materasso morbido e comodo",
+      "Biancheria removibile e lavabile",
+      "Facile da aprire e da chiudere",
+      "Adatto a neonati e bambini da 0 a 3 anni"
+    ],
+    "priceHistory": [
+      {
+        "value": 219.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07RZH5YW6",
     "category": "culle-co-sleeping",
     "title": "Maxi-Cosi Iora Culla Co-Sleeping, 0-9 kg, Essential Graphi",
     "brand": "Maxi-Cosi",
-    "image": "https://m.media-amazon.com/images/I/71kVU9J6XML._AC_SL500_.jpg",
-    "price": {
-      "value": 149.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/414NPRdW2bL._SL500_.jpg",
     "rating": {
       "average": 4.7,
       "count": 1795,
@@ -57,20 +64,21 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "LETTINO NEONATO FIANCO LETTO: culla 2 in 1 da usare fianco letto per avere il tuo bambino accanto a te o in modo indipendente quando la sponda è sollevata (dalla nascita a 6 mesi)",
+      "MATERASSO CULLA: soffice imbottitura e rivestimento in cotone ipoallergenico e traspirante - per un materasso sempre in ordine puoi abbinare le lenzuola culla neonato con angoli Maxi-Cosi Iora (vendute separatamente)",
+      "SCORRIMENTO FACILE: grazie ai piedini regolabili pui far scorrere facilmente il lettino per avvicinarlo al letto dei genitori - il fissaggio avviene tramite lunghe cinghie di sicurezza",
+      "4 INCLINAZIONI E 5 ALTEZZE: il materasso è regolabile in 5 altezze diverse per adattarsi all'altezza del letto dei genitori e si può inclinare per raggiungere una posizione sollevata ideale per i bambini che soffrono di reflusso",
+      "CAPIENTE CESTELLO PORTAOGGETTI: usalo per conservare e avere a portata di mano tutto l'occorrente per il tuo bambino, pappe, pannolini e anche lenzuolini puliti"
+    ]
   },
   {
     "asin": "B004AHLMF6",
     "category": "culle-co-sleeping",
     "title": "hauck Lettino da Viaggio Dream N Play Plus - Culla Neonato",
     "brand": "hauck",
-    "image": "https://m.media-amazon.com/images/I/61jt4c4ASML._AC_SL500_.jpg",
-    "price": {
-      "value": 61.83,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31WNCNh48HL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 18052,
@@ -87,20 +95,21 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Sicurezza giorno e notte: il lettino da campeggio per bambini offre protezione in un design senza tempo per il tuo piccolo (fino a 15 kg) ed è perfetto anche come box gioco quando si è fuori casa",
+      "Montaggio e smontaggio rapidi: grazie al semplice meccanismo di chiusura, il lettino pieghevole Dream N Play Plus si monta facilmente e si richiude in modo compatto",
+      "Facile da trasportare: compatto, pratico e anche ben coordinato nei colori: il lettino neonato si ripone perfettamente nella borsa da trasporto inclusa. E si porta ovunque con facilità",
+      "Clima piacevole: le due ampie finestre del lettino bambino in rete permettono un’ottima circolazione dell’aria. Questo rende il clima durante il sonno molto confortevole per il tuo bambino. E potrai sempre tenerlo d’occhio",
+      "Apertura per l'uscita: grazie all’apertura laterale, il tuo bambino può uscire e rientrare autonomamente dalla culla da campeggio. Perfetto per piccoli esploratori curiosi che vogliono scoprire tutto da soli"
+    ]
   },
   {
     "asin": "B0DW48K7V3",
     "category": "culle-co-sleeping",
     "title": "LIONELO Sven Lettino da Viaggio Pieghevole dalla Nascita a",
     "brand": "LIONELO",
-    "image": "https://m.media-amazon.com/images/I/81ZBAtcfSkL._AC_SL500_.jpg",
-    "price": {
-      "value": 99.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/410EL5-FcuL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 4454,
@@ -120,19 +129,26 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "LIONELO SVEN PLUS: Lettino da campeggio è dotato di un ingresso laterale con la cerniera per i bambini più grandi. Sui lati più lunghi, una rete traspirante assicura la necessaria circolazione dell’aria e consente una costante supervisione del bambino",
+      "TAPPETINO MORBIDO: la spugna di alta qualità con una maggiore elasticità e resistenza assicura il sonno tranquillo del tuo bambino",
+      "REGOLAZIONE IN ALTEZZA DEL LETTINO NEONATO A 2 LIVELLI: grazie al ripiano regolabile su due altezze, il lettino neonato si adatta facilmente sia ai bambini più piccoli che a quelli più grandi.",
+      "FACILE CHIUSURA: grazie al sistema pieghevole, il lettino Sven Plus può essere ripiegato alle dimensioni compatte, è molto comodo nel viaggio e occupa poco spazio",
+      "DESIGN SENZA TEMPO: La culla da campeggio Sven Plus, grazie al suo design universale, si adatta a qualsiasi tipo di interno. Il lettino è disponibile anche in altre"
+    ]
   },
   {
     "asin": "B0829K69VZ",
     "category": "culle-co-sleeping",
     "title": "Kinderkraft LOVI Lettino da Campeggio, Culla a Dondolo, Ca",
     "brand": "Kinderkraft",
-    "image": "https://m.media-amazon.com/images/I/717rPhtGzCL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31zC38v+M6L._SL500_.jpg",
     "price": {
-      "value": 55.13,
+      "value": 48.12,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -150,6 +166,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "LETTINO UNIVERSALE progettato per bambini dalla nascita fino al raggiungimento di 9 kg o finché non saranno in grado di stare seduti (circa 6 mesi). Dispone di una funzione dondolio, di una zanzariera e di una cappottina regolabile. LOVI è leggero, è facile da richiudere e da portare in viaggio grazie alla borsa per il trasporto, inclusa nel kit.",
+      "PRATICO: il lettino dispone di pannelli funzionali realizzati in tessuto di rete, che garantiranno il corretto flusso d’aria durante le giornate calde, grazie ai quali il genitore potrà mantenere costantemente il contatto visivo con il bambino. Il lettino si ripiega in pochi secondi e in dimensioni compatte, pertanto è facile da trasportare.",
+      "FUNZIONALE: il lettino dispone di un comodo materassino con coprimaterasso sfoderabile e lavabile in lavatrice. Le slitte possono essere bloccate e sbloccate per attivare la funzione di dondolio: Il lettino LOVI è pratico e funzionale, si monta con estrema facilità e per modificare le sue funzioni non sarà necessario utilizzare alcun attrezzo particolare.",
+      "SOLIDO: il telaio realizzato in acciaio rende il lettino stabile e molto resistente. Il lato superiore del materassino è rivestito di cotone per facilitare la traspirazione della pelle. Il materiale, in cui sono realizzate la cappottina e la custodia del lettino, è molto facile da pulire..",
+      "ACCESSORI INCLUSI NEL KIT: LOVI dispone di un materassino e di giocattoli morbidi e piacevoli al tatto. Possono essere completamente rimossi e riattaccati a proprio piacimento."
+    ],
+    "priceHistory": [
+      {
+        "value": 48.12,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 74.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -157,12 +190,12 @@
     "category": "culle-co-sleeping",
     "title": "Bebeconfort Soft Dreams, Lettino da Campeggio, 0–15 kg, Gr",
     "brand": "Bebeconfort",
-    "image": "https://m.media-amazon.com/images/I/71sLplb+5+L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31+8C+GWBXL._SL500_.jpg",
     "price": {
-      "value": 64.99,
+      "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -180,19 +213,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "LETTINO DA CAMPEGGIO NEONATO: questa culla da viaggio è ideale per accompagnarvi anche nelle avventure fuori casa (misure lettino montato: L 125.5 x W 63 x H 70.5 cm) ed è adatta dalla nascita fino ai 3 anni circa (15 kg)",
+      "CULLA DA VIAGGIO LEGGERA: il lettino campeggio neonato Soft Dreams pesa solo 8,55 kg e si apre e si chiude con facilità - quando chiuso puoi riporlo nella borsa per il trasporto inclusa e trasportarlo con una mano",
+      "MATERASSO IN FIBRA DI LEGNO E SCHIUMA: il comodo materasso in schiuma e fibra di legno (60 x 120 cm) di questo lettino da campeggio per bambini ha uno spessore di 2 cm per offrire grande stabilità al bambino durante il sonno",
+      "LETTINO DA VIAGGIO PIEGHEVOLE: grazie al sistema di chiusura ad ombrello occupa poco spazio da chiuso (W 70 x H 74.5 cm) - puoi portare questo lettino da campeggio pieghevole ovunque senza difficoltà",
+      "BEBECONFORT - SMALL MOMENTS, BIG SMILES: Bebeconfort offre un'ampia scelta di prodotti come seggiolini auto, passeggini e prodotti per la casa, per la cura e per l'alimentazione del bambino"
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B079J25V1H",
     "category": "culle-co-sleeping",
     "title": "Foppapedretti Lettino da Viaggio Teddytour, Pieghevole, Gr",
     "brand": "Foppapedretti",
-    "image": "https://m.media-amazon.com/images/I/51SFd8yOleL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ftjf9UZkL._SL500_.jpg",
     "price": {
-      "value": 41,
+      "value": 57.03,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -210,19 +256,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Lettino da viaggio pieghevole, si chiude occupando uno spazio minimo",
+      "Gli inserti in rete laterali garantiscono una ottima areazione",
+      "Dotato di piedini aggiuntivi assicurano una migliore stabilità",
+      "Il lettino teddytour è dotato di una comoda custodia per il trasporto",
+      "Testato alla normativa europea en 716 1/2: 2017"
+    ],
+    "priceHistory": [
+      {
+        "value": 57.03,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0H1DHFLSB",
     "category": "culle-co-sleeping",
     "title": "hauck Dream N Play Set Lettino da Viaggio con Materasso, D",
     "brand": "hauck",
-    "image": "https://m.media-amazon.com/images/I/61vk0y2IxvL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41FHnBJdbbL._SL500_.jpg",
     "price": {
       "value": 119.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -240,19 +299,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Riposo sicuro a casa e in viaggio - Il lettino campeggio offre uno spazio confortevole per dormire e giocare dalla nascita fino a 15 kg; Ideale in viaggio, in visita o come secondo lettino",
+      "Maggiore comfort durante i viaggi - Il materasso incluso da 5 cm offre una superficie morbida e confortevole per il riposo; Il lettino pieghevole bambini garantisce un comfort ottimale a casa e in viaggio",
+      "Apertura e chiusura rapide - Il lettino per bambini si monta e si richiude facilmente grazie al pratico sistema di chiusura; ideale da trasportare e riporre occupando poco spazio",
+      "Zanzariera e borsa da trasporto incluse - Il lettino pieghevole neonato include una zanzariera che protegge da zanzare e insetti e una pratica borsa per il trasporto durante viaggi e spostamenti",
+      "Accesso XL - Grazie all’ampia apertura laterale, il bambino può entrare e uscire autonomamente dal lettino portatile; ideale per giocare, esplorare e muoversi in libertà ogni giorno"
+    ],
+    "priceHistory": [
+      {
+        "value": 119.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0GQ53PZSR",
     "category": "culle-co-sleeping",
     "title": "LIONELO Pari Culla Co-Sleeping 3in1 Fianco Letto per Neonati Dalla Nas",
     "brand": "LIONELO",
-    "image": "https://m.media-amazon.com/images/I/81bU2SMFG-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41ctwqJXPmL._SL500_.jpg",
     "price": {
-      "value": 79.99,
+      "value": 94.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -272,25 +344,55 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "VICINA DI NOTTE: La culla co sleeping Lionelo Pari si mette fianco letto in modalità culla next to me. Abbassi un lato per un accesso rapido. La rete traspirante migliora visibilità e aria. L’inclinazione regolabile aiuta il comfort",
+      "REGOLAZIONE SU MISURA: Culla fianco letto regolabile in altezza su 6 livelli, con gambe a lunghezza regolabile per adattarsi anche al letto continentale. Le cinghie di fissaggio aiutano a mantenere la culla stabile accanto al letto",
+      "DOLOCE FUNZIONE DONDOLO: La culla 3 in 1 passa da culla per neonato standalone a dondolo in pochi secondi ruotando i pattini su entrambi i lati. Utile per i momenti di calma a casa, in pochi gesti, mentre tu resti vicino e puoi controllare",
+      "MATERASSO INCLUSO T25: Culla con materasso in schiuma T25 da 2 cm che offre un supporto adeguato. Il rivestimento Peach Skin è piacevole al tatto, si sfila facilmente e si può lavare. Il materasso si pulisce anche con panno umido ogni giorno",
+      "MOBILE E COMPATTA: La culla per neonato ha 4 ruote con blocco per spostarla tra le stanze con stabilità. In dotazione borsa da trasporto per viaggi e dimensioni compatte per piccoli spazi. Non adatta a bimbi che si siedono o si tirano su"
+    ],
+    "priceHistory": [
+      {
+        "value": 94.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0GFMZT6CV",
     "category": "culle-co-sleeping",
     "title": "Culla Neonato Fianco Letto 3-in-1 Oscillante,Culla Next To",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/81HRdCmO+0L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41iQ7GXOPML._SL500_.jpg",
     "price": {
-      "value": 129.99,
+      "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.9,
       "count": 133,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
+    },
+    "features": [
+      "🚀 Lettino co-sleeping progettato per l'allattamento e la digestione: Questo lettino neonato dispone di 6 livelli di regolazione in altezza indipendenti e di una superficie inclinabile per prevenire il rigurgito. Si adatta perfettamente a diverse altezze di letti matrimoniali (anche con bordo spesso), facilitando l'allattamento notturno. Dopo la poppata, il bebè si sente meglio e si addormenta più rapidamente.",
+      "🛏️ Qualità del sonno migliorata con dondolio scientifico: La modalità dondolio di questa culla neonato utilizza movimenti che imitano il cullare naturale delle braccia dei genitori. Il movimento fluido aiuta a calmare il bebè e a favorire un sonno tranquillo (funzione oscillante manuale che può essere facilmente bloccata per una totale stabilità).",
+      "🛑 3-in-1 Multifunzionale, Stabile e Sicuro: Utilizzabile come culla autonoma, letto neonato o lettino co-sleeping. Grazie alle cinghie di sicurezza incluse, questa culla next to me può essere fissata saldamente al letto dei genitori. La struttura è estremamente robusta e stabile, progettata per garantire la massima sicurezza e un ambiente confortevole per neonati da 0 a 6 mesi.",
+      "🏠 Materiali di alta qualità e Montaggio Facilissimo: I due lati in rete mesh traspirante garantiscono un'ottima circolazione dell'aria, una sensazione sempre asciutta e permettono ai genitori di tenere sempre sotto controllo il bebè, mentre il resto della struttura è realizzato in tessuto di alta qualità, morbido al tatto e delicato sulla pelle del neonato. Il montaggio è semplicissimo e senza attrezzi: bastano pochi minuti per montarlo o richiuderlo. È dotato di ruote a 360° con freno per spostarlo silenziosamente.",
+      "✈️ Mobilità silenziosa e Design compatto: Le ruote girevoli a 360° con freno consentono di spostare facilmente questo next to me in camera da letto, in soggiorno o in viaggio. Grazie al design compatto e al materasso morbido incluso, è adatto anche come culla da viaggio neonato. Scegli la tranquillità del tuo next to me forever con la nostra Garanzia di 3 anni. Il regalo perfetto per la nascita del tuo bebè!"
+    ],
+    "priceHistory": [
+      {
+        "value": 139.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

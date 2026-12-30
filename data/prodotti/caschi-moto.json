@@ -5,10 +5,10 @@
     "title": "AGV K1 Solid Casco Moto Integrale",
     "brand": "AGV",
     "price": {
-      "value": 184.79,
+      "value": 137.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81LW11CsweL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31LlYXZwTEL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -31,7 +31,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Spoiler integrato",
+      "Pronto per sistema di comunicazione generico",
+      "Protezione antivento rimovibile",
+      "Materiale termoplastico ad alta resistenza",
+      "Meccanismo brevettato con Extra Quick Release System; Predisposizione per Pinlock"
+    ],
+    "priceHistory": [
+      {
+        "value": 137.95,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09165RFQP",
@@ -39,10 +52,10 @@
     "title": "ILM Casco Moto Integrale per Uomo e Donna-Casco Moto",
     "brand": "ILM",
     "price": {
-      "value": 199.49,
+      "value": 209.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -50,7 +63,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/817ymtdtjVL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51mWyv13MqL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -61,19 +74,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Il casco integrale per moto ILM soddisfa o supera gli standard di sicurezza ECE 22.06 e FMVSS-218, DOT.",
+      "Il blocco visiera mantiene la visiera esterna saldamente attaccata al casco durante la guida ad alta velocità, garantendo sicurezza.",
+      "Ci sono più prese d'aria sul casco da motociclista per una ventilazione ottimale, fibbia a sgancio rapido e fibbia in metallo forniscono una forte protezione.",
+      "Fodera interna rimovibile, sostituibile e lavabile con tecnologia Comtex, più morbida, più confortevole e con una migliore vestibilità.",
+      "Il casco completo viene fornito con 2 visiere (visiera trasparente e visiera a specchio), entrambe compatibili con Pin-lock antiappannamento (non inclusa) e 2 alettone (alettone nera oscurata e alettone a specchio)."
+    ],
+    "priceHistory": [
+      {
+        "value": 209.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01HB9QWOK",
     "category": "caschi-moto",
     "title": "LS2, Casco Moto Jet AIRFLOW SOLID Matt Black, M",
     "brand": "LS2",
-    "image": "https://m.media-amazon.com/images/I/61heEffo6JL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41hwrEfalgL._SL500_.jpg",
     "price": {
       "value": 49,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -93,7 +119,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Casco jet in policarbonato interno anallergico, sfoderabile e lavabile schermo lungo trasparente",
+      "Stile: Universal Fit",
+      "305625011M",
+      "Scopri la nostra gamma completa di prodotti"
+    ],
+    "priceHistory": [
+      {
+        "value": 49,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0G916JG3J",
@@ -103,8 +141,8 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -112,7 +150,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61btCtLx11L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/411cLnMCtjL._SL500_.jpg",
+    "features": [
+      "【Certificazione di sicurezza】Certificato secondo la normativa europea di sicurezza ECE 22.06. La calotta in ABS, unita a una struttura in EPS monoblocco, offre un'eccellente resistenza agli impatti e un ottimale assorbimento degli urti",
+      "【Consigli di sicurezza】Le visiere oscurate non sono adatte all'uso stradale. Scegli visiere trasparenti e mantieni alta l'attenzione durante la guida",
+      "【Visione nitida】La visiera antigraffio a sgancio rapido protegge da vento, pioggia e sole. Non servono occhiali da sole: goditi una visione nitida in qualsiasi condizione meteorologica",
+      "【Facile da rimuovere e pulire】L'intera imbottitura interna è rimovibile, lavabile e sostituibile, garantendo comfort e traspirabilità ottimali. Il cinturino sottogola è dotato di fibbia a sgancio rapido",
+      "【Ventilazione regolabile】Questo casco da moto è dotato di un sistema di ventilazione multipla con prese d'aria superiori e inferiori e un estrattore posteriore. La ridotta resistenza al vento lo rende adatto a diverse condizioni di guida"
+    ],
+    "priceHistory": [
+      {
+        "value": 109.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BHJGG2MG",
@@ -120,10 +171,10 @@
     "title": "LS2, Casco Moto Modulare ADVANT SOLID Matt Black, L",
     "brand": "LS2",
     "price": {
-      "value": 186.9,
+      "value": 173.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -131,7 +182,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51AUNOWkg7L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41SWHZifiVL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -145,6 +196,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "LS2 presenta il suo casco moto modulare FF906 - ADVANT - SOLID: Sicurezza: Calotta KPA in policarbonato e compositi termoplastici che offre elevata resistenza alla penetrazione e leggerezza per un peso di 1700 +/- 50gr EPS multi-densità per un assorbimento degli urti ottimizzato Il sottogola rinforzato previene scottature in caso di uso intensivo",
+      "Doppia Omologazione Jet e Integrale. Certificato ECE 22.06."
+    ],
+    "priceHistory": [
+      {
+        "value": 173.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 185,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -153,10 +218,10 @@
     "title": "LS2, Casco modulari moto STROBE II matt black, M",
     "brand": "LS2",
     "price": {
-      "value": 93.9,
+      "value": 89.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -164,7 +229,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71H0m4iFJLL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/412GRzM8BlL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -178,7 +243,17 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "LS2 presenta il casco moto modulare STROBE II in policarbonato KPA per un peso di 1700 +/- 50 gr (M-L) Visibilità : Protezione solare trattata anti-UV e anti-graffio Preparato per ricevere il Pinlock 70",
+      "Nuova omologazione ECE 2206"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00TY68Y5E",
@@ -188,8 +263,8 @@
     "price": {
       "value": 125,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -197,7 +272,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81AscpLZKGL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51pLIL7QSvL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -210,7 +285,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Gli schermi dei caschi LS2 sono composti da lenti in policarbonato di Classe A corrette otticamente per la visione in 3D e di un polimero dell'era spaziale con una elevata resistenza agli urti che evita la deformazione e offre una gran trasparenza",
+      "Sistema antinebbia, sistema di liberazione rapido, resistente alle radiazioni ultraviolette, antigraffio, doppia visiera",
+      "Confort: imbottitura ipoallergenica, tagliata con laser, traspirante, fodera per mentoniera e respiratore",
+      "Sicurezza: cinturino a sgancio rapido, cinturino rinforzato , collare, adesivi catarifrangenti",
+      "Ventilazione: superiore, inferiore, uscita d'aria"
+    ],
+    "priceHistory": [
+      {
+        "value": 125,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09PDFVK56",
@@ -218,10 +306,10 @@
     "title": "Zorax Dragon M (57 – 58 cm) casco integrale da moto omologato ECE 2206",
     "brand": "Zorax",
     "price": {
-      "value": 91.35,
+      "value": 91.16,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -229,19 +317,32 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61h3r8SK6ZL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51ZJNln7kCL._SL500_.jpg",
+    "features": [
+      "Omologato ECE 22-06, legale su strada",
+      "ABS di alta qualità, EPS ad alta densità",
+      "Dotato di visiera trasparente antigraffio; fodera rimovibile e lavabile",
+      "Cinturino sottogola regolabile e comodo (con fibbia a sgancio) con comoda imbottitura in spugna per la protezione del mento",
+      "Punti di ventilazione regolabili per una guida fresca e confortevole"
+    ],
+    "priceHistory": [
+      {
+        "value": 91.16,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DWXT2J38",
     "category": "caschi-moto",
     "title": "ACERBIS CASCO SEREL 2206 BLU/BIANCO M",
     "brand": "ACERBIS",
-    "image": "https://m.media-amazon.com/images/I/61aS8D3uohL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41h1xxID-EL._SL500_.jpg",
     "price": {
-      "value": 89.9,
+      "value": 81.2,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -261,6 +362,21 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Termoplastico",
+      "OMOLOGAZIONE ECE/ONU 22-06",
+      "modulare"
+    ],
+    "priceHistory": [
+      {
+        "value": 81.2,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -269,10 +385,10 @@
     "title": "LS2, Casco Moto Integrale RAPID SOLID White, M",
     "brand": "LS2",
     "price": {
-      "value": 114.28,
+      "value": 118.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -280,7 +396,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61fwWAO-IrS._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/414MO4EytzS._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -293,6 +409,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Prodotto non originale compatibile con LS2 LS2 RAPID FF353 SOLID White - M",
+      "Lenti in policarbonato di classe A",
+      "Imbottitura di protezione composta di polistirene espanso",
+      "Sistema di ventilazione del flusso d'aria dinamico",
+      "Per altre informazioni e compatibilità, si prega di visitare il sito officiale GPR ITALIA SRL"
+    ],
+    "priceHistory": [
+      {
+        "value": 118.58,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

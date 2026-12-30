@@ -5,10 +5,10 @@
     "title": "TP-Link Deco M4 Sistema Mesh Wi-Fi AC1200Mbps, Router/Access Point, 2pz",
     "brand": "TP-Link",
     "price": {
-      "value": 79.99,
+      "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/5123iFq9hdL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41xeKhNopEL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -27,19 +27,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Mesh Wi-Fi: distribuisce una connessione Wi-Fi veloce, stabile e senza interruzioni fino a 1167 Mbps",
+      "Seamless roaming: i dispositivi connessi passano da un deco all'altro senza perdite di segnale",
+      "Copertura scalabile: per ottenere maggiore copertura basta aggiungere una nuova unità al proprio kit",
+      "Parental control: settaggi avanzati per la sicurezza dei tuoi bambini",
+      "QoS: attribuzione della giusta priorità ad ogni applicazione"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BNYSG686",
     "category": "router-wifi",
     "title": "TP-Link Archer AX72 Pro Router Wi-Fi 6 AX5400Mbps, Dual-Band, USB 3.0",
     "brand": "TP-Link",
-    "image": "https://m.media-amazon.com/images/I/61wFDNIaA9L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51wkGwEIhYL._SL500_.jpg",
     "price": {
-      "value": 98.59,
+      "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -59,6 +72,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "!!!ATTENZIONE!!!: Questo non è un Modem/ Modem Router. Non Supporta EVDSL, VDSL, FTTC, FTTS（fibra-rame）, ADSL(Telefonia Voip). Non Compatibile con Cavi RJ11",
+      "Wi-Fi Gigabit per streaming 8K: Wi-Fi a 5400 Mbps per navigazione, streaming e download più veloci, tutto contemporaneamente.",
+      "Wi-Fi 6 con funzionalità complete: dotato della struttura superiore di 4T4R e HE160 sulla banda a 5 GHz per consentire una connessione ultraveloce a 4,8 Gbps.",
+      "Connetti più di 100 dispositivi§ – Supporta MU-MIMO e OFDMA per ridurre la congestione e quadruplicare il throughput medio.",
+      "Copertura estesa: le antenne 6× e il Beamforming garantiscono un'ampia copertura."
+    ],
+    "priceHistory": [
+      {
+        "value": 109.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -69,8 +99,8 @@
     "price": {
       "value": 38,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -78,7 +108,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51kUGfTAm2L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41mi35NmyzL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -91,6 +121,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "!!!ATTENZIONE!!!: Questo non è un Modem/ Modem Router. Non Supporta EVDSL, VDSL, FTTC, FTTS（fibra-rame）, ADSL(Telefonia Voip). Non Compatibile con Cavi RJ11",
+      "Wi-Fi Dual Band 802.11ac Wave2 fino a 867Mbps in 5GHz e 300Mbps in 2.4GHz",
+      "Dotato di 4 porte LAN Gigabit e 1 porta WAN Gigabit",
+      "Copertura potenziata Quattro antenne esterne dotate di tecnologia Beamforming estendono e concentrano i segnali Wi-Fi",
+      "MU-MIMO Tecnologia MU-MIMO per trasmettere e ricevere dati su tre stream simultaneamente, rendendo la comunicazione tra dispositivi ancora più efficiente"
+    ],
+    "priceHistory": [
+      {
+        "value": 38,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -101,8 +148,8 @@
     "price": {
       "value": 101.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -110,7 +157,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/41IiLQJghoL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31cQhCMxTqL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Affidabilità",
@@ -121,26 +168,33 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【DUAL BAND AXE ROUTER DA VIAGGIO】 MT3000 router wifi 6 pack con spina USA, UK, EU; Rete dual band con velocità wireless 574Mbps (2.4G)+2402Mbps (5G); Tethering compatibile; Porta WAN multi-gigabit da 2,5 G e porta LAN gigabit da 1 G; porta USB 3.0; WIFI 6 offre più del doppio della velocità Wi-Fi totale.",
+      "【CLIENT E SERVER VPN】 OpenVPN e WireGuard sono preinstallati, compatibili con oltre 30 fornitori di servizi VPN. Accedi semplicemente al tuo account VPN esistente e Beryl AX crittografa automaticamente tutto il traffico di rete all'interno della rete connessa. Massimo. La velocità VPN di tale router wifi 6 è di 150 Mbps (OpenVPN); 300Mbps (WireGuard).",
+      "【OPEN SOURCE E PROGRAMMABILE】 Funziona con il firmware OpenWrt 21.02 open source, supportando oltre 5.000 plug-in già pronti per la personalizzazione. Basta sfogliare, installare e gestire i pacchetti con la nostra interfaccia senza codice all'interno del pannello di amministrazione del router wifi 6.",
+      "【PROTEGGI LA TUA SICUREZZA DI RETE】 Il router wifi 6 MT3000 supporta il protocollo WPA3 - Misure preventive contro gli attacchi di forza bruta della password; DNS su HTTPS e DNS su TLS: protezione del traffico del sistema dei nomi di dominio e prevenzione dell'intercettazione dei dati da parte di malintenzionati; IPv6: autenticazione integrata per la protezione della privacy, eliminando la necessità della traduzione degli indirizzi di rete.",
+      "【Modalità ripetitore】 Estendi l'area di copertura Wi-Fi di una rete Wi-Fi esistente utilizzando GL-MT3000 per ricevere segnali wireless nel raggio d'azione e inoltrare i segnali a una distanza maggiore. Questo metodo è particolarmente utile quando un singolo router non dispone di un raggio sufficiente per coprire l'intera area di utilizzo. * NON supporta la rete Wi-Fi EAP (Extensible Authentication Protocol) *"
+    ],
+    "priceHistory": [
+      {
+        "value": 101.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0HBQKLRWY",
     "category": "router-wifi",
     "title": "TP-Link Archer NX505 Router 5G Wi-Fi 6 AX3000Mbps Dual Band",
     "brand": "TP-Link",
-    "price": {
-      "value": 219.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 44603,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61mvRg8xkRL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41KHz0cGG5L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -153,19 +207,26 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "𝐕𝐞𝐥𝐨𝐜𝐢𝐭à 𝟓𝐆 𝐮𝐥𝐭𝐫𝐚𝐯𝐞𝐥𝐨𝐜𝐞: Sfrutta al massimo la rete 5G con velocità di download fino a 6,47 Gbps. Condividi la connessione 5G con più dispositivi Wi-Fi e goditi streaming Ultra HD senza interruzioni, download rapidi, videochiamate e videoconferenze fluide.",
+      "𝐖𝐢-𝐅𝐢 𝟔 𝐃𝐮𝐚𝐥 𝐁𝐚𝐧𝐝 𝐀𝐗𝟑𝟎𝟎𝟎: Offre velocità Wi-Fi fino a 3000 Mbps con 2402 Mbps sulla banda 5 GHz e 574 Mbps sulla banda 2,4 GHz, per connessioni più veloci, stabili ed efficienti con numerosi dispositivi collegati.",
+      "𝐏𝐥𝐮𝐠 & 𝐏𝐥𝐚𝐲 𝐜𝐨𝐧 𝐒𝐈𝐌 𝟓𝐆: Inserisci semplicemente una scheda SIM 5G compatibile e inizia subito a navigare senza configurazioni complesse o installazioni professionali.",
+      "𝐂𝐨𝐦𝐩𝐚𝐭𝐢𝐛𝐢𝐥𝐞 𝐜𝐨𝐧 𝐄𝐚𝐬𝐲𝐌𝐞𝐬𝐡: Lavora insieme ai dispositivi EasyMesh per creare una rete Mesh flessibile ed economica con un unico nome Wi-Fi, offrendo una copertura uniforme in tutta la casa.",
+      "𝐏𝐨𝐫𝐭𝐚 𝐆𝐢𝐠𝐚𝐛𝐢𝐭 𝐖𝐀𝐍/𝐋𝐀𝐍 𝐦𝐮𝐥𝐭𝐢𝐟𝐮𝐧𝐳𝐢𝐨𝐧𝐞: La porta Gigabit WAN/LAN permette a NX505 di funzionare anche come router wireless tradizionale, compatibile con modem via cavo, fibra e DSL per una maggiore flessibilità di utilizzo."
+    ]
   },
   {
     "asin": "B0DBVYKZT8",
     "category": "router-wifi",
     "title": "TP-Link Archer NX200 Router 5G con Sim WiFi 6 AX1800 Dual Band Gigabit",
     "brand": "TP-Link",
-    "image": "https://m.media-amazon.com/images/I/51cxJ3I-msL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/3106MPkVPgL._SL500_.jpg",
     "price": {
-      "value": 199.99,
+      "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -185,6 +246,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Supporto connettività 5G - Connetti la tua casa sfruttando connettività 5G avanzata con velocità di download fino a 4,6 Gbps e condividi la rete con più dispositivi Wi-Fi",
+      "Wi-Fi 6 AX1800 - Fino a 1201Mbps (5GHz) + 574Mbps (2.4GHz)",
+      "Plug & Play - Inserisci una SIM Card e sei subito pronto a connetterti",
+      "Supporto EasyMesh - Espandi Wi-Fi aggiungendo un extender compatibile con EasyMesh e goditi una rete senza interruzioni di segnale",
+      "Porta Gigabit WAN/LAN - La porta WAN/LAN gigabit consente a NX200 di funzionare come un router wireless tradizionale compatibile con modem via cavo, fibra e DSL"
+    ],
+    "priceHistory": [
+      {
+        "value": 219.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 329.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -193,10 +271,10 @@
     "title": "TP-Link Deco XE75 Sistema Mesh Wi-Fi 6E AXE5400Mbps, Porte Gigabit, 3pz",
     "brand": "TP-Link",
     "price": {
-      "value": 299.99,
+      "value": 326.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -204,7 +282,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/41LXdoogwxL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31FWVIIRmhL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Copertura",
@@ -217,7 +295,20 @@
         "Configurazione"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Whole Home WiFi 6E â€“ Copri fino a 7.200 piedi quadrati con il WiFi senza interruzioni di nuova generazione e rendi le zone morte e il buffering un ricordo del passato",
+      "Nuovissima banda da 6 GHz: sperimenta l'ultima frequenza del Wi-Fi, eliminando le interferenze da tutti i dispositivi legacy. La banda a 6 GHz offre anche un potente backhaul dedicato per ottimizzare ulteriormente le prestazioni WiFi dei dispositivi non 6E",
+      "True Tri-Band Speed: tutte e tre le bande WiFi lavorano insieme per liberare la velocità totale della tua rete fino a 5.400 Mbps per 200 dispositivi",
+      "Rete basata sull'intelligenza artificiale: unisce la tua casa con un nome e una password fornendo le migliori connessioni mentre ti sposti da una stanza all'altra",
+      "TP-Link HomeShield: protegge la tua rete domestica con funzionalità all'avanguardia per la protezione della rete e dell'IoT"
+    ],
+    "priceHistory": [
+      {
+        "value": 326.4,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CL573PRH",
@@ -225,10 +316,10 @@
     "title": "TP-Link Deco X1500 Sistema Mesh Wi-Fi 6 AX1500Mbps, 2 Porte Gigabit, 3pz",
     "brand": "TP-Link",
     "price": {
-      "value": 114.99,
+      "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -236,7 +327,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51GEwUewfGL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31Zrj+dYrNL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Connettività",
@@ -247,7 +338,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Connessioni più veloci: Wi-Fi 6 raggiunge velocità fino a 1.500 Mbps: 1.201 Mbps su 5 GHz e 300 Mbps su 2,4 GHz.",
+      "Connetti più dispositivi: le tecnologie OFDMA e MU-MIMO quadruplicano la capacità per consentire la trasmissione simultanea a più dispositivi.",
+      "Copertura continua potenziata: ottieni una copertura perfetta in tutta la casa con un segnale Wi-Fi più chiaro e più forte in tutta la casa generato dal Wi-Fi 6.",
+      "Latenza ultrabassa: una maggiore riduzione della latenza consente giochi e chat video più reattivi.",
+      "Una rete unificata: più unità formano una rete per tutta la casa che seleziona automaticamente la migliore connessione mentre ti sposti all'interno della casa"
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CFYMG5J2",
@@ -255,10 +359,10 @@
     "title": "TP-Link Archer AX58 Router Wi-Fi 6 AX3000Mbps Dual-Band, 4 Porte Gigabit",
     "brand": "TP-Link",
     "price": {
-      "value": 54.99,
+      "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -266,7 +370,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51h1eWrsN-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41H1VsWmFNL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -277,7 +381,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "!!!ATTENZIONE!!!: Questo non è un Modem/ Modem Router. Non Supporta EVDSL, VDSL, FTTC, FTTS（fibra-rame）, ADSL(Telefonia Voip). Non Compatibile con Cavi RJ11",
+      "Velocità Wi-Fi 6 dual band: 2402 Mbps su 5 GHz e 574 Mbps su banda 2,4 GHz garantiscono streaming più fluido e download più rapidi.",
+      "Porte Gigabit: collega i tuoi PC, smart TV e console di gioco a una delle quattro porte LAN Gigabit per connessioni cablate fluide e affidabili",
+      "Connetti più dispositivi: la tecnologia OFDMA aumenta la capacità di 4 volte per consentire la trasmissione simultanea a più dispositivi",
+      "Copertura Wi-Fi estesa: quattro antenne esterne ad alto guadagno e la tecnologia Beamforming combinate per estendere un Wi-Fi forte e affidabile in tutta la casa."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CFYJSQ62",
@@ -285,10 +402,10 @@
     "title": "TP-Link Archer AX18 Router Wi-Fi 6 AX1500Mbps Dual-Band, 4 Porte Gigabit",
     "brand": "TP-Link",
     "price": {
-      "value": 37.99,
+      "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -296,7 +413,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51VRxEy7A3L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41DXJ9dv28L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -310,6 +427,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "!!!ATTENZIONE!!!: Questo non è un Modem/ Modem Router. Non Supporta EVDSL, VDSL, FTTC, FTTS（fibra-rame）, ADSL(Telefonia Voip). Non Compatibile con Cavi RJ11",
+      "Tecnologia Wi-Fi 6: Archer AX18 è dotato della più recente tecnologia wireless, Wi-Fi 6, per velocità più elevate, maggiore capacità e ridotta congestione della rete.",
+      "Velocità di nuova generazione da 1,5 Gbps: il router dual-band Archer AX18 raggiunge velocità ancora più elevate fino a 1,5 Gbps (1201 Mbps sulla banda da 5 GHz e 300 Mbps sulla banda da 2,4 GHz)15",
+      "Connetti più dispositivi: la tecnologia Wi-Fi 6 comunica più dati a più dispositivi utilizzando la rivoluzionaria tecnologia OFDMA e MU-MIMO riducendo contemporaneamente il ritardo.24",
+      "Copertura più affidabile: ottieni la copertura WiFi più forte e affidabile con Archer AX18 poiché concentra la potenza del segnale sui tuoi dispositivi utilizzando la tecnologia Beamforming e quattro antenne."
+    ],
+    "priceHistory": [
+      {
+        "value": 44.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

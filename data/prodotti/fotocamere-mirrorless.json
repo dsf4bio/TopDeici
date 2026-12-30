@@ -7,8 +7,8 @@
     "price": {
       "value": 1138.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,26 +16,40 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/611yrCtKp9L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51-vHBlcZGL._SL500_.jpg",
+    "features": [
+      "Sensore CMOS da 24,1 megapixel (aps-c) con ISO 100-25600 (h: 51200).",
+      "Processore di immagine DIGIC 8 con ottimizzatore automatico dell'illuminazione.",
+      "messa a fuoco AF Dual Pixel CMOS migliorata e rilevamento dell'occhio AF (supporto AF Servo su foto fisse/video).",
+      "4K UHD 24p e HD 120p per slow motion.",
+      "Touchscreen LCD ad angolatura variabile, comodo per il vlogging e varie composizioni. Tipo di lente: Zoom. Risoluzione di cattura video: 2160p"
+    ],
+    "priceHistory": [
+      {
+        "value": 1138.95,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BL7ZVY78",
     "category": "fotocamere-mirrorless",
     "title": "Canon Fotocamera mirrorless EOS R6 Mark II (solo corpo)",
     "brand": "Canon",
-    "price": {
-      "value": 1749,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 657,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61s5kI0U4cL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/411Ym0F-SgL._SL500_.jpg",
+    "features": [
+      "SENSORE CMOS A PIENO FORMATO: 24,2 megapixel effettivi (circa) Consente di acquisire immagini nitide e dettagliate anche in condizioni di scarsa illuminazione all'interno e all'esterno (compatibile con Dual Pixel CMOS AF).",
+      "PROCESSORE IMMAGINE DIGIC X: Migliora le prestazioni e i processi della fotocamera digitale, includendo stabilizzazione dell'immagine, elaborazione delle immagini e funzionalità video, per immagini e video nitidi ad alta risoluzione con rumore o granulosità minimi.",
+      "Scatto continuo ad alta velocità: la velocità dell'otturatore elettronico fino a 40 fps a 20 MP ti consente di catturare scatti dinamici di atleti, animali, veicoli in movimento o persino i cambiamenti in una frazione di secondo nelle espressioni facciali per i ritratti.",
+      "ACQUISIZIONE MIGLIORATA DEL SOGGETTO: Oltre alle persone, ai piccoli animali, alle auto e alle moto, la R6 Mark II rileva facilmente anche cavalli, treni e velivoli, con l'opzione di selezionare automaticamente il tipo di soggetto senza dover cambiare manualmente.",
+      "Rilevamento avanzato di testa, viso, occhi: rileva e mette a fuoco automaticamente la testa, il viso o l'occhio di una persona, anche l'occhio sinistro o destro; inoltre, traccia efficacemente tutto il corpo, il viso o l'occhio degli animali per un'acquisizione rapida e precisa di immagini o video."
+    ]
   },
   {
     "asin": "B0C65KQ5CH",
@@ -43,10 +57,10 @@
     "title": "Canon EOS R100 Fotocamera Mirrorless 24 Megapixel APS-C + RF-S 18-45mm",
     "brand": "Canon",
     "price": {
-      "value": 459,
+      "value": 469.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -54,7 +68,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81y2PZrXEPL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41UOZFCw1iL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -65,6 +79,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "COMPATIBILE CON OBIETTIVI RF: inclusi RF 75-300mm, RF-S 55-210mm e RF 100-400mm – ideali per fotografia di fauna selvatica, viaggi e sport – scopri di più nel Canon Brand Store",
+      "DESIGN COMPATTO E LEGGERO: la macchina fotografica digitale EOS è la più piccola e leggera della serie R, perfetta per i viaggi e la vita quotidiana, per fotografie e video che dureranno a lungo.",
+      "AUTOFOCUS VELOCE E PRECISO: grazie alla tecnologia di messa a fuoco automatica Dual Pixel CMOS, segui le persone nell'88% dell'inquadratura con precisione millimetrica e messa a fuoco intuitiva per foto e video, mentre la messa a fuoco automatica con riconoscimento del viso e rilevamento degli occhi ti consente di catturare facilmente e in modo rapido i soggetti lontani.",
+      "DESIGN CONFORTEVOLE: goditi una macchina fotografica compatta dalla presa professionale per scatti stabili, abbinata a un'interfaccia utente guidata, pulsanti e ghiere tattili per un comfort che dura tutto il giorno.",
+      "VIDEOCAMERA 4K: registra splendidi video 4K(2) a 24 fps o filmati Full HD fino a 60 fps, combinati con lo stabilizzatore di immagini Movie Digital(3) per filmati nitidi."
+    ],
+    "priceHistory": [
+      {
+        "value": 469.81,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 739.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -75,8 +106,8 @@
     "price": {
       "value": 1149,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -84,7 +115,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61s8hZkonoL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41RrnqoR3wL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità fotografica",
@@ -97,7 +128,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "AUTOFOCUS VELOCE E PRECISO: sfrutta l'AF in 0,02s, Real Time Eye AF e Real Time Tracking (Persone e Animali) per mantenere il tuo soggeto a fuoco in ogni situazione.",
+      "PERFETTA PER I CONTENT CREATORS: Video ad alta risoluzione 4K HDR e Slow motion Full HD (120p) con Autofocus.",
+      "NON PERDERE NEMMENO UN MOMENTO: Fino a 11fps con Autofocus.",
+      "CATTURA I SOGGETTI DA DIVERSE ANGOLAZIONI: fotografa il tuo soggetto con semplicità scattando da diverse angolazioni grazie al monitor touch ribaltabile.",
+      "IDEALER PER: chi vuole un'ottica compatta per tutti i giorni e vloggers."
+    ],
+    "priceHistory": [
+      {
+        "value": 1149,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07B4L1PQ8",
@@ -134,19 +178,16 @@
     "category": "fotocamere-mirrorless",
     "title": "Sony Alpha 7 IV – 33 MP Fotocamera mirrorless full frame",
     "brand": "Sony",
-    "price": {
-      "value": 1799,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 741,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71BaBwNek-L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41eGvWpIN8L._SL500_.jpg",
+    "features": [
+      "QUALITÀ d'IMMAGINE MOZZAFIATO: il sensore retroilluminato Exmor R full-frame da 33 MP abbinato al potente processore Bionz XR offre una qualità d'immagine eccezionale anche in condizioni di poca luce."
+    ]
   },
   {
     "asin": "B07X69YCZQ",
@@ -156,8 +197,8 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -165,7 +206,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/719uMazCbJL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41VQ8wE8DYL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità dell'immagine",
@@ -176,7 +217,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "AUTOFOCUS VELOCE E PRECISO: sfrutta l'AF in 0,02s, Real Time Eye AF e Real Time Tracking per mantenere il tuo soggeto a fuoco in ogni situazione",
+      "PORTALE SEMPRE CON TE: Con il suo design leggero e compatto l'A6100 è ideale per scatti in viaggio e vlogging",
+      "CATTURA I MOMENTI DECISIVI: Fino a 11fps in scatto continuo con AFAE tracking",
+      "CATTURA I SOGGETTI DA DIVERSE ANGOLAZIONI: fotografa il tuo soggetto con semplicità scattando da diverse angolazioni grazie al monitor touch ribaltabile",
+      "IDEALER PER: chi vuole un'ottica compatta per tutti i giorni e vloggers"
+    ],
+    "priceHistory": [
+      {
+        "value": 699,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BDKL1TVX",
@@ -203,10 +257,10 @@
     "title": "Sony Alpha 6700 Fotocamera mirrorless APS-C",
     "brand": "Sony",
     "price": {
-      "value": 1302.98,
+      "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -214,7 +268,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81MtTmppPqL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31J-V46bkbL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità dell'immagine",
@@ -229,6 +283,19 @@
         "Surriscaldamento"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "IMMORTALA I TUOI SOGGETTI Cattura l'azione con scarsa luminosità grazie al sensore Exmor R da 26 MP e il processore BionZ XR. Utilizza i preset regolabili e lo scatto continuo rapido fino a 11 fps",
+      "TRACKING CON L'AI Metti a fuoco i soggetti con l'autofocus basato sull'AI con un rilevamento rapido e preciso. Esplora il bracketing della messa a fuoco per fotografie ad alta risoluzione.",
+      "Riprendi in 4K 30p e slow motion 4k fino a 120p.Funzionalità come la stabilizzazione attiva, S-Cinetone/S-Log3 e Auto Framing,la compensazione del breathing, l'anteprima LUT e il menu Fn video rapido.",
+      "COMPATTA α 6700 è compatta e leggera. Usa lo schermo touch orientabile, un mirino elettronico e una ghiera frontale aggiuntiva. Resiste a polvere e umidità, mettila alla prova in qualsiasi ambiente.",
+      "CONDIVIDI FACILMENTE CON CHIUNQUE Collegati allo smartphone con Creators App per trasferire immagini. Usala come una webcam 4K per riunioni e streaming. Usa Creators Cloud per la produrre con altri."
+    ],
+    "priceHistory": [
+      {
+        "value": 1299,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

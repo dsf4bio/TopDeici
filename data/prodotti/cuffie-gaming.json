@@ -7,8 +7,8 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,7 +16,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71yVhRlcJdL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31QkcAr0k-L._SL500_.jpg",
+    "features": [
+      "Driver da 53 mm per un suono di gioco immersivo: i grandi driver da 53 mm offrono un suono stereo potente e dettagliato che dà vita agli effetti di gioco, ai dialoghi, alla musica e all'audio ambientale per un'esperienza di gioco più coinvolgente su PC e console",
+      "Tessuto traspirante e confortevole per sessioni prolungate: i cuscinetti in tessuto morbido favoriscono la circolazione dell'aria intorno alle orecchie, mentre la vestibilità regolabile e il design leggero aiutano a mantenere il comfort durante lunghe sessioni di gioco, lavoro o intrattenimento",
+      "Microfono omnidirezionale rimovibile per una chat di squadra chiara: il microfono flessibile può essere posizionato più vicino alla bocca per una cattura vocale nitida durante i giochi multiplayer, le chat di Discord, le chiamate online e la comunicazione di squadra, e può essere rimosso quando non è necessario",
+      "Compatibilità cablata da 3,5 mm per tutte le piattaforme di gioco: collegati direttamente a dispositivi compatibili con PS5, PS4, Xbox Series X|S, Xbox One, Nintendo Switch, PC e laptop tramite il jack audio da 3,5 mm. Lo sdoppiatore audio per PC incluso supporta i computer con porte separate per cuffie e microfono",
+      "Comandi integrati semplici e design da gaming rinforzato: regola il volume o disattiva il microfono senza interrompere il gioco grazie ai pratici comandi integrati nel cavo. Una struttura dell'archetto in metallo rinforzato, un cavo intrecciato e una vestibilità regolabile sono progettati per l'uso quotidiano nel gaming"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00SAYCVTQ",
@@ -24,10 +37,10 @@
     "title": "HyperX Cloud II, Cuffie da Gaming, Connessione Cablata a 3,5 mm",
     "brand": "HyperX",
     "price": {
-      "value": 101.55,
+      "value": 94.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -35,7 +48,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61PzYfuwOML._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ZkyS-UhAL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del suono",
@@ -48,26 +61,33 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "CONNESSIONE: jack audio da 3,5 mm con il cavo per le cuffie scollegabile da 1 m, USB-A con cavo scollegabile da 2 m",
+      "TECNOLOGIA: l'audio surround virtual 7.1 è progettato per offrire la qualità migliore durante il gioco, migliorare la riproduzione dell'audio posizionale e percepire meglio gli spazi",
+      "COMANDI: Grazie ai controlli presenti direttamente sul cavo delle cuffie Cloud II Wireless, basta un istante per regolare il volume delle cuffie o disattivare il microfono",
+      "COMPATIBILITÀ: Le cuffie Cloud II Wireless sono compatibili con PC, PS4, PS5, Xbox, Mac e dispositivi mobili, a prescindere da dove giocherai",
+      "DESIGN: L'archetto di resistente alluminio e ricoperto di memory foam, e i cuscinetti auricolari rivestiti in morbida similpelle premium offrono una comodità superiore in ogni dettaglio"
+    ],
+    "priceHistory": [
+      {
+        "value": 94.79,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07MTXLFXV",
     "category": "cuffie-gaming",
     "title": "Logitech G G432 Cuffie Gaming Cablate",
     "brand": "Logitech",
-    "price": {
-      "value": 34.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 29412,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61us2rqFJOS._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Qp31NKnpS._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del suono",
@@ -82,7 +102,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Driver Audio da 50 mm: prova un'esperienza di gioco immersiva e cinematica più coinvolgente con ‎questa cuffia gaming grazie all’audio dettagliato prodotto dai grandi driver da 50 mm",
+      "Cuffie DTS:X 2.0: audio Surround che va oltre i canali 7.1 per individuare i nemici in ‎qualsiasi posizione, con nitidezza. Sentiti al ‎centro dell'azione! Richiede il software Logitech G HUB",
+      "Microfono Flip-to-Mute da 6 mm e Controllo Volume: i tuoi compagni di gioco ti riceveranno forte ‎e chiaro con il grande microfono a braccio da 6 mm. Controllo del volume sulla punta delle dita",
+      "Una Cuffia Con Microfono Per Tutte Le Piattaforme Gaming: per il tuo PC, Mac ‎con DAC USB, cavo 3,5 mm e con console PlayStation 4, Xbox One, Nintendo ‎Switch, dispositivi mobili tramite cavo 3,5 mm",
+      "Gioca Per Ore Con il Massimo Comfort: massima comodità, copriorecchie e fascia per la testa in leggera similpelle deluxe riducono la pressione, ‎e possono ruotare fino a 90 gradi"
+    ]
   },
   {
     "asin": "B086PKMZ21",
@@ -90,10 +117,10 @@
     "title": "Razer BlackShark V2 X - Cuffie da Gioco Esports Cablate",
     "brand": "Razer",
     "price": {
-      "value": 39.99,
+      "value": 39.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -101,7 +128,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/413KJUCu1ML._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del suono",
@@ -115,6 +142,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Driver Razer TriForce da 50 mm per prestazioni audio di alto livello: Il nostro nuovo design proprietario all'avanguardia divide il driver in 3 parti per la regolazione individuale di alti, medi e bassi, producendo un audio più chiaro e brillante con alti più ricchi e bassi più potenti",
+      "Microfono cardioide Razer HyperClear per una migliore acquisizione della voce: Uno schema di ripresa migliorato garantisce più voce e meno rumore, in quanto si assottiglia verso la parte posteriore e i lati del microfono, con il punto di ascolto più facile da posizionare in corrispondenza della bocca grazie al design pieghevole del microfono",
+      "Cancellazione passiva del rumore avanzata per una concentrazione ininterrotta: Che si tratti della folla o del vostro impianto di perforazione, i robusti padiglioni chiusi coprono completamente le orecchie per evitare che il rumore penetri nelle cuffie, mentre i cuscinetti garantiscono una tenuta più stretta per un maggiore isolamento acustico",
+      "Design leggero con cuscinetti in memory foam per un comfort duraturo: Con un peso di soli 240 g, le cuffie sono dotate di un'imbottitura più spessa dell'archetto e di similpelle con cuscinetti auricolari in memory foam per mantenervi in piena forma durante i tornei e gli allenamenti più estenuanti",
+      "Audio surround 7 1 per un audio posizionale preciso: Aumentate la consapevolezza della partita e non lasciate che nulla sfugga alle vostre orecchie con un audio posizionale preciso che vi permette di individuare intuitivamente la provenienza di ogni suono *Disponibile solo su Windows 10 64bit"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -123,10 +167,10 @@
     "title": "Ozeino Cuffie Gaming Wireless per PC/Ps5/Ps4",
     "brand": "Ozeino",
     "price": {
-      "value": 32.99,
+      "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -134,7 +178,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71MtuoeFemL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/413cWZNWwhL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del suono",
@@ -145,7 +189,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "🔀【Doppia Modalità Wireless 2,4GHz + 5,3Bluetooth - Connessione Stabile a Bassa Latenza】Utilizzando la connessione Type-C a latenza ultra bassa da 2,4 GHz e la connessione wireless USB, latenza <30 ms, puoi godere di un funzionamento più fluido e stare al passo con la concorrenza. La modalità Bluetooth delle cuffie gaming è adatta alla maggior parte dei telefoni cellulari, consentendoti di avviare giochi intensi e fluidi in qualsiasi momento.",
+      "🎶 【Immersivo - Bassi e Precisione Migliori】I driver da 50 mm e il wireless lossless da 2,4 GHz ti immergono nel mondo dei giochi, permettendoti di ascoltare call of duty, la leggenda di zelda e i giochi di ruolo. Cattura ogni dettaglio importante nel tuo gioco.",
+      "🔋【Grande Capacità Della Batteria - Totale Libertà Wireless】Fino a più di 30+ ore di durata della batteria per tempi di riproduzione più lunghi. La trasmissione audio wireless 2.4G e la portata di 10 m ti consentono di muoverti liberamente. 3 ore di ricarica rapida, senza preoccupazioni.",
+      "🎧【Design Flessibile e Confortevole - Gioco Senza Sforzo】Le cuffie wireless offrono agli utenti un design intuitivo dei pulsanti ideale per la facilità d'uso. Progettato ergonomicamente, utilizza paraorecchie in pelle proteica + morbida spugna e un fascio di testa più ampio e migliorato per garantire un uso confortevole a lungo.",
+      "✨【Connessione Multifunzione 3 in 1 - Compatibile con Piattaforme Multiple】Le cuffie ps5 wireless offrono tre opzioni di connessione: Bluetooth + trasmettitore USB da 2,4 GHz + cavo audio cablato, garantendo un'ampia compatibilità. Trasmettitore USB 2.4G 2 in 1 adatto per Ps4, Ps5, PC, Switch e dispositivi mobili; Modalità Bluetooth adatta per telefoni cellulari, Mac, laptop, ecc.; Modalità cablata da 3,5 mm supporta xbox."
+    ],
+    "priceHistory": [
+      {
+        "value": 36.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CWS5Q6YJ",
@@ -155,8 +212,8 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -164,7 +221,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/713H2Ht5kkL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31T7J7MupoL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del suono",
@@ -175,7 +232,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Compatibilità Multipiattaforma - Progettate per Xbox Series X o S e Xbox One, PC, PS5 e PS4, funzionano anche ottimamente con i dispositivi mobili",
+      "Altoparlanti di Alta Qualità da 40mm - Altoparlanti over-ear di qualità superiore da 40 mm per un suono di gioco eccezionale. Ti permettono di sentire gli acuti più pungenti e i bassi più tonanti",
+      "Cuscinetti Auricolari Premium - I cuscinetti auricolari rivestiti in pelle sintetica offrono un maggiore comfort, una migliore risposta dei bassi e un migliore isolamento acustico",
+      "Microfono Disattivabile a Levetta ad Alta Sensibilità - Il microfono Turtle Beach, rinomato per la sua alta sensibilità, percepisce la tua voce in modo chiaro e forte, e può essere disattivato sollevandolo",
+      "Comfort Leggero - Il design leggero delle cuffie garantisce il massimo comfort durante le lunghe sessioni di gioco, e include un archetto imbottito e i cuscinetti per gli auricolari"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DGQWNTJT",
@@ -183,10 +253,10 @@
     "title": "Xbox Cuffie Wireless – Xbox Series X/S, Xbox One e dispositivi Windows",
     "brand": "Xbox",
     "price": {
-      "value": 100.99,
+      "value": 108.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -194,7 +264,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/719lM34ythL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41gX--92riL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del suono",
@@ -207,7 +277,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Gioca forte e chiaro con le cuffie Wireless di Xbox, grazie alle funzioni di disattivazione audio automatica e all’isolamento della voce migliorate, che riducono il rumore di fondo per fornirti un audio cristallino su Console, PC o telefono.",
+      "Collegabili al PC o ai dispositivi mobili via Bluetooth per ascoltare musica o chattare durante gli spostamenti. Puoi anche associarle al telefono e alla console contemporaneamente per parlare con un amico sul telefono mentre giochi sulla console.",
+      "Circondati di tecnologie audio spaziali come Windows Sonic, Dolby Atmos e DTS Headphone.",
+      "Ruota i selettori sui padiglioni per regolare il volume e modificare l'equilibrio tra gioco e chat in modo rapido e intuitivo.",
+      "Perfeziona le tue cuffie con l'app Accessori Xbox per un'esperienza audio personalizzata."
+    ],
+    "priceHistory": [
+      {
+        "value": 108.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0D412FWZH",
@@ -215,10 +298,10 @@
     "title": "Turtle Beach Recon 70 - Cuffie da gioco multipiattaforma per PC, PS5",
     "brand": "Turtle Beach",
     "price": {
-      "value": 34.36,
+      "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -226,7 +309,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61DJU+529XL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31aHdKmSiWL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del suono",
@@ -240,7 +323,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Comfort leggero Un design leggero delle cuffie garantisce il massimo comfort durante le sessioni di gioco lunghe ore con una fascia imbottita e cuscinetti auricolari",
+      "Alta sensibilità, microfono flip-to-mute Il rinomato microfono ad alta sensibilità di Turtle Beach raccoglie la tua voce forte e chiara per garantire che i tuoi comandi siano sempre ascoltati. Inoltre, si apre per disattivare l'audio quando non in uso e si fonde con il design dell'auricolare",
+      "Audio surround Ready Ottimizzato per offrire un suono surround coinvolgente con Sony 3D Audio per PS5, Windows Sonic, Dolby Atmos e cuffie DTS: X*. *Dolby Atmos e DTS:X: potrebbero richiedere acquisti aggiuntivi, download di app e hardware supportato",
+      "Cuscinetti auricolari premium I cuscinetti auricolari rivestiti in pelle sintetica offrono un maggiore comfort, una migliore risposta dei bassi e un migliore isolamento acustico",
+      "Compatibilità PC e multipiattaforma Progettato per i giochi su PC, Recon 70 dispone di un cavo di collegamento da 3,5 mm più lungo da 2 m e di uno splitter per PC. Inoltre, funziona anche con PlayStation, Xbox, Nintendo Switch e dispositivi mobili"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DQQT2ZS3",
@@ -248,10 +344,10 @@
     "title": "HyperX Cloud III, Cuffie Gaming Con Cavo, Microfono",
     "brand": "HyperX",
     "price": {
-      "value": 59.99,
+      "value": 83.55,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -259,19 +355,32 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51m2ndTWCZL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31mm0zkx6cL._SL500_.jpg",
+    "features": [
+      "Audio: driver angolati da 53 mm con magneti al neodimio, per un suono chiaro e cristallino, ricco di dettagli, che rende ogni partita e live streaming un’esperienza immersiva e realistica",
+      "Comfort: padiglioni avvolgenti con morbido memory foam e rivestimento in similpelle HyperX, si adattano alla forma dell’orecchio offrendo ore di gioco o streaming senza pressione e senza affaticamento",
+      "Compatibilità: grazie alle connessioni USB-C, USB-A e jack audio da 3,5 mm, si collegano facilmente a PC, console e dispositivi mobili, offrendo massima versatilità senza adattatori e con setup immediato",
+      "Microfono: capsula cardioide staccabile con riduzione del rumore e LED per il mute, registra la voce in modo chiaro e naturale, assicurando dialoghi nitidi e immediati in ogni sessione di gioco",
+      "Praticità: struttura leggera ma robusta, con comandi integrati sul cavo che permettono di regolare volume e microfono in modo rapido e intuitivo, senza interrompere il gioco o la diretta"
+    ],
+    "priceHistory": [
+      {
+        "value": 83.55,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CJ3D6Q6C",
     "category": "cuffie-gaming",
     "title": "Sony INZONE H5 - Cuffie gaming wireless, Suono spaziale a 360 gradi pe",
     "brand": "Sony",
-    "image": "https://m.media-amazon.com/images/I/61AQ0crNdOL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31P93lqhYHL._SL500_.jpg",
     "price": {
-      "value": 89,
+      "value": 127.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -291,6 +400,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "SUONO SPAZIALE A 360° PER IL GAMING: segui i passi del tuo avversario e sii il primo a reagire! L'app 360 Spatial Sound Personaliser mappa questo suono autentico anche sulla forma unica del tuo orecchio.",
+      "ULTRA COMODA: con bassa pressione laterale, reale stabilità, cuscinetti traspiranti e modellamento della testa, il design leggero è realizzato per lunghe sessioni. Scegli tra Nero o Bianco per adattarle al tuo stile.",
+      "PIÙ TEMPO (E MODI) PER GIOCARE: batteria fino a 28 ore, ricarica rapida (10 minuti di ricarica = 3 ore di riproduzione) e supporto per cavo audio da 3,5 mm, gioca più a lungo e connettiti come preferisci!",
+      "MICROFONO BIDIREZIONALE DI ALTA QUALITÀ: sfruttando l'apprendimento automatico dell'AI DNN (Deep Neural Network), il rumore ambientale viene filtrato, in modo che ci le chat vocali siano forti e chiare.",
+      "CONNESSIONE USB WIRELESS A BASSA LATENZA DA 2,4 GHz: con un ritardo ridotto tra l'audio del gioco e l'output che senti, avrai sotto controllo la situazione, con maggiori opportunità di vincere."
+    ],
+    "priceHistory": [
+      {
+        "value": 127.66,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

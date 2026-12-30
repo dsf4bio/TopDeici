@@ -5,10 +5,10 @@
     "title": "Philips Lumea serie 8000, dispositivo di depilazione IPL",
     "brand": "Philips",
     "price": {
-      "value": 492,
+      "value": 417.15,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71ktpG0kB6L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41qYkQOmFLL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Efficacia",
@@ -29,7 +29,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Goditi una pelle liscia a lungo, direttamente a casa tua¹. La confezione potrebbe ancora riportare l'indicazione di 12 mesi.",
+      "Risultati rapidi: Trattamenti solo ogni 2 settimane durante la fase iniziale di 6 settimane, ovvero la metà dei trattamenti rispetto ad altre marche",
+      "Personalizzato con SenseIQ: il sensore SmartSkin rileva il tono della pelle e indica l'intensità luminosa da utilizzare, mentre la nostra app gratuita ti guida passo dopo passo nelle tue sessioni",
+      "4 accessori intelligenti ed ergonomici: gli accessori per viso, corpo, ascelle e zona bikini si adattano perfettamente alle curve del tuo corpo e attivano i programmi più efficaci per ogni zona",
+      "Esclusiva formula brevettata Lumea IPL Smart Pulse: bilanciamento della potenza luminosa, del colore della luce e della durata degli impulsi, per una rimozione dei peli sicura, efficace e delicata; basato su oltre 20 anni di ricerca e sviluppo"
+    ],
+    "priceHistory": [
+      {
+        "value": 417.15,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0G4CPCFT9",
@@ -37,10 +50,10 @@
     "title": "Braun Silk·Expert Pro 5 Epilatore Luce Pulsata, Custodia, Pl5100 Oro",
     "brand": "Braun",
     "price": {
-      "value": 299.99,
+      "value": 395.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -48,7 +61,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81Z0LKSPKUL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41OCfWuUy7L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -61,6 +74,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Epilazione a lunga durata, comodamente da casa*",
+      "Riduzione a lungo termine della ricrescita dei peli. Con la luce pulsata Braun fai un solo acquisto e lo usi tutte le volte che vuoi",
+      "Uso su tutto il corpo**: efficacia clinicamente provata. Con 3 impostazioni e testine dedicate per risultati ottimali su ogni parte del corpo. Include la testina Smart Flex per una copertura totale, anche nelle aree difficili",
+      "Il nostro epilatore luce pulsata più veloce: sessioni per tutto il corpo in 10 min***. Richiede solo 2 sessioni al mese, per 3 mesi****",
+      "Delicato sulla pelle: il nostro sensore di tonalità della pelle legge la tonalità della pelle e regola automaticamente ogni flash per un trattamento sicuro, anche in aree difficili da vedere come la zona intima"
+    ],
+    "priceHistory": [
+      {
+        "value": 395.98,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 549.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -69,10 +99,10 @@
     "title": "Braun Skin I·Expert Epilatore Luce Pulsata Smart, 4 Testine",
     "brand": "Braun",
     "price": {
-      "value": 459.99,
+      "value": 551.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -80,7 +110,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81G1DjfRsVL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51IOsrnckEL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -93,6 +123,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Epilazione a lunga durata, comodamente da casa*",
+      "I migliori risultati in tutta semplicità: l'unica luce pulsata connessa con guida passo passo e monitoraggio personalizzato in tempo reale. Competenza professionale a portata di mano, come avere la tua estetista personale a casa tua",
+      "Uso su tutto il corpo: efficacia clinicamente provata. Con 3 impostazioni e testine dedicate per risultati ottimali su ogni parte del corpo. Include la testina Smart Flex per una copertura totale, anche nelle aree difficili",
+      "Il nostro epilatore luce pulsata più veloce: sessioni per tutto il corpo in 10 min**. Richiede solo 2 sessioni al mese, per 3 mesi***",
+      "Delicato sulla pelle: il nostro sensore di tonalità della pelle legge la tonalità della pelle e regola automaticamente ogni flash per un trattamento sicuro, anche in aree difficili da vedere come la zona intima"
+    ],
+    "priceHistory": [
+      {
+        "value": 551.7,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 849.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -101,10 +148,10 @@
     "title": "Deplite 21J Epilatore Luce Pulsata con Funzione di Raffreddamento",
     "brand": "Deplite",
     "price": {
-      "value": 76.99,
+      "value": 69.48,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -112,7 +159,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61vXPF0TyzL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31BKrLWef6L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Efficacia",
@@ -123,6 +170,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Tecnologia di Raffreddamento Rapido: Raffreddamento istantaneo all’avvio, mantenendo una temperatura stabile di 10–15°C durante l’uso. Mantiene la pelle confortevole e senza fastidi, ideale per zone delicate come ascelle e linea bikini. Perfetto per chi cerca un epilatore luce pulsata domestico facile da usare.",
+      "Energia Regolabile: Dotato di 21J di potenza e 9 livelli di intensità, permette un controllo preciso per diverse aree del corpo — dalle grandi superfici come gambe e schiena alle zone più delicate come labbro superiore o ascelle — ideale come luce pulsata professionale per uso domestico.",
+      "Tecnologia IPL Avanzata: La tecnologia luce pulsata riduce gradualmente la densità dei capelli superflui in cicli di 8 settimane. Con un uso costante, è possibile ottenere fino al 90% di risultati visibili, lasciando la pelle liscia, morbida e piacevole al tatto su braccia, gambe, schiena e zona bikini. Ideale come depilatore laser o epilatore laser donna per risultati duraturi.",
+      "Depilazione rapida per tutto il corpo: Supporta modalità automatica e manuale per un uso versatile: la modalità automatica è ideale per aree grandi come gambe e schiena, mentre la modalità manuale permette un controllo preciso su zone delicate o piccole come ascelle, labbro superiore e linea bikini. L’intero trattamento può essere completato in circa 10 minuti, risparmiando tempo senza compromettere i risultati.",
+      "Onde Rosse Professionali: Emette onde rosse lunghe 600–1200NM per una penetrazione più profonda ed efficace sulle zone con capelli più resistenti. Aiuta a ottenere una pelle liscia a lungo, riducendo la necessità di depilazione frequente."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.48,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.46,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -130,12 +194,12 @@
     "category": "epilatori-luce-pulsata",
     "title": "Epilatore Luce Pulsata con Funzione di Raffreddamento a Ghiaccio, Sche",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/61PLgvo7q3L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41-VmWfIh9L._SL500_.jpg",
     "price": {
-      "value": 77.16,
+      "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -153,19 +217,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Raffreddamento Piacevole per una Sensazione Delicata: L'innovativo funzione di raffreddamento del epilatore Luce Pulsata riduce la temperatura cutanea fino a 8°C, rendendo la depilazione più confortevole e prevenendo irritazioni. Ideale per chi ha la pelle sensibile, questa tecnologia garantisce un'applicazione delicata e sicura, anche con un utilizzo frequente.",
+      "Display LCD Intuitivo e Funzioni: Il chiaro display LCD del epilatore Luce a pulsata semplifica l'uso,mostrando in tempo reale le modalità, le impostazioni e il numero rimanente di impulsi luminosi. Un meccanismo di sicurezza integrato assicura che gli impulsi vengano emessi solo a diretto contatto con la pelle, garantendo un'applicazione sicura e affidabile.",
+      "Potenza Elevata da 21J con Szione Profonda Mirata: Epilatore Luce Pulsata con 9 Livelli di energia regolabili e un'emissione energetica fino a 21J, il dispositivo utilizza una tecnologia a luce rossa avanzata (600-1200 nm) che agisce in profondità sui follicoli piliferi, assicurare una depilazione efficace.",
+      "Modalità Automatica: Epilatore Luce Pulsata oltre alla funzione manuale, la pratica modalità Auto-Glide permette una depilazione rapida e uniforme grazie agli impulsi luminosi automatici. Particolarmente utile per zone ampie come gambe, braccia o schiena, questa funzione completa il trattamento in circa 10 minuti,assicurando una depilazione omogenea e senza interruzioni.",
+      "Design Ergonomico: Epilatore luce pulsata è dotato di un'impugnatura facile da impugnare, di un funzionamento semplice e preciso con un solo pulsante e si adatta a diverse angolazioni, rendendo la depilazione più efficiente."
+    ],
+    "priceHistory": [
+      {
+        "value": 109.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B017BP58KS",
     "category": "epilatori-luce-pulsata",
     "title": "Philips Lumea 7000 Series,dispositivo di epilazione IPL, alternativa a",
     "brand": "Philips",
-    "image": "https://m.media-amazon.com/images/I/71E6v4rIiVL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Ne+joLOgL._SL500_.jpg",
     "price": {
-      "value": 359.17,
+      "value": 349,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -184,6 +261,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Goditi una pelle liscia più a lungo¹: studi clinici dimostrano che Lumea IPL può ridurre efficacemente i peli non solo per 12 mesi, ma fino a 18 mesi! Riduce fino al 92% dei peli dopo sole 3 sedute² e mantiene la pelle liscia per 18 mesi¹. La confezione potrebbe ancora riportare l'indicazione di 12 mesi.",
+      "Trattamento rapido: ogni 2 settimane per iniziare, poi solamente una volta al mese, quindi la metà dei trattamenti rispetto agli altri marchi; per la parte inferiore di entrambe le gambe sono sufficienti 15 minuti",
+      "Personalizza il trattamento: scegli tra cinque impostazioni dell'intensità luminosa per il massimo comfort, mentre l'app Lumea gratuita ti guida passo dopo passo nelle tue sessioni",
+      "3 accessori esclusivi per viso, corpo e zona bikini che funzionano con velocità e precisione; l'accessorio per il viso è dotato di un filtro luce integrato per una maggiore sicurezza",
+      "Esclusiva formula brevettata Lumea IPL Smart Pulse: bilanciamento della potenza luminosa, del colore della luce e della durata degli impulsi, per una rimozione dei peli sicura, efficace e delicata; basato su oltre 20 anni di ricerca e sviluppo"
+    ],
+    "priceHistory": [
+      {
+        "value": 349,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 439.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -192,10 +286,10 @@
     "title": "Philips Lumea 9000 Series, dispositivo di epilazione IPL",
     "brand": "Philips",
     "price": {
-      "value": 483.99,
+      "value": 412.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -203,7 +297,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71bR7iXykPL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41PRfZnhrRL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Efficacia",
@@ -213,38 +307,64 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Goditi una pelle liscia a lungo, direttamente a casa tua¹. La confezione potrebbe ancora riportare l'indicazione di 12 mesi.",
+      "Risultati rapidi: Trattamenti solo ogni 2 settimane durante la fase iniziale di 6 settimane, ovvero la metà dei trattamenti rispetto ad altre marche",
+      "Personalizzato con SenseIQ: il sensore SmartSkin rileva il tono della pelle e indica l'intensità luminosa da utilizzare, mentre la nostra app gratuita ti guida passo dopo passo nelle tue sessioni",
+      "4 accessori intelligenti ed ergonomici: gli accessori per viso, corpo, ascelle e zona bikini si adattano perfettamente alle curve del tuo corpo e attivano i programmi più efficaci per ogni zona",
+      "Esclusiva formula brevettata Lumea IPL Smart Pulse: bilanciamento della potenza luminosa, del colore della luce e della durata degli impulsi, per una rimozione dei peli sicura, efficace e delicata; basato su oltre 20 anni di ricerca e sviluppo"
+    ],
+    "priceHistory": [
+      {
+        "value": 412.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0D45QGV1H",
     "category": "epilatori-luce-pulsata",
     "title": "Philips Lumea Series 9900, dispositivo di epilazione IPL con tecnologi",
     "brand": "Philips",
-    "image": "https://m.media-amazon.com/images/I/713CQ-4uvqL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41dEyAPsOWL._SL500_.jpg",
     "price": {
-      "value": 399.99,
+      "value": 341.24,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 984,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Goditi una pelle liscia a lungo, direttamente a casa tua¹. La confezione potrebbe ancora riportare l'indicazione di 12 mesi.",
+      "Risultati rapidi: Trattamenti solo ogni 2 settimane durante la fase iniziale di 6 settimane, ovvero la metà dei trattamenti rispetto ad altre marche",
+      "Esclusive funzionalità SkinAI in-app: dotato di analizzatore di peli corporei e contatore di flash audio per un'analisi virtuale della pelle e una guida al trattamento personalizzata",
+      "Personalizzato con SenseIQ: il sensore SmartSkin rileva il tono della pelle e indica l'intensità luminosa da utilizzare, mentre la nostra app gratuita ti guida passo dopo passo nelle tue sessioni",
+      "4 accessori intelligenti ed ergonomici: gli accessori per viso, corpo, ascelle e zona bikini si adattano perfettamente alle curve del tuo corpo e attivano i programmi più efficaci per ogni zona"
+    ],
+    "priceHistory": [
+      {
+        "value": 341.24,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0GF1ZGPKZ",
     "category": "epilatori-luce-pulsata",
     "title": "Haarlosy Epilatore Luce Pulsata con 3 IN 1 HR/SC/RA Finestra di 5cm² I",
     "brand": "Haarlosy",
-    "image": "https://m.media-amazon.com/images/I/61r-PPsttTL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31FFe0xolsL._SL500_.jpg",
     "price": {
-      "value": 76.99,
+      "value": 199.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -262,6 +382,15 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "1 case of 25 Packs, 25 Count Total"
+    ],
+    "priceHistory": [
+      {
+        "value": 199.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

@@ -4,12 +4,12 @@
     "category": "aerosol",
     "title": "Air Liquide Healthcare, NEBULA, Sistema Completo per Aeros",
     "brand": "Air Liquide",
-    "image": "https://m.media-amazon.com/images/I/611bHQu9JJL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41uqiXj8KXL._SL500_.jpg",
     "price": {
-      "value": 99.99,
+      "value": 103.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -27,19 +27,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "NEBULA: Nebula è la Soluzione completa per il trattamento delle alte e delle basse vie respiratorie ideale per tutta la famiglia, grazie all'ampolla Nebula Spacer e alla doccia micronizzata Rinowash",
+      "ACCESSORI: Rinowash è la doccia nasale micronizzata che permette il trattamento delle alte vie aeree. Nebula Spacer, con maschera buccale volumetrica, è l'ampolla specifica per il trattamento delle basse vie aeree. É inclusa una maschera naso-bocca pediatrica",
+      "TERAPIA COMPLETA: Nebula è ideale per tutta la famiglia e offre una terapia veloce e precisa per alte e basse vie aeree, con bassa dispersione del farmaco nell'ambiente. Affidabile, resistente, sicuro e completamente Made in Italy",
+      "INDICAZIONI TERAPEUTICHE: Nebula Spacer consente il trattamento di bronchiolite, bronchite, polmonite, asma e fibrosi cistica. Rinowash consente il trattamento di riniti, rinosinusiti, poliposi nasali, adenoiditi e otiti medie",
+      "TERAPIA VELOCE ED EFFICACE: Il trattamento delle basse vie aeree con Nebula Spacer dura solamente pochi minuti in base al farmaco utilizzato. Il trattamento con Rinowash dura meno di due minuti garantendo una rapida terapia"
+    ],
+    "priceHistory": [
+      {
+        "value": 103.5,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B008KWOABK",
     "category": "aerosol",
     "title": "medisana IN 500 inalatore, nebulizzatore a compressore",
     "brand": "medisana",
-    "image": "https://m.media-amazon.com/images/I/61LrrUJLshL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/416UXgvVukL._SL500_.jpg",
     "price": {
-      "value": 39.99,
+      "value": 55.57,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -59,20 +72,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Certificato: l’inalatore con certificazione medica secondo MDD allevia velocemente i dolori in caso di raffreddore o asma.",
+      "Elevata efficacia: l’inalatore nebulizza i principi attivi con l’impiego di una nuova tecnica di compressore ad’aria compressa. Con una finissima nebulizzazione molta efficacia.",
+      "Per giovani e vecchi: il nebulizzatore è adatto sia per gli adulti che per i bambini. Contiene anche accessori supplementari per bambini.",
+      "Tecnologia a ultrasuoni. L’In 500 crea un aerosol microscopicamente fine che trasporta le sostanze in pochi secondi nei posti in cui devono agire.",
+      "Accessori vari: maschera per adulti, maschera per bambini, pezzo di collegamento, adattatore per naso per bambini e adulti, 5 filtri di ricambio, tubo dell’aria di 2 m"
+    ],
+    "priceHistory": [
+      {
+        "value": 55.57,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B006PMXGFS",
     "category": "aerosol",
     "title": "Laica NE2003 Aerosol a Pistone, Adatto ad Ogni Medicinale",
     "brand": "Laica",
-    "image": "https://m.media-amazon.com/images/I/61Zp-H5A8hL._AC_SL500_.jpg",
-    "price": {
-      "value": 59,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41V8vI2zT2L._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 7698,
@@ -91,19 +111,26 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Adatto per il trattamento di disturbi polmonari, tracheiti, bronchiti, sinusiti, allergie e raffreddori. Il funzionamento a pistone permette una nebulizzazione ultrarapida e finissima con la maggior parte dei farmaci, anche quelli oleosi come cortisonici, oli essenziali, sospensioni",
+      "Utilizzabile con tutti i medicinali",
+      "Accessori inclusi : 1 nebulizzatore, 1 maschera adulto, 1 maschera pediatrica, 1 forcella nasale, 1 ampolla, 1 tubo aria, 1 boccaglio, 2 filtri, 1 manuale istruzioni",
+      "Caratteristiche tecniche : compressore a pistone. Alimentazione a rete elettrica 230 V - 50 Hz - 150 VA. Nebulizzazione: 0,35 ml/min",
+      "Pressione d’esercizio: circa 0,6 bar. Capacità ampolla: min. 2 ml, max 12 ml. Peso: 1,2 kg. Dimensioni: 20 x 16 x 11,8 cm. Rumorosità a 1 metro: 58 dB"
+    ]
   },
   {
     "asin": "B07GBFLR3L",
     "category": "aerosol",
     "title": "OMRON C102 Total Nebulizzatore 2 in 1 con Doccia Nasale",
     "brand": "OMRON",
-    "image": "https://m.media-amazon.com/images/I/513TX48dWNL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31KznMcCweL._SL500_.jpg",
     "price": {
-      "value": 66,
+      "value": 65,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -123,19 +150,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Soluzione 2 in 1: il nebulizzatore con doccia nasale allevia diversi sintomi e malattie respiratorie con un'efficace deposizione dei farmaci nei polmoni, aiutando a respirare liberamente tutto l'anno",
+      "Trattamento preventivo: la doccia nasale pulisce la cavità nasale per eliminare eventuali germi e allergeni e contemporaneamente allevia i sintomi che accompagnano raffreddore, allergie o sinusite",
+      "Deposizione efficiente dei farmaci: il nebulizzatore somministra i farmaci ai polmoni per trattare in modo efficace le patologie delle vie aeree inferiori, come bronchite, bronchiolite, asma e tosse",
+      "Utilizzabile con molti farmaci: compatibile con un'ampia varietà di farmaci o con soluzione fisiologica, il nebulizzatore ha una capacità di 10-12 ml",
+      "Articolo consegnato: 1 x C102 Total Nebulizzatore, ampolla nebulizzatrice, doccia nasale, adattatore, boccaglio, maschere per adulti e bambini, tubo dell’aria, filtro aria (installato), manuale"
+    ],
+    "priceHistory": [
+      {
+        "value": 65,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08N7KJVDS",
     "category": "aerosol",
     "title": "LAICA NE2014 Nebulizzatore per Aerosolterapia - A Pistone",
     "brand": "Laica",
-    "image": "https://m.media-amazon.com/images/I/71oQYz8IfYL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41W7gHYjPmL._SL500_.jpg",
     "price": {
-      "value": 37.54,
+      "value": 41.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -156,19 +196,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Aerosolterapia Efficace – L’apparecchio Laica NE2014 a pistone garantisce una nebulizzazione finissima, trasformando i farmaci liquidi in micro-goccioline facilmente inalabili che raggiungono anche le zone più profonde delle vie respiratorie.",
+      "Compatibile con Tutti i Farmaci – Utilizzabile con qualsiasi medicinale, inclusi corticosteroidi, oli essenziali, soluzioni oleose e sospensioni.",
+      "Ampolla Regolabile con Supporto – Dotata di ampolla a flusso regolabile e pratico supporto, per un utilizzo comodo e personalizzabile.",
+      "Kit Completo per la Famiglia – Contiene 1 nebulizzatore, 1 maschera adulto, 1 maschera pediatrica, 1 forcella nasale, 1 ampolla, 1 tubo aria, 1 boccaglio, 5 filtri e manuale di istruzioni, adatto a tutta la famiglia.",
+      "Qualità Affidabile Laica – Prodotto compatto, resistente e semplice da usare, ideale per la cura quotidiana delle vie respiratorie a casa."
+    ],
+    "priceHistory": [
+      {
+        "value": 41.93,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B093HWGFYT",
     "category": "aerosol",
     "title": "OMRON X105 Advanced aerosol a compressore all-in-one adult",
     "brand": "OMRON",
-    "image": "https://m.media-amazon.com/images/I/51TIT6riLAL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31PpBVa4h8L._SL500_.jpg",
     "price": {
       "value": 92.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -186,19 +239,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Apparecchio aerosol MADE IN ITALY",
+      "UN NEBULIZZATORE PER TUTTA LA FAMIGLIA: L'aerosol bambini comodo da usare per bambini e adulti e resistente all’uso intensivo da parte di più membri della famiglia",
+      "PREVIENE LA DISPERSIONE DEL FARMACO: Grazie alla Advanced Valve Technology (AVT) del nebulizzatore aerosol impedisce al farmaco di disperdersi durante l’inalazione e l’espirazione",
+      "TRATTAMENTO EFFICACE DELLE BASSE VIE RESPIRATORIE: Macchina aerosol adulti eroga il farmaco ai polmoni trattando in modo efficace malattie quali bronchite o semplicemente tosse",
+      "FACILE DA PULIRE: Il nebulizzatore di OMRON si smonta facilmente per agevolare la pulizia e la manutenzione"
+    ],
+    "priceHistory": [
+      {
+        "value": 92.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00BLISKZW",
     "category": "aerosol",
     "title": "Beurer IH 21 Aerosol Ad Aria Compressa Con Accessori Compl",
     "brand": "Beurer",
-    "image": "https://m.media-amazon.com/images/I/51vOiWYi6gL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ThscA3WGL._SL500_.jpg",
     "price": {
-      "value": 39.9,
+      "value": 35.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -218,19 +284,29 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Tempo di inalazione breve, disinfettabile. Prodotto medicale. Alimentazione dalla rete elettrica",
+      "Vano porta accessori. Accessori completi: boccaglio, erogatore nasale, mascherina adulto, mascherina per bambini, nebulizzatore con tubo per aria compressa extra lungo e 10 filtri"
+    ],
+    "priceHistory": [
+      {
+        "value": 35.49,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00THNHNE2",
     "category": "aerosol",
     "title": "OMRON A3 Complete 3 in 1 Nebulizzatore per aerosol Indicat",
     "brand": "OMRON",
-    "image": "https://m.media-amazon.com/images/I/514m-pedL7L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31z883gbD4L._SL500_.jpg",
     "price": {
       "value": 86.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -250,19 +326,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Nebulizzatore per aerosol indicato per un’ampia gamma di malattie respiratorie, dal comune raffreddore, alle infezioni o allergie, all’asma o alla BPCO",
+      "Per avviare facilmente la terapia delle vie aeree superiori, medie o inferiori, è sufficiente sollevare e ruotare la testa 3 in 1 dell’esclusivo kit per aerosol",
+      "Terapia rapida ed efficace erogata in soli cinque minuti",
+      "Adatto per l’utilizzo da parte di bambini o adulti",
+      "Il nebulizzatore per aerosol è dotato di una serie completa di accessori comprendenti kit nebulizzatore regolabile 3 in 1, mascherina pediatrica, mascherina adulti, boccaglio, forcella nasale, tubo aria, tre filtri aria e custodia"
+    ],
+    "priceHistory": [
+      {
+        "value": 86.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0864Z63HW",
     "category": "aerosol",
     "title": "OMRON X101 Easy aerosol per adulti e bambini, compatto e f",
     "brand": "OMRON",
-    "image": "https://m.media-amazon.com/images/I/61aTa7GWRLL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31uaq4+6IQL._SL500_.jpg",
     "price": {
-      "value": 39.99,
+      "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -283,19 +372,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Facile da usare: L’Aerosol portatile silenzioso OMRON X101 Easy è semplice da usare e da pulire, ideale per bambini e adulti",
+      "Efficace: I nostri Aerosol portatile per adulti e bambini offrono un trattamento efficiente per bronchite, allergie e raffreddore",
+      "Adatto ai bambini: L’Aerosol bambini è dotato di maschere e accessori specifici per una nebulizzazione delicata e sicura",
+      "Completo: Questo Aerosol portatile viene fornito con kit nebulizzatore, bocchettone e nasale, e filtri dell’aria, adatto all’uso con farmaci o soluzioni saline",
+      "Trattamento efficace: Grazie a un compressore, l’Aerosol portatile trasforma il principio attivo in un fine aerosol facilmente inalabile che trasporta efficacemente il farmaco ai polmoni"
+    ],
+    "priceHistory": [
+      {
+        "value": 44.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B008LVM57Q",
     "category": "aerosol",
     "title": "Air Liquide Healthcare, BIMBONEB, Apparecchio per Aerosolt",
     "brand": "Air Liquide",
-    "image": "https://m.media-amazon.com/images/I/61viDQCr4yL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31sPhlkZdJL._SL500_.jpg",
     "price": {
-      "value": 97.62,
+      "value": 89.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -315,6 +417,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "BIMBONEB: È la Soluzione ottimale per la terapia inalatoria topica nella prima infanzia. Completo di due ampolle specifiche per le alte e basse vie aeree, che agiscono in modo localizzato nel trattamento delle malattie respiratorie",
+      "ACCESSORI: Bimboneb è dotato di due dispositivi: Rinowash, la doccia nasale che permette il trattamento terapeutico delle cavità nasali; Perfecta, l'ampolla doppio Venturi con maschera pediatrica specifica per le basse vie respiratorie",
+      "MATERIALI SICURI E DUREVOLI: Il suo design arrotondato lo rende adatto ad un utilizzo sicuro da parte dei bambini. Realizzato con materiali di alta qualità Made in Italy, che garantiscono resistenza e lunga durata",
+      "INDICAZIONI TERAPEUTICHE: Perfecta consente il trattamento di bronchiolite, bronchite, polmonite, asma e fibrosi cistica. Rinowash consente il trattamento di riniti, rinosinusiti, poliposi nasali, adenoiditi e otiti medie",
+      "TERAPIA VELOCE ED EFFICACE: Il trattamento delle basse vie aeree con Perfecta dura solamente pochi minuti in base al farmaco utilizzato. Il trattamento con Rinowash, adatto sia a bambini che adulti, dura meno di due minuti"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.66,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

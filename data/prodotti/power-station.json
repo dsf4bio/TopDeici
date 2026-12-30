@@ -4,31 +4,32 @@
     "category": "power-station",
     "title": "Anker SOLIX C1000 Gen 2 Stazione di Energia Portatile, Gen",
     "brand": "Anker",
-    "image": "https://m.media-amazon.com/images/I/71aAx+p6J9L._AC_SL500_.jpg",
-    "price": {
-      "value": 529.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41r7WZizTYL._SL500_.jpg",
     "rating": {
       "average": 4.7,
       "count": 1595,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Ricarica ultraveloce in 49 minuti: grazie alla tecnologia HyperFlash aggiornata, si ricarica completamente a 1600W. Attivabile tramite l’app Anker.",
+      "Uscita da 2000W tramite 9 porte: con 2000W di potenza continua, 3000W di picco e capacità di 1024Wh, puoi alimentare fino a 9 dispositivi in qualsiasi momento.",
+      "Compatta e portatile: facile da trasportare, riporre e spostare. La C1000 Gen 2 è il 14% più piccola e l’11% più leggera rispetto a modelli simili.",
+      "10 anni di InfiniPower: progettata per durare un decennio di utilizzo quotidiano. Dopo 4000 cicli, la batteria mantiene almeno l’80% della capacità.",
+      "Ricarica solare in 1,8 ore: vai completamente off-grid con energia sostenibile. Collega fino a 600W (60V max) di pannelli solari e ricarica completamente in appena 1,8 ore."
+    ]
   },
   {
     "asin": "B0DRFZ8C31",
     "category": "power-station",
     "title": "BLUETTI Elite 200 V2 Centrale Elettrica Portatile con Batt",
     "brand": "BLUETTI",
-    "image": "https://m.media-amazon.com/images/I/71VcVW8U7AL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51-34lxNq7L._SL500_.jpg",
     "price": {
-      "value": 899,
+      "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -47,82 +48,115 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "[Energizza il tuo viaggio] - Con una capacità di 2073,6Wh e un'uscita AC da 2600W (5200W di picco), Elite 200 V2 alimenta fino a 7 dispositivi contemporaneamente. Ultra compatto e ideale per il campeggio, i viaggi in auto e il backup a casa.",
+      "[Durata di vita di 17 anni] - Grazie alle batterie LFP auto-grade con oltre 6000 cicli, Elite 200 V2 ha una durata 12 volte superiore. La protezione multistrato garantisce un funzionamento sicuro anche a temperature estreme.",
+      "[Ricarica rapida] - Dotato di tecnologia TurboBoost e moduli MPPT integrati, questo dispositivo si ricarica fino all'80% in soli 45 minuti con una doppia ricarica CA e CC, massimizzando l'efficienza ovunque ci si trovi.",
+      "[Tutto in uno] - Consuma poca energia e garantisce prestazioni prolungate. L'app aggiornata offre un controllo intuitivo e informazioni sull'alimentazione in tempo reale per garantire un funzionamento regolare.",
+      "[Cosa Ottieni] - BLUETTI Elite 200 V2 Centrale Elettrica Portatile, cavo di ricarica AC, vite di messa a terra, manuale d'uso."
+    ],
+    "priceHistory": [
+      {
+        "value": 1299,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0GY4TQ2P8",
     "category": "power-station",
     "title": "Anker SOLIX S2000 Stazione energia portatile, 2000Wh, 1500",
     "brand": "Anker",
-    "image": "https://m.media-amazon.com/images/I/71Ymie-9l5L._AC_SL500_.jpg",
-    "price": {
-      "value": 699.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41DQwZQuGmL._SL500_.jpg",
     "rating": {
       "average": 4.7,
       "count": 485,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "𝐀𝐮𝐭𝐨𝐧𝐨𝐦𝐢𝐚 𝐟𝐚𝐦𝐢𝐥𝐢𝐚𝐫𝐞 𝐟𝐢𝐧𝐨 𝐚 𝟐𝟒 𝐨𝐫𝐞 : con un consumo in standby di soli 10 W e un'efficienza superiore del 10%, questa stazione di ricarica funziona il 20% più a lungo rispetto ad altri sistemi da 2 kWh, garantendo energia alla tua famiglia per un'intera giornata.",
+      "𝐋𝐚 𝐬𝐭𝐚𝐳𝐢𝐨𝐧𝐞 𝐝𝐢 𝐫𝐢𝐜𝐚𝐫𝐢𝐜𝐚 𝐝𝐚 𝟐 𝐤𝐖𝐡 𝐩𝐢ù 𝐩𝐢𝐜𝐜𝐨𝐥𝐚 𝐞 𝐥𝐞𝐠𝐠𝐞𝐫𝐚 : Il 30% più piccola e il 25% più leggera rispetto alla media del settore, questa stazione di ricarica misura solo 20,8 × 28,2 × 32,33 cm e pesa appena 16,2 kg.",
+      "𝐁𝐚𝐭𝐭𝐞𝐫𝐢𝐚 𝐋𝐅𝐏 𝐝𝐚 𝟏𝟎.𝟎𝟎𝟎 𝐜𝐢𝐜𝐥𝐢 : alimentata da celle LFP da 314 Ah, l'S2000 ha una durata di 15 anni, equivalente a 10.000 cicli di ricarica.",
+      "𝟔 𝐦𝐨𝐝𝐚𝐥𝐢𝐭à 𝐝𝐢 𝐫𝐢𝐜𝐚𝐫𝐢𝐜𝐚 : Supporta fino a 400 W di ingresso solare. Ricarica tramite CA + solare, presa a muro, generatore, pannelli solari, caricabatterie per alternatore o presa per auto, sempre e Xovunque.",
+      "𝐀𝐥𝐢𝐦𝐞𝐧𝐭𝐚 𝐢𝐥 𝟗𝟗% 𝐝𝐞𝐠𝐥𝐢 𝐞𝐥𝐞𝐭𝐭𝐫𝐨𝐝𝐨𝐦𝐞𝐬𝐭𝐢𝐜𝐢 𝐞𝐬𝐬𝐞𝐧𝐳𝐢𝐚𝐥𝐢 : la potenza continua di 1500 W e la potenza di picco di 3000 W mantengono in funzione quasi tutti gli elettrodomestici essenziali."
+    ]
   },
   {
     "asin": "B0HK3LH1YR",
     "category": "power-station",
     "title": "Anker SOLIX S2 Centrale elettrica portatile con pannello s",
     "brand": "Anker",
-    "image": "https://m.media-amazon.com/images/I/718iozLVEDL._AC_SL500_.jpg",
-    "price": {
-      "value": 1099.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41IZwHHJkQL._SL500_.jpg",
     "rating": {
       "average": 4.7,
       "count": 485,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "𝐁𝐚𝐜𝐤𝐮𝐩 𝐝𝐨𝐦𝐞𝐬𝐭𝐢𝐜𝐨 𝐟𝐢𝐧𝐨 𝐚 𝟐𝟒 𝐨𝐫𝐞 : Con una capacità di 2.010Wh e un'efficienza energetica avanzata, Anker SOLIX S2000 mantiene alimentati i dispositivi essenziali durante blackout, emergenze e uso quotidiano.",
+      "𝐀𝐥𝐢𝐦𝐞𝐧𝐭𝐚 𝐪𝐮𝐚𝐬𝐢 𝐭𝐮𝐭𝐭𝐢 𝐢 𝐝𝐢𝐬𝐩𝐨𝐬𝐢𝐭𝐢𝐯𝐢 𝐞𝐬𝐬𝐞𝐧𝐳𝐢𝐚𝐥𝐢 : Con una potenza continua di 1.500W e una potenza di picco di 3.000W, S2000 offre energia affidabile per elettrodomestici, dispositivi esterni e apparecchi ad alta potenza.",
+      "𝐁𝐚𝐭𝐭𝐞𝐫𝐢𝐚 𝐋𝐢𝐅𝐞𝐏𝐎𝟒 𝐚 𝐥𝐮𝐧𝐠𝐚 𝐝𝐮𝐫𝐚𝐭𝐚 𝐝𝐚 𝟏𝟎.𝟎𝟎𝟎 𝐜𝐢𝐜𝐥𝐢 : Grazie alla tecnologia LiFePO4, S2000 offre fino a 10.000 cicli di ricarica per prestazioni affidabili e durature.",
+      "𝐂𝐞𝐧𝐭𝐫𝐚𝐥𝐞 𝐞𝐥𝐞𝐭𝐭𝐫𝐢𝐜𝐚 𝐩𝐨𝐫𝐭𝐚𝐭𝐢𝐥𝐞 𝐝𝐚 𝟐𝐤𝐖𝐡 𝐜𝐨𝐦𝐩𝐚𝐭𝐭𝐚 : Progettata per offrire grande capacità in un formato portatile, S2000 è ideale per casa, attività all'aperto ed emergenze.",
+      "𝐒𝐨𝐥𝐮𝐳𝐢𝐨𝐧𝐞 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐚 𝐜𝐨𝐧 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐨𝐫𝐞 𝐬𝐨𝐥𝐚𝐫𝐞 : Include un pannello solare da 400W e supporta fino a 400W di ingresso solare per una ricarica rinnovabile fuori rete."
+    ]
   },
   {
     "asin": "B0DB1T34X5",
     "category": "power-station",
     "title": "Jackery Centrale elettrica portatile Explorer 1000 v2, 150",
     "brand": "Jackery",
-    "image": "https://m.media-amazon.com/images/I/71YOnMPE8vL._AC_SL500_.jpg",
-    "price": {
-      "value": 449,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41nrFJVhLWL._SL500_.jpg",
     "rating": {
       "average": 4.7,
       "count": 410,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Stazione elettrica durevole di nuova generazione: Jackery Explorer 1000 v2 ha una ricarica 7 volte più veloce rispetto all'Explorer 1000 precedente, dotata di un'uscita CA forte di 1500 W, una potenza di uscita aumentata del 50%, garantisce l'alimentazione ovunque ti portino le avventure.",
+      "【Potente ma compatto】Dotata di un'uscita CA da 1500 W e di un picco di sovratensione da 3000 W, E1000 V2 stazione di alimentazione portatile alimenta diversi dispositivi, tra cui condizionatori, frigoriferi e pentole elettriche. La porta USB-C PD (ingresso e uscita) garantisce una velocità di ricarica rapida Con le dimensioni 32,7 x 22,4 x 24,7 cm, il suo design compatto ospita una capacità sostanziale di 1070Wh - offrendo più potenza in un formato più piccolo.",
+      "【Progettato per la versatilità】Dotato di 2 porte USB-C, 1 porta USB-A, 1 porta CC per auto e 2 porte CA, con luci LED, questo generatore solare Explorer 1000 V2 è in grado di caricare più dispositivi contemporaneamente, soddisfacendo le esigenze energetiche in vari scenari. Con una costruzione leggera di soli 11 kg e una maniglia ergonomica, è un ottimo compagno per il campeggio all'aperto, i viaggi in auto o le emergenze.",
+      "【Batteria LFP durevole】Con una durata di vita 4 volte più lunga e dopo 4000 cicli, E1000 V2 mantiene ancora il 70% della sua capacità originale Grazie alla protezione BMS, può monitorare e gestire in tempo reale lo stato della batteria per prevenire il surriscaldamento, il sovraccarico e altre condizioni anomale, nonché per prolungare la durata della batteria.",
+      "Controllo intelligente tramite APP: passa senza intoppi tra diverse modalità di ricarica con Jackery APP, attiva la modalità di superricarica di emergenza: ricarica da 0 a 100% solo in 1 ora Utilizza la ricarica rapida di 1,7 ore o la ricarica notturna silenziosa di 30dB di 5 ore per una salute e prestazioni ottimali della batteria. Gli aggiornamenti sul consumo energetico sono forniti con l'applicazione, e sono disponibili impostazioni personalizzate e personalizzabili come la modalità di risparmio energetico."
+    ]
   },
   {
     "asin": "B0DFPW2Y2C",
     "category": "power-station",
     "title": "EcoFlow Centrale elettrica portatile DELTA 3 Plus, 1024Wh",
     "brand": "EcoFlow",
-    "image": "https://m.media-amazon.com/images/I/61zFEkVvTzL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31mG6LFj3WL._SL500_.jpg",
     "price": {
       "value": 749,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
       "count": 246,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
+    },
+    "features": [
+      "[Ricarica ultra rapida, 0-100% in 56 minuti] Con un ingresso CA da 1.500 W, raggiunge un livello di carica dell’80% in soli 40 minuti e si ricarica dallo 0 al 100% in 56 minuti. Con la ricarica solare, raggiunge l’80% in 1 ora e il 100% in 70 minuti. L’alternatore da 800 W ricarica DELTA 3 Plus fino all’80% in 1 ora e completamente in 1,3 ore. Utilizzando il generatore intelligente EcoFlow, si ricarica all’80% in 40 minuti e al 100% in 56 minuti. La ricarica ibrida (CA + solare) garantisce la stessa ricarica rapida.",
+      "[Fino a 2.400 W, alimenta il 99% degli elettrodomestici] Grazie alle diverse interfacce di cui è dotata, è in grado di alimentare fino a 11 dispositivi contemporaneamente. Ciò la rende una soluzione ideale per le emergenze. La tecnologia X-Boost permette di supportare senza interruzioni gli apparecchi resistivi con un fabbisogno energetico superiore a 2.400 W.",
+      "[Sistema di gestione intelligente dell’energia] L’app fornisce avvisi di maltempo e interruzioni di corrente previsti nelle successive 12 ore, promemoria per stoccaggio/batteria in esaurimento e una dashboard con dati dettagliati sull’utilizzo. Puoi regolare la velocità di ricarica, impostare programmi di alimentazione e attivare la modalità di risparmio energetico. La modalità avanzata TOU (tempo di utilizzo) calcola automaticamente i possibili risparmi e ottimizza gli orari di carica e scarica.",
+      "[Funzionamento ultra silenzioso e protezione con gruppo di continuità con tempo di commutazione di 10 ms] La tecnologia X-Quiet garantisce livelli di rumorosità bassissimi, pari ad appena 30 dB al di sotto dei 600 W e 40 dB a 1.200 W. Ciò la rende una soluzione perfetta da usare in tenda oppure a casa senza disturbare il riposo notturno. DELTA 3 Plus funge da vero e proprio gruppo di continuità con un tempo di commutazione di 10 ms, offrendo così una soluzione ideale per NAS, server, sistemi POS e backup di importanza critica, dato che impedisce la perdita di dati in caso di arresti improvvisi.",
+      "[Durevole e affidabile per 10 anni] Dotata di celle (LFP) LiFePO4, la power station offre 4.000 cicli prima di scendere a una capacità dell’80%, garantendo una durata del 25% maggiore rispetto agli standard del settore. Il pacco batteria IP65 assicura una tripla protezione: batteria LFP, alloggiamento con grado di protezione IP65 e un sistema di gestione della batteria (BMS) avanzato."
+    ],
+    "priceHistory": [
+      {
+        "value": 749,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 805,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -130,12 +164,12 @@
     "category": "power-station",
     "title": "FOSSiBOT F2400 Centrale elettrica portatile con Pannello 2",
     "brand": "FOSSiBOT",
-    "image": "https://m.media-amazon.com/images/I/61tshOUwY4L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31QTCN2To7L._SL500_.jpg",
     "price": {
-      "value": 909,
+      "value": 929,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -155,20 +189,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "✅ Grande capacità & Alta potenza | La centrale elettrica portatile F2400 integra un generatore solare a 2048Wh/2400W (640000mAh) con 3 prese AC, 6 USB e 4 uscite DC. Alimenta tutti i dispositivi: cuociriso, bollitore, asciugacapelli, forni elettrici, frigoriferi e utensili ad alta potenza per uso domestico/esterno.",
+      "✅ Ricarica completa in solo 1,5 ore | Questo generatore solare e power station adopta tecnologia di ricarica rapida 1100W: con pannelli solari 500W totali, carica a fondo in 1,5h (efficienza superiore ai modelli tradizionali). Da singola presa AC, la centrale elettrica portatile raggiunge la carica completa in 2h.",
+      "✅ Batteria LiFePO4 ad alta sicurezza | La centrale elettrica portatile è equipaggiata con batteria LFP (stessa dei veicoli elettrici) con 3500+ cicli di carica/scarica (uso per ~10 anni). Il BMS integrato garantisce protezione da sovracarica, sovratensione e cortocircuito al power station e generatore solare.",
+      "✅ Regolazione intelligente del flusso di ingresso | La power station e generatore solare dispongono di 5 livelli di protezione ingresso (300W/500W/700W/900W/1100W) con regolazione libera della velocità di ricarica. Mantiene la tensione costante, protegge la centrale elettrica portatile e tutti i dispositivi collegati da danni.",
+      "✅ 13 porte multiuso con protezione silicone | Questa power station (centrale elettrica portatile 2048Wh) offre 13 porte totali: 3×AC, 4×USB-C (3×20W+1×100W), 2×USB-A QC3.0, presa accendisigari 12V/10A, XT-60 12V/25A, 2×DC5521 12V/3A. Ogni porta ha una copertura silicone anti-polvere/umidità."
+    ],
+    "priceHistory": [
+      {
+        "value": 929,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0F9PKNWS1",
     "category": "power-station",
     "title": "BLUETTI Elite 100 V2 Centrale Elettrica Portatile, LFP Bat",
     "brand": "BLUETTI",
-    "image": "https://m.media-amazon.com/images/I/71mZnY45RhL._AC_SL500_.jpg",
-    "price": {
-      "value": 499,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31P5ROa5O1L._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 421,
@@ -185,39 +226,53 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "[Alimenta 9 Dispositivi] - Con una capacità di 1024Wh, la stazione di alimentazione portatile Elite 100 V2 fornisce 1800W di potenza in uscita CA (2700W Lifting Power) e 9 porte, ideale per campeggio all'aperto, camper e lavoro da remoto.",
+      "[35% Più Piccolo, 30% Più Leggero] - Elite 100 V2 pesa 11,5kg ed è compatto, con volume di 17 litri. Si impugna con una sola mano grazie alla maniglia nascosta, per un facile trasporto, dall'ufficio di casa al campeggio, fino alla baita fuori rete.",
+      "[Ricarica Completa Rapida in 70 Minuti] - Ricarica la stazione di alimentazione in soli 70 minuti tramite energia solare da 1000W o ricarica CA da 1200W. La ricarica dal veicolo può essere 6 volte più veloce con il opzionale Charger 1.",
+      "[Backup di Emergenza Affidabile] - Elite 100 V2 commuta istantaneamente durante un'interruzione di corrente, proteggendo il router WiFi e il PC dallo spegnimento. Funziona anche silenziosamente a 30 dB, livello di libreria.",
+      "[Cosa Ottieni] - BLUETTI Elite 100 V2 centrale elettrica portatile, vite di messa a terra, manuale utente."
+    ]
   },
   {
     "asin": "B0CD1ZYLFP",
     "category": "power-station",
     "title": "AFERIY P210 Power Station 2400W Picco 4800W Centrale Elett",
     "brand": "AFERIY",
-    "image": "https://m.media-amazon.com/images/I/71CCbR9JOTL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41UT2B2Ic3L._SL500_.jpg",
     "price": {
-      "value": 709,
+      "value": 729,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
       "count": 115,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "[Grande capacità e potenza di picco 4800W] Stazione di energia portatile AFERIY AF-P210 da 2048Wh, potenza AC continua 2400W con picco 4800W. Inverter a pura onda sinusoidale. Potenza di ingresso CA regolabile su 5 livelli (300W-1100W), evita il salto dell’interruttore nelle abitazioni italiane con impianti datati. 13 uscite simultanee, tra cui USB‑C PD 100W, XT60, DC e prese AC, per alimentare frigoriferi, trapani, fornelli a induzione e molti altri dispositivi. Ideale per backup domestico blackout, camper e campeggio.",
+      "[Ricarica ultraveloce in 1,5 ore] 4 modalità di ricarica: ricarica combinata CA 1100W + pannello solare max 500W (MC4‑XT90), carica completa in 1,5 ore. Solo ricarica CA domestica: piena carica in 2 ore. Supporta anche ricarica da presa auto o pannello solare singolo. MPPT integrato per sfruttare al massimo l’energia solare, funzione pass‑through: puoi usare dispositivi durante la ricarica.",
+      "[Funzione UPS <10 ms per emergenze domestiche] In caso di blackout o calo di tensione, passa automaticamente all’alimentazione a batteria in meno di 10 ms. Protege PC, router, frigoriferi e apparecchi medici, evitando perdite dati e interruzioni di servizio. Perfetto per smart working e backup energetico domestico affidabile.",
+      "[Batteria LiFePO4 SuperSafe e BMS avanzato] Batteria LiFePO4, conserva oltre l’85% della capacità originale dopo oltre 4000 cicli di carica/scarica. Sistema BMS protegge da surriscaldamento, basse temperature, sovraccarico e cortocircuito. Funzionamento stabile tra -10°C e 40°C, rumorosità inferiore a 30dB. Ampio display LED e luce SOS a 3 modalità. Peso 22 kg, dimensioni 39,8×28×31,5 cm.",
+      "[APP, certificazioni e garanzia 7 anni] Monitoraggio e programmazione ricarica a tariffa ridotta tramite APP AFERIY. Certificazioni CE, UL, FCC, RoHS, TELEC, UN38.3. Include una garanzia di 7 anni e assistenza tecnica a vita.Contenuto confezione: 1×Stazione AF-P210, cavo CA UE, cavo MC4‑XT90, manuale utente, scheda garanzia. Nota: pannello solare non incluso."
+    ],
+    "priceHistory": [
+      {
+        "value": 729,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0FL7KYX16",
     "category": "power-station",
     "title": "BLUETTI Elite 30 V2 Stazione di Energia Portatile (Nero)",
     "brand": "BLUETTI",
-    "image": "https://m.media-amazon.com/images/I/71pPzWHeGKL._AC_SL500_.jpg",
-    "price": {
-      "value": 198.55,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/4179vO+9NcL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 213,
@@ -234,6 +289,13 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "[Leggero e Portatile] - Con un inverter CA da 600W, una batteria LiFePO4 da 288Wh e 8 prese, pesa solo 4,5 kg. È un compagno eccellente per il campeggio all'aperto, i viaggi su strada o le emergenze domestiche.",
+      "[Ricarica AC in 70 Minuti] - Elite 30 V2 supporta 8 metodi di ricarica, tra cui AC, solare, auto e altro. Si adatta a vari scenari e si ricarica dallo 0% al 100% in soli 70 minuti, senza danneggiare la batteria.",
+      "[Potenza oltre ogni Limite] - Potenza di sollevamento di 1500W, che può alimentare facilmente piccoli apparecchi di riscaldamento elettrici come bollitori e tostapane, ampliando notevolmente le possibilità di utilizzo.",
+      "[UPS Affidabile] - In caso di interruzione di corrente di emergenza, la modalità UPS commuta in modo fluido in soli 10 ms, praticamente senza che si accorga di nulla. La modalità UPS salvaguarda ogni momento critico, offrendo maggiore stabilità e tranquillità.",
+      "[Ricarica Solare] - Gli accessori standard dell'Elite 30 V2 non includono un cavo di ricarica solare. Se è necessario ricaricare con un pannello solare da 100W o 200W, sarà necessario acquistare un cavo di ricarica solare aggiuntivo."
+    ]
   }
 ]

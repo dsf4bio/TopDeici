@@ -4,19 +4,13 @@
     "category": "controller",
     "title": "Nintendo Switch: Pro Controller, Nero",
     "brand": "Nintendo",
-    "price": {
-      "value": 55.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 53850,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61xhzvDIRKL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41AeveS2JGL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Comfort",
@@ -29,7 +23,12 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Mario, Luigi e Toad sono tutti qui, e se non bastasse, anche Ruboniglio e Toadette si uniscono al divertimento",
+      "Per giocare basta un solo Joy-Con per ogni giocatore Scopri 164 livelli insieme a un massimo di tre amici, quando e dove vuoi",
+      "Per giocare basta un solo Joy-Con per ogni giocatore Scopri 164 livelli insieme a un massimo di tre amici, quando e dove vuoi"
+    ]
   },
   {
     "asin": "B0F3JR79YY",
@@ -37,10 +36,10 @@
     "title": "Nintendo Switch 2 Pro Controller ​",
     "brand": "Nintendo",
     "price": {
-      "value": 74.99,
+      "value": 74.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -48,7 +47,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61i4WR7HNFL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/314IRx0UI2L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -60,6 +59,21 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Integra un pulsante C, per avviare GameChat",
+      "Sul retro ci sono i nuovi pulsanti GL & GR, che è possibile assegnare a pulsanti già esistenti",
+      "Include anche una presa audio"
+    ],
+    "priceHistory": [
+      {
+        "value": 74.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -67,13 +81,7 @@
     "category": "controller",
     "title": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and Android, wit",
     "brand": "8BitDo",
-    "image": "https://m.media-amazon.com/images/I/514wvI38zaL._AC_SL500_.jpg",
-    "price": {
-      "value": 29.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31cJ+Mj4xdL._SL500_.jpg",
     "rating": {
       "average": 4.7,
       "count": 6569,
@@ -89,26 +97,27 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Compatibile con Windows 10 e successivi, Android 9.0 e successivi.",
+      "Frequenza di polling 1000Hz (per connessione 2.4G e cablata)",
+      "Joystick a effetto Hall e trigger Hall. Anelli joystick in metallo resistenti all'usura.",
+      "Paraurti extra R4/L4. Mappatura personalizzata dei pulsanti senza l'uso di software. Funzione Turbo.",
+      "Paraurti e D-pad raffinati. Leggeri ma tattili. Pulsante di commutazione della modalità. 2.4G e cavo per Windows, Bluetooth per Android."
+    ]
   },
   {
     "asin": "B01MRUUSPR",
     "category": "controller",
     "title": "PlayStation 4 - Dualshock 4 Controller Wireless V2",
     "brand": "PlayStation",
-    "price": {
-      "value": 129,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 100996,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51AcCuSqQoL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31JrpZp9ePL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -122,7 +131,12 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "La parte superiore del touch pad e' trasparente, lasciando intravedere la barra luminosa",
+      "Le superfici a contatto con le mani hanno delle texture con maggiore grip",
+      "Compatibile con tutti i titoli usciti finora e con tutti i titoli di uscita futura"
+    ]
   },
   {
     "asin": "B08HKCM222",
@@ -130,10 +144,10 @@
     "title": "Sony Official PlayStation 5 - DualSense Wireless Controller - White",
     "brand": "Sony",
     "price": {
-      "value": 90,
+      "value": 90.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -141,7 +155,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61j9RyHsPCL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/416AMQWA+GL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Colore",
@@ -155,38 +169,52 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Feedback aptico: senti un feedback fisicamente sensibile alle tue azioni nel gioco con doppi attuatori che sostituiscono i tradizionali motori rumorosi. Tra le tue mani, queste vibrazioni dinamiche possono simulare la sensazione di tutto, dagli ambienti al rinculo di diverse armi.",
+      "Trigger adattativi: sperimenta diversi livelli di forza e tensione mentre interagisci con la tua squadra e gli ambienti di gioco. Dal tirare indietro di una corda dell'arco sempre più stretta al colpire i freni su un'auto da corsa, sentiti fisicamente connesso alle tue azioni sullo schermo.",
+      "Microfono e jack per cuffie integrati: chatta con gli amici online utilizzando il microfono integrato o collegando un auricolare al jack da 3,5 mm. Attiva e disattiva facilmente la registrazione vocale in un attimo con il pulsante di silenzio dedicato. È necessario Internet e un account per PlayStation Network.",
+      "Dai vita ai mondi di gioco; senti le tue azioni nel gioco e nell'ambiente simulati tramite feedback aptico2; sperimenta diverse forze e tensione a portata di mano con i trigger adattivi2; trova la tua voce, condividi la tua passione; chatta online tramite il microfono integrato3.",
+      "Nuovo controller wireless Playstation 5 DualSense"
+    ],
+    "priceHistory": [
+      {
+        "value": 90.98,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08ZNQN1FP",
     "category": "controller",
     "title": "Microsoft Wireless Controller for Xbox Series X, Xbox Series S",
     "brand": "Microsoft",
-    "price": {
-      "value": 90.89,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 19229,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61QwyAYSHBL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31Mile3R0NL._SL500_.jpg",
+    "features": [
+      "Sperimenta il design modernizzato del controller wireless Xbox in Electric Volt con superfici scolpite e geometria raffinata per un maggiore comfort e un controllo senza sforzo durante il gioco con l'utilizzo della batteria fino a 40 ore.",
+      "Rimani sul bersaglio con l'impugnatura hyid Dpad testurizzata sui paraurti e sul fondello dei grilletti. Collega qualsiasi auricolare compatibile con il jack per cuffie audio da 3,5 mm.",
+      "Collegare utilizzando la porta USBC per plug and play diretto alla console o PC. Il supporto per batterie AA è incluso sul retro.",
+      "Acquisisci e condividi contenuti senza problemi con il pulsante Condividi dedicato",
+      "Usa Xbox Wireless o Bluetooth per giocare su dispositivi Xbox Series X|S Xbox One e Windows 1011."
+    ]
   },
   {
     "asin": "B0F3JM95S4",
     "category": "controller",
     "title": "Set da due Controller Joy-Con Rosso-Blu per Nintendo Switch 2",
     "brand": "Nintendo",
-    "image": "https://m.media-amazon.com/images/I/61dtKIypP0L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31oeQVuv-JL._SL500_.jpg",
     "price": {
-      "value": 69.97,
+      "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -205,6 +233,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "I pulsanti SL/SR sono più grandi, per comfort e maggior controllo se si gioca impugnando un Joy-Con 2 in orizzontale. Anche i control stick sono più grandi",
+      "Si collegano alla console Nintendo Switch 2 magneticamente",
+      "Potenti magneti tengono i controller saldamente attaccati alla console",
+      "Per scollegare un controller, basta premere il pulsante di rilascio sul retro",
+      "Control Stick più grandi"
+    ],
+    "priceHistory": [
+      {
+        "value": 74.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -212,18 +257,19 @@
     "category": "controller",
     "title": "8BitDo Ultimate 2 Wireless Controller for Windows, Apple, Steam & Andr",
     "brand": "8BitDo",
-    "image": "https://m.media-amazon.com/images/I/71x6upuMACL._AC_SL500_.jpg",
-    "price": {
-      "value": 69.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41N0L6QlQQL._SL500_.jpg",
     "rating": {
       "average": 4.8,
       "count": 765,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Licenza ufficiale di Honkai: Star Rail",
+      "Compatibile con PC Windows, Apple, Steam e dispositivi Android - connessione 2.4G e via cavo per Windows e Bluetooth per SteamOS, Apple e Android.",
+      "Joystick TMR - Offrono una sensibilità, una precisione e una durata superiori, con un anello di fuoco RGB e anelli del joystick resistenti all'usura.",
+      "Il dock di ricarica integrato consente di mantenere il controller sempre carico e pronto, grazie alla riconnessione automatica. Dispone di controllo del movimento a 6 assi personalizzabile, turbo e rumble. Supporta il software 8BitDo Ultimate V2.",
+      "Frequenza di polling di 1000Hz (per connessione 2.4G e cablata) e tecnologia wireless 8Speed. Interruttore della modalità di attivazione (lineare e tattile), 2 pulsanti posteriori di livello professionale, paraurti R4/L4 aggiuntivi, paraurti tattili e D-pad per un controllo migliore e una risposta più rapida."
+    ]
   }
 ]

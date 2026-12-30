@@ -7,8 +7,8 @@
     "price": {
       "value": 85,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61wItlVMDuL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/415jYqrZv5L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -27,7 +27,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "PROGETTATO IN ITALIA. Stesse caratteristiche e dimensioni del Neve X W ma più EVOLUTO, con tante nuove funzioni, display più grande e in Italiano.",
+      "DUALBAND, FUNZIONA CON TUTTE LE RETI WIFI, sia 2.4ghz che 5ghz. Compatibile con ALEXA e GOOGLE ASSISTANT. GESTIBILE DA PIU' SMARTPHONE e più utenti contemporaneamente. APP dedicata e SEMPRE GRATUITA, sia per iOS (iOS 10.0 e versioni successive) che per Android (4.0.3 e versioni successive), scaricabile senza alcun costo dai relativi app store.",
+      "NOTIFICHE SULLO SMARTPHONE, se vuoi, per ogni variazione che viene operata sul cronotermostato o al mutare delle condizioni di temperatura dell’ambiente nel quale il cronotermostato è installato.",
+      "GRAFICO DELLE TEMPERATURE rilevate e del totale delle ore di funzionamento della caldaia. Programmabile e gestibile totalmente dallo smartphone attraverso l’app.",
+      "BLOCCO TASTIERA CON PIN impostabile DA REMOTO con due livelli di sicurezza: si possono bloccare i tasti del cronotermostato totalmente oppure parzialmente per lasciare solo la possibilità di alzare e abbassare la temperatura ovvero spegnere ed accendere. Inoltre, si può impostare una TEMPERATURA MASSIMA E MINIMA IMPOSTATBILE per limitare il range di temperatura selezionabile dal dispositivo."
+    ],
+    "priceHistory": [
+      {
+        "value": 85,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CG99MN3B",
@@ -37,8 +50,8 @@
     "price": {
       "value": 55,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -46,7 +59,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51kH5qaTjlL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31eNQR4VonL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -57,7 +70,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "COMPATIBILITÀ CON IMPIANTI DI RISCALDAMENTO ON/OFF – è un dispositivo ON/OFF con uscita a relè a contatto pulito (COM/NO/NC), compatibile con caldaie, pompe di calore, valvole di zona e altri impianti di riscaldamento che prevedono il comando tramite contatto pulito ON/OFF. Non è un termostato modulante e non è compatibile con sistemi che richiedono protocolli di comunicazione digitali (es. OpenTherm o BUS proprietari). Non gestisce la produzione di acqua calda sanitaria. Verificare la compatibilità prima di acquistarlo.",
+      "ALIMENTATO A BATTERIE, solo 2 pile da 1,5V (tipo AA). Relè con contatto pulito in scambio ovvero Normalmente Aperto/Chiuso e Comune. Per collegamenti a 2 o 3 fili.",
+      "8 FASI GIORNALIERE con possibilità di eliminare quelle non necessarie per una programmazione ancora più oculata a vantaggio di comfort e risparmio.",
+      "FUNZIONE INVERNO/ESTATE (heat/cool), per farlo funzionare sia con impianti di raffrescamento che di riscaldamento. Quindi compatibile con caldaie, valvole di zona, riscaldamenti a pavimento, pompe di calore ma anche con condizionatori ed altri dispositivi per il raffrescamento.",
+      "FUNZIONE “NO PROGRAM” PER SEMPLIFICARNE L’UTILIZZO: se non vuoi programmarlo o non seguire la programmazione impostata, puoi usare questa funzione che trasforma il nostro evoluto cronotermostato in un tradizionale termostato, SEMPLICISSIMO DA USARE. Basta impostare la temperatura desiderata ed utilizzare il tasto per accendere o spegnere. A questo si uniscono 3 MODALITA’ MANUALI: “permanente”, “temporanea”, “oraria” più “Funzione VACANZA”."
+    ],
+    "priceHistory": [
+      {
+        "value": 55,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B086NL5ZHF",
@@ -65,10 +91,10 @@
     "title": "BTICINO SXW8002 Termostato WiFi 220V, Smarther2 with Netatmo",
     "brand": "BTICINO",
     "price": {
-      "value": 179,
+      "value": 159.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -76,7 +102,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/611UWDb6uWL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31O4xtdtuBL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -91,7 +117,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "TERMOSTATO WIFI SMARTHER2: Connetti la tua casa con la versione 2.0 del termostato wifi Bticino e controlla la temperatura in modo smart. Gestisci il clima domestico da remoto, in modo semplice e puntuale. Ideale per chi vuole una casa smart ed efficiente",
+      "DIVERSE MODALITÁ DI CONTROLLO: Monitora e regola la temperatura di casa localmente o da remoto. Usa lo schermo touch screen, l'app gratuita Home+Control (disponibile per Android e iOS) o la voce con gli asisstenti vocali Alexa, Google Home e Apple Home",
+      "OTTIMIZZA I TUOI CONSUMI: Controlla e gestisci i tuoi consumi energetici direttamente dall'app Home+Control, monitorando temperatura e tempo di accensione. Visualizza i dati in tempo reale e regola, con il tuo smartphone, il termostato ovunque ti trovi",
+      "RISCALDAMENTO PIANIFICATO: Adatta la temperatura alle tue abitudini con programmi giornalieri e settimanali. Imposta il riscaldamento per ridursi durante la notte e aumentare al mattino, migliorando comfort e risparmio in base alla tua routine quotidiana",
+      "COMPATIBILITÀ IMPIANTI E CALDAIE: Termostato WiFi Bticino funziona con impianti autonomi e centralizzati con termovalvole, ed è compatibile con la maggior parte delle caldaie (gas, elettriche, a legna, kerosene, pompe di calore)"
+    ],
+    "priceHistory": [
+      {
+        "value": 159.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B086NC5WJQ",
@@ -101,8 +140,8 @@
     "price": {
       "value": 159.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -110,7 +149,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61vDUbkhgHL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ZQFR+-pfL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -124,6 +163,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "TERMOSTATO WIFI SMARTHER2: Connetti la tua casa con la versione 2.0 del termostato wifi Bticino e controlla la temperatura in modo smart. Gestisci il clima domestico da remoto, in modo semplice e puntuale. Ideale per chi vuole una casa smart ed efficiente",
+      "DIVERSE MODALITÁ DI CONTROLLO: Monitora e regola la temperatura di casa localmente o da remoto. Usa lo schermo touch screen, l'app gratuita Home+Control (disponibile per Android e iOS) o la voce con gli asisstenti vocali Alexa, Google Home e Apple Home",
+      "OTTIMIZZA I TUOI CONSUMI: Controlla e gestisci i tuoi consumi energetici direttamente dall'app Home+Control, monitorando temperatura e tempo di accensione. Visualizza i dati in tempo reale e regola, con il tuo smartphone, il termostato ovunque ti trovi",
+      "RISCALDAMENTO PIANIFICATO: Adatta la temperatura alle tue abitudini con programmi giornalieri e settimanali. Imposta il riscaldamento per ridursi durante la notte e aumentare al mattino, migliorando comfort e risparmio in base alla tua routine quotidiana",
+      "COMPATIBILITÀ IMPIANTI E CALDAIE: Termostato WiFi Bticino funziona con impianti autonomi e centralizzati con termovalvole, ed è compatibile con la maggior parte delle caldaie (gas, elettriche, a legna, kerosene, pompe di calore)"
+    ],
+    "priceHistory": [
+      {
+        "value": 159.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 197.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -132,10 +188,10 @@
     "title": "Meross Termostato WiFi, Termostato Caldaia WiFi con Apple HomeKit, Alexa",
     "brand": "Meross",
     "price": {
-      "value": 55.86,
+      "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -143,7 +199,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61ipvPuU7kL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41WC+BInjUL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -156,7 +212,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "⭐ TERMOSTATO CONNESSO CON CONTROLLO VOCALE E TELECOMANDO: il termostato WiFi è compatibile con Apple HomeKit, Siri, Apple Watch, AirPods, Amazon Alexa, Echo, Echo Dot, Google Assistant, Google Home e Google Nest, basta dare un comando vocale per regolare la temperatura. Puoi anche accendere o spegnere il regolatore del riscaldamento tramite l'app Meross o Apple Home ovunque con accesso a Internet.",
+      "⭐ FUNZIONE DI RILEVAMENTO DELLA FINESTRA APERTA: Quando si apre una finestra per ventilare, il termostato intelligente si spegne automaticamente per 30 minuti per evitare sprechi di energia. In questo modo, puoi risparmiare di più sulla bolletta del riscaldamento. L'app ti invierà anche notifiche per ricordarti quando la finestra è aperta.",
+      "⭐ ALTA PRECISIONE: precisione della temperatura di 0,1° C con una temperatura regolabile di 5-35° C. Sistema a doppio sensore: sensore di temperatura integrato per misurare con precisione la temperatura dell'aria e sensore di temperatura esterno per proteggere il pavimento dal surriscaldamento.",
+      "⭐ TERMOSTATO WIFI CON SISTEMA A DOPPIO SENSORE: Il termostato della caldaia ha un doppio sensore di temperatura. Il sensore integrato serve a misurare con precisione la temperatura dell'aria. Il sensore esterno può essere utilizzato nei casi in cui il termostato intelligente non è installato nella stanza. Il termostato a parete Meross funziona con Wi-Fi 2.4G e non richiede un hub o un servizio di abbonamento a pagamento.",
+      "⭐ COMPATIBILITÀ CON TERMOSTATO CONNESSO WIFI: questo termostato di riscaldamento è progettato SOLO per la caldaia/riscaldamento a pavimento. È adatto per la maggior parte delle caldaie, a gas, a petrolio o elettriche. Ma, non è adatto per caldaie che richiedono protocolli digitali. Si prega di controllare il tipo di riscaldamento della casa prima dell'acquisto. Il termostato smart touch supporta solo WiFi a 2,4 Ghz."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B086NHM9G3",
@@ -164,10 +233,10 @@
     "title": "BTICINO SXM8002 Termostato WiFi 220v, Smarther2 with Netatmo",
     "brand": "BTICINO",
     "price": {
-      "value": 153.02,
+      "value": 169,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -175,7 +244,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61TSBHUF2AL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/316-4sh404L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -189,7 +258,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "TERMOSTATO WIFI SMARTHER2: Connetti la tua casa con la versione 2.0 del termostato wifi Bticino e controlla la temperatura in modo smart. Gestisci il clima domestico da remoto, in modo semplice e puntuale. Ideale per chi vuole una casa smart ed efficiente",
+      "DIVERSE MODALITÁ DI CONTROLLO: Monitora e regola la temperatura di casa localmente o da remoto. Usa lo schermo touch screen, l'app gratuita Home+Control (disponibile per Android e iOS) o la voce con gli asisstenti vocali Alexa, Google Home e Apple Home",
+      "OTTIMIZZA I TUOI CONSUMI: Controlla e gestisci i tuoi consumi energetici direttamente dall'app Home+Control, monitorando temperatura e tempo di accensione. Visualizza i dati in tempo reale e regola, con il tuo smartphone, il termostato ovunque ti trovi",
+      "RISCALDAMENTO PIANIFICATO: Adatta la temperatura alle tue abitudini con programmi giornalieri e settimanali. Imposta il riscaldamento per ridursi durante la notte e aumentare al mattino, migliorando comfort e risparmio in base alla tua routine quotidiana",
+      "COMPATIBILITÀ IMPIANTI E CALDAIE: Termostato WiFi Bticino funziona con impianti autonomi e centralizzati con termovalvole, ed è compatibile con la maggior parte delle caldaie (gas, elettriche, a legna, kerosene, pompe di calore)"
+    ],
+    "priceHistory": [
+      {
+        "value": 169,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09S3V2ZNK",
@@ -197,10 +279,10 @@
     "title": "Vimar 02912 Termostato WiFi, compatibile",
     "brand": "Vimar",
     "price": {
-      "value": 109,
+      "value": 123,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -208,7 +290,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/31+8OYPf53L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/11fsaUwaAnL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -222,7 +304,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Istruzioni e tutorial su vimar website",
+      "Configurazione e controllo tramite APP View; interfaccia utente intuitiva e minimale, ma dal design moderno (display a matrice di led animato ben visibile e visualizzazioni di stato laterali); regolazione con basculamento frontale per ottenere un feedback meccanico ˝intramontabile˝",
+      "Integrabile con assistenti vocali Alexa, Google e con il protocollo IFTTT",
+      "Gestione Multizona o Multi abitazione; sezione energia su APP che permette una maggior consapevolezza energetica fornendo il tempo di funzionamento del termostato",
+      "Ingresso personalizzabile per segnalazione di Allarme tramite notifica Push; uscita ausiliaria"
+    ],
+    "priceHistory": [
+      {
+        "value": 123,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CWPHPNFG",
@@ -230,10 +325,10 @@
     "title": "tado° Termostato Intelligente X - Starter Kit con Bridge X",
     "brand": "tado°",
     "price": {
-      "value": 151.99,
+      "value": 147.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -241,7 +336,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71L742j0OfL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41JFhyvZV7L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -254,6 +349,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "RISPARMIA ENERGIA, SENZA RISCHI: Con il termostato intelligente X Starter Kit di tado°, l'esperto del riscaldamento smart, gli utenti risparmiano in media il 22% di energia - più stanze controlli, più risparmi. Non soddisfatto entro 12 mesi? Usa il nostro Impegno per Risparmio Energetico. Restituisci il dispositivo e ricevi un rimborso completo.",
+      "CONTROLLO TRAMITE APP: il termostato offre diverse funzioni per controllare il riscaldamento, come pianificazione smart, Notifiche di Geolocalizzazione, Notifiche di Finestra Aperta senza sensori e molto altro.",
+      "PER LA TUA SMART HOME: oltre alla regolazione direttamente sul termostato, potrai controllare facilmente la temperatura di ogni stanza, tramite app o assistenti vocali come Amazon Alexa, Google Assistant o Apple Siri.",
+      "USO INTUITIVO: il termostato può essere installato e utilizzato facilmente tramite il display touchscreen. La batteria rimovibile si ricarica in circa due ore con qualsiasi cavo USB-C standard (caricamento necessario solo una volta a stagione).",
+      "AUMENTA IL RISPARMIO CON L’AI: Con AI Assist puoi risparmiare fino al 55% di energia in più grazie ad automazioni come Geolocalizzazione, Rilevamento Finestra Aperta e Modalità Vacanza. Ottieni una panoramica dettagliata dei costi energetici, soluzioni utili in caso di problemi al riscaldamento e puoi passare da un’abitazione all’altra. Solo 3,99 € al mese o 29,99 € all’anno."
+    ],
+    "priceHistory": [
+      {
+        "value": 147.37,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 159.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -262,10 +374,10 @@
     "title": "tado° Termostato Intelligente X – Trio Pack",
     "brand": "tado°",
     "price": {
-      "value": 179.79,
+      "value": 187.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -273,7 +385,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71zOkOkarLL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41iQ5XS0cXL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'installazione"
@@ -283,7 +395,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "RISPARMIA ENERGIA, SENZA RISCHI: Con il termostato intelligente X di tado°, l'esperto del riscaldamento smart, gli utenti risparmiano in media il 22% di energia - più stanze controlli, più risparmi. Non soddisfatto entro 12 mesi? Usa il nostro Impegno per Risparmio Energetico. Restituisci il dispositivo e ricevi un rimborso completo.",
+      "CONTROLLO TRAMITE APP: il termostato offre diverse funzioni per controllare il riscaldamento, come pianificazione smart, Notifiche di Geolocalizzazione, Notifiche di Finestra Aperta senza sensori e molto altro.",
+      "PER LA TUA SMART HOME: oltre alla regolazione direttamente sul termostato, potrai controllare facilmente la temperatura di ogni stanza, tramite app o assistenti vocali come Amazon Alexa, Google Assistant o Apple Siri.",
+      "USO INTUITIVO: il termostato può essere installato e utilizzato facilmente tramite il display touchscreen. La batteria rimovibile si ricarica in circa due ore con qualsiasi cavo USB-C standard (caricamento necessario solo una volta a stagione).",
+      "AUMENTA IL RISPARMIO CON L’AI: Con AI Assist puoi risparmiare fino al 55% di energia in più grazie ad automazioni come Geolocalizzazione, Rilevamento Finestra Aperta e Modalità Vacanza. Ottieni una panoramica dettagliata dei costi energetici, soluzioni utili in caso di problemi al riscaldamento e puoi passare da un’abitazione all’altra. Solo 3,99 € al mese o 29,99 € all’anno."
+    ],
+    "priceHistory": [
+      {
+        "value": 187.49,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B086NH7S6N",
@@ -291,10 +416,10 @@
     "title": "Bticino Termostato WiFi intelligente Smarther2 with Netatmo XW8002",
     "brand": "Bticino",
     "price": {
-      "value": 152,
+      "value": 156,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -302,7 +427,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61GabfxVyAL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ctOP6w0GL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -316,6 +441,17 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Bticino xw8002 smarther 2 incasso, bianco",
+      "Permette di visualizzare la temperatura e l’umidità misurate nell’ambiente",
+      "Grazie alla connessione wi-fi di cui è dotato, può essere programmato e comandato da remoto"
+    ],
+    "priceHistory": [
+      {
+        "value": 156,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

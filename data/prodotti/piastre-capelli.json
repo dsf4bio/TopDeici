@@ -4,19 +4,13 @@
     "category": "piastre-capelli",
     "title": "Remington piastra per capelli, larga, ideale capelli lunghi e folti",
     "brand": "Remington",
-    "price": {
-      "value": 29.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 31744,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Smx1StfQL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51LySK+LKFL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -26,26 +20,24 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Remington S5525 Piastra per capelli Caldo Nero",
+      "REMINGTON"
+    ]
   },
   {
     "asin": "B07GGFXKJ2",
     "category": "piastre-capelli",
     "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm",
     "brand": "ghd",
-    "price": {
-      "value": 254.67,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 7669,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/715mueh-21L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41dVaUaASoL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Efficacia",
@@ -58,7 +50,10 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Piastra lisciante intelligente con tecnologia Ultra-zone che mantiene la temperatura di styling ottimale per risultati impeccabili."
+    ]
   },
   {
     "asin": "B09GKY436P",
@@ -66,10 +61,10 @@
     "title": "REMINGTON SHINE THERAPY - Piastra per capelli",
     "brand": "REMINGTON",
     "price": {
-      "value": 115.29,
+      "value": 132.36,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -77,7 +72,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61VkRoH0BSL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31U6QEKHMwL._SL500_.jpg",
+    "features": [
+      "2 tecnologia che migliora la lucentezza: il microcondizionatore viene rilasciato sui capelli mentre si pettina per ridurre l'effetto crespo per una lucentezza liscia e luminosa.",
+      "Piastre in ceramica avanzate: 9 volte più ceramiche per un calore uniforme e costante e infuso con olio di argan ricco di antiossidanti, cheratina ricca di proteine e microcondizionatore.",
+      "Piastra sottile da 1 pollice: crea una varietà di stili, da dritto a ricci in modo da poter ottenere il tuo look preferito.",
+      "Fino al 50% di capelli lucenti: lascia i capelli più luminosi per un look sano e elegante.",
+      "Fino al 68% di capelli più lisci: le piastre in ceramica liscia lasciano i capelli meno crespi."
+    ],
+    "priceHistory": [
+      {
+        "value": 132.36,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C5HB6ZLM",
@@ -87,8 +95,8 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -96,7 +104,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71dUK7TVIeL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41bu-l-3evL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -108,6 +116,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "【PIÙ VELOCE, MENO PASSATE】Piastre 30mm in titanio: 39% di superficie in più delle normali 25mm. 180°C in 20 secondi con HeatShotZ. Meno passate e uno styling preciso ciocca per ciocca",
+      "【2 IN 1: LISCIO E ONDE】Bordi arrotondati per onde morbide, 11 temperature (130-230°C) per capelli fini, medi e mossi. Solo su capelli asciutti. Spegnimento automatico",
+      "【SCORRE COME SETA, MENO CAPELLI SPEZZATI】Il design flottante 3D segue la ciocca riducendo l'attrito. 10 milioni di ioni: +28% di morbidezza, anti-crespo fino a 48 ore (fini o medi)",
+      "【CALORE STABILE E SU MISURA】Sensore NTC e HeatSyncX leggono il calore 60 volte al secondo. Adatta la temperatura: usa i livelli bassi per uno styling delicato su capelli fragili o colorati",
+      "【PER CAPELLI CORTI E FRANGIA】30mm ideale per tagli corti e frangia. Fini o delicati: 150-170°C. Per capelli spessi o afro consigliamo il 42mm. Doppio voltaggio 100-240V"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 139.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -116,10 +141,10 @@
     "title": "Steampod 3.0 / Piastra per capelli a vapore professionale 2 in 1:",
     "brand": "Steampod",
     "price": {
-      "value": 234,
+      "value": 267.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -127,7 +152,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61yQDwjF9bL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31hRh6MBnoL._SL500_.jpg",
+    "features": [
+      "Raddrizzatore VAPORE PROFESSIONALE: Piastra professionale brevettata che trasforma i capelli in un batter d'occhio grazie al potere del vapore*. Ottieni capelli morbidi** perfettamente lisci o con un effetto wavy senza sforzo. *Test sensoriale su 30 persone. ** Test strumentale. vs SteamPod 3 senza pettine o vapore",
+      "RISULTATI PROFESSIONALI: Crea look inimitabili con il 91% di danni in meno sulla tua fibra capillare*. I capelli sono più morbidi** con un tocco naturale, senza effetto cartone. *Test strumentale dopo 15 passaggi vs SteamPod 3 senza pettine o vapore **Test strumentale vs SteamPod 3 senza pettine o vapore",
+      "TECNOLOGIA VAPORE BREVETTATA: SteamPod 3 diffonde un flusso continuo di vapore che circonda e penetra nei capelli e ammorbidisce la fibra. Risultato: lo styling è 2 volte più veloce*, la fibra dei capelli rimane morbida e i capelli si lisciano e si scolpiscono facilmente. Grazie alla funzione vapore i loop e le onde si ridisegnano facilmente*Test strumentale vs SteamPod 3 senza pettine o vapore",
+      "Design ergonomico: 14% più sottile e 37% più leggero di SteamPod 2. Migliore presa, maggiore comfort di utilizzo. Serbatoio dell'acqua direttamente integrato nel manico per un'autonomia fino a 192 m di capelli. Cavo rotante a 360° per ottenere effetti wavy più facilmente.",
+      "Consigli d'uso: per ottenere i migliori risultati, utilizzare i prodotti della gamma SteamPod consigliati dagli stilisti. La routine SteamPod garantisce un rispetto ottimale della fibra, una protezione antifrizzante fino a 24 ore e una massima lisciatura della fibra per capelli con finitura naturale lucida e morbida* al tatto."
+    ],
+    "priceHistory": [
+      {
+        "value": 267.87,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09RN8Q4CW",
@@ -135,10 +173,10 @@
     "title": "Remington Piastra Capelli Keratin Therapy Pro, Sensore, S8593",
     "brand": "Remington",
     "price": {
-      "value": 25.9,
+      "value": 41.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -146,7 +184,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81J7a3v6A7L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41MFUx1SebL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -157,7 +195,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "SENSORE HEAT PROTECTION – Monitora le condizioni durante lo styling e regola il calore per limitare l'esposizione eccessiva.",
+      "RIVESTIMENTO ALLA CHERATINA – Piastre in ceramica arricchita per favorire lo scorrimento lungo la ciocca.",
+      "5 TEMPERATURE – Regolazione digitale da 160 a 230 °C per scegliere l'impostazione più indicata.",
+      "PRONTA IN 15 SECONDI – Riscaldamento rapido con segnale che indica quando è possibile iniziare.",
+      "PIASTRE FLOTTANTI – Si adattano alla pressione per distribuire il contatto e accompagnare la lisciatura."
+    ],
+    "priceHistory": [
+      {
+        "value": 41.8,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09RN9SZ71",
@@ -167,8 +218,8 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -176,7 +227,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61WsN1xdu7L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51SZFSbTT4L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -187,7 +238,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Piastre strette e lunghe 110 mm per le chiome più folte",
+      "Temperature da 150°C a 235°C con funzione turbo boost per il riscaldamento rapido (10 s)",
+      "Custodia da viaggio nera resistente al calore",
+      "Spegnimento automatico di sicurezza dopo 60 min. e raffredamento rapido",
+      "Rivestimento doppio in ceramica antistatico per capelli morbidi"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B072MSQDQG",
@@ -195,10 +259,10 @@
     "title": "Bellissima Imetec B26 100 – Piastra per capelli larga 160-230°C",
     "brand": "Bellissima",
     "price": {
-      "value": 39.99,
+      "value": 43.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -206,7 +270,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71upSpImWLL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/411zx2LZNrL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -216,6 +280,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Piastre formato extra large per una lisciatura rapida e ottima",
+      "Rivestimento delle piastre in ceramica Gloss&Shine per la distribuzione uniforme del calore e per una maggior protezione dei tuoi capelli durante la piega",
+      "Thermo control system con 4 livelli di temperatura diversi (da 160° C a 230° C)",
+      "Quick heating system: sistema che consente alla piastra di essere pronta all'uso in pochi secondi",
+      "Active Plates Technology: piastre mobili e basculanti che si adattano alla ciocca durante l'azione di stiratura"
+    ],
+    "priceHistory": [
+      {
+        "value": 43.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -224,10 +305,10 @@
     "title": "Remington Piastra Capelli PROluxe, OPTIheat, S9100",
     "brand": "Remington",
     "price": {
-      "value": 34.9,
+      "value": 47.74,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -235,7 +316,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61f0j+uTsXL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/517bTyEBVkL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -247,6 +328,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Tecnologia Smart Opti Heat per una temperatura costante e mirata per la levigatura in un solo passaggio. Piastre flessibili XL da 110 mm.",
+      "Rivestimento in ceramica Slide per una scorrevolezza 8 volte più morbida e il 20% di capelli più lisci in una sola passata.",
+      "9 livelli di temperatura (da 150 a 230 °C) e riscaldamento ultrarapido (15 secondi). Funzione Pro + 185 °C.",
+      "Sicurezza con blocco della temperatura, piastre e spegnimento automatico dopo 60 minuti. Schermo digitale",
+      "Custodia resistente al calore inclusa"
+    ],
+    "priceHistory": [
+      {
+        "value": 47.74,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -255,10 +353,10 @@
     "title": "ghd original, Piastra per Capelli Professionale in Ceramica Single Zone",
     "brand": "ghd",
     "price": {
-      "value": 153.3,
+      "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -266,7 +364,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61XFX1YwRVL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41EnhDjMeGL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -280,6 +378,21 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Scopri l'iconica piastra ghd Original: la sua Tecnologia Single Zone garantisce distribuzione uniforme del calore per offrirti protezione dai danni e morbidezza, con rivestimento glossy per un finish luminoso da salone.",
+      "Fusto arrotondato per creare facilmente onde naturali o ricci definiti, e lamelle basculanti per uno styling veloce",
+      "Usa ghd Original sui capelli asciutti. Attendi il riscaldamento (30 secondi) e procedi con lo styling. Per onde, ruota leggermente il polso a metà passaggio."
+    ],
+    "priceHistory": [
+      {
+        "value": 139.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 219,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

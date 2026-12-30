@@ -4,13 +4,7 @@
     "category": "serrature-smart",
     "title": "Nuki Smart Lock Ultra, serratura elettronica con Bluetooth",
     "brand": "Nuki",
-    "image": "https://m.media-amazon.com/images/I/71KS2hREWwL._AC_SL500_.jpg",
-    "price": {
-      "value": 369,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31Di+OAg3NL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 747,
@@ -30,19 +24,26 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "𝐒𝐨𝐥𝐮𝐳𝐢𝐨𝐧𝐞 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐚 𝐢𝐧𝐧𝐨𝐯𝐚𝐭𝐢𝐯𝐚: La Nuki Smart Lock Ultra abbina la nostra tecnologia all'avanguardia all'elevata sicurezza fisica. Il nuovo motore rende l'Ultra il nostro Smart Lock più piccolo e mediamente tre volte più veloce.",
+      "𝐂𝐢𝐥𝐢𝐧𝐝𝐫𝐨 𝐝𝐢 𝐬𝐢𝐜𝐮𝐫𝐞𝐳𝐳𝐚 𝐩𝐫𝐞𝐦𝐢𝐮𝐦: La Nuki Ultra viene fornita con il nostro Universal Cylinder per garantire una compatibilità perfetta con diversi tipi di porta e la massima sicurezza fisica.",
+      "𝐒𝐞𝐦𝐩𝐥𝐢𝐜𝐞 𝐢𝐧𝐬𝐭𝐚𝐥𝐥𝐚𝐳𝐢𝐨𝐧𝐞: La guida passo-passo nell’app Nuki consente di installare facilmente la Nuki Ultra e l’Universal Cylinder incluso in meno di 15 minuti, senza forature né attrezzi aggiuntivi.",
+      "𝐀𝐜𝐜𝐞𝐬𝐬𝐨 𝐝𝐚 𝐫𝐞𝐦𝐨𝐭𝐨: Controlla la tua serratura smart da remoto grazie al modulo Wi-Fi integrato — assegna autorizzazioni di accesso e attiva funzioni intelligenti come Auto Unlock, la modalità notturna e molto altro.",
+      "𝐑𝐢𝐜𝐚𝐫𝐢𝐜𝐚 𝐬𝐮𝐥𝐥𝐚 𝐩𝐨𝐫𝐭𝐚: La batteria interna si ricarica completamente in sole due ore e dura mesi con una singola carica. Ricarica il tuo dispositivo con il cavo magnetico in dotazione direttamente sulla porta – o dopo averlo rimosso."
+    ]
   },
   {
     "asin": "B0F2HM2P6F",
     "category": "serrature-smart",
     "title": "SwitchBot WiFi Smart Lock Ultra con Tastierino e Riconosci",
     "brand": "SwitchBot",
-    "image": "https://m.media-amazon.com/images/I/71z2H2Z1iJL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Vc-79iPZL._SL500_.jpg",
     "price": {
-      "value": 229.99,
+      "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -60,19 +61,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Sblocco con riconoscimento facciale La porta si sblocca automaticamente quando ti avvicini, senza bisogno di chiavi o impronte digitali. Funziona perfettamente anche se hai le mani occupate, bagnate dalla pioggia o in condizioni di scarsa illuminazione. Distanza di riconoscimento: da 0,6 a 0,9 metri Copertura in altezza: da 1,2 a 2 metri",
+      "Riconoscimento facciale locale protetto Basato su tecnologia 3D a luce strutturata di livello bancario, con un tasso di riconoscimento errato inferiore allo 0,0001%*. Tutti i dati facciali vengono elaborati e archiviati localmente, senza mai essere caricati su cloud, per garantire massima privacy e serenità. *Risultati basati su test in condizioni di laboratorio. Le prestazioni effettive possono variare.",
+      "Sistema a tripla alimentazione per una protezione totale Fino a 9 mesi di autonomia grazie alla batteria principale, supportata da una batteria di backup e da un supercondensatore di emergenza. Funziona anche a temperature estreme, fino a -40 °C. Durante la ricarica della batteria principale, quella di backup entra automaticamente in funzione. E anche se entrambe si esauriscono, puoi comunque sbloccare la porta grazie alla modalità di sblocco con microcorrente di emergenza. Mai più il rischio di restare bloccati fuori.",
+      "Installazione semplice e senza trapano per qualsiasi serratura Struttura elegante interamente in metallo, ora più sottile del 50%. Dotato di sistema di sgancio rapido magnetico e anello con base di montaggio perfettamente aderente, per un'installazione a filo senza forature né danni alla serratura esistente. Include tre adesivi effetto legno per un'integrazione perfetta con lo stile della tua abitazione. Disponibile anche un kit accessori opzionale, adatto al 99% delle serrature non standard (venduto separatamente).",
+      "Modalità di sblocco multiple Oltre all’innovativo riconoscimento facciale, SwitchBot Lock Ultra Vision Combo supporta anche lo sblocco con impronte digitali, codice di accesso, comandi vocali, Apple Watch e sblocco remoto tramite app. Il set comprende anche l’Hub Mini compatibile con Matter, utilizzabile con piattaforme di terze parti come HomeKit, Alexa e Google."
+    ],
+    "priceHistory": [
+      {
+        "value": 299.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DK3F4N2G",
     "category": "serrature-smart",
     "title": "WELOCK ToucA51 Serratura Smart,Serratura Impronta Digitale",
     "brand": "WELOCK",
-    "image": "https://m.media-amazon.com/images/I/61Q4EjOm+vL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41qNvt9mH2L._SL500_.jpg",
     "price": {
-      "value": 109,
+      "value": 125,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -90,6 +104,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "6-in-1 Comodi metodi di sblocco:Apertura della porta serratura con Impronta digitale,password,carte RFID,La serratura intelligente ha un totale di 10 amministratori e 190 utenti.Bluetooth APP.Funzione di sblocco del backup USB-C (non per la ricarica).smart lock supporta il controllo WiFi, ma richiede un welock Wifibox (da ordinare separatamente)",
+      "Auto Lock e welock APP notifiche:Con l'Auto-Lock, la serratura smart si blocca automaticamente entro 7-14s quando si esce o si entra in casa Inoltre, welock serratura digitale può informare in tempo reale sullo stato della serratura della porta I log del dispositivo possono essere controllati in qualsiasi momento tramite l'app welock per avere una panoramica del numero di aperture della porta, dei metodi utilizzati e delle persone",
+      "Facile installare WELOCK Smart Lock: Sostituisci solo il cilindro della serratura senza cambiare il corpo della serratura originale, finisci l'installazione da solo senza forare entro 10 minuti.serratura smart suitable per spessore della porta diffierence tra 30-70mm.serratura smart welock",
+      "Dimensioni del serratura welock: Manopole:esterno 44 mm/interno 34 mm;lunghezza:esterno 56 mm/interno 30mm.Lunghezza del cilindro:regolabile fuori 27.5mm-42.5mm/dentro 27.5mm-47.5mm.Distanza dal centro del buco della serratura al telaio della porta è maggiore o uguale a 40mm",
+      "Controllo WiFi WELOCK Serratura smart:Serratura intelligente può essere sbloccata a distanza tramite l'App welock, controllare la serratura elettronica dall'App ogni volta e ovunque tu sia.serratura smart wifi. WiFi funzione richiedono il welock WiFiBox(acquistare separatamente)"
+    ],
+    "priceHistory": [
+      {
+        "value": 125,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 148.8,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -97,31 +128,32 @@
     "category": "serrature-smart",
     "title": "Veise Chiavistello per tastiera con impronte digitali nero",
     "brand": "Veise",
-    "image": "https://m.media-amazon.com/images/I/71wdDZarowL._AC_SL500_.jpg",
-    "price": {
-      "value": 59.27,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41g+7lgsBDL._SL500_.jpg",
     "rating": {
       "average": 4.4,
       "count": 4797,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Sblocco delle impronte digitali: identifica la tua impronta digitale entro 0,3 secondi, sblocca la porta entro 1 secondo. Il tasso di riconoscimento biometrico delle impronte digitali è del 99,99%.",
+      "[4 in 1] Sblocco: 20 impronte digitali+20 password+2 chiavi di riserva per uso familiare+password monouso per i visitatori temporanei, la password monouso verrà automaticamente eliminata dopo l'uso.",
+      "Blocco di sicurezza: \"Smart Door locking\" - La serratura della porta si blocca automaticamente in 10-99 secondi; Premere e tenere premuto qualsiasi tasto per 2 secondi per \"One touch Lock\"; manopola girevole blocco/sblocco in 1 secondo dall'interno.",
+      "Facile da installare: un cacciavite può completare l'installazione in pochi minuti, adatto a tutte le porte standard americane per mancini e destrorsi. Certificazione standard ANSI Grado 3, sicuro e durevole;",
+      "Garanzia di qualità: Veise offre almeno 1 anno di garanzia e supporto telefonico online a vita dal lunedì al venerdì dalle 9:00 alle 17:00 EST e servizio e-mail post-vendita 24/7."
+    ]
   },
   {
     "asin": "B082D4QM2V",
     "category": "serrature-smart",
     "title": "WELOCK PCBWIFIBOX Serratura Smart con WiFi e Password, RFI",
     "brand": "WELOCK",
-    "image": "https://m.media-amazon.com/images/I/61JDFWkQVEL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/412pBCKUxOL._SL500_.jpg",
     "price": {
-      "value": 179,
+      "value": 189,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -141,6 +173,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Dimensioni del cilindro smart lock: Diametro delle manopole: esterno 46 mm, interno 38 mm. lunghezza: esterno 56 mm, interno 57 mm. Lunghezza del cilindro: regolabile fuori 40mm- 55mm, dentro 30mm- 60mm. Distanza dal centro del buco della serratura al telaio della porta è maggiore o uguale a 40mm.Suitable per spessore della porta diffierence tra 50mm-100mm. (serratura porta blindata,serratura smart porta blindata)",
+      "welock serratura facile da installare e cambiare le batterie: Sostituisci solo il cilindro della serratura senza cambiare il corpo della serratura originale, finisci l'installazione da solo senza forare entro 10 minuti. È alimentato da 3 batterie AAA. Si prega di notare che la batteria non è inclusa nella confezione.Se la batteria si esaurisce, può sbloccare la serratura tramite la chiave di riserva USB. Si prega di notare che la chiave USB non supporta la ricarica, solo per APP backup potere di sblocco.",
+      "Comodi metodi di sblocco: Apertura della porta con password, scheda RFID o App. Memorizzazione fino a 10 gruppi di password (3 di loro con funzione di amministratore). Si possono accoppiare fino a 20 carte. Anche con password temporanea. Sono disponibili app per iOS e Android. Con l' welock app è possibile aprire/chiudere il cilindro della porta o fare impostazioni e autorizzazioni.",
+      "Controllo del WiFi: Sbloccare la serratura a distanza tramite smartphone, controllare la serratura dall' we.lock App ogni volta e ovunque tu sia.Record Query, saprai sempre chi apre la porta e quando.WiFi funzione richiedono il ponte WiFi.",
+      "Garanzia Serratura Smart: Se avete domande sull'installazione, il funzionamento, ecc, non esitate a contattarci."
+    ],
+    "priceHistory": [
+      {
+        "value": 189,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 226.8,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -148,75 +197,123 @@
     "category": "serrature-smart",
     "title": "EZVIZ Serratura intelligente DL05, serratura per porta con",
     "brand": "EZVIZ",
-    "image": "https://m.media-amazon.com/images/I/513J72OhUSL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31gVQOcbqfL._SL500_.jpg",
     "price": {
-      "value": 180,
+      "value": 150,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
       "count": 265,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Accesso multiplo: goditi la comodità di un accesso senza chiave con funzionalità come impronte digitali, immissione di codice, scheda di prossimità e controllo tramite smartphone tramite l'app EZVIZ. Ideale per una vita contemporanea e sicura.",
+      "Controllo da qualsiasi luogo: nessun ponte richiesto; è possibile gestire facilmente la serratura intelligente Wi-Fi in qualsiasi momento e ovunque tramite l'app EZVIZ. La configurazione è semplice e include la gestione degli accessi, le notifiche in tempo reale, la cronologia degli eventi, ecc.",
+      "Autonomia della batteria a lunga durata: Funzionando con 8 pile AA, la serratura intelligente dura circa fino a 1 anno. Godetevi uno spirito tranquillo con questa soluzione di alimentazione duratura. * La durata della batteria può variare in base alla frequenza d'uso. *",
+      "Caratteristiche di sicurezza avanzate: EZVIZ DL05 offre protezioni avanzate, inclusi codici di accesso anti-spionaggio, un allarme anti-sabotaggio e un blocco di sicurezza per bambini, garantendo una sicurezza a doppio strato e una tranquillità aggiuntiva per la tua famiglia.",
+      "Progettato per essere resistente e durevole: realizzato in robusta lega di alluminio con pannello frontale resistente alle intemperie di classe IPX5, questo lucchetto intelligente è progettato per resistere a varie condizioni ambientali, rendendolo perfetto per qualsiasi porta."
+    ],
+    "priceHistory": [
+      {
+        "value": 150,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B084LCQ751",
     "category": "serrature-smart",
     "title": "Nuki 220.519 Combo 2.0 (Smart Lock Elettronica Porta Blocc",
     "brand": "Nuki",
-    "image": "https://m.media-amazon.com/images/I/81qQumymQlL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31-fb-DYS7L._SL500_.jpg",
     "price": {
-      "value": 241.25,
+      "value": 232.57,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 1852,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Ti risparmiate ancora con la chiave fisica? Già sentito da Nuki? In futuro il Nuki Smart Lock assume la tua gestione della porta, apre e blocca la porta tramite smartphone o automaticamente. Personalizzabile come le vostre esigenze.",
+      "Gadget intelligente per i tipi di Smart – Ancora una volta pianificata una sessione di calcio e arrivate a casa troppo tardi per aprire la porta ai vostri amici? Nessun problema, con il Nuki Combo aprirete comodamente la porta dei vostri amici, anche se non siete a casa.",
+      "Una combinazione che ti piacerà. Controlla e gestisci il tuo Nuki Smart Lock comodamente da remoto con Nuki Combo 2. 0, composto da Nuki Smart Lock 2. 0 e bridge",
+      "Facile da spostare: in meno di 3 minuti lo Smart Lock viene montato sul vostro lucchetto esistente – senza viti o viti e può essere rimosso completamente senza lasciare residui.",
+      "Copertura di installazione – Verificare se Nuki si adatta davvero alla vostra porta. Rispondi ad alcune domande per verificare se è possibile montare il Nuki Smart Lock sul vostro lucchetto esistente sotto nuki. io/a quadretti"
+    ],
+    "priceHistory": [
+      {
+        "value": 232.57,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0FLCHY1KL",
     "category": "serrature-smart",
     "title": "WELOCK U81 Smart Lock Ultra,Serratura Smart Impronta Digit",
     "brand": "WELOCK",
-    "image": "https://m.media-amazon.com/images/I/71PvgKqa1vL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/415Ge+LQNZL._SL500_.jpg",
     "price": {
-      "value": 179,
+      "value": 199,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
       "count": 102,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "6-in-1 Metodi di Sblocco della serratura smart porta blindata:1.WELOCK U81 Serratura con Impronta digitale;2.Password;3.Carte RFID;4.WELOCK APP;5.Chiave Meccanica;6.smart lock supporta il controllo WiFi, ma richiede un welock Wifibox3 (da ordinare separatamente)",
+      "Serratura Smart senza Chiave:Un totale di 200 Utenti (Passowrd e RFID Carta) può essere aggiunto alla welock serratura smart,10 sono Amministratori e 190 sono Utenti normali.serratura intelligente con Codice,può essere creato tramite l'app welock e condiviso con gli ospiti in visita per sbloccare la serratura elettronica quando non si è in casa(Necessità welock wifibox)",
+      "APP Controlla la Serratura Intelligente:Controlla la serratura smart welock da remoto tramite l'APP WELOCK, ovunque ti trovi e quando vuoi.La funzione WiFi richiede il Welock Wifibox3(da acquistare separatamente).Con l'app Welock,puoi aprire facilmente la welock serratura smart tramite BLE e,se lo desideri,attivare questa opzione per altre persone sui loro cellulari utilizzando l'app Welock",
+      "Password Temporanea per la serratura porta blindata: utilizza l'app Welock per impostare facilmente una password temporanea per gli altri visitatori,che potranno utilizzarla per sbloccare la serratura smart porta blindata.La password temporanea per la welock serratura smart porta blindata scade automaticamente al termine del periodo di validità",
+      "Facile Installare welock smart lock:Sostituisci solo il cilindro della serratura senza cambiare il corpo della serratura originale,finisci l'installazione da solo senza forare entro 5 minuti.Dimensioni del serratura welock:Lunghezza del cilindro:regolabile fuori 32.5mm-47.5mm/dentro 30mm-70mm.serratura smart welock adatto per porte standard EU con uno spessore compreso tra 50-90mm.Distanza dal centro del buco della serratura al telaio della porta è maggiore o uguale a 25mm"
+    ],
+    "priceHistory": [
+      {
+        "value": 199,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08XQVGF9Z",
     "category": "serrature-smart",
     "title": "Homematic IP Smart Home Türschlossantrieb, elektronisches",
     "brand": "Homematic",
-    "image": "https://m.media-amazon.com/images/I/51W9lE6gCSL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31pogQTzyxL._SL500_.jpg",
     "price": {
-      "value": 157.21,
+      "value": 104.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 792,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Homematic IP 154952A0 Attuatore per Serratura Radio Smart Home"
+    ],
+    "priceHistory": [
+      {
+        "value": 104.52,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

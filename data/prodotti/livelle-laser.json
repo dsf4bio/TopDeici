@@ -5,10 +5,10 @@
     "title": "Bosch Professional Livella Laser GLL 3-80 (laser rosso, da interno",
     "brand": "Bosch",
     "price": {
-      "value": 253.15,
+      "value": 336.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,7 +16,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71RmXPZew2L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41RJfd-yGrL._SL500_.jpg",
+    "features": [
+      "LIVELLAMENTO SIMULTANEO: Versatile impiego in parallelo su pavimenti, soffitti e pareti, grazie alla linea laser orizzontale ed alle 2 linee laser verticali",
+      "ELEVATA VISIBILITÀ: Grazie ai potenti diodi laser, le linee laser sono ben visibili",
+      "LIVELLAMENTO AUTOMATICO: Per ridurre le regolazioni manuali, la livella a linee può autolivellarsi fino a ± 4° su superfici irregolari",
+      "RISULTATI PRECISI: Per misurazioni di grande accuratezza, la livella laser ha una precisione di ± 0.3 mm/m */**",
+      "IN DOTAZIONE: Livella Laser GLL 3-80, 4 pile AA, pannello di mira per laser, custodia, valigetta"
+    ],
+    "priceHistory": [
+      {
+        "value": 336.5,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01FLJ6DO6",
@@ -24,10 +37,10 @@
     "title": "Bosch Professional Livella laser multifunzione GCL 2-15",
     "brand": "Bosch",
     "price": {
-      "value": 114.98,
+      "value": 135.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -35,7 +48,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71J-Xxz9ycL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/411kM6R9ouL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -48,26 +61,40 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "USO PROFESSIONALE: Livella laser a croce con punti a piombo: compatta e versatile, per tutti i lavori di livellamento su brevi distanze",
+      "FUNZIONI: Linee laser orizzontali e verticali e due punti a piombo, dalla visibilità ottimale",
+      "MOLTE APPLICAZIONI: Impiego versatile e molteplici possibilità di fissaggio, grazie al supporto multifunzione ruotabile RM 1 Professional",
+      "DATI TECNICI: Classe laser 2, IP 54, campo di autolivellamento ± 4°, precisione di livellamento ± 0.3 mm/m",
+      "IN DOTAZIONE: GCL 2-15 con supporto ruotabile RM 1 Professional, 3 pile a stilo AA, pannello di mira per laser, custodia protettiva, termoformato per valigetta L-BOXX"
+    ],
+    "priceHistory": [
+      {
+        "value": 135.85,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0752F314L",
     "category": "livelle-laser",
     "title": "Bosch Professional 12V System Livella Laser GLL 3-80 C",
     "brand": "Bosch",
-    "price": {
-      "value": 687.13,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 734,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51K0n9lL+gL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41sGsWNC9qL._SL500_.jpg",
+    "features": [
+      "LIVELLAMENTO SIMULTANEO: versatile impiego in parallelo su pavimenti, soffitti e pareti, grazie alla linea laser orizzontale ed alle 2 linee laser verticali; risultati precisi con una precisione di ± 0.2 mm/m",
+      "CAL GUARD: il LED rosso segnala all'utilizzatore la possibilità di errori di calibrazione, che possono essere visualizzati nel dettaglio utilizzando l'app",
+      "SIMPLY CONNECTED: utilizzare l'app levelling remote, un'apposita app per smartphone per il controllo remoto ed una regolazione contactless dello strumento",
+      "DOPPIA ALIMENTAZIONE: il dispositivo può essere utilizzato con una batteria al litio da 12 v oppure una batteria aa mediante l'apposito adattatore batteria",
+      "IN DOTAZIONE: livella laser gll 3-80 c, 1 batteria 12V, caricabatteria rapido, supporto universale bm 1, pannello di mira per laser, custodia, l-boxx"
+    ]
   },
   {
     "asin": "B01LP4H21E",
@@ -75,10 +102,10 @@
     "title": "Bosch Professional Livella laser multifunzione GCL 2-15 G (laser verde",
     "brand": "Bosch",
     "price": {
-      "value": 208.72,
+      "value": 208.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -86,7 +113,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71iNBTm3UNL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/416AsZTjJrL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -97,7 +124,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "USO PROFESSIONALE: Livella laser a croce con punti a piombo, robusta e ideale per lavori di livellamento in ambienti luminosi",
+      "OTTIMA VISIBILITÀ: Livella laser verde per una visibilità quattro volte superiore e punti a piombo rossi, per precise applicazioni di trasferimento",
+      "FACILE ALLINEAMENTO: Veloce allineamento delle linee laser sui punti di riferimento, grazie al supporto multifunzione ruotabile RM 1 Professional",
+      "DATI TECNICI: Classe laser 2, IP 54, campo di autolivellamento ± 4°, precisione di livellamento ± 0.3 mm/m",
+      "IN DOTAZIONE: GCL 2-15 G con supporto ruotabile RM 1 Professional, 3 pile a stilo da 1.5 V LR6 (AA), pannello di mira per laser, valigetta, termoformato per valigetta L-BOXX"
+    ],
+    "priceHistory": [
+      {
+        "value": 208.85,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B082DDJ3SJ",
@@ -105,10 +145,10 @@
     "title": "Huepar B03CG 3x 360° Livella Laser 12 Linee Verde 45m",
     "brand": "Huepar",
     "price": {
-      "value": 104.99,
+      "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -116,7 +156,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71E8cOKuMBL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41VkqoVJTLL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -127,7 +167,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Layout Completo con Linee Laser 3 x 360°】: Tre linee laser a 360° consentono agli utenti di coprire tutto l'ambiente. Le linee laser possono essere selezionate individualmente in base alle applicazioni del cantiere. Con il sistema a pendolo intelligente, questo strumento di livello laser si autolivella e indica condizioni fuori livello mentre il pendolo è sbloccato. Una volta bloccato il pendolo, passa alla modalità manuale per bloccare le linee da utilizzare in qualsiasi angolazione.",
+      "【Batteria agli ioni di litio con Porta di ricarica di Tipo C】: ha impiegato una grande capacità della batteria al litio da 3,7V/5200mAh e offre fino a 8 ore di autonomia. La batteria al litio è dotata di una porta di ricarica di tipo C che può essere caricata separatamente. Quando si estrae la batteria, lo strumento laser può essere utilizzato sul luogo di lavoro collegandolo. 4 indicatori della batteria sulla tastiera consentono agli utenti di conoscere il volume attuale della batteria.",
+      "【Modalità impulsi all'aperto con il rilevatore laser Huepar】: adotta l'unità laser verde brillante , resistente alle variazioni di temperatura e con maggiore stabilità. Il laser verde è due volte più luminoso del laser rosso, con una portata operativa fino a 45m(100LUX) di precisione entro ±3mm/10m. La modalità a impulsi esterni può essere attivata premendo il pulsante Modalità impulsi, consentendo di estendere il raggio laser fino a 60m con il rilevatore laser Huepar.",
+      "【Altri metodi di installazione】: Il livello laser viene fornito con filettatura 1/4\"-20 per adattarsi al treppiede o al palo di montaggio laser. Dotato di una staffa di rotazione magnetica, lo strumento laser può essere ruotato dell'angolo richiesto. 1/4\"-20 & 5/8\"-11 filettature di montaggio aiutano a montarlo su diverse filettature del treppiede. Due potenti magneti consentono il fissaggio su binario metallico e acciaio. Due fori per chiodi per ulteriori metodi di fissaggio durante il lavoro.",
+      "【Garanzia & Contenuto】: Viene fornito con una garanzia limitata di 12 mesi, ma si estende a una garanzia di 24 mesi se si diventa clienti VIP Huepar registrando il prodotto (indicato sulla confezione). IP54 a prova di acqua / polvere ti assicura di lavorare bene in condizioni di lavoro pericolose. Protetto dalla gomma morbida TPR su tutti i lati rende il livello laser resistente agli urti, all'usura e agli urti perfettamente."
+    ],
+    "priceHistory": [
+      {
+        "value": 179.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B087XPZQX4",
@@ -135,10 +188,10 @@
     "title": "Bosch Professional Livella Laser GCL 2-50 G",
     "brand": "Bosch",
     "price": {
-      "value": 305.25,
+      "value": 268.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -146,7 +199,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81jo1u-Bq4L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41HHt2UcFAL._SL500_.jpg",
+    "features": [
+      "ALTAMENTE ROBUSTO: La livella laser è pronta all'uso, grazie alla protezione antipolvere e antischizzi IP64 e a un involucro robusto, il dispositivo è molto durevole e adatto a condizioni d'uso impegnative. Un involucro gommato con vetri incassati garantisce una protezione supplementare",
+      "INTERFACCIA INTUITIVA: La linea laser ha un'interfaccia semplificata facile da usare, dotata di un interruttore on/off, un tastierino a tasto singolo per navigare tra le diverse configurazioni laser e una modalità di ricezione sempre attiva",
+      "VISIBILITÀ MIGLIORATA E RISULTATI ACCURATI: La livella GCL 2-50 G con linee laser orizzontali e verticali di un verde brillante e due punti a piombo verdi offre una grande visibilità. La livella laser offre risultati con precisione ± 0,3 mm/m* per le linee laser e ± 0,7 mm/m* per i punti a piombo",
+      "ALLINEAMENTO CHIODI: Il dispositivo può inoltre essere utilizzato per allineare chiodi con il supporto RM 10, che può essere posizionato sopra i chiodi metallici",
+      "IN DOTAZIONE: GCL 2-50 G, 4x batterie AA, supporto RM 10, treppiedi BT 150, pannello di mira per laser, custodia"
+    ],
+    "priceHistory": [
+      {
+        "value": 268.09,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07HL76LXX",
@@ -154,10 +220,10 @@
     "title": "Bosch Professional Livella Laser Combinata, LR6, in Custodia Protettiva",
     "brand": "Bosch",
     "price": {
-      "value": 221.54,
+      "value": 221.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -165,7 +231,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61f6n2HGvZL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41G5ksOsmyL._SL500_.jpg",
+    "features": [
+      "Livella Laser Combinata GCL 2-50",
+      "Questa livella laser è concepita per allineamenti in orizzontale e in verticale",
+      "Opzioni di attacco versatili grazie all'esclusiva staffa multifunzionale RM 1",
+      "Protezione dagli spruzzi d'acqua",
+      "In dotazione: GCL 2-50, 5 batterie AA, ricevitore laser LR 6, staffa girevole RM1, staffa a parete, piastra di riscontro, L-BOXX"
+    ],
+    "priceHistory": [
+      {
+        "value": 221.94,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B087XR72CB",
@@ -175,8 +254,8 @@
     "price": {
       "value": 189.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -184,7 +263,24 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/718XeqRAq-L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41hfd60L2SL._SL500_.jpg",
+    "features": [
+      "ELEVATA RESISTENZA: La livella laser è pronta all'uso con protezione antipolvere e antischizzi IP64, è molto resistente per condizioni d'uso impegnative. Un involucro gommato con vetri incassati garantisce una protezione supplementare",
+      "INTERFACCIA INTUITIVA: La livella laser ha un'interfaccia semplificata facile da usare, dotata di un interruttore on/off e un tastierino a tasto singolo per navigare tra le diverse configurazioni laser",
+      "VISIBILITÀ MIGLIORATA E RISULTATI ACCURATI: La livella GLL 2-15 G offre una elevata visibilità grazie alla tecnologia a laser verde. La livella laser offre risultati precisi con una precisione di ± 0,3 mm/m* per un livellamento estremamente accurato",
+      "LIVELLAMENTO AUTOMATICO: GLL 2-15 G può autolivellarsi fino a ± 4 gradi e le linee laser saranno stabili in meno di 4 secondi",
+      "IN DOTAZIONE: lIivella laser GLL 2-15 G, 4x batterie AA, supporto LB 10, treppiedi BT 150, pannello di mira per laser, custodia"
+    ],
+    "priceHistory": [
+      {
+        "value": 189.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 202.23,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
+    }
   },
   {
     "asin": "B087XPRPCD",
@@ -192,10 +288,10 @@
     "title": "Bosch Professional Livella Laser GCL 2-50 G",
     "brand": "Bosch",
     "price": {
-      "value": 223.64,
+      "value": 255,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -203,7 +299,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81lUzf178jL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41R0Z70e7yL._SL500_.jpg",
+    "features": [
+      "ALTAMENTE ROBUSTO: La livella laser è pronta all'uso, grazie alla protezione antipolvere e antischizzi IP64 e a un involucro robusto, il dispositivo è molto durevole e adatto a condizioni d'uso impegnative. Un involucro gommato con vetri incassati garantisce una protezione supplementare",
+      "INTERFACCIA INTUITIVA: La linea laser ha un'interfaccia semplificata facile da usare, dotata di un interruttore on/off, un tastierino a tasto singolo per navigare tra le diverse configurazioni laser e una modalità di ricezione sempre attiva",
+      "VISIBILITÀ MIGLIORATA E RISULTATI ACCURATI: La livella GCL 2-50 G con linee laser orizzontali e verticali di un verde brillante e due punti a piombo verdi offre una grande visibilità. La livella laser offre risultati con precisione ± 0,3 mm/m* per le linee laser e ± 0,7 mm/m* per i punti a piombo",
+      "ALLINEAMENTO CHIODI: Il dispositivo può inoltre essere utilizzato per allineare chiodi con il supporto RM 10, che può essere posizionato sopra i chiodi metallici",
+      "IN DOTAZIONE: GCL 2-50 G, 4x batterie AA, supporto RM 10, pannello di mira per laser, custodia"
+    ],
+    "priceHistory": [
+      {
+        "value": 255,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08XN57WS8",
@@ -211,10 +320,10 @@
     "title": "DEWALT DCLE34030G - Kit livella laser max 20V/12V, 3 x 360, verde",
     "brand": "DEWALT",
     "price": {
-      "value": 810.12,
+      "value": 1022.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -222,6 +331,19 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61UDzAg4VdL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/5146tEG8yRL._SL500_.jpg",
+    "features": [
+      "Letture accurate: precisione entro 1/8 di pollice. a 30 piedi per ottenere linee prugna Potenza di uscita <1mW Laser Classe II",
+      "POSIZIONAMENTO PRECISO: manopola di regolazione fine - Potenza di uscita <1mW Laser Classe II",
+      "Durata estesa: 10 ore di autonomia*** su singola batteria da 20 V MAX* 2,0 Ah e autonomia più lunga con batterie di maggiore capacità - Potenza in uscita <1 mW Laser Classe II",
+      "Base girevole magnetica integrata con filettatura da 1/4\" - 20, 5/8\" - 11 per l'uso con treppiede (venduto separatamente) - Potenza di uscita <1mW Laser Classe II",
+      "Resistente all'acqua e ai detriti: grado di protezione IP54, potenza < 1 mW, classe laser II"
+    ],
+    "priceHistory": [
+      {
+        "value": 1022.98,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

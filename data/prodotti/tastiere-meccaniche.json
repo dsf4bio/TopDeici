@@ -5,10 +5,10 @@
     "title": "dragon K552 - Tastiera meccanica da gioco 60% compatta a 87 tasti",
     "brand": "dragon",
     "price": {
-      "value": 62.17,
+      "value": 62.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,7 +16,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71troe+UNSL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41iNi1fGeLL._SL500_.jpg",
+    "features": [
+      "Tastiera meccanica da gioco a 87 tasti con interruttori personalizzati (equivalente al blu ciliegia) per una maggiore durata e reattività offrendo una resistenza media clicky udibile suono forte clic nitido feedback tattile preciso per digitare e giocare",
+      "Tastiera da gioco meccanica retroilluminata RGB a LED 18 diverse modalità di illuminazione RGB, 9 colori diversi, 5 livelli di luminosità della retroilluminazione, velocità di respirazione. Tasti progettati con precisione che offrono una retroilluminazione uniforme e cristallina",
+      "Anti Ghosting, tutti gli 87 tasti sono senza conflitti n-Key Rollover per le massime prestazioni di gioco. 12 tasti multimediali, antiscivolo, ergonomico, design a prova di schizzi con angolo di digitazione regolabile, cavo USB ad alta velocità con connettore USB placcato oro anticorrosione",
+      "Tastiera compatta TKL Tenkeyless dal design ergonomico Struttura durevole in metallo-ABS con tasti meccanici montati su piastra e interruttori che si alzano durante le sessioni di gioco FPS maratona",
+      "Compatibilità tastiera da gioco per PC Windows 10, 8, 7, Vista, XP, supporto per tastiera Mac OS limitato. Funziona bene con tutte le principali marche di computer e PC da gioco"
+    ],
+    "priceHistory": [
+      {
+        "value": 62.62,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B084GYSFDT",
@@ -24,10 +37,10 @@
     "title": "HyperX Alloy Origins Core, Tastiera Meccanica da Gaming Cablata",
     "brand": "HyperX",
     "price": {
-      "value": 97.84,
+      "value": 110.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -35,7 +48,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/713HboKyvoL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41gY5K-zKQL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità dei materiali",
@@ -44,7 +57,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "CONNESSIONE: cavo scollegabile e intrecciato da 1,8 m con connettore USB-C e adattatore da USB-C a USB-A, così da essere accessibile a qualunque dispositivo che sia dotato di porta USB",
+      "TECNOLOGIA: grazie al software HyperX NGENUITY, sarà possibile regolare la retroilluminazione RGB dei tasti dotati di LED, creare macro e gestire diverse modalità Game",
+      "ERGONOMIA: l'elegante struttura tenkeyless ti lascia spazio a sufficienza per movimenti rapidi del mouse, ed è facile da portare in giro grazie al cavo scollegabile",
+      "COMPATIBILITA': la tastiera Alloy Origins è adatta per PC, PS5, PS4, Xbox Series X|S e Xbox One, oltre ad essere compatibile con il software HyperX NGENUITY",
+      "DESIGN: i tasti dotati di LED sono il mix perfetto tra funzionalità e bellezza; il telaio in alluminio assicura stabilità alla tastiera anche quando il gioco si fa duro e il confronto serrato"
+    ],
+    "priceHistory": [
+      {
+        "value": 110.17,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DPWX3WTL",
@@ -52,10 +78,10 @@
     "title": "EPOMAKER X Aula F75 MAX Tastiera Meccanica Senza Fili",
     "brand": "EPOMAKER",
     "price": {
-      "value": 84.39,
+      "value": 105.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -63,7 +89,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61yPM8dmZKL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41MswnulN-L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -74,26 +100,40 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Dimensioni compatte, nucleo funzionale: Con 80 tasti programmabili e uno schermo personalizzabile, il modello F75 Max si aggiorna rispetto al suo predecessore di successo EPOMAKER X Aula F75 con la stessa affidabilità e nuove incredibili funzioni. Godetevi la comodità della manopola del volume e godetevi lo schermo che mostra le Gif e rende la personalizzazione della retroilluminazione facile e divertente. Con la connettività, il monitoraggio della batteria e gli indicatori luminosi riuniti in un unico dispositivo, la tastiera F75 Max con display intelligente TFT sarà il vostro inseparabile aiutante e il vostro amplificatore di produttività nel gioco e nella vita.",
+      "Elegante ed ergonomica: Dite addio all'affaticamento dei polsi e delle dita, perché questa tastiera con profilo Cherry diventa il vostro assistente ergonomico nella navigazione nel mondo digitale. Grazie all'altezza anteriore ridotta di 2 cm e al cavalletto regolabile in due fasi, l'angolo di digitazione può essere alto o basso a seconda del vostro comfort. La struttura Gasket-Mount separa il PCB di F75 Max dal guscio per eliminare il duro bottom-out, mentre la piastra PC flex-cut offre una maggiore flessibilità per una digitazione morbida e rilassante.",
+      "Un suono cremoso e soddisfacente: Lasciatevi trasportare dalla melodia cremosa e morbida di F75 MAX, composta dal tonfo ritmico di ogni tasto premuto. Lubrificati e messi a punto in fabbrica, gli stabilizzatori e gli interruttori lineari hanno un suono incredibile, con la giusta dose di cremosità e di tonalità. Grazie alle schiume e al silicone inseriti tra il piatto, il PCB e la cassa inferiore, il rumore causato dall'eco all'interno della tastiera viene eliminato, mentre il pad degli interruttori IXPE e il pad in PET evidenziano il suono pastoso degli interruttori, ricco e piacevole.",
+      "Tastiera da gioco versatile: Giocate con stile grazie a questa tastiera anti-ghosting che funziona in modo stabile senza doppio chattering o errori di digitazione in modalità BT, wireless a 2,4 GHz e via cavo, con una frequenza di polling di 1000 Hz in modalità USB e 2,4 GHz. Il supporto di NKRO consente ai giocatori di inserire più tasti contemporaneamente, utile negli FPS e nei giochi ritmici, mentre la compatibilità con Android, Windows, Mac e Linux è preziosa per programmatori e impiegati in ufficio.",
+      "Tastiera personalizzata con compatibilità: Essendo la personalizzazione il nostro marchio principale, la nostra F75 Max non è timida nel campo della personalizzazione. Grazie ai LED rivolti a sud per ogni tasto e ai diffusori di luce sugli interruttori Reaper, la retroilluminazione RGB brilla con effetti dinamici preimpostati, regolabili in colore e stile tramite software, schermo e scorciatoie. L'F75 MAX, sostituibile a caldo, è dotato di stabilizzatori a piastra ma è compatibile con interruttori meccanici a 3/5 pin e stabilizzatori a vite, mentre il software offre la rimappatura dei tasti e la modifica delle macro per garantire efficienza e accessibilità."
+    ],
+    "priceHistory": [
+      {
+        "value": 105.49,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08FQTGFT5",
     "category": "tastiere-meccaniche",
     "title": "Razer BlackWidow V3 - Tastiera meccanica da gaming: interruttori",
     "brand": "Razer",
-    "price": {
-      "value": 130.55,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 1750,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71MMyY42UHL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41GXYDXU0PL._SL500_.jpg",
+    "features": [
+      "Il produttore numero 1 di periferiche di gioco più venduto negli Stati Uniti: fonte - The NPD Group, Inc. Servizio di monitoraggio al dettaglio negli Stati Uniti, tastiere, mouse, cuffie per PC/microfono per PC, progettato per giochi, in base alle vendite in dollari, 2017-2021",
+      "Interruttore meccanico per giochi: la tecnologia Razer Green Switch fornisce un suono soddisfacente con 50 G di forza di azionamento, ideale per digitare e giocare che richiedono la massima precisione",
+      "Massima personalizzazione e immersione di gioco con Razer Chroma: si sincronizza completamente con i giochi popolari, hardware Razer e gli attrezzi di oltre 30 partner; supporta 16,8 milioni di colori su tasti retroilluminati individualmente",
+      "Tasti in ABS a doppio calore: utilizzando un processo di stampaggio a doppio caldo per garantire che l'etichettatura non si esaurisca mai, i copritasti hanno anche pareti extra spesse che li rendono estremamente resistenti allo spamming costante",
+      "Poggiapolsi ergonomico e magnetico: realizzato in similpelle felpata per massimizzare il comfort durante sessioni di gioco prolungate"
+    ]
   },
   {
     "asin": "B0FLX873X1",
@@ -101,10 +141,10 @@
     "title": "YUNZII C75 Tastiera Meccanica Wireless Gaming (Blu, Candy Switch)",
     "brand": "YUNZII",
     "price": {
-      "value": 73.14,
+      "value": 82.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -112,7 +152,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/718Z7jp9OuL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Khmo6NM1L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -121,6 +161,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Tastiera Meccanica Wireless Dolce con Layout 75%: La nuova serie YUNZII C75 è una tastiera gaming compatta e adorabile, perfetta per arricchire la tua scrivania con il suo design colorato. Con un layout 75% QWERTY, offre tutto ciò che cerchi: qualità premium, connessione wireless (BT5.0/2.4G) e USB-C, e un suono di battitura piacevolmente morbido. Ideale come regalo o per setup da gaming, ufficio e casa",
+      "Struttura Gasket e Suono Avvolgente Creamy: Questa tastiera meccanica gaming utilizza una struttura gasket con più strati fonoassorbenti, switch pre-lubrificati e stabilizzatori per ridurre il rumore.Un suono \"creamy\" e thocky che rende ogni battitura fluida e soddisfacente. La costruzione solida e il silicone interno garantiscono una sensazione premium",
+      "Connessione Tri-Modale per Multi-Device:La YUNZII C75 tastiera PC/MAC supporta 3 modalità di connessione (BT5.0/2.4G/USB-C), permettendo di collegare fino a 5 dispositivi tra PC, Mac, Android e iOS. Passa istantaneamente tra lavoro e gaming con una performance stabile e a bassa latenza, perfetta per sessioni lunghe",
+      "Tastiera Meccanica Hot-Swappable con Personalizzazione: Grazie alla tecnologia hot-swappable, puoi cambiare gli switch meccanici (3-pin e 5-pin) senza saldature. Scegli tra switch lineari pre-lubrificati per una digitazione fluida, o opta per switch tattili/clicky per un feedback più marcato. La PCB di alta qualità garantisce durata e stabilità",
+      "Batteria da 5500mAh e RGB Personalizzabile: Con una batteria ricaricabile da 5500mAh, questa tastiera wireless gaming offre un'autonomia eccezionale per gaming e lavoro. Il software dedicato permette di rimappare i tasti, creare macro e personalizzare l'illuminazione RGB con 18 effetti dinamici. Le keycaps PBT anti-usura assicurano resistenza nel tempo"
+    ],
+    "priceHistory": [
+      {
+        "value": 82.49,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -129,10 +186,10 @@
     "title": "YUNZII C98 Tastiera Meccanica Gaming Wireless (Beige, Candy Switch)",
     "brand": "YUNZII",
     "price": {
-      "value": 94.99,
+      "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.9,
@@ -140,26 +197,44 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71w5CaKIkqL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41f2M0AOX2L._SL500_.jpg",
+    "features": [
+      "Tastiera Meccanica Gaming dal Design Incantevole: La tastiera gaming YUNZII C98 unisce un design ispirato al mondo delle tastiere meccaniche a un layout compatto 98 tasti con tastierino numerico. I suoi keycaps PBT dye-sub garantiscono una digitazione fluida e precisa, ideale per il gaming e l’ufficio",
+      "Connettività Tripla e Ampia Compatibilità: Questa tastiera wireless versatile offre 3 modalità di connessione (Bluetooth 5.0, 2.4GHz e USB-C). Con la batteria da 10000mAh, è la tastiera bluetooth perfetta per sessioni prolungate di gioco, lavoro o utilizzo quotidiano",
+      "Struttura Gasket e Suono Avvolgente: Vivi un’esperienza acustica premium grazie al montaggio gasket e agli strati fonoassorbenti. Questa tastiera meccanica silenziosa, dotata di switch lineari pre-lubrificati, offre un tocco morbido e un suono “cremoso” per il massimo comfort",
+      "RGB Personalizzabile e Software Dedicato: Personalizza l’illuminazione di questa tastiera RGB grazie alla sua barra laterale a 360°. Tramite un software per windows mac, puoi riprogrammare i tasti e creare effetti di luce dinamici per una tastiera da gaming su misura",
+      "Piattaforma Hot-Swap per Personalizzazione Totale: Questa tastiera hot-swappable permette di cambiare switch meccanici (3/5 pin) senza saldatura. Ideale per gli appassionati che desiderano personalizzare la sensazione di digitazione e il suono della propria tastiera gaming meccanica"
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 124.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
+    }
   },
   {
     "asin": "B0CJ8Z2FY5",
     "category": "tastiere-meccaniche",
     "title": "YUNZII C68 Cute Tastiera Meccanica Senza Fili (Rosa, Milk Switch)",
     "brand": "YUNZII",
-    "price": {
-      "value": 67.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 1000,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71fyS-zUBFL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41KEgsruU2L._SL500_.jpg",
+    "features": [
+      "65% di layout, adorabile design ispirato ai gatti: YUNZII C68 tastiera meccanica wireless è una tastiera unica carino con YUNZII innovativo design gatto kawaii realizzato da materiale in silicone premium. La testa del gatto della tastiera è staccabile. È possibile sostituire l'altra testa in futuro. Il 65% layout 68 tasti tastiera meccanica è compatto e funzionale. Questa tastiera carino è adatto per la casa, ufficio, spazio di lavoro, all'aperto, e giochi casual.",
+      "Tastiera meccanica ergonomica con eccellente suono di battitura: Questa tastiera meccanica ridurre la digitazione fatigue.The setosa tastiera di gioco in silicone, insieme con l'olio spruzzato processo, rende la tastiera facile da pulire. Gli strati multipli di riempimento fonoassorbente, gli interruttori prelubrificati, gli stabilizzatori e il silicone solido eliminano il rumore di battitura, migliorando notevolmente l'esperienza di digitazione.",
+      "Connettività wireless multidispositivo e tri-modale: La tastiera meccanica YUNZII C68 65% è compatibile con Mac e Windows e supporta il Bluetooth, il wireless 2.4G e la connessione cablata Type-C. Può collegarsi a un massimo di 4 dispositivi contemporaneamente e passare facilmente da uno all'altro. La tastiera meccanica hot swappable può funzionare con tablet, laptop, PC e smartphone. La batteria da 4000 mAh garantisce una durata di 72 ore di digitazione.",
+      "Tastiere meccaniche personalizzate sostituibili a caldo con piena programmabilità: Come tastiera da gioco hot swap, la tastiera meccanica personalizzata C68 è dotata di un PCB hot-swappable che supporta interruttori meccanici a 3 o 5 pin, consentendo di cambiare facilmente gli interruttori della tastiera senza dover saldare gli interruttori. Con il software Windows, è possibile personalizzare un numero illimitato di opzioni RGB, tasti macro e rimappare i tasti.",
+      "Keycaps PBT MOA anti-olio e RGB vibrante: i keycaps della tastiera da gioco YUNZII C68 sono realizzati in materiale PBT con profilo MOA. La superficie di contatto più ampia dei keycap rende la digitazione più confortevole e più carina. La tastiera bluetooth YUNZII supporta 18 modalità RGB e 8 colori di retroilluminazione. La tastiera RGB utilizza LED rivolti a sud, che forniscono una migliore illuminazione quando si utilizza la tastiera al buio. Il software può essere utilizzato per personalizzare l'RGB."
+    ]
   },
   {
     "asin": "B0FNRKG942",
@@ -167,10 +242,10 @@
     "title": "YUNZII B87 TKL Tastiera Meccanica Wireless (Marrone Cuore",
     "brand": "YUNZII",
     "price": {
-      "value": 70.53,
+      "value": 80.34,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -178,7 +253,24 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/712k+Klh5JL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41fqQ2rgdTL._SL500_.jpg",
+    "features": [
+      "Tastiera meccanica a 87 tasti con poggiapolsi soft touch: la tastiera meccanica wireless YUNZII B87 è caratterizzata da un layout all'80% che offre una soluzione salvaspazio per la scrivania, pur mantenendo la piena funzionalità. Gli esclusivi keycaps in PBT sublimati con motivo a orso aggiungono un tocco di personalità alla vostra esperienza di digitazione. Il telaio della tastiera è realizzato in materiale ABS di prima qualità ed è dotato di un poggiapolsi morbido al tatto che garantisce la durata e il comfort della pelle",
+      "Connettività tri-mode e batteria da 4000 mAh: questa tastiera wireless è dotata di connettività tri-mode, tra cui Bluetooth, wireless 2.4G e USB cablato; è possibile collegare fino a 5 dispositivi contemporaneamente ed è compatibile con Win, Mac, Linux, iOS e Android, il che significa che gli utenti possono passare da un dispositivo all'altro senza problemi per aumentare la produttività. Grazie alla batteria integrata da 4000 mAh, è ideale per l'uso in casa e in ufficio, in quanto può essere utilizzato per lunghi periodi di tempo senza bisogno di frequenti ricariche",
+      "Tastiera in crema con guarnizione e 5 strati di imbottitura: la tastiera meccanica è dotata di una struttura con guarnizione e 5 strati di imbottitura, tra cui schiuma PE a sandwich, cuscinetti per interruttori IXPE, schiuma acustica PET, schiuma per interruttori e cuscinetti per tasti in silicone. Questa struttura non solo riduce il rumore durante la digitazione, ma migliora anche la durata e la stabilità della tastiera per un'esperienza di digitazione confortevole e silenziosa",
+      "Tastiera personalizzata QMK/VIA: la tastiera meccanica YUNZII B87 supporta la personalizzazione del software QMK/VIA, offrendo agli utenti la possibilità di modificare la tastiera direttamente dal browser web. Dalla mappatura dei tasti, all'inserimento di frasi, dal multistrato ai comandi macro e agli effetti di illuminazione, gli utenti possono creare una tastiera completamente personalizzata in base alle proprie preferenze ed esigenze. La funzionalità, la giocabilità e l'incantevole design dei keycap della tastiera Bluetooth B87 la renderanno una compagna della vostra vita digitale",
+      "Tastiera sostituibile a caldo con retroilluminazione RGB: la tastiera YUNZII B87 è dotata di una presa full-key sostituibile a caldo che supporta interruttori a 3 e 5 pin.Gli interruttori personalizzati YUNZII sono pre-lubrificati per ridurre l'attrito e offrire un'esperienza di digitazione più fluida.La tastiera con retroilluminazione RGB è dotata di un design a LED orientato a sud che garantisce un'esperienza visiva nitida e chiara in tutte le condizioni di illuminazione"
+    ],
+    "priceHistory": [
+      {
+        "value": 80.34,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 107.12,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
+    }
   },
   {
     "asin": "B07G11G2X8",
@@ -186,10 +278,10 @@
     "title": "Redragon K580 Tastiera Meccanica RGB Tasti Macro Hot-Swap Blu",
     "brand": "Redragon",
     "price": {
-      "value": 61.74,
+      "value": 64.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -197,7 +289,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71jPClBDPDL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51I5qT5AU4L._SL500_.jpg",
+    "features": [
+      "US ANSI QWERTY layout",
+      "5 tasti macro - Ci sono 5 tasti macro programmabili (G1~G5) sulla tastiera, che possono essere registrati al volo senza necessità di installare software aggiuntivo",
+      "Controlli multimediali dedicati - I controlli multimediali ti consentono di riprodurre, mettere in pausa e saltare la musica direttamente dalla tastiera senza interrompere il gioco. Inoltre, dotata di una manopola per la regolazione del volume/della retroilluminazione, è facile regolare il volume o la luminosità della retroilluminazione direttamente con la manopola nell'angolo in alto a destra della tastiera",
+      "Hot-swap aggiornato - Il nuovo aggiornamento con quasi tutti gli interruttori (3/5 pin) compatibili, il socket hot-swappable è ora disponibile. L'esclusivo socket di nuova generazione rende il montaggio degli interruttori più facile e stabile che mai",
+      "Durabilità - Test di 50 milioni di battute, forza di attuazione di 60g e corsa breve di 2,3 mm. I tasti in plastica a doppia iniezione non sbiadiscono mai e sono dotati di interruttori meccanici resistenti all'acqua e alla polvere"
+    ],
+    "priceHistory": [
+      {
+        "value": 64.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CMWJSQMB",
@@ -207,8 +312,8 @@
     "price": {
       "value": 63.07,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -216,7 +321,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/614U66QoZQL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41ja+uHK6yL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del suono",
@@ -229,6 +334,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "【Schermo TFT: l'interfaccia interattiva】 Lo schermo TFT dell'AK820 Pro è un'interfaccia interattiva per aggiornamenti e personalizzazione in tempo reale. Lo schermo ad alta definizione visualizza informazioni personalizzabili, come stato della batteria, data e ora e LED RGB. Le funzionalità dello schermo TFT sono potenti come elencato e spiega perché l'Ajazz AK820 Pro si distingue dalle altre tastiere sul mercato.",
+      "【Un design compatto e popolare al 75%】Ajazz AK820 Pro è adatto agli appassionati di tastiere e ai professionisti, offrendo innovazione e maestria difficili da battere. La tastiera meccanica compatta al 75% ti offre più spazio sulla scrivania e ha un aspetto elegante. È anche perfettamente portatile, così puoi portare con te un'esperienza di digitazione superiore senza compromettere lo stile o la funzionalità ovunque tu vada.",
+      "【Connettività wireless e cablata】Ajazz AK820 Pro supporta la connessione BT e wireless a 2,4 GHz, nonché il cavo USB di tipo C. Con il BT5.1 aggiornato, la tastiera risponde più velocemente e costa meno energia. Passare da una modalità all'altra è semplice e veloce, per un multitasking efficiente e prestazioni veloci, mentre la batteria da 4000 mAh garantisce un utilizzo lungo e costante.",
+      "【Piastra PC e PCB con montaggio flessibile e con guarnizione】Prova la sensazione di digitazione che non hai mai avuto, con il nostro design con guarnizione e taglio flessibile. Lo stile Guarnizione riduce significativamente le vibrazioni e il rumore, mentre la piastra PC e il PCB Flex-cut sono stabili e leggermente flessibili durante la digitazione. Ogni pressione dei tasti è ammortizzata e precisa con una costruzione così innovativa, con sequenze di tasti ottimali e veramente personalizzate.",
+      "【LED RGB rivolti a sud e compatibilità Mac】Illumina la tua configurazione con i vivaci LED di AK820 Pro, che è rivolto a sud e luminoso con l'incredibile cifra di 1,6 milioni di colori. Puoi personalizzare l'illuminazione RGB per riflettere la tua personalità e il tuo stile. Grazie alla compatibilità con Mac, puoi usufruire dell'intera gamma di funzionalità su PC e MacBook."
+    ],
+    "priceHistory": [
+      {
+        "value": 63.07,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 88.06,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

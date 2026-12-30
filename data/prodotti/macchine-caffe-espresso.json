@@ -4,19 +4,20 @@
     "category": "macchine-caffe-espresso",
     "title": "De'Longhi La Specialista Touch EC9455.M",
     "brand": "De'Longhi",
-    "price": {
-      "value": 664.6,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 261,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61qpUQxIg7L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41EAAy4C7EL._SL500_.jpg",
+    "features": [
+      "TECNOLOGIA DI MACINATURA A SENSORI: ottieni una consistenza del caffè ottimale con i sensori di macinatura di precisione, per una consistenza della macinatura perfetta ogni volta",
+      "FUNZIONE COLD BREW: sblocca l'esclusiva tecnologia di estrazione a freddo per un rinfrescante Cold Brew in meno di 5 minuti e scegli tra più ricette Espresso, Long Black, Caffè, Cold Brew e Espresso Cool",
+      "CONTROLLO ATTIVO DELLA TEMPERATURA: goditi un'infusione impeccabile grazie al mantenimento costante della temperatura dell'acqua; garantisce il livello di calore ideale per preparare la tazza di caffè perfetta ogni volta che lo desideri",
+      "TECNOLOGIA LATTEART: scegli tra la schiumatura manuale o automatica del latte; con Auto LatteArt, monta il latte alla temperatura e consistenza desiderate o passa alla modalità manuale per un'autentica esperienza da barista a casa tua",
+      "ACCESSORI INCLUSI: tuffati nel mondo della preparazione professionale con il nostro set di benvenuto completo: include un bricco per latte da 350 ml, una spazzola per la manutenzione e due filtri per il caffè (singolo e doppio)"
+    ]
   },
   {
     "asin": "B0BRKFK156",
@@ -24,10 +25,10 @@
     "title": "OutIn Nano Macchina da caffè espresso elettrica portatile",
     "brand": "OutIn",
     "price": {
-      "value": 119.99,
+      "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -35,7 +36,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61bIOIkztUL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ggTAqVu7L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del caffè",
@@ -49,7 +50,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【LEGGERO E PORTATILE】 La macchina per espresso portatile OutIn pesa solo 670 grammi. Realizzata in acciaio inox alimentare e materiali sostenibili, la macchina per caffè espresso Outin è facile da smontare e lavare.",
+      "【RISCALDAMENTO VELOCE E RICCA CREMA】 La macchina da caffè OutIn Nano riscalda 50 ml di acqua a temperatura ambiente da 25℃ a 92℃ in 200 secondi. La pressione di 20 bar garantisce un'estrazione omogenea con una ricca crema, paragonabile ai risultati delle macchine da caffè professionali da tavolo!",
+      "【CAPACITÀ DELLA BATTERIA PREMIUM 】 La macchina da caffè espresso da viaggio è dotata di una batteria da 2500 mAh 3S, compatibile con caricabatterie da auto USB-C da 10-15 watt per la ricarica universale, che supporta fino a 5 tiri caldi con 50 ml di acqua a temperatura ambiente o oltre 200 tiri con acqua calda.",
+      "【2-in-1 BREWER & ONE-BUTTON CLICK】 Compatibile sia con il caffè macinato che con le capsule, la caffettiera da campeggio è stata testata con centinaia di modelli per garantire la facilità d'uso. Con un solo pulsante, è possibile gustare un espresso perfetto in soli 3-4 minuti.",
+      "【OutIn SERVIZIO】 La macchina per caffè espresso portatile OutIn Nano è dotata di un design isolato e a prova di perdite, che garantisce un periodo di assistenza di 24 mesi. Per qualsiasi domanda, è possibile consultare il nostro negozio Amazon OutIn. Nota: Si prega di rispettare le normative aeree internazionali. Trasportare il dispositivo solo nel bagaglio a mano e non utilizzarlo durante il volo."
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0FN47KSHM",
@@ -57,10 +71,10 @@
     "title": "AMZCHEF Macchina Caffè Espresso 20 Bar con Montalatte e Display LED",
     "brand": "AMZCHEF",
     "price": {
-      "value": 105.99,
+      "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -68,7 +82,24 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71tY2zmXm3L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41D8z1J-IVL._SL500_.jpg",
+    "features": [
+      "Pronta in 30 secondi-La macchina caffè espresso si preriscalda in soli 30 secondi, riducendo l'attesa per iniziare a preparare il tuo espresso al mattino.",
+      "Controllo della temperatura PID-Il sistema PID aiuta a mantenere stabile la temperatura durante l'estrazione. La pompa da 20 bar supporta la preparazione dell'espresso a casa.",
+      "Estrazione personalizzabile-Regola il tempo di estrazione in base ai chicchi di caffè e ai tuoi gusti. Il display LED facilita la selezione di una o due tazze.",
+      "Lancia vapore per cappuccino e latte-Con la lancia vapore da 8 mm puoi montare il latte per cappuccino e latte macchiato, preparando diverse bevande con una sola macchina.",
+      "Design compatto in acciaio inox-Il corpo compatto si adatta al tuo angolo caffè. Il serbatoio estraibile da 1,2 L è facile da riempire per l'uso quotidiano."
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
+    }
   },
   {
     "asin": "B0GWM1X68C",
@@ -76,10 +107,10 @@
     "title": "AMZCHEF Macchina Caffè Espresso 20 Bar, Compatta, 1350W, Nera",
     "brand": "AMZCHEF",
     "price": {
-      "value": 93.49,
+      "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -87,7 +118,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Qiz8Pe+uL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41Lvl0SI84L._SL500_.jpg",
+    "features": [
+      "20 BAR PER ESPRESSO CON CREMA – La macchina caffè espresso utilizza una pompa da 20 bar per un'estrazione uniforme e un espresso aromatico con crema fine. Per preparare facilmente l'espresso a casa.",
+      "DESIGN COMPATTO E SALVASPAZIO – La macchina espresso compatta occupa poco spazio ed è adatta a piccole cucine, appartamenti o angoli caffè. Pratica anche come macchina caffè con portafiltro per casa e ufficio.",
+      "1350 W PER UNA PREPARAZIONE RAPIDA – Il sistema di riscaldamento rende la macchina rapidamente pronta all'uso. Per espresso, cappuccino o latte al mattino, durante il lavoro o in qualsiasi momento della giornata.",
+      "TEMPO DI ESTRAZIONE REGOLABILE – Il display LED consente di scegliere 1 o 2 tazze e personalizzare il tempo di estrazione. Utilizzo semplice per principianti e per adattare l'espresso alle proprie preferenze",
+      "LANCIA VAPORE IN ACCIAIO INOX DA 8 MM – La lancia vapore orientabile a 360° facilita la preparazione della schiuma di latte per cappuccino, latte e altre bevande. Per preparare facilmente bevande a base di latte a casa."
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07VPHD8L8",
@@ -97,8 +141,8 @@
     "price": {
       "value": 269.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -106,7 +150,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81bO8j5hRIL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41nm8iFseiL._SL500_.jpg",
+    "features": [
+      "Macchina per caffè Barista Mini, Potenza 1350W, 15 BAR. Modello: VCF125X",
+      "Capacità 2 litri, filtro 1&2 tazze",
+      "Gruppo Caffè 58 mm, accogli fino a 19-21 g di caffè",
+      "Thermoblock con tecnologia PID Preinfusione",
+      "Tamper professionale, Caraffa per latte in acciaio inox"
+    ],
+    "priceHistory": [
+      {
+        "value": 269.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C9JKTXN1",
@@ -114,10 +171,10 @@
     "title": "Sage The Barista Express Impress, Macchina Caffè in Grani, Blu Prugna",
     "brand": "Sage",
     "price": {
-      "value": 829.9,
+      "value": 699.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -125,7 +182,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61FtR6iDEHL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/417PlypWsUL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -134,6 +191,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Macinacaffè a Macine Coniche e Dosaggio Intelligente: Sfrutta il macinacaffè integrato con 25 impostazioni di macinatura e il sistema di dosaggio intelligente che calcola automaticamente la dose di caffè fresco per un risultato eccezionale",
+      "Pressatura Assistita per un Risultato da Barista: La tecnologia Impress Puck applica una pressione costante e uniforme di 10 kg, replicando il gesto del barista e creando una superficie del caffè uniformemente lucida per un'estrazione ottimale",
+      "Controllo di Precisione della Temperatura (PID): Il sistema di riscaldamento Thermocoil, integrato con il controllo digitale PID, assicura la temperatura precisa dell'acqua, garantendo un'estrazione bilanciata e un sapore eccezionale del caffè",
+      "Schiumatura del Latte di Qualità Professionale: La potente lancia vapore manuale integrata ti dà il controllo completo per texturizzare il latte, creando una microschiuma vellutata e setosa, essenziale per il tuo latte art",
+      "Migliora la Tua Esperienza con il Caffè: Sage porta l'innovazione nella tua cucina. Dalle tue bevande a quelle personalizzate, potrai padroneggiare l'arte di un caffè eccellente direttamente a casa tua"
+    ],
+    "priceHistory": [
+      {
+        "value": 699.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 829.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -141,19 +215,13 @@
     "category": "macchine-caffe-espresso",
     "title": "HIBREW Macchina da Caffè Espresso Programmabile",
     "brand": "HIBREW",
-    "price": {
-      "value": 170,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 101,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71ne0LuZ9aL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41UcMpB9apL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità del latte",
@@ -164,25 +232,33 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Estrazione Stabile ed Omogenea a 20 bar】Questa macchina espresso a 20 bar è dotata di pompa ad alta pressione e sensore NTC‑PID per un’estrazione uniforme che esalta gli aromi del caffè. La pre‑infusione regolabile da 1‑10 secondi riduce il canale di flusso, donando un gusto dolce ed equilibrato. Il manometro integrato mostra la pressione in tempo reale e il display visualizza il tempo di estrazione, adatta sia ai principianti che ai baristi amatoriali.",
+      "【Corpo in Acciaio Inox Alimentare dal Design Compatto】Il corpo è realizzato in acciaio inox spazzolato per uso alimentare, molto resistente e facile da pulire semplicemente con un panno. Le dimensioni ridotte occupano poco spazio sul piano di lavoro, perfetta per cucine piccole, appartamenti, uffici e home‑bar, mantenendo prestazioni professionali tipiche delle macchine da bar.",
+      "【Display LED Digitale con Monitoraggio Parametri】Il display LED chiaro e leggibile mostra la temperatura in modalità standby e il timer di estrazione in tempo reale durante ogni preparazione. Puoi seguire tutta la fase di estrazione passo dopo passo, per ottenere una crema dorata e risultati costanti su ogni tazza di espresso che prepari a casa.",
+      "【Temperatura e Volume Personalizzabili】Anche senza esperienza, puoi regolare liberamente tutti i parametri: temperatura di estrazione 90‑96 °C, volume di erogazione 35‑300 ml e pre‑infusione 1‑10 s. Puoi adattare le impostazioni alla tostatura dei chicchi e passare con un solo tocco tra °C e °F, per creare la tua bevanda ideale senza complicazioni.",
+      "【Lancia Vapore Professionale per Latte Art, Completa di Accessori】La lancia vapore in acciaio inox offre vapore potente e stabile con temperatura regolabile 125‑150 °C, per creare una micro‑schiuma vellutata perfetta per il latte art. Nella confezione trovi portafiltro 51 mm, cestello pressurizzato e tutti gli accessori, pronto per preparare espresso, cappuccino e latte fin dalla prima accensione."
+    ]
   },
   {
     "asin": "B07G1CW1LG",
     "category": "macchine-caffe-espresso",
     "title": "Sage The Bambino Plus, Macchina Caffè Compatta, Acciaio Inox Spazzolato",
     "brand": "Sage",
-    "price": {
-      "value": 479.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 206,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51f7VKthwoL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31e51fG-oDL._SL500_.jpg",
+    "features": [
+      "Autentico Espresso da Bar a Casa: Ottieni un espresso di terza generazione con un ricco e corposo portafiltro da 54 mm, che trattiene 19 grammi di caffè macinato, e un'estrazione a pressione di 9 bar per una crema eccezionale",
+      "Riscaldamento Ultra-rapido ThermoJet: Prepara il tuo caffè in pochi istanti. Il sistema di riscaldamento ThermoJet raggiunge la temperatura ottimale in soli 3 secondi, riducendo drasticamente il tempo di attesa",
+      "Microschiuma di Latte Automatico e Morbida: La lancia vapore automatica crea una vellutata e soffice microschiuma di latte, con la possibilità di scegliere tra 3 temperature e 3 diverse consistenze per il tuo cappuccino o latte art",
+      "Design Funzionale e Intuitivo: Con un serbatoio d'acqua da 1.9 L, un ingombro ridotto e un pannello di controllo intuitivo, questa potente macchina da caffè si adatta a ogni cucina",
+      "Migliora la Tua Esperienza con il Caffè: Sage porta l'innovazione nella tua cucina. Dalle tue bevande a quelle personalizzate, potrai padroneggiare l'arte di un caffè eccellente direttamente a casa tua"
+    ]
   }
 ]

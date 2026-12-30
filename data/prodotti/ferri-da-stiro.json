@@ -4,12 +4,12 @@
     "category": "ferri-da-stiro",
     "title": "Rowenta Silence Steam pro, Ferro da Stiro Professionale co",
     "brand": "Rowenta",
-    "image": "https://m.media-amazon.com/images/I/61P5JioArSL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/315FauC+pbL._SL500_.jpg",
     "price": {
-      "value": 249.99,
+      "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -30,19 +30,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "ROWENTA SILENCE STEAM PRO: Il ferro da stiro a vapore Rowenta Silence Steam Pro è dotato di una caldaia ad alta pressione silenziosa; grazie alla continua erogazione di vapore a 150 g/min, rimuove ogni piega ed elimina fino al 99,99% dei batteri",
+      "PRESTAZIONI PROFESSIONALI: Ottieni risultati impeccabili in meno tempo con 8 bar di pressione, la potenza di 2800W e un colpo vapore da 600 g/min che elimina le pieghe ostinate anche sui tessuti spessi",
+      "SISTEMA ANTICALCARE: Il raccoglitore di calcare è fino a 10 volte più efficace nel catturare il calcare degli altri dispositivi dello stesso tipo sul mercato, mantenendo l'efficienza del vapore costante nel tempo per risultati sempre impeccabili",
+      "PIASTRA BREVETTATA: La piastra Microsteam 400 HD con finitura laser anti-graffio, grazie ai 400 microfori posizionati non solo ai lati ma anche al centro, assicura un'ottima distribuzione del vapore per risultati rapidi e professionali",
+      "SILENZIOSO E PRATICO: Il ferro da stiro con caldaia è dotato di serbatoio dell'acqua amovibile da 1,3 litri e di un sistema di bloccaggio sicuro per un trasporto semplice; inoltre è fino a 5 volte più silenzioso rispetto alla gamma Perfect Steam Pro"
+    ],
+    "priceHistory": [
+      {
+        "value": 299.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07ZL7VFQX",
     "category": "ferri-da-stiro",
     "title": "Polti Vaporella 2H Pro Kalstop, Ferro da Stiro a Vapore co",
     "brand": "Polti",
-    "image": "https://m.media-amazon.com/images/I/61e2gf5zWtL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41YbPxhHZZL._SL500_.jpg",
     "price": {
-      "value": 189,
+      "value": 186,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -63,19 +76,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Ferro da stiro a vapore con caldaia ad alta pressione e tappo di sicurezza, made in Italy",
+      "20 fiale di anticalcare Kalstop incluse per prevenire la formazione del calcare in caldaia e mantenere nel tempo le performance di emissione del vapore",
+      "Piastra in alluminio con fori concentrati in punta e impugnatura in sughero traspirante",
+      "Pressione massima 3 Bar e potenza massima 1750 W",
+      "Tappetino poggiaferro removibile in silicone antiscivolo per comodità di utilizzo, tasto per stiratura a secco per trattare i capi delicati e maniglia di trasporto per riporla in modo veloce e pratico"
+    ],
+    "priceHistory": [
+      {
+        "value": 186,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0050IJ2J2",
     "category": "ferri-da-stiro",
     "title": "Polti Vaporella Super Pro, Ferro da Stiro a Vapore con Cal",
     "brand": "Polti",
-    "image": "https://m.media-amazon.com/images/I/61vpJ2+APAL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41SVgCX3GyL._SL500_.jpg",
     "price": {
-      "value": 209.24,
+      "value": 263.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -96,38 +122,52 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Ferro da stiro a vapore con caldaia e tappo di sicurezza, 3 bar",
+      "Ferro con piastra in alluminio e impugnatura in sughero isolante e traspirante",
+      "Chiusura scorrevole per un facile rimessaggio",
+      "Tappetino poggiaferro removibile in silicone antiscivolo",
+      "Made in Italy"
+    ],
+    "priceHistory": [
+      {
+        "value": 263.51,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00Y0QTUHE",
     "category": "ferri-da-stiro",
     "title": "Philips PerfectCare Elite GC9630/20 - Ferro da stiro a vapore per cari",
     "brand": "Philips",
-    "image": "https://m.media-amazon.com/images/I/61PszB9zmTL._AC_SL500_.jpg",
-    "price": {
-      "value": 269.43,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31ZUo9BXg5L._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 1973,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Potente e pratico: ideale per carichi di medie dimensioni del cesto familiare, ideale per tessuti spessi e risultati migliori",
+      "2 volte più vapore di un ferro da stiro a vapore continuo da 135 g/min e 470 g di vapore per una rimozione più rapida e semplice delle pieghe profonde",
+      "Nessuna combustione e nessuna regolazione della temperatura necessaria grazie alla tecnologia OptimalTEMP",
+      "Stirare tutto, dai jeans alla seta, senza regolare la temperatura",
+      "Facile da riempire e avvio rapido: serbatoio dell'acqua rimovibile da 1,8 litri e 2 minuti di riscaldamento rapido"
+    ]
   },
   {
     "asin": "B0CTS1WBTH",
     "category": "ferri-da-stiro",
     "title": "Philips 3000 Ferro da Stiro Verticale a Vapore Pieghevole",
     "brand": "Philips",
-    "image": "https://m.media-amazon.com/images/I/41XXjKo5HuL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31UqnXSSAqL._SL500_.jpg",
     "price": {
-      "value": 39.99,
+      "value": 45.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -147,6 +187,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "FACILE RIMOZIONE DELLE PIEGHE: vapore continuo fino a 20 g/min per una facile rimozione delle pieghe. Il ferro verticale può essere utilizzato anche in orizzontale sui punti difficili da stirare, come polsini e colletti.",
+      "RINFRESCA SENZA O LAVARE A SECCO: lo stiratore verticale rimuove gli odori e il 99,9%* dei germi, per rinfrescare i vestiti tra un lavaggio e l’altro e prendersi cura dei capi.",
+      "MAI PIÙ BRUCIATURE SUI TUOI CAPI: sicuro su tutti i tessuti stirabili - La piastra SmartFlow può essere premuta su qualsiasi indumento senza rischio di bruciature - Una soluzione per tessuti delicati, come la seta",
+      "COMPATTO E PIEGHEVOLE: il ferro da stiro verticale Philips è leggero, compatto e pieghevole, facile da utilizzare e riporre; un compagno ideale per ritocchi facili e veloci, a casa o in viaggio.",
+      "SERBATOIO DELL'ACQUA ESTRAIBILE DA 120 ML: la stiratrice è dotata di un serbatoio dell'acqua estraibile da 120 ml per stirare fino a un outfit completo senza bisogno di riempirlo nuovamente"
+    ],
+    "priceHistory": [
+      {
+        "value": 45.58,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 54.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -154,12 +211,12 @@
     "category": "ferri-da-stiro",
     "title": "Polti Vaporella 535 Eco Pro, Ferro da Stiro a Vapore con C",
     "brand": "Polti",
-    "image": "https://m.media-amazon.com/images/I/518kPBUkhQL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/414Yw3PTEuL._SL500_.jpg",
     "price": {
-      "value": 89,
+      "value": 100.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -181,6 +238,23 @@
         "Durata"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Caldaia professionale da 4 bar: il vapore generato all'interno della caldaia viene erogato con maggiore pressione per facilitare la stiratura di pieghe ostinate e di più strati di tessuto.",
+      "Riduci i consumi di energia del 10%* e di acqua del 25%*, mantenendo prestazioni di stiratura efficaci (*Riduzioni rilevate confrontando le modalità ECO e MAX dello stesso apparecchio mediante test di laboratorio interni secondo metodo Polti basato su EN 60311. La modalità ECO utilizza parametri che non garantiscono identiche prestazioni).",
+      "Stira qualsiasi tessuto, dai capi più delicati ai tessuti più consistenti, impostando la quantità di vapore necessaria tramite apposito volantino posizionato sul ferro.",
+      "Scorrevolezza e comfort garantiti: la piastra in alluminio con fori concentrati in punta favorisce precisione e scorrevolezza su diversi tessuti, mentre il manico in sughero offre una presa confortevole durante l'utilizzo.",
+      "Per un utilizzo più sicuro e pratico: il tappo di sicurezza brevettato impedisce l’apertura della caldaia in presenza di pressione residua, mentre il tappetino in silicone permette di appoggiare comodamente il ferro."
+    ],
+    "priceHistory": [
+      {
+        "value": 100.13,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 146,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -188,12 +262,12 @@
     "category": "ferri-da-stiro",
     "title": "Rowenta DG8626 Perfect Steam Pro Ferro da stiro a vapore",
     "brand": "Rowenta",
-    "image": "https://m.media-amazon.com/images/I/616s+n7Fl8L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41KKS4U-qoL._SL500_.jpg",
     "price": {
       "value": 189,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -211,19 +285,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "PRESTAZIONI STRAORDINARIE: Un ferro da stiro a vapore dotato di una pressione della pompa da 6,9 bar per risparmiare il massimo del tempo con sessioni di stiratura più brevi",
+      "VAPORE POTENTE: Erogazione continua del vapore di 120 g/min per una stiratura facile, con un getto di vapore ultra potente da 450 g/minuto per sconfiggere anche le pieghe più ostinate con assoluta facilità",
+      "MASSIMA DISTRIBUZIONE DEL VAPORE: La piastra Microsteam 400HD 3De Laser assicura la migliore distribuzione del vapore sul mercato* [*Rispetto al numero totale di fori della superficie attiva delle piastre dei 10 principali concorrenti nel 2017]",
+      "MANUTENZIONE SENZA SFORZI: Sistema di raccoglitore di calcare ottimale per prestazioni del vapore durature e semplici",
+      "RIPARABILITÀ: Un prodotto riparabile per 10 anni - con consegna rapida e a basso costo da 6500 centri di riparazione in tutto il mondo: il nostro impegno per contribuire alla protezione dell'ambiente e alla riduzione dei rifiuti"
+    ],
+    "priceHistory": [
+      {
+        "value": 189,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09RMZF6TV",
     "category": "ferri-da-stiro",
     "title": "Braun TexStyle 1 SI1070PU, Ferro da Stiro con 5 Anni di As",
     "brand": "Braun",
-    "image": "https://m.media-amazon.com/images/I/51+quLEK85L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21j2zvHMl4L._SL500_.jpg",
     "price": {
-      "value": 28.73,
+      "value": 30.24,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -243,19 +330,28 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "5 ANNI DI GARANZIA : Acquista un ferro da stiro o sistema stirante Braun e richiedi 5 anni di garanzia*. *Estensione aggiuntiva di 3 anni oltre alla garanzia legale. Operazione valida fino al 31.05.26. Regolamento su braunhousehold.com"
+    ],
+    "priceHistory": [
+      {
+        "value": 30.24,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07KRC6T53",
     "category": "ferri-da-stiro",
     "title": "Braun TexStyle3 SI3055BK Ferro Da Stiro A Vapore, 5 Anni d",
     "brand": "Braun",
-    "image": "https://m.media-amazon.com/images/I/613g1Tbe6OL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21io-MfdZRL._SL500_.jpg",
     "price": {
-      "value": 39.99,
+      "value": 63.38,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -276,19 +372,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "PRIMA PIASTRA AL MONDO FreeGlide 3D: Per una scorrevolezza a 360° in tutte le direzioni, anche all'indietro; PUNTA DI PRECISIONE : La configurazione dei fori nella zona triangolare, assicura una stiratura ottima anche nelle zone difficili da raggiungere",
+      "POTENTE GETTO DI VAPORE : colpo di vapore 180 gminuti per eliminare con potenza e facilità ogni tipo di piega; termostato regolabile e vapore verticale",
+      "SISTEMA DI AUTO-SPEGNIMENTO: si spegne automaticamente dopo 8 minuti in posizione verticale e 30 secondi in posizione orizzontale per offrire ottima sicurezza e risparmio energetico; RISCALDAMENTO VELOCE : Il ferro è pronto in soli 35 secondi",
+      "RIEMPIMENTO FACILE : grazie allâ€apertura del serbatoio più ampia, il riempimento risulta facile; capacità serbatoio acqua 270 ml",
+      "SISTEMA ANTIGOCCIA DIGITALE : permette di evitare le chiazze d'acqua sul tessuto, anche quando è impostata bassa temperatura"
+    ],
+    "priceHistory": [
+      {
+        "value": 63.38,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0B136KCXP",
     "category": "ferri-da-stiro",
     "title": "Philips 7000 Ferro da Stiro Verticale a Vapore, 28g/min, 1",
     "brand": "Philips",
-    "image": "https://m.media-amazon.com/images/I/41RWz7TTDJL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21i1N4XuRAL._SL500_.jpg",
     "price": {
-      "value": 59.99,
+      "value": 99.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -305,6 +414,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "TESTINA REGOLABILE : la testina regolabile dello stiratore verticale consente di vaporizzare le pieghe da qualsiasi angolazione, sia in verticale che in orizzontale.",
+      "TECNOLOGIA OPTIMALTEMP : il ferro da stiro verticale Philips evita il rischio di bruciature su tutti i tessuti stirabili, per una stiratura a vapore sicura e senza preoccupazioni.",
+      "ELIMINA IL 99,9% DEI BATTERI : oltre a eliminare le pieghe, la Serie 7000 rinfresca e deodora i capi eliminando fino al 99,9% dei batteri (1).",
+      "PIASTRA CON PUNTA APPUNTITA : la punta di precisione del ferro verticale consente di eliminare le pieghe anche nei punti più difficili da raggiungere, come bottoni, colletti e pinces.",
+      "VAPORE CONTINUO FINO A 28 G/MIN : il potente vapore continuo del ferro da stiro verticale a vapore distende rapidamente le fibre dei tessuti, per una stiratura immediata e capi dall’aspetto impeccabile."
+    ],
+    "priceHistory": [
+      {
+        "value": 99.97,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

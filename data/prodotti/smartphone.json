@@ -4,19 +4,20 @@
     "category": "smartphone",
     "title": "Xiaomi Poco X7 5G Smartphone 12GB RAM 512GB ROM",
     "brand": "Xiaomi",
-    "price": {
-      "value": 397,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 1140,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61XRQp4JzHL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/3120LfwiXML._SL500_.jpg",
+    "features": [
+      "Display curvo CrystalRes 1.5K AMOLED, con certificazione HDR10+, frequenza di aggiornamento di 120Hz, campionamento istantaneo del tocco a 2560Hz e risoluzione super touch 16x, per immergersi nella grafica e ottenere migliori prestazioni nei giochi FPS.",
+      "POCO X7 ha fino a 12GB di RAM e 512GB di storage, con possibilità di espandere la memoria fino a 24GB di RAM, consentendo di gestire più app e attività con facilità.",
+      "POCO X7 è dotato di una robusta batteria da 5110 mAh (tip) con ricarica turbo da 45W, che consente agli utenti di godere di un'intera giornata di utilizzo.",
+      "50 MP main camera with OIS, 8 MP ultra wide-angle, 2 MP macro camera.",
+      "IP68 dust and water resistance, Dimensity 7300-Ultra Processor."
+    ]
   },
   {
     "asin": "B0D37SWBYQ",
@@ -26,8 +27,8 @@
     "price": {
       "value": 399.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -35,7 +36,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71HOp-2v7rL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41CyYaIQXiL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -48,7 +49,20 @@
         "Mancanza cover"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Hai visto qualcosa d’interessante e vuoi saperne di più? Circle to Search è ora disponibile anche su Galaxy A55 5G: è sufficiente cerchiare un oggetto per lanciare una ricerca su di esso in Google Search; hai ora un modo tutto nuovo per trovare ciò che stai cercando¹",
+      "Display immersivo: scopri il display FHD+ Super AMOLED da 6,6\"² con 1.000 nit di luminosità³ e Vision Booster⁴, per ottimizzare colore e contrasto alla luce del sole; l'iconico design di Galaxy A55 5G ora si presenta con la nuova cornice laterale in metallo e il sistema a tripla fotocamera",
+      "Immortala l'attimo: scatta foto nitide con la fotocamera grandangolare da 50 MP di Galaxy A55 5G, cattura selfie in HD con la fotocamera frontale da 32 MP e registra video fluidi e precisi in Super HDR, grazie alla stabilizzazione OIS e VDIS in 4k⁵ ⁶",
+      "Batteria a lunga durata: una scorta di energia a tua disposizione grazie alla batteria da 5.000 mAh⁷ (capacità tipica) di Galaxy A55 5G; rimani connesso più a lungo, ricarica velocemente e vivi la tua vita come vuoi⁸ ⁹",
+      "Resistente e sicuro: display realizzato in robusto vetro Corning Gorilla Glass Victus+, classificazione IP67 contro polvere e acqua¹⁰ e protezione Samsung Knox Vault per mantenere password e dati sensibili al sicuro¹¹ ¹² ¹³"
+    ],
+    "priceHistory": [
+      {
+        "value": 399.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08VZGJSY7",
@@ -56,10 +70,10 @@
     "title": "Samsung Galaxy A52 Smartphone, Display Infinity-O FHD+ da 6,5 pollici",
     "brand": "Samsung",
     "price": {
-      "value": 272.78,
+      "value": 282.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -67,7 +81,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71DmbXOcaSL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51kyikmI4XL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -78,26 +92,33 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Display 6,5 pollici Infinity-O: schermo con tecnologia FHD+ Super AMOLED",
+      "Splendido design: smartphone android dalle curve sottili e il design aerodinamico. L’alloggiamento ridotto della fotocamera si fonde alla perfezione con la finitura opaca, donando al telefono un look emblematico",
+      "Sistema multicamera: foto di qualità superiore grazie alla fotocamera principale da 64MP che realizza scatti chiari e nitidi",
+      "Batteria 4.500mAh: dedica più tempo a ciò che ami grazie alla batteria di lunga durata dei telefoni cellulari Samsung, e ricaricati velocemente con 25W di ricarica Ultra-Rapida adattiva",
+      "Vivi le tue giornate all’insegna del multitasking grazie ad una potenza di elaborazione fino a 6 GB di RAM e a 128 GB di memoria interna"
+    ],
+    "priceHistory": [
+      {
+        "value": 282.94,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DSMWQTXH",
     "category": "smartphone",
     "title": "XIAOMI POCO X7 Pro - Smartphone de 12+512GB",
     "brand": "XIAOMI",
-    "price": {
-      "value": 446.58,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 2717,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61B3BBltQmL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41JFM+YXKnL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Prestazioni",
@@ -111,7 +132,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "POCO X7 Pro features a stunning 6.67 120Hz CrystalRes 1.5K AMOLED display, which offers a maximum brightness of 3200 nits and an instant touch sampling rate of 2560Hz.",
+      "POCO X7 Pro comes with the latest Xiaomi HyperOS 2 which, along with the advanced hardware platform, delivers a faster, smarter and smoother user experience.",
+      "POCO X7 Pro is the first to implement the flagship Dimensity 8400-Ultra processor, making it a leading competitor with an AnTuTu score of 1,704,330¹ in its price segment. With an All-Big-Core design, the advanced 4nm SoC achieves a 50%¹ increase in AI performance.",
+      "POCO X7 Pro is equipped with a 6000mAh battery (typical). The 90W overcharge only takes 42 minutes to reach 100% charge. In addition to the charging speed, the battery life is also impressive.",
+      "POCO X7 Pro marks a breakthrough in camera technology, featuring a superior 50MP main camera with OIS, 8MP ultra wide angle and a great camera."
+    ]
   },
   {
     "asin": "B0F3F8YXF1",
@@ -119,10 +147,10 @@
     "title": "Samsung A566 GALAXY A56 ENTERPRISE EDITION (6.7'' - 8/128GB) GRAPHITE",
     "brand": "Samsung",
     "price": {
-      "value": 319,
+      "value": 360,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -130,7 +158,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51j8XEkiazL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31GWsXbG6XL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -141,7 +169,17 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Samsung",
+      "2 anni"
+    ],
+    "priceHistory": [
+      {
+        "value": 360,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B088K8QMPB",
@@ -149,10 +187,10 @@
     "title": "Xiaomi Redmi Note 11S Smartphone, 6GB RAM 128GB ROM",
     "brand": "Xiaomi",
     "price": {
-      "value": 172.89,
+      "value": 187.23,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -160,7 +198,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/512A4pEqXaL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/417rx28TL8L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -173,26 +211,33 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Incredibile MediaTek Helio G96 octa-core】 MediaTek Helio G96 abilita l'incredibile fotocamera da 108 MP e una frequenza di aggiornamento fluida come il burro di 90 Hz, offrendoti scatti nitidi e potenti esperienze di gioco.",
+      "【Display ad alta frequenza di aggiornamento a 90 Hz】 Goditi un'esperienza touchscreen reattiva. Oltre alla sensazione di scorrimento fluido sulla punta delle dita, le funzionalità del software di visualizzazione AMOLED offrono anche la massima esperienza visiva energica, coinvolgente e accattivante.",
+      "【Sistema quad camera AI da 108 MP】 Con una fotocamera principale da 108 MP, una fotocamera ultra grandangolare da 8 MP, una fotocamera macro da 2 MP e una fotocamera di profondità da 2 MP, puoi catturare quei bei momenti della vita con la grafica definitiva.",
+      "【Dissipazione del calore multidimensionale e progettata scientificamente】 Più strati di dissipazione del calore per un raffreddamento efficiente. Utilizzando la tecnologia LiquidCool: più strati di grafite + lamina di rame, i più strati di grafite dissipano il calore dallo schermo. 10005 m㎡ area di dissipazione del calore, si raffredda di più e più velocemente.",
+      "【Ricarica rapida da 33 W pro con batteria massiccia da 5000 mAh】 La ricarica rapida da 33 W Pro migliora efficacemente l'efficienza di ricarica, riduce i tempi di ricarica del 26% e con la tecnologia Mi FC + MMT rende anche il processo di ricarica più stabile ed efficiente."
+    ],
+    "priceHistory": [
+      {
+        "value": 187.23,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0FQFJRZNZ",
     "category": "smartphone",
     "title": "Apple iPhone 17 256 GB: display 6,3\" con ProMotion, chip A19",
     "brand": "Apple",
-    "price": {
-      "value": 949,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 1514,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61X5FknDWuL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31Ci0aKc3LL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -205,7 +250,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "NATO PER PIACERE, FATTO PER DURARE — iPhone 17 è disponibile in cinque splendidi colori, ha un display da 6,3\" più luminoso e la parte frontale in Ceramic Shield 2, tre volte più resistente ai graffi.",
+      "DISPLAY DA 6,3\" CON PROMOTION: PIÙ LUMINOSO E BRILLANTE — Con la tecnologia ProMotion fino a 120Hz tutto scorre alla grande, e 3000 nit di luminosità di picco garantiscono un contrasto migliore all’aperto. E il display ha il 33% di riflessi in meno.",
+      "FOTO STREPITOSE — Foto ad altissima risoluzione per impostazione predefinita, grazie al sistema a doppia fotocamera Fusion da 48MP con zoom 2x di qualità ottica e ultra-grandangolo Fusion da 48MP.",
+      "FOTOCAMERA FRONTALE CENTER STAGE DA 18MP — Ancora più modi per trovare l’inquadratura giusta. Selfie di gruppo più facili, video con Acquisizione doppia per riprendere in simultanea te e la scena che hai davanti. E molto altro.",
+      "CHIP A19: UN CAMPIONE CHE SA DOSARE LE ENERGIE — Con una GPU 5‑core, il Neural Engine migliorato scatena Apple Intelligence, i giochi più evoluti e tutto quel che fai sul tuo iPhone."
+    ]
   },
   {
     "asin": "B0GGCDV1Q1",
@@ -215,8 +267,8 @@
     "price": {
       "value": 399,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -224,7 +276,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/610ZiBxq7bL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31h4nMkWgnL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Prestazioni",
@@ -235,6 +287,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Ritocca le tue foto con pochi tocchi. Rimuovi oggetti, cambia sfondi e altro ancora direttamente da Foto.",
+      "Oltre 30 ore di autonomia e ricarica rapida.",
+      "Gemini ti semplifica la vita prendendosi cura delle tue cose da fare.",
+      "Non c'è campo né Wi-Fi? Connettiti ai servizi di emergenza via satellite per ricevere assistenza e condividere la tua posizione con i tuoi contatti.",
+      "Super piatto e super resistente."
+    ],
+    "priceHistory": [
+      {
+        "value": 399,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 549,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -242,19 +311,13 @@
     "category": "smartphone",
     "title": "Apple iPhone 17e 256 GB: display Super Retina XDR da 6,1'', chip A19",
     "brand": "Apple",
-    "price": {
-      "value": 799,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.8,
       "count": 319,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61SU6jHrv2L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31UowuM-+rL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -267,26 +330,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "COGLI L’OTTIMO - iPhone 17e ha molte delle fantastiche funzioni di iPhone 17, ma a un prezzo più contenuto.",
+      "DESIGN RESISTENTE. SCHERMO SPETTACOLARE - Favoloso display Super Retina XDR da 6,1\". Parte frontale in Ceramic Shield 2, tre volte più resistente ai graffi rispetto ad iPhone 16e. Con la porta USB C puoi ricaricare, collegare i dispositivi Apple e anche una vasta gamma di accessori.",
+      "UN GIORNO INTERO DI AUTONOMIA - Manda messaggi, naviga online, guarda film e serie TV per ore e ore.",
+      "RICARICA WIRELESS VELOCE MAGSAFE. BASTA UN CLIC - iPhone 17e consente la ricarica wireless fino a 15W, contro i 7,5W di iPhone 16e. Quindi, quando devi ridare vita alla batteria, puoi farlo in modo semplice, comodo e rapido.",
+      "CHIP A19. VA FORTE E VA TANTO - Con il chip A19 tutto quello che fai è fluido e rapido, oggi come domani. Ti dà potenza pura per i giochi AAA, lo streaming 4K e tanto altro."
+    ]
   },
   {
     "asin": "B0GPDTSN41",
     "category": "smartphone",
     "title": "Samsung Galaxy S26 256GB Cobalt Violet",
     "brand": "Samsung",
-    "price": {
-      "value": 681.7,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 314,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51xPhLO2MuL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41OzVV45B5L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -295,6 +359,13 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Display Dynamic AMOLED 2X da 6,3\", 2340 x 1080 (FHD+), frequenza di aggiornamento a 120 Hz, profondità di colore a 16 milioni di colori.",
+      "256 GB di spazio di archiviazione, 12 GB di RAM",
+      "Exynos S5E9965",
+      "Fotocamera posteriore: 50,0 MP + 12,0 MP + 10,0 MP, Fotocamera anteriore: 12,0 MP",
+      "Bluetooth v5.4, Wi-Fi 802.11a/b/g/n/ac/ax/be, NFC"
+    ]
   }
 ]

@@ -5,10 +5,10 @@
     "title": "coovy SU7 Ultra Aspirapolvere senza Fili 650W/55000Pa/80Min Scopa",
     "brand": "coovy",
     "price": {
-      "value": 129.99,
+      "value": 154.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/618+hj+9goL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/416TE6VHZ7L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -27,7 +27,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "70KPa di Potenza di Aspirazione, Motore Brushless da 700W: L'aspirapolvere senza fili coovy è dotato di un motore senza spazzole da 650W che fornisce una potente aspirazione di 55Kpa. Rimuove facilmente polvere e peli di animali, adatto per pavimenti duri e tappeti.",
+      "Batteria da 8*2800mAh, Fino a 80 Minuti di Autonomia: La scopa elettrica senza filo è dotato di 28,8V 8 batterie ad alta densità da 2800mAh. In modalità AUTO e ECO, l'autonomia massima è di 80 minuti, in modalità MAX, fino a 20 minuti. Basta riporre l'aspirapolvere nel supporto a parete per una ricarica comoda e veloce, con un tempo di ricarica di soli 4-5 ore.",
+      "4 Livelli di Aspirazione, Sensore della Polvere Automatico: Il SU7 Ultra ha una modalità automatica e 3 modalità di aspirazione fissi. In modalità automatica, l'aspirapolvere regola automaticamente la potenza di aspirazione in base alla quantità di polvere per risparmiare energia. La massima potenza di aspirazione è di 55Kpa, rimuovendo facilmente sporco, detriti, polvere, briciole e peli di animali.",
+      "Spazzola Anti-Groviglio a V Aggiornata: L'aspirapolvere senza fili potente ha una spazzola anti-groviglio a V aggiornata, che combina setole morbide e dure per ridurre efficacemente l'aggrovigliamento dei capelli. La spazzola per pavimenti può ruotare liberamente a 180° e 270°, pulendo ogni angolo. La spazzola per pavimenti è inoltre dotata di luci LED per illuminare le aree scure sotto il letto e il divano.",
+      "Touchscreen LED Intelligente: Include un touchscreen di maggiori dimensioni (diametro 90 mm). Utilizzando lo schermo touch, è possibile regolare facilmente la potenza di aspirazione e passare alla modalità automatica con un solo tocco. Lo schermo touch mostra in tempo reale lo stato di funzionamento e la batteria residua, rendendo facile il monitoraggio dell'utilizzo. L'anello luminoso mostra colori diversi a seconda della potenza di aspirazione."
+    ],
+    "priceHistory": [
+      {
+        "value": 154.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0FLHSBVQG",
@@ -35,10 +48,10 @@
     "title": "V16Max Aspirapolvere senza Fili Potente 55KPa 600W 80Min per Tappeti",
     "brand": "V16Max",
     "price": {
-      "value": 128.59,
+      "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -46,7 +59,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71ZdCRwgiFL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41C3vIdFCNL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -57,6 +70,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Aspirazione Ultra Potente 68KPa e Motore 680W: Questa scopa elettrica senza fili potente offre fino a 68.000 Pa in modalità MAX, aspirando peli, briciole e polvere da tappeti e pavimenti duri.",
+      "Fino a 80 Minuti di Autonomia: La batteria rimovibile da 8×2500 mAh offre fino a 80 minuti in modalità ECO. Si ricarica separatamente e può essere sostituita per prolungare l'uso.",
+      "Sensore di Polvere e Modalità AUTO: Il sensore rileva sporco e superficie in tempo reale e regola automaticamente la potenza, aumentando l’aspirazione sui tappeti e riducendola sui pavimenti duri.",
+      "Design Autoportante Innovativo: La struttura bilanciata permette all'aspirapolvere senza fili di restare in piedi da solo, così puoi fermarti senza appoggiarlo al muro o posarlo a terra.",
+      "Spazzola a V Anti-Groviglio con Luci LED: La spazzola motorizzata a V riduce capelli e peli aggrovigliati. Le luci LED illuminano polvere e sporco sotto mobili, letti e negli angoli bui."
+    ],
+    "priceHistory": [
+      {
+        "value": 139.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -64,19 +94,20 @@
     "category": "aspirapolvere-senza-filo",
     "title": "INTETURE Aspirapolvere Senza Fili",
     "brand": "INTETURE",
-    "price": {
-      "value": 139.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.8,
       "count": 215,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81zn9Tc-uLL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/417w1bb-CzL._SL500_.jpg",
+    "features": [
+      "Batteria a lunghissima durata per ampie superfici: l'aspirapolvere senza fili è dotato di una batteria ad alta capacità che offre un'autonomia eccezionale con una sola ricarica. Ideale per pulire grandi spazi abitativi, elimina la necessità di ricariche frequenti e soddisfa in modo affidabile le esigenze di pulizia quotidiana.",
+      "Pulizia profonda ed efficace grazie all'elevata potenza di aspirazione: il motore potente garantisce prestazioni costanti, rimuovendo senza sforzo polvere, briciole, sporco ostinato, peli di animali e particelle sottili da parquet, tappeti e piastrelle. Il risultato è una pulizia domestica accurata ottenuta con il minimo sforzo.",
+      "Spazzola per pavimenti anti-groviglio: riduce la manutenzione. La spazzola aggiornata, dotata di una struttura professionale anti-groviglio, impedisce efficacemente che capelli, fili e sporco si avvolgano attorno al rullo. Non è più necessario rimuovere manualmente i capelli aggrovigliati, riducendo così notevolmente le operazioni di manutenzione post-pulizia.",
+      "Tubo flessibile e pieghevole per un utilizzo versatile: il tubo di prolunga flessibile e pieghevole consente di regolare liberamente l'angolazione, raggiungendo facilmente punti difficili come le zone sotto divani e letti, gli angoli e altri spazi angusti. Il design leggero e flessibile facilita la pulizia di aree alte e basse, riducendo la fatica.",
+      "Stazione di ricarica e custodia: la confezione include una stazione dedicata che combina le funzioni di custodia e ricarica. L'aspirapolvere si ricarica automaticamente quando viene riposto, rimanendo sempre pronto all'uso, mentre la casa resta ordinata e organizzata senza ingombri. Non è necessario il montaggio a parete, evitando così danni alle superfici."
+    ]
   },
   {
     "asin": "B0HCNMWTQK",
@@ -86,8 +117,8 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -95,7 +126,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71lcDCNdkVL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41bXPScAeRL._SL500_.jpg",
+    "features": [
+      "IDENTIFICANTE PRODOTTO: Codice B0HCNMWTQK, si prega di consultare la scheda prodotto per i dettagli completi.",
+      "Utilizzo versatile: progettato per soddisfare le vostre esigenze quotidiane con praticità ed efficienza.",
+      "Design curato: realizzato con materiali di qualità per una maggiore durata e affidabilità.",
+      "Facilità d'uso: installazione e presa semplici per una piacevole esperienza utente.",
+      "DIMENSIONI E PESO: consulta la scheda tecnica per misurazioni precise in centimetri e grammi."
+    ],
+    "priceHistory": [
+      {
+        "value": 229.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0GPWHRFX6",
@@ -103,10 +147,10 @@
     "title": "Proscenic P20 Aspirapolvere Senza Fili Potente 680W/70 Min/70000Pa",
     "brand": "Proscenic",
     "price": {
-      "value": 139.99,
+      "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -114,7 +158,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71mebsjYFpL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41O5GyDc3zL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Prestazioni",
@@ -125,6 +169,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "ASPIRAPOLVERE 70000Pa AUTOMATICO 70 Min: L'aspirapolvere senza filo è dotato di un motore brushless avanzato che offre una potenza di aspirazione senza precedenti di 70KPa di potenza aspirante per eliminare peli animali, lettiere e sporco ostinato.Autonomia record di 70min (modalità Eco) con batteria removibile, Perfetto per Pavimenti/Tappeti.",
+      "DESIGN PIEGHEVOLE & AUTOPORTANTE: L'aspirapolvere verticale senza fili P20 One Pass presenta un'innovativa struttura pieghevole e un braccio di pulizia lungo 65 cm (55 cm per i modelli tradizionali), che gli consente di raggiungere facilmente gli angoli più profondi sotto divani, letti e armadi, raggiungendo aree irraggiungibili con altri modelli. Con il semplice tocco di un pulsante, il corpo si ripiega, consentendo la pulizia senza chinarsi o spostare i mobili.",
+      "FUNZIONE 2 in 1: ASPIRAZIONE E LAVAGGIO SIMULTANEO, Con il serbatoio d’acqua rimovibile da 230 ml, la scopa elettrica senza fili P20 combina due azioni in un solo gesto: prima aspira efficacemente lo sporco secco (come polvere, briciole), poi passa il panno umido per eliminare le macchie tenaci. Risultato? Pavimenti sempre lucidi, igienizzati e pronti all’uso in pochi minuti, senza sforzo aggiuntivo.",
+      "TECNOLOGIA GREENEYE: La luce LED verde rileva efficacemente la polvere invisibile, La luce grandangolare da 120° illumina un'area più ampia, mostrando chiaramente particelle di polvere piccole fino a 0,02 mm.Abbinata a un filtro HEPA a 6 stadi al 99,9%, la polvere non ha scampo.",
+      "Display LED con Protezione dello Stato del Filtro HEP：Il display LED integra due protezioni chiave: la detezione dell’installazione del filtro HEPA (che blocca il funzionamento se il filtro è assente) e i promemoria per la pulizia cumulativa del filtro HEPA (che avvisa quando è il momento di eseguire la pulizia di routine). La smart protezione del filtro HEPA previene attivamente la perdita di aspirazione, garantendo che il filtro sia sempre installato correttamente e mantenuto in condizioni ottimali."
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 189.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -132,19 +193,20 @@
     "category": "aspirapolvere-senza-filo",
     "title": "Lefant V1 Aspirapolvere Senza Fili Scopa Elettrica Potente Filo Batteria",
     "brand": "Lefant",
-    "price": {
-      "value": 109.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 599,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/715syz7T+qL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41VA4hcEJHL._SL500_.jpg",
+    "features": [
+      "Aspirapolvere senza filo anti-intreccio per animali con illuminazione LED - I rulli del design della spazzola a V dell'scopa senza fili aiutano a ridurre l'intreccio di peli di animali e fibre. Inoltre, la luce LED integrata nell'aspirapolvere batteria migliora la visibilità della polvere negli angoli bui e dei detriti sotto i mobili.",
+      "Display Touch LED moderno - Questo scope elettriche senza filo è dotato di tre modalità di potenza regolabili, che possono essere facilmente cambiate tramite il touchscreen. L'indicatore di batteria chiaro dell'scopa elettrica senza fili potente mostra il tempo di pulizia rimanente.",
+      "42 minuti di autonomia e batteria potente da 2600mAh - Questo aspirapolvere senza fili offre fino a 42 minuti di pulizia senza fili (Alla massima potenza di aspirazione, può essere utilizzato per 20 minuti) - questo scopa elettrica senza fili senza fili è perfetto per pulire tutta la casa senza doverlo ricaricare frequentemente.",
+      "Aspirazione Ultra Potente 40000Pa per Pulizia Profonda Quotidiana: L’aspirapolvere senza fili Lefant V1 offre una potente aspirazione fino a 40000Pa, progettata per eliminare efficacemente polvere fine, briciole, capelli e peli di animali da pavimenti duri e tappeti. La forza aspirante elevata permette di catturare lo sporco nascosto nelle fibre dei tessuti e negli angoli difficili, riducendo la necessità di ripetere più volte il passaggio. Questa scopa elettrica senza fili garantisce prestazioni elevate e costanti, ideale per famiglie con animali domestici o per chi desidera una pulizia domestica più veloce ed efficiente.",
+      "Stoccaggio e pulizia senza sforzo - Questo aspirapolvere senza fili potente è dotato di una stazione di ricarica a parete salvaspazio che carica il tuo aspirapolvere senza filo quando non è in uso (carica completa in 4-5 ore), preparandolo per il prossimo utilizzo. Il contenitore della polvere dell'scopa elettrica senza filo è anche facile da svuotare, basta premere il gancio e la polvere cadrà direttamente nel contenitore senza dover intervenire manualmente."
+    ]
   },
   {
     "asin": "B0H6GD47Y5",
@@ -182,10 +244,10 @@
     "title": "V18Pro Aspirapolvere Senza Fili con Tubo Pieghevole, 50kPa/450W",
     "brand": "V18Pro",
     "price": {
-      "value": 94.99,
+      "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -193,7 +255,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71qTkvytOsL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41EhfjdvcrL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Prestazioni",
@@ -204,7 +266,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Braccio Pieghevole da 65 cm】Grazie al braccio metallico pieghevole da 65 cm, l'aspirapolvere senza fili DyMona V18 Pro pulisce facilmente sotto letti, divani e altri mobili senza bisogno di piegarsi. Con un peso di soli 1,4 kg, il design leggero rende più semplice la pulizia sia delle superfici basse che di quelle alte, con il minimo sforzo.",
+      "【Potente Aspirazione da 50 kPa】Dotata di un motore brushless ad alta efficienza, la scopa elettrica senza fili offre fino a 50 kPa di potenza aspirante per rimuovere facilmente polvere, peli di animali e sporco ostinato. Il funzionamento silenzioso di soli 60 dB consente di pulire in tutta tranquillità senza disturbare la famiglia o gli animali domestici.",
+      "【Tecnologia a Luce Verde 2.0】Grazie ai 6 LED verdi di nuova generazione, l'aspirapolvere senza fili illumina fino a 3 metri con un angolo di 135°, rendendo visibili polvere fine e peli nascosti che spesso sfuggono alla vista. Ideale per le zone buie come sotto letti e divani, aiuta a individuare lo sporco invisibile per una pulizia ancora più accurata.",
+      "【99% Anti-Groviglio, Pulizia dei Bordi a 0 mm】L'aspirapolvere senza fili è dotato di una spazzola a V con tecnologia anti-groviglio che riduce fino al 99% l'avvolgimento dei peli sul rullo, ideale per le case con animali domestici. Il design con pulizia dei bordi a 0 mm raggiunge pareti, angoli e mobili per una pulizia più completa.",
+      "【50 Minuti di Autonomia】Con un'autonomia fino a 50 minuti, l'aspirapolvere senza fili consente di pulire l'intera casa con una sola ricarica, riducendo le interruzioni dovute alla batteria scarica. La batteria rimovibile facilita la sostituzione e rappresenta una soluzione pratica per abitazioni grandi o su più piani."
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B079V2CCKX",
@@ -212,10 +287,10 @@
     "title": "Dyson 226397-01 Cyclone V10 Absolute Aspirapolvere senza filo",
     "brand": "Dyson",
     "price": {
-      "value": 474,
+      "value": 469,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -223,7 +298,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51EBk7uJFOL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21t0VA80uzL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -237,25 +312,39 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Con Dyson Cyclone V10 puoi dire addio al tuo aspirapolvere con filo.",
+      "14 cicloni generano forze di oltre 79.000 G per spingere nel contenitore le particelle microscopiche.",
+      "Genera l'aspirazione potente di un aspirapolvere a traino.",
+      "Il motore, il contenitore e la struttura a cicloni sono allineati, creando il 20% di aspirazione in più rispetto all'aspirapolvere Dyson V8.",
+      "Fino a 60 minuti di aspirazione senza cali di prestazione."
+    ],
+    "priceHistory": [
+      {
+        "value": 469,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0716Y5JF2",
     "category": "aspirapolvere-senza-filo",
     "title": "Dyson V7 Motorhead Aspirapolvere portatile senza fili medio",
     "brand": "Dyson",
-    "price": {
-      "value": 473.97,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 1650,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61muTVL808L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31eUztHISpL._SL500_.jpg",
+    "features": [
+      "Pulisce in profondità i tappeti. Succhia i peli di animali domestici. La potente aspirazione e la testa del motore a trasmissione diretta puliscono in profondità il tappeto rimuovendo lo sporco da terra.",
+      "Si trasforma in un palmare. Si trasforma rapidamente e facilmente in un palmare per la pulizia delle scale, in auto e sul divano.",
+      "50% più silenzioso. Stessa potente aspirazione. Progettate acusticamente per ridurre il volume e migliorare la qualità del suono.",
+      "Senza fili. Senza problemi. Nessun cavo da svelare, collegare, trascinare e limitare la portata. È possibile pulire rapidamente e facilmente quando è necessario",
+      "Fino a 30 minuti di aspirazione senza sbiadimento. Con le batterie agli ioni di litio che non sbiadiscono, l'aspirazione inizia forte e rimane forte."
+    ]
   }
 ]

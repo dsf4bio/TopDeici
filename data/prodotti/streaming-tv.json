@@ -4,13 +4,7 @@
     "category": "streaming-tv",
     "title": "Google Chromecast per Televisione, Grigio Antracite, Dai I",
     "brand": "Google",
-    "image": "https://m.media-amazon.com/images/I/61WF-A2ZExL._AC_SL500_.jpg",
-    "price": {
-      "value": 158.84,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/316oVBmSkmL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 7700,
@@ -29,19 +23,26 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Tutto in un solo posto. Guarda film, programmi, dirette TV, YouTube e foto in streaming alla TV da tutti i dispositivi della famiglia",
+      "Trasmetti in streaming dal tuo telefono alla TV. Basta un attimo. Collega Chromecast alla presa di corrente e alla porta HDMI della tua TV per trasmettere in streaming i tuoi contenuti preferiti direttamente dal telefono con un tocco. Guarda le serie, ascolta le playlist e altro ancora. Durante lo streaming, puoi continuare a utilizzare il telefono come fai di solito",
+      "Guarda programmi TV, film, video, brani, giochi, sport e altro ancora da oltre 2000 app come YouTube, YouTube TV, Netflix, Disney+, DAZN e HBO NOW",
+      "Trasmetti i contenuti del tuo laptop o telefono Android con Chrome. Visualizza lo schermo del tuo dispositivo sulla TV. Puoi vedere alla TV tutti i contenuti che vedi sul telefono",
+      "Alcuni fornitori di contenuti richiedono di sottoscrivere un abbonamento"
+    ]
   },
   {
     "asin": "B0GSQQSNMS",
     "category": "streaming-tv",
     "title": "STRONG LEAP-NOVA-X 4K UHD TV Stick, Google TV, Android 14",
     "brand": "STRONG",
-    "image": "https://m.media-amazon.com/images/I/61HipUHaE2L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41M0uHjE3UL._SL500_.jpg",
     "price": {
-      "value": 89.99,
+      "value": 97.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -62,7 +63,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Dai nuova vita a qualsiasi TV vecchia. Basta inserire il pennetta TV LEAP-NOVA-X nella porta HDMI per trasformare il televisore della camera da letto o del soggiorno in un home cinema 4K Ultra HD. Supporta Dolby Vision, HDR10+ (contrasto e colori straordinari) e Dolby Audio (audio immersivo). Goditi un'esperienza di streaming da cinema senza dover acquistare un costoso nuovo smart TV",
+      "Sistema intelligente Android TV. Questo smart TV box riunisce in un unico posto oltre 5000 app di streaming come Prime Video e YouTube. Grazie al potente motore di ricerca di Google, puoi trovare rapidamente i film e i programmi che desideri vedere, senza dover cambiare continuamente app, e ricevere raccomandazioni personalizzate",
+      "32 GB di spazio di archiviazione + WiFi 6. 2 GB di RAM garantiscono un funzionamento fluido, mentre 32 GB di spazio ti permettono di installare decine di app, giochi e contenuti in cache. Il WiFi 6 offre uno streaming 4K stabile e a bassa latenza anche in ambienti con congestione di rete – ideale per guardare eventi sportivi o partite di calcio in condizioni di rete affollata",
+      "Chromecast integrato, compatto e portatile. Basta un tocco per specchiare lo schermo di smartphone, tablet o computer sulla TV – perfetto per condividere video di viaggi, foto o presentazioni aziendali. Questo pennetta TV è piccola e leggera, sta comodamente in tasca. In hotel o in camerata: basta collegarla all'alimentazione e connettersi al Wi-Fi per accedere immediatamente al tuo Netflix o IPTV locale – niente accessi ripetuti su dispositivi sconosciuti",
+      "Adatto a tutta la famiglia, facile da usare. Telecomando vocale incluso: premi il pulsante di controllo vocale e pronuncia quello che desideri – film, serie TV, volume – oppure chiedi \"Quali film gratis ci sono oggi?\". Rendi intelligente ogni televisore di casa e usalo senza alcuna difficoltà"
+    ],
+    "priceHistory": [
+      {
+        "value": 97.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07M9BKHNZ",
@@ -97,12 +111,12 @@
     "category": "streaming-tv",
     "title": "Xiaomi Mi TV Box S 3rd Gen, 2GB RAM + 32GB ROM, Wi-FI 6, S",
     "brand": "Xiaomi",
-    "image": "https://m.media-amazon.com/images/I/51CpPQ9c9KL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31PzY6-nmAL._SL500_.jpg",
     "price": {
-      "value": 89.99,
+      "value": 109.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -120,19 +134,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Potente e reattivo: il box TV XIAOMI dispone di 2 GB di RAM e 32 GB di ROM con grande capacità di memoria e connessione WiFi 6 ad alta velocità, riproduzione del contenuto 4K UHD senza ritardi e carica e memorizza in cache più rapidamente.",
+      "Un'esperienza cinematografica: il box TV XIAOMI di terza generazione supporta Dolby Vision, HDR10, rendendo i colori realistici e vivaci e i dettagli chiari e nitidi, con una conseguente qualità dell'immagine impressionante paragonabile a quella di un cinema.",
+      "Goditi il controllo vocale intelligente: Android TV Box integra Google TV, che supporta una varietà di comandi vocali, permettendoti di cercare e riprodurre contenuti facilmente, rendendo l'esperienza cinematografica più confortevole ed efficiente.",
+      "Esperienza audio impressionante e immersiva: la mia TV Box utilizza le tecnologie audio surround Dolby Atmos e DTS:X, creando così un campo audio stereo multidimensionale, permettendoti di sentirti come se fossi nel mezzo del film e godere di un'esperienza audiovisiva ottimale.",
+      "Telecomando multifunzione a 360°: la fondazione è dotata di un telecomando a 360° più sensibile con doppia modalità (Bluetooth e infrarosso) che supporta il controllo da diversi angoli e migliora il comfort e la facilità d'uso."
+    ],
+    "priceHistory": [
+      {
+        "value": 109.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09BZWZS6S",
     "category": "streaming-tv",
     "title": "Amazon Fire TV Cube (Ultimo modello) Lettore multimedial",
     "brand": "Amazon",
-    "image": "https://m.media-amazon.com/images/I/61Bxc21xzZL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31NhjAxevIL._SL500_.jpg",
     "price": {
-      "value": 129.99,
+      "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -152,20 +179,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Il nostro lettore multimediale per lo streaming più veloce di sempre - Due volte più potente rispetto a Fire TV Stick 4K Max e, grazie al processore octa-core, permette un accesso estremamente rapido alle app.",
+      "L’esperienza Fire TV più recente (2026): il nostro più grande aggiornamento di Fire TV introduce un design nuovo e moderno che ti porta rapidamente ai tuoi contenuti di intrattenimento. Sfoglia categorie di contenuti dedicate, aggiungi più app ai preferiti e ricevi consigli personalizzati da Alexa+. Meno tempo a scorrere, più tempo a guardare.",
+      "Consigli più intelligenti con Alexa+: Trovare quello che ti piace ora è facilissimo. Premi il pulsante del telecomando vocale e parla in modo naturale per trovare cosa guardare tra le tue app, gestire la tua Casa Intelligente o approfondire praticamente qualsiasi argomento.",
+      "Controllo a mani libere con Alexa, con microfono e altoparlanti integrati - Usa la tua voce per controllare TV, soundbar e ricevitori compatibili, anche se ti trovi dall’altra parte della stanza.",
+      "Il tuo intrattenimento a portata di mano - Collega i dispositivi compatibili e passa facilmente dallo streaming al decoder, alla console di gioco o alla webcam."
+    ],
+    "priceHistory": [
+      {
+        "value": 229.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DBM2QF8F",
     "category": "streaming-tv",
     "title": "Google TV Streamer (4K) - Intrattenimento in streaming in",
     "brand": "Google",
-    "image": "https://m.media-amazon.com/images/I/51lM8VgB-qL._AC_SL500_.jpg",
-    "price": {
-      "value": 119.49,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/21YbuVKHnKL._SL500_.jpg",
     "rating": {
       "average": 4.4,
       "count": 2239,
@@ -185,19 +219,26 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Con Google TV Streamer (4K) puoi accedere al tuo intrattenimento preferito in modo semplice, veloce e personalizzato. Il più avanzato dispositivo di streaming di Google fornisce prestazioni rapide, navigazione reattiva e consigli su misura.",
+      "Prestazioni velocissime e consigli personalizzati.",
+      "Fino a 4K HDR con Dolby Vision per immagini realistiche e massima nitidezza di dettaglio.",
+      "Ritrova i film e i programmi di tutte le tue piattaforme in un unico posto.",
+      "Un processore più veloce del 22% e il doppio della memoria per uno streaming affidabile."
+    ]
   },
   {
     "asin": "B0F58Q4CM9",
     "category": "streaming-tv",
     "title": "Xiaomi TV Box S (3nd Gen) - 4K Ultra HD, Potente procesado",
     "brand": "Xiaomi",
-    "image": "https://m.media-amazon.com/images/I/51hUABcqFML._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31fgRD7geYL._SL500_.jpg",
     "price": {
-      "value": 85.99,
+      "value": 109.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -219,44 +260,83 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Fluidità e assenza di ritardi: il box TV Xiaomi è dotato di una RAM ad alta velocità da 2 GB e un ampio spazio di archiviazione da 32 GB, che ti permettono di realizzare facilmente filmati in ultra alta definizione 4K e di eseguire più attività, scaricare applicazioni in cache a volontà e risolvere completamente i problemi di ritardi e sfarfallio del decoder tradizionale. oltre a problemi di archiviazione.",
+      "Visione 4K di qualità cinematografica: Xiaomi TV adotta un motore di qualità dell'immagine 4K HDR10+ Dolby Vision doppio certificato, controllando con precisione i dettagli di luce e l'oscurità e i livelli di colore di ogni immagine, trasformando il tuo salotto in uno studio IMAX in pochi secondi, e consentendo ai normali televisori di visualizzare una texture Blu-ray di qualità professionale.",
+      "Campo sonoro surround a 360°: il Mi Box è il primo box TV al mondo a supportare la doppia decodifica Dolby Atmos+DTS:X, con un posizionamento preciso del campo sonoro tridimensionale, che consente di ottenere effetti sonori spaziali mozzafiato se combinato con un home theater, in modo che le normali cuffie possano anche sperimentare un campo sonoro immersivo.",
+      "Sistema di controllo remoto intelligente per tutta la scena: la TV Box Android è dotata di un telecomando Bluetooth 5.0 + infrarossi a doppia modalità, che supporta il controllo dell'angolo cieco a 360°, la ricerca vocale, il controllo dell'intera stanza e l'interconnessione di elettrodomestici intelligenti, in modo da non dover più alzarsi per cercare il telecomando quando si è sdraiati per seguire la serie.",
+      "Centro ecologico di contenuti di massa: i lettori multimediali integrano in profondità Netflix/Disney+ e altre piattaforme di streaming globali Vengono forniti con la libreria di contenuti Xiaomi che copre più di 400.000 fonti 4K, supportano l'interazione multi-schermo tra il telefono cellulare e il computer, e un unico dispositivo collega l'intero ecosistema di intrattenimento digitale della famiglia."
+    ],
+    "priceHistory": [
+      {
+        "value": 109.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0FFN6NRTZ",
     "category": "streaming-tv",
     "title": "Xiaomi Tv Stick 4K Wi-Fi 6 AX, supporta Google TV e Comand",
     "brand": "Xiaomi",
-    "image": "https://m.media-amazon.com/images/I/41IWhPJ3yEL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/316IvkO9tIL._SL500_.jpg",
     "price": {
-      "value": 79.99,
+      "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 692,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Xiaomi Mi Smart TV Stick 4K (2nd Gen) Nero"
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0GFDR9M2P",
     "category": "streaming-tv",
     "title": "Thomson Go Cast 152 Dongle Streaming, 4K UHD Google TV, Co",
     "brand": "Thomson",
-    "image": "https://m.media-amazon.com/images/I/61p-ChKWoFL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41kPvSE+cLL._SL500_.jpg",
     "price": {
-      "value": 74.49,
+      "value": 73.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 272,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
+    },
+    "features": [
+      "SISTEMA OPERATIVO GOOGLE TV: Naviga con facilità utilizzando il sistema operativo Google TV, che fornisce raccomandazioni personalizzate e un accesso senza interruzioni ai tuoi contenuti preferiti.",
+      "ESPERIENZA VISIVA 4K UHD: Sperimenta immagini cristalline con risoluzione 4K UHD (3840 x 2160) e supporto HDR10, assicurando che ogni scena prenda vita con colori vivaci e luminosità bilanciata.",
+      "CONTROLLO VOCALE: Cerca contenuti, avvia app e controlla la riproduzione utilizzando il telecomando Bluetooth con Google Assistant e pulsanti di scelta rapida personalizzabili.",
+      "TUTTE LE APP IN UN POSTO: Trasmetti in streaming i tuoi film, serie e musica preferiti da Netflix, Prime Video, Disney+, YouTube e molte altre app direttamente dal Google Play Store.",
+      "QUALITÀ AUDIO: Goditi un suono ricco con la tecnologia Dolby Atmos e Dolby Digital+, offrendo dialoghi chiari ed effetti sonori immersivi per un'esperienza cinematografica."
+    ],
+    "priceHistory": [
+      {
+        "value": 73.94,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -264,18 +344,31 @@
     "category": "streaming-tv",
     "title": "Dune HD Pro Vision 4K, Lettore multimediale, Android TV Box, Dolb Visi",
     "brand": "Dune",
-    "image": "https://m.media-amazon.com/images/I/41vxlXFjxTL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21iaVpYu7FL._SL500_.jpg",
     "price": {
       "value": 219,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 260,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "🚀 Questo modello è una scelta eccellente e conveniente per chi non ha bisogno del supporto video 8K ma desidera un lettore multimediale potente e professionale con altre caratteristiche chiave dell'ultima linea di lettori multimediali Dune HD 8K: Qualità delle immagini al top, tecnologia Dolb Visio VS10, supporto completo per tutti i formati audio HD, supporto avanzato per la riproduzione Dolb Visio, supporto completo per i menu, AFR, impostazioni video professionali, YouTube 4K HDR, AV1, 1Gbit Ethernet, Dual Band 2T2R Wi-Fi, USB 3.0",
+      "🔥 Questo modello presenta quasi tutte le caratteristiche dei modelli Real Vision 4K, ad eccezione del supporto per la tecnologia BD3D obsoleta e del supporto per la riproduzione di musica alla frequenza di campionamento PCM originale (utilizzate il modello Pro 8K Plus se avete bisogno di questa funzione). Inoltre, questo modello presenta diversi vantaggi rispetto ai modelli Real Vision 4K: codec AV1, opzioni di zoom video più flessibili, decodifica di qualsiasi formato audio HD in PCM multicanale, supporto per dischi rigidi USB da oltre 20 TB, spazio di archiviazione integrato più ampio con 64 GB, Android 11 più recente e altri miglioramenti.",
+      "🎥 Il lettore multimediale supporta il nuovo codec video AV1, che può migliorare la qualità video fino al 50% senza aumentare il bitrate video (o richiedere fino al 50% di bitrate in meno per la stessa qualità video). Questo nuovo codec video è già utilizzato da YouTube e diventerà sempre più importante per la compatibilità con diversi servizi video e fonti di contenuti.",
+      "☀️ Processore video Dolb Visio VS10 - L'avanzato motore del processore video Dolb Visio VS10 garantisce la massima qualità dell'immagine durante la riproduzione di tutti i tipi di contenuti (SDR, HDR, Dolb Visio) con tutti i tipi di segnali video in uscita (SDR, HDR, Dolb Visio). In particolare, migliora la qualità della conversione tra Dolb Visio, HDR e SDR. Ciò è utile anche quando il lettore multimediale viene utilizzato con TV che non supportano il Dolb Visio, compresi i TV al plasma, e soprattutto quando si utilizzano proiettori",
+      "⭐ Supporto completo per i formati Dolb Visio - Dolb Visio è supportato per tutti i formati più comuni e per tutti i profili più comuni (P5, P7 MEL e FEL, P8)"
+    ],
+    "priceHistory": [
+      {
+        "value": 219,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

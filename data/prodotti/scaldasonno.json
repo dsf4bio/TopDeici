@@ -4,12 +4,12 @@
     "category": "scaldasonno",
     "title": "Imetec Scaldasonno Adapto – Scaldaletto matrimoniale maxi",
     "brand": "Imetec",
-    "image": "https://m.media-amazon.com/images/I/71bDDEdNlyL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41xIjjpaAkL._SL500_.jpg",
     "price": {
-      "value": 169.99,
+      "value": 170,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -27,6 +27,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Tecnologia brevettata Adapto: garantisce performance in termini di rapidità, personalizzazione, comfort, sicurezza grazie ad un ottimo software",
+      "Coprimaterasso: copre tutto il letto e si fissa al materasso con angoli, dimensioni 195x165 cm elasticizzati, compatibile con i materassi in memory foam, lavabile a mano o in lavatrice a 30 °C",
+      "Sistema di sicurezza Electro Block con ottimo controllo elettronico e funzione di autodiagnosi ad ogni accensione",
+      "Rapido riscaldamento, 6 temperature, Timer autospegnimento dopo 1, 3, 9 h",
+      "Doppio comando digitale a led con regolazione automatica dell’intensità luminosa dei led"
+    ],
+    "priceHistory": [
+      {
+        "value": 170,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 239.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -34,12 +51,12 @@
     "category": "scaldasonno",
     "title": "Imetec CaldoPlaid Velvet Tartan – Coperta riscaldante 160x",
     "brand": "Imetec",
-    "image": "https://m.media-amazon.com/images/I/81BD5gOlYjL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/514JMMsySRL._SL500_.jpg",
     "price": {
       "value": 71.92,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -59,6 +76,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Tecnologia brevettata Adapto: garantisce performance più elevate in termini di rapidità, personalizzazione, comfort e sicurezza",
+      "Sistema di sicurezza Electro Block con avanzato controllo elettronico e funzione di autodiagnosi ad ogni accensione",
+      "Rapido riscaldamento, 6 temperature, Timer autospegnimento dopo 1-3-9 h",
+      "Comando digitale a led con regolazione automatica dell’intensità luminosa dei led, basso consumo energetico",
+      "Comando removibile per lavare il prodotto, lavabile a mano e in lavatrice a 30°C"
+    ],
+    "priceHistory": [
+      {
+        "value": 71.92,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -66,12 +100,12 @@
     "category": "scaldasonno",
     "title": "Imetec CaldoPlaid Tartan Festival – Coperta riscaldante 16",
     "brand": "Imetec",
-    "image": "https://m.media-amazon.com/images/I/81-FT0J4mML._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51x472t3SfL._SL500_.jpg",
     "price": {
-      "value": 69.99,
+      "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -91,19 +125,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Tecnologia brevettata Adapto: garantisce performance più elevate in termini di rapidità, personalizzazione, comfort e sicurezza",
+      "Sistema di sicurezza Electro Block con avanzato controllo elettronico e funzione di autodiagnosi ad ogni accensione",
+      "Rapido riscaldamento, 6 temperature, Timer autospegnimento dopo 1-3-9 h",
+      "Comando digitale a led con regolazione automatica dell’intensità luminosa dei led, basso consumo energetico",
+      "Comando removibile per lavare il prodotto, lavabile a mano e in lavatrice a 30°C"
+    ],
+    "priceHistory": [
+      {
+        "value": 109.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BLCXY3J8",
     "category": "scaldasonno",
     "title": "Imetec CaldoPlaid Elegance – Coperta riscaldante 180x140 c",
     "brand": "Imetec",
-    "image": "https://m.media-amazon.com/images/I/81bi8JZpEvL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51zSuhSjsML._SL500_.jpg",
     "price": {
-      "value": 79.97,
+      "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -121,6 +168,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Tecnologia brevettata Adapto: garantisce performance elevate in termini di rapidità e comfort grazie ad un innovativo software certificato",
+      "Sistema di sicurezza Electro Block con ottimo controllo elettronico e funzione di autodiagnosi ad ogni accensione",
+      "Rapido riscaldamento, 6 temperature, Timer autospegnimento dopo 1-3-9 h",
+      "Comando digitale a led con regolazione automatica dell’intensità luminosa dei led, basso consumo energetico",
+      "Comando removibile per lavare il prodotto, lavabile a mano e in lavatrice a 30°C"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 119.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -128,12 +192,12 @@
     "category": "scaldasonno",
     "title": "Imetec Scaldasonno – Scaldaletto matrimoniale 150x160 lana",
     "brand": "Imetec",
-    "image": "https://m.media-amazon.com/images/I/71JO5FBcAIL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41ufD8XCBtL._SL500_.jpg",
     "price": {
-      "value": 99.99,
+      "value": 99.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -154,20 +218,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Modello matrimoniale 150 x 160 cm, doppio comando a 2 temperature",
+      "Tessuto 50% lana e merino, lavabile in lavatrice a 30°C",
+      "Dispositivo di sicurezza Electro Block che in caso di guasto, spegne automaticamente il prodotto",
+      "Basso consumo energetico: 2 x 50/55 w, diffusione uniforme del calore",
+      "Made in Italy"
+    ],
+    "priceHistory": [
+      {
+        "value": 99.39,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09JLVRFW3",
     "category": "scaldasonno",
     "title": "Mia&Coco Coperta Elettrica Termica Riscaldata, Lavabile in",
     "brand": "Mia&Coco",
-    "image": "https://m.media-amazon.com/images/I/81Xmhfvh+GL._AC_SL500_.jpg",
-    "price": {
-      "value": 59.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/51WRs-x+A-L._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 2963,
@@ -186,20 +257,21 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "👫2️⃣✅ Progettato per il letto matrimoniale ▶ Questo cuscino riscaldante è 180x200cm e più grande dei materassi matrimoniali dell'UE, in modo da poter condividere il comfort del calore con la persona amata.",
+      "🤗🤗🤗 Il calore vi coprirà completamente nelle giornate fredde. ▶ ️ La coperta elettrica riscaldata di Mia & Coco ha 10 impostazioni di temperatura e 9 livelli di timer di autospegnimento, realizzata in flanella e sherpa per farvi trascorrere un inverno confortevole.",
+      "👍👍👍 Morbida e confortevole ▶ ️ Realizzata in flanella e sherpa per garantire un'eccellente ritenzione del calore e un'esperienza delicata per la pelle. Nessuna sensazione di freddo al tatto anche se il riscaldamento non è ancora stato avviato.",
+      "👌👌👌 10 livelli di temperatura, timer di spegnimento automatico di 9 ore per la sicurezza e il risparmio energetico ▶ ️ Il controllo offre 10 opzioni per la temperatura target da 1, 2 a 9 e H (da 25 °C a 53 °C). Con il timer è possibile impostare le ore di spegnimento.",
+      "🏆🏆🏆 Sicuro da usare con certificato ETL ▶ ️ Questi tappetini riscaldanti sono realizzati in materiale di alta qualità e sono di alta qualità. È possibile utilizzarli in tutta sicurezza se si rispettano le istruzioni per l'uso."
+    ]
   },
   {
     "asin": "B09JLW7QV6",
     "category": "scaldasonno",
     "title": "Coperta riscaldata plaid piumino elettrico 180 x 130 cm, f",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/81N16kyM6jL._AC_SL500_.jpg",
-    "price": {
-      "value": 52.24,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41KK2PEZOzL._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 2963,
@@ -218,19 +290,26 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "🤗🤗🤗 Il tepore ti copriva completamente nelle giornate fredde. ▶️ La coperta riscaldata elettrica di Mia & Coco ha 10 impostazioni di temperatura e 9 livelli di timer di spegnimento automatico, realizzati con flanella e sherpa per goderti un inverno confortevole.",
+      "👍👍👍 Morbido e confortevole ▶ ️ Realizzato in flanella e sherpa per offrire eccellenti prestazioni di ritenzione del calore e un'esperienza delicata sulla pelle. Nessuna sensazione di freddo al tatto anche se il riscaldamento non è ancora partito.",
+      "👌👌👌 10 livelli di temperatura, timer di spegnimento automatico di 9 ore per sicurezza e risparmio energetico ▶ ️ Tramite il controller otterrai 10 opzioni per la temperatura target da 1, 2 a 9 e H (da 25 ° C a 53 ° C) . Con il timer puoi impostare gli orari di spegnimento.",
+      "🏆🏆🏆 Sicuro da usare con certificato ETL ▶ ️ Questi cuscinetti riscaldanti sono realizzati in materiale di alta qualità e sono di alta qualità. Puoi usarli con sicurezza se li usi secondo il manuale dell'utente.",
+      "✔️✔️✔️ Lavabile in lavatrice ▶ ️ È possibile scollegare il cavo e lavare a mano o in lavatrice questa coperta seguendo le istruzioni nel manuale dell'utente."
+    ]
   },
   {
     "asin": "B01IP4R6T0",
     "category": "scaldasonno",
     "title": "Imetec 1023 Scaldasonno Classic Misto Lana Letto Singolo o",
     "brand": "Imetec",
-    "image": "https://m.media-amazon.com/images/I/71wDJIpxu6L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51YTdzaoiDL._SL500_.jpg",
     "price": {
-      "value": 119.99,
+      "value": 128,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -251,20 +330,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Lo scaldaretto per eccellenza, l'originale numero 1 in Italia, prodotto in italia da oltre 40 anni",
+      "CLASSIC - MISTO LANA - ELECTRO BLOCK -",
+      "Telecomandi separati 2 temperature",
+      "Compatibile con memory foam",
+      "LAVABILE A 40"
+    ],
+    "priceHistory": [
+      {
+        "value": 128,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07ZH7HYDX",
     "category": "scaldasonno",
     "title": "medisana HU 674coperta riscaldante elettrica, coprimateras",
     "brand": "medisana",
-    "image": "https://m.media-amazon.com/images/I/41XUj-2FAiL._AC_SL500_.jpg",
-    "price": {
-      "value": 46.89,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31Fo4OhS1TL._SL500_.jpg",
     "rating": {
       "average": 4.4,
       "count": 2112,
@@ -283,20 +369,21 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "4 livelli di temperatura: poiché il calore è una sensazione soggettiva, il nostro sottocoperta riscaldato ha quattro livelli di temperatura per soddisfare ogni esigenza",
+      "Adatto a qualsiasi letto: con una dimensione di 150 x 80 cm, l'HU 674 è adatto a tutti i letti. Basta stenderla, metterci sopra un lenzuolo e sarai pronto a goderti il delicato calore",
+      "Maneggio semplice: grazie al telecomando a cavo il sottoletto riscaldante viene controllato comodamente: Grazie all’interruttore rimovibile è lavabile, quindi adatto alla lavatrice",
+      "Protezione contro il surriscaldamento: per un uso affidabile, l'HU 74 è dotato di un sistema di sicurezza integrato che spegne automaticamente il sottocoperta riscaldato in caso di surriscaldamento",
+      "Calore delicato: il calore delicato promuove il benessere dopo una giornata intensa"
+    ]
   },
   {
     "asin": "B009Y481IG",
     "category": "scaldasonno",
     "title": "Scaldaletto matrimoniale JOHNSON RELAX",
     "brand": "Johnson",
-    "image": "https://m.media-amazon.com/images/I/71FQfj-j+3L._AC_SL500_.jpg",
-    "price": {
-      "value": 75,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/416Ov9DrA6L._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 161,

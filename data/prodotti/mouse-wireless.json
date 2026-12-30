@@ -7,8 +7,8 @@
     "price": {
       "value": 34.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/515etiVwEIL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/212o1JE0YUL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Silenziosità",
@@ -29,7 +29,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Goditi il Suono del Silenzio: grazie alla stessa sensazione tattile e alla riduzione del rumore del click di oltre il 90 percent (1), M220 offre un'esperienza silenziosa a te e a chi ti circonda",
+      "Affidabile: il ricevitore nano Plug-and-forget offre una connessione wireless stabile fino a 10 m di distanza(2); tracciamento ottico avanzato Logitech per movimenti precisi su quasi ogni superficie",
+      "Lunga Durata: fino a 18 mesi di durata della batteria (3) e sostituzioni meno frequenti grazie alla tecnologia ad alta efficienza energetica; M220 SILENT si disattiva automaticamente quando non lo usi",
+      "Design Ambidestro: il design ergonomico del mouse senza fili offre più comfort e precisione di un touchpad, è adatto a utenti mancini e destrorsi ed entra in una borsa grazie alle dimensioni ridotte",
+      "Ampia Compatibilità: il mouse compatto M220 è compatibile con Windows, macOS, Chrome OS e Linux e funziona immediatamente non appena colleghi il ricevitore USB al tuo computer o laptop"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.4,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07FNHV4MW",
@@ -37,10 +50,10 @@
     "title": "Logitech MX Verticale Mouse Wireless Ergonomico",
     "brand": "Logitech",
     "price": {
-      "value": 59.99,
+      "value": 64.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -48,7 +61,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61iiZ-gDYEL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Comfort",
@@ -60,6 +73,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Posizione Della Mano Naturale: La posizione naturale della mano quando utilizzi MX Vertical ‎riduce lo sforzo muscolare del 10% e favorisce una postura più ergonomica, mantenendo ‎alte prestazioni ‎",
+      "Migliore Posizione del Polso: Mouse bluetooth con esclusivo angolo d57° riduce ‎pressione sul polso, affaticamento muscolare, migliora la postura e il pollice riposa ‎comodamente sul supporto",
+      "Testato Dagli Utenti: Approvato Dagli Ergonomisti. L'88% dei professionisti dell'ergonomia ‎raccomanderebbe MX Vertical (partecipanti a Survey, Ergo Expo e IAE Firenze 2018)‎",
+      "Tracciamento Ottico Avanzato Con Sensore Alta Precisione: Il tracciamento riduce 4 volte il ‎movimento della mano rispetto a un mouse classico 1000DPI. Cambia la velocità del cursore ‎con un pulsante",
+      "Prestazioni Elevate: Easy-Switch e Flow consentono di controllare più computer, ‎Windows, Mac, personalizzare pulsanti, impostare applicazioni e regolare velocità del ‎cursore con Logitech Options"
+    ],
+    "priceHistory": [
+      {
+        "value": 64.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -70,8 +100,8 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -79,7 +109,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61rFUJfTUTL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31TYfYPGF2L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Durata batteria",
@@ -93,7 +123,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "SCORRIMENTO MAGSPEED: Scorri 1000 righe al secondo e fermati su ogni pixel. Lo scroller elettromagnetico MagSpeed è veloce, preciso e silenzioso. Passa dallo scorrimento con click a quello iperveloce",
+      "COMFORT PORTATILE: MX Anywhere 3 viaggia sempre con te. Il design ergonomico con profilo ribassato accoglie la tua mano e le impugnature laterali in morbido silicone garantiscono massimo comfort",
+      "TRACCIA OGNI SUPERFICIE: Grazie al sensore da 4000 DPI puoi usare il mouse ovunque, anche sul vetro. Lavora in modo efficiente dove vuoi, al bar, sulla tua scrivania o sul divano di casa",
+      "RICARICA RAPIDA USB-C: Con una ricarica completa lo usi fino a 70 giorni. La ricarica rapida ti offre tre ore di utilizzo in un solo minuto. Carica e lavora contemporaneamente con il cavo USB-C",
+      "GRANDE VERSATILITÀ: Usa la tecnologia Bluetooth wireless o il ricevitore USB Unifying per connettere fino a tre dispositivi allo stesso tempo. Con un solo tocco passi da PC a laptop, computer e iPad"
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07W4DHQJ9",
@@ -101,10 +144,10 @@
     "title": "Logitech ERGO M575 Mouse Trackball Wireless",
     "brand": "Logitech",
     "price": {
-      "value": 88.69,
+      "value": 79.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -112,7 +155,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51i16z-6UYL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31kUm4wx9tL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -124,6 +167,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Design ergonomico e confortevole, mano e braccio rilassati: la comoda forma ergonomica scolpita di questo mouse si adatta in modo naturale alla mano"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.62,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 88.17,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -131,19 +187,13 @@
     "category": "mouse-wireless",
     "title": "Logitech MX Ergo Mouse Trackball Wireless Ergonomico",
     "brand": "Logitech",
-    "price": {
-      "value": 112.58,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 5852,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51Meo9vl+KL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31joOttPpGL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -157,7 +207,10 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Angolo Personalizzato: Trackball personale e affidabile; scegli un angolazione tra 0° e 20°, per una posizione della mano naturale e confortevole"
+    ]
   },
   {
     "asin": "B01KZVQB42",
@@ -165,10 +218,10 @@
     "title": "Logitech M720 Triathlon Mouse Wireless Multidispositivo",
     "brand": "Logitech",
     "price": {
-      "value": 39.99,
+      "value": 54.28,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -176,7 +229,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51oEzJI0lKL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21vSakLSVRL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -187,6 +240,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Di Lunga Durata e Versatile: progettato per resistere con 24 mesi di durata della batteria (1), M720 è compatibile con computer, laptop e tablet, Windows, macOS, Chrome OS, Linux e iPadOS",
+      "Presa Confortevole: realizzato per la mano destra, il mouse wireless full-size per PC presenta un corpo in gomma e un design sagomato che si adatta al palmo della mano, per un comfort senza eguali",
+      "Scorrimento Ultraveloce: scorri in un lampo lunghi documenti e pagine Web ruotando lo scroller e fermati istantaneamente dove vuoi o passa alla modalità di scorrimento click-to-click",
+      "Doppia Connettività: collega il mouse wireless tramite Bluetooth o ricevitore wireless Logitech Unifying che permette di collegare fino a 6 periferiche compatibili Logitech con un solo ricevitore USB",
+      "Mouse Wireless Multidispositivo: sposta il cursore, il testo e i file su più computer con Logitech FLOW; passa facilmente da un computer o da un laptop all'altro con la sola pressione di un pulsante"
+    ],
+    "priceHistory": [
+      {
+        "value": 54.28,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 64.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -195,10 +265,10 @@
     "title": "ProtoArc EM11 NL Mouse Ergonomico Verticale Senza Fili Ottico",
     "brand": "ProtoArc",
     "price": {
-      "value": 28.49,
+      "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -206,7 +276,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/511qcVCPKbL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31nX2BAXZzL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Comfort",
@@ -216,6 +286,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "【Avvertenza】 il mouse verticale Bluetooth ProtoArc EM11 NL Mouse verticale Bluetooth consigliato per mani piccole e medie(Dimensione del palmo applicabile: <17,5CM e 17,5-19,0CM), dimensioni del mouse 5,43 x 2,72 x 2,68 inch(13,8 x 6,9 x 6,8 cm). Per ottenere una vestibilità più comoda e una migliore esperienza utente, si consiglia di misurare la misura della mano prima dell'acquisto",
+      "Design Ergonomico e Comfort Migliorato: il mouse ergonomico wireless dispone di un supporto per il polso allungato che si adatta perfettamente al palmo della mano e favorisce una posizione più naturale e rilassata per l'avambraccio e il polso. Questo design aiuta a ridurre al minimo il rischio di lesioni da stress ripetuto e ridurre la tensione muscolare delle braccia per garantire comfort tutto il giorno",
+      "Connetti Fino a 3 Dispositivi: questo mouse wireless ergonomico offre sia BT 5.0 che 2.4G USB Dual Connection, in modo da poter essere collegato a 3 diversi dispositivi contemporaneamente. Il passaggio tra i dispositivi è semplice come fare clic sul pulsante di commutazione della modalità. Compatibile con Windows 8, Windows 10, Mac OS X 10.12 o superiore e Android 4.3 o superiore",
+      "Batteria Ricaricabile: il mouse verticale Bluetooth è dotato di una batteria agli ioni di litio integrata da 500 mAh, che può essere ricaricata tramite il cavo di tipo C in dotazione. Dopo 30 minuti di inattività, il mouse passa automaticamente alla modalità di sospensione per risparmiare energia e può essere riattivato semplicemente spostandolo. Inoltre, l'indicatore di batteria scarica ti ricorda di caricare il mouse wireless quando la luce rossa lampeggia(Il cavo tpye-c serve solo per la ricarica e può essere collegato a un ricevitore USB o a una connessione Bluetooth)",
+      "DPI Regolabile e Funzioni Pratiche: il nostro mouse wireless ergonomico dispone di pratici tasti avanti/indietro per navigare facilmente in Internet. I livelli DPI 1000/1600/2400 offrono una maggiore sensibilità rispetto ai mouse ottici tradizionali e consentono un tracciamento ottico preciso. (Nota: tutti i pulsanti non sono programmabili e i pulsanti avanti e indietro non sono compatibili con i sistemi Mac OS)"
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -224,10 +311,10 @@
     "title": "Logitech Signature M650 - Mouse wireless per mani di piccole e medie",
     "brand": "Logitech",
     "price": {
-      "value": 43.38,
+      "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -235,19 +322,32 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61A9RU+F-rL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31XyjA+Ph3L._SL500_.jpg",
+    "features": [
+      "Scorri più intelligenti: con il mouse wireless Logitech Signature M650 ottieni precisione riga per riga per documenti e uno scorrimento super veloce per pagine Web lunghe; basta cambiare modalità con un semplice tocco della SmartWheel",
+      "Vestibilità ottimale per la mano: questo comodo mouse è progettato per mani di piccole e medie dimensioni, per una vestibilità ottimale",
+      "Migliora il tuo comfort: questo mouse da lavoro offre lunghe ore di comfort grazie alla forma sagomata, alla morbida area del pollice e alle impugnature laterali in gomma che mantengono la mano comoda e in posizione",
+      "Collegati come preferisci: collega questo mouse per computer cordless in un istante tramite Bluetooth Low Energy o il ricevitore USB Logi Bolt",
+      "Meno rumore, più concentrazione: sia che si lavori in ufficio che a casa, Logitech Signature M650 è un mouse silenzioso, che consente di godere del 90% in meno di rumore dei clic con la tecnologia SilentTouch"
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07W4DGFSM",
     "category": "mouse-wireless",
     "title": "Logitech MX Master 3S - Mouse Wireless ad Alte Prestazioni",
     "brand": "Logitech",
-    "image": "https://m.media-amazon.com/images/I/61gMG5Fh2AL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31BDDyMKysL._SL500_.jpg",
     "price": {
-      "value": 131.02,
+      "value": 106.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -269,7 +369,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Tracciamento su ogni superficie a 8K DPI: usa il mouse per PC senza fili MX Master 3S per lavorare ovunque, anche su vetro (1), con il sensore aggiornato a 8000 DPI e sensibilità personalizzabile",
+      "Riprogettato con click silenziosi: il mouse Bluetooth MX Master 3S introduce Quiet Clicks, offrendo la stessa sensazione di soddisfazione ma con il 90% di rumore di click in meno (2)",
+      "Scorrimento Magspeed: mouse per computer silenzioso e ad alta velocità e precisione grazie allo scorrimento MagSpeed, il 90% più veloce (3), l'87% più preciso(4) e ultra silenzioso",
+      "Design ergonomico: lavora comodamente con un mouse di precisione dotato di design ergonomico per una posizione del polso più naturale e controlli per il pollice posizionati in modo ottimale",
+      "Software di personalizzazione aggiornato: personalizza i tasti e ottimizza il flusso di lavoro con impostazioni personalizzabili tramite le App che usi, grazie al software migliorato Logi Options+ (5)"
+    ],
+    "priceHistory": [
+      {
+        "value": 106.97,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09BFDKSP5",
@@ -277,10 +390,10 @@
     "title": "Samsung Mouse Bluetooth Slim Mouse senza fili con design sottile, Silver",
     "brand": "Samsung",
     "price": {
-      "value": 37.99,
+      "value": 36.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -288,7 +401,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/618smTRI8AL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31MfkxznP4L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -302,6 +415,22 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Portatile ed elegante, il Mouse Bluetooth Slim ti permette di lavorare tutto il giorno con il massimo comfort",
+      "Il suo design supporta la tua mano per una presa comoda e salda",
+      "Forma sottile per essere trasportato nella custodia del tuo laptop",
+      "Marchio: Samsung"
+    ],
+    "priceHistory": [
+      {
+        "value": 36.09,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 55.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

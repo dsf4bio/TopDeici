@@ -4,13 +4,7 @@
     "category": "fornetti-elettrici",
     "title": "G3 Ferrari G10006 Pizza Express Delizia, Forno Pizza, 1200",
     "brand": "G3",
-    "image": "https://m.media-amazon.com/images/I/81ISjK-xI+L._AC_SL500_.jpg",
-    "price": {
-      "value": 74,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41VzXDweZRL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 5819,
@@ -27,19 +21,26 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Termostato regolabile fino a 400°C",
+      "Piatto in pietra refrattaria (ø 31 cm)",
+      "Indicatore luminoso di funzionamento",
+      "Timer 5 minuti con segnale acustico",
+      "Doppia resistenza riscaldante in acciaio corazzato"
+    ]
   },
   {
     "asin": "B0BMGWT4BR",
     "category": "fornetti-elettrici",
     "title": "Ariete Forno Pizza Doppio 927, Forno per Pizza con 5 Livel",
     "brand": "Ariete",
-    "image": "https://m.media-amazon.com/images/I/711GgDzlayL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/416svxFWemL._SL500_.jpg",
     "price": {
-      "value": 144.73,
+      "value": 145.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -59,19 +60,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "PIZZA GUSTOSA: gusta la vera pizza napoletana direttamente a casa tua, soffice e croccante come appena uscita dal forno a legna, grazie a questo fornetto pizza",
+      "COTTURA IDEALE: il segreto di una buona pizza è racchiuso nella cottura rapida e ad altissima temperatura che questo forno offre grazie ai suoi 400° C e alla pietra refrattaria",
+      "COMODO: con questo forno per pizza cuoci 2 pizze contemporaneamente dimezzando i tempi di cottura",
+      "5 LIVELLI DI COTTURA: il termostato regolabile consente di cuocere ottime pinse, torte salate, toast, panzerotti o anche riscaldare gli alimenti prima di metterli in tavola",
+      "PRONTA IN UN ATTIMO: bastano 4 minuti per avere in tavola una deliziosa pizza tutta da gustare; ideale anche per pizze surgelate pronte in soli 2/3 minuti"
+    ],
+    "priceHistory": [
+      {
+        "value": 145.5,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00OIZONJC",
     "category": "fornetti-elettrici",
     "title": "De'Longhi EO14902.W Sfornatutto Forno elettrico con spegni",
     "brand": "De'Longhi",
-    "image": "https://m.media-amazon.com/images/I/61jsh4LdSHL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31NAV7vo2lL._SL500_.jpg",
     "price": {
-      "value": 105.84,
+      "value": 94.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -91,20 +105,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "SFORNATUTTO: forno elettrico con capacità 14 litri con spegnimento automatico",
+      "REGOLABILE: cucina alla perfezione tutte le tue ricette grazie al termostato regolabile da 100 a 220°C",
+      "CINQUE FUNZIONI di COTTURA: cottura ventilata, cottura tradizionale, grill, funzione scongelamento, mantenimento in caldo",
+      "FACILE da USARE: interno antiaderente per una facile pulizia e pannello intuitivo con tre manopole multifunzione",
+      "ACCESSORI INCLUSI: 2 griglie cromate, vassoio raccogli briciole, leccarda"
+    ],
+    "priceHistory": [
+      {
+        "value": 94.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CH1FNH81",
     "category": "fornetti-elettrici",
     "title": "De'Longhi Sfornatutto Chef DO34326, Forno Elettrico Ventil",
     "brand": "De'Longhi",
-    "image": "https://m.media-amazon.com/images/I/81ZT7MdCpLL._AC_SL500_.jpg",
-    "price": {
-      "value": 215,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41WGnMwOZeL._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 1787,
@@ -123,20 +144,21 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "SISTEMA SURROUND-COOKING: combina una ventola con una cavità del forno progettata che permette all'aria calda di distribuirsi in modo uniforme nella cavità per circondare completamente il cibo",
+      "INTERFACCIA DIGITALE: l'utilizzo di questo fornetto è semplice grazie alle manopole del termostato, del selettore di funzioni e del timer; ti basterà un colpo d'occhio per controllare il suo status",
+      "FRIGGITRICE AD ARIA: goditi delle patatine fritte croccanti (o qualsiasi altro cibo normalmente fritto) con una minima parte d'olio grazie a questa funzione automatica; pirofila specifica inclusa",
+      "MODALITÀ A CONVEZIONE: risultati ottimali grazie agli elementi di riscaldamento e della ventola, per una distribuzione uniforme del calore",
+      "MODALITÀ GRILL: cibi croccanti e uniformemente grigliati grazie al calore distribuito dall'elemento riscaldante su tutta la superficie interna del fornetto De'Longhi"
+    ]
   },
   {
     "asin": "B008B3BD0E",
     "category": "fornetti-elettrici",
     "title": "De'Longhi EO20792 Forno Elettrico da 20 Litri con Spegnime",
     "brand": "De'Longhi",
-    "image": "https://m.media-amazon.com/images/I/718LtAhHAsL._AC_SL500_.jpg",
-    "price": {
-      "value": 89,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41+iCdbKfrL._SL500_.jpg",
     "rating": {
       "average": 4.4,
       "count": 3734,
@@ -156,20 +178,21 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "SFORNATUTTO: forno elettrico con capacità 20 litri con spegnimento automatico",
+      "REGOLABILE: cucina alla perfezione tutte le tue ricette grazie al termostato regolabile da 100 a 200°C",
+      "SETTE FUNZIONI DI COTTURA: forno ventilato, forno tradizionale, grill, girarrosto, scongelamento, mantenimento in caldo, cottura dal basso",
+      "FACILE DA USARE: timer 120' e pannello intuitivo con tre manopole multifunzione; luce interna; termostato regolabile",
+      "PRATICO: Porta doppio vetro, cavità interna antiaderente; luce interna"
+    ]
   },
   {
     "asin": "B08WLC2DV8",
     "category": "fornetti-elettrici",
     "title": "ARDES - AR6226S Fornetto Elettrico Ventilato Capienza 25 Litri - Forne",
     "brand": "ARDES",
-    "image": "https://m.media-amazon.com/images/I/71cjXPKuoxL._AC_SL500_.jpg",
-    "price": {
-      "value": 74.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41RKryORd8L._SL500_.jpg",
     "rating": {
       "average": 4.4,
       "count": 1236,
@@ -188,19 +211,26 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "TEMPERATURA E TIMER - Forno elettrico ventilato professionale con termostato, dotato di doppio sensore, regolabile tra 100° e 230°C, timer 60 minuti, spia in funzione e segnale acustico fine cottura.",
+      "ACCESSORI - Il forno elettrico 25 litri è dotato di leccarda, griglia, vassoio raccogli briciole e pinza. Con luce interna per una visibilità ottimale, e vetro doppio strato per non disperdere il calore e garantire una cottura uniforme",
+      "MODALITÀ DI COTTURA - 6 modalità di cottura disponibili nel fornetto ventilato: solo sopra; solo sotto; sopra e sotto contemporaneamente; sopra + ventilazione; sotto + ventilazione; sopra e sotto + ventilazione",
+      "DIMENSIONI E CARATTERISTICHE - Le dimensioni del forno elettrico ventilato sono: larghezza 47,5 cm x profondità 35,5 cm x altezza 29,6 cm. Le misure interne della cavità sono: larghezza 33,4 cm x profondità 29,2 cm x altezza 24,8 cm",
+      "ARDES - Da 60 anni offriamo prodotti per la tua casa e cucina funzionali, sicuri, facili da usare, in grado di far fronte alle necessità di tutti i giorni"
+    ]
   },
   {
     "asin": "B0DSQ5YWGX",
     "category": "fornetti-elettrici",
     "title": "Ariete 3919 Forno Elettrico Vintage, 800W, Capacità 10L, Doppio vetro",
     "brand": "Ariete",
-    "image": "https://m.media-amazon.com/images/I/51Zs99idQ0L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31gPxhc2R4L._SL500_.jpg",
     "price": {
-      "value": 31.99,
+      "value": 46.27,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -220,6 +250,22 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Ideale per ogni cucina: il suo facile posizionamento in cucina grazie alle dimensioni compatte ti permette di divertirti a preparare tanti nuovi piatti ogni giorno con un tocco di stile;",
+      "Settaggio semplice e veloce: timer fino a 60’ minuti, temperatura regolabile fino a 230°C, 10L di capacità;",
+      "Design Compatto: Il fornetto si scalda rapidamente grazie alla camera interna compatta, di dimensioni 16x22x24,5 cm. Cuoce alla perfezione arrosti, pesce, teglie di verdure, biscotti, pane, pizzette e tanti spuntini.",
+      "Linea Vintage: con questo forno Ariete Vintage porta nella tua cucina un tocco di stile retrò, grazie alle linee morbide, ai colori delicati e alle finiture preziose."
+    ],
+    "priceHistory": [
+      {
+        "value": 46.27,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 50,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -227,56 +273,83 @@
     "category": "fornetti-elettrici",
     "title": "OptimumX Mini Forno Elettrico 20L – Fornetto Ventilato 1380W, 6 Funzio",
     "brand": "OptimumX",
-    "image": "https://m.media-amazon.com/images/I/61VmLvTmGdL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41KDILJcG4L._SL500_.jpg",
     "price": {
-      "value": 71.99,
+      "value": 60.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 908,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "FORNO ELETTRICO VENTILATO 20L: Capacità ideale per cucine piccole, monolocali, case studentesche o campeggio. Design compatto salvaspazio con 3 livelli di inserimento per una maggiore flessibilità di cottura.",
+      "6 FUNZIONI DI COTTURA: Ventilato, ventilato con calore inferiore, solo superiore, solo inferiore e combinato. Perfetto per pizza croccante, pane dorato, dolci soffici, gratin e arrosti.",
+      "TERMOSTATO REGOLABILE 90–230°C: Ampio intervallo di temperatura per una cottura precisa e uniforme. Ideale per risultati croccanti all’esterno e morbidi all’interno.",
+      "MINUTERIA 60 MIN CON ARRESTO AUTOMATICO: Il forno si spegne automaticamente al termine del tempo impostato. Disponibile anche modalità di funzionamento continuo per cotture prolungate.",
+      "1380W DI POTENZA E PORTA A DOPPIO VETRO: Riscaldamento rapido e distribuzione uniforme del calore. Porta resistente con doppio vetro per migliore isolamento termico. 2 anni di garanzia."
+    ],
+    "priceHistory": [
+      {
+        "value": 60.13,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08H5PGVNV",
     "category": "fornetti-elettrici",
     "title": "H.Koenig - forno elettrico FO30 da 30 l, multifunzione, potente, 1500",
     "brand": "H.Koenig",
-    "image": "https://m.media-amazon.com/images/I/61FXlYH0UVL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31NMErPbjgL._SL500_.jpg",
     "price": {
       "value": 99.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 215,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Capacità : 30 L",
+      "Termostato regolabile fino a 230°",
+      "Calore a convezione",
+      "6 modalità di cottura",
+      "Timer fino a 60 min"
+    ],
+    "priceHistory": [
+      {
+        "value": 99.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07BC3YK24",
     "category": "fornetti-elettrici",
     "title": "Sage The Smart Oven Pro, Forno, Griligia, Acciaio Inox Spazzolato",
     "brand": "Sage",
-    "image": "https://m.media-amazon.com/images/I/71XLPXjRCLL._AC_SL500_.jpg",
-    "price": {
-      "value": 198.65,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41grADrqbSL._SL500_.jpg",
     "rating": {
       "average": 4.4,
       "count": 193,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Intelligent Element IQ: Distribuisce il calore su 5 elementi in quarzo per una cottura precisa e stabile e un preriscaldamento super veloce di 2400 W",
+      "Tecnologia a Convezione: La ventola integrata fa circolare l'aria per una cottura più rapida e uniforme, riducendo i tempi fino al 30%",
+      "Funzione Di Cottura Lenta Versatile: Offre fino a 10 ore di cottura lenta prima di passare automaticamente alla modalità di cottura al caldo",
+      "Funzioni Di Cottura Multiple: Dispone di 10 impostazioni per una varietà di piatti, da toast e pizza a biscotti e pollo arrosto",
+      "Visibilità Migliorata: La luce del forno integrata si accende automaticamente, con un display LCD per una facile selezione delle funzioni"
+    ]
   }
 ]

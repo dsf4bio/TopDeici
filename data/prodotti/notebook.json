@@ -5,10 +5,10 @@
     "title": "Lenovo IdeaPad 3 Notebook 39.6 cm (15.6 ) 1920 x 1080 pixels 10th gen",
     "brand": "Lenovo",
     "price": {
-      "value": 640.5,
+      "value": 631.68,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,19 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51WyevU9lSL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31ilbES5NsL._SL500_.jpg",
+    "features": [
+      "Display antiriflesso Full HD da 15,6\" (1920 x 1080), Intel i3-1005G1 di decima generazione (1,20 GHz - 3,40 GHz)",
+      "256GB SSD, 8GB DDR4 SDRAM",
+      "Bluetooth 5.0, WiFi 802.11ac",
+      "Webcam HD 720p con doppio altoparlante Dolby Audio, lettore di schede multimediali 4 in 1"
+    ],
+    "priceHistory": [
+      {
+        "value": 631.68,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0GR6CPHDD",
@@ -24,10 +36,10 @@
     "title": "Apple MacBook Neo 13'' con chip A18 Pro: progettato per l’AI e Apple",
     "brand": "Apple",
     "price": {
-      "value": 899,
+      "value": 849,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -35,7 +47,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61MxIxzYvUL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31JknBT2iiL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Prestazioni",
@@ -46,6 +58,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "LA LINEA DI MACBOOK PIÙ VARIOPINTA DI SEMPRE – Scegli tra argento, rosa pastello, giallo agrume e indaco: ciascuno con tastiera in tinta per creare un look coordinato. E grazie al suo robusto design in alluminio, MacBook Neo ti segue ovunque.",
+      "PRESTAZIONI PER LE ATTIVITÀ QUOTIDIANE – Sin da subito, MacBook Neo con il chip A18 Pro offre performance e funzioni AI che ti aiutano a fare tutto in scioltezza: ritoccare le foto di famiglia, lavorare con i fogli di calcolo, riassumere gli appunti delle lezioni con l’AI, o lanciarti nell’ultimo gioco di Apple Arcade.",
+      "FINO A 16 ORE DI AUTONOMIA – Con una batteria che dura una giornata intera, MacBook Neo è pronto a seguirti nelle tue attività quotidiane e negli studi, dalle lezioni del mattino alle maratone notturne prima dell’esame.",
+      "SPETTACOLARE DISPLAY DA 13\" — Lo splendido display Liquid Retina è una gioia per gli occhi. Con una risoluzione di 2408×1506 pixel, fino a 500 nit di luminosità e il supporto per un miliardo di colori, le immagini sono brillanti e il testo nitidissimo.",
+      "FATTI VEDERE E SENTIRE ALLA GRANDE — MacBook Neo ha una videocamera FaceTime HD a 1080p, due microfoni in array che rendono più chiara la tua voce durante le chiamate, e due altoparlanti a diffusione laterale con audio spaziale per offrirti un suono avvolgente."
+    ],
+    "priceHistory": [
+      {
+        "value": 849,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 899,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -53,19 +82,20 @@
     "category": "notebook",
     "title": "ASUS ROG Strix G16 (2025) Computer portatile da gioco",
     "brand": "ASUS",
-    "price": {
-      "value": 1999.25,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 640,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81n1T4CYfmL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41VJZHOqfAL._SL500_.jpg",
+    "features": [
+      "Prestazioni di alto livello: sfrutta la potenza con Windows 11 Home, un processore Intel Core i7 14650HX e una GPU per laptop NVIDIA GeForce RTX 5060 alimentato dall'architettura NVIDIA Blackwell e con tecnologia DLSS 4 e Max-Q.",
+      "Memoria e archiviazione rapida: multitasking senza problemi con 16 GB di memoria DDR5-5600 MHz e memorizzare l'intera libreria di giochi su 1 TB di SSD PCIe Gen 4.",
+      "Visualizzazione dinamica e immagini fluide: immergetevi in immagini straordinarie con lo schermo FHD+ liscio da 165 Hz per giochi, creazione e intrattenimento. Dotato di una nuova pellicola ACR che migliora il contrasto e riduce l'abbagliamento.",
+      "Raffreddamento intelligente ROG avanzato: i termici avanzati di ROG mantengono il vostro sistema fresco, silenzioso e confortevole. Il raffreddamento avanzato equivale alle migliori prestazioni della sua categoria. Dotato di camera di vapore end-to-end, tecnologia a tre ventilatori e metallo liquido Conductonaut estremo applicato al chipset per un gioco veloce.",
+      "Barra luminosa RGB completa, a modo tuo: evidenzia il tuo stile con una barra luminosa RGB a 360° che si sincronizza con la tastiera e i dispositivi ROG. In ambienti professionali, la modalità stealth spegne tutte le luci per un look elegante e raffinato."
+    ]
   },
   {
     "asin": "B08T9V1FG9",
@@ -106,10 +136,10 @@
     "title": "Traiteck Lenovo Notebook Display 15.6\" FULL HD, AMD Ryzen™ 3",
     "brand": "Traiteck",
     "price": {
-      "value": 439,
+      "value": 449.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -117,7 +147,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71PbpgP2-ZL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41zNMsk2yNL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -128,7 +158,18 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Con il suo processore AMD Ryzen 3 3250U avrai il tuo notebook a una frequenza base di 2,6 Ghz che potrai spingere fino a 3,5 Ghz in modalità boost.",
+      "Dotato di un SSD da 256 GB potrai ottenere di una velocità da 30 a 200 volte più veloce rispetto a un classico Hard Disk, come ad esempio: avvio del computer, accesso/lettura/scrittura dei dati, trasferimento dei file.",
+      "Tra i suoi componenti potrai sfruttare al meglio la sua RAM da 8 GB DDR4 che rispetto al suo predecessore DDR3 ha: maggiore densità, tensione inferiore e maggiore velocità di trasferimento dati."
+    ],
+    "priceHistory": [
+      {
+        "value": 449.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DFQGDPJD",
@@ -136,10 +177,10 @@
     "title": "HP 250R G9, Computer Portatile Notebook, Intel 5-120u 10 Core 1.4Ghz",
     "brand": "HP",
     "price": {
-      "value": 629,
+      "value": 639,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -147,7 +188,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81FIn+WRVuL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41fV-Rd3p7L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -161,7 +202,20 @@
         "Durata batteria"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Hp Intel 5-120u G9 10 Core(Fino A 5.00 Ghz Frequenza Turbo Max), Monitor Da 15,6\" Antiriflesso Fhd Anti-Glare, Dimensioni (LxPxH)35.8Cm x 24.2Cm x 1.99Cm- Peso: 1.74Kg - Colore: Grigio",
+      "Ram:16Gb Ddr4 - Ssd M.2 Sdram-PcIe Nvme 512Gb - Scheda Grafica Integrated -Tastiera Qwerty Italiana Con Tastierino Numerico - Batteria Lunga Durata agli Ioni Di Litio. Preconfigurato pronto all'uso con tutti i programmi, incluso libre office",
+      "Fotocamera Frontale- Connettività Wireless Wi-Fi - Bluetooth - Interfacce: 1xUsb-C 3.2 Gen 1, 2x Usb 3.2 Gen 1, 1 Hdmi 1.4b - LAN - 1 Jack Combinato Per Cuffia/Microfono - Caratteristiche Audio Altoparlanti Stereo Audio - 1x Alimentatore Ca, Il Notebook Non Ha Lettore Dvd, Lettore Schede",
+      "Licenza Windows 11 Professional (No Dvd) Già Installato, Antivirus. Offriamo 24 Mesi Di Garanzia Ufficiale Hp (Siamo Partner). In Caso Di Difetto, il Prodotto Viene Controllato e Riparato. Offriamo Massima Sicurezza Al Vostro Acquisto.",
+      "Il Prodotto è Nuovo, Per Configurare e Testare Il Prodotto, i Nostri Tecnici Provvederanno Alla Prima Accensione Per l'Installazione dei programmi e Del Sistema Operativo, Driver. (Aperto e Richiuso Solo Per Configurarlo). In Caso Di Restituzione Il Prodotto Deve Essere Restituto Con Lo Scatolo Originale In Quanto Rappresenta L’unicità Del Componente Stesso."
+    ],
+    "priceHistory": [
+      {
+        "value": 639,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BWSJ3CB5",
@@ -169,10 +223,10 @@
     "title": "Lenovo IdeaPad 3 – (2023) – Notebook quotidiano",
     "brand": "Lenovo",
     "price": {
-      "value": 492.89,
+      "value": 505.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -180,26 +234,33 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81sq-a+suJL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41qsPjW6kvL._SL500_.jpg",
+    "features": [
+      "Aspettatevi di più dal vostro intrattenimento: Dolby Audio offre un suono cristallino. Sia che tu stia guardando un video, musica in streaming o chat video, ti piacerà sicuramente ciò che senti su IdeaPad 3.",
+      "Scopri di più: una cornice stretta su 2 lati garantisce un design pulito e un display più ampio, offrendo maggiore area di visualizzazione e meno ingombro.",
+      "Privacy a portata di mano: Mantieni intatta la tua privacy con un otturatore fisico per la tua webcam per la massima tranquillità quando ne hai bisogno.",
+      "Intrattenimento eccezionale in un design sottile e leggero: sperimenta l'intrattenimento come mai prima d'ora su dispositivi sottili e leggeri, basati su un processore Intel Core con grafica Intel UHD integrata.",
+      "Lavora e gioca ovunque: una fotocamera 720p integrata con un doppio microfono e una batteria che dura fino a 7,5 ore ti dà la libertà di lavorare o giocare dove vuoi, quando vuoi."
+    ],
+    "priceHistory": [
+      {
+        "value": 505.6,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DV5Q67F7",
     "category": "notebook",
     "title": "Lenovo, Notebook Pc Portatile, Display 15,6\" Full HD",
     "brand": "Lenovo",
-    "price": {
-      "value": 511.89,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 190,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71KuGiu4QaL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/419Y2RMxNZL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -212,7 +273,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Lenovo Notebook Nuova Versione con Processore Intel Core i3-1315U (6 Core) fino a 4,5 GHz in Modalità Burst Scheda Grafica Intel UHD Memoria RAM 8 GB DDR5 SSD M2 512 GB Display 15,6\" FullHD Antiriflesso LED Wi-Fi e Bluetooth Tastiera Italiana QWERTY",
+      "Installazione completa del sistema operativo Windows 11 Pro 64bit e tutti i driver per il corretto funzionamento delle periferiche hardware. Aperto e chiuso da noi. 24 mesi di garanzia",
+      "Security Chip Firmware TPM 2.0 Serrature fisiche Abilitato Kensington Nano Security Slot, 2.5 x 6 mm Camera Privacy Shutter",
+      "Porte standard: 1 x USB 2.0 1 x USB 3.2 Gen 1 1 x USB-C 3.2 Gen 1 1 x HDMI 1.4b 1 x Ethernet 100/1000M (RJ-45) 1x jack combo cuffie/microfono (3,5 mm)",
+      "Porte standard: 1 x USB 2.0 1 x USB 3.2 Gen 1 1 x USB-C 3.2 Gen 1 1 x HDMI 1.4b 1 x Ethernet 100/1000M (RJ-45) 1x jack combo cuffie/microfono (3,5 mm)"
+    ]
   },
   {
     "asin": "B0CSDKHRZQ",
@@ -222,8 +290,8 @@
     "price": {
       "value": 1299.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -231,7 +299,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81PP+WKL3aL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41o6lrJ9SaL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo"
@@ -242,7 +310,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Cyborg 15 A13V: La prossima fase dell'evoluzione è arrivata: tuffati nel mondo dei giochi in stile cyberpunk, mostra il tuo stile fantascientifico e sconfiggi il tuo avversario con un hardware rivoluzionario. Incorporando un design esterno meccanizzato futuristico, il Cyborg 15 A13V è costruito per essere il laptop da gioco più innovativo e all'avanguardia.",
+      "FINO AL PROCESSORE INTEL CORE i7-13620H: Il processore Intel Core i7 di 13a generazione è qui. Con architettura core ibrida migliorata, 6 core Performance e 4 core Efficient, per lavori multitasking ed esecuzione di giochi impegnativi.",
+      "LAPTOPS GEFORCE RTX SERIE 40: La GPU NVIDIA GeForce RTX 4050 Laptop GPU è estremamente veloce ed è creata per giocatori e creatori. E' alimentata dall'ultra-efficiente architettura NVIDIA Ada Lovelace che offre un salto di qualità sia nelle prestazioni che nella grafica basata sull'intelligenza artificiale.",
+      "DISPLAY VELOCE E FLUIDO: Non perdere mai uno scatto con le straordinarie immagini e la fluida frequenza di aggiornamento del display di livello IPS a 144 Hz.",
+      "I portatili MSI dispongono di 2 anni di garanzia anche se acquistati attraverso Partita IVA!"
+    ],
+    "priceHistory": [
+      {
+        "value": 1299.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B091Z4SW53",
@@ -250,10 +331,10 @@
     "title": "HP Notebook G9 Intel i5-1235u 10 Core 4,4 Ghz 15,6\" Full Hd",
     "brand": "HP",
     "price": {
-      "value": 769.99,
+      "value": 799.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -261,7 +342,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61dpNzN4ddL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41WOOFC+CAL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -273,6 +354,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Hp Intel i5-1235u G9 (Fino A 4,4Ghz Frequenza Turbo Max), Monitor Da 15,6\" Antiriflesso Fhd Anti-Glare, Dimensioni (LxPxH)35.8Cm x 24.2Cm x 1.99Cm- Peso: 1.74Kg - Colore: Grigio",
+      "Ram :16Gb Ddr4 - Ssd M.2 Sdram-PcIe Nvme 500Gb - Scheda Grafica Integrated Iris Intel -Tastiera Qwerty Italiana Con Tastierino Numerico - Batteria Lunga Durata agli Ioni Di Litio.",
+      "Fotocamera Frontale- Connettività Wireless Wi-Fi - Bluetooth - Interfacce: 1xUsb-C 3.2 Gen 1, 2x Usb 3.2 Gen 1, 1 Hdmi 1.4b - 1 Rj-45 Lan - 1 Jack Combinato Per Cuffia/Microfono - Caratteristiche Audio Altoparlanti Stereo Audio - 1x Alimentatore Ca, Il Notebook Non Ha Lettore Dvd, Lettore Schede",
+      "Licenza Windows 11 Professional (No Dvd) Già Installato, Antivirus. Offriamo 24 Mesi Di Garanzia Ufficiale Hp (Siamo Partner). In Caso Di Difetto, il Prodotto Viene Controllato e Riparato. Offriamo Massima Sicurezza Al Vostro Acquisto.",
+      "Il Prodotto è Nuovo, Per Configurare e Testare Il Prodotto, i Nostri Tecnici Provvederanno Alla Prima Accensione Per l'Installazione Del Sistema Operativo, Driver. (Aperto e Richiuso Solo Per Configurarlo). In Caso Di Restituzione Il Prodotto Deve Essere Restituto Con Lo Scatolo Originale In Quanto Rappresenta L’unicità Del Componente Stesso."
+    ],
+    "priceHistory": [
+      {
+        "value": 799.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

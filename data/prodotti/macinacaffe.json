@@ -4,31 +4,44 @@
     "category": "macinacaffe",
     "title": "Bosch TSM6A0 Macina Caffè, 11 Watt, Lama acciaio inox, Bia",
     "brand": "Bosch",
-    "image": "https://m.media-amazon.com/images/I/51NOPbrhFBL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/310hGJCe2xL._SL500_.jpg",
     "price": {
-      "value": 25.54,
+      "value": 29.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
       "count": 2702,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "POTENZA: 180 W.",
+      "CAPACITÀ: fino 75 g chicchi: sufficiente per un'intera tazza di caffè.",
+      "LAMA IN ACCIAIO INOSSIDABILE per alta precisione e macinazione accurata dei chicchi di caffè.",
+      "SICUREZZA: il macina caffè entra in funzione solo se il coperchio è stato inserito e se l'interruttore di sicurezza è premuto.",
+      "colore bianco"
+    ],
+    "priceHistory": [
+      {
+        "value": 29.3,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00004SPEU",
     "category": "macinacaffe",
     "title": "Krups Macinacaffè a doppia lama, 240 V, Nero",
     "brand": "Krups",
-    "image": "https://m.media-amazon.com/images/I/61z4ihlNwcL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31uxJMrjmjL._SL500_.jpg",
     "price": {
-      "value": 32.76,
+      "value": 27.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -51,6 +64,23 @@
         "Durata"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Lame gemelle in acciaio inossidabile che ruotano e tritano i chicchi di caffè",
+      "Unità versatile, macina tutti i tipi di spezie secche (cannella, pepe, coriandolo)",
+      "Interruttore di sicurezza attivato dal coperchio",
+      "Per una maggiore comodità, il coperchio è dotato di un interruttore di sicurezza integrato",
+      "La forma ellittica consente di versare facilmente la miscela"
+    ],
+    "priceHistory": [
+      {
+        "value": 27.89,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 32.06,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -58,12 +88,12 @@
     "category": "macinacaffe",
     "title": "Sage The Smart Grinder Pro, Macinacaffè Elettrico, Acciaio",
     "brand": "Sage",
-    "image": "https://m.media-amazon.com/images/I/51I59qKU-8L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31vC8MocpLL._SL500_.jpg",
     "price": {
       "value": 239.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -81,6 +111,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Ampia Scelta Di Macinatura: Il macinacaffè elettrico Sage offre 60 livelli regolabili per espresso, moka, filtro o French press, ideale come macinacaffè professionale da casa con risultati uniformi e aroma costante",
+      "Tecnologia Dosing IQ: Timer digitale con incrementi di 0,2 secondi per un dosaggio preciso e costante, perfetto per ottenere la quantità di caffè ideale in base al metodo di preparazione scelto",
+      "Impostazioni Programmabili: Macina direttamente in portafiltro, contenitore o filtro carta, con impostazioni preprogrammate per adattarsi a diversi metodi e quantità di tazze di caffè",
+      "Display LCD Intuitivo: Mostra impostazione di macinatura, tempo e quantità selezionata, rendendo semplice il controllo del macinacaffè elettrico Sage anche per espresso o moka",
+      "Esperienza Completa A Casa: Il macinacaffè Sage unisce precisione e praticità, offrendo una soluzione professionale per macinatura regolabile, timer elettronico e macine coniche in acciaio inox"
+    ],
+    "priceHistory": [
+      {
+        "value": 239.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 259.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -88,31 +135,44 @@
     "category": "macinacaffe",
     "title": "OutIn Fino Macinacaffè Elettrico, 28 Impostazioni Precise",
     "brand": "OutIn",
-    "image": "https://m.media-amazon.com/images/I/71BV3XywXqL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31cG9rKgClL._SL500_.jpg",
     "price": {
-      "value": 143.99,
+      "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
       "count": 623,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "【Macinatura regolabile a 28 livelli】Il macinacaffè elettrico portatile Fino è dotato di un quadrante di precisione a 28 posizioni brevettato che copre l'intero spettro di stili di caffè, dall'espresso ultrafine alla stampa francese grossolana, con un solo giro regolare.",
+      "【Macinatore di caffè di precisione con macine eptagonali】Realizzato in acciaio inossidabile 420 ad alta durezza (HRC 55-60), il macinino conico eptagonale da 38 mm garantisce una macinatura rapida e uniforme. Resistente a sufficienza per gestire fino a 100 kg di chicchi, offre prestazioni di livello professionale in un design portatile.",
+      "【Funzionamento con un solo pulsante】Fuori dal macinacaffè con facilità grazie al funzionamento con un solo pulsante: avvio automatico, arresto automatico quando i chicchi sono macinati e inversione anti-intasamento per un'esperienza senza stress.Funziona silenziosamente a <60dB(A), perfetto per un'esperienza di infusione tranquilla ovunque.",
+      "【Prendi e vai】 Con un peso di soli 690 g e dotato di un dosatore rimovibile, il macinacaffè elettrico OutIn supporta la ricarica rapida USB-C e si ricarica completamente in appena 1 ora. Alimentato da 2*1000 mAh batterie, eroga fino a 18 caffè espresso con una singola carica, perfetto per viaggi, campeggio o stili di vita minimalisti.",
+      "【Tramoggia per i chicchi di caffè Contrattabile 】Progettata per un caricamento continuo dei chicchi, l'esclusiva tramoggia pieghevole semplifica la routine di macinazione con un design salvaspazio e di facile utilizzo. Nota: Si prega di rispettare le normative aeree internazionali. Trasportare il dispositivo solo nel bagaglio a mano e non utilizzarlo durante il volo."
+    ],
+    "priceHistory": [
+      {
+        "value": 179.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00K5YLI2U",
     "category": "macinacaffe",
     "title": "LELIT Fred Macinacaffè - Macine Coniche da 38 mm & Regolaz",
     "brand": "LELIT",
-    "image": "https://m.media-amazon.com/images/I/61C2Vm6KqPL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31bCaIFNVOL._SL500_.jpg",
     "price": {
-      "value": 206.77,
+      "value": 169,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -132,57 +192,84 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Per i veri amanti del caffè: Il macinino LELIT Fred è dotato di una bava conica da 38 mm per regolazioni micrometriche continue, per una macinatura precisa e di alta qualità e per la pulizia",
+      "Regolazione elettronica della dose: Offre un controllo preciso consentendo di impostare un tempo di macinatura compreso tra 2 e 20 secondi, garantendo un'intensità e un sapore di caffè costanti a ogni dose",
+      "Freschezza ottimale: La tramoggia da 250 g, colorata per proteggere i chicchi dalla luce, insieme a uno speciale coperchio che blocca l'aria e l'umidità, garantisce l'aroma e la freschezza di ogni chicco",
+      "Design semplice: La LELIT Fred è dotata di un alloggiamento in acciaio inossidabile per una maggiore durata. Include uno scivolo per il caffè e un supporto per il portafiltro in acciaio inox, combinando la semplicità con le funzionalità essenziali",
+      "Eccellenza italiana: Orgogliosamente prodotte in Italia, tutte le macchine da caffè LELIT incarnano l'essenza dell'artigianato italiano, con tecnologia avanzata e componenti professionali per una vera esperienza da barista"
+    ],
+    "priceHistory": [
+      {
+        "value": 169,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CNP2ZQNW",
     "category": "macinacaffe",
     "title": "HIBREW Macinacaffè Bava Conica, Espresso Grinder Single Do",
     "brand": "HIBREW",
-    "image": "https://m.media-amazon.com/images/I/716foPfeGPL._AC_SL500_.jpg",
-    "price": {
-      "value": 169.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41Usjia5qRL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 194,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Robusta lega di alluminio: La smerigliatrice HiBREW G5 adotta un corpo in lega di alluminio resistente e una superficie strutturata antiscivolo, che migliora notevolmente la durata della macchina.",
+      "36 impostazioni di macinatura: Questo macinacaffè utilizza un disco di macinatura conico CNC da 48 mm ad alta durezza, che offre 36 impostazioni di macinatura regolabili in continuo, in grado di soddisfare le diverse esigenze di caffè espresso/turco/pour over/moka/goccia.",
+      "Macinatura veloce o lenta: la velocità di macinatura veloce è di 500 g/min, quella lenta di 400 g/min. La macinatura lenta può ridurre il calore generato durante il processo di macinatura e conservare meglio il sapore originale dei chicchi di caffè.",
+      "Scarico polvere e antistatico: Durante il processo di macinazione, premere delicatamente lo scaricatore di polvere sulla parte superiore del contenitore di chicchi, che può ridurre efficacemente l'accumulo di polvere di caffè. Sulla posizione di uscita della polvere di caffè è presente un rivestimento antistatico, in grado di ridurre i residui di polvere di caffè all'interno.",
+      "Design compatto e artistico: Il corpo compatto riduce la pressione sullo spazio della cucina e, grazie alla texture metallica nera su tutto il corpo e all'innovativo design inclinabile di 15° (che facilita lo scarico della polvere di caffè), conferisce un aspetto molto artistico. Dimensioni del prodotto: 10.5cm L x 19cm P x 31cm H. Capacità del barattolo di caffè: 50 g."
+    ]
   },
   {
     "asin": "B0FPX5XC7J",
     "category": "macinacaffe",
     "title": "AAOBOSI Macina Caffè, 60 Livelli di Macinatura,Senza Fili",
     "brand": "AAOBOSI",
-    "image": "https://m.media-amazon.com/images/I/71Umusg77fL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41hv2jfaInL._SL500_.jpg",
     "price": {
       "value": 103.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
       "count": 153,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Macinacaffè portatile: Addio alle capsule e al caffè tiepido, con la batteria ai polimeri di litio da 2600 mAh, prepara 35-45 espresso corposi durante un weekend in campeggio o nelle mattine più frenetiche. Progettata per la vita nomade, funziona mentre è in carica durante i tuoi brunch domenicali prolungati. Dove le prestazioni incontrano la libertà, senza compromessi.",
+      "Maestro degli Aromi, Un Mulino Tutti i Piaceri: La lentezza che preserva l'anima del caffè, le macine coniche in acciaio inossidabile ruotano a soli 200 giri/minuto per proteggere gli oli essenziali e l'aroma originale della miscela. 60 livelli di macinatura dall'espresso intenso e vellutato alla caffettiera francese dolce e generosa. Il tuo palato detta la regola.",
+      "Eleganza Assoluta, Zero Polvere Zero Grumi: Con un tasso di estrazione del 99.8%, ogni particella di caffè viene guidata con precisione nel portafiltro. La guida inossidabile a 45° e il generatore di ioni negativi lavorano in armonia. Addio al disordine sul piano di lavoro. Goditi la pulizia assoluta che il tuo rituale del caffè merita.",
+      "Pulizia Semplificata, Autonomia Rinnovabile: Le macine si rimuovono e si riposizionano con un semplice gesto, senza utensili né allineamenti fastidiosi. La batteria sostituibile ti libera dall'obsolescenza programmata. Ideale per traslochi, affitti stagionali o fughe improvvisate.",
+      "Compatibilità Totale per il Tuo Rituale Perfetto: Compatibile con portafiltri da 51, 54 e 58 mm, ogni accessorio - dal supporto alla tazza di raccolta - è stato progettato per transizioni perfette e pulite tra i metodi. Esplora l'intera gamma aromatica, passando dall'espresso mattutino al delicato caffè filtro pomeridiano in un'esperienza continua e raffinata."
+    ],
+    "priceHistory": [
+      {
+        "value": 103.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CP5GGQXW",
     "category": "macinacaffe",
     "title": "Macinacaffè, Macinacaffè Elettrico Wancle, Macinino Regola",
     "brand": "Wancle",
-    "image": "https://m.media-amazon.com/images/I/71SREaAIifL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41ZybGd8qLL._SL500_.jpg",
     "price": {
-      "value": 35.99,
+      "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -202,19 +289,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Macine piatte in metallo: girano a bassa velocità e in modo uniforme, così il caffè mantiene aroma e oli e l'estrazione resta equilibrata, con meno calore dei macinini a lama",
+      "28 livelli di macinatura: dal fine per l'espresso al grosso per french press e cold brew, si regolano con un solo movimento e coprono anche caffettiera e caffè filtro",
+      "Da 2 a 12 tazze con arresto automatico: scegli il numero di tazze, premi una volta e la macinatura si ferma da sola, senza tenere premuto il pulsante",
+      "Pulizia facile e meno residui: il contenitore antistatico riduce il caffè che resta attaccato alle pareti, mentre serbatoio, contenitore e macine si estraggono; spazzola inclusa",
+      "Compatto e sicuro: 200 W e 220-240 V, ingombro ridotto e facile da riporre; il blocco di sicurezza impedisce l'avvio se il serbatoio non è inserito bene"
+    ],
+    "priceHistory": [
+      {
+        "value": 37.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00K2Y421W",
     "category": "macinacaffe",
     "title": "Moulinex AR1108 The Original Grinder, Macinacaffè, sistema",
     "brand": "Moulinex",
-    "image": "https://m.media-amazon.com/images/I/61V2mpZC0xL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ZpKUjDouL._SL500_.jpg",
     "price": {
       "value": 25.21,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -237,25 +337,55 @@
         "Coperchio"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "FACILE DA USARE: macina tutti gli ingredienti in pochi secondi. In più, grazie al design moderno e alle finiture di qualità, si adatta perfettamente al piano di lavoro della cucina",
+      "UN SOLO PULSANTE: Sistema di pressatura per macinare direttamente e facilmente gli ingredienti. Basta premere per macinare e ottenere la consistenza desiderata",
+      "SISTEMA DI BLOCCO: Sistema di blocco facile del recipiente per un'ottima sicurezza",
+      "ACCIAIO INOX: Contenitore e pala in acciaio inossidabile per preservare l'aroma degli ingredienti",
+      "UNIFORME: Per una macinatura uniforme"
+    ],
+    "priceHistory": [
+      {
+        "value": 25.21,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DG23WJCR",
     "category": "macinacaffe",
     "title": "CERA + Macina Caffe Elettrico Con Custodia Per Il Trasport",
     "brand": "CERA",
-    "image": "https://m.media-amazon.com/images/I/61zMl6xKpcL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/313k7LcVhsL._SL500_.jpg",
     "price": {
-      "value": 113.99,
+      "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
       "count": 102,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
+    },
+    "features": [
+      "Eccellente potenza della batteria: la ricarica richiede solo 40 minuti e fornisce energia sufficiente per macinare 20 grammi di caffè 20 volte. Questa eccezionale durata della batteria riduce la necessità di una ricarica frequente, soddisfa le esigenze degli appassionati di outdoor e degli amanti del caffè ed è in linea con l'impegno CERA+ per la sostenibilità.",
+      "【Ottima esperienza di levigatura】 Realizzata in lega di alluminio aerospaziale, con una fresa a 10 stelle e un albero centrale da 8 mm migliorato, questa levigatrice garantisce un'efficienza di macinazione elevata e stabile. Gli accenti extra in pelle sul manico migliorano la presa e la resistenza al calore e combinano metallo fresco con pelle calda per un'esperienza sensoriale incantevole.",
+      "【Macinazione precisa e uniforme】: questo macinino dispone di 90 regolazioni regolabili che sono controllate da un pulsante, garantendo una macinatura precisa per una varietà di metodi di preparazione del caffè, tra cui espresso. La configurazione di macinazione professionale e il potente motore consentono una macinazione uniforme, risultando in una perfetta consistenza dei chicchi di caffè. Adatto per caffè turco, caffè italiano, caffè caffè, caffè Pour-over ed espresso.",
+      "Facile da usare: semplifica il processo di macinazione. Gli utenti devono solo premere il pulsante (premere per due secondi / premere due volte rapidamente) per macinare i fagioli. Basta caricare i fagioli, selezionare lo spessore desiderato e premere il pulsante di avvio. Nota: i chicchi di caffè leggermente tostati non sono raccomandati.",
+      "Portatile e facile da pulire: con un peso di soli 500 g, il CGE01 si adatta comodamente al palmo della mano. Il suo design modulare consente un facile smontaggio e facilita così una pulizia e una manutenzione accurate. È adatto sia per l'uso domestico che per i viaggi e garantisce un'esperienza di macinazione del caffè senza problemi ovunque tu sia."
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 108.29,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

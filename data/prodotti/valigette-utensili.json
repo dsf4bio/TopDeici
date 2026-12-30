@@ -24,10 +24,10 @@
     "title": "Makita E-10883 Set utensili manuali e inserti 221 pz",
     "brand": "Makita",
     "price": {
-      "value": 123.25,
+      "value": 128.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -35,7 +35,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/816pm+REObL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51tKMQQXK0L._SL500_.jpg",
+    "features": [
+      "Pezzo completo 221",
+      "Ampia varietà di utensili manuali più popolari e punte",
+      "Include 2 maniglie a cricchetto, barre di prolunga, prese di varie dimensioni, chiavi combinate e punte da 90 x 25 mm",
+      "Custodia stampata in plastica blu, 420 x 312 x 130 mm",
+      "Ideale per la meccanica dell'automobile, i lavoratori dell'industria delle costruzioni, i tuttofare, gli appassionati del fai da"
+    ],
+    "priceHistory": [
+      {
+        "value": 128.09,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B000K2PF4Y",
@@ -43,10 +56,10 @@
     "title": "Mannesmann M98430 - Custodia con chiavi a bussola e altri strumenti",
     "brand": "Mannesmann",
     "price": {
-      "value": 89.99,
+      "value": 110.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -54,7 +67,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/819O2H+s44L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51oN3NgJ5cL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -65,6 +78,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Valigetta mammut 215 pezzi 1/4\" - 6,3 mm, 3/8\" - 10 mm und 1/2\" - 12,5 mm",
+      "Realizzato in acciaio speciale/cromo vanadio",
+      "In solida valigetta di plastica con supporti speciali per gli inserti con quadro maschio",
+      "Omologato VPA/GS",
+      "10 anni di garanzia"
+    ],
+    "priceHistory": [
+      {
+        "value": 110.88,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 118.91,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -72,19 +102,20 @@
     "category": "valigette-utensili",
     "title": "Bosch Set di utensili manuali avanzati da 64 pezzi (kit versatile, mat",
     "brand": "Bosch",
-    "image": "https://m.media-amazon.com/images/I/61FWEURuSlL._AC_SL500_.jpg",
-    "price": {
-      "value": 103.07,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/310XT0CERBL._SL500_.jpg",
     "rating": {
       "average": 4.8,
       "count": 1198,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Ideale per riparazioni domestiche, progetti di bricolage e lavori pesanti, questo kit offre il necessario per portare a termine il lavoro in modo efficiente",
+      "Lunga durata, grazie ai materiali di alta qualità e alla lavorazione accurata",
+      "Robusto set di utensili con design ergonomico",
+      "Facile da trasportare e riporre, grazie alla resistente valigetta",
+      "Dotazione: pinze combinate da 180 mm, cricchetto da 1/4\", avvitatore a cricchetto, avvitatore a cricchetto con manico a T, 4 avvitatori di precisione, martello a granchio da 340 g / 12 oz, metro da 5 m / 16 ft, pinza per matita, livella a bolla d'aria da 25 cm, seghetto da 150 mm, 4 lame per seghetto da 24 TPI, 6 chiavi combinate, matita per il contrassegno dei fori profondi, 6 fili multicolore, 20 punte da 25 mm, 2 aste di prolunga, 2 adattatori per punte, 10 bussole, custodia"
+    ]
   },
   {
     "asin": "B00DEGW6D6",
@@ -92,10 +123,10 @@
     "title": "KS Tools 917.0779 Serie di Chiavi a Bussola, 179 Pezzi",
     "brand": "KS Tools",
     "price": {
-      "value": 77.99,
+      "value": 118.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -103,7 +134,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/7124HFVBRUL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51JgFokfb9L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Robustezza",
@@ -117,7 +148,18 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Numero di tariffa doganale 8204 2000",
+      "EAN-Code 4042146471838",
+      "Eclass-No. 21040202"
+    ],
+    "priceHistory": [
+      {
+        "value": 118.98,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0051E16LW",
@@ -125,10 +167,10 @@
     "title": "Mannesmann M29085 – Assortimento di attrezzi universali in valigetta",
     "brand": "Mannesmann",
     "price": {
-      "value": 54.99,
+      "value": 65.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -136,7 +178,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/719CZ7WNJIL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41MYoOIGB-L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Praticità",
@@ -147,7 +189,19 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Valigetta portautensili da 89 parti, cerniera in 3 parti",
+      "Gamma di pinze e metro a nastro nella metà sinistra della piega",
+      "Assortimento di chiavi a bussola e punte, sega a martello e livella a bolla d'aria nella parte centrale",
+      "Ampia gamma di cacciaviti nella metà destra del lembo"
+    ],
+    "priceHistory": [
+      {
+        "value": 65.6,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01M8G4JVD",
@@ -155,10 +209,10 @@
     "title": "Brüder Mannesmann M29084 - Cassetta degli attrezzi con 87 pezzi",
     "brand": "Brüder Mannesmann",
     "price": {
-      "value": 44.99,
+      "value": 53.91,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -166,7 +220,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81JdHjnV9eL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51nurIBafsL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -178,7 +232,19 @@
         "Stabilità"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "87 pezzi di attrezzi dalla linea di utensili Mannesmann Green Line Premium",
+      "In robusta valigetta di plastica",
+      "Sotto e guscio superiore dotata di utensili manuali",
+      "10 anni di garanzia"
+    ],
+    "priceHistory": [
+      {
+        "value": 53.91,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08D69T1BP",
@@ -186,10 +252,10 @@
     "title": "Högert Technik - Cassetta Attrezzi, Set Attrezzi, Valigetta Attrezzi",
     "brand": "Högert",
     "price": {
-      "value": 26.04,
+      "value": 31.71,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -197,7 +263,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81JsWu1lIeL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41B5lNgKz0L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Dimensioni compatte",
@@ -208,7 +274,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Tipi di acciaio scelti correttamente per diverse applicazioni: le punte dei cacciaviti sono realizzate in acciaio S2, le altre chiavi e punte in lega di acciaio Cr-V – una scelta giusta per un set fai da te",
+      "Forgiato e quindi resistente alla deformazione: grazie all'applicazione del processo di produzione di forgiatura, gli elementi inclusi nella cassetta degli attrezzi sono particolarmente resistenti alle deformazioni sotto carico elevato",
+      "Cricchetto con 72 perni per lavori sotto carichi elevati: la meccanica del cricchetto contiene 72 perni di bloccaggio, grazie ai quali questo elemento del set di valigie degli attrezzi può essere utilizzato anche in condizioni difficili",
+      "Valigetta – Esterno duro, interno morbido – La confezione del set di valigie degli attrezzi è spesso importante quanto gli strumenti stessi; quindi questo set riceve una valigetta in acciaio con serrature e cerniere in metallo, che ha all'interno una plastica elastica",
+      "Idea regalo ideale per appassionati e professionisti: tutti i pezzi con cui questa cassetta degli attrezzi è riempita, insieme alla valigetta stessa, rappresentano un'idea perfetta per regalare a qualcuno della famiglia o della cerchia di amici"
+    ],
+    "priceHistory": [
+      {
+        "value": 31.71,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BQB4MKD5",
@@ -216,10 +295,10 @@
     "title": "DEKO Cassetta Attrezzi Completa con Trapano Avvitatore Batteria 8V",
     "brand": "DEKO",
     "price": {
-      "value": 49.99,
+      "value": 52.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -227,7 +306,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/815tusRKskL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/514o1Mo2b5L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -241,7 +320,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Avvitatore a batteria professionale da 8 V con LED: il mini avvitatore elettrico a batteria contenuto nella cassetta degli attrezzi può essere utilizzato per forare legno e plastica o per serrare/allentare le viti. La velocità di rotazione del trapano può essere regolata premendo un pulsante e la velocità a vuoto del trapano a batteria raggiunge fino a 800 giri/min. L'avvitatore elettrico dispone di una luce LED integrata. Con un peso netto di soli 0,76 kg, il trapano a batteria è facile da usare con una sola mano.",
+      "Batteria da 1,5 Ah e cavo di ricarica: il set di attrezzi DEKO viene fornito con un cavo per batteria C da 1,6 Ah. La spia di controllo della batteria si trova sul retro del dispositivo. Se la spia verde della batteria rimane accesa e non lampeggia, significa che la batteria del trapano avvitatore è completamente carica.",
+      "Prodotto di alta qualità e a lunga durata. La cassetta degli attrezzi DEKO è realizzata in acciaio cromato CR-V di alta qualità, resistente alla corrosione e alla ruggine. L’utensile è rivestito con una robusta impugnatura in gomma per un migliore controllo.",
+      "Pratico set di attrezzi per la casa: il set professionale con avvitatore a batteria contiene gli utensili più pratici e moderni per riparazioni e lavori di bricolage. La cassetta degli attrezzi è perfetta per decorazioni, montaggio di mobili, foratura, taglio, giardinaggio, ufficio o manutenzione ordinaria della casa. Gli utensili sono accuratamente conservati in una cassetta degli attrezzi robusta in modo che siano al sicuro, puliti, ordinati e facili da trovare.",
+      "Contenuto: trapano elettrico professionale, set di punte per trapano, set di punte per trapano a pressione, cacciavite, martello, chiave a brugola, impugnature intercambiabili, metro a nastro e molto altro."
+    ],
+    "priceHistory": [
+      {
+        "value": 52.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01KG2EP8Y",
@@ -251,8 +343,8 @@
     "price": {
       "value": 79.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -260,7 +352,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/91XQpq8WfXL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/519jMF9Zc4L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -271,6 +363,19 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "CONTENUTO - set attrezzi per avvitare da 110 pezzi in lega di acciaio in cromo e vanadio. Avvitatori e bussole con maschio e femmina da 1/2″ e 1/4″ per punte a taglio, TX, PH, PZ e a brugola applicabili.",
+      "VALIGETTA PER IL TRASPORTO - bussole, avvitatori e punte possono essere comodamente riposti nella valigetta richiudibile. Grazie alla scritta presente su tutti i pezzi sarà facile trovare l’attrezzo giusto.",
+      "AVVITATORI - attrezzi inclusi nella consegna che presentano una dentatura fine a 72 denti e permettono un’impugnatura più agevole grazie al manico realizzato in due materiali differenti. La levetta in testa alla chiave permette di cambiare facilmente la direzione di avvitamento. La sicura a sfera garantisce un’ottima stabilità della bussola.",
+      "MATERIALE - lega di acciaio indurito in cromo e vanadio (Cr-V) con cromatura opaca di alta qualità per protezione anticorrosione. Tutti i pezzi rispettano le norme DIN attualmente in vigore.",
+      "WIESEMANN 1893 - attrezzi di qualità per meccanici e appassionati del fai da te. Con la sua centennale esperienza in questo campo, Wiesemann è uno dei maggiori produttori di attrezzi da officina di tutta la Germania. WIESEMANN 1893 è sinonimo di qualità tradizionale tedesca a cui si unisce il concetto moderno di vendita online."
+    ],
+    "priceHistory": [
+      {
+        "value": 79.95,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

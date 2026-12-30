@@ -4,19 +4,20 @@
     "category": "frullatori",
     "title": "Ninja Frullatore sottile da 700 W e frullatore",
     "brand": "Ninja",
-    "price": {
-      "value": 110.28,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 5461,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61rnOxsULRL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31trFqrqcGL._SL500_.jpg",
+    "features": [
+      "Frullatore monodosa: frullare un delizioso frullato super liscio direttamente nella tazza da 470 ml e aggiungere il coperchio per portarlo in viaggio.",
+      "Premere per mescolare: spingere verso il basso sulla tazza per sfumare. Potente base motore da 700 W.",
+      "NINJA Tecnologia lama: frullare facilmente frutta e verdura intera, noci, semi e persino ghiaccio con le lame Ninja in acciaio inox.",
+      "Facile da pulire: tutte le parti rimovibili sono lavabili in lavastoviglie. Bicchieri senza BPA per la tua tranquillità.",
+      "Include: frullatore Ninja Slim (spina UK), Power Pod da 700 W, 2 Cip da 470 ml, 2 coperchi beccuccio, lama per estrattore professionale, guida alle ricette (lingua italiana non garantita)"
+    ]
   },
   {
     "asin": "B00NGV4506",
@@ -24,10 +25,10 @@
     "title": "Ninja BL610 frullatore",
     "brand": "Ninja",
     "price": {
-      "value": 136.16,
+      "value": 150.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -35,45 +36,53 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61DvtaqAWML._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31jWCOWssAL._SL500_.jpg",
+    "features": [
+      "1000 Watt di potenza di prestazioni professionali",
+      "Totale frantumazione tecnologia tutta ghiaccio tritato, frutta e verdura in pochi secondi.",
+      "Frozen Blending per frutta frullati cremosi",
+      "XL 72 oz capacità per creare bevande per tutta la famiglia",
+      "Senza BPA e lavabile in lavastoviglie"
+    ],
+    "priceHistory": [
+      {
+        "value": 150.49,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08F2TGH2M",
     "category": "frullatori",
     "title": "KitchenAid KHBV53OB - Frullatore a mano a velocità variabile",
     "brand": "KitchenAid",
-    "price": {
-      "value": 137.68,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 3614,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/519ScZOzLHL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/21DkVPiIfkL._SL500_.jpg",
+    "features": [
+      "Braccio di miscelazione rimovibile da 20,3 cm con un design a 4 punti in acciaio inox fonde efficacemente ingredienti per frullati, frullati di latte, zuppe, hummus e molto altro ancora.",
+      "Interruttore a velocità variabile per una maggiore flessibilità e controllo sulle ricette.",
+      "Protezione rimovibile in attesa di brevetto statunitense per proteggere le pentole.",
+      "Il barattolo da 3 tazze senza BPA con coperchio è ideale per lavori di miscelazione individuali, e anche per servire o conservare per un uso successivo.",
+      "Il modello KHBV53 include (1) Braccio miscelatore lavabile in lavastoviglie, (1) Vaso di miscelazione con coperchio, (1) Pan Guard."
+    ]
   },
   {
     "asin": "B08CRTKLX4",
     "category": "frullatori",
     "title": "Ninja Frullatore 2 in 1, Caraffa 2,1L e Bicchiere 700ml, 1200 W, Grigio",
     "brand": "Ninja",
-    "price": {
-      "value": 109.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 2125,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71m0uVGpbNL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41rxq-Be2zL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -86,7 +95,14 @@
         "Rumorosità"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "FRULLATORE A CARAFFA E MONODOSE: Nella caraffa da 2,1 l puoi frullare salse, condimenti e bevande da condividere oppure creare bibite monodose nella tazza da 700 ml aggiungendo il coperchio del beccuccio per portarle con te",
+      "TECNOLOGIA AUTO-IQ: Intelligenza one touch. I modelli di impulso, pausa e miscelazione unici fanno il lavoro duro per te. 3 programmi inclusi: Blend, Max Blend, Crush. 4 velocità manuali: Low, Medium, High, Pulse",
+      "TECNOLOGIA NINJA BLADE: Azionate da un potente motore da 1200 W, le lame intercambiabili di Ninja sono costruite per durare e testate con 1000 cicli di triturazione del ghiaccio",
+      "FACILE DA PULIRE: Tutte le parti rimovibili sono lavabili in lavastoviglie",
+      "INCLUDE: Ninja Frullatore 2 in 1 (spina EU), base da 1200 W, caraffa e coperchio da 2,1 l, tazza da 700 ml (capacità massima 645 ml), coperchio con beccuccio, lame sovrapposte, lama Pro Extractor, guida ricette"
+    ]
   },
   {
     "asin": "B007KIVDLK",
@@ -94,10 +110,10 @@
     "title": "Bosch MSM66120 Frullatore a immersione, 600 Watt 12 Velocità+Turbo",
     "brand": "Bosch",
     "price": {
-      "value": 29.49,
+      "value": 39.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -105,7 +121,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61gIeAhucIL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31YoE+EV0xL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -116,6 +132,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "600 WATT DI POTENZA: per lavorare senza sforzo anche gli ingredienti difficili e preparare numerose ricette grazie alla vasta gamma di accessori",
+      "12 VELOCITÀ E FUNZIONE TURBO: personalizza la potenza per ogni attività, dalla miscelazione delicata alla montatura ad alta velocità, per risultati costanti con il semplice tocco di un pulsante",
+      "RISULTATI ECCELLENTI DI FRULLATURA: la lama QuattroBlade in acciaio inox a 4 ali garantisce risultati uniformi e lisci, riducendo gli schizzi per mantenere la tua cucina pulita",
+      "ACCESSORI VERSATILI: il set include un tritatutto e un bicchiere graduato, ideali per tritare e miscelare con facilità diverse preparazioni fatte in casa",
+      "INCLUDE: nella confezione trovi il frullatore a immersione ErgoMixx, un tritatutto (per erbe, noci, carne o formaggio), una frusta per uova o panna e un pratico bicchiere graduato"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.8,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -153,10 +186,10 @@
     "title": "NUTRI-BLENDER MAX+ Frullatore ad Alte Prestazioni 2000 W",
     "brand": "NUTRI-BLENDER",
     "price": {
-      "value": 128.39,
+      "value": 159,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -164,7 +197,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/818AqNDL9bL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/419fmcaaGQL._SL500_.jpg",
+    "features": [
+      "✔ FRULLATO CREMOSO E VELOSO con 2000 W (2,7 PS) – Frullatore ad alte prestazioni Nutrilovers con 35.000 giri/min. Preparazione senza sforzo e consistenze cremose e vellutate per un migliore assorbimento dei nutrienti. Il tuo frullatore da tavolo professionale per preparare frullati, zuppe, salse, pappe, gelati vegetali, frappè e molto altro ancora.",
+      "✔ VASO DA 2 L IN TRITAN CON LAMA A 6 TAGLI – Frullatore da tavolo ideale per grandi quantità. Frullatore per smoothie con lame affilatissime in acciaio inossidabile 304 di alta qualità, che tritano qualsiasi ingrediente (anche quelli congelati!) senza distruggere le sostanze nutritive. Vaso da 2 L in Tritan senza BPA, incl. coperchio con chiusura di sicurezza. Dimentica i normali frullatori e i frullatori personali. Scopri un frullatore da tavolo ad alte prestazioni con caratteristiche professionali, senza fronzoli!",
+      "✔ 9 LIVELLI DI VELOCITÀ E 7 PROGRAMMI AUTOMATICI – 1. SUCCO, 2. GHIACCIO, 3. SMOOTHIE, 4. TRITARE, 5. SALSA, 6. MACINARE, 7. ZUPPA. Manopola per regolare la velocità su 9 livelli. Tasto PULSE per una facile pulizia e funzione TIMER. Con display digitale. Frullatore professionale da 2000 W senza fronzoli! Tutte le parti sono prive di BPA, realizzate con materiali che non alterano il sapore né l’odore. Parti lavabili in lavastoviglie.",
+      "✔ DESIGN SICURO, SILENZIOSO E FACILE DA PULIRE – Coperchio di sicurezza con apertura per l’inserimento degli ingredienti, bicchiere da 2 L in Tritan senza BPA e comoda impugnatura antiscivolo. Design fonoassorbente – meno di 75 dB – con piedini antiurto, struttura resistente agli urti e cuscinetti ammortizzanti in silicone. Pratico vano per riporre il cavo (sotto la base). Frullatore da tavolo ad alte prestazioni. Facile da usare. Regolatore a 1-9 livelli.",
+      "✔ ASSISTENZA CLIENTI E L'IMPEGNO DI NUTRILOVERS – Prendiamo sul serio l'alimentazione sana, i nostri prodotti e, soprattutto, i nostri clienti. Il nostro frullatore professionale NUTRI-BLENDER MAX+ da 2000 W, ideale per frullati e molto altro, ti convincerà! In caso di necessità, siamo sempre a tua disposizione e ci occuperemo di tutto. Ordina OGGI e approfitta del PREZZO PROMOZIONALE!"
+    ],
+    "priceHistory": [
+      {
+        "value": 159,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B007KIVCIO",
@@ -202,10 +248,10 @@
     "title": "Ninja Mini Frullatore + 2 Bicchieri da 470ml, 700W, Nero",
     "brand": "Ninja",
     "price": {
-      "value": 74.9,
+      "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -213,7 +259,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/41wzq-8p7XL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21-GCmaYoRL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -224,7 +270,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "FRULLATORE MONODOSE: Crea deliziosi frullati super cremosi direttamente nella tazza da 470 ml e aggiungi il coperchio per portarli con te",
+      "IMPULSO PER FRULLARE: Premi verso il basso la tazza per frullare. Potente motore base da 700 W",
+      "TECNOLOGIA NINJA BLADE: Miscela facilmente frutta e verdura intere, noci, semi e persino ghiaccio con le resistenti lame in acciaio inossidabile Ninja",
+      "FACILE DA PULIRE: Tutte le parti rimovibili sono lavabili in lavastoviglie. Tazze senza BPA per la tua tranquillità",
+      "INCLUDE: Ninja Frullatore piccolo (spina EU), Power Pod da 700 W, 2 tazze da 470 ml, 2 coperchi con beccuccio, lama Pro Extractor, guida ricette"
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07SB18XRL",
@@ -234,8 +293,8 @@
     "price": {
       "value": 29.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -243,7 +302,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61rbxWROlLL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31S4FXIRHxL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -254,6 +313,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "GRANDE CAPACITA' DI 570 ml: perfetta per preparare frullati, smoothie, succhi, frappé e zuppe in una volta sola.",
+      "DESIGN ELEGANTE E ROBUSTO IN ACCIAIO INOX: durevole, facile da pulire e potrà dare un tocco moderno alla vostra cucina.",
+      "POTENTE CON 4 LAME IN ACCIAIO INOX: risultati \"ultra-lisci\", anche con ingredienti duri come cubetti di ghiaccio o frutta congelata.",
+      "PRATICO CON 2 BOTTIGLIE PORTATILI E COPERCHI ERMETICI: prepara, porta via e gusta le tue bevande ovunque tu sia, in ufficio, durante lo sport o in viaggio.",
+      "GARANZIA DI 2 ANNI: beneficiate di una garanzia di 2 anni con Servizio di Assistenza post-vendita in Italia, per un utilizzo duraturo del prodotto, in tutta tranquillità."
+    ],
+    "priceHistory": [
+      {
+        "value": 29.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

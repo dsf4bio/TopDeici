@@ -7,8 +7,8 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/616aljXXHrL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ykcPizEgL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -27,7 +27,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【34 LED di alta qualità】La lampada da tavolo è dotata di 34 perline LED di alta qualità, il cui numero è più del doppio di altre lampade colorate ricaricabili simili, offrendo una luce bianca fredda morbida e uniforme da 5000-6000K",
+      "【256 RGB colore della luce】La base sferica di questa lampada da tavolo offre 256 diverse luci d'atmosfera RGB in 2 modalità: imposta manualmente il colore della luce desiderato toccando o premendo a lungo l'interruttore a sfioramento per 3 secondi per iniziare a cambiare automaticamente il colore della luce",
+      "【360 gradi rotativo LED Lampada】Lampada da comodino flessibile con a collo d'oca, 360 gradi rotativo braccio della lampada",
+      "【Lampada da lettura dimmerabile】La lampada da lavoro sensibile al tocco è dotata di dimmer tattile per 3 livelli di luminosità, fornendo effetti di luce più stabili rispetto alle lampade da scrivania ricaricabili",
+      "【Gentle lampada bambini degli occhi】Fino a risparmio di energia di 80% ed una lunga durata ad alta potenza; Lampada del buonumore realizzato in materiale ecologico, leggero 0-UV, di potere: DC 5V / 1A"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BNDLND3Y",
@@ -37,8 +50,8 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -46,7 +59,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71mSP49CQdL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51tA3T4MWZL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Luminosità",
@@ -57,19 +70,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Controllo a distanza e controllo gestuale】 Questa lampada LED è dotata di un telecomando wireless che consente di controllare la lampada in modo più portatile. Dispone anche di una funzione di controllo gestuale che può essere attivata semplicemente agitando la mano per accendere e spegnere la lampada. (Questa funzione deve essere attivata). È perfetta per monitor di grandi dimensioni o doppi monitor, scrivanie di architetti, ecc.",
+      "【Design ottico asimmetrico】La nostra lampada da scrivania a LED è caratterizzata da un design ottico asimmetrico, elimina i riflessi dello schermo, non ha luce blu, non abbaglia e la fonte di luce morbida protegge gli occhi dall'affaticamento. La funzione di memoria ricorda le ultime impostazioni, non è necessario resettare. Dispone anche di una funzione timer.",
+      "【Sorgente luminosa ultralarga da 80 cm】Integra 160 chip LED rispettosi degli occhi; 5 temperature di colore × 5 livelli di luminosità possono realizzare una varietà di modalità di combinazione della luce. Dispone inoltre di quattro modalità preimpostate per soddisfare le diverse esigenze di illuminazione. La parete del tubo è realizzata in lega di alluminio di alta qualità con una buona capacità di dissipazione del calore, una lunga durata e non richiede frequenti sostituzioni.",
+      "【Collo d'oca regolabile e salvaspazio】Il robusto morsetto in metallo supporta un piano della scrivania fino a 6,8 cm e consente di risparmiare spazio prezioso sulla scrivania. La staffa in lega di alluminio, alta e robusta, combinata con il collo d'oca flessibile, consente una regolazione flessibile dell'altezza e molteplici angoli di illuminazione.",
+      "COSA VIENE FORNITO: 1 lampada da scrivania (materiale: lega di alluminio aerospaziale, finitura nera opaca); 1 telecomando; 1 adattatore (lunghezza: 71 in / 180 cm); 1 manuale d'uso. Non esitate a contattarci per qualsiasi domanda."
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CQM88523",
     "category": "lampade-scrivania",
     "title": "EYOCEAN Lampada da scrivania a LED con controllo gestuale e telecomand",
     "brand": "EYOCEAN",
-    "image": "https://m.media-amazon.com/images/I/71+Za4yq2WL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41MqyONaGtL._SL500_.jpg",
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -87,7 +113,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Telecomando e controllo tramite gesti】Questa lampada LED è dotata di un telecomando wireless che permette di controllare la lampada in modo più portatile. Ha anche una funzione di controllo dei gesti che può essere attivata semplicemente agitando la mano per accendere e spegnere la lampada. (Questa funzione deve essere attivata). Questo è perfetto per grandi monitor o monitor doppi e scrivanie da architetto, ecc., e ti permette di avere un buon ambiente di illuminazione mentre lavori, ecc",
+      "【Design Ottico Asimmetrico】La nostra lampada da tavolo LED presenta un design ottico asimmetrico, elimina i riflessi dallo schermo, senza luce blu, senza abbagliamento, e la fonte di luce soffusa protegge i tuoi occhi dalla fatica. La funzione di memoria ricorda le ultime impostazioni, non è necessario riavviare. Possiede anche la funzione timer",
+      "【80 cm di Sorgente Luminosa Ultra-Larga】Incorpora 160 chip LED a risparmio energetico (80 di luce bianca fredda, 80 di luce calda); 5 temperature di colore × 5 livelli di luminosità possono realizzare una varietà di modalità di combinazione di luce. Ha anche quattro modalità preimpostate per soddisfare le diverse esigenze di illuminazione. La parete del tubo è realizzata in lega di alluminio di alta qualità con buona capacità di dissipazione del calore, lunga durata",
+      "【Collo di cigno regolabile e salvaspazio】. Il robusto morsetto metallico supporta un piano da scrivania fino a 6,8 cm e risparmia un prezioso spazio sulla scrivania. Il supporto in lega di alluminio alto e robusto combinato con il collo d'oca flessibile offre una regolazione flessibile dell'altezza e molteplici angoli di illuminazione",
+      "【COSA È COMPRESO NEL PACCO】: 1x lampada da scrivania (materiale: lega di alluminio aerospaziale, finitura nero opaco); 1x telecomando; 1x adattatore CE (lunghezza: 180 cm/71 pollici); 1x manuale utente. Non esitate a contattarci se avete domande"
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08TQS1NQS",
@@ -97,8 +136,8 @@
     "price": {
       "value": 58.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -106,7 +145,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/518ZdXV5m9L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31W52VhRtSL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -119,7 +158,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Eye-care e Eye-friendly: 72 perle a spettro completo con luce morbida, nessuno sfarfallio, nessuna ombra, che evita l'affaticamento degli occhi causato dalla luce tremolante e dai riflessi violenti in modo efficace, la lampada da scrivania è ideale per leggere, studiare a lungo.",
+      "La lampada da scrivania a LED ha 5 modalità di illuminazione 10 livelli di luminosità tra cui scegliere e, fornendo livelli di luce ideali per leggere, lavorare, studiare, disegnare, lavorare a maglia, rilassarsi, ecc.",
+      "Controllo tattile sensibile e funzione di memoria: il pannello sensibile al tocco ti consente di controllare l'alimentazione, le diverse modalità di luminosità e illuminazione in base al tuo umore con un semplice scorrimento del dito. Ricorda sempre la luminosità e la modalità utilizzate l'ultima volta per aggiungere praticità.",
+      "Resistente e flessibile, corpo completamente in metallo durevole e testa e braccio regolabili multi-angolo. La base di questa lampada può essere inclinata di 100 ° e la testa può essere inclinata di 180 ° e girevole di 220 °.",
+      "Lunga durata: lampada da tavolo a LED. Nessun piombo o mercurio. Nessuna radiazione UV o IR. Adozione del dissipatore di calore in lega di alluminio, durata della vita fino a 20000 ore, 30 volte più lunga di una tipica luce a incandescenza."
+    ],
+    "priceHistory": [
+      {
+        "value": 58.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08MJJN9YF",
@@ -129,8 +181,8 @@
     "price": {
       "value": 37.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -138,7 +190,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/41sHO5yIZ5L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21UWxY4WB2L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -151,26 +203,33 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Alta luminosità e luminosità regolabile: Questa lampada da scrivania aggiornata ed elegante raggiunge una luminosità massima di 800 lumen,consente di illuminare il tavolo da lavoro con cinque tipi di luce (luce calda alla luce fredda) e con 5 livelli di luminosita'. 25 diversi modi di illuminare la scrivania, la lettura, il lavoro o qualunque attivita.",
+      "Semplice e leggero： Questa lampada da tavolo ha un design bello, semplice ed elegante è solida ed. Di aspetto slim e non molto ingombrante, è ottima anche per i piccoli spazi.",
+      "Protezione degli Occhi: La lampada da lettura illumina ogni angolo con una luce invitante e priva di sfarfallio, ideale per leggere, lavorare e studiare. La luce è delicata sugli occhi, riduce i segni di stanchezza.",
+      "Controllo touch e pieghevole: Regola, accendi e spegni facilmente la luce da lavoro con un semplice tocco del dito. La testa e la base della lampada da comodino possono essere regolate liberamente in angolazione e possono essere piegate per riporle quando non vengono utilizzate, Compatta e poco ingombrante.",
+      "Funzione di memoria e applicazione multi-scena: La lampada da tavolo ha una funzione di memoria e la luminosità e la modalità colore impostate verranno richiamate automaticamente alla successiva accensione della lampada da tavolo.Può essere ampiamente utilizzata per l'apprendimento, la lettura, la luce notturna,giocare al computer e fare i compiti e home office ecc."
+    ],
+    "priceHistory": [
+      {
+        "value": 37.39,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0D1KHCHZP",
     "category": "lampade-scrivania",
     "title": "Honeywell HWT-H2 Sunturalux Lampada da Scrivania LED",
     "brand": "Honeywell",
-    "price": {
-      "value": 37.04,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 1874,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71uphX5R3fL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31AucXlM2EL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -181,7 +240,14 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Luce a Spettro Completo CRI94 Delicata per gli Occhi: La lampada da scrivania Honeywell HWT-H2 offre un'illuminazione a spettro completo senza sfarfallio, con CRI94 ad alta fedeltà cromatica e tecnologia RG1 a bassa emissione di luce blu. Aiuta a ridurre l'affaticamento visivo durante lunghe sessioni di lavoro, studio o lettura.",
+      "4 Temperature di Colore e Luminosità Regolabile: Scegli tra 4 temperature di colore da 2700K a 5700K e regola la luminosità in modo continuo per creare l'atmosfera ideale per lavorare, leggere, studiare o rilassarti.",
+      "Illuminazione Ampia e Uniforme: La testa rettangolare da 28 cm distribuisce una luce uniforme su scrivania, tastiera e area di lavoro, riducendo ombre e riflessi fastidiosi per un maggiore comfort visivo.",
+      "Porte USB-A e USB-C Integrate: Ricarica comodamente smartphone, tablet, auricolari e altri dispositivi direttamente dalla base della lampada grazie alle porte USB-A e USB-C integrate. Alimentazione tramite presa elettrica per un utilizzo stabile e affidabile.",
+      "Design Pieghevole con Timer e Memoria: Il design pieghevole consente di risparmiare spazio e di orientare facilmente la luce secondo le proprie esigenze. Include controllo touch, timer di spegnimento automatico dopo 30 minuti e funzione memoria per richiamare l'ultima impostazione utilizzata."
+    ]
   },
   {
     "asin": "B08DKQ3JG1",
@@ -189,10 +255,10 @@
     "title": "Quntis 41cm Lampada Monitor con Telecomando e Touch, Protegge Gli Occhi",
     "brand": "Quntis",
     "price": {
-      "value": 44.45,
+      "value": 51.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -200,7 +266,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51p1Ui5sa7L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31sB9eHtciL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -211,7 +277,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "👍【Luce Monitor con Doppio Controllo】La Quntis lampada da monitor 40cm può regolare la luminosità, la temperatura del colore (da 3000K a 6500K), l'accensione/spegnimento del regolatore automatico di luminosità e il timer di 2 ore tramite i pulsanti touch o il telecomando. Il sensore di luce può regolare automaticamente la luminosità al livello ottimale in base alla luce ambientale, evitando la fatica oculare. Inoltre, un singolo telecomando può controllare contemporaneamente 2 computer, migliorando l'esperienza di illuminazione.",
+      "👍【Luce anti-blu, anti-sfarfallio - illuminazione delicata per gli occhi sulla postazione di lavoro del PC】 La lampada dello schermo USB si trova sulla parte superiore del monitor, illuminando verso il basso e in avanti, illuminando l'area di lavoro in maniera uniforme, senza lasciar spazio a sbalzi di intensità ed ombre. La lampada possiede la certificazione anti-luce blu e anti-radiazioni. Lavorare/ imparare/ giocare di notte sul PC può essere divertente e impedisce agli occhi di stancarsi",
+      "👍【Barra luminosa Monitor per Schermi Curvi】La luce monitor pc può essere adattata a diversi tipi e spessori di schermi, la clip multifunzionale può essere fissata fino a uno spessore massimo di 9 cm, compatibile con gli schermi curvi 1000R-1800R, può essere facilmente montata sulla parte superiore del monitor per risparmiare spazio sulla scrivania.",
+      "👍【Temperatura del colore e luminosità regolabili in modo continuo utilizzando i pulsanti a sfioramento】Il primo pulsante a sfioramento sul lato sinistro della spia del monitor viene utilizzato per regolare la luminosità e il secondo per regolar",
+      "👍【Attenuazione automatica】È inoltre possibile fare clic sul primo interruttore a destra della barra luminosa per attivare la modalità di attenuazione automatica. Il sensore di luce integrato regola automaticamente la luminosità della luce del computer al livello migliore in base alla luce ambientale nella stanza. (Attenzione: ①La modalità di attenuazione automatica è attivata: la spia blu si accende ②Spegnere la modalità automatica prima di attenuare manualmente la luminosità)"
+    ],
+    "priceHistory": [
+      {
+        "value": 51.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0F5WD3XBP",
@@ -221,8 +300,8 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -230,7 +309,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81D0PCABTlL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41YhCgmKf4L._SL500_.jpg",
+    "features": [
+      "【Design a doppia testa e telecomando】 Design a doppia lampada rotante, regolabile su più angolazioni. Questa lampada per monitor è dotata di un telecomando wireless che rende la regolazione della luce più comoda. È ideale per monitor grandi, configurazioni a doppio monitor, scrivanie da architetto ecc., garantendo un'ottima illuminazione per lavorare, studiare, disegnare e altro ancora.",
+      "【Design ottico asimmetrico】 La nostra lampada da scrivania a LED adotta un design ottico asimmetrico che elimina i riflessi sullo schermo, senza luce blu e senza abbagliamento, offrendo una sorgente luminosa morbida per proteggere gli occhi dall'affaticamento. La funzione di memoria ricorda le ultime impostazioni, senza necessità di resettare. Include inoltre una funzione timer.",
+      "【Sorgente luminosa ultra-larga da 80 cm / 31.5\"】 128 chip LED integrati per la cura degli occhi (64 luci bianco freddo, 64 luci calde), 5 temperature di colore x 5 livelli di luminosità per ottenere una vasta gamma di combinazioni luminose. Le pareti del tubo sono realizzate in una lega di alluminio di alta qualità, che offre un'ottima dissipazione del calore e una lunga durata.",
+      "【Collo di cigno regolabile e base rimovibile】 Il supporto alto e robusto in lega di alluminio, combinato con il flessibile collo di cigno, offre una regolazione dell'altezza flessibile e molteplici angoli di illuminazione. La base metallica rimovibile si adatta a diversi scenari desktop e permette una facile mobilità.",
+      "【Cosa riceverai】 1x lampada da scrivania (materiale: lega di alluminio, finitura nero opaco); 1x telecomando; 1x adattatore GS (lunghezza: 180 cm / 71\"); 1x manuale di istruzioni. Se hai domande, non esitare a contattarci."
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DS49R59M",
@@ -238,10 +330,10 @@
     "title": "Honeywell Lampada da Scrivania LED Ufficio Casa Dimmerabile USB",
     "brand": "Honeywell",
     "price": {
-      "value": 34.09,
+      "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -249,7 +341,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61gtFrCeEbL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/417ZE0gc-WL._SL500_.jpg",
+    "features": [
+      "[Luce confortevole a spettro completo per lavoro e lettura] Questa lampada da scrivania a LED Honeywell offre una luce a spettro completo, senza sfarfallio e a bassa abbagliamento, con un indice di resa cromatica (CRI) ≥94 per un'illuminazione dall'aspetto naturale. Ideale per leggere, studiare, lavorare al computer e per le attività quotidiane di ufficio a casa.",
+      "[4 modalità di colore e regolazione continua dell'intensità luminosa tramite touch] Scegli tra luce calda 2700K, luce neutra 4000K, bianco freddo 5000K o luce diurna 5700K, quindi regola la luminosità in modo fluido tramite il pannello touch. Dalla luce soffusa da comodino all'illuminazione più intensa per le attività di lavoro, si adatta alla tua routine.",
+      "[Lampada da scrivania con alimentazione a rete e porte USB-A e USB-C] Ricarica il tuo telefono, tablet, auricolari o power bank tramite le porte USB-A e USB-C da 5V/2A sulla base della lampada. La lampada deve rimanere collegata alla presa di corrente per funzionare e non è ricaricabile né alimentata a batteria.",
+      "[Design regolabile e pieghevole per scrivanie di piccole dimensioni] La testa girevole, il braccio regolabile e la struttura pieghevole consentono di direzionare la luce dove serve e di risparmiare spazio quando non in uso. Ideale per scrivanie compatte, comodini, camere da letto, tavolini da notte, aree per hobby e studio.",
+      "[Funzione di memoria, timer da 30 minuti e lunga durata dei LED] La funzione di memoria conserva l'ultima impostazione, mentre il timer da 30 minuti è utile per la lettura prima di dormire, le pause studio o le sessioni di lavoro concentrate. Dotata di LED a lunga durata con una durata fino a 30.000 ore per un utilizzo quotidiano affidabile."
+    ],
+    "priceHistory": [
+      {
+        "value": 35.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09XF23WY2",
@@ -259,8 +364,8 @@
     "price": {
       "value": 31.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -268,7 +373,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71RBlpE8s1L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31n1Qsepg+L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -279,6 +384,19 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "ALIMENTAZIONE USB: questa lampada da scrivania con clip può essere collegata al tuo PC/laptop o a una banca di alimentazione, non è necessaria una presa di corrente di riserva, risparmiando il disordine.",
+      "MODALITÀ DI LUCE MULTIPLE: con 3 modalità di colore a 10 livelli di luminosità, questa lampada da scrivania è adatta a diverse esigenze, come la luce bianca brillante per l'home office e la luce calda morbida per la lettura sul comodino.",
+      "FLESSIBILE A COLLO D'OCA: granzie al disegno di collo d'oca, ti consente di cambiare facilmente la direzione della luce dove ne hai più bisogno.",
+      "CURA DEGLI OCCHI: la lampada da scrivania ha 54 LED a risparmio energetico che forniscono una luce naturale e antiriflesso per prevenire l'affaticamento degli occhi. Ideale per lavorare, leggere e disegnare a lungo.",
+      "RISPARMIO DI SPAZIO: fornita con C-Clamp, questa lampada da lavoro a led è progettata per uno spazio limitato, come un tavolino, un tavolo da disegno o un banco da lavoro, lasciandoti uno spazio molto più pulito."
+    ],
+    "priceHistory": [
+      {
+        "value": 31.19,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

@@ -4,32 +4,39 @@
     "category": "hard-disk-esterni",
     "title": "ADATA HD710 Pro HDD esterno Portatile 2TB, Unità Rugged, Resistente al",
     "brand": "ADATA",
-    "image": "https://m.media-amazon.com/images/I/71DI8ShgwTL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31MFsGwiC6L._SL500_.jpg",
     "price": {
-      "value": 155.26,
+      "value": 162.33,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
       "count": 25090,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "INTERFACCIA: USB 3.1 compatibile con Windows 7 / 8 / 8.1 / 10, Linux Kernel 2.6 o successivo, Mac OS X 10.6 o successivo (formattazione richiesta per l'uso);",
+      "RESISTENZA POLVERE E ACQUA: il design dell'HD710 Pro garantisce una protezione da polvere e acqua oltre i più elevati standard IP68. L'HD710 Pro può essere immerso fino 2 metri d'acqua per 60 minuti;",
+      "RESISTENZA CADUTE: HD710 PRO viene testato secondo MIL-STD-810G 516.6 dell'esercito americano, così da poter resistere a cadute da un'altezza di 1,5 metri senza subire alcun danno;",
+      "PROTEZIONE MILITARE: HD710 PRO è composto da strati primari (silicone duro, un tampone ammortizzatore e un rivestimento in plastica dura) grazie al quale è possibile ottenere una protezione maggiore. Inoltre l’HD710 PRO è dotato di SENSORI D’URTO in grado di proteggere i dati in caso di urti o cadute;",
+      "GARANZIA: limitata a 3 Anni"
+    ],
+    "priceHistory": [
+      {
+        "value": 162.33,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00D0L5BH8",
     "category": "hard-disk-esterni",
     "title": "WD Elements Portable HDD Esterno 2000 GB, 3.5 Pollici, USB",
     "brand": "WD",
-    "image": "https://m.media-amazon.com/images/I/91mlqrT75WL._AC_SL500_.jpg",
-    "price": {
-      "value": 152,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31h2rp12GjL._SL500_.jpg",
     "rating": {
       "average": 4.7,
       "count": 15019,
@@ -46,19 +53,22 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "WD Elements External HDD (2 TB; 2.5\"; USB 3.0; Black; WDBU6Y0020BBK-WESN)"
+    ]
   },
   {
     "asin": "B06XDKWLJH",
     "category": "hard-disk-esterni",
     "title": "WD 1.5TB Elements Portable, Hard Disk Esterno Portatile, U",
     "brand": "WD",
-    "image": "https://m.media-amazon.com/images/I/61EunJBqIkL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21AQynatz4L._SL500_.jpg",
     "price": {
-      "value": 147.38,
+      "value": 152.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -78,19 +88,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Il disco rigido esterno WD Elements offre una capacità di archiviazione fino a 1,5 TB con USB 3.0 e velocità di trasferimento elevate. La custodia è leggera e compatta, ideale per il trasporto in viaggio.",
+      "Il disco rigido esterno consente di trasferire facilmente un film HD a tutta lunghezza. WD Elements funziona perfettamente con i più recenti dispositivi USB 3.0 ed è retrocompatibile con i dispositivi USB 2.0.",
+      "Aumenta le prestazioni del tuo PC. Non è più necessario eliminare i file per riportare il PC in punta di piedi. Trasferisci facilmente i tuoi file sul disco rigido esterno da 1,5 TB.",
+      "Oltre a essere leggero e compatto, il case elegante dell'hard disk HDD garantisce anche una protezione affidabile e una resistenza agli urti. Preformattato per Windows e riformattabile per macOS.",
+      "Contenuto della confezione: HDD esterno WD Elements da 1,5 TB nero, cavo USB, istruzioni per l'installazione rapida; 2 anni"
+    ],
+    "priceHistory": [
+      {
+        "value": 152.43,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0F6VBC747",
     "category": "hard-disk-esterni",
     "title": "WD_BLACK P10 Game Drive 5TB, Hard Disk Esterno Portatile, 130 MB/s, Ca",
     "brand": "WD_BLACK",
-    "image": "https://m.media-amazon.com/images/I/61sJF6lUOKL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31oB7cyGXHL._SL500_.jpg",
     "price": {
-      "value": 220.88,
+      "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -110,19 +133,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Fino a 6 TB per memorizzare un massimo di 150 giochi, così potrai salvare i tuoi titoli preferiti e avere comunque spazio per le novità.",
+      "Con dimensioni compatte e un elegante involucro in metallo, questa unità portatile ti consente di accedere rapidamente ai tuoi giochi",
+      "Velocità fino a 130 MB/s per portare la tua console o il tuo PC a livelli superiori",
+      "Compatibile con Xbox Series X|S (riproduci e archivia i giochi per Xbox One/archivia i giochi per Xbox Series X|S) e PlayStation 5 (riproduci e archivia i giochi per PS4/archivia i giochi per PS5)",
+      "HDD ad alte prestazioni con garanzia limitata di 3 anni, creato appositamente per i gamer rispettando gli standard di qualità e affidabilità dei prodotti WD_BLACK."
+    ],
+    "priceHistory": [
+      {
+        "value": 229.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BQX6NNVC",
     "category": "hard-disk-esterni",
     "title": "TOSHIBA Canvio Basics HDTB520EK3AA - Hard disk esterno por",
     "brand": "Toshiba",
-    "image": "https://m.media-amazon.com/images/I/91e-WNUpH0L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31lR3-LomgL._SL500_.jpg",
     "price": {
-      "value": 134.9,
+      "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -142,6 +178,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Design elegante e funzionale: Profilo sottile con finitura opaca resistente alle impronte per un aspetto sempre curato",
+      "Plug & Play: Facile da usare senza bisogno di installare software, pronto all'uso immediato",
+      "Espansione della capacità di archiviazione: Aggiungi rapidamente più capacità di archiviazione al tuo PC e ad altri dispositivi compatibili",
+      "Compatibilità universale USB: Compatibile con USB 3.0 e USB 2.0, non necessita di cavo di alimentazione CA esterno",
+      "Formattazione per Windows: NTFS preformattato per PC Windows, riformattazione richiesta per computer Mac"
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 133.5,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -149,12 +202,12 @@
     "category": "hard-disk-esterni",
     "title": "Seagate Basic, 5TB, Hard Disk Esterno Portatile - USB 3.0",
     "brand": "Seagate",
-    "image": "https://m.media-amazon.com/images/I/81YXud9x0TL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21OiQ2XT3VL._SL500_.jpg",
     "price": {
-      "value": 180.99,
+      "value": 195.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -174,38 +227,46 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Basic di Seagate è un'unità disco portatile dal design minimalista leggero, per una vita in movimento",
+      "Trasferimento veloce dei file con una rapida e pratica funzionalità di selezione e trascinamento",
+      "Questa unità disco esterna per Windows include un cavo USB 3.0 plug-and-play (deve essere riformattata per Mac)"
+    ],
+    "priceHistory": [
+      {
+        "value": 195.4,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07CM9D3PL",
     "category": "hard-disk-esterni",
     "title": "ADATA HDD Ext HV300 2TB Black disco rigido esterno 2000 GB Nero",
     "brand": "ADATA",
-    "image": "https://m.media-amazon.com/images/I/71zC3J3FrEL._AC_SL500_.jpg",
-    "price": {
-      "value": 157.64,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41L2A9sjwuL._SL500_.jpg",
     "rating": {
       "average": 4.8,
       "count": 3478,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "styling sofisticato, quattro colori unici"
+    ]
   },
   {
     "asin": "B00GN5K2J0",
     "category": "hard-disk-esterni",
     "title": "Transcend TS2TSJ25H3P HDD Esterno, 2,50 Pollici, USB 3.0",
     "brand": "Transcend",
-    "image": "https://m.media-amazon.com/images/I/61KU09qn5oL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31UsZlU5GWL._SL500_.jpg",
     "price": {
-      "value": 160.35,
+      "value": 205.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -223,19 +284,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Design robusto: Lo StoreJet 25H3 presenta un'estetica durevole che offre un'eccellente resistenza agli urti, coprendo la protezione dei tuoi dati durante i viaggi o l'uso quotidiano",
+      "Alta capacità: Con opzioni di archiviazione fino a 4TB, lo StoreJet 25H3 offre ampio spazio per file, foto e video, rendendolo una soluzione ottima per le esigenze di archiviazione quotidiane",
+      "Backup con un solo clic: Il pulsante di backup con un solo tocco semplifica il processo di backup dei file notevoli, consentendoti di creare rapidamente e facilmente backup con una sola pressione",
+      "Interfaccia USB 3.0: Dotato della tecnologia USB 3.0, lo StoreJet 25H3 copre trasferimenti dati ad alta velocità, consentendoti di spostare rapidamente file di ampi dimensioni senza lunghe attese",
+      "Compatibilità multipiattaforma: Lo StoreJet 25H3 è compatibile con i sistemi Windows e macOS, consentendo un trasferimento file senza interruzioni e un leggera accesso, indipendentemente dal tuo sistema operativo"
+    ],
+    "priceHistory": [
+      {
+        "value": 205.13,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07VTW2LPX",
     "category": "hard-disk-esterni",
     "title": "WD 4TB My Passport Hard Disk Esterno Portatile, USB 3.2 Ge",
     "brand": "WD",
-    "image": "https://m.media-amazon.com/images/I/41Ti9OX8m0L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31IIAsDCMmL._SL500_.jpg",
     "price": {
-      "value": 177.99,
+      "value": 205.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -256,7 +330,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Per ogni viaggio serve un passaporto. L'unità My Passport è uno storage portatile affidabile che ti dà la sicurezza e la libertà di cui hai bisogno per esplorare il mondo. Con un design elegantissimo che sta nel palmo di una mano, c’è abbastanza spazio per archiviare, organizzare e condividere foto, video, musica e documenti.",
+      "Modello sottile. È dotata di un formato sottile e pratico, ed è disponibile in un’ampia gamma di colori vivaci.",
+      "Backup eseguito. L’unità My Passport dispone del software di backup per garantire che tutti i contenuti creati durante il tuo viaggio, come foto, video, musica e documenti, non vadano persi. È possibile configurarlo per un avvio automatico in base alle tue esigenze. Basta solo scegliere l’ora e la frequenza con cui eseguire il backup dei file importanti dal sistema all’unità My Passport.",
+      "Massima protezione. La protezione con password e la crittografia hardware AES a 256 bit integrata dell’unità My Passport ti aiutano a proteggere la tua vita digitale. Ti basta installare il software e impostare la tua password per attivare la protezione con password.",
+      "Semplicità. Lo storage portatile My Passport è pronto all’uso con il cavo necessario. E, grazie all’interfaccia USB SuperSpeed (5 Gbps), puoi eseguire il backup di tutti i contenuti importanti della tua vita continuando a utilizzare l’unità."
+    ],
+    "priceHistory": [
+      {
+        "value": 205.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B091FS79T8",

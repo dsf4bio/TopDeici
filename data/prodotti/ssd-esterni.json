@@ -5,10 +5,10 @@
     "title": "Samsung MU-PC1T0T/WW T7 - SSD Esterno Portatile da 1 TB, USB 3.2 Gen 2",
     "brand": "Samsung",
     "price": {
-      "value": 179.99,
+      "value": 241.56,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/A1sHjPpz6fL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31GEY-L018L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -27,6 +27,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "SSD Portatile T7 offre una velocità di trasferimento fino a 1.050 MB/s tramite l'interfaccia USB 3.2 Gen 2, 9.5x volte più veloce di un HDD tradizionale.",
+      "Compatibile con iPhone, Mac, Videocamere, Windows (PC e laptop), PS5, Xbox, Smartphone, Tablet.",
+      "Fino a 4 TB di spazio, il T7 ti permette di registrare e memorizzare simultaneamente video in 4K sul tuo smartphone. Inoltre, collegandolo al laptop o al PC potrai abilitare la funzione di editing istantaneo.",
+      "Il T7 è leggero e compatto ed è la soluzione ideale per trasferire anche grandi quantità di dati. La scocca in metallo permette di sopportare cadute fino a 2 m di altezza. Protezione con password opzionale e encription hardware AES 256 bit.",
+      "Contenuto: 1x Samsung PSSD T7 (MU-PC1T0T/WW) 1000 GB USB 3.2 Gen 2 (fino a 10 Gbps), retrocompatibile. Cavi inclusi nella confezione: USB tipo C-C, USB Tipo C-A."
+    ],
+    "priceHistory": [
+      {
+        "value": 241.56,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 299.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -34,19 +51,13 @@
     "category": "ssd-esterni",
     "title": "Samsung MU-PE2T0K/EU T7 Shield SSD Portatile da 2TB, USB 3.2 Gen.2",
     "brand": "Samsung",
-    "price": {
-      "value": 478.46,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.8,
       "count": 10705,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71YbNLbWr3L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31TCqGIo6GL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -57,26 +68,27 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "SSD Portatile T7 Shield offre una velocità di lettura/scrittura sequenziali ultra-elevate fino a 1.050/1.000 MB/s per operazioni di editing istantaneo direttamente dal drive.",
+      "Compatibile con iPhone, Mac, Videocamere, Windows (PC e laptop), PS5, Xbox, Smartphone, Tablet.",
+      "Fino a 4 TB di spazio, il T7 Shield è datto ad ogni occasione, conservando i tuoi dati e contenuti al sicuro da acqua, polvere e cadute da un'altezza fino a 3 metri con la certificazione IP65.",
+      "La scocca in gomma high-tech con Dynamic Thermal Guard tiene sotto controllo il calore per mantenere prestazioni costanti anche durante la gestione dei progetti più complessi.",
+      "Contenuto: 1x Samsung PSSD T7 Shield (MU-PE2T0K/EU) 2TB USB 3.2 Gen 2 (fino a 10 Gbps), retrocompatibile. Cavi inclusi nella confezione: USB tipo C-C, USB Tipo C-A."
+    ]
   },
   {
     "asin": "B08HN37XC1",
     "category": "ssd-esterni",
     "title": "SanDisk 2TB Extreme SSD portatile, Unità a stato solido NVMe esterna",
     "brand": "SanDisk",
-    "price": {
-      "value": 299.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 25448,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/717QYwBEEIL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/418e827IXbL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -89,7 +101,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Memoria a stato solido basata su standard NVMe con velocità di 1050 MB/s in lettura e di 1000 MB/s in scrittura in un'unità portatile ad alta capacità, perfetta per creare contenuti straordinari o riprendere filmati incredibili.",
+      "Resistente alle cadute da massimo tre metri e con un indice di protezione IP65 contrDro acqua e polvere, questo dispositivo è pronto per ogni sfida.",
+      "Viaggia in tutta tranquillità con la garanzia limitata di 5 anni e il resistente involucro in silicone, per una piacevole sensazione al tatto e una maggiore protezione della parte esterna.",
+      "E per la massima sicurezza, usa il pratico gancio per moschettone per fissarla al passante di una cintura o allo zaino.",
+      "Proteggi i contenuti privati con la crittografia hardware a 256 bit inclusa. La protezione con password utilizza il sistema di crittografia AES a 256 bit ed è supportata da Windows 8, Windows 10 e macOS v.10.9+"
+    ]
   },
   {
     "asin": "B0CCQB7BN7",
@@ -97,10 +116,10 @@
     "title": "Kingston XS1000 1TB Drive a stato solido (SDD) esterno USB 3.2 Gen 2",
     "brand": "Kingston",
     "price": {
-      "value": 180.03,
+      "value": 178.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -108,7 +127,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71NNxdF5D6L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21GB2OL9GNL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -119,26 +138,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Fattore di forma compatto e tascabile",
+      "Velocità fino a 1050MB/s¹ con connessione USB 3.2 Gen 2",
+      "Espansione di storage fino a 2TB²",
+      "Le guarnizioni in gomma non sono incluse nel pacchetto e sono vendute separatamente"
+    ],
+    "priceHistory": [
+      {
+        "value": 178.95,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C5JNWF58",
     "category": "ssd-esterni",
     "title": "SanDisk Portatile SSD 2TB, SSD esterna, stato solido esterna",
     "brand": "SanDisk",
-    "price": {
-      "value": 239,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 3874,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71xHxRG41tL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/4107d14w-hL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Affidabilità",
@@ -149,7 +174,14 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Veloce, portatile, conveniente. 800 MB/s di velocità in lettura: alte prestazioni in una SSD portatile.",
+      "Conserva i tuoi ricordi più belli. Esegui il backup dei tuoi contenuti e dei tuoi ricordi su una soluzione di storage perfetta per chi è sempre in giro.",
+      "Massima resistenza.Portala con te nei tuoi viaggi più avventurosi: resistente alle cadute da un massimo di due metri, questa unità è pronta ad affrontare qualsiasi sfida.",
+      "Sempre al tuo fianco. Fissa l’unità al passante della cintura o allo zaino in tutta sicurezza grazie al robusto gancio in gomma.",
+      "Viaggia in tutta tranquillità. Tranquillità assicurata grazie alla garanzia limitata di 3 anni."
+    ]
   },
   {
     "asin": "B0CGQ466W8",
@@ -157,10 +189,10 @@
     "title": "Samsung Memorie T9 MU-PG1T0B SSD Esterno Portatile da 1TB",
     "brand": "Samsung",
     "price": {
-      "value": 189,
+      "value": 175.57,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -168,7 +200,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51lKJosG6mL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31QtlA4JhrL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -179,7 +211,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Velocità di lettura/scrittura sequenziali fino a 2.000 MB/s per trasferire rapidamente foto e video in alta risoluzione",
+      "SSD esterno compatibile con smartphone e tablet Windows, macOS e Android, Compatibile anche con console per gaming e fotocamere 12K",
+      "SSD portatile, Leggero e compatto come una carta di credito, Realizzato con speciale finitura antiscivolo",
+      "Resistente a cadute da un'altezza fino a 3 metri, Tecnologia anti-surriscaldamento, Spazio di archiviazione da 1 TB",
+      "Contenuto: 1x Samsung Portable SSD T9 1TB, Cavi USB-C a C e USB-C ad A, Dimensioni: 8,8 x 6 x 1,4 cm, Peso: 122 g, Colore: Nero"
+    ],
+    "priceHistory": [
+      {
+        "value": 175.57,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08F2L6TLR",
@@ -187,10 +232,10 @@
     "title": "WD My Passport SSD, 500GB SSD Esterno",
     "brand": "WD",
     "price": {
-      "value": 174.98,
+      "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -198,7 +243,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61KtGagR5DL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41zzNJr2V+L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -211,7 +256,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Velocità di lettura fino a 1050 MB/s",
+      "Velocità di scrittura fino a 1000 MB/s",
+      "Protezione con password e crittografia hardware; inoltre, il software di backup incluso semplifica i processi di backup dei file di ampie dimensioni sulla tua unità o sull'account cloud",
+      "Resistente agli urti e alle vibrazioni; resistente alle cadute da un 1,98 m di altezza"
+    ],
+    "priceHistory": [
+      {
+        "value": 179.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B087DFFJRD",
@@ -219,10 +276,10 @@
     "title": "Samsung T7 Portable SSD - 2 TB",
     "brand": "Samsung",
     "price": {
-      "value": 284.99,
+      "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -230,7 +287,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81-KGaD8ExL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31+bdAv8-0L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -243,6 +300,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "SSD Portatile T7 offre una velocità di trasferimento fino a 1.050 MB/s tramite l'interfaccia USB 3.2 Gen 2, 9.5x volte più veloce di un HDD tradizionale.",
+      "Compatibile con iPhone, Mac, Videocamere, Windows (PC e laptop), PS5, Xbox, Smartphone, Tablet.",
+      "Fino a 4 TB di spazio, il T7 ti permette di registrare e memorizzare simultaneamente video in 4K sul tuo smartphone. Inoltre, collegandolo al laptop o al PC potrai abilitare la funzione di editing istantaneo.",
+      "Il T7 è leggero e compatto ed è la soluzione ideale per trasferire anche grandi quantità di dati. La scocca in metallo permette di sopportare cadute fino a 2 m di altezza. Protezione con password opzionale e encription hardware AES 256 bit.",
+      "Contenuto: 1x Samsung PSSD T7 (MU-PC2T0T/WW) 2000 GB USB 3.2 Gen 2 (fino a 10 Gbps), retrocompatibile. Cavi inclusi nella confezione: USB tipo C-C, USB Tipo C-A."
+    ],
+    "priceHistory": [
+      {
+        "value": 299.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 599.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -251,10 +325,10 @@
     "title": "Amazon Basics SSD Esterno Portatile Unità a Stato Solido Esterna da 1TB",
     "brand": "Amazon Basics",
     "price": {
-      "value": 239.5,
+      "value": 248.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -262,7 +336,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61F69FMiSLL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21Deq-fHR-L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -272,7 +346,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "TRASFERIMENTO RAPIDO: Disco rigido esterno a stato solido da 1 TB con velocità di lettura e scrittura fino a 2000 MB/s (le velocità effettive variano in base ai dispositivi, alle dimensioni dei file e alle condizioni)",
+      "DESIGN DUREVOLE: Disco rigido portatile compatto di colore nero con involucro in metallo e fondo in materiale polimerico antigraffio, adatto all'uso lavorativo, multimediale e personale",
+      "PROTEZIONE TERMICA: La soluzione termica avanzata mantiene l'SSD al di sotto dei 50°C per evitare il surriscaldamento durante un uso intenso; grado di protezione IP65 all'acqua e alla polvere",
+      "AMPIA COMPATIBILITÀ: Formato exFAT per un'ampia compatibilità con i dispositivi e i computer portatili; memoria nominale da 1 TB (la memoria effettiva potrebbe risultare inferiore per gli standard di misurazione)",
+      "IN DOTAZIONE: include due cavi USB (da tipo C a C, da tipo C ad A) per il trasferimento dei dati senza problemi e la riproduzione di video ad alta risoluzione, più la custodia"
+    ],
+    "priceHistory": [
+      {
+        "value": 248.8,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09ZRD38D8",
@@ -280,10 +367,10 @@
     "title": "WD_BLACK P40 1TB SSD Game Drive USB-C USB 3.2 Gen 2x2",
     "brand": "WD_BLACK",
     "price": {
-      "value": 399.62,
+      "value": 329,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -291,6 +378,19 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/717tkJFZcVL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31szhVvwXYL._SL500_.jpg",
+    "features": [
+      "Personalizza l'illuminazione RGB dell'unità con il cruscotto WD_Black scaricabile per mostrare il tuo stile e rendere personale ogni gioco (solo Windows)",
+      "Inizia il caricamento in overdrive con un'interfaccia USB 3.2 Gen2x2 e velocità fino a 2.000 MB/s",
+      "Competi e conquista in movimento con un fattore di forma compatto e portatile che semplifica il trasporto della tua libreria di giochi con te",
+      "Mantieni più titoli più recenti e più grandi installati e pronti per il lancio con capacità fino a 2 TB",
+      "Costruito con durezza WD_Black grazie a una struttura resistente agli urti, questa unità durevole può sopravvivere a una caduta fino a due metri"
+    ],
+    "priceHistory": [
+      {
+        "value": 329,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

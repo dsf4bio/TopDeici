@@ -5,10 +5,10 @@
     "title": "Victorinox Swiss Classic, Coltello da colazione, Coltello da pane",
     "brand": "Victorinox",
     "price": {
-      "value": 26.54,
+      "value": 21.92,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71AgUTW3ltL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41vK1+p1XQL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Taglio",
@@ -29,6 +29,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "SET DI COLTELLI DA CUCINA SWISS CLASSIC: coltelli da colazione versatili per tagliare panini, croissant, pomodori, salumi e frutta, ideali per tutto ciò che richiede un taglio netto e controllato.",
+      "TAGLIO PERFETTO: il filo seghettato e la punta arrotondata consentono di tagliare pane, panini, croissant e altri prodotti da forno per la colazione con crosta morbida senza schiacciare o strappare l'interno.",
+      "FACILE DA USARE: il manico leggero e ergonomico garantisce una presa perfetta e un controllo preciso. Resistente e lavabile in lavastoviglie, per una pulizia senza sforzo",
+      "DIMENSIONI: 220 mm di lunghezza × 24 mm di larghezza × 12 mm di altezza. Peso: 168 g. Lunghezza lama: 11 cm. Materiale: polipropilene (PP). Colore: nero. Numero articolo: 6.7833.6.",
+      "MASSIMA QUALITÀ SVIZZERA: Victorinox è sinonimo di maestria ingegneristica e design innovativo. Da 140 anni la nostra esperienza confluisce nello sviluppo di coltelli, orologi e valigie iconici e di alta qualità"
+    ],
+    "priceHistory": [
+      {
+        "value": 21.92,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 35,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -37,10 +54,10 @@
     "title": "Cuisinart 12-piece rivestito in ceramica color set di coltelli",
     "brand": "Cuisinart",
     "price": {
-      "value": 88.46,
+      "value": 111.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -48,26 +65,40 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61QPZi74vfL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41C4iKVX5UL._SL500_.jpg",
+    "features": [
+      "Lame in acciaio INOX di alta qualità",
+      "Rivestimento in ceramica antiaderente per una facile affettare",
+      "Codifica a colori aiuta a ridurre il rischio di contaminazione incrociata durante la preparazione del cibo",
+      "Coltello da 20,3 cm è un coltello multiuso per tritare e affettare verdure. Il coltello Santoku da 17,8 cm è perfetto multiuso coltello per sminuzzare e tritare",
+      "Garanzia a vita"
+    ],
+    "priceHistory": [
+      {
+        "value": 111.77,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B001KTTKQU",
     "category": "coltelli-da-cucina",
     "title": "Victorinox Swiss Classic Set 3 coltelli da cucina",
     "brand": "Victorinox",
-    "price": {
-      "value": 28.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.8,
       "count": 6246,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/717y755jTPL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/315vR31RE5L._SL500_.jpg",
+    "features": [
+      "SET DI COLTELLI UNIVERSALI SWISS CLASSIC: con questo pratico trio migliorerete le vostre abilità in cucina in un batter d'occhio. Godetevi l'elevata precisione e affilatura durante il taglio e la sminuzzatura.",
+      "COMBINAZIONE AFFILATA: il nostro set di coltelli da cucina è composto da un coltello da pane con lama seghettata , un coltello da verdura con punta centrale e un coltello da pomodoro o da tavola con lama seghettata",
+      "FACILE DA USARE: il manico leggero e ergonomico garantisce una presa perfetta e un controllo preciso. Resistente e lavabile in lavastoviglie, per una pulizia senza sforzo",
+      "DIMENSIONI: lunghezza 250 mm, larghezza 50 mm, altezza 22 mm, peso 86 g, colore nero, articolo 6.7113.3, set di coltelli da verdura Swiss Classic, 3 pezzi",
+      "MASSIMA QUALITÀ SVIZZERA: Victorinox è sinonimo di maestria ingegneristica e design innovativo. Da 140 anni la nostra esperienza confluisce nello sviluppo di coltelli, orologi e valigie iconici e di alta qualità"
+    ]
   },
   {
     "asin": "B00BMTRU0Q",
@@ -77,8 +108,8 @@
     "price": {
       "value": 43,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -86,7 +117,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61grPWy5PML._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41yb1LM1rYL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Taglio",
@@ -97,7 +128,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Resistenti, appuntiti, impugnatura in nylon PP, colori assortiti (1 pezzo nei colori verde, rosso, blu, giallo, rosa fucsia, arancione).",
+      "6 coltelli da cucina di alta qualità di produzione Victorinox.",
+      "Profilo lama seghettato, in acciaio cromato inossidabile e lucidato.",
+      "Lunghezza complessiva: circa 21 cm. Lunghezza lama: circa11,50 cm.",
+      "I coltelli sono lavabili in lavastoviglie e inossidabili."
+    ],
+    "priceHistory": [
+      {
+        "value": 43,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B071VPQZNN",
@@ -105,10 +149,10 @@
     "title": "Victorinox Set di Coltelli Bistecca e Pizza Professionali Swiss",
     "brand": "Victorinox",
     "price": {
-      "value": 27.99,
+      "value": 31.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -116,7 +160,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51TVMd8wViL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41a7AlTRn7L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Taglio",
@@ -127,7 +171,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "SET DI COLTELLI DA PIZZA E BISTECCA SWISS CLASSIC, 6 PEZZI: Il set contiene coltelli precisi con filo ondulato, ideali per tagliare bistecche e pizza. Non sono adatti solo per croste croccanti e carne tenera, ma anche per verdure e altri alimenti.",
+      "UN FUORICLASSE: Le lame di alta qualità in acciaio inossidabile garantiscono precisione, stabilità e accuratezza. Conquistano per la loro estrema affilatura e sono il complemento perfetto sulla tavola, sia per una cena elegante sia per una grigliata.",
+      "FACILITÀ DI UTILIZZO: I manici ergonomici sono comodi da impugnare e garantiscono una presa sicura. Grazie alla loro leggerezza e alla possibilità di lavarli in lavastoviglie, questi coltelli sono molto pratici da usare e da pulire.",
+      "CONTENUTO E DIMENSIONI: 6 coltelli da bistecca e pizza Swiss Classic, dimensioni: 12 x 220 x 24 mm, lun. lama: 11 cm, peso: 168 g, materiale manico: polipropilene, colore: nero, cod. articolo: 6.7233.6",
+      "QUALITÀ SVIZZERA SENZA PARI: Victorinox è un produttore di coltellini svizzeri, coltelli professionali e casalinghi, orologi e valigeria. Gli oltre 140 anni di storia dell’azienda familiare svizzera sono caratterizzati da tradizione, qualità e innovazione."
+    ],
+    "priceHistory": [
+      {
+        "value": 31.85,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B076X5DNF1",
@@ -135,10 +192,10 @@
     "title": "Tramontina Set Coltelli e Forbici Plenus 8 Pezzi",
     "brand": "Tramontina",
     "price": {
-      "value": 32.5,
+      "value": 22.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -146,26 +203,43 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51T9Z16hsBL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/314UMwyoYHL._SL500_.jpg",
+    "features": [
+      "Contenuto: 1 coltello verdure e frutta 7,5 cm, 1 coltello carne e frutta 12 cm, 1 coltello per tornire 7,5 cm, 1 coltello cucina 18 cm, 1 coltello pane 18 cm, 1 coltello da cucina 15 cm, 1 coltello per pomodori 10 cm, 1 forbici multiuso per cucito 20 cm.",
+      "Le lame in acciaio inox.",
+      "I manici in polipropilene offrono maggiore resistenza.",
+      "Possono essere lavati in lavastoviglie, semplificando la tua quotidianità."
+    ],
+    "priceHistory": [
+      {
+        "value": 22.39,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 32.5,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
+    }
   },
   {
     "asin": "B071VQJDC3",
     "category": "coltelli-da-cucina",
     "title": "Chef’s Vision Cosmos Messerset",
     "brand": "Chef's Vision",
-    "price": {
-      "value": 180.06,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.8,
       "count": 4388,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71y44L4hL0L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41xUbKgc8tL._SL500_.jpg",
+    "features": [
+      "Vivaci disegni Cosmos per la tua cucina: il set di coltelli da cucina Chef's Vision Cosmos presenta affascinanti disegni celesti, portando la bellezza e il mistero del cosmo negli elementi essenziali della tua cucina. Ogni lama di coltello presenta immagini dettagliate e di alta qualità di stelle, galassie e nebulose, trasformando la preparazione quotidiana dei pasti in un'esperienza visivamente sbalorditiva. Questi coltelli da cucina non solo funzionano eccezionalmente bene, ma servono anche come arredamento accattivante, rendendo la tua cucina un centrotavola cosmico e il regalo perfetto per gli amanti dello spazio.",
+      "Lame in acciaio inox di alta qualità: ogni coltello di questo set di 6 coltelli da cucina è realizzato in acciaio inossidabile di alta qualità, garantendo un'eccezionale affilatura e una lunga durata. Queste lame resistenti alla ruggine mantengono il loro bordo, offrendo un taglio preciso e senza sforzo per tutte le attività in cucina. Che tu stia affettare verdure, tagliare a dadini frutta o intagliare carne, questi coltelli sono strumenti essenziali in qualsiasi cucina ben attrezzata.",
+      "Comodi manici con codice colore: progettati con manici ergonomici e codificati a colori, questi coltelli da cucina offrono una presa sicura e confortevole, riducendo l'affaticamento della mano durante lunghe sessioni di cottura. La codifica a colori aggiunge un tocco moderno agli elementi essenziali della tua cucina e rende facile identificare rapidamente il coltello giusto per ogni attività, migliorando sia la funzionalità che lo stile della tua cucina.",
+      "Rivestimento antiaderente per una facile pulizia: il rivestimento antiaderente di questi coltelli da cucina assicura che il cibo scivoli via senza sforzo, rendendo la pulizia rapida e senza problemi. Questa caratteristica protegge anche gli splendidi disegni naturali dall'accumulo di residui, mantenendo i coltelli in perfette condizioni. La natura a bassa manutenzione di questo set di coltelli ti consente di concentrarti maggiormente sulla cottura e meno sulla pulizia, rendendolo un'aggiunta pratica agli elementi essenziali della tua cucina.",
+      "Pronto da regalare e versatile: confezionato in un'elegante scatola regalo, il set di coltelli Chef's Vision Landscape è una scelta ideale per regali di inaugurazione della casa, compleanni o qualsiasi occasione speciale. Questo versatile set di coltelli combina design artistico con funzionalità pratiche, rendendolo un regalo premuroso per chiunque apprezzi gli utensili da cucina di alta qualità. Non è solo un set di coltelli, è un elemento essenziale da cucina unico che migliora qualsiasi spazio di cottura."
+    ]
   },
   {
     "asin": "B0HGBT8HH7",
@@ -173,10 +247,10 @@
     "title": "Amazon Basics Set di coltelli Colorati, 12 Pezzi",
     "brand": "Amazon Basics",
     "price": {
-      "value": 27.18,
+      "value": 28.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -184,7 +258,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81Si6MCFPQL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/417EW+aVReL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -195,26 +269,39 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Le informazioni seguenti si applicano a ciascuna unità della confezione",
+      "Il set di 12 coltelli colorati è formato da 6 coltelli e 6 custodie proteggi lama abbinate; i coltelli includono: coltello da cucina, coltello taglierino, coltello Santoku, coltello da intaglio, coltello da chef e coltello da pane",
+      "Le lame durevoli in acciaio inossidabile rimangono affilate a lungo, per un uso sicuro ed efficiente",
+      "Speciale sistema di codificazione basato sui colori per una veloce identificazione del coltello e per ridurre il rischio di contaminazione incrociata durante la preparazione del cibo",
+      "Il rivestimento antiaderente colorato impedisce al cibo di attaccarsi alla lama, per un taglio più facile e veloce"
+    ],
+    "priceHistory": [
+      {
+        "value": 28.62,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00GIBKC3K",
     "category": "coltelli-da-cucina",
     "title": "Cuisinart C77SS-15PK Set di coltelli da 15 pezzi, in acciaio inox con ceppo",
     "brand": "Cuisinart",
-    "price": {
-      "value": 202.11,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 19942,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61QQopILMFL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31KJWTmJBGL._SL500_.jpg",
+    "features": [
+      "-Il set include un coltello da chef da 20cm, un coltello per affettare da 20cm, un coltello Santoku da 17,8cm, un coltello multiuso seghettato da 14cm,...",
+      "… un coltello da cucina da 9cm, un coltello da cucina ricurvo da 9cm, 6 coltelli da bistecca da 11,5cm, un affilacoltelli in acciaio da 20cm, un paio di forbici multiuso, un ceppo.",
+      "- Lame di qualità superiore in acciaio inossidabile ad alta percentuale di carbonio per precisione e accuratezza impareggiabili",
+      "- Lame di precisione che si assottigliano gradualmente, per un bordo sempre estremamente affilato e sottile"
+    ]
   },
   {
     "asin": "B076JGVRS2",
@@ -222,10 +309,10 @@
     "title": "Tramontina Set Coltelli in Acciaio Inox e Manici in Legno Castagno",
     "brand": "Tramontina",
     "price": {
-      "value": 40.77,
+      "value": 48.11,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.9,
@@ -233,6 +320,19 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71h2sldChQL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31KNS3fQdkL._SL500_.jpg",
+    "features": [
+      "Contenuto: Coltello per verdure e frutta 9 cm, coltello da cucina 15 cm, coltello da chef 18 cm, coltello per pane 18 cm",
+      "Set di coltelli 4 pezzi, ideale per l’uso quotidiano e per occasioni speciali in famiglia.",
+      "Lame in acciaio inox con trattamento termico, per un filo più resistente e tagli precisi.",
+      "Manici in legno trattato color castagno, eleganti e confortevoli.",
+      "Rivetti in alluminio, che garantiscono maggiore solidità e sicurezza durante l’uso."
+    ],
+    "priceHistory": [
+      {
+        "value": 48.11,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

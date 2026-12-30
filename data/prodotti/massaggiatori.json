@@ -7,8 +7,8 @@
     "price": {
       "value": 199,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71P43DjZDAL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Jnd7GDKuL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Efficacia",
@@ -29,7 +29,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "7 anni di garanzia: Grazie alla garanzia di 7 anni,potete essere sicuri che il vostro massaggiatore cervicale,è sempre a portata di mano.In caso di malfunzionamento, ripareremo o sostituiremo il Suo dispositivo.La tecnologia Tsugami integrata nel processo produttivo,rende il motore del nostro massaggiatore per schiena e collo durevole e potente.",
+      "Qualità superiore: Il principio brevettato della cerniera permette di rimuovere completamente le fodere sopra le testine massaggianti e di lavarle facilmente in lavatrice a 30°.Nella confezione sono incluse 2 fodere supplementari.Il panno igienico aggiuntivo con chiusura a velcro consente di praticare un massaggio rilassante anche alle piante dei piedi.",
+      "Tuo fisioterapista personale: Ideale per tutti coloro che conducono una vita sedentaria o sono sottoposti dallo stress quotidiano-impegnati nel settore IT,sportivi,studenti,casalinghe,guidatori.Portatelo in ufficio,viaggio,palestra.È possibile utilizzarlo su collo, schiena, spalle, braccia,cosce,gambe e piedi.Le sue dimensioni compatte sono adattabili per massaggiare sia donne che uomini.",
+      "Prodotto pluripremiato: Porta il sigillo di raccomandazione della Confederazione Tedesca degli Sport Olimpici \"DOSB\".Certificato e testato per compatibilità elettromagnetica TÜV SÜD (marchio di prova Z2 091698 0029 Rev.00 ).Massaggiatore muscolare per spalle Donnerberg è vincitore dei molti test comparativi,molti clienti soddisfati.Protezione contro il surriscaldamento e timer integrati.",
+      "Alleato contro dolori cervicali: Premendo il tasto giusto,aggiustate facilmente la velocità,la direzione di rotazione delle 8 sfere massaggianti, regolare la funzione di calore a infrarossi o attivare il massaggio a vibrazione.Calore a infrarossi migliora il flusso sanguigno, riduce la tensione muscolare, sciogliere i nodi più difficili e eliminare anche le peggiori contratture in tempi brevi."
+    ],
+    "priceHistory": [
+      {
+        "value": 199,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00BOYA2M2",
@@ -39,8 +52,8 @@
     "price": {
       "value": 87.86,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -48,7 +61,19 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/917g6ixXF4L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/513W+ewv+kL._SL500_.jpg",
+    "features": [
+      "Allevia i muscoli doloranti e tesi: i potenti nodi di massaggio tridimensionali con impasto profondo aiutano a rilassare i muscoli obsoleti e tesi. Cambia automaticamente direzione ogni minuto per imitare un massaggio shiatsu naturale. Allevia la tensione e l'affaticamento causati da stress, dolori post-allenamento e qualsiasi dolore corporeo innescato da attività fisica ripetitiva.",
+      "Versatile ed ergonomico: il cuscino massaggiatore compatto può essere trasportato ovunque e si adatta perfettamente al collo o alla schiena. Si adatta ai contorni del tuo corpo: parte superiore e bassa della schiena, addome, polpacci e cosce. Le cinghie regolabili si trovano sul retro del massaggiatore per aiutare a fissarlo alla tua sedia preferita.",
+      "Protezione contro il surriscaldamento e funzione di riscaldamento avanzata: lenisce i muscoli doloranti per favorire la circolazione sanguigna e può essere acceso/spento facilmente. Include un manicotto gratuito per ridurre l'intensità del massaggio e un adattatore per auto per rilassarsi e godersi i lunghi viaggi al lavoro o in auto.",
+      "Collegamento cablato e collegato: in una presa a muro o in una presa di corrente per accenderlo e funzionare. Il dispositivo di massaggio shiatsu per il collo NON è ricaricabile o wireless. L'adattatore elettrico approvato UL funziona con le spine elettriche 110-120V e 220-240V."
+    ],
+    "priceHistory": [
+      {
+        "value": 87.86,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07R9Z94CL",
@@ -88,8 +113,8 @@
     "price": {
       "value": 46.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -97,7 +122,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71INn0AhzTL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/416Z8rjdTPL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Sollievo",
@@ -108,26 +133,33 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Massaggio impasto profondo - 6 nodi di massaggio cervicale impastanti con rotazione automatica che cambiano ogni minuto tra senso orario e antiorario, che può simulare l'azione impastante di una persona reale, consentendo di raggiungere con precisione le aree doloranti e alleviare la tensione muscolare.",
+      "Luce rossa per il riscaldamento termostatico - Cuscino massaggiante è dotato di un avanzato sistema di riscaldamento rilassante, che può trasferire calore ai muscoli e penetrare nel tessuto cutaneo e favorire la circolazione sanguigna per alleviare il dolore muscolare.",
+      "Doppio uso per casa e auto - dotato di un adattatore per la casa e un adattatore per auto, molto adatto per l'uso a casa, in auto, in ufficio, ecc. La fascia elastica sul retro del massaggiatore per il collo rende facile e flessibile il fissaggio alla sedia.",
+      "Design alla moda con arco a W - il design compatto a forma di W rende questo massaggiatore shiatsu che si adatta perfettamente alle curve del tuo corpo, inclusi collo, gambe, braccia, vita, addome e spalle.",
+      "Sicurezza e protezione dal surriscaldamento - con protezione dal surriscaldamento e funzione di spegnimento automatico a 15 minuti, questo massaggiatore per la schiena personalizza una cura di massaggio intelligente per te e garantisce la tua sicurezza. È un'ottima scelta regalo per la tua famiglia e i tuoi amici."
+    ],
+    "priceHistory": [
+      {
+        "value": 46.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08CY3JB9L",
     "category": "massaggiatori",
     "title": "VOYOR-HEALTH Massaggiatore Cervicale Massaggiatore Collo e Spalle PJ100",
     "brand": "VOYOR-HEALTH",
-    "price": {
-      "value": 53.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 1307,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/617gPl2m0GL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Yui+ieNIL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rilassante",
@@ -138,45 +170,47 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Allevia il dolore muscolare - con 8 potenti nodi di massaggio shiatsu dei tessuti profondi, questo massaggiatore per collo e schiena aiuta ad alleviare il dolore muscolare, eliminare l'affaticamento e alleviare la rigidità muscolare del collo, della schiena e delle spalle. I nodi intelligenti per impastare a due vie ti offrono una comoda esperienza di massaggio senza fine, proprio come quella di una vera massaggiatrice.",
+      "Massaggio rilassante riscaldante - la funzione di riscaldamento della luce rossa incorporata ti dà il calore necessario per ottenere il massaggio più invitante, favorire una corretta circolazione sanguigna, aiutarti a rilassarti ancora di più e alleviare i dolori muscolari.",
+      "Intensità regolabile e controllo della direzione - questo massaggiatore per spalle ha 3 livelli di velocità (basso, medio e alto), quindi puoi personalizzare il dispositivo per fornire un massaggio adeguato. Il massaggiatore cambierà direzione da solo ogni minuto oppure puoi premere il pulsante di direzione per cambiare direzione. Non preoccuparti di addormentarti, il dispositivo si spegne automaticamente dopo 15 minuti.",
+      "Facile da usare ovunque e in qualsiasi momento - Goditi un massaggio rigenerante anche in viaggio con il nostro massaggiatore shiatsu. Viene fornito con un adattatore di alimentazione domestico e un adattatore per auto. È ottimo per la casa, l'ufficio, l'uso nel tuo veicolo, in viaggio e altro ancora. La rete traspirante a tre strati e la morbida pelle sintetica disperdono efficacemente il calore e riducono l'attrito tra la pelle e il massaggiatore.",
+      "Regalo perfetto per la tua famiglia e i tuoi amici - il pannello di controllo è semplice e facile da usare per gli anziani. Questo massaggiatore schiena e collo è un regalo perfetto per mamma, papà o amici."
+    ]
   },
   {
     "asin": "B08Z8GZGZY",
     "category": "massaggiatori",
     "title": "Medcursor Massaggiatore per piedi con calore, impastatore profondo",
     "brand": "Medcursor",
-    "price": {
-      "value": 75.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 3155,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/91AFTdA7LmL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51uwtq6REqL._SL500_.jpg",
+    "features": [
+      "Massaggia i tuoi piedi, rilassa la mente e il corpo: massaggia le piante dei piedi, i talloni e le dita dei piedi come un massaggiatore professionale per i piedi. Funziona meglio quando viene selezionata la funzione di massaggio a impasto profondo, che ti consente di rilassarti completamente dopo una giornata intensa.",
+      "Design semplice ed elegante e facile da pulire: il design semplice ed elegante sembra tessuto e utilizza materiale PU di alta qualità per rendere il dispositivo facile da pulire. Se l'acqua o il succo cadono accidentalmente su di loro, usa semplicemente un panno per pulirlo.",
+      "Molteplici impostazioni di massaggio: puoi regolare le modalità di massaggio combinando impastamento profondo, funzione di calore e due livelli di intensità che possono essere adattati alle tue preferenze personali. Per favore, smetti di usarlo se ti senti a disagio.",
+      "Comoda funzione di calore: può ridurre efficacemente la tensione muscolare, alleviare il dolore ai piedi e creare un effetto massaggio rilassante. Puoi accenderlo o spegnerlo con il semplice tocco di un pulsante.",
+      "Copertura del vano piedi rimovibile: la copertura del vano piedi con cerniera può essere facilmente rimossa, pulita e riattaccata per motivi igienici. C'è anche un timer integrato di 15 minuti che spegne automaticamente il massaggiatore."
+    ]
   },
   {
     "asin": "B07HKVPLMR",
     "category": "massaggiatori",
     "title": "Snailax Sedile Massaggiante con Calore",
     "brand": "Snailax",
-    "price": {
-      "value": 122.5,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 3017,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/91VBYerXuML._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41sEPzzvMfL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Efficacia",
@@ -187,26 +221,34 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "MASSAGGIO ALLA SCHIENA SHIATSU CON CALORE Il sedile massaggiante shiatsu presenta 4 nodi di massaggio shiatsu che viaggiano su e giù rilassando tutta la schiena. 3 zone di massaggio per le vostre scelte: schiena piena, I nodi Shiatsu ha la funzione di calore opzionale aggiungono un calore comodo per alleviare il dolore muscolare.",
+      "MASSAGGIO ROTANTE ALLA SCHIENA CON LARGHEZZA REGOLABILE Il massaggio schiena morbido rotolante lungo la colonna vertebrale combatte la tensione muscolare e offre un rilassamento rilassante su tutta la schiena, e con la larghezza regolabile dei nodi del massaggio per adattarsi al corpo. MASSAGGIO SEDILE VIBRAZIONE -I 2 livelli di intensità regolabili offrono un comodo massaggio a fianchi e cosce.",
+      "PROTEZZIONE DI SICUREZZA Il seduta massaggiante elettronico hanno un dispositivo di protezione dal surriscaldamento, non devono preoccuparvi della sicurezza; Se vi addormentano durante la poltrona massaggiante ha funzionato, il dispositivo si spegne automaticamente dopo il tempo impostato (5, 10 o 15 minuti).",
+      "ERGONOMICO E MULTIFUNZIONE Il massaggiatore elettrico con design ergonomico può anche essere ampiamente usato come massaggiatore per tutto il corpo, massaggiatore per collo, massaggiatore per spalle, massaggiatore per schiena, massaggiatore per glutei o massaggiatore per cosce; Il massaggiatore schiena è un buon regalo per signore, signori, amici e genitori.",
+      "Il regalo perfetto: goditi un massaggio estremamente rilassante e distendi tutto il corpo. Regali ideali per mamma e papà, regali perfetti per donne e uomini, regali per il Giorno del Ringraziamento e per Natale."
+    ]
   },
   {
     "asin": "B0G42RZVYY",
     "category": "massaggiatori",
     "title": "Nekteck Massaggiatore Shiatsu per piedi con calore",
     "brand": "Nekteck",
-    "price": {
-      "value": 89.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 2526,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71e8MEMI7lL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41NQf9A5+hL._SL500_.jpg",
+    "features": [
+      "【Massaggiatore per piedi multifunzione con diversi parametri】: goditi diversi modi di massaggio predefiniti, la funzione di calore e l'intensità di compressione dell'aria regolabile. È possibile selezionare o personalizzare in base alle proprie preferenze personali È accuratamente progettato per colpire i punti riflessi del piede e i punti di massaggio per migliorare il benessere dei vostri piedi",
+      "Tecnologia di compressione dell'aria integrata: dispone di 2 livelli di intensità regolabili che stimoleranno la circolazione sanguigna su suole e piedi Funziona meglio se combinato con il massaggio Shiatsu profondo dei piedi per rafforzare i tessuti muscolari e ridurre la rigidità muscolare, permettendoti di rilassarti completamente dopo una giornata impegnativa",
+      "【Funzione di calore lenitivo】: la macchina di massaggio dei piedi Nekteck è dotata di una funzione di riscaldamento a infrarossi per alleviare i muscoli tesi e stressati. Il calore che apporta è sicuro per la pelle ed è molto confortante, soprattutto quando fa freddo Può essere acceso o disattivato manualmente",
+      "【Nodi del ginocchio profondo】: i rulli da massaggio per i piedi imitano le tecniche di massaggio e i movimenti di un massaggiatore professionista poiché offrono una pressione efficace sulle piante dei piedi che allevierà notevolmente il dolore ai piedi e le tensioni muscolari dopo una giornata di lavoro faticosa",
+      "Copriscarpe rimovibile: le maniche dei piedi sono traspiranti e rimovibili per la pulizia e il lavaggio per i piedi igienici Puoi lavarlo tutte le volte che desideri per evitare sporco e odori; non ha telecomando. Non adatto alle persone molto sensibili alla pressione e all'impasto"
+    ]
   },
   {
     "asin": "B0DW7ZVQM3",
@@ -214,10 +256,10 @@
     "title": "FIT KING Pressoterapia per Casa, Massaggiatore Gambe",
     "brand": "FIT KING",
     "price": {
-      "value": 83.35,
+      "value": 110.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -225,26 +267,33 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81xXk7tjt+L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41qkcR6Y7oL._SL500_.jpg",
+    "features": [
+      "[Sistema Professionale di Massaggio a Compressione]: Il massaggiatore FT-012A utilizza una tecnologia dinamica ad aria compressa per creare un massaggio rigenerante, simulando il piacevole effetto del massaggio manuale. Offre un rilassamento muscolare profondo ma delicato, senza il disagio o i dolori causati dai massaggiatori meccanici tradizionali.",
+      "[Massaggio Avanzato 360° per Gambe]: 4 potenti camere d'aria avvolgono piedi, polpacci e cosce per una terapia compressiva completa - dalle dita dei piedi alle cosce! Migliora la circolazione, riduce il gonfiore, scioglie le tensioni muscolari e accelera il recupero post-allenamento. Ideale contro gambe pesanti e vene varicose.",
+      "[Intensità Regolabile]: 3 programmi di massaggio + 3 livelli di intensità (Debole/Medio/Forte). Personalizza la pressione per un massaggio rilassante o profondo. Spegnimento automatico dopo 20 minuti (sicuro per anziani). Consultare il medico in caso di gravi patologie circolatorie.",
+      "[Taglia Regolabile + 2 Estensioni]: Adatto a tutti! Include 2 cinturini estensibili (fino a 72 cm di polpaccio e 102 cm di coscia). Perfetto per condivisione familiare.",
+      "[A Chi è Indicato?]: Sportivi: Recupero muscolare rapido; Lavoratori d'ufficio/autisti: Allevia rigidità da sedentarietà; Anziani: Contrasta ritenzione idrica; Problemi circolatori: Aiuta contro gambe senza riposo, formicolii."
+    ],
+    "priceHistory": [
+      {
+        "value": 110.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B083BTRKV9",
     "category": "massaggiatori",
     "title": "Snailax Massaggiatore per piedi con calore",
     "brand": "Snailax",
-    "price": {
-      "value": 49.98,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 2102,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71QGl-+E9cL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41S0sQl6-HL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Efficacia",
@@ -256,6 +305,13 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Massaggiatore per piedi e schiena 2 in 1: Il massaggiatore per piedi multiuso Snailax è progettato ergonomicamente con nodi di massaggio shiatsu flessibili per offrire un massaggio completo delle dita dei piedi per la guarigione, sollievo dal dolore e sollievo dal dolore ai piedi, può essere utilizzato anche come massaggiatore per la schiena per alleviare il mal di schiena",
+      "Lavabile e facile da pulire: una fodera rimovibile e lavabile consente al massaggiatore plantare di evitare l'avvolgimento della polvere, fornisce un massaggio delicato e il comfort; questo massaggiatore per piedi riscaldato con pannello di controllo a 3 pulsanti, basta accendere, spegnere e regolare la modalità della macchina del piede toccando le dita dei piedi",
+      "Massaggio flessibile per adattarsi ai piedi: i nodi di massaggio flessibili forniscono un massaggio ai piedi per tutti i tipi di piedi; il massaggiatore rotante con 3 modalità opzionali e 3 livelli di intensità rivive i dolori di fascite plantare, neuropatia, dolore cronico; 2 cuscinetti antiscivolo aggiuntivi possono regolare l'altezza del massaggiatore plantare",
+      "Calore terapeutico: il massaggiatore per piedi Snailax con 2 livelli di riscaldamento opzionali fornisce uno scaldapiedi riscaldato per alleviare i muscoli dei piedi stanchi e doloranti; la terapia del calore aiuta a la circolazione sanguigna, alleviare l'affaticamento del corpo e favorire un sonno",
+      "Regalo: il design piatto è adatto a persone con piedi grandi e piedi di qualsiasi dimensione per godersi questo massaggiatore elettrico per piedi; un regalo per mamma, papà, donna o uomo; per qualsiasi motivo, se non sei soddisfatto dei massaggiatori elettrici per piedi Snailax"
+    ]
   }
 ]

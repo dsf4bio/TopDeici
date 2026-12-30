@@ -4,12 +4,12 @@
     "category": "smart-speaker",
     "title": "Echo Dot (modello 2022) Altoparlante intelligente Wi-Fi",
     "brand": "Amazon",
-    "image": "https://m.media-amazon.com/images/I/712+m-NrXVL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31vCC58q4-L._SL500_.jpg",
     "price": {
-      "value": 34.99,
+      "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -26,19 +26,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "SUONO RICCO E AVVOLGENTE: goditi un’esperienza audio migliorata con voci più nitide e bassi più profondi per un’esperienza Echo Dot immersiva.",
+      "MUSICA E PODCAST: ascolta musica, audiolibri e podcast da Amazon Music, Audible, Apple Music, Spotify e molto altro, tramite wi-fi o Bluetooth.",
+      "FELICE DI AIUTARTI: chiedi ad Alexa le previsioni del tempo, di impostare dei timer, di rispondere alle tue domande o semplicemente raccontarti barzellette.",
+      "LA TUA CASA, GESTITA IN TUTTA COMODITÀ: controlla con la voce i dispositivi per Casa Intelligente compatibili e crea routine che si attivano grazie ai sensori integrati di movimento o di temperatura interna.",
+      "MIGLIORI INSIEME: sincronizza più dispositivi Echo compatibili o associa Fire TV per la massima esperienza visiva."
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C2S2J7JP",
     "category": "smart-speaker",
     "title": "Amazon Echo Spot Sveglia intelligente con audio di quali",
     "brand": "Amazon",
-    "image": "https://m.media-amazon.com/images/I/61xowGLYZtL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31358d5XlsL._SL500_.jpg",
     "price": {
-      "value": 49.99,
+      "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -58,19 +71,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "ECHO SPOT: un'elegante sveglia intelligente con Alexa e un suono potente. Ideale per svegliarsi, rilassarsi e molto altro.",
+      "SVEGLIA INTELLIGENTE PERSONALIZZABILE: guarda l’ora, il meteo, i titoli delle canzoni a colpo d’occhio, controlla i dispositivi per Casa Intelligente e molto altro. Inoltre, puoi personalizzare lo schermo selezionando lo stile e il colore dell’orologio.",
+      "SUONO POTENTE E DINAMICO: goditi un suono ricco, con voci nitide e bassi profondi. Prova a chiedere ad Alexa di riprodurre musica, podcast e audiolibri dai tuoi servizi di streaming preferiti, come Amazon Music, Apple Music, Spotify e altri. Visualizza il titolo del brano e tocca lo schermo per controllare la riproduzione.",
+      "INIZIA LA TUA GIORNATA IN TRANQUILLITÀ: imposta una routine con Alexa per svegliarti dolcemente con la musica e le luci soffuse. Controlla l’ora e i tuoi promemoria a colpo d’occhio o chiedi ad Alexa le previsioni del tempo.",
+      "LA TUA CASA GESTITA IN TUTTA COMODITÀ: controlla i dispositivi per Casa Intelligente compatibili. Chiedi ad Alexa di accendere le luci o tocca lo schermo per regolare la luminosità."
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BXLJ936Z",
     "category": "smart-speaker",
     "title": "Sonos Era 300 Smart speaker con audio spaziale, Wi-Fi, B",
     "brand": "Sonos",
-    "image": "https://m.media-amazon.com/images/I/71Z9S5x0+WL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/217iP+jkeDL._SL500_.jpg",
     "price": {
       "value": 439,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -91,6 +117,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Black"
+    ],
+    "priceHistory": [
+      {
+        "value": 439,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 549,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -98,12 +137,12 @@
     "category": "smart-speaker",
     "title": "Sonos Move 2 Speaker portatile wireless con Wi-Fi, Bluet",
     "brand": "Sonos",
-    "image": "https://m.media-amazon.com/images/I/71khoXVhFiL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/114rRQl0AtL._SL500_.jpg",
     "price": {
-      "value": 399,
+      "value": 374.25,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -120,6 +159,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Suono eccezionale da entrambi i lati. La nuova architettura acustica con due tweeter invece di un solo tweeter garantisce un migliore palcoscenico Hi-Fi. Le voci cristalline e la riproduzione precisa di ogni strumento nei canali sinistro e destro, ti sentirai come se fossi a un concerto dal vivo.",
+      "Suono ricco e dettagliato. Il woofer sintonizzato con precisione si trova in un alloggiamento sigillato e offre bassi profondi, dinamici e puri grazie all'elaborazione avanzata del segnale digitale.",
+      "Perfettamente abbinato all'ambiente. La sintonizzazione automatica TrueplayTM utilizza i microfoni del Move 2 e analizza l'acustica individuale della stanza per ottimizzare continuamente il suono. In questo modo potrai sempre godere di una perfetta esperienza audio, ovunque ti trovi o cosa giochi.",
+      "Più del doppio della durata della batteria. Goditi un audio raddoppiato rispetto alla generazione precedente. Tutti gli aggiornamenti acustici sono coordinati tra loro e migliorano le prestazioni, così potrai goderti l'audio per almeno 24 ore con una sola ricarica.¹",
+      "Suono potente all'aperto. Grazie all'impugnatura integrata puoi portare il Move 2 ovunque tu vada. Il design estremamente robusto resiste facilmente a schizzi, pioggia, sporco, umidità e sole. I materiali ammortizzanti proteggono il design in caso di cadute."
+    ],
+    "priceHistory": [
+      {
+        "value": 374.25,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 499,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -127,31 +183,44 @@
     "category": "smart-speaker",
     "title": "WiiM Sound Lite Smart Speaker, Altoparlante Wireless Multi",
     "brand": "WiiM",
-    "image": "https://m.media-amazon.com/images/I/71+cHnDguJL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31eQvg4UlOL._SL500_.jpg",
     "price": {
-      "value": 215,
+      "value": 269,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
       "count": 224,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Audio Hi-Res, Messo a Ppunto da Esperti – Goditi lo streaming Hi-Res fino a 24-bit/192 kHz, alimentato da un amplificatore da 100W di picco, un woofer da 4\" con cono in carta e due tweeter a cupola in seta da 1\", per medi naturali, alti morbidi e una chiarezza che riempie la stanza.",
+      "Più Intelligente in Oogni Ambiente – La tecnologia AI RoomFit ottimizza il suono in base al tuo spazio e al posizionamento: bassi bilanciati, voci pulite e dettagli coinvolgenti, ovunque tu lo colloci.",
+      "Aperto per Natura – Riproduci tramite l’app WiiM Home o trasmetti direttamente con Google Cast, Spotify/TIDAL/Qobuz Connect, Alexa Cast, DLNA, Roon/LMS; unisciti ai gruppi multi-room WiiM, Google Cast e Alexa.",
+      "Pronto per Stereo e Cinema – Abbina due unità per un vero stereo L/R; aggiungi WiiM Sub Pro per bassi più profondi e controllati oppure combinalo con componenti WiiM compatibili come canale centrale o surround per un’esperienza home-theater immersiva.",
+      "Controllo Semplificato – Gestisci facilmente la riproduzione e le impostazioni tramite l’app WiiM Home, i comandi vocali con Alexa o Google Assistant (con dispositivi compatibili) e i pulsanti fisici sullo speaker—design essenziale, senza schermo né telecomando."
+    ],
+    "priceHistory": [
+      {
+        "value": 269,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C7XHY6YS",
     "category": "smart-speaker",
     "title": "Amazon Echo Show 15 (Ultimo modello) Schermo intelligent",
     "brand": "Amazon",
-    "image": "https://m.media-amazon.com/images/I/51YRXvW+8SL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21OVY6Yw0YL._SL500_.jpg",
     "price": {
-      "value": 219.99,
+      "value": 379.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -172,19 +241,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "TI PRESENTIAMO IL NUOVO ECHO SHOW 15: uno straordinario schermo intelligente Full HD da 15,6’’ (1080p), perfetto per la tua cucina e per visualizzare ancora più contenuti. Utilizza i widget personalizzati per pianificare al meglio la tua giornata, guardare le tue serie TV preferite su Fire TV, con un audio potente e dinamico. Inoltre puoi effettuare videochiamate con un’immagine migliore grazie allo zoom 3.3x e al grandangolo.",
+      "PERSONALIZZA L’HOMEPAGE DELLO SCHERMO: visualizza tutti i tuoi widget preferiti, come calendari, liste di cose da fare, meteo, foto e molto altro.",
+      "TUTTO L’INTRATTENIMENTO CHE AMI, IN UN UNICO POSTO: con Fire TV integrata, l’intrattenimento illimitato è sempre a portata di mano. Accedi ai tuoi contenuti preferiti su Prime Video, Netflix, YouTube e molte altre app (potrebbe essere necessario un abbonamento). Telecomando Fire TV incluso. In più, ora puoi aggiungere velocemente un dispositivo per riprodurre musica con Contenuti Attivi - inizia a far suonare una canzone in cucina, poi aggiungi il soggiorno e la camera da letto mentre l'ascolti.",
+      "IL CENTRO DELLA TUA CASA INTELLIGENTE: controlla i tuoi dispositivi intelligenti tramite la dashboard Casa Intelligente con un comando vocale o con pochi tocchi. Accendi le luci del soggiorno in tutta facilità o controlla le videocamere in diretta, per monitorare quello che succede in casa.",
+      "INCORNICIA I TUOI RICORDI PREFERITI: migliora la tua casa e la tua giornata trasformando la schermata iniziale in un’elegante cornice digitale con i tuoi ricordi preferiti. Seleziona i tuoi scatti e invita amici e familiari a condividerli."
+    ],
+    "priceHistory": [
+      {
+        "value": 379.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CDW6GQY6",
     "category": "smart-speaker",
     "title": "Amazon Echo Show 21 (Ultimo modello) Fantastico schermo",
     "brand": "Amazon",
-    "image": "https://m.media-amazon.com/images/I/61EmLyv8IbL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31eHh214qlL._SL500_.jpg",
     "price": {
-      "value": 399.99,
+      "value": 549.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -205,20 +287,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "IL NOSTRO SCHERMO INTELLIGENTE PIÙ GRANDE: uno straordinario schermo intelligente Full HD da 21’’ (1080p), con integrazione Fire TV e Alexa, perfetto per la tua cucina e per visualizzare ancora più contenuti. Utilizza i widget personalizzati per pianificare al meglio la tua giornata, guardare i tuoi contenuti preferiti, con un audio potente e dinamico e uno streaming HD immersivo. Inoltre puoi effettuare videochiamate con audio e immagini nitidi, zoom 3.3x e grandangolo.",
+      "PERSONALIZZA TUTTO IL TUO SCHERMO: l'ampio schermo da 21” ti permette di aggiungere i tuoi widget preferiti, come calendari, liste della spesa, meteo e altro alla schermata iniziale, per tenerli sempre in vista.",
+      "TUTTO L’INTRATTENIMENTO CHE AMI, IN UN UNICO POSTO: con Fire TV integrata, l’intrattenimento illimitato è sempre a portata di mano. Accedi ai tuoi contenuti preferiti su Prime Video, Netflix, YouTube e molte altre app (potrebbe essere necessario un abbonamento). Telecomando Fire TV incluso. In più, ora puoi aggiungere velocemente un dispositivo per riprodurre musica con Contenuti Attivi - inizia a far suonare una canzone in cucina, poi aggiungi il soggiorno e la camera da letto mentre l'ascolti.",
+      "IL CENTRO DELLA TUA CASA INTELLIGENTE: controlla i tuoi dispositivi intelligenti tramite la dashboard Casa Intelligente con un comando vocale o con pochi tocchi. Accendi le luci del soggiorno in tutta facilità o controlla le videocamere in diretta, per monitorare quello che succede in casa.",
+      "INCORNICIA I TUOI RICORDI PREFERITI: migliora la tua casa e la tua giornata, trasformando la schermata iniziale in un’elegante cornice digitale con i tuoi ricordi preferiti. Seleziona i tuoi scatti e invita amici e familiare a condividerli."
+    ],
+    "priceHistory": [
+      {
+        "value": 549.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BXLLX7NQ",
     "category": "smart-speaker",
     "title": "Sonos Era 100 Smart speaker con Wi-Fi, Bluetooth, Amazon",
     "brand": "Sonos",
-    "image": "https://m.media-amazon.com/images/I/619SmYo+h6L._AC_SL500_.jpg",
-    "price": {
-      "value": 199,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/21EGyhVkCoL._SL500_.jpg",
     "rating": {
       "average": 4.4,
       "count": 1519,
@@ -238,44 +327,77 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Qualità audio superiore. L'architettura acustica di nuova generazione con un processore più veloce del 47% garantisce una separazione stereo precisa, mentre i midrange più grandi del 25% offrono bassi ancora più profondi.",
+      "Compatto e versatile. Puoi posizionare questo altoparlante ovunque tu voglia ascoltare la musica. Il design compatto si adatta perfettamente alla tua libreria, al piano della cucina, alla scrivania o al comodino.",
+      "Riproduci contenuti di qualsiasi servizio e da qualsiasi dispositivo. Trasmetti tutti i tuoi servizi preferiti tramite Wi-Fi. Collega un dispositivo Bluetooth premendo un pulsante. Collega facilmente un giradischi o un'altra sorgente audio con un cavo AUX e l'adattatore di ingresso Sonos.",
+      "Installazione facile e veloce. Dal disimballaggio all'esperienza sonora unica, ci vogliono solo pochi minuti. Basta collegare il cavo di alimentazione, collegare il tuo smartphone o tablet al Wi-Fi e aprire l'app Sonos.",
+      "Caratteristiche esclusive di Sonos per un suono di livello successivo. Goditi musica gratuita, contenuti originali e migliaia di stazioni radio live da tutto il mondo con Sonos Radio. Controlla facilmente il tuo sistema Sonos con la tua voce, proteggendo la tua privacy e i tuoi dati personali. Ottieni anche l'accesso a nuove funzionalità e servizi tramite aggiornamenti software regolari..Votazione automatica."
+    ]
   },
   {
     "asin": "B0FPCRL83F",
     "category": "smart-speaker",
     "title": "WiiM Sound Smart Speaker Con Audio Hi-Res, WiFi E Touchscr",
     "brand": "WiiM",
-    "image": "https://m.media-amazon.com/images/I/71MR3ERKgCL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41VJpMyuitL._SL500_.jpg",
     "price": {
-      "value": 279,
+      "value": 349,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 258,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Tocca Ciò Che Ascolti – Il display rotondo da 1,8″ mostra copertina, orario e brano e offre controllo immediato: play/pausa, salto traccia, sorgenti, Quick EQ e preset, senza bisogno del telefono.",
+      "Potenza Hi-Res, Suono Preciso – Fino a 24-bit/192 kHz, amplificatore da 100 W di picco, woofer da 4″ in carta e doppi tweeter a cupola in seta da 1″ per medi naturali, alti morbidi e suono che riempie la stanza.",
+      "Calibrazione AI RoomFit – Un solo tocco ottimizza il suono per l’ambiente: bassi bilanciati, voci chiare e dettagli coinvolgenti ovunque lo posizioni.",
+      "Aperto Per Design – Riproduci tramite l’app WiiM Home o trasmetti direttamente con Google Cast, Spotify/TIDAL/Qobuz Connect, Alexa Cast, DLNA, Roon/LMS; unisci gruppi multi-room WiiM, Google Cast o Alexa.",
+      "Stereo E Pronto Per Il Cinema – Associa due altoparlanti per un vero stereo L/R; aggiungi WiiM Sub Pro per bassi più profondi o abbina componenti WiiM compatibili come canale centrale (center) o surround per un’esperienza home theater immersiva."
+    ],
+    "priceHistory": [
+      {
+        "value": 349,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0GMKJ31QC",
     "category": "smart-speaker",
     "title": "Amazon Echo Dot (ultimo modello), altoparlante intelligent",
     "brand": "Amazon",
-    "image": "https://m.media-amazon.com/images/I/61ncoTPcO4L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21oiRTj6FKL._SL500_.jpg",
     "price": {
-      "value": 54.99,
+      "value": 104.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 110,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Progettato per adattarsi alla tua vita: goditi voci nitide e suoni bilanciati, una casa connessa e l'aiuto personalizzato di Alexa+, tutto in un Echo Dot abbastanza compatto per integrarsi in ogni stanza.",
+      "Progettato per Alexa+: chiacchiera in modo naturale, passa liberamente da un argomento all'altro e goditi un’esperienza personalizzata con centinaia di servizi e la tua Casa Intelligente, il tutto in base alle tue preferenze. Acquista un Echo Dot e passa all'Accesso Anticipato ad Alexa+ senza costi aggiuntivi. Al termine dell'Accesso Anticipato, Alexa+ sarà inclusa con Prime.",
+      "Suono brillante per l’ascolto di ogni giorno: ascolta musica, podcast e audiolibri con audio nitido, suoni bilanciati e bassi 1,5 volte più potenti rispetto al precedente Echo Dot.",
+      "Il primo Echo Dot con Hub Casa Intelligente: connetti e controlla centinaia di dispositivi intelligenti, tra cui luci, tapparelle e molti altri. Crea routine personalizzate con Alexa+ usando solo la tua voce. Estendi il wi-fi con l’integrazione eero.",
+      "Sincronizza ogni stanza: associa il tuo Echo Dot a un altro dispositivo Echo Dot per un audio stereo oppure ad altri dispositivi Echo compatibili per sincronizzare la musica in tutta la casa o fare annunci da una stanza all’altra."
+    ],
+    "priceHistory": [
+      {
+        "value": 104.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

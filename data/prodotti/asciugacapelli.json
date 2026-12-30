@@ -5,10 +5,10 @@
     "title": "Parlux Alyon Asciugacapelli Professionale, Nero Opaco",
     "brand": "Parlux",
     "price": {
-      "value": 133.25,
+      "value": 129.55,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51wJz-BRXBL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ePd-59-ML._SL500_.jpg",
     "opinions": {
       "positive": [
         "Leggerezza",
@@ -29,7 +29,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "CAPELLI LUCIDI E MORBIDI. La tecnologia professionale agli ioni AIR IONIZER TECH e il rivestimento interno in ceramica lasciano i capelli lucidi, morbidi ed eliminando l'effetto elettrostatico.",
+      "ASCIUGATURA RAPIDA. Il perfetto equilibrio tra quantità d'aria emessa e calore di Parlux ALYON massimizzano le prestazioni, riducendo notevolmente i tempi di asciugatura.",
+      "PROFESSIONALE E DURATURO. La qualità dei componenti, il motore professionale e la potenza da 2250 watt permettono un'elevata resa anche nell'utilizzo domestico. Il sistema cattura capelli HAIR FREE SYSTEM raccoglie i capelli mantenendo più pulito l’apparecchio, preservandone quindi l’efficienza e l’operatività nel tempo.",
+      "SISTEMA CATTURA CAPELLI HAIR FREE SYSTEM. Raccoglie i capelli mantenendo più pulito l’apparecchio, preservandone quindi l’efficienza e l’operatività nel tempo.",
+      "IL PHON PIU' AMATO DAI PARRUCCHIERI. Parlux, realtà Italiana, in 40 anni, diventata grande nel mondo. E' diventata il riferimento per i parrucchieri e per le donne più esigenti"
+    ],
+    "priceHistory": [
+      {
+        "value": 129.55,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00IBDVTSU",
@@ -37,10 +50,10 @@
     "title": "Remington Asciugacapelli Professionale 2300W",
     "brand": "Remington",
     "price": {
-      "value": 26.9,
+      "value": 37.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -48,7 +61,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81t+LaQpAIL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41xc400f2AL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -62,26 +75,33 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Asciugacapelli AC potente e durevole da 2300 watt per risultati di parrucchiere",
+      "il generatore di ioni produce il 90% in più di ioni (rispetto allo standard Remington asciugacapelli) Riduce l'elettricità statica, permette ai capelli di asciugarsi più velocemente e fornisce una lucentezza senza pari",
+      "3 impostazioni di riscaldamento e 2 ventole separate, flusso d'aria di 130 km/h, impostazione a freddo reale per il fissaggio dello styling, peso dell'articolo 1,2 chilogrammi",
+      "Ugello styling da 7 mm per uno styling preciso, ugello styling da 11 mm per un'asciugatura rapida, diffusore per corpo e volume extra",
+      "Gancio per appendere il filtro dell'aria facile da pulire staccabile Cavo da salone da 3 m"
+    ],
+    "priceHistory": [
+      {
+        "value": 37.88,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01KLXFBVI",
     "category": "asciugacapelli",
     "title": "Remington Asciugacapelli Professionale 2400W",
     "brand": "Remington",
-    "price": {
-      "value": 29,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 17530,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/717JDoe3nkL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41g8k+W062L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza",
@@ -95,7 +115,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Generatore di ioni, con 90% di ioni in più per capelli luminosi e liberi dall'effetto crespo",
+      "Tecnologia optiheat per acconciature più durature",
+      "Style shot ottimizza la temperatura",
+      "Tre temperature e due velocità",
+      "Griglia posteriore rimovibile e facile da pulire"
+    ]
   },
   {
     "asin": "B0D7J5NJ2R",
@@ -103,10 +130,10 @@
     "title": "ghd air, Asciugacapelli Professionale a Ioni, Potenza 2100 W, Nero",
     "brand": "ghd",
     "price": {
-      "value": 100.59,
+      "value": 115.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -114,7 +141,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71PwlTQJAXL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41OdMUoTBhL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Asciugatura",
@@ -127,6 +154,21 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "L’asciugacapelli professionale ghd Air è caratterizzato da una tecnologia a ioni che riduce l'effetto crespo e permette di realizzare un look da salone in breve tempo. Il suo potente motore professionale da 2.100W e il filtro removibile creano un getto d'aria ad alta pressione per un'asciugatura più rapida.",
+      "Regola la temperatura e la potenza del phon ionico in base alle tue esigenze, e grazie al beccuccio professionale piatto potrai ottenere un'asciugatura da salone, qualsiasi sia il tuo tipo di capello.",
+      "Design ergonomico e maneggevole sia per le persone destre che mancine. Inoltre, il cavo professionale lungo 3 metri permette una maggiore facilità d'uso ovunque ti trovi."
+    ],
+    "priceHistory": [
+      {
+        "value": 115.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 159,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -134,19 +176,13 @@
     "category": "asciugacapelli",
     "title": "Faszin Asciugacapelli Professionale 110.000 RPM Ionico Leggero",
     "brand": "Faszin",
-    "price": {
-      "value": 69.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 955,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61dtkBD6O-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41pn77slxpL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Leggerezza",
@@ -157,7 +193,14 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Potente flusso d'aria da 50 m/s, asciugatura 3 volte più rapida?L'asciugacapelli Faszin è dotato di un motore brushless ad alta velocità da 110.000 giri/min e lame in alluminio ultraleggere, che forniscono un potente flusso d'aria fino a 50 m/s, asciugando i capelli lunghi fino alle spalle in 3 minuti",
+      "Solo 69 dB, solo 330 g di peso? I motori brushless riducono il livello di rumore a meno di 69 dB e sono quindi meno dirompenti negli ambienti domestici e dei saloni. L'asciugacapelli da viaggio è ultraleggero a 330 g, ideale per i parrucchieri",
+      "Asciugacapelli con 200 milioni di ioni per una finitura brillante? L'asciugacapelli agli ioni rilascia 200 milioni di ioni negativi/cm³, che rendono i capelli più lucenti del 42%, più lisci del 48% e riducono l'effetto crespo",
+      "12 modalità di asciugatura, asciugacapelli con display LED? 4 livelli di calore precisi (temperatura naturale/57 °C/80 °C/110 °C), 3 livelli di velocità e 1 pulsante di raffreddamento: l'asciugacapelli professionale è adatto a tutti i tipi di capelli e vari scopi di styling",
+      "3 ugelli magnetici per ogni stile? 3 ugelli magnetici girevoli a 360° facilitano la regolazione dell'angolazione. 1 diffusore per ricci più visibili, 1 concentratore styling per uno styling preciso, 1 bocchetta lisciante per capelli lisc"
+    ]
   },
   {
     "asin": "B01D8Y5XGA",
@@ -195,10 +238,10 @@
     "title": "Remington Asciugacapelli Professionale 2400 W",
     "brand": "Remington",
     "price": {
-      "value": 34.9,
+      "value": 44.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -206,7 +249,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61+AcMDIyvL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41DC+cXon9L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza",
@@ -219,19 +262,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Asciugacapelli AC da 2.400 watt potente e di lunga durata per risultati da parrucchiere, flusso d'aria a 150 km/h, 3 livelli di riscaldamento e 2 livelli di ventilazione separati",
+      "Tecnologia OPTIheat per risultati di styling di lunga durata* (*24 ore, risultati di styling di lunga durata testati in test di laboratorio), filtro dell'aria rimovibile e facile da pulire",
+      "Pulsante Stile: impostazione del calore migliorata che fornisce il calore ottimale dove è necessario, impostazione del freddo reale per fissare lo styling, anello per appendere e cavo lungo 3 m da salone",
+      "3 accessori: bocchetta per styling PROluxe per una distribuzione ottimizzata del calore, bocchetta per styling da 7 mm per uno styling preciso, diffusore",
+      "Il generatore di ioni produce il 90% di ioni in più**: riduce l'elettricità statica e fornisce una brillantezza senza precedenti (**rispetto all'asciugacapelli Remington standard)"
+    ],
+    "priceHistory": [
+      {
+        "value": 44.98,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07R6HFNSJ",
     "category": "asciugacapelli",
     "title": "Parlux 3200 Plus Asciugacapelli Professionale, Colore Nero",
     "brand": "Parlux",
-    "image": "https://m.media-amazon.com/images/I/512X8g2uFJS._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31Nhd5WUMxS._SL500_.jpg",
     "price": {
-      "value": 91.3,
+      "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -249,19 +305,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "RESTYLING TECNOLOGICO Parlux 3200 Plus è la rivisitazione tecnologica di un classico Parlux. Design accattivante e performance migiorate consentono di ottenere acconciature ideali.",
+      "ASCIUGATURA OTTIMALE PER TUTTI I TIPI DI CAPELLI. Il Parlux 3200 Plus permette di asciugare tutti i tipi di capelli, con particolare attenzione verso i capelli fini e con poco volume.",
+      "PROFESSIONALE & DURATURO. I componenti di alto livello permettono un'elevata resa per poter lavorare ininterrottamente sia negli ambienti domestici che nei migliori saloni ad alti livelli di prestazioni.",
+      "NUOVO CONCETTO DI ASPIRAZIONE Il restyling tecnologico effettuato su questo modello comprende un nuovo concetto di aspirazione che permette di avere maggiore portata d'aria e potenza incrementata per asciugare più velocemente i capelli.",
+      "IL PHON PIU' AMATO DAI PARRUCCHIERI. Parlux è una realtà tutta Italiana, con oltre 40 anni di storia, diventata grande nel mondo. E' diventata il riferimento per i parrucchieri e per le donne più esigenti"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B084QXY478",
     "category": "asciugacapelli",
     "title": "ghd helios, Asciugacapelli Professionale Leggero, Potenza 2200 W",
     "brand": "ghd",
-    "image": "https://m.media-amazon.com/images/I/71-vUcNJa4L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41p0ooS3FnL._SL500_.jpg",
     "price": {
-      "value": 171.75,
+      "value": 155.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -282,6 +351,21 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "ghd Helios è l’asciugacapelli professionale con motore brushless, che genera un flusso d'aria da 120 km/h grazie alla tecnologia Aeroprecis, riducendo drasticamente il tempo di asciugatura, e rendendo i capelli molto più lucenti",
+      "Grazie alla tecnologia a Ioni e Aeroprecis, il flusso d'aria è concentrato e uniforme, con effetto anticrespo",
+      "Per 24 ore di voluminosità utilizza l'asciugacapelli ghd Helios con la mousse ghd body goals - total volume foam"
+    ],
+    "priceHistory": [
+      {
+        "value": 155.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 229,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -289,18 +373,31 @@
     "category": "asciugacapelli",
     "title": "Asciugacapelli Ionico 180,000 RPM Phon Capelli Professionale 500 Milio",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/71OqEbZQ42L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41f61tJrkuL._SL500_.jpg",
     "price": {
-      "value": 62.99,
+      "value": 75.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
       "count": 160,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "【Motore Brushless ad Alta Velocità, Asciugatura Rapida】 Il nostro phon capelli professionale è dotato di un motore brushless da 180.000 giri/min, superando gli asciugacapelli tradizionali. Asciuga capelli lunghi e folti in meno di 5 minuti, riducendo l’esposizione al calore. Questo phon garantisce risultati professionali a casa, ideale per mattine frenetiche.",
+      "【Tecnologia Ionica e Controllo Termico Intelligente】 Questo phon capelli utilizza 500 Milioni di ioni negativi per ridurre il crespo e l’elettricità statica, lasciando i capelli lisci e luminosi. Il phon è dotato di un sistema di controllo termico intelligente NTC (160 volte/sec) per evitare surriscaldamenti, proteggendo capelli danneggiati e colorati.",
+      "【12 Modalità Adatte a Tutti i Tipi di Capelli, con Display LED】 L’asciugacapelli integra un pratico schermo LED che visualizza in tempo reale temperatura e velocità selezionate, per un controllo intuitivo e preciso. Offre 4 livelli di temperatura e 3 di velocità (12 combinazioni totali). Grazie alla funzione aria fredda istantanea, fissi la pettinatura in pochi istanti. La modalità alternata di caldo e freddo ti permette di asciugare rapidamente i capelli riducendo al contempo i danni da calore. Che tu abbia capelli lisci, ricci, fini o folti, questo phon capelli si adatta perfettamente alle tue esigenze.",
+      "【Leggero, Silenzioso e Duraturo】 Questo phon pesa solo 468g, ergonomico e compatto per viaggi. Grazie alla riduzione del rumore a 9 strati, il livello è sotto i 59 dB. Realizzato con materiali resistenti, l’asciugacapelli garantisce oltre 1000 ore di funzionamento.",
+      "【Accessori Magnetici e Manutenzione Semplice】 Il phon capelli professionale include ugello concentratore, diffusore (magnetici, facili da cambiare). Dotato di una rete filtrante precisa da 0,18 mm per prevenire efficacemente l'ingresso di detriti fini. Filtro rimovibile per pulire facilmente la polvere."
+    ],
+    "priceHistory": [
+      {
+        "value": 75.79,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

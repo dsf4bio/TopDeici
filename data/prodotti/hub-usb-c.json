@@ -5,10 +5,10 @@
     "title": "Anker Nano Hub USB C 8 in 1, Hub per Doppio Monitor 4K@60Hz",
     "brand": "Anker",
     "price": {
-      "value": 27.99,
+      "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61T2Ie1fVOL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41g03Cj1w5L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -29,6 +29,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Espandi la tua connettività con 8 porte in 1: Include porta USB-C upstream (85W, 10 Gbps), ingresso PD USB-C (100W), porta dati USB-C (10 Gbps), 2 porte dati USB-A (10 Gbps), 2 uscite HDMI 4K@60 Hz e lettori di schede SD/TF 3.0.",
+      "Lavora su due schermi in 4K: Collega fino a due monitor esterni con una risoluzione 4K@ a 60 Hz, ideale per multitasking ed editing. Funziona con dispositivi Windows dotati di porta USB-C con supporto DP 1.4 e DSC 3:1. (Nota: i sistemi macOS replicherannoduplicheranno l'immagine sui monitor esterni. L'uscita video è gestita solo dalle porte HDMI. Le porte USB non supportano l'uscita video.)",
+      "Velocità di 10 Gbps su ogni porta USB: Goditi trasferimenti di file veloci tramite tutte le porte USB-A e USB-C. (Nota: queste porte supportano solo il trasferimento dati e non supportano la ricarica o l'uscita video. Per prestazioni ad alta velocità è richiesto un cavo compatibile da 10 Gbps.)",
+      "Mantieni il tuo laptop sempre carico: Grazie alla ricarica pass-through da 85W, puoi lavorare e ricaricare il tuo portatile contemporaneamente con un unico cavo. (Nota: richiede un alimentatore PD da 100W non incluso; 15W sono riservati per l'hub.)",
+      "Ampia compatibilità: Supporta connessioni USB-C full-function, USB4 e Thunderbolt. Compatibile con Windows 10/11, ChromeOS e laptop che supportano Modalità DP Alt Mode e Power Delivery. (Nota: su macOS, entrambi i monitor esterni mostreranno contenuti identici. Questo dispositivo non è compatibile con Linux.)"
+    ],
+    "priceHistory": [
+      {
+        "value": 35.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -37,10 +54,10 @@
     "title": "VENTION Hub USB C PD 100W, 6 in 1 Docking Station, HDMI 4K@30HZ",
     "brand": "VENTION",
     "price": {
-      "value": 30.26,
+      "value": 30.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -48,7 +65,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61vrAnwbsUL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31mjEk4fQuL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Versatilità",
@@ -57,7 +74,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Dati superveloci: utilizza l'hub USB 3.0 per sincronizzare i dati a velocità incredibili fino a 5 Gbps, abbastanza veloce da trasferire un film HD in pochi secondi.",
+      "Grande espansione: trasforma una delle porte USB del tuo computer in quattro con questo hub USB. (Supporta la ricarica!)",
+      "Facile da installare: plug and play, collegabile a caldo.",
+      "【Più leggero e sottile】Progettato in modo intelligente per essere il più sottile possibile, consentendoti di massimizzare il prezioso spazio di lavoro o di viaggiare con facilità.",
+      "Ampia compatibilità: compatibile con Windows 10, 8, 7, Vista, XP, Mac OS x 10.6-10.12 o versioni successive, Linux 2.6.14 o versioni successive."
+    ],
+    "priceHistory": [
+      {
+        "value": 30.79,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DY1BD3T2",
@@ -65,10 +95,10 @@
     "title": "UGREEN Revodok Pro 108 Hub USB C 8 in 1 Docking Station Multiporta",
     "brand": "UGREEN",
     "price": {
-      "value": 25.49,
+      "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -76,7 +106,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71kRRJy15cL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41T9T-dslXL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -87,7 +117,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "[ 8 in 1 Extension ] Questo hub USB C dispone di 1 porta HDMI 4K@60Hz, 2 porte USB-C 3.2 10Gbps, 1 porta USB-A 3.2 10Gbps, 1 porta USB-A 3.0 5Gbps, 1 porta di ricarica USB-C 100W Power Delivery, 2 slot per schede SD e TF. Un consiglio: la porta USB-C dell'host (computer/tablet/telefono) deve supportare la modalità DP Alt per poter utilizzare la porta HDMI e deve supportare DP1.4 per 4K@60Hz.",
+      "[ Collegare un Secondo Schermo 4K ] L'hub USB C HDMI supporta la risoluzione fino a 4K@60Hz (retrocompatibile con 4K@30Hz, 2K@144Hz/120Hz/60Hz, 1080P@240Hz/120Hz/60Hz, ecc.) e HDCP/HDR, per catturare ogni dettaglio chiaro. È possibile duplicare o estendere il display a un secondo schermo più grande. Ideale per le presentazioni in ufficio con un proiettore o per guardare film sul grande schermo a casa.",
+      "[ Trasferimento Dati Veloce 10Gbps ] L'hub USB C 10Gbps è dotato di 3 porte dati USB 3.2 Gen 2 (2*USB-C e 1*USB-A) che supportano una velocità di trasferimento dati di 10Gbps, 2 volte più veloce dell'USB 3.0 e 20 volte più veloce dell'USB 2.0. Perfette per collegare il disco rigido, il lettore di schede o la chiavetta USB, consentendo di trasferire file di grandi dimensioni in pochi secondi. Nota: queste porte dati non supportano l'uscita del segnale video e la ricarica.",
+      "[ Lettore di Schede SD TF e PD 100W Carica ] L'hub USB C è dotato di due slot per schede SD/TF con una velocità di trasferimento massima di 170 MB/s. Inoltre, questo dock USB C fornisce una potenza di ricarica fino a 85W (collegato al caricatore da 100W, l'hub consuma 15W) tramite la porta di ricarica USB-C PD. Nota: 1. questa porta PD non supporta il trasferimento di dati e segnali video. 2. Il caricatore da 100W e il cavo di ricarica non sono inclusi.",
+      "[ Forte Compatibilità ] L'adattatore USB C HDMI è compatibile con MacBook Pro (M5/M4/M3/M2/M1, Max/Pro, 2026 - 2016), MacBook Air (M5/M4/M3/M2/M1, 2026 - 2018), MacBook Neo, Mac mini M4, Surface Pro 13''/12''/11/10/9, iPad Pro 2025 - 2018, iPad Air 2026 - 2020, iPad mini 2024/2021, Galaxy Tab S11/S10 Ultra, iPhone 18 Pro/ iPhone 18 Pro Maxo/iPhone 17 Serie, Galaxy S26/ S26 Ultra/ S25/ S25 Ultra, Steam Deck, Switch, ROG Ally, Legion Go, ecc. Incompatibile con iPhone 16e/17e e Switch 2."
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B087QZVQJX",
@@ -95,10 +138,10 @@
     "title": "Anker Hub USB C 8 in 1 100W, Adattatore PowerExpand",
     "brand": "Anker",
     "price": {
-      "value": 29.99,
+      "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -106,7 +149,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71zuiK5poRL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41fGFEsawXL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Connettività",
@@ -120,7 +163,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "I punti di forza di Anker: oltre 50 milioni di clienti soddisfatti. Ricarica con Anker.",
+      "Maggiore connettività: trasforma l'ingresso USB-C del tuo MacBook Pro in 8 potenti porte in pochi secondi. Con USB-C Power Delivery, HDMI, Ethernet, USB-A e SD/micro SD avrai tutto in uno.",
+      "Ottima qualità dell'immagine: goditi un vivido streaming video 4 K a 60 Hz con la porta HDMI e un trasferimento dati veloce tramite USB-C e USB-A fino a 10 Gbps.",
+      "Power Delivery: compatibile con USB-C Power Delivery per una ricarica pass-through ancora più veloce fino a 85 W.",
+      "Contenuto della confezione: un hub dati PowerExpand 8 in 1 USB-C PD 10 Gbps, manuale di istruzioni (lingua italiana non garantita)."
+    ],
+    "priceHistory": [
+      {
+        "value": 36.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B093FKT9BF",
@@ -128,10 +184,10 @@
     "title": "UGREEN Revodok Hub USB C Ethernet Gigabit 7 in 1 Docking Station",
     "brand": "UGREEN",
     "price": {
-      "value": 27.06,
+      "value": 35.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -139,7 +195,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71oaJLsifAL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41phbQ0sXKL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -154,6 +210,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "[ Hub USB C HDMI 4K 60Hz ] Questo hub HDMI USB C supporta la risoluzione fino a 4K 60Hz, specchia o estendi lo schermo con la porta HDMI su HDTV, proiettore, monitor per la trasmissione di video e audio. Nota: per raggiungere 4K 60Hz, il tuo computer deve supportare DP1.4, come Macbook Pro/ Macbook Air M2 M1, iPad Pro 2021, iPad Air 2022. (NOTA IMPORTANTE: per funzionare correttamente, la porta USB C del dispositivo deve supportare l'uscita video).",
+      "[ Hub USB 3.0 e Lettore di Schede SD TF ] Le porte USB 3.0 di questo docking station usb c supportano la connessione di un massimo di 3 dispositivi periferici come mouse, tastiera e disco rigido, con velocità di trasferimento fulminee fino a 5 Gbps. Il lettore di schede supporta velocità fino a 104 MB/s e può leggere o scrivere due schede contemporaneamente, ovvero può utilizzare 3 periferiche USB e 2 schede contemporaneamente e trasferire file tra di loro.",
+      "[ RJ45 Gigabit Ethernet ] Oltre alla porta hdmi, all'hub e al lettore di schede, questo hub usb c ethernet è inclusa anche una porta RJ-45. Si collega facilmente al router tramite cavo di rete e dispone di una connessione Gigabit. Ti offrirà un modo efficiente per aggiungere una porta di rete ethernet e aggiornare dalla connessione WIFI a Gigabit 1000Mbps.",
+      "[ Ricarica USB C PD 100W ] Questo adattatore macbook air è dotato del chip integrato di ultima generazione, l'hub USB-C può caricare il tuo laptop fino a 100W e fornire potenza extra per più periferiche a bassa potenza. Non preoccuparti più che la batteria del tuo dispositivo si scarichi.",
+      "[ Compatibilità Universale ] Questo hub è perfetto per dispositivi dotati di porta USB C che supporta l'uscita video, compatibile con MacBook Pro (2026 - 2019), MacBook Air (2026 - 2020), MacBook Neo, Mac Mini M4, Surface Pro 13''/12''/11/10/9, iPad Pro (2025 - 2018), iPad Air (2026 - 2020), iPhone 18 Pro/iPhone 18 Pro Max/iPhone 17 Serie/iPhone 16 Serie/iPhone 15 Serie, Galaxy S26/ S26+/ S26 Ultra/ S25/ S25+/ S25 Ultra, Steam Deck, ecc. Incompatibile con iPhone 17e/16e e Switch 2."
+    ],
+    "priceHistory": [
+      {
+        "value": 35.54,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.49,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -162,10 +235,10 @@
     "title": "Baseus Nomos Air 12 in 1 Docking Station 2 Monitor per Windows",
     "brand": "Baseus",
     "price": {
-      "value": 65.99,
+      "value": 92.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -173,7 +246,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71dNQHw9p-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ti2Jqe7AL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -186,6 +259,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "[Docking Station 12 in 1] Di' addio al disordine dei cavi e dai il benvenuto alla semplicità con la nostra docking station all-in-one! Dotata di due HDMI 4K, 6 porte USB e altro ancora, questa potente stazione di lavoro consolida il tuo spazio di lavoro, offrendo al contempo una connettività impeccabile per tutti i tuoi dispositivi.",
+      "[Doppio Display 4K per la Massima Produttività] La docking station con doppio monitor trasforma il tuo spazio di lavoro con straordinarie immagini 4K su due schermi. Che tu stia lavorando a progetti complessi o analizzando dati complessi, scopri display ultra nitidi e vivaci che portano la tua produttività a nuovi livelli.",
+      "[Modalità Innovativa di Risparmio Energetico Intelligente] Quando sei fuori casa, premi semplicemente il pulsante in alto per 2 secondi per attivare questa modalità e il dock per laptop disconnetterà in modo intelligente tutte le porte tranne la porta PD, mantenendo il laptop carico, offrendoti tranquillità e potenza di lunga durata",
+      "[Potente Ricarica PD da 100W] Il caricatore non è incluso. Mantieni i tuoi dispositivi alimentati tutto il giorno con la nostra alimentazione intelligente da 100 W. La nostra docking station USB distribuisce in modo intelligente l'alimentazione in base ai dispositivi connessi, garantendo una ricarica rapida, efficiente e sicura ogni volta.",
+      "[Trasferimento Dati a 10Gbps Ultraveloce] Semplifica il tuo flusso di lavoro con un trasferimento dati a 10 Gbps ultraveloce. Trasferisci file di grandi dimensioni in pochi secondi e goditi prestazioni fluide e senza ritardi, perfette per l'editing video, il rendering 3D e le attività più impegnative."
+    ],
+    "priceHistory": [
+      {
+        "value": 92.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -194,10 +284,10 @@
     "title": "UGREEN Hub USB C, HDMI 4K@60Hz, Ethernet 1000Mbps, PD 100W, 2 USB 3.0",
     "brand": "UGREEN",
     "price": {
-      "value": 51.51,
+      "value": 32.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -205,7 +295,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61kTbrhBglL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41h4XGDGbOL._SL500_.jpg",
+    "features": [
+      "[ Hub 5 IN 1 ] UGREEN hub USB C estende 1 * RJ45 Ethernet, 1 * HDMI 4K@60Hz, 2 * USB 3.0 e 1 * USB C PD carica rapida 100W. Plug e play per espandere le capacità del tuo computer, tablet o smartphone dotato di una porta USB C o Thunderbolt 3.",
+      "[ 4K@60Hz ] Trasmetti in streaming facilmente video HD dallo schermo a una TV, monitor o proiettore tramite una porta HDMI. Supporta risoluzione la risoluzione fino a 4K@60Hz, supporta anche HDR, può facilmente godere di video di qualità cristallina su uno schermo più grande.",
+      "[ Ethernet 1000Mbps ] La porta RJ45 supporta velocità di rete fino a 1000 Mbps e retrocompatibile con 10/ 100 Mbps, si dispone di un accesso web più veloce per riunioni di gruppo e giochi online.",
+      "[ 100W Power Delivery ] UGREEN adattatore USB C dispone di una porta di alimentazione USB C che consente di alimentare rapidamente il computer fino a 95W ( 5W per la stabilità del hub ) mentre utilizzando tutte le altre funzioni dell'hub.",
+      "[ Veloce Trasferimento ] 2 Porte USB 3.0 supportano velocità fino a 5 Gbps, 10 volte più veloci di USB 2.0, retrocompatibile con USB 2.0, progettato per trasferire un gran numero di file in pochi secondi. È possibile collegare una tastiera, un disco rigido esterno o altri dispositivi USB A al laptop USB C."
+    ],
+    "priceHistory": [
+      {
+        "value": 32.58,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07BFJSYFM",
@@ -213,10 +316,10 @@
     "title": "Plugable USB 3.0 Docking Station Orizzontale Doppio Monitor per Windows",
     "brand": "Plugable",
     "price": {
-      "value": 104.99,
+      "value": 127.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -224,7 +327,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61TjqsnhK5L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41P9DAi0SwL._SL500_.jpg",
+    "features": [
+      "Espandibilità flessibile Questa docking station USB C offre espandibilità flessibile collegandosi al laptop tramite un singolo cavo USB 3.0 o USB C incluso, offrendo doppie uscite video, Gigabit Ethernet cablato, jack per cuffie e microfono da 3,5 mm, nonché due porte USB 3.0 e Quattro porte USB 2.0.",
+      "I doppi monitor HD supportano doppi display HDMI fino a 1920X1200 con frequenza di aggiornamento di 60 Hz anche se il computer supporta solo un'uscita come un Mac M1, M2 o M3. La seconda uscita può supportare display HDMI, Dvi o VGA con adattatori inclusi",
+      "Compatibilità Docking station per laptop compatibile con Windows 11, 10, 8.X, 7, Macos 10.14 e Chromeos 100.X o versioni successive. Installazione del driver Plug And Play tramite Windows Update Installazione manuale del driver su Macos. Il dock non carica il PC host",
+      "Utilizzo consigliato Per l'uso con software Web e di produttività. Avere uno schermo per la tua email e uno schermo per i tuoi fogli di calcolo. Non consigliato per i giochi. Connessioni DisplayPort non supportate. Non supporta HDCP.",
+      "Copertura di 2 anni, supporta ogni prodotto collegabile, inclusa questa docking station, è coperta da difetti per 2 anni"
+    ],
+    "priceHistory": [
+      {
+        "value": 127.51,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DSJ5ZH8F",
@@ -232,10 +348,10 @@
     "title": "UGREEN Docking Station Hub USB C con Supporto per Mac Mini M4 M5 Pro M6",
     "brand": "UGREEN",
     "price": {
-      "value": 59.99,
+      "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -243,7 +359,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51uvxEMqFgL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31qCory5lgL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -256,6 +372,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "[ Progettato per Mac Mini M4/M4 Pro/M5 Pro/M6 ] Questa docking station amplia il Mac Mini con 10 porte aggiuntive per la massima produttività: alloggiamento M.2 SSD NVMe, 3*USB-A 10Gbps, 2*USB-C 10Gbps, 2*USB-A 5Gbps, lettore di schede SD/TF, 1*USB-C IN 5V. Funge anche da supporto per il Mac Mini M6, per tenere organizzata la scrivania.",
+      "[ Espansione dello Storage ] Mac Mini M4 Dock supporta l'installazione di SSD M.2 (solo NVMe e PCIe), supporta una velocità di trasferimento dati teorica fino a 10Gbps e una capacità massima di 8TB, compatibile con i formati 2230/ 2242/ 2260/ 2280, consentendo di espandere in modo flessibile la capacità di storage e di accedere ai dati più velocemente. Perfetto per i professionisti che devono archiviare e modificare grandi quantità di dati. Nota: l'unità SSD non è inclusa.",
+      "[ Estensione USB Multiporta ad Alta Velocità ] La docking station Mac Mini M5 Pro è dotata di 3 porte USB-A 10Gbps, 2 porte USB-C 10Gbps, 2 porte USB-A 5Gbps, design multiporta per soddisfare le esigenze di una trasmissione efficiente dei dati. Perfetta per il collegamento a periferiche come tastiere, mouse, unità esterne, ecc.",
+      "[ Lettore di Schede SD/TF ] Questa docking station USB C è dotata di un lettore di schede SD e TF (170 MB/s), ideale per fotografi e creatori di contenuti che necessitano di un accesso rapido a foto o file multimediali.",
+      "[ Compatto, Elegante, Perfetto ] Progettata per adattarsi all'estetica del Mac Mini, questa combinazione di supporto e hub è compatta e la forma ad arco 1:1 si integra perfettamente con il Mac Mini. L'apertura posteriore del supporto consente di accedere direttamente con la punta delle dita al pulsante di accensione senza dover spostare il computer. Un cuscinetto in silicone antiscivolo sul fondo assicura un posizionamento stabile del dispositivo."
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -264,10 +397,10 @@
     "title": "Baseus Hub USB C 10Gbps Adattatore USB 3.2 con Gigabit Ethernet",
     "brand": "Baseus",
     "price": {
-      "value": 27.74,
+      "value": 34.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -275,7 +408,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71-vGSzugrL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31MPYDL3xYL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -288,6 +421,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "⚡️Sblocca il trasferimento dati a 10Gbps: Il nostro hub USB C apre l'era della trasmissione a 10 Gbps con la porta dati USB-C e 2 porte dati USB-A, la velocità fulminea ti consente di avere un'esperienza estremamente fluida sia in ufficio che durante il trasferimento di video ad alta definizione e documenti di grandi dimensioni. La dock consente di dire addio all'attesa causata dalla vecchia versione della porta USB",
+      "✨️Sfizio visivo Ultra-Clear in 4K: L'adattatore USB C a HDMI 4K@60Hz consente di clonare o estendere il display, l'ultra-alta definizione ripristina veramente ogni immagine. La nostra dock USB-C ti consente di vivere un'esperienza simile a quella di un cinema a casa, e non dovrai più preoccuparti di vedere chiaramente report di dati intricati mentre lavori",
+      "⚡️Ethernet ad alta velocità Gigabit: Sei ancora tormentato da ritardi nelle videoconferenze e nel gioco a scatti? Il nostro adattatore Ethernet offre una connessione internet stabile e veloce. Che tu sia al lavoro da casa, giocando, in streaming o gestendo trasferimenti di dati voluminosi, questa porta Ethernet Gigabit ti impedirà di avere nuovamente problemi di ritardi di rete.",
+      "⚡️PD 100W Power Delivering: Massimo ingresso di potenza di 100W con la porta USB-C Power Delivery (PD), ti fornisce un'uscita fino a 85W. Elimina la fame della batteria e migliora le tue prestazioni in riunioni d'emergenza. Nota: l'adattatore di alimentazione e il cavo di ingresso non sono inclusi",
+      "✨️Pulsante Spegni Schermo con un Solo Clic: Basta un clic, nessun occhio può vederlo. Il pulsante \"Spegni schermo\" con un solo clic ti consente di spegnere rapidamente lo schermo esteso quando non desideri visualizzarlo senza influire sull'uso normale del tuo computer. La docking station USB-C protegge la tua privacy in modo più rapido e ti permette di risparmiare tempo nella connessione e disconnessione della docking station"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.39,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 36.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

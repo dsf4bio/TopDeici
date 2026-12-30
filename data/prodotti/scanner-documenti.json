@@ -5,10 +5,10 @@
     "title": "ScanSnap iX1600 Bianca - Scanner documenti per ufficio",
     "brand": "ScanSnap",
     "price": {
-      "value": 499,
+      "value": 545,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61dLYx1-qcL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/413589LIwNL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -25,45 +25,52 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Ideale per privati, famiglie o piccoli gruppi di lavoro per scansionare, organizzare e condividere i documenti con o senza PC o dispositivo mobile",
+      "Scansione semplificata di documenti, fatture, ricevute e biglietti da visita in PDF, PDF ricercabile, JPEG e molti formati modificabili tra cui Microsoft Excel e Word",
+      "Scanner Wi-Fi: Connettività wireless con il computer, con un dispositivo intelligente o direttamente con il servizio di storage su cloud preferito, ad esempio Evernote, Google Drive, Dropbox e molti altri ancora",
+      "Scansione su PC, Windows, Mac, macOS, iOS, dispositivi Android o sul cloud"
+    ],
+    "priceHistory": [
+      {
+        "value": 545,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08KKMYRBN",
     "category": "scanner-documenti",
     "title": "Doxie Pro - Scanner duplex per documenti e ricevute per casa e ufficio",
     "brand": "Doxie",
-    "price": {
-      "value": 607.85,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 623,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51pBoQpNTCL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/21c2wQLaA0L._SL500_.jpg",
+    "features": [
+      "[Veloce e potente] Scansioni di alta qualità di documenti, fatture, dichiarazioni, ricevute, rapporti, biglietti da visita, foto, disegni, schizzi, compiti in classe, compiti e molto altro ancora!",
+      "[Scansione fronte/retro] Scansioni fronte/retro nitide della carta fronte/retro, con funzioni come riconoscimento del testo, ritaglio automatico, rotazione e aumento del contrasto. Alimentatore di documenti pieghevole e slot di alimentazione diretta per carta spessa o delicata.",
+      "[Funziona dove lavori] Ingombro cablato compatto che rispetta lo spazio di casa, ufficio o ufficio. Misura 29,8 x 10,2 x 7,6 cm e pesa poco più di 3 libbre.",
+      "[Software No-Fuss] Il software intelligente di Doxie ha un'interfaccia intuitiva per importare, organizzare e inviare scansioni ad app come Dropbox, Evernote, OneNote e iCloud. Nessun driver complicato da installare.",
+      "[Soddisfazione Doxie leggendaria] Sosteniamo tutti i nostri prodotti con una garanzia di 1 anno e offriamo un supporto incredibilmente eccellente. Contattaci in qualsiasi momento per assistenza di esperti."
+    ]
   },
   {
     "asin": "B08QCRFWL6",
     "category": "scanner-documenti",
     "title": "Ricoh ScanSnap iX1400 Dokumentenscanner Duplex ADF USB",
     "brand": "Ricoh",
-    "price": {
-      "value": 364.11,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 373,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Q2WEJvKyL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31mFp5WkRoL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -74,7 +81,14 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "ScanSnap iX1400 Scanner documenti per ufficio - Fronte retro, Duplex, A4, ADF, USB3.2",
+      "ScanSnap iX1400 Scanner documenti per ufficio - Fronte retro, Duplex, A4, ADF, USB3.2",
+      "ScanSnap iX1400 Scanner documenti per ufficio - Fronte retro, Duplex, A4, ADF, USB3.2",
+      "ScanSnap iX1400 Scanner documenti per ufficio - Fronte retro, Duplex, A4, ADF, USB3.2",
+      "ScanSnap iX1400 Scanner documenti per ufficio - Fronte retro, Duplex, A4, ADF, USB3.2"
+    ]
   },
   {
     "asin": "B07G1S1FKW",
@@ -84,8 +98,8 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -93,7 +107,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/712jgOD-MTL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31gt-WLtOzL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -107,7 +121,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "INCREDIBILMENTE NITIDO, CON I DPI GIUSTI: Il CanoScan LiDE 400 acquisisce immagini fino a una risoluzione ottica massima di 4.800 x 4.800 dpi. Per la maggior parte dei documenti, 300 dpi offrono risultati eccellenti. Per scansioni fotografiche di alta qualità si consigliano 600 dpi. Funzioni intelligenti come la scansione automatica, Auto Document Fix e Auto Photo Fix garantiscono risultati precisi ogni volta.",
+      "DESIGN SALVASPAZIO: questo mini scanner è utilizzabile sia verticale che orizzontale, grazie al pratico supporto. Perfetto per la vita moderna, questo scanner pesa solamente 1,7 kg e racchiude una grande potenza in pochissimo spazio.",
+      "PRECISIONE MIGLIORATA: goditi una migliore precisione e un impressionante tempo di scansione di 8 secondi. Scansiona documenti voluminosi fino a 21 mm di spessore (come libri, riviste o altro) senza sforzo grazie al coperchio con doppio snodo a \"Z\".",
+      "SEMPLICE E FUNZIONALE: creare un PDF, fare una copia o inviare un file scansionato, è un gioco da ragazzi con i 5 pulsanti EZ one-touch. Vuoi risparmiare tempo? Un pulsante dedicato ti consente di creare un PDF multi-pagina senza nemmeno toccare il tuo computer.",
+      "CONNETTIVITÀ E COMPATIBILITÀ INTELLIGENTI: La connessione USB di tipo C (USB-C) rende la scansione veloce ed efficiente dal punto di vista energetico, senza bisogno di un alimentatore separato. Il CanoScan LiDE 400 è compatibile con Windows 11. Condividi subito le scansioni con i più diffusi servizi cloud, tra cui Gmail, Evernote, Dropbox e Google Drive, per semplificare il tuo lavoro."
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01DDLYK8K",
@@ -115,10 +142,10 @@
     "title": "Plustek Ephoto Z300 Scanner Sheetfeed",
     "brand": "Plustek",
     "price": {
-      "value": 199.99,
+      "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -126,7 +153,18 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/815YB2emf0L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41Inuk0AhHL._SL500_.jpg",
+    "features": [
+      "Interfaccia utente particolarmente intuitiva",
+      "Scansione ed elaborazione continua (fino a 10 immagini)",
+      "Numerosi strumenti di manipolazione delle immagini"
+    ],
+    "priceHistory": [
+      {
+        "value": 179.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B074PLQ21W",
@@ -134,10 +172,10 @@
     "title": "Epson Workforce DS-410 scanner A4 verticale",
     "brand": "Epson",
     "price": {
-      "value": 289.04,
+      "value": 305.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -145,7 +183,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Hkm00IajL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/412xS2IWLrL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -154,26 +192,33 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Lo scanner DS-410 offre una serie di preziosissime funzionalità per una scansione produttiva, compresa la tecnologia Paper Protection, che consente di proteggere gli originali e garantisce l’acquisizione di ogni pagina. Una serie di sensori LED particolari rileva se due fogli di carta vengono prelevati insieme, interrompendo il funzionamento e avvertendo l’utente. In fase di scansione, la protezione documenti previene gli errori di alimentazione e i danni potenziali arrestando automaticamente l’operazione in presenza di documenti inclinati o pinzati.",
+      "Il prodotto dispone di una funzionalità di alimentazione automatica, che garantisce una scansione rapida e semplice. Per iniziare la scansione è sufficiente inserire alcuni fogli, mentre l'alimentatore di documenti da 50 fogli semplifica la scansione di grosse risme di documenti.",
+      "DS-410 consente di gestire tutte le operazioni quotidiane degli uffici: si tratta di un prodotto di dimensioni compatte, dall’ingombro limitato sulla scrivania e adatto anche agli uffici più piccoli. Questo modello consente di eseguire scansioni con velocità fino a 26 ppm/52 ipm e di gestire carte di grammatura compresa fra 50 g/m² e 209 g/m². Inoltre, la modalità manuale A3 consente di effettuare acquisizioni occasionali di documenti originali di formato più ampio.",
+      "Lo scanner include il software Document Capture Pro 2.0 di Epson, che assicura una soluzione software semplice ma avanzata per la scansione, la separazione e l’instradamento di documenti in tutta l’azienda.",
+      "*Vedere epson.it/scannerfootnotes"
+    ],
+    "priceHistory": [
+      {
+        "value": 305.3,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09H2SS5K9",
     "category": "scanner-documenti",
     "title": "Fujitsu ScanSnap iX1300 Scanner ADF 600 x 600 DPI A4 Bianco ScanSnap",
     "brand": "Fujitsu",
-    "price": {
-      "value": 319,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 343,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71jiO3JZMpL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31mr0Ufp3UL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -182,7 +227,13 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Prodotto di marca originale.",
+      "Formato della carta (fino a): A4",
+      "Velocità di scansione (fino a): 30,0 ppm",
+      "Collegamenti: 1x USB Type B"
+    ]
   },
   {
     "asin": "B07KF78D57",
@@ -190,10 +241,10 @@
     "title": "Epson WorkForce ES-50 Scanner Portatile Compatto Leggero",
     "brand": "Epson",
     "price": {
-      "value": 97.99,
+      "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -201,7 +252,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/611zluh2+dL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31jYuA8d1ZL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -212,6 +263,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Scansione ovunque velocemente: grazie al suo design compatto e alla connettività USB, ES-50 può essere utilizzato con facilità praticamente ovunque; velocità di scansione monocromatico: 5,5 s/pagina e colore: 5,5 s/pagina (misurato con formato: A4 e risoluzione: 200 / 300 dpi)",
+      "Organizzazione ottima: ScanSmart è il software Epson per acquisire documenti praticamente ovunque secondo un processo step-by-step; i file possono essere salvati e inviati nei formati più comuni, tra cui PDF, JPEG, TIFF e molti altri; la scansione continua con alimentazione automatica velocizza il processo di acquisizione, mentre il sensore CIS consente una scansione immediata senza tempi di riscaldamento",
+      "Flessibilità: particolarmente affidabile, questo scanner è in grado di acquisire numerose tipologie di documenti e supporti, come ad esempio la carta da 35 a 270 g/m² e i supporti lunghi fino a 1,8 metri; formati carta Legal, Biglietti da visita, A4 (21.0x29,7 cm), A5 (14,8x21,0 cm), A6 (10,5x14,8 cm), A3 con funzione di stitching, A7 (7,4x10,5 cm), A8 (5,2 x 7,4 cm), B5 (17,6x25,7 cm), B6 (12,5x17,6 cm), Cartolina, Letter, Biglietti plastificati",
+      "Caratteristiche: funzione one touch, RGB colour dropout / enhance, salto pagine vuote, rimozione dei fori, elaborazione avanzata delle immagini, Impostazioni di scansione predefinite, segmentazione area automatica, correzione automatica inclinazione immagine, rilevamento automatico colore o B/N, ottimizzazione colore RGB, output immagine doppia (solo Windows), rotazione immagine automatica, ottimizzazione testo, miglioramento contorni, funzione di ritaglio avanzata per adattamento dimensioni automatico, eliminazione retinatura",
+      "Interfacce USB ad alta velocità, compatibile con le specifiche USB 2.0. Facile da utilizzare, configurare e trasportare, ES-50 è uno scanner compatto dotato di cavo USB per l'alimentazione tramite PC o laptop. Grazie a queste caratteristiche, è particolarmente adatto per l'installazione nei piccoli uffici o negli uffici domestici con poco spazio a disposizione che richiedono una soluzione semplice per la scansione"
+    ],
+    "priceHistory": [
+      {
+        "value": 109.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 153.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -219,19 +287,13 @@
     "category": "scanner-documenti",
     "title": "Brother DS740D, Scanner Portatile A4, 15 ppm, Scan Fronte/Retro Dual Cis",
     "brand": "Brother",
-    "price": {
-      "value": 145.29,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 1117,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51X132J10yL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21AuJzo8M-L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Praticità",
@@ -244,7 +306,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "VELOCITA': Scansione automatica Fronte/Retro fino a 15 pagine al minuto",
+      "DOCUMENTI: Scansione di documenti A4, ricevute e carte d'identità",
+      "ALIMENTAZIONE: diretta tramite porta USB 3.0",
+      "COMPATIBILITA': Windows e MacOS",
+      "FUNZIONALITA': Scanner ultra compatto e leggero per usi in mobilità, con scansione fronte e retro e autoalimentato tramite USB"
+    ]
   },
   {
     "asin": "B0928LV2XZ",
@@ -252,10 +321,10 @@
     "title": "CZUR Shine Ultra 13MP Scanner di Documenti",
     "brand": "CZUR",
     "price": {
-      "value": 176.84,
+      "value": 219,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -263,7 +332,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51qiIOqsU-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31LQNyy7U0L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Facilità d'uso",
@@ -277,6 +346,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Scansione avanzata di libri: Shine Ultra è dotato dell'algoritmo esclusivo di CZUR per appiattire le curve dei libri, senza necessità di premere o tagliare. Basta aprire e scansionare. Funzionalità avanzate includono ritaglio e correzione automatici, unione delle pagine, purificazione dello sfondo, filigrana, completamento intelligente delle pagine mancanti e video HD 1080P",
+      "Elaborazione versatile dei documenti: La serie CZUR Shine utilizza un design telescopico con altezza regolabile e autofocus, adatto per documenti A3/A4/A5. Ritaglio automatico per più carte. Scansiona facilmente libri, carte d'identità, ricevute, francobolli, codici QR e disegni dei bambini",
+      "Design portatile e flessibile: Lo scanner CZUR Shine adotta un design pieghevole, facile da riporre e trasportare. Include una luce LED superiore a regolazione continua. Molteplici opzioni di attivazione: scansione tramite software per PC, attivazione al cambio pagina, timer e pedale (incluso). Adatto per studi, uffici, biblioteche, aule e case",
+      "Tecnologia OCR leader del settore: Converte le immagini scansionate in PDF, PDF a doppio strato, Word, Excel e altri documenti modificabili o ricercabili. Formati di output supportati: JPG, PDF, Word, Excel, TIFF. Il scanner di libri CZUR supporta il riconoscimento di oltre 180 lingue",
+      "Imaging ad alta risoluzione: Shine Ultra è dotato di una fotocamera da 13 MP con tecnologia CMOS, con una risoluzione fino a 4160*3120. DPI di scansione: A4≈340, A3≈245. Compatibile con XP, Win7/8/10/11 (32/64 bit) e macOS 10.11+"
+    ],
+    "priceHistory": [
+      {
+        "value": 219,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

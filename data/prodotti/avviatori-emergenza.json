@@ -5,10 +5,10 @@
     "title": "NOCO Boost X GBX45 Avviatore Batteria 1250A - 6,5L Benzina e 4,0L Diesel",
     "brand": "NOCO",
     "price": {
-      "value": 142.14,
+      "value": 151.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/8130-0fqEAS._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41H2kqpU3oS._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -29,7 +29,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "POTENZA ESTREMA: 1250 A per far ripartire in pochi secondi un veicolo con la batteria a terra; adatto a motori a benzina fino a 6,5 L e diesel fino a 4,0 L.",
+      "ULTRASAFE 2.0: versione evoluta della protezione antiscintilla e contro l’inversione di polarità, con efficienza termica e gestione dell’energia migliorate per un uso sicuro e una lunga durata della batteria.",
+      "RICARICA ULTRARAPIDA: piena carica in soli 48 minuti con un alimentatore USB-C Power Delivery da 60 W (non incluso); anche con l’avviatore del tutto scarico, bastano 5 minuti di carica per un avviamento.",
+      "TIMER DI 60 SECONDI: la batteria lavora a una tensione più elevata per avviamenti più potenti; il timer interrompe l’erogazione 60 secondi dopo l’accensione per non disperdere energia, e ogni carica offre fino a sei avviamenti.",
+      "POWER BANK USB-C: porta USB-C Power Delivery bidirezionale da 60 W, per ricaricare l’avviatore e, quando serve, smartphone, tablet, laptop e altri dispositivi."
+    ],
+    "priceHistory": [
+      {
+        "value": 151.63,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09H729GKH",
@@ -37,10 +50,10 @@
     "title": "TOPDON JS2000Pro Booster Avviamento Auto",
     "brand": "TOPDON",
     "price": {
-      "value": 85.49,
+      "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -48,7 +61,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71dP2cO22PL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51obD2BgxIL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -61,6 +74,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "🔋 【2500A di Picco – Avvio in 3 Secondi】 Il starter batteria auto TOPDON JS2000 Pro eroga 2500A di corrente di picco per avviare batterie da 12 V fino a 8,0 L benzina e 6,0 L diesel in soli 3 secondi. Una singola carica consente fino a 35 avviamenti per auto, camion, moto, barche, tosaerba, ATV, SUV, motoslitte e altro ancora. Funziona in modo affidabile anche in condizioni climatiche estreme, garantendo partenze rapide e sicure.",
+      "🔋 【Funzione BOOST – Avvia la batteria scarica con un clic】La più grande innovazione del TOPDON JS2000 Pro è la modalità BOOST, che consente di avviare immediatamente una batteria completamente scarica. Assicurati che i morsetti siano collegati correttamente prima di premere il pulsante BOOST. Quando l’indicatore diventa verde fisso, puoi avviare il motore in modo sicuro e veloce anche con la batteria allo 0 %.",
+      "🔋 【Booster 3 in 1 & 16000 mAh】 TOPDON JS2000 Pro avviatore auto portatile combina avviatore di emergenza, powerbank e torcia LED in un unico dispositivo. Con una capacità reale di 16000 mAh/59,2 Wh, ingresso USB-C PD 18W, 2 porte USB (5V/3A e 5V/2A) e un’uscita DC (16,8 V/10 A), può ricaricare facilmente smartphone, tablet e dispositivi a 12 V. La torcia LED da 300 lumen con 3 modalità (luce fissa, SOS e strobo) è perfetta per emergenze e attività all’aperto.",
+      "🔋 【Sicuro e Affidabile】 Le pinze in rame offrono un’eccellente conducibilità elettrica e resistenza alla corrosione. Certificato UL2734, questo booster avviamento auto professionale integra 10 sistemi di protezione intelligente contro inversione di polarità, cortocircuiti, sovracorrenti, sovraccarichi, scarica eccessiva, surriscaldamento e temperature estreme, per garantire la massima sicurezza durante l’uso.",
+      "🔋 【Robusto e Resistente alle Intemperie】 La custodia EVA è leggera e facile da trasportare, protegge da urti e cadute. Con certificazione IP64, intervallo di temperatura operativa da -10 °C a 40 °C e guscio esterno rinforzato, il avviatore booster auto TOPDON JS2000 Pro è impermeabile, antipolvere, antiurto e adatto alle condizioni meteorologiche più difficili, come tempeste o bufere di neve."
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 113.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -69,10 +99,10 @@
     "title": "NOCO Boost GB150 Avviatore Batteria 3000A fino a 9,0L Benzina e 7,0L",
     "brand": "NOCO",
     "price": {
-      "value": 299,
+      "value": 282.29,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -80,7 +110,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71SDDwvgKtL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41po8XIiIGL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -93,6 +123,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "AVVIA BATTERIE SCARICHE: 3000 A di picco per far ripartire in pochi secondi un veicolo con la batteria a terra; fino a 80 avviamenti con una sola carica, su motori a benzina fino a 9,0 L e diesel fino a 7,0 L.",
+      "TECNOLOGIA ULTRASAFE: protezione brevettata antiscintilla e contro l’inversione di polarità, per un collegamento sicuro ai veicoli a 12 V anche con le pinze invertite per errore.",
+      "POWER BANK USB: ricarica smartphone, tablet e altri dispositivi USB; la porta 12 V da 15 A alimenta accessori a 12 V e permette di ricaricare l’avviatore dalla presa dell’auto in circa 3 ore, oppure via USB-C.",
+      "TORCIA LED INTEGRATA: luce da 500 lumen con sette modalità, tra cui SOS e strobo; utile per interventi sotto il cofano, emergenze stradali e situazioni al buio.",
+      "VOLTMETRO INTEGRATO: controlla la tensione della batteria del veicolo prima dell’avviamento; tecnologia al litio ad alta scarica in un formato portatile da 2,9 kg, da tenere sempre nel bagagliaio."
+    ],
+    "priceHistory": [
+      {
+        "value": 282.29,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 375.95,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -101,10 +148,10 @@
     "title": "WOLFBOX 4000A Booster Avviamento Auto, 10L Benzina o 10L Diesel, MV24",
     "brand": "WOLFBOX",
     "price": {
-      "value": 99.99,
+      "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -112,7 +159,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71AXBYZ3D0L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41bJw8GBg1L._SL500_.jpg",
+    "features": [
+      "Avviatore Batteria auto 88.8Wh e 4000A: Con una potente batteria da 88.8Wh, questo avviatore di batteria per auto è adatto per veicoli a 12V come auto, camion, barche e veicoli più grandi. Wolfpack ripristina efficacemente la potenza del tuo veicolo in situazioni di emergenza, supportando motori a benzina e diesel con una capacità inferiore a 10 litri.",
+      "Display LCD HD: Lo schermo LCD offre una presentazione chiara di tutti gli indicatori di stato per l'avviatore di batteria auto portatile. Puoi facilmente osservare la condizione attuale della tua fonte di alimentazione di emergenza, consentendo un accesso fluido a tutte le funzionalità.",
+      "Ricarica Rapida USB-C da 65W: Dotato di 1 porta Type-C da 65W in/out, 1 porta USB-A QC3.0, e fornito con un caricatore rapido PD65W, il nostro avviatore di batteria auto può essere completamente caricato in soli 1,3 ore. Equipaggiato con due porte di uscita, carica efficacemente vari dispositivi elettronici come telefoni, laptop e iPad, rendendolo una scelta perfetta per viaggi o campeggio.",
+      "Booster Avviamento Auto e Torcia LED: La funzione booster aiuta ad avviare il veicolo in condizioni di bassa tensione, e l'avviatore batteria auto è anche dotato di una torcia LED che include modalità SOS, strobo e luce alta. In situazioni di emergenza, può funzionare come il tuo dispositivo essenziale di emergenza.",
+      "IP64 e 10 Tipi di Protezioni: L'avviatore di batteria portatile, con una classificazione di protezione IP64, garantisce resistenza in ambienti difficili. Internamente, vanta 10 caratteristiche di sicurezza essenziali, tra cui protezione contro le scintille, protezione a basse temperature e protezione ad alte temperature."
+    ],
+    "priceHistory": [
+      {
+        "value": 129.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DQ54YKH9",
@@ -120,10 +180,10 @@
     "title": "TREKURE Avviatore Batteria Auto 7000A 16800mAh, Avviatore di Emergenza",
     "brand": "TREKURE",
     "price": {
-      "value": 37.99,
+      "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -131,7 +191,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71UHjBb++hL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51BY3EiLNkL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -143,7 +203,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Piccolo e Potente】A differenza di alcuni avviatori di emergenza pesanti e ingombranti, questo modello si adatta al vano portaoggetti e alla borsa del laptop, risultando facile da trasportare. Con una corrente di picco di 7000A, è in grado di avviare veicoli a 12V (fino a 9.0L benzina o 8.5L diesel), ed è adatto per auto, camion, motociclette, motoslitte, SUV, tosaerba, barche e altro ancora. Funziona anche in condizioni estreme, con un intervallo di tolleranza da -20°C a 60°C.",
+      "【Power Bank da 16800 mAh – Ricarica in movimento】 Funziona anche come avviatore di emergenza per auto da 16800 mAh e power bank portatile con uscita USB (5 V/2,1 A) per la ricarica rapida di smartphone, tablet e altri dispositivi. Compatto e leggero (0,3 kg), si adatta facilmente al vano portaoggetti ed è adatto agli aerei, perfetto per la ricarica in movimento e per le emergenze.",
+      "【4 Modalità di Luce LED】 L'avviatore per auto è dotato di 4 modalità di luce LED, che possono essere alternate tra illuminazione, lampeggio, SOS e modalità di avviso. È lo strumento perfetto per l'uso quotidiano, viaggi, attività all'aperto e situazioni di emergenza.",
+      "【10 Tipi di Sistemi di Protezione Intelligente】 Questo avviatore di emergenza con batteria power bank è dotato di un sistema di protezione intelligente. Il cavo intelligente incluso protegge contro cortocircuiti, surriscaldamento, sovratensione, sovraccarico, scarica profonda, sovracorrente e polarità inversa. I suoni di gocciolamento e i segnali luminosi lampeggianti indicano eventuali problemi, garantendo un funzionamento sicuro e affidabile.",
+      "【Pronto per qualsiasi sfida】 Costruito con un guscio impermeabile, antipolvere e antiurto, questo avviatore di emergenza per batteria per auto garantisce prestazioni affidabili anche nelle condizioni meteorologiche più difficili. Che piova, nevichi o sia polveroso, continua a funzionare in modo coerente, dandoti tranquillità in qualsiasi ambiente."
+    ],
+    "priceHistory": [
+      {
+        "value": 55.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B096ZWXT13",
@@ -153,8 +226,8 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -162,7 +235,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61t8I2zk0mL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/414Z6V+MZKL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -175,6 +248,22 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "【Standby prolungato per 12 mesi】: un'auto da 12 V completamente carica può essere avviata fino a 40 volte. Utilizziamo l'ultima versione di morsetti per rallentare l'autoscarica della batteria, consentendo all'avviatore di continuare a caricarsi fino a 12 mesi quando non è in uso. Inoltre, le sue dimensioni sono molto ridotte, il che lo rende facile da trasportare o da mettere in valigia.",
+      "【Ricarica comoda】: l'avviatore di emergenza per auto è in grado di ricaricarsi rapidamente ed è compatibile con QC3.0. Può essere utilizzato per telefoni cellulari, tablet, fotocamere o altri dispositivi elettronici. Se dimentichi spesso di portare il cavo di ricarica, questa batteria per auto è la scelta migliore.",
+      "【Morsetti intelligenti migliorati e aggiornat】]: la linea di collegamento intelligente di questo avviatore di emergenza è stata aggiornata con 8 tecnologie di protezione avanzate per inversione di polarità, cortocircuito, sovrascarica, sovratemperatura, sovracorrente, sovraccarico, sovratensione e sovraccarico. Utilizziamo il filo più lungo e più spesso, che ha una migliore conduttività e un intervallo di apertura più ampio. Grazie alla sua semplicità d'uso, vi libererà da ogni preoccupazione relativa a funzionamento improprio e scintille.",
+      "【Torcia LED a 4 modalità】: l'avviatore a batteria è dotato di una potente torcia LED con 4 modalità: illuminazione, luce stroboscopica e luce SOS, allarme che rappresentano un potenziale salvavita durante il campeggio, la pesca o i picnic. La garanzia è di due anni, quindi non dovrai preoccuparti di danni o altri problemi relativi al prodotto."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 54,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -182,38 +271,26 @@
     "category": "avviatori-emergenza",
     "title": "AstroAI P10 Booster Avviamento 5000A",
     "brand": "AstroAI",
-    "price": {
-      "value": 188.29,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 1711,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71evrx+gGzL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41qVHrZhdfL._SL500_.jpg"
   },
   {
     "asin": "B0FG3599DZ",
     "category": "avviatori-emergenza",
     "title": "Acmount Avviatore Batteria Auto",
     "brand": "Acmount",
-    "price": {
-      "value": 56.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 1411,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71ErYfTNZJL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41StWvg4xmL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -222,7 +299,14 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "🚗【 Avviamento Auto & 60 Avviamenti】Acmount W160 Booster Avviamento Auto con picco di corrente 8000A avvia fino a 60 volte motori a benzina (tutti i tipi, senza limiti) e diesel fino a 12L. Compatibile con auto, camion, moto, barche, camper, trattori e altri veicoli a 12V. Affidabile anche a temperature estreme, da -20°C a 60°C. Lo starter universale portatile per tutte le emergenze, invernali o estive.",
+      "🚗【Compressore da 150 PSI e 5 modalità intelligenti】Il compressore integrato da 150 PSI con spegnimento automatico gonfia uno pneumatico auto da 0 a 36 PSI in appena 1 minuto (portata 45 L/min). Offre 5 modalità preimpostate: auto, moto, bici, pallone e personalizzata, con 3 unità di misura (PSI/Bar/KPa). Dotato di rilevamento pressione, memoria automatica, 4 ugelli e prolunga removibile. Perfetto per pneumatici, palloni, salvagenti, ecc. Nessun rischio di sovragonfiaggio, nessun monitoraggio continuo.",
+      "🔦【3 modalità di illuminazione – 800 lumen】W160 Avviatore Batteria Auto con Compressore, Torcia LED integrata da 800 lumen con 3 modalità: luce fissa (cambio gomme/ispezione motore notturna), strobo (segnalazione guasti) e SOS (emergenze). Luminosa e a lunga gittata, ideale per uso quotidiano, campeggio, viaggi e situazioni di emergenza. Uno strumento indispensabile per la sicurezza in viaggio!",
+      "🔋【Doppia Porta USB & Ricarica Rapida 18W】Questo avviatore per auto offre una doppia uscita USB (USB1: 5V/2,4A; USB2: 5V/2,4A, 9V/2A, 12V/1,5A) insieme a una porta USB‑C (5V/2A, 9V/2A). Grazie alla sua tecnologia di ricarica rapida QC3.0 (18W), ricarica efficacemente smartphone, tablet e altri dispositivi elettronici, anche contemporaneamente. Un vero powerbank portatile per tutte le vostre apparecchiature, sia in viaggio che in situazioni di emergenza.",
+      "🚗【Protezione 10‑in‑1】Questo jump starter con compressore utilizza materiali ignifughi V0, cavi resistenti e chip intelligente. Offre 10 livelli di sicurezza: anti‑sovraccarico, anti‑sovracorrente, anti‑inversione, anti‑bassa temperatura, anti‑surriscaldamento, anti‑sovratensione, anti‑sovraccarico, ecc. Senza scintille, sicuro e affidabile. Lo schermo LCD da 3,3 pollici mostra stato batteria, modalità gonfiaggio e pressione pneumatici in tempo reale. Comando a un pulsante, intuitivo e facile."
+    ]
   },
   {
     "asin": "B016UG6PWE",
@@ -230,10 +314,10 @@
     "title": "NOCO Boost GB70 Avviatore Batteria 2000A fino a 8,0L Benzina e 6,0L",
     "brand": "NOCO",
     "price": {
-      "value": 216.42,
+      "value": 215.91,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -241,7 +325,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71Tk-77RvCL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Hxj0JxqkL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -254,7 +338,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "AVVIA BATTERIE SCARICHE: 2000 A di picco per far ripartire in pochi secondi un veicolo con la batteria a terra; fino a 40 avviamenti con una sola carica, su motori a benzina fino a 8,0 L e diesel fino a 6,0 L.",
+      "TECNOLOGIA ULTRASAFE: protezione brevettata antiscintilla e contro l’inversione di polarità, per un collegamento sicuro ai veicoli a 12 V anche con le pinze invertite per errore.",
+      "POWER BANK USB: ricarica smartphone, tablet e altri dispositivi USB in caso di emergenza; la porta 12 V da 15 A alimenta accessori a 12 V e permette di ricaricare l’avviatore dalla presa dell’auto in circa 3 ore, oppure via USB-C.",
+      "TORCIA LED INTEGRATA: luce da 400 lumen con sette modalità, tra cui SOS e strobo; utile per interventi sotto il cofano, emergenze stradali e situazioni al buio.",
+      "COMPATTO E PORTATILE: batteria al litio ad alta scarica in un formato da 1,9 kg, da tenere sempre nel bagagliaio o nel kit di emergenza."
+    ],
+    "priceHistory": [
+      {
+        "value": 215.91,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0D2HJZ2CM",
@@ -262,10 +359,10 @@
     "title": "UTRAI 10-IN-1 Avviatore Batteria Auto con Compressore 150PSI",
     "brand": "UTRAI",
     "price": {
-      "value": 53.19,
+      "value": 65.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -273,7 +370,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71nMxD1ho1L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41EKeAFNFdL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -284,6 +381,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "🚗 【10-in-1 Avviatori di Emergenza per Batteria Auto】UTRAI JS-9 avviatore batteria auto kit multifunzione con 10 funzioni: avviatore di emergenza auto, gonfiatore per pneumatici da 150 PSI, pompa per bicicletta, pompa per palloni, pompa per salvagenti, manometro, power bank a ricarica rapida da 15000 mAh, torcia + luce stroboscopica + segnale di emergenza SOS, tutto in un unico dispositivo. fornisce fino a 7000A di corrente di picco, che può avviare tutte le auto a 12 V (compresa l'alimentazione ibrida), come motociclette, ATV, UTV, tosaerba, motoslitte, camion, barche, camper, trattori ecc. e più facilmente in pochi minuti (per un massimo di 9,0 litri di gas o 7,0 litri di diesel).",
+      "🚗 【Avviatore di emergenza multifunzionale per auto】Con Compressore d'aria Senza Fili 150PSI ,la Avviatore di Emergenza JS-9 è dotato di una funzione di rilevamento della pressione dei pneumatici.È possibile preimpostare il valore (PSI, BAR, KPA) desiderato e si spegnerà automaticamente una volta raggiunta la pressione. Il compressore d'aria da impiega circa 3 minuti per gonfiare un pneumatico medio per auto a 20 PSI ed è adatto per pneumatici per auto, pneumatici per bici, pneumatici per moto, palloni, materassi, salvagenti e eccetera.",
+      "🚗 【Facile da usare】Questo Booster Avviamento Auto ha un display LED da 2 pollici che mostra il livello della batteria in tempo reale, la modalità di gonfiaggio, la pressione dei pneumatici in tempo reale e 3 valori preimpostati, che rende facile osservare la situazione. I cavi jumper di rilevamento di sicurezza intelligente mostrano una luce verde quando sono collegati correttamente alla batteria del veicolo. Rendere più semplice e chiaro l'utilizzo del caricabatteria per auto.",
+      "🚗 【Portatile Avviatore Booster Batteria】L'compressore aria portatile auto ha una capacità della cella di 15000 mAh, progettato con porte di uscita USB e una porta USB-C 3.0 a ricarica rapida, può riempire il tuo cellulare, tablet, auricolari, droni, orologi intelligenti e altri dispositivi mobili alla massima velocità. Rispetto agli ingombranti avviatori al piombo-acido, questa batteria compatta per avviamento di emergenza per auto offre maggiore comodità e tranquillità al tuo viaggio.",
+      "🚗 【Illuminazione】Le luci a LED dell'avviatore di emergenza con gonfiatore di pneumatici includono tre modalità (torcia elettrica, stroboscopica, SOS), che può essere utilizzato in diverse emergenze. Le luci LED super luminose offrono maggiore comodità per l'uso notturno. Questa torcia multifunzionale è perfetta per il campeggio, le attività all'aperto, le emergenze, i viaggi, ecc."
+    ],
+    "priceHistory": [
+      {
+        "value": 65.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 77.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

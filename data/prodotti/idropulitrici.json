@@ -5,10 +5,10 @@
     "title": "Westinghouse ePX3100v idropulitrice elettrica, 2100 PSI max 1,76 GPM",
     "brand": "Westinghouse",
     "price": {
-      "value": 232.05,
+      "value": 203.78,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71qxvc3sAOL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41B74GIJypL._SL500_.jpg",
+    "features": [
+      "2100 PSI (alla scarica iniziale) di pressione dell'acqua a pulizia profonda e fino a 1,76 GPM (senza ugello a pressione minima) flusso d'acqua; bacchetta allungabile in acciaio Pro-Style da 44,5 cm con tre ugelli a connessione rapida (15°, 25° e turbo)",
+      "Super compatto e leggero a 8,2 kg. Per una comoda conservazione e portabilità – Maniglia integrata per un facile trasporto ovunque si trovino le attività di pulizia",
+      "Easy-Coil - Tubo flessibile in nylon intrecciato da 6,1 m - Cannone in schiuma rimovibile per aggiungere detergenti/prodotti chimici per una pulizia pesante su ponti, vialetti, pavimenti di garage, scale, recinzioni, mobili da patio e veicoli",
+      "La pompa si ferma automaticamente quando il grilletto non è attivato per risparmiare energia e promuovere la vita della pompa e del motore",
+      "Supportato da 3 anni di copertura limitata di assistenza, manodopera e parti con la rete nazionale di assistenza clienti e supporto"
+    ],
+    "priceHistory": [
+      {
+        "value": 203.78,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B06XRDTQFP",
@@ -24,10 +37,10 @@
     "title": "Bosch Idropulitrice UniversalAquatak 135",
     "brand": "Bosch",
     "price": {
-      "value": 132.99,
+      "value": 162.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -35,7 +48,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61uuH5NUspL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51VWEir0xiL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -49,6 +62,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "La linea Universal Bosch: le soluzioni intelligenti quando ti servono versatilità e potenza",
+      "L’idropulitrice UniversalAquatak 135, per pulire con efficienza, grazie alla pressione di 135 bar",
+      "Maggiori prestazioni di pulizia, grazie all’ugello 3 in 1, che combina getto a ventaglio, getto rotante e getto puntuale",
+      "Elevato comfort e stivaggio compatto, grazie all’impugnatura estraibile e alla seconda impugnatura per il trasporto",
+      "Dotazione: UniversalAquatak 135, pistola ad alta pressione Bosch, tubo flessibile da 7 m, ugello 3 in 1, ugello ad alta pressione per il detergente con recipiente, filtro per l’acqua trasparente"
+    ],
+    "priceHistory": [
+      {
+        "value": 162.72,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 189.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -57,10 +87,10 @@
     "title": "Bosch Idropulitrice UniversalAquatak 125",
     "brand": "Bosch",
     "price": {
-      "value": 102.21,
+      "value": 128.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -68,7 +98,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61RMS-dSw7L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51l+Ijy4tdL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -79,26 +109,40 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "La linea Universal Bosch – le soluzioni intelligenti quando ti servono versatilità e potenza",
+      "L’idropulitrice UniversalAquatak 125, per pulire con efficienza, grazie alla pressione di 125 bar",
+      "Lavoro confortevole, grazie alla minore rumorosità durante il lavoro",
+      "Impiego versatile, grazie all’ugello 3 in 1, che combina getto a ventaglio, getto rotante e getto puntuale",
+      "Dotazione: UniversalAquatak 125, pistola ad alta pressione Bosch, tubo flessibile da 5 m, ugello 3 in 1, ugello ad alta pressione per il detergente con recipiente, filtro per l’acqua"
+    ],
+    "priceHistory": [
+      {
+        "value": 128.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0989M4WJ1",
     "category": "idropulitrici",
     "title": "Greenworks Idropulitrice 2000 PSI 1.2 GPM (Open Frame GPW2003) GPW2003",
     "brand": "Greenworks",
-    "price": {
-      "value": 512.92,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 1645,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71MjdL1aavL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41d5qeSY1nL._SL500_.jpg",
+    "features": [
+      "PRESTAZIONI TESTATE: classificato in conformità con gli standard PWMA",
+      "2000 PSI: 1,2 GPM per una pulizia efficiente delle aree residenziali",
+      "Ideale per progetti di media entità, tra cui, a titolo esemplificativo, la pulizia di mobili da patio, griglie, percorsi e veicoli",
+      "14 AMP: potente motore e comodo pulsante di avvio; il motore si spegne con la tecnologia start/stop quando la lancia non è in uso per risparmiare energia e prolungarne la durata della pompa e del motore",
+      "Serbatoio sapone: il serbatoio sapone integrato permette agli utenti di passare facilmente dal lavaggio a pressione all'uso di detergenti per la pulizia; è sufficiente cambiare la punta del sapone sull'asta di spruzzo e l'unità aspirerà automaticamente il detergente dal serbatoio"
+    ]
   },
   {
     "asin": "B07JGZT1FJ",
@@ -106,10 +150,10 @@
     "title": "Bosch Idropulitrice ad alta pressione AdvancedAquatak 140",
     "brand": "Bosch",
     "price": {
-      "value": 220.49,
+      "value": 251.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -117,7 +161,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71R-eRJg3UL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51nh3DqSUSL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Efficacia",
@@ -130,7 +174,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Il prodotto per il giardinaggio della linea Advanced Bosch – solo il meglio per i tuoi progetti più ambiziosi",
+      "Spazio aggiuntivo per riporre gli accessori grazie all’apposito comparto di stivaggio integrato",
+      "Prestazioni di pulizia versatili: dallo sporco ostinato alle attività di pulizia quotidiane grazie all’ampia gamma di ugelli in dotazione",
+      "Dotazione: AdvancedAquatak 140, pistola ad alta pressione in metallo Bosch, lancia, tubo flessibile per alta pressione da 8 m, ugello a ventaglio a getto variabile, ugello a getto rotante, ugello ad alta pressione per il detergente (550 ml) , filtro per l’acqua, confezione in cartone"
+    ],
+    "priceHistory": [
+      {
+        "value": 251.05,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B086XYFJ3J",
@@ -138,10 +194,10 @@
     "title": "Bosch Home and Garden Idropulitrice Easy Aquatak 120",
     "brand": "Bosch",
     "price": {
-      "value": 99.64,
+      "value": 127.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -149,7 +205,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61JX2DdREJL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41bDya852cL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -160,7 +216,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Gli utensili da giardino Easy di Bosch: per giardini di piccole e medie dimensioni",
+      "Prestazioni di pulizia versatili: dallo sporco ostinato alle attività di pulizia quotidiane: l'utensile è compatibile con un'ampia gamma di accessori",
+      "Dimensioni compatte: spazio di stivaggio estremamente compatto poiché il flessibile dell'idropulitrice può essere agganciato al corpo dell'utensile",
+      "Intensità di pulizia regolabile: regola la dimensione dello spruzzo e il livello di intensità della pulizia a seconda della necessità: dal risciacquo delicato alla rimozione di sporco ostinato",
+      "Pulizia domestica potente: l'idropulitrice a getto eroga 350 litri d'acqua all'ora grazie al potente motore da 1500 watt e ad una pressione di 120 bar"
+    ],
+    "priceHistory": [
+      {
+        "value": 127.95,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B077ZL5FH7",
@@ -168,10 +237,10 @@
     "title": "Bosch Idropulitrice EasyAquatak 120",
     "brand": "Bosch",
     "price": {
-      "value": 87.24,
+      "value": 97.01,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -179,7 +248,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71hnlMmhcoL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51QbIM-4peL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza",
@@ -190,7 +259,19 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Pulisce con efficienza e senza sforzi",
+      "Versatilità dâ€impiego, grazie alla completa dotazione di accessori",
+      "Compatta e maneggevole, grazie alla struttura stabile e al pratico stivaggio del tubo flessibile",
+      "Dotazione: EasyAquatak 120, pistola ad alta pressione, tubo flessibile da 5 m, lancia mangiasporco, ugello ad alta pressione per il detergente, ugello a ventaglio a getto fisso, confezione in cartone"
+    ],
+    "priceHistory": [
+      {
+        "value": 97.01,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C3RJ3F1R",
@@ -198,10 +279,10 @@
     "title": "ARXP Idropulitrice BOX4 180DSS Compatta (2500 W, 180 bar, 500 l/h)",
     "brand": "ARXP",
     "price": {
-      "value": 160.48,
+      "value": 159.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -209,7 +290,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61gzzeX5bHL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/410DUGN0o6L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza",
@@ -222,6 +303,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "ARXP BOX è la gamma di idropulitrici ad alta pressione per uso domestico ad acqua fredda di Annovi Reverberi, caratterizzate da dimensioni estremamente compatte e prestazioni pari o superiori a quelle delle idropulitrici tradizionali. Il design ottimizzato consente di ridurre l’ingombro fino all’85% rispetto a una classica idropulitrice, facilitandone il trasporto e lo stoccaggio. La confezione è progettata per offrire una soluzione pratica e funzionale, ottimizzata per il trasporto e la distribuzione.",
+      "ARXP BOX4 180DSS è dotata di Dual Speed System e può essere utilizzata con due livelli di potenza. La modalità ad alta potenza raggiunge 180 bar e una portata fino a 500 l/h, ideale per lo sporco più ostinato su pavimenti esterni, scale, facciate, attrezzi da giardino e piscine. La modalità a potenza ridotta è indicata per la pulizia di cancellate, panchine, biciclette, moto e auto.",
+      "Accessori in dotazione: pistola, 2 lance, testina getto rotante, testina getto regolabile, kit schiumogeno ad alta pressione espandibile, tubo super flessibile da 8 m, filtro acqua ispezionabile. Ogni accessorio trova spazio all’interno della box, garantendo ordine e organizzazione.",
+      "Per i consumatori privati possibilità di estendere la garanzia per 3 anni, oltre ai 2 previsti per legge. In totale si hanno quindi 5 anni di garanzia. Vale per i residenti nei seguenti Paesi: Italia, Francia, Germania, Spagna, Portogallo, Austria, Belgio, Rep. Ceca, Svizzera, Irlanda, Polonia.",
+      "Pressione (bar) max. 180; potenza assorbita (kw) 2,5; portata (l/h) max. 500; temperatura acqua (°c) max. 50"
+    ],
+    "priceHistory": [
+      {
+        "value": 159.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 169.9,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -230,10 +328,10 @@
     "title": "AR Blue Clean Idropulitrice ad Alta Pressione e-4 TWINFLOW D",
     "brand": "AR Blue Clean",
     "price": {
-      "value": 218.41,
+      "value": 239.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -241,7 +339,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71WteFtlE2L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Rgm4nVeyL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza",
@@ -252,7 +350,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "IDROPULITRICE AR BLUE CLEAN BLACK EDITION: ideata e sviluppata in Italia da Annovi Reverberi S.p.A. con dotazione e design esclusivi.",
+      "DOPPIA POMPA: grazie alla presenza di 2 gruppi pompa-motore all’interno della macchina è possibile modularne le performance in base alle proprie esigenze di pulizia. Si può attivare una sola power unit oppure entrambe, ottenendo prestazioni superiori del 50% rispetto ad una tradizionale idropulitrice home&garden.",
+      "MODALITÀ FAST CLEANING (2 POWER UNITS): la portata dell’acqua aumenta fino a 850 l/h (più del doppio di una normale idropulitrice da casa), consentendo di eliminare senza fatica e in meno tempo lo sporco più ostinato da grandi superfici o di pulire pareti verticali fino a 5 m di altezza; la modalità Soft Cleaning (1 POWER UNIT) è indicata per la pulizia di superfici ridotte con lavaggi leggeri.",
+      "FUNZIONE AUTOADESCANTE: se non è possibile collegarla alla rete idrica, è in grado di aspirare acqua da un serbatoio esterno.",
+      "SPEGNIMENTO AUTOMATICO: nel momento in cui si rilascia la leva della pistola l’idropulitrice si arresta (Total Stop System). Il risultato è un risparmio di energia e un aumento della durata della vita della macchina."
+    ],
+    "priceHistory": [
+      {
+        "value": 239.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BDWKRK8V",
@@ -260,10 +371,10 @@
     "title": "Greenworks Idropulitrice da 1800 PSI 1,2 GPM (telaio aperto)",
     "brand": "Greenworks",
     "price": {
-      "value": 320.91,
+      "value": 262.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -271,6 +382,17 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71hB6AB25nL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51+kVa6oOzL._SL500_.jpg",
+    "features": [
+      "1.2 GPM (galloni al minuto)",
+      "Ugello perfetto per ogni superficie",
+      "Certificato PWMA"
+    ],
+    "priceHistory": [
+      {
+        "value": 262.22,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

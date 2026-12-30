@@ -7,8 +7,8 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71JhA82pO6L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51qX+LBGCAL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -29,7 +29,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "🚲【Batteria a lunga durata da 468Wh】la bici elettrica è dotata di una batteria rimovibile integrata da 36V 13Ah, che può garantire fino a 80km di autonomia dopo una singola carica di circa 4-5 ore e può persino raggiungere i 100km in modalità PAS, consentendoti di andare liberamente ovunque tu voglia.",
+      "🚲【Motore potente】MileCity1 Ebike è dotata di un motore potente per fornire potenza sufficiente per un'accelerazione e una salita fluide, con una velocità massima di 25 km/h, sistema di cambio a 7 velocità, 5 modalità di guida per garantire che tu possa sempre trovare il ritmo giusto per la guida, rendendolo un eccellente pendolare in città",
+      "🚲【Design pratico】Il pendolare urbano è dotato di un faro anteriore a LED, che può essere acceso premendo il tasto \"+\" sul display per 3 secondi. Il portapacchi posteriore con una capacità di carico di 25 kg viene utilizzato per trasportare le necessità. Il pannello di controllo a LED consente di controllare la modalità di assistenza e la velocità. La batteria impermeabile IP65 e integrata è più bella e la batteria di sblocco della chiave si concentra sulle prestazioni antifurto, quindi non devi preoccuparti della bicicletta elettrica quando esci.",
+      "🚲【Ammortizzatore anteriore per una guida fluida e confortevole】La mountain bike elettrica da 26 pollici è dotata di pneumatici fuoristrada e di una forcella anteriore ammortizzante, che garantiscono una guida confortevole su una varietà di superfici, dalle strade cittadine ai sentieri leggeri, riducendo al minimo vibrazioni e urti.",
+      "🚲【Telaio stabile e adatto alla maggior parte delle persone】Il telaio della bicicletta elettrica per adulti da 27 kg è realizzato in materiale di acciaio al carbonio di alta qualità, che è più stabile e può sopportare un peso di 120 kg. Il sedile regolabile è adatto per ciclisti urbani uomo/donna da 155-185 cm."
+    ],
+    "priceHistory": [
+      {
+        "value": 699,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0D11FD5RF",
@@ -39,8 +52,8 @@
     "price": {
       "value": 1399,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -48,7 +61,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61WvnExeRGL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Svn4xtNRL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -59,26 +72,33 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Conforme alla normativa europea sulla circolazione stradale】Il motore della bicicletta elettrica ENGWE ENGINE PRO 2.0 ha una potenza nominale continua di 250 W e fornisce assistenza alla pedalata fino a una velocità massima di 25 km/h; l'assistenza si interrompe non appena si smette di pedalare. Quando si utilizza la funzione di assistenza alla camminata, la velocità massima è di 6 km/h.",
+      "【 Lunga autonomia】 Equipaggiato con una batteria ad alta capacità da 768Wh e 16Ah, offre un'autonomia fino a 110 km. Dotato di un potente motore brushless ad alta velocitàin grado di erogare una coppia di 75NM, ideale per affrontare salite e terreni accidentati. Inizia ad esplorare ovunque tu voglia adesso!",
+      "【Sensore di Coppia + Sospensione Completa 】Il modello ENGINE Pro 2.0 è dotato di un sensore di coppia per garantire una guida fluida e reattiva. La sospensione completa, comprensiva di forcella anteriore idraulica e ammortizzatore posteriore ad aria, assicura un'eccellente capacità di assorbimento degli urti. Inoltre, il telaio in lega di alluminio 6061 riduce al minimo le vibrazioni per un'esperienza di guida più confortevole e stabile.",
+      "【Upgrade al Freno Idraulico + 4.0\" Pneumatici Larghi】La bicicletta elettrica è equipaggiata con freni a disco idraulici, garantendo una risposta frenante più rapida per viaggi più sicuri. Grazie ai pneumatici larghi da 20 * 4,0 pollici, affrontare terreni estremi diventa estremamente agevole.",
+      "【Display LCD intelligente】Il display LCD intelligente di questa ENGWE Ebike mostra in tempo reale dati come energia, velocità, chilometraggio, potenza e tempo di guida. Rilevamento e segnalazione istantanea degli errori. Può essere impostato per mantenere una velocità costante su terreni piani."
+    ],
+    "priceHistory": [
+      {
+        "value": 1399,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0HJTX6KW4",
     "category": "biciclette-elettriche",
     "title": "URLIFE E26 Bici Elettrica uomo donna 26 pollici, 250W Motore e 40Nm",
     "brand": "URLIFE",
-    "price": {
-      "value": 550.05,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 195,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/7147tjeWZ4L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/413EMnBypqL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -91,7 +111,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Lunga autonomia】Batteria rimovibile con protezione BMS e ricarica rapida. Autonomia fino a 80 km in condizioni di test. L’autonomia effettiva può variare in base a stile di guida, peso, terreno e temperatura.",
+      "【Design confortevole】Telaio a scavalco basso da 26\"×1.95\" per salire e scendere facilmente. Con faro anteriore LED luminoso e portapacchi robusto con capacità fino a 25 kg, ideale per uso quotidiano, pendolarismo e tempo libero.",
+      "【Dotazione intelligente】 Motore brushless da 250 W, cambio a 7 velocità, 3 modalità di guida, sospensione anteriore e protezione IP54 per una guida confortevole e versatile.",
+      "【85% premontata】La e-bike viene consegnata premontata all’85%. Il manuale di montaggio chiaro e il nostro servizio clienti supportano nelle fasi finali dell’assemblaggio.",
+      "【Guida conforme e sicura】La potenza del motore e le dotazioni di sicurezza sono progettate in conformità con i requisiti applicabili alle biciclette elettriche, per un utilizzo quotidiano più sicuro e affidabile."
+    ]
   },
   {
     "asin": "B0GZFDC195",
@@ -99,10 +126,10 @@
     "title": "URLIFE Bici Elettrica Per Adulti, 20\" Fat Tire, Batteria Rimovibile",
     "brand": "URLIFE",
     "price": {
-      "value": 629.99,
+      "value": 719.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -110,7 +137,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71pyN-VJ3wL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41VGPvA2zpL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -121,26 +148,40 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Batteria a lunga durata】La bici elettrica è equipaggiata con una batteria Li-ion 48V 13Ah che offre una portata fino a 80-100km in modalità assistenza alla pedalata. La batteria rimovibile può essere facilmente caricata a casa o in ufficio, rendendolo un eccellente pendolare in città",
+      "【Motore potente】La potente il motore brushless da 250W possono raggiungere una velocità di 25 km/h, per fornire potenza sufficiente per un'accelerazione e una salita fluide.",
+      "【Maggiore sicurezza】È dotato di freni a disco affidabili per una potenza di arresto uniforme e di sospensioni a forcella anteriori per una guida confortevole, anche su terreni accidentati. I fari anteriori e posteriori a LED ad alta luminosità garantiscono la visibilità del veicolo, 20*3\" mentre i pneumatici antiscivolo migliorano la stabilità",
+      "【Prestazioni versatili】Passate senza problemi dalle modalità assistenza elettrica potente, pedalata assistita e bicicletta manuale per conquistare qualsiasi terreno, dalle strade cittadine ai percorsi fuoristrada. Il deragliatore di precisione a 7 velocità assicura transizioni fluide, mentre l'intuitivo display LCD vi tiene informati con dati in tempo reale per un viaggio più intelligente e reattivo",
+      "【Eccellente esperienza di guida】Per chiunque sia alla ricerca di una bici elettrica ad alte prestazioni, URLIFE E20Air è la scelta perfetta per lunghi viaggi e esplorazioni all'aperto! Se avete domande (riparazioni, pezzi di ricambio, aiuto per il montaggio, ecc), non esitate a contattarci, vi risponderemo entro 24 ore e vi forniremo soluzioni"
+    ],
+    "priceHistory": [
+      {
+        "value": 719.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BVR81S6P",
     "category": "biciclette-elettriche",
     "title": "VARUN Bici Elettrica 27.5'' Uomo Donna con Batteria Rimovibile",
     "brand": "VARUN",
-    "price": {
-      "value": 739,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 131,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81bd4kt3gTL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51kLiF0qRwL._SL500_.jpg",
+    "features": [
+      "[Display Intelligente con App]: A differenza di altri modelli, il display di questa bici elettrica uomo si collega a un'applicazione mobile dedicata (Key-Disp), che offre funzioni esclusive quali la diagnostica e il controllo del veicolo tramite smartphone, localizzazione GPS antifurto, la mappatura di navigazione e la registrazione del percorso",
+      "[Batteria a Lunga Durata]: Questa e bike elettrica è dotata di una batteria rimovibile ad alta capacità da 48V 624Wh, che garantisce un'autonomia massima di 55-120 km. Integrata con un sistema di gestione della batteria (BMS), assicura una ricarica e uno scaricamento sicuri. Il design rimovibile risolve i problemi di ricarica per i residenti dei grattacieli",
+      "[Potenza Robusta]: Questa mountain bike elettrica uomo è dotata di un motore ad alta efficienza da 250W, che offre un'assistenza fluida e potente sia sulle strade urbane pianeggianti che sulle dolci salite rurali. Quattro modalità di guida intelligenti possono essere selezionate liberamente in base alle condizioni della strada e allo sforzo fisico, affrontando senza fatica diverse sfide ciclistiche",
+      "[Cambio a 21 Velocità]: Questa mtb elettrica è dotata di un cambio professionale a 21 velocità, che garantisce una perfetta sinergia tra la forza umana e l'assistenza elettrica. Che si tratti di uno sprint in pianura, di affrontare venti contrari o di conquistare ripide salite, prova l'emozione di dominare qualsiasi terreno",
+      "[Sicurezza 7/24]: Il sistema frenante a doppio disco della bici pedalata assistita offre prestazioni di frenata eccellenti, garantisce una frenata rapida anche in condizioni di pioggia o nebbia; la sospensione anteriore ad alte prestazioni assorbe efficacemente le irregolarità del terreno, garantendo una guida stabile su terreni accidentati; mentre il faro ad alta intensità illumina la strada di notte"
+    ]
   },
   {
     "asin": "B0DWFJCJZ3",
@@ -150,8 +191,8 @@
     "price": {
       "value": 1149,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -159,7 +200,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71tcY6NqzAL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/417QOzKH4KL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Affidabilità",
@@ -169,64 +210,73 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "★Conformità Alle Normative: ENGWE L20 BOOST è una e-bike pienamente conforme alle normative europee in materia di circolazione stradale. La potente batteria da 48V 13Ah e il motore brushless da 250W della ebike consentono di raggiungere una velocità di 25 km/h. L'autonomia del booster può raggiungere i 126 km. La e-bike ENGWE L20 BOOST non ha l'acceleratore. Se si desidera una maggiore potenza, è sufficiente premere il pulsante boost.",
+      "★Sensore di coppia e passo ridotto: la coppia di 75N.m offre una migliore capacità di arrampicata, un'accelerazione più rapida e una maggiore adattabilità. Sperimentate prestazioni eccezionali con la e-bike L20 boost step-through. Sia per il pendolarismo che per le avventure fuoristrada, questa e-bike ha qualcosa per tutti.",
+      "★Personalizza la tua esperienza di guida: personalizza la tua esperienza di guida con le due modalità di guida della e-bike step-through e la trasmissione a 7 velocità. Raggiungete le prestazioni perfette con l'e-bike più adatta alle vostre preferenze. Rimanete al sicuro con l'affidabile sistema frenante meccanico a doppio disco da 160 mm e con la luce anteriore e posteriore del freno.",
+      "★Comodo e spazioso: godetevi il comfort dell'Ebike L20 Boost, che viene fornito in gran parte preassemblato. Include un cestino anteriore e un ripiano posteriore per gli oggetti aggiuntivi. È possibile personalizzarla facilmente aggiungendo gli accessori necessari per soddisfare le proprie esigenze specifiche.",
+      "★Design comodo ed elegante: la e-bike L20 Boost ha un comodo telaio a gradini e una sella regolabile adatta a tutte le taglie. Un pacchetto che unisce comfort e stile."
+    ],
+    "priceHistory": [
+      {
+        "value": 1149,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09J4RTCKJ",
     "category": "biciclette-elettriche",
     "title": "VARUN Bici Elettrica da 27.5'', 48V 624Wh Batteria, Autonomia di 100km",
     "brand": "VARUN",
-    "price": {
-      "value": 719,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 345,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/710NPC1DRgL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51HzUA6GcIL._SL500_.jpg",
+    "features": [
+      "[Batteria a Lunga Durata]: Questa bicicletta elettrica uomo è dotata di una batteria rimovibile ad alta capacità da 48V 624Wh, che garantisce un'autonomia massima di 55-100km. Integrata con un sistema di gestione della batteria (BMS), assicura una ricarica e uno scaricamento sicuri. Il design rimovibile risolve i problemi di ricarica per i residenti dei grattacieli",
+      "[Potenza Robusta]: Questa bici elettrica uomo è dotata di un motore ad alta efficienza da 250W, che offre un'assistenza fluida e potente sia sulle strade urbane pianeggianti che sulle dolci salite rurali. Quattro modalità di guida intelligenti possono essere selezionate liberamente in base alle condizioni della strada e allo sforzo fisico, affrontando senza fatica diverse sfide ciclistiche",
+      "[Display LCD intelligente]: il display della bicicletta elettrica fornisce letture in tempo reale delle informazioni chiave, tra cui velocità, livello di carica della batteria, livello di assistenza e chilometraggio totale. Allo stesso tempo, monitora lo stato operativo di tutti i componenti del veicolo. Con tutti i dati di guida a portata di mano, potrai goderti il viaggio in tutta tranquillità",
+      "[Cambio a 21 Velocità]: Questa mountain bike elettrica è dotata di un cambio professionale a 21 velocità, che garantisce una perfetta sinergia tra la forza umana e l'assistenza elettrica. Che si tratti di uno sprint in pianura, di affrontare venti contrari o di conquistare ripide salite, prova l'emozione di dominare qualsiasi terreno",
+      "[Sicurezza 7/24]: Il sistema frenante a doppio disco della bicicletta elettrica offre prestazioni di frenata eccellenti, garantisce una frenata rapida anche in condizioni di pioggia o nebbia; la sospensione anteriore ad alte prestazioni assorbe efficacemente le irregolarità del terreno, garantendo una guida stabile su terreni accidentati; mentre il faro ad alta intensità illumina la strada di notte"
+    ]
   },
   {
     "asin": "B0CYGYVZXW",
     "category": "biciclette-elettriche",
     "title": "VARUN 28'' Bici Elettrica, 48V 499.2Wh, Autonomia di 100km",
     "brand": "VARUN",
-    "price": {
-      "value": 819,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 211,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81eYaI0E+7L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51qT1TfWv0L._SL500_.jpg",
+    "features": [
+      "[Viaggio Spensierato]: Conforme agli standard dell'Unione Europea (EN15194), questa bici elettrica è dotata di un potente motore da 250W e può raggiungere una velocità massima di 25km/h. Vi aiuterà a risolvere il problema quotidiano di viaggiare su colline e montagne. Risparmiate l'80% di energia sui vostri spostamenti quotidiani e dite addio alla congestione della metropolitana e agli ingorghi",
+      "[Potenza a Lunga Durata]: La bicicletta elettrica dotata di batteria semi-incassata da 48V 499.2Wh, offre un'autonomia di 50-100km, ideale per acquisti e commuting quotidiano. Il design rimovibile ne semplifica la ricarica, permettendo di estrarre la batteria per ricaricarla comodamente a casa o in ufficio senza spostare l'intera bicicletta, per un utilizzo pratico e senza sforzi",
+      "[4 Modalità di Guida]: Questa ebike ha 4 modalità di guida. Modalità a pedalata assistita--consente di risparmiare energia, gestisce le salite con facilità; Modalità cruise control--consente di mantenere una velocità stabile, liberando le gambe; Modalità boost--consente di trasportare carichi pesanti in salita e di partire più facilmente; Modalità a pedalata pura--consente di guidare in modo tradizionale e di fare esercizio fisico gratuito",
+      "[Sicurezza e Senza Preoccupazioni]: Questa bici elettrica da uomo è dotata di una forcella ammortizzata professionale e le protezioni integrate affrontano con sicurezza strade sterrate e pioggia, assicurando una guida pulita. In tutta sicurezza grazie alla frenata a doppio disco, perfetta per asfalto bagnato e sentieri autunnali. Tutti i dati essenziali-velocità, autonomia e chilometraggio-sono sempre chiari sul display LCD, a colpo d’occhio",
+      "[Design a Passo Basso]: Questa bici elettrica donna presenta un esclusivo design a ingresso basso che mantiene la guida elegante e confortevole anche quando si indossa una gonna. È anche lo strumento di viaggio perfetto per i genitori anziani. Grazie al manubrio regolabile per adattarsi a diverse altezze, è più comoda per le lunghe pedalate"
+    ]
   },
   {
     "asin": "B0CZLBRLH7",
     "category": "biciclette-elettriche",
     "title": "VARUN 20'' Bici Elettrica Pieghevole, 48V 624Wh Batteria, Autonomia 120km",
     "brand": "VARUN",
-    "price": {
-      "value": 849,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 135,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71s0nEP1P4L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51DE3552YvL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -239,7 +289,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "[250W Motore & Batteria 48V 624Wh] La VARUN S20-1 è una bici elettrica con un motore brushless da 250W potente e affidabile, pensato per spingerti con decisione su rampe urbane e condizioni stradali difficili (Conformità alle normative UE). La batteria rimovibile da 48V 624Wh ad alta capacità offre un'autonomia di 60-120 km, coprendo il pendolarismo settimanale senza ricariche frequenti e rendendo la ricarica più flessibile e comoda",
+      "[Ripiegamento Rapido in 3 Fasi] grazie all'innovativo design di ripiegamento, bicicletta elettrica uomo può essere facilmente e rapidamente ripiegata in soli tre passaggi e può essere trasportata facilmente nel bagagliaio dell'auto, in metropolitana e in ufficio, una soluzione perfetta ai problemi di parcheggio difficile e di spazio limitato in città. D'ora in poi viaggiare sarà un gioco da ragazzi",
+      "[Guida Comfortevole] Il telaio in lega di alluminio 6061 è più leggero e resistente alla corrosione. e bike elettrica il sistema di sospensioni anteriori assorbe efficacemente le asperità della strada e, grazie al design regolabile del sedile e del manubrio, è possibile regolare liberamente la posizione di guida ottimale a prescindere dall'altezza e dalla corporatura, in modo da poter pedalare a lungo senza stancarsi e rendere i propri spostamenti un'esperienza piacevole",
+      "[Scorta Intelligente] E-bike pieghevole faro integrato ad alta luminosità, la guida notturna illumina chiaramente la strada da percorrere; display LCD intelligente con feedback in tempo reale di velocità, potenza, chilometraggio, dati importanti a colpo d'occhio, in modo che ogni viaggio abbia un'idea chiara",
+      "[Equitazione Sicura] Bici pedalata assistita freni a doppio disco anteriori e posteriori, stabilità di frenata reattiva, condizioni di strada scivolosa può anche essere frenato comodamente; sistema di trasmissione professionale a 7 velocità, salendo la pendenza per risparmiare energia, accelerando sulla strada, una varietà di condizioni stradali una macchina da guidare"
+    ]
   },
   {
     "asin": "B0D72YQ5G9",
@@ -249,8 +306,8 @@
     "price": {
       "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -258,7 +315,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71YfXvoMXrL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41FK5src0XL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Estetica",
@@ -269,6 +326,19 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Motore e Batteria Potenti】 La bicicletta elettrica ENGINE X è perfetta per soddisfare le tue esigenze di viaggio quotidiano per brevi distanze. Dotata di un motore a ingranaggi brushless da 250W, ti offre un'assistenza affidabile fino a una velocità massima di 25 km/h. La batteria rimovibile al litio da 48V 13AH è in grado di supportare un'autonomia di oltre 50 km, fornendoti la libertà di coprire le tue brevi tratte senza problemi.",
+      "【Sospensioni e Pneumatici Larghi per Diversi Terreni】Le bici elettriche ENGWE sono progettate per affrontare con successo una varietà di terreni. La forcella a sospensione offre una guida confortevole su superfici irregolari, mentre i pneumatici larghi da 20 x 4.0 in lega di alluminio garantiscono stabilità e aderenza su asfalto, ghiaia, sabbia e neve.Potrai esplorare sia l'ambiente urbano che il fuoristrada con fiducia e sicurezza.",
+      "【Freni Perfetti e 7 Velocità】 La bici elettrica pieghevole ENGWE è dotata di freni a disco meccanici anteriori e posteriori per una potente capacità di frenata in qualsiasi condizione. Inoltre, il sistema a 7 velocità ti consente di selezionare la marcia più adatta per un'esperienza di guida veloce o rilassante durante le tue vacanze, offrendoti la flessibilità di adattarti alle tue esigenze di pedalata.",
+      "【Design Umanizzato】La bici elettrica ENGWE ti offre un comfort eccezionale durante i tuoi viaggi in bici, grazie alla sella in morbida pelle e ai pneumatici grassi. Inoltre, il design pieghevole rende la bici comoda da trasportare in auto o durante il campeggio. Per garantire la tua sicurezza, la bici è dotata di un display LCD intuitivo, un faro luminoso e un fanale posteriore che ti permettono di goderti la tua pedalata anche di notte, senza preoccupazioni.",
+      "【Design e Comfort Ottimali】 Oltre alle sue prestazioni potenti, la bicicletta ENGINE X offre anche un design ergonomico e confortevole. Il telaio in lega di alluminio 6061 garantisce una costruzione leggera ma resistente, rendendo la bicicletta facile da maneggiare. La forcella anteriore a sospensione meccanica assorbe gli urti e le asperità della strada, offrendo una guida più morbida e confortevole."
+    ],
+    "priceHistory": [
+      {
+        "value": 1299,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

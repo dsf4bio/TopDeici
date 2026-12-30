@@ -4,19 +4,20 @@
     "category": "monopattini-elettrici",
     "title": "Segway-Ninebot F3 D, Monopattino elettrico per adulti",
     "brand": "Segway-Ninebot",
-    "price": {
-      "value": 822.49,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 304,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/610drTPW04L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31FlZYQwhwL._SL500_.jpg",
+    "features": [
+      "Portata di prima classe: fino a 70 km in modalità eco e 60 km a 20 km/h con una capacità di salita fino al 24%, è perfetto per il percorso quotidiano al lavoro o lunghi viaggi in città, senza dover ricaricare continuamente.",
+      "Sospensioni superiori: pneumatici autosigillanti da 10 pollici, sospensione idraulica anteriore e posteriore in elastomero e rinforzo di stabilità SegRide garantiscono il massimo comfort di guida.",
+      "Caratteristiche intelligenti: il display TFT intelligente da 2,4 pollici mostra i dati di guida importanti. Con Segway AirLock, Apple Find My e notifiche di chiamate, offre un'esperienza di guida collegata.",
+      "Visibilità e sicurezza: gli indicatori di direzione integrati e un luminoso fanale posteriore garantiscono una migliore visibilità e una maggiore sicurezza nel traffico, soprattutto di notte e in condizioni di scarsa illuminazione.",
+      "Comfort di guida: grande pedana da 180 × 510 mm per una posizione stabile e una maggiore sicurezza grazie alla pressofusione in magnesio. Manubrio ergonomico con impugnature antibatteriche ammortizzanti per un elevato comfort anche durante i lunghi viaggi."
+    ]
   },
   {
     "asin": "B0B2RB65FS",
@@ -24,10 +25,10 @@
     "title": "Monopattino Elettrico 500W, autonomia 50-90 km, 48/60V",
     "brand": "Generico",
     "price": {
-      "value": 474.99,
+      "value": 499.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -35,7 +36,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71m7uHE58wL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41bCSVy3G3L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -46,7 +47,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【🛴Prestazioni superiori】La batteria agli ioni di litio da 48 V/18 Ah e il super motore da 500 W possono facilmente superare pendenze fino a 25°.",
+      "🛴Assorbimento degli urti anteriore e posteriore】 Lo monopattino elettricoY6Sadotta l'assorbimento degli urti a doppia molla anteriore e il doppio assorbimento degli urti idraulici posteriori, la camera d'aria più grande aggiornata fornisce una risposta sensibile e un funzionamento regolare. Esperienza di guida confortevole, in grado di far fronte a condizioni stradali più complesse.",
+      "【🛴Pneumatici fuoristrada extra larghi】 I pneumatici sottovuoto fuoristrada da 10 pollici rafforzano le prestazioni di assorbimento degli urti e rafforzano l'aderenza del pneumatico, che può offrirti un'esperienza di guida confortevole anche su strade sconnesse e gestire facilmente qualsiasi terreno.",
+      "【🛴Fari e display ad alta definizione】I fari a LED presentano un design grandangolare, che offre un raggio di illuminazione più ampio per una guida notturna più agevole. Il display ad alta definizione consente di regolare la velocità, visualizzare la carica residua della batteria, il chilometraggio e altri parametri. La funzione di avviamento a chiave previene efficacemente i furti.",
+      "【🛴Garanzia】Lo scooter elettrico JOYOR ha la certificazione CE e la certificazione di qualità; abbiamo anche un forte team di assistenza clienti, se avete domande, non esitate a contattarci Questo monopattino elettrico è dotato di freni su entrambe le ruote, segnalatore acustico, indicatori di svolta, luce anteriore bianca/gialla e luce posteriore rossa"
+    ],
+    "priceHistory": [
+      {
+        "value": 499.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0B3RZDXLT",
@@ -54,10 +68,10 @@
     "title": "Segway-Ninebot, Monopattino Elettrico",
     "brand": "Segway-Ninebot",
     "price": {
-      "value": 274.8,
+      "value": 279,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -65,26 +79,29 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61RWA1td5cL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31U3oP-P14L._SL500_.jpg",
+    "features": [
+      "Questo e-scooter è dotato di freni su entrambe le ruote, di un cicalino, di indicatori di direzione e di luci anteriori bianche o gialle e di luci posteriori rosse"
+    ],
+    "priceHistory": [
+      {
+        "value": 279,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CNW6449P",
     "category": "monopattini-elettrici",
     "title": "HITWAY Monopattino Elettrico per Adulti 10 Pollici, Batteria 15,6-27AH",
     "brand": "HITWAY",
-    "price": {
-      "value": 399.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 462,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61q2p39V+lL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31X6CGttqBL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Guidabilità",
@@ -95,7 +112,14 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "[HITWAY è dotato di un potente motore da 500w e di una batteria ad alta capacità da 15.6ah, la velocità massima può raggiungere i 25km/h e l'autonomia massima i 70km, la sua potenza, la guida silenziosa e l'autonomia sono sufficienti per godersi il divertimento su lunghe distanze.",
+      "[10 pneumatici tubeless]: l'elasticità dei pneumatici tubeless può assorbire meglio le vibrazioni della strada e i pneumatici tubeless riducono l'usura causata dall'attrito tra la camera d'aria e l'esterno del pneumatico, rendendoli durevoli e durevoli e non facilmente danneggiabili. Garantisce eccellente trazione, stabilità, comfort e forte assorbimento degli urti. L'interno del pneumatico è rivestito con un materiale speciale che riempie i piccoli fori e previene le perdite d'aria.",
+      "[Oltre all'effetto ammortizzante dei pneumatici tubeless, lo scooter elettrico è dotato di un doppio sistema di sospensioni anteriori e posteriori, che riduce ulteriormente gli urti e le vibrazioni e offre un'esperienza di guida più confortevole.",
+      "[SISTEMA DI FRENI E SICUREZZA] Lo scooter è dotato di freni a disco anteriori e posteriori affidabili, che possono aiutare a frenare rapidamente in caso di emergenza. È inoltre dotato di luci anteriori e posteriori a LED per garantire una migliore visibilità notturna e mantenere la sicurezza sulla strada!",
+      "Questo monopattino elettrico è dotato di freni su entrambe le ruote, di un cicalino, di indicatori di direzione e di luci anteriori bianche/gialle e posteriori rosse. Attenzione: Per la sicurezza del conducente, assicurarsi di indossare il casco quando si guida questo scooter! This E-scooter is equipped with breaks on both wheels, a buzzer, turn indicators and white/yellow front and red rear lights."
+    ]
   },
   {
     "asin": "B0DTPYSHBR",
@@ -103,10 +127,10 @@
     "title": "NAVEE GT3 Monopattino Elettrico Pieghevole per Adulti, Autonomia 50km",
     "brand": "NAVEE",
     "price": {
-      "value": 331,
+      "value": 449,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -114,6 +138,19 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61WWxFr5-sL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31zRiM-sp3L._SL500_.jpg",
+    "features": [
+      "Autonomia di 50 km: Potente monopattino elettrico con motore ad alta potenza, velocità massima di 20 km/h e un'ottima autonomia di 50 km per carica. Con tre modalità di guida—Pedone (W) per sicurezza a bassa velocità, Standard (D) per i tragitti quotidiani e Sport (S) per emozioni ad alta velocità e salite collinari—è progettato per adattarsi ad ogni tuo movimento.",
+      "Domina ogni terreno: Grazie al potente motore ad alta coppia e agli pneumatici tubeless da 10\" anti-foratura, affronta pendenze fino al 18% senza sforzo. Che tu stia scorrendo nel traffico cittadino o esplorando sentieri off-road, goditi il viaggio in totale sicurezza e libertà.",
+      "Assorbimento quadruplo degli urti: Alimentato dal sistema avanzato di bracci ammortizzati, la sospensione in polimero su entrambi i lati di questo monopattino offre una stabilità e un comfort eccezionali. Assorbendo gli urti e le vibrazioni, garantisce una corsa fluida su qualsiasi terreno—strade cittadine o sentieri accidentati. Più intelligente, più fluida e progettato per ogni avventura.",
+      "Frenata doppia affidabile per la tua sicurezza: Con un freno a tamburo anteriore, un freno a disco posteriore e una potenza di frenata affidabile—che tu stia navigando nelle strade affollate della città, scendendo da colline ripide o percorrendo sentieri fuoristrada. Ogni fermata è fluida come la tua guida, offrendoti una totale fiducia su tutti i terreni.",
+      "Impermeabile e affidabile: Il NAVEE GT3 è dotato di una struttura in alluminio di qualità aerospaziale, con classificazione impermeabilità IPX5 e TCS (Sistema di controllo della trazione), che garantisce stabilità su superfici scivolose. Con una capacità di carico di 120 kg, è progettato per affrontare le strade della città, i sentieri del parco o i tragitti suburbani—pioggia o sole—resistente, affidabile e pronto per la vita quotidiana."
+    ],
+    "priceHistory": [
+      {
+        "value": 449,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

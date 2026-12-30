@@ -5,10 +5,10 @@
     "title": "The North Face Borealis Classic, Zaino Unisex Adulto",
     "brand": "The North Face",
     "price": {
-      "value": 94,
+      "value": 84.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/713I1P2q5WL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51AIsOcVO4L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Capienza",
@@ -27,6 +27,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Cinghia sternale rimovibile",
+      "Spallacci FlexVent sagomati per iniezione con addizionale strato in materiale espanso PE",
+      "Confortevole pannello posteriore in air-mesh imbottito dotato di canale per colonna vertebrale e strato in PE",
+      "Passante per luci integrato e riflettente",
+      "Cintura ventrale diponibile e dotata di elementi laterali"
+    ],
+    "priceHistory": [
+      {
+        "value": 84.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 125,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -37,8 +54,8 @@
     "price": {
       "value": 59,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -46,7 +63,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/517-AUT6STL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31Ku9a9TPNL._SL500_.jpg",
+    "features": [
+      "Il design iconico? Lo zaino Big Student è realizzato per essere trasportato con i nostri spallacci ergonomici a S, il pannello posteriore imbottito e una maniglia per il trasporto in rete",
+      "Zaino affidabile: gli zaini JanSport sono realizzati con tessuto resistente, cerniere e cinghie in colori e disegni per riflettere il tuo stile",
+      "Organizzazione semplificata? Design semplice e conveniente, 2 ampi scomparti, custodia per laptop da 15 pollici, tasca frontale con organizer e tasca laterale per bottiglia d'acqua",
+      "La tradizione americana negli zaini? Le generazioni sono cresciute e si affidano a questo marchio di fiducia. Oltre 50 anni di scuole, lavoro e avventura",
+      "I prodotti internazionali hanno termini diversi, sono venduti dall'estero e possono differire dai prodotti locali, compresi il formato, le indicazioni e la lingua del prodotto, dell'etichettatura o delle istruzioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 59,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BRXTXTHD",
@@ -56,8 +86,8 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -65,7 +95,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/712DyCezH2L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41zJZTw-+7L._SL500_.jpg",
+    "features": [
+      "【Dimensioni】 15,6 pollici: Dimensioni: 29 * 14 * 42,5 cm / 11,4 * 5,5 * 16,7 pollici; si adatta a laptop fino a 14-15,6 pollici / iPad da 11 pollici; Peso: 0,8 kg. 17,3 pollici: Dimensioni: 30,5 * 14 * 44,5 cm / 12 * 5,5 * 17,5 pollici; si adatta a laptop fino a 14-17,3 pollici / iPad da 11 pollici; Peso: 0,9 kg.",
+      "【Con interfaccia USB】 All'interno è presente un cavo USB, che può essere collegato a un power bank (non incluso) per caricare il telefono.",
+      "【Grande capacità e scomparti multipli】 Progettato con un'ampia apertura, ha uno scomparto separato per computer con imbottitura in schiuma. Molte tasche mantengono i tuoi oggetti organizzati.",
+      "【Comodo e resistente】 Gli spallacci sono dotati di cuscinetti in spugna traspiranti per traspirabilità e decompressione. La cinghia posteriore per bagaglio può essere appesa al bagaglio, permettendoti di viaggiare comodamente.",
+      "【Occasioni multiple】 Con opzioni di dimensioni diverse, adatte a scuola, lavoro, viaggi, attività quotidiane e all'aperto. Può essere utilizzato anche come bagaglio a mano in aereo."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00MGOJAVI",
@@ -73,10 +116,10 @@
     "title": "Eastpak BACK TO WORK Zaino, 27 L",
     "brand": "Eastpak",
     "price": {
-      "value": 42,
+      "value": 68.12,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -84,7 +127,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/91y4D1LeCLL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41iC6qwxBPL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Capienza",
@@ -95,6 +138,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "ZAINO LAVORO & UNIVERSITÀ (CAPACITÀ 27L): Progettato per spostamenti quotidiani, lavoro e vita universitaria, con pratico spazio per l’uso di tutti i giorni. Dimensioni: 43 x 29,5 x 25 cm.",
+      "SCOMPARTO LAPTOP 15 POLLICI: Il comparto integrato per laptop aiuta a proteggere i dispositivi durante pendolarismo, studio e viaggio.",
+      "ORGANIZZAZIONE SPAZIOSA: Ampio comparto principale e tasca frontale con zip offrono spazio per documenti, accessori ed essenziali quotidiani.",
+      "COMFORT ERGONOMICO: Spallacci imbottiti e pannello posteriore imbottito aiutano a migliorare il comfort per tutta la giornata.",
+      "COSTRUZIONE RESISTENTE ALL’ACQUA: Il tessuto resistente con proprietà idrorepellenti aiuta a proteggere il contenuto durante lavoro e vita in campus."
+    ],
+    "priceHistory": [
+      {
+        "value": 68.12,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 77,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -103,10 +163,10 @@
     "title": "LOVEVOOK Zaino per donne con grande capacità",
     "brand": "LOVEVOOK",
     "price": {
-      "value": 37.99,
+      "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -114,7 +174,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61f4V3BPngL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41O-VgHJoSL._SL500_.jpg",
+    "features": [
+      "【Design per borracce di grande capacità】: Cinghia elastica regolabile, progettata per il comfort, appositamente studiata per borracce di grandi dimensioni. Grazie a questa tasca per borracce puoi trasportare facilmente la tua borraccia. Le mani rimangono libere e puoi portare comodamente con te accessori per l’acqua ovunque. Zaino da donna dal design curato.",
+      "【Zaino per laptop LOVEVOOK da donna versione migliorata】: Doppie cerniere metalliche antiscivolo LOVEVOOK fluide. Tessuto in poliestere antimacchia, idrorepellente e resistente. Combinazione di colori graziosa ed elegante, alla moda e funzionale. Un totale di 4 scomparti e 14 tasche per computer, raccoglitori A4, borracce, ombrelli, indumenti, materiale da lavoro, materiale scolastico e accessori da viaggio. Dimensioni: 30,5 cm (L) × 44,5 cm (A) × 20,3 cm (P), peso: 0,84 kg.",
+      "【Zaino da lavoro e universitario imbottito】: Lo scomparto separato dedicato al laptop con fodera in cotone imbottita può ospitare un laptop da 15,6 pollici e uno slot per iPad da 9,7 pollici. Si adatta perfettamente al tuo dispositivo e l’imbottitura garantisce una protezione aggiuntiva. Rende molto più semplice trasportare il laptop. Professionale, ideale per lavoro, affari, viaggi, pendolarismo, studio, insegnanti e infermiere; può essere un pratico regalo per le donne nell’uso quotidiano.",
+      "【Zaino da viaggio per oggetti personali】: Zaino ideale per i viaggi in aereo, si adatta perfettamente sotto il sedile! Gli spallacci regolabili, traspiranti e ben imbottiti sono comodi e non causano dolore alle spalle. La tasca antifurto sul retro e il materiale impermeabile garantiscono sicurezza durante il viaggio. Il design con cinghia per valigia sul retro consente di far scorrere facilmente lo zaino sul manico del trolley.",
+      "【Regali pratici & Garanzia di qualità】: Zaino LOVEVOOK da donna molto grazioso ed elegante, perfetto per compleanno, Natale, Festa della mamma o come sorpresa per la migliore amica, la sorella o la mamma! Un regalo pratico per le persone a cui tieni, che combina funzionalità per l’uso quotidiano e un design unico e accattivante."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B00JPZ0B2S",
@@ -122,10 +195,10 @@
     "title": "EASTPAK TUTOR Zaino, 39 L - Black (Nero)",
     "brand": "EASTPAK",
     "price": {
-      "value": 59,
+      "value": 71.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -133,7 +206,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81JYnJWCTuS._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/310SZYfKPvS._SL500_.jpg",
     "opinions": {
       "positive": [
         "Capienza",
@@ -143,6 +216,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "ZAINO SCUOLA EXTRA GRANDE (CAPACITÀ 39L): Progettato per giornate intense a scuola, università e campus. Dimensioni: 48 x 32,5 x 26 cm.",
+      "SCOMPARTO LAPTOP 16 POLLICI: La custodia dedicata aiuta a proteggere laptop più grandi e dispositivi elettronici in movimento.",
+      "MASSIMA ORGANIZZAZIONE: Due comparti principali, tasca frontale oversize e organizer interno aiutano a gestire carichi importanti in modo efficiente.",
+      "SUPPORTO PER TUTTO IL GIORNO: Cinturino sternale regolabile, spallacci imbottiti e pannello dorsale imbottito migliorano comfort e stabilità.",
+      "DESIGN STUDENTE MULTIUSO: Portaborraccia laterale e interno spazioso accolgono libri, cartelle, dispositivi elettronici ed essenziali quotidiani."
+    ],
+    "priceHistory": [
+      {
+        "value": 71.3,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 115,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -153,8 +243,8 @@
     "price": {
       "value": 48.34,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -162,26 +252,40 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/810Jg7cGmxL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51SzhL+79DL._SL500_.jpg",
+    "features": [
+      "Grande apertura e orecchie di asinello: lo zaino è dotato di un telaio in metallo integrato che assicura che tutti i documenti possano scivolare facilmente nello scomparto principale senza creare orecchie di asino.",
+      "Design con manico 3 in 1: lo zaino da città è dotato di manici lunghi che sono sia estetici che versatili. Può essere utilizzata come borsa a tracolla o borsa a mano per abbinare il tuo outfit.",
+      "Grande capacità e 14 tasche organizzate: questo zaino da giorno di dimensioni 35,5 cm x 15,5 cm x 49,5 cm (lunghezza x larghezza x altezza) è suddiviso in 3 scomparti e 14 tasche con diverse funzioni, come tasca antifurto, portapenne, tasca interna con cerniera e scomparto per laptop, per mantenere i tuoi gadget da ufficio, scuola o viaggio ben organizzati.",
+      "Design pensato per viaggiatori e pendolari: lo scomparto posteriore antifurto protegge oggetti di valore come portafoglio, passaporto, telefono cellulare dai furti. Le tasche laterali (diametro 12 cm) facilitano l'apporto di liquidi in viaggio. Con la cinghia sul retro è possibile fissare lo zaino al bagaglio.",
+      "【Materiale impermeabile e robusto】: questo zaino è realizzato in tessuto di poliestere impermeabile, robusto e leggero, protegge i tuoi effetti personali da pioggia e spruzzi d'acqua."
+    ],
+    "priceHistory": [
+      {
+        "value": 48.34,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07JCGF6P6",
     "category": "zaini-porta-pc",
     "title": "Himawari XK-05#-USB L - Zaino grande per computer portatile per donne e",
     "brand": "Himawari",
-    "price": {
-      "value": 46.73,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 27774,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/819FuK0wRkL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41wAwB8zFqL._SL500_.jpg",
+    "features": [
+      "Materiali dello zaino da viaggio: zaino elegante realizzato in tela impermeabile ecologica, morbido e alla moda, il design classico e minimalista si distingue davvero dalla massa! Zaino di grande capacità: 42 x 32 x 20 cm.",
+      "Zaino funzionale: interno: la tasca principale può contenere fino a 40 cm. 2 piccole tasche aperte. Esterno: una tasca frontale laterale e 2 tasche laterali.",
+      "Comodo design con porta USB: design del cavo USB staccabile integrato, grande comodità per caricare i dispositivi elettronici tramite il collegamento del proprio power bank. Il power bank non è incluso.",
+      "Grande capacità: può contenere computer da 15,6”, tablet, occhiali, portafoglio, chiavi, auricolari, power bank, cellulare, documenti e vestiti. Sarà una borsa perfetta per uomini e donne.",
+      "Impermeabile, robusto e leggero: realizzato in tessuto di nylon resistente e impermeabile. Gli spallacci imbottiti, traspiranti e regolabili non si conficcano nelle spalle, aiutandoti ad alleviare lo stress sulle spalle."
+    ]
   },
   {
     "asin": "B0GKP643Q4",
@@ -191,8 +295,8 @@
     "price": {
       "value": 41.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -200,7 +304,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71cIhCc89pL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41YfWlSryqL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Capienza",
@@ -211,7 +315,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Materiale: pelle PU / nylon, idrorepellente; dimensioni: 41,9 x 26,5 x 16,9 cm/16,9 x 11,2 x 7,5 pollici; peso 0,7 kg / 0,8 kg.",
+      "La porta USB integrata è comoda per ricaricare il telefono cellulare tramite il power bank collegato. (Power Bank NON È INCLUSO)",
+      "Spazio spazioso per il vostro laptop e tablet. Uno scomparto aperto e una tasca a rete offrono spazio perfetto per i vostri piccoli oggetti come carte di credito e chiavi. Scomparto con cerniera e tasche laterali tutte in un design semplice e pratico, i cinturini in pelle nera sono la scelta migliore della moda. Inoltre, la borsa è leggera e facile da trasportare.",
+      "Bordi rinforzati e telaio in acciaio dello scomparto principale mantengono la forma perfetta della borsa e sono durevoli nell'uso. Manici in pelle unici si adattano bene agli spallacci.",
+      "1 anno Mfg. La garanzia contro tutti i difetti prolunga la durata della borsa. Tutte le altre domande che potete liberare di contattarci, vi forniremo il miglior servizio per voi."
+    ],
+    "priceHistory": [
+      {
+        "value": 41.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B003OSUDOS",
@@ -219,10 +336,10 @@
     "title": "EASTPAK Out of Office Zaino 27L (44 x 29,5 x 22 cm)",
     "brand": "EASTPAK",
     "price": {
-      "value": 52,
+      "value": 54.38,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -230,7 +347,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71yJUkogNjL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31gFHbsJS+L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Capienza",
@@ -241,6 +358,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "DESIGN COMPATTO E CAPIENTE: Struttura compatta con grande capacità – ideale per libri, documenti A4 e oggetti quotidiani",
+      "SCOMPARTO LAPTOP IMBOTTITO: Tasca dedicata per laptop da 13–15” per una protezione pratica e un’organizzazione efficiente",
+      "RESISTENTE E DUREVOLE: Materiali robusti, cuciture rinforzate e zip affidabili per un utilizzo quotidiano a lungo termine",
+      "COMFORT TUTTO IL GIORNO: Spallacci regolabili imbottiti e schienale confortevole per un trasporto comodo anche a pieno carico",
+      "ZAINO VERSATILE PER OGNI GIORNO: Perfetto per scuola, lavoro, commuting e viaggio – design semplice e intramontabile"
+    ],
+    "priceHistory": [
+      {
+        "value": 54.38,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 67,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

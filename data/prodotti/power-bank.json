@@ -5,10 +5,10 @@
     "title": "Anker Power Bank 20000mAh 30W, Caricabatterie Portatile ad Alta Velocità",
     "brand": "Anker",
     "price": {
-      "value": 27.99,
+      "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/6108MclmmKL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21-pWUBvx8L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità di ricarica",
@@ -31,7 +31,20 @@
         "Peso"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "20.000 mAh di Pura Energia: Ha la potenza necessaria per ricaricare il tuo iPhone 15 fino a 4 volte o il tuo Samsung S24 a 3,79 volte, rendendolo il power bank perfetto per lunghi viaggi e lunghe giornate.",
+      "Ricarica Bidirezionale Rapida da 30 W: Ricarica simultanea rapida con un'uscita da 30 W e un ingresso da 20 W, tutti i tuoi dispositivi sono sempre pronti all'uso. Ricarica un iPhone 15 dallo 0 al 57% in soli 30 minuti.",
+      "Il cavo USB-C integrato da 15,2 cm è comodo e sempre pronto all'uso: estrailo e collegalo direttamente al tuo dispositivo USB-C per iniziare subito la ricarica, a casa, in ufficio o in viaggio.",
+      "Sicurezza Avanzata: La tecnologia ActiveShield 2.0 monitora la temperatura più di 3 milioni di volte al giorno e regola la potenza di uscita per garantire una ricarica sicura.",
+      "Contenuto della Confezione: Anker Zolo Power Bank (20K, 30W, cavo USB-C integrato), manuale di istruzioni, garanzia di 18 mesi e assistenza clienti."
+    ],
+    "priceHistory": [
+      {
+        "value": 33.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DCBB2YTR",
@@ -39,10 +52,10 @@
     "title": "Anker Laptop Power Bank 25000mAh Tre Porte USB C da 165W",
     "brand": "Anker",
     "price": {
-      "value": 74.99,
+      "value": 92.74,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -50,7 +63,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/719gdk2nV9L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31FDhRgId1L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità di ricarica",
@@ -63,6 +76,23 @@
         "Leggerezza"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "165W maximale Leistung für mehrere Geräte: Bewältige deinen Tag mit einer Gesamtleistung von 165W und einer Kapazität von 25000mAh. Dank 100W Einzelausgang Ultra-Schnellladung ist die Powerbank in nur 20 Minuten zu 30% geladen.",
+      "25000mAh für langanhaltende Power: Starte in längere Reisen mit der großen Kapazität von 25000mAh, die deine Geräte mehrfach versorgt. Charge an iPhone 17 Pro Max 3 times, a Samsung S23 4,7 times, a MacBook Air 1,3 times. (Hinweis: Diese 90Wh Powerbank entspricht den Vorschriften für Handgepäckbatterien unter 100Wh und muss im Handgepäck transportiert werden.)",
+      "Zwei integrierte Kabel mit 70cm ausziehbarer Reichweite: Zwei fest integrierte USB-C Kabel bieten maximale Flexibilität. Das 70cm lange, ausziehbare Kabel ist stufenweise verstellbar und sorgt für einen aufgeräumten Arbeitsplatz. Das 30cm lange Tragebandkabel dient zugleich als robustes Trageschlaufe und hält bis zu 20kg.",
+      "Gleichzeitiges Laden von 4 Geräten: Entscheide nie wieder, welches Gerät zuerst geladen wird. Mit zwei integrierten Kabeln, einem zusätzlichen USB-C und einem USB-A Port kannst du Laptop, Smartphone und Tablet gleichzeitig mit Power versorgen.",
+      "Lieferumfang: Anker Laptop-Powerbank (25K, 165W, integriertes ausziehbares 70cm Kabel), Schutztasche, Bedienungsanleitung, 18 Monate Garantie und freundlicher Kundenservice. (Hinweis: Im Video gezeigtes Netzteil ist nicht enthalten.)"
+    ],
+    "priceHistory": [
+      {
+        "value": 92.74,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -71,10 +101,10 @@
     "title": "INIU Power Bank, Ultrapiccolo 20000mAh 22,5W PD Ricarica Rapida",
     "brand": "INIU",
     "price": {
-      "value": 34.99,
+      "value": 25.68,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -82,7 +112,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71YhFjQuZxL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41UZQ9YDoAL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Ricarica veloce",
@@ -95,7 +125,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Piccolo ma potente: Il più piccolo power bank da 20.000mAh, misura solo 1,94\" diagonalmente ma è abbastanza potente da caricare quattro volte il tuo iPhone 16 e tre volte il Galaxy S24.",
+      "Formato tascabile, adatto per i viaggi: Questo power bank può essere facilmente inserito in tasca, borsa da petto e altre piccole borse e può essere portato in aereo, perfetto per i viaggi.",
+      "Ricarica rapida da 22,5W: Ottieni il 75% di carica in soli 25 minuti. Non c'è bisogno di tenere il power bank tutto il tempo, segui il ritmo della tua vita veloce!",
+      "Alimenta tutti i tuoi dispositivi: Dotato di 2 porte di ingresso/uscita USB-C e 1 porta di uscita USB-A, può alimentare dispositivi da campeggio come smartphone, GPS, luci da campeggio, ecc. Supporta la modalità di ricarica a basso consumo.",
+      "Cosa ottieni: INIU caricatore portatile da 20000mAh1, manuale utente1, 3 anni di assistenza iNiu e supporto tecnico a vita."
+    ],
+    "priceHistory": [
+      {
+        "value": 25.68,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CSSRD4NT",
@@ -105,8 +148,8 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -114,7 +157,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51D0jC2BHpL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31Mrlk+lNLL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità di ricarica",
@@ -127,7 +170,20 @@
         "Peso"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "[ PD 20W Ricarica Rapida ] Questo power bank 20000mAh offre fino a 22.5W o 20W. La porta USB-C2 è compatibile con PD 20W e ricarica iPhone 17 fino al 60% in 30min. Con un caricatore da 20W+ (non incluso), si ricarica completamente in 6 h.",
+      "[ 20000mAh Alta Capacità ] Questa batteria esterna ricarica rapida da 20000mAh consente, a seconda del dispositivo, circa 4.2 ricariche di iPhone 17, 3 di Galaxy S25 Ultra o 2 di iPad Pro 11\". Il formato compatto di 14.7 × 7.2 × 2.8cm e 428g è ideale per viaggi e spostamenti in aereo. Per attivare la batteria, eseguire 2-3 cicli completi (0% → 100% → 0%). Per una conservazione prolungata, ricaricarla ogni 3 mesi.",
+      "[ 3 IN 1 Ricarica Simultanea ] Questo power bank portatile dispone di 3 porte: USB-C2 fino a 20W, USB-A1 e USB-A3 fino a 22.5W ciascuna in uso singolo. In uso con più porte, la potenza totale è di 15W. Consente di ricaricare 3 dispositivi contemporaneamente e supporta la ricarica e la scarica simultanee.",
+      "[ Sicurezza & Protezione ] Questo power bank USB C combina materiali ignifughi UL94 V-0 con il sistema ThermalGuard. Integra protezioni contro sovratensione, sovracorrente, sovraccarico, surriscaldamento e cortocircuito. Il display LED mostra in tempo reale il livello della batteria residua.",
+      "[ Ampia Compatibilità ] Questo caricatore portatile supporta i protocolli PD3.0, QC3.0, SCP, PPS e FCP. Compatibile con iPhone 18 Pro/18 Pro Max, iPhone 17/17 Air/17 Pro/17 Pro Max, iPhone 16/15/14/13, Galaxy S26/S25/S24/A56/A17/A16, Pixel 10/9/8, iPad Pro/Air/Mini e Galaxy Tab S11/S10. Tenere premuto il pulsante per 3 s per attivare la modalità a bassa corrente, compatibile con AirPods, iWatch e altri dispositivi di piccole dimensioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 35.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DGKWTQQC",
@@ -135,10 +191,10 @@
     "title": "Anker Nano Power Bank Caricatore Portatile 10000mAh 45W",
     "brand": "Anker",
     "price": {
-      "value": 37.99,
+      "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -146,7 +202,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/615W85aaLXL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/313MPNfr+IL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Praticità",
@@ -157,7 +213,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "RICARICA IN MOVIMENTO: Dotato di una batteria da 10.000 mAh, ricarica rapida fino a 45 W, tecnologia pass-through, display intelligente e protezione continua 24/7, il nostro power bank garantisce un'alimentazione sicura ed efficiente ovunque. Il cavo/porta USB-C supporta la ricarica rapida Samsung 2.0.",
+      "ELEGANTE E PORTATILE: Progettato per essere sempre in movimento, è minore del 16% rispetto ai modelli standard e dispone di un cavo retrattile integrato, che lo rende estremamente comodo da trasportare. Inoltre, è omologato per l'uso in aereo.",
+      "Ricarica rapida bidirezionale: Ricarica simultanea grazie all'uscita USB-C con una potenza fino a 45 W, mentre l'ingresso raggiunge i 30 W per la ricarica rapida del power bank stesso. Ricarica un iPhone 16 Pro dallo 0 al 50% in soli 27 minuti. Ricarica completa del power bank in circa 2 ore.",
+      "Tira, Regola e Ricarica: il cavo retrattile integrato ti permette di caricare i dispositivi in modo ordinato ed efficiente, senza grovigli. Estendilo alla lunghezza che ti serve e riavvolgilo in un istante quando hai finito.",
+      "Hai bisogno di assistenza in garanzia? Vai su I tuoi ordini su Amazon, trova questo prodotto e clicca su \"Fai una domanda\". Il nostro team ti risponderà entro 24 ore lavorative."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DSZKKJTK",
@@ -165,10 +234,10 @@
     "title": "Anker Zolo Power Bank Aggiornamento 2025 20000mAh(Nero)",
     "brand": "Anker",
     "price": {
-      "value": 30.99,
+      "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -176,7 +245,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71Ujt4xUuFL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31jN9ZLiDLL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -189,6 +258,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Con 2 cavi USB-C: Ricarica senza sforzo con 2 cavi USB-C.",
+      "Ricarica veloce da 35 W: Non aspettare più: ricarica i dispositivi rapidamente e ovunque con una potenza di 35 W. Ricarica il tuo iPhone 16 Pro Max al 53% o il tuo Samsung S24 Ultra al 59% in 30 minuti.",
+      "Energia portatile da 10.000 mAh: Questo power bank pesa solo 221 g ed è tascabile. Ricarica appieno il iPhone 16 fino a due volte, in modo da usarlo bene in qualsiasi momento.",
+      "Ricarica 4 dispositivi insieme: Con 2 cavi USB-, 1 porta USB-C e 1 porta USB-A, puoi ricaricare più dispositivi insieme e ovunque.",
+      "Contenuto della confezione: Anker Zolo power bank (10K, 35 W, 2 cavi USB-C), manuale di guida."
+    ],
+    "priceHistory": [
+      {
+        "value": 36.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 45.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -197,10 +283,10 @@
     "title": "Anker MagGo Power Bank Magsafe per Apple Watch, Portatile e Compatta",
     "brand": "Anker",
     "price": {
-      "value": 54.99,
+      "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -208,7 +294,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61-jI0F1i1L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31DZxfOQkZL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -221,7 +307,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Tutto Apple: Ricarica in tutta facilità i tuoi dispositivi tecnologici con il nostro power bank da 10000 mAh, con di un caricatore regolabile per Apple Watch e di un cavo USB-C integrato per una ricarica rapida, anche in movimento.",
+      "Certificato ufficialmente per Apple Watch: Massimizza l'efficienza della ricarica con il nostro power bank certificato Apple. Ricarica un Apple Watch 9 da 0 a 47% in soli 30 minuti.",
+      "Ricarica da 30W USB-C e 5W per Apple Watch: Supporta la ricarica simultanea di dispositivi con cavo o porta integrata con fino a 30W in uscita, mentre il caricatore wireless per l'orologio fornisce fino a 5W. Il power bank si ricarica completamente in 1,5 ore con un input massimo di 30W.",
+      "Energia a portata di viaggio: Compatto come un mouse, con soli 95 × 51 × 32,4 mm, si adatta facilmente a tasche e borse. Approvato per i voli, il nostro power bank è la soluzione di ricarica perfetta per il viaggio: fornisce circa due ricariche complete per l'iPhone 15 Pro e fino a 11 ricariche per l'Apple Watch 9.",
+      "La confezione contiene: Power Bank Anker MagGo (10000mAh, 35W, per Apple Watch), guida di benvenuto, garanzia di 24 mesi e il supporto del nostro cordiale servizio clienti."
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0F66LNB8D",
@@ -229,10 +328,10 @@
     "title": "Anker Prime Power Bank 26250mAh Potenza fino a 300W",
     "brand": "Anker",
     "price": {
-      "value": 159.99,
+      "value": 187.23,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -240,7 +339,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Z1Qfxu-hL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21cr9pshSGL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Ricarica",
@@ -250,6 +349,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Alimenta 6 dispositivi contemporaneamente: include due porte USB-C e una USB-A sul power bank, più tre porte ad alta potenza sulla base per una ricarica multi-dispositivo a piena velocità.",
+      "Potenza totale di 300 W: offre un'uscita massima di 300 W su due porte USB-C e una USB-A, mantenendo due MacBook Pro in funzione a piena velocità. Ricarica un MacBook Pro (M4) al 50% in 27 minuti o un iPhone 16 Pro al 28 minuti.",
+      "Ricarica ad alta velocità: il primo power bank di Anker a supportare 250 W di potenza in ingresso. Ricarica completa in 39 minuti tramite l'ingresso da 150 W della base di ricarica o collegando due ingressi USB-C per un totale di 250 W.",
+      "Ricarica intelligente con l'app: usa l'app per gestire il flusso di energia, controllare le statistiche in tempo reale e personalizzare l'aspetto del display.",
+      "Hai bisogno di assistenza in garanzia? Vai su I tuoi ordini su Amazon, trova questo prodotto e clicca su \"Fai una domanda\". Il nostro team ti risponderà entro 24 ore lavorative."
+    ],
+    "priceHistory": [
+      {
+        "value": 187.23,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -258,10 +374,10 @@
     "title": "Anker Prime Power Bank 20100mAh Caricatore a 3 Porte Uscita Massima 220W",
     "brand": "Anker",
     "price": {
-      "value": 89.99,
+      "value": 116.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -269,7 +385,24 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61DO5j6ZYNL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/2127geqEEYL._SL500_.jpg",
+    "features": [
+      "Mantieni il tuo setup da ufficio sempre operativo con una potenza totale di 220W da due porte USB-C e una porta USB-A. Ricarica un iPad Pro 13\" (M4) al 50% in 48 minuti o un iPhone 16 Pro in 29 minuti.",
+      "Porta con te l’energia portatile da 20.100mAh (72,36Wh) approvata TSA, sufficiente per ricaricare un iPhone 16 Pro 3,6 volte.",
+      "Fornisce fino a 140W di uscita ad alta velocità per la ricarica rapida dei laptop quando collegato a un cavo da 5A. Ricarica un MacBook Pro (M4) al 50% in 28 minuti.",
+      "Ricarica Anker Prime Power Bank al 50% in 31 minuti con l'ingresso USB-C da fino a 100W.",
+      "Hai bisogno di assistenza in garanzia? Vai su I tuoi ordini su Amazon, trova questo prodotto e clicca su \"Fai una domanda\". Il nostro team ti risponderà entro 24 ore lavorative."
+    ],
+    "priceHistory": [
+      {
+        "value": 116.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
+    }
   },
   {
     "asin": "B09VPHVT2Z",
@@ -277,10 +410,10 @@
     "title": "Anker Power Bank Ricarica Rapida 24000mAh 737 PowerCore 24K (Nero)",
     "brand": "Anker",
     "price": {
-      "value": 75.99,
+      "value": 104.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -288,7 +421,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61EUVVvuk1L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31oQ3fg6fjL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità di ricarica",
@@ -300,6 +433,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Caricamento bidirezionale ultra potente: il moderno sistema Power Delivery 3.1 e la tecnologia bidirezionale permettono di ricaricare rapidamente il caricabatterie portatile o effettuare una ricarica ultra potente a 140 W.",
+      "Elevata capacità e lunga durata: una capacità della batteria di 24.000 mAh e una durata due volte maggiore permettono di ricaricare un iPhone 13 per circa 5 volte o un iPad Pro 12,9\" 2021 per 1,3 volte.",
+      "Display digitale intelligente: il display digitale di facile lettura mostra la potenza in uscita e in entrata e il tempo stimato per la ricarica completa del caricabatterie portatile.",
+      "Con tecnologia GaNPrime: il caricabatterie portatile è dotato del sistema di ricarica con tecnologia GaN più avanzato di Anker, un innovativo design a elementi sovrapposti, PowerIQ 4.0 per una efficienza maggiore e ActiveShield 2.0 per il monitoraggio intelligente della temperatura.",
+      "Cosa offriamo: Anker 737 Power Bank (PowerCore 24K), guida di benvenuto, garanzia di 24 mesi senza stress e un servizio clienti cordiale."
+    ],
+    "priceHistory": [
+      {
+        "value": 104.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

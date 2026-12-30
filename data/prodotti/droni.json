@@ -40,7 +40,7 @@
     "price": {
       "value": 1599,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:45:45.115Z",
+      "checkedAt": "2026-12-30T10:48:09.015Z",
       "source": "api"
     },
     "rating": {
@@ -70,7 +70,7 @@
     "priceHistory": [
       {
         "value": 1599,
-        "at": "2026-12-30T10:45:45.115Z"
+        "at": "2026-12-30T10:48:09.015Z"
       }
     ]
   },
@@ -83,7 +83,7 @@
     "price": {
       "value": 929.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:45:45.115Z",
+      "checkedAt": "2026-12-30T10:48:09.015Z",
       "source": "api"
     },
     "rating": {
@@ -115,7 +115,7 @@
     "priceHistory": [
       {
         "value": 929.87,
-        "at": "2026-12-30T10:45:45.115Z"
+        "at": "2026-12-30T10:48:09.015Z"
       }
     ]
   },
@@ -128,7 +128,7 @@
     "price": {
       "value": 339,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:45:45.115Z",
+      "checkedAt": "2026-12-30T10:48:09.015Z",
       "source": "api"
     },
     "rating": {
@@ -160,7 +160,7 @@
     "priceHistory": [
       {
         "value": 339,
-        "at": "2026-12-30T10:45:45.115Z"
+        "at": "2026-12-30T10:48:09.015Z"
       }
     ]
   },
@@ -173,7 +173,7 @@
     "price": {
       "value": 530,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:45:45.115Z",
+      "checkedAt": "2026-12-30T10:48:09.015Z",
       "source": "api"
     },
     "rating": {
@@ -203,7 +203,7 @@
     "priceHistory": [
       {
         "value": 530,
-        "at": "2026-12-30T10:45:45.115Z"
+        "at": "2026-12-30T10:48:09.015Z"
       }
     ]
   },
@@ -233,12 +233,6 @@
     "title": "Drone con Camera, Droni per Bambini Schermo LCD FPV Live V",
     "brand": "Generico",
     "image": "https://m.media-amazon.com/images/I/415tO0H7jKL._SL500_.jpg",
-    "price": {
-      "value": 69.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T10:45:45.115Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.8,
       "count": 121,
@@ -331,7 +325,7 @@
     "price": {
       "value": 221.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:45:45.115Z",
+      "checkedAt": "2026-12-30T10:48:09.015Z",
       "source": "api"
     },
     "rating": {
@@ -363,12 +357,12 @@
     "priceHistory": [
       {
         "value": 221.99,
-        "at": "2026-12-30T10:45:45.115Z"
+        "at": "2026-12-30T10:48:09.015Z"
       }
     ],
     "listPrice": {
       "value": 239,
-      "checkedAt": "2026-12-30T10:45:45.115Z"
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

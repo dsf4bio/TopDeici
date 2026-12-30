@@ -4,19 +4,13 @@
     "category": "tagliasiepi",
     "title": "Makita TAGLIASIEPI 18V 52CM (Large)",
     "brand": "Makita",
-    "price": {
-      "value": 167.96,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 11122,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/41tJoNlBfFL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31PuXx+cZxL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Prestazioni",
@@ -27,7 +21,11 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Makita Tagliasiepi",
+      "Scelga il Suo veicolo nel selettore per verificarne la compatibilità con il prodotto."
+    ]
   },
   {
     "asin": "B00GLI10C2",
@@ -35,10 +33,10 @@
     "title": "BLACK+DECKER Tagliasiepi elettrico, 43,2 cm, con cavo, 3,2 Amp",
     "brand": "Black+Decker",
     "price": {
-      "value": 169.97,
+      "value": 205.04,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -46,7 +44,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51NK-BlfByL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31GhaJhPfrL._SL500_.jpg",
+    "features": [
+      "Azione di taglio fluida: la lama in acciaio temprato a doppia azione da 43 cm riduce le vibrazioni per una potatura confortevole con i tagliasiepi elettrici",
+      "Prestazioni affidabili del motore: il motore da 3,2 A taglia efficacemente rami fino a 1,6 cm di spessore, rendendolo un tagliasiepi a filo affidabile",
+      "Praticità e leggerezza: il design compatto e facile da maneggiare aiuta a ridurre l'affaticamento durante le sessioni di potatura più lunghe con un tagliasiepi di piccole dimensioni",
+      "Funzionamento sicuro: il sistema di ritenzione del cavo impedisce il distacco accidentale della spina, così il tuo tagliacespugli resta alimentato durante tutto il lavoro in giardino",
+      "Maneggevolezza migliorata: l'impugnatura a T integrata e il grilletto a lunghezza intera offrono un controllo preciso durante la modellatura delle siepi con un tagliasiepi da giardino"
+    ],
+    "priceHistory": [
+      {
+        "value": 205.04,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0799QY4TW",
@@ -56,8 +67,8 @@
     "price": {
       "value": 369,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -65,7 +76,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51ALTyKxdHL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31A+S7m7+gL._SL500_.jpg",
+    "features": [
+      "Motore ad alta efficienza senza spazzole",
+      "Batteria e caricabatterie da 2,5 Ah, compatibile con tutti i prodotti EGO POWER+",
+      "Il freno elettrico blocca rapidamente l'azione della lama per un migliore controllo",
+      "Lame alternate in acciaio temprato da 61 cm a doppia azione",
+      "Lame completamente sostituibili"
+    ],
+    "priceHistory": [
+      {
+        "value": 369,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07P8DHJG7",
@@ -75,8 +99,8 @@
     "price": {
       "value": 337.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -84,7 +108,16 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51QX7KVdWOL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/316Y2Ek7r0L._SL500_.jpg",
+    "features": [
+      "Nessuno"
+    ],
+    "priceHistory": [
+      {
+        "value": 337.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0949SJHQ2",
@@ -92,10 +125,10 @@
     "title": "CRAFTSMAN CMCHT810B V20* Tagliasiepi senza fili, 50,8 cm (solo utensile)",
     "brand": "CRAFTSMAN",
     "price": {
-      "value": 100.35,
+      "value": 125.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -103,45 +136,59 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61KoyIsyvfS._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/21Ns0hAbsiS._SL500_.jpg",
+    "features": [
+      "MANEURVERABILITÀ: manico avvolgente per manovrabilità e comfort durante il taglio",
+      "TAGLIO ATTRAVERSO COMPITI RESISTENTI: 50,8 cm. Lame a doppia azione fino a 3/4\". capacità di taglio",
+      "Compatibile con Versatrack: utilizza il gancio integrato per appendere questo strumento direttamente sul sistema di organizzazione da parete VERSATRACK (venduto separatamente)",
+      "Batteria e caricabatterie venduti separatamente"
+    ],
+    "priceHistory": [
+      {
+        "value": 125.54,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B083M7N23C",
     "category": "tagliasiepi",
     "title": "RYOBI ONE+ - Tagliasiepi a batteria senza fili agli ioni di litio da 22",
     "brand": "RYOBI",
-    "price": {
-      "value": 468.39,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 1049,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51aZFNDbneL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/311QwzkqJzL._SL500_.jpg",
+    "features": [
+      "Manico avvolgente per il massimo comfort dell'utente",
+      "56 cm. Lame a doppia azione per una portata estesa e vibrazioni ridotte",
+      "Fino a 3/4\". capacità di taglio",
+      "La rimozione dei detriti per la pulizia delle siepi cancella i ritagli durante il taglio. Manico girevole per tagliare a tutti gli angoli",
+      "Solo strumento: batteria e caricabatterie non inclusi - Oltre 125 strumenti ONE+ - Tutti funzionano con qualsiasi batteria RYOBI ONE+ 18V"
+    ]
   },
   {
     "asin": "B07MVLYF7L",
     "category": "tagliasiepi",
     "title": "WORX Tagliasiepi senza fili, 20 V, 55,9 cm, WG261",
     "brand": "WORX",
-    "price": {
-      "value": 340.8,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 6386,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61JyN-hSeZL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31bHwOQkL5L._SL500_.jpg",
+    "features": [
+      "Leggero ma potente] perfezione ergonomica: resistente ma comodo da usare e abbastanza lungo per fare un breve lavoro di taglio della siepe.",
+      "Distanza di taglio di 56 cm: lunghezza sufficiente per piani piani e lati lunghi e uniformi. Eppure ancora abbastanza agile da arrotondare gli angoli. Non abbiamo scelto arbitrariamente 22\"- pensiamo che sia giusto",
+      "[GRAB N' GO] La maniglia a D consente di tenerlo da qualsiasi angolazione e tagliare da qualsiasi posizione comoda. Inoltre, ti dà la leva per sollevarlo in alto per le cime di siepi alte, o tenerlo basso per il sottobosco.",
+      "[Taglia due volte più bello] Le lame a doppia azione tagliano una volta, poi catturano il ramo di nuovo sulla via del ritorno, solo per essere sicuri. Per un rivestimento due volte più pulito, due volte più potente, due volte più veloce",
+      "[FAI tutto con la stessa batteria] Fai tutto con Worx PowerShare, l'unica piattaforma di utensili senza fili che utilizza la stessa batteria per alimentare strumenti da 20 V e 40 V."
+    ]
   },
   {
     "asin": "B00HEF4XX4",
@@ -149,10 +196,10 @@
     "title": "Einhell Tagliasiepi a batteria GC-CH 1846 Li-Solo / PXC / 18 V",
     "brand": "Einhell",
     "price": {
-      "value": 68.19,
+      "value": 65.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -160,7 +207,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61hTDASPc8L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31E6b27u+mL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Leggerezza",
@@ -171,7 +218,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Lama in acciaio tagliato al laser e diamantato",
+      "Impugnatura supplementare regolabile e custodia con supporto per il montaggio a muro",
+      "Lunghezza barra (52 cm) e lunghezza di taglio (46 cm) ampie per la massima comodità",
+      "Massima libertà di movimento per raggiungere tutti i punti del vostro giardino senza prolunghe",
+      "Compatibile con il sistema Power X-Change di Einhell (la batteria e il caricabatterie non sono inclusi nella confezione)"
+    ],
+    "priceHistory": [
+      {
+        "value": 65.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0866BSKN2",
@@ -179,10 +239,10 @@
     "title": "Makita DUN500WZ Tagliasiepi Batteria 18V LXT 500mm 23,5mm Solo Corpo",
     "brand": "Makita",
     "price": {
-      "value": 329.39,
+      "value": 324.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -190,25 +250,37 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/4103s82a-OL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31f3J71QV3L._SL500_.jpg",
+    "features": [
+      "Tagliasiepi a motore brushless con stelo lungo adatto per il taglio di siepi alte e lunghe",
+      "La lama di 50cm facilita il taglio delle cime dei cespugli; la lama può essere ripiegata nella posizione di trasporto per ben 180 gradi; il sistema XPT permette l'utilizzo in presenza di polvere e gocce d'acqua",
+      "Fornito senza batterie e caricabatterie"
+    ],
+    "priceHistory": [
+      {
+        "value": 324.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08T6DRR3R",
     "category": "tagliasiepi",
     "title": "Craftsman V20 CMCSS800C1 - Tagliaerba portatile senza fili e mini",
     "brand": "Craftsman",
-    "price": {
-      "value": 142.29,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 2356,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61DyX4WreGL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41cQiRrhTeL._SL500_.jpg",
+    "features": [
+      "Potenza affidabile: v20 1. Batteria agli ioni di litio da 5 Ah progettata per offrire prestazioni affidabili",
+      "Tagli precisi con lama ad alta capacità: progettata per precisione e dettagli con profondità di taglio fino a 5/16\"",
+      "Strumento versatile 2 in 1: efficiente lama tagliasiepi da 20,3 cm per arbusti e lama da taglio per erba da 10,2 cm per tagliare festuce e pulire aiuole",
+      "Cambio rapido della lama: converte comodamente da cespugliatore a strumento di taglio dell'erba",
+      "Include: (1) Shrubber CMCSS800 (1) V20 CMCB2015 batteria agli ioni di litio da 1,5 Ah (1) caricabatterie agli ioni di litio V20 (1) lama tagliasiepi (1) lama per taglio erba"
+    ]
   }
 ]

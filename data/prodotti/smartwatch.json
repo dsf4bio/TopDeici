@@ -4,19 +4,13 @@
     "category": "smartwatch",
     "title": "Garmin Forerunner 255, 46mm. Smartwatch GPS per la Corsa, Slate Grey",
     "brand": "Garmin",
-    "price": {
-      "value": 349,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 3243,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71YXB4w0OTL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Tc3KyRQXL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -27,7 +21,12 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Un orologio digitale",
+      "Adatto allo sport",
+      "Un prodotto della marca Garmin"
+    ]
   },
   {
     "asin": "B0B1VC8HRJ",
@@ -35,10 +34,10 @@
     "title": "Garmin Forerunner 265S, Smartwatch per la corsa, 42mm, GPS multi-band",
     "brand": "Garmin",
     "price": {
-      "value": 269.99,
+      "value": 309.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -46,7 +45,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/711P1sRajiL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41HbJ8-ujPL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -55,6 +54,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "☀️ REPORT MATTUTINO ☀️ Puoi visualizzare una panoramica del tuo sonno e dell'allenamento non appena ti svegli, insieme all'indicazione della variabilità della frequenza cardiaca e alle condizioni meteorologiche. Puoi anche personalizzare il report per mostrare ciò che desideri vedere.",
+      "🫀 HRV Status 🫀 Ottieni un quadro più approfondito delle tue performance in termini di salute, allenamento e recupero tramite la variabilità di frequenza cardiaca Approfondisci la conoscenza delle tue prestazioni in termini di salute, recupero e allenamento attraverso la tecnologia FirstBeat Analytics che misura la variabilità della frequenza cardiaca durante il sonno.",
+      "🦾 BODY BATTERY 🦾 Visualizza i tuoi livelli di energia durante tutto il giorno, in modo da sapere quando è carico e pronto per l'attività fisica o quando è scarico e ha bisogno di ricaricarsi con un sonno ristoratore. Puoi anche ottenere ulteriori dettagli e informazioni approfondite sugli effetti del riposo notturno, dei pisolini, delle attività quotidiane e delle situazioni di forte stress sui tuoi livelli di energia.",
+      "🏃‍➡️ DINAMICHE DI CORSA AL POLSO 🏃‍➡️ Questo smartwatch misura metriche di corsa essenziali tra cui cadenza, lunghezza del passo, tempo di contatto con il suolo e altro ancora.",
+      "⌚ PAGAMENTI CONTACTLESS ⌚ Velocizza al massimo i pagamenti con i fornitori abilitati."
+    ],
+    "priceHistory": [
+      {
+        "value": 309.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 419.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -63,10 +79,10 @@
     "title": "Garmin 010-02120-20 Forerunner 245 Music",
     "brand": "Garmin",
     "price": {
-      "value": 393.47,
+      "value": 432.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -74,7 +90,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51zwK5zBswL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41jjZZVeogL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -85,7 +101,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Smartwatch GPS con funzionalità di allenamento avanzate musicali",
+      "Sincronizza con i servizi di streaming musicale, come Spotify, per memorizzare e riprodurre facilmente i tuoi brani preferiti direttamente dal tuo orologio",
+      "Valuta lo stato di allenamento corrente per indicare se sei sotto-allenamento o esagerato; offre funzionalità di monitoraggio delle prestazioni aggiuntive",
+      "Ottieni piani di allenamento adattivi gratuiti da Garmin Coach o crea i tuoi allenamenti personalizzati sulla nostra community di fitness online Garmin Connect",
+      "Fornisce dinamiche avanzate di corsa, tra cui il bilanciamento del tempo del contatto a terra, la lunghezza del passo, il rapporto verticale e altro (quando viene utilizzato con i monitor Running Dynamics Pod o HRM Run o HRM Tri (venduti separatamente). Le funzioni di sicurezza e tracciamento includono il rilevamento degli incidenti (durante attività selezionate) che invia la tua posizione in tempo reale ai contatti di emergenza tramite lo smartphone compatibile accoppiato. della batteria: fino a 7 giorni in modalità smartphone; fino a 6 ore con musica"
+    ],
+    "priceHistory": [
+      {
+        "value": 432.6,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DWFMS3W1",
@@ -95,8 +124,8 @@
     "price": {
       "value": 79,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -104,7 +133,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61r4Pu8EEwL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41XdvV1Rz2L._SL500_.jpg",
+    "features": [
+      "Comodo da indossare tutto il giorno: ultra sottile da 8,99 mm, ultra leggero da 15 g, progettato con una vestibilità ventilata, con cinghie in fluoroelastomero delicato sulla pelle. Si può indossare ogni ora senza esaurirsi, sia che si stia riposando o facendo esercizio fisico",
+      "Monitoraggio avanzato del sonno: controlla la frequenza cardiaca, SpO2, la frequenza respiratoria e riconosce qualsiasi respirazione anormale durante il sonno, per dormire con tranquillità in ogni momento. Con informazioni di alto livello e analisi delle tendenze sulla durata del sonno, il suo indice di qualità, il rapporto tra sonno profondo e molto altro ancora",
+      "Assistente per il benessere emotivo: L'app Benessere emotivo ti tiene connesso al tuo benessere mentale, con consigli tempestivi che ti aiutano a sfruttare il potere del pensiero positivo e divertenti quadranti a tema animale domestico che ti mostrano il tuo umore in ogni momento",
+      "Monitoraggio sportivo con intelligenza artificiale: con 100 modalità di allenamento, soprattutto dati ultra precisi di nuoto. Grazie ad un avanzato sensore a nove assi e alla tecnologia di identificazione delle bracciate migliorata dall'intelligenza artificiale, oltre a una solida resistenza all'acqua di 5 ATM",
+      "Batteria a lunga autonomia e ricarica rapida: ricarica per soli 5 minuti e usa per 2 giorni o carica per 45 minuti per avere la batteria completa. Goditi fino a 8 giorni di durata della batteria con un uso normale e fino a 14 giorni se ne hai più bisogno"
+    ],
+    "priceHistory": [
+      {
+        "value": 79,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0BW2VKGXX",
@@ -112,10 +154,10 @@
     "title": "Garmin Instinct 2X Solar - Tactical Edition, robusto smartwatch GPS",
     "brand": "Garmin",
     "price": {
-      "value": 618.43,
+      "value": 642.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -123,26 +165,33 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71LWMXQeaYL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41Qm5HOorPL._SL500_.jpg",
+    "features": [
+      "Lo smartwatch GPS robusto e audace è costruito secondo lo standard militare statunitense 810 per resistenza termica, agli urti e all'acqua, con un ampio display a carica solare e una resistente custodia in polimero da 50 mm",
+      "La funzione torcia integrata con modalità stroboscopica SOS attira l'attenzione in situazioni di emergenza",
+      "Ricarica solare: la lente Power Glass prolunga la durata della batteria, producendo il 50% in più di energia rispetto agli orologi solari Instinct 2 standard",
+      "Durata della batteria infinita in modalità smartwatch se esposto a 3 ore di luce solare diretta (50.000 lux) al giorno",
+      "La torcia a LED integrata con intensità variabile e modalità stroboscopica offre una maggiore visibilità mentre ti alleni di notte e fornisce una comoda illuminazione quando ne hai bisogno"
+    ],
+    "priceHistory": [
+      {
+        "value": 642.14,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DSG9VCRH",
     "category": "smartwatch",
     "title": "Garmin Instinct 3 Solar, 45mm, Smartwatch GPS Ultra Resistente, Black",
     "brand": "Garmin",
-    "price": {
-      "value": 259,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 3600,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61jJAOJFdPL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41OJgKr7V1L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -156,7 +205,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "🫰 SEGUI IL TUO ISTINTO 🫰 Esprimi la tua personalità con uno smartwatch unico e fuori dagli schemi: design audace, display SOLAR e cassa ultra-resistente da 45mm con lunetta rinforzata in alluminio.",
+      "🔦 TORCIA LED 🔦 La torcia LED integrata con intensità variabili e modalità stroboscopiche ti offre una maggiore visibilità all'aperto e fornisce illuminazione in modo pratico quando ne hai bisogno.",
+      "🆒 SMARTWATCH 🆒 Resta in contatto grazie al sistema di notifiche smart per le chiamate in arrivo, notifiche, SMS, promemoria del calendario e molto altro. Effettua pagamenti contactless con Garmin Pay.",
+      "🥇 OLTRE 90 APP PRECARICATE 🥇 Puoi praticare ogni tipo di sport e sfruttare i piani gratutiti per la corsa Garmin Coach e le metriche avanzate di allenamento come dinamiche di corsa, VO2 max calcolato in base alla temperatura e alla quota, tempi di recupero, Training Load, Training Status, Training Readiness e molti altri ancora.",
+      "❤️ MONITORA LA TUA SALUTE ❤️ Monitora la tua salute 24 ore su 24, 7 giorni su 7. Ascolta e conosci il tuo corpo grazie ai dati sul sonno, il monitoraggio della respirazione, dell'energia con Body Battery, del ciclo mestruale e della gravidanza, dell'idratazione, dello stress e della frequenza cardiaca."
+    ]
   },
   {
     "asin": "B0F38FCHD2",
@@ -166,8 +222,8 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -175,7 +231,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61PhIj6gIaL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31JRb8Q5FDL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Durata batteria",
@@ -189,6 +245,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "😎 SMARTWATCH AMOLED 😎 Display AMOLED da 1,2\" ancora più luminoso (2.000 nit) con opzione always-on e protezione Corning Gorilla Glass 3. Elegante lunetta in Alluminio anodizzato e cinturino in silicone da 20mm con tecnologia Quick Release.",
+      "👟 PROFILI SPORT PRECARICATI 👟 Con oltre 80 app precaricate per gli sport all'aperto e indoor, registra qualsiasi tipo di attività, come le passeggiate, la corsa, il ciclismo, il nuoto in piscina, le attività per le persone su sedia a rotelle e molto altro ancora.",
+      "🏆 ALLENAMENTI DI RUNNING 🏆 Raggiungi i tuoi obiettivi nella corsa sfruttando gli allenamenti quotidiani personalizzati che si adattano alle tue prestazioni e alla capacità di recupero. Non solo, puoi utilizzare anche i piani gratuiti Garmin Coach e migliorare la tua tecnica grazie alle dinamiche e alla potenza di corsa monitorate direttamente dallo smartwatch.",
+      "📈 BENEFICI DELL'ALLENAMENTO 📈 Tramite semplici feedback a fine workout, ti aiuta a comprendere gli effetti di ogni allenamento sul corpo e quanto tempo ti occorre per recuperare, in modo da prepararti ad affrontare qualunque sfida.",
+      "☀ MUSICA E GARMIN PAY ☀ Lascia a casa lo smartphone quando esci per i tuoi allenamenti! La memoria interna da 8 Gb ti permette di memorizzare i tuoi brani preferiti e ascoltarli in ogni momento attraverso auricolari Bluetooth. Grazie a Garmin Pay, inoltre, puoi pagare tutti i tuoi acquisti contactless."
+    ],
+    "priceHistory": [
+      {
+        "value": 229.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 299.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -197,10 +270,10 @@
     "title": "Apple Watch SE 3 GPS 40 mm Smartwatch",
     "brand": "Apple",
     "price": {
-      "value": 208,
+      "value": 261,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -208,7 +281,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/614grzzErXL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/3199nPl2X6L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -220,6 +293,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "INFORMAZIONI ESSENZIALI SULLA TUA SALUTE – Apple Watch SE 3 è un dispositivo evoluto per il monitoraggio della salute. Il rilevamento della temperatura fornisce utili informazioni all’app Parametri Vitali. Puoi anche tenere d’occhio la qualità del sonno e molto altro.",
+      "UN FANTASTICO TRACKER PER IL FITNESS – SE 3 può tenere traccia di ogni tipo di allenamento, che si tratti di corsa o di rafforzamento muscolare, ma anche per completare i tuoi 10.000 passi giornalieri. Raggiungi i tuoi obiettivi con parametri in tempo reale.",
+      "UN AIUTO A PORTATA DI MANO – Il tuo smartwatch mette la tua sicurezza al primo posto. Se hai fatto una brutta caduta o hai avuto un grave incidente d’auto, SE 3 può accorgersene, aiutarti a chiamare automaticamente i soccorsi e avvisare i tuoi contatti d’emergenza.",
+      "AUTONOMIA ECCEZIONALE E RICARICA RAPIDA – Passa la giornata con uno smartwatch che ti dà 18 ore di autonomia e ti sta dietro dall’alba al tramonto. La ricarica è fino a due volte più veloce rispetto a SE 2: in soli 15 minuti hai fino a 8 ore di batteria in più.",
+      "SEMPRE IN CONTATTO – Insieme al tuo iPhone o sotto rete Wi-Fi, SE 3 (GPS) ti tiene in contatto con il mondo. Usa il tuo smartwatch per inviare messaggi, rispondere a una telefonata, ascoltare musica e podcast, usare Siri e ricevere notifiche."
+    ],
+    "priceHistory": [
+      {
+        "value": 261,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 279,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -230,8 +320,8 @@
     "price": {
       "value": 199,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -239,26 +329,33 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61sXRclSmzL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/4144e-FQn2L._SL500_.jpg",
+    "features": [
+      "Design sottile per il massimo comfort: indossa un orologio meraviglioso elegante ed elegante, con soli 27 g e 9,5 mm di spessore, e ammira il suo affascinante design 3D a forma di ala",
+      "Salta a nuove altezze: grazie a dati di alto livello come altitudine, salita accumulata e pressione dell'aria supportata dal suo potente barometro, HUAWEI WATCH FIT 4 supporta diversi allenamenti, dall'arrampicata in montagna e all'escursionismo, allo sci, all'arrampicata su scale e al trail running",
+      "Posizionamento preciso: approfitta del posizionamento preciso fornito dal sistema di posizionamento HUAWEI Sunflower, che riconosce anche l'attività in cui sei impegnato. Le attività all'aperto come camminare, correre, andare in bicicletta, fare trekking e orienteering ora producono metriche più ricche e precise, supportando la tua formazione scientifica",
+      "Informazioni sulla salute basate sul polso: approfondisci l'app Health Insights, una novità sulla serie HUAWEI WATCH FIT 4, per una guida di livello successivo su stili di vita più sani, dai suggerimenti sulla gestione dello stress, ai consigli su come migliorare il sonno e ottimizzare gli allenamenti",
+      "Durata della batteria fino a 10 giorni: ottieni un'intera giornata di carica dopo 10 minuti di ricarica, grazie al SuperCharger wireless HUAWEI WATCH di seconda generazione"
+    ],
+    "priceHistory": [
+      {
+        "value": 199,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0953X73TP",
     "category": "smartwatch",
     "title": "Garmin Forerunner 55, 42mm. Smartwatch GPS per la Corsa, Black",
     "brand": "Garmin",
-    "price": {
-      "value": 109.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 11744,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51-D8JBR8+L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31Wyl7SggHL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -271,6 +368,13 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "GPS e CARDIO INTEGRATI: I dati rilevati dai sensori GPS e cardio integrati forniscono tutto ciò che ti serve sapere durante le tue uscite: tempo, distanza percorsa, passo, frequenza cardiaca istantanea e zone cardio",
+      "PIANI di ALLENAMENTO INCLUSI: Garmin Coach è una funzione completamente gratuita e integrata in Garmin Connect per la creazione di tabelle di allenamento personalizzate per ogni tipo di runner, dai principianti agli intermedi, che vogliono arrivare a correre 5 km, 10 km, 21 km",
+      "SUGGERIMENTI QUOTIDIANI per l'ALLENAMENTO: Forerunner 55 impara a conoscerti e arriva a suggerirti, ogni giorno, un allenamento personalizzato basato sui dati registrati durante gli allenamenti precedenti, sul tuo stato di forma, sul sonno e I tempi di recupero stimati",
+      "FUNZIONI RUNNING AVANZATE: Grazie a decine di funzioni specifiche, Forerunner 55 è uno sportwatch completo in grado di supportare ogni tipo di runner. Oltre alla creazione di allenamenti personalizzati, interval training e ripetute, troverai: PacePro, App per la corsa in pista, Avvisi audio, Tempi di recupero, Previsione dei tempi di gara, Tempo stimato all'arrivo",
+      "SMARTWATCH e ACTIVITY TRACKER: Forerunner 55 è un fedele compagno durante la corsa ma è perfetto anche quando non ti stai allenando. Oltre a disporre di oltre 20 app precaricate per altre discipline sportive indoor e outdoor, monitora il tuo stato di salute 24/7, dispone di tutte le funzioni smart utili durante la giornata come le notifiche e il controllo della musica e tramite Connect IQ Store puoi personalizzare il quadrante, scaricare altre app, widget e campi dati aggiuntivi"
+    ]
   }
 ]

@@ -4,18 +4,32 @@
     "category": "piastre-grill",
     "title": "Grill elettrico Tefal GC702D, 2000 W (visualizzazione auto",
     "brand": "Tefal",
-    "image": "https://m.media-amazon.com/images/I/61LoVz0M6KL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41o58RIMMjL._SL500_.jpg",
     "price": {
-      "value": 190.7,
+      "value": 140.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
       "count": 16078,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
+    },
+    "features": [
+      "6 programmi preimpostati",
+      "Superficie 40 x 20 cm"
+    ],
+    "priceHistory": [
+      {
+        "value": 140.14,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 157.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -23,12 +37,12 @@
     "category": "piastre-grill",
     "title": "Tefal GC712D12 Fry top da cucina, 7 modalità di cottura, I",
     "brand": "Tefal",
-    "image": "https://m.media-amazon.com/images/I/71Npr5P3ILL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41XrWDGJalL._SL500_.jpg",
     "price": {
-      "value": 114.99,
+      "value": 115.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -44,20 +58,26 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Grill 6 programmi automatici e un indicatore del livello di cottura da abbinare al grill, da raro a ben cotto; modalità manuale con 4 temperature regolabili per cuocere tutti i tipi di cibo",
+      "Scopri la nostra gamma completa di prodotti",
+      "Il nostro obiettivo principale è la soddisfazione del cliente",
+      "Prodotto realizzato con materiali di alta qualità"
+    ],
+    "priceHistory": [
+      {
+        "value": 115.49,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B003UD7ZS4",
     "category": "piastre-grill",
     "title": "Tefal Ultra Compact 600 GC 3050 Grill a contatto",
     "brand": "Tefal",
-    "image": "https://m.media-amazon.com/images/I/71F4kN01pQL._AC_SL500_.jpg",
-    "price": {
-      "value": 115.31,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/416SQhYw+BL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 4647,
@@ -72,19 +92,24 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "GRIGLIA INTERNA CON 2 POSIZIONI: grill e BBQ - per pasti deliziosi con la famiglia e gli amici",
+      "GRIGLIA ELETTRICA AD ALTE PRESTAZIONI con 2000 W per risultati deliziosi; GRIGLIA SANA: piastre con rivestimento antiaderente per una cottura sana senza grassi o oli aggiuntivi",
+      "CONTROLLO DELLA TEMPERATURA REGOLABILE per risultati deliziosi con carne, pesce o verdure, panini e altro ancora; PULIZIA FACILE grazie alle piastre rimovibili in lavastoviglie e alla vaschetta raccogli-succo"
+    ]
   },
   {
     "asin": "B0CPJ23RHZ",
     "category": "piastre-grill",
     "title": "Philips Tostiera per Panini 5000, Set di 3 Piastre Interca",
     "brand": "Philips",
-    "image": "https://m.media-amazon.com/images/I/71va24D-GmL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41LiGXoS1YL._SL500_.jpg",
     "price": {
-      "value": 34.99,
+      "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -102,6 +127,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "SET DI PIASTRE VERSATILI: Il Sandwich Maker Philips Serie 5000 offre tre set di piastre intercambiabili per panini, sandwich e waffle, consentendo di gustare una varietà di delizie",
+      "SET DI PIASTRE VERSATILI: Con una potenza di 750 W, questa piastra per panini garantisce un riscaldamento rapido e una tostatura perfetta. Sperimentate i panini proprio come piacciono a voi",
+      "PULIZIA FACILE: Le piastre antiaderenti sono rimovibili, rendendo la pulizia un gioco da ragazzi. Dite addio alle incrostazioni e agli sfregamenti, è possibile rimuovere le piastre per una facile pulizia",
+      "RISCALDAMENTO UNIFORME PER RISULTATI PERFETTI: Il calore si distribuisce in modo uniforme su tutte le piastre per toast croccanti e ripieni filanti. Le piastre taglia-e-sigilla mantengono gli ingredienti perfettamente all’interno.",
+      "DESIGN FACILE DA USARE: La piastra per panini è dotata di un sistema di stoccaggio dei cavi incorporato facile da usare, per mantenere un piano di lavoro ordinato. Il design compatto e verticale consente di ridurre lo spazio occupato in cucina"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 64.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -109,13 +151,7 @@
     "category": "piastre-grill",
     "title": "SEVERIN Raclette Grill, 1300W, Piastra Combinata, 8 Padell",
     "brand": "SEVERIN",
-    "image": "https://m.media-amazon.com/images/I/814ELX8pOML._AC_SL500_.jpg",
-    "price": {
-      "value": 48.44,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41n74gw5odL._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 3055,
@@ -134,38 +170,58 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "PIASTRA COMBINATA IN PIETRA E REVERSIBILE: la superficie di cottura (46 x 23 cm) è metà in pietra naturale che immagazzina il calore a lungo; l'altra metà è una piastra antiaderente in alluminio pressofuso",
+      "8 PADELLINE ANTIADERENTI INCLUSE: la confezione comprende 8 padelline per raclette con rivestimento antiaderente; progettate per sciogliere il formaggio e gratinare ingredienti senza che si attacchino al fondo",
+      "TERMOSTATO REGOLABILE E SPIRALE CONTINUA: la temperatura è regolabile in modo continuo tramite la manopola frontale con spia led; la spirale riscaldante continua garantisce un riscaldamento rapido e uniforme su tutta la superficie",
+      "POTENZA 1300W E CAVO LUNGO: i 1300 watt di potenza assicurano un riscaldamento rapido della piastra combinata; il cavo lungo (140 cm) offre flessibilità nel posizionare la raclette al centro del tavolo",
+      "PULIZIA FACILE: la piastra in pietra e la piastra antiaderente sono staccabili per una pulizia semplice; le 8 padelline antiaderenti impediscono al cibo di attaccarsi e facilitano il lavaggio"
+    ]
   },
   {
     "asin": "B08XBSLSZB",
     "category": "piastre-grill",
     "title": "Tefal Plancha Booster Griglia Elettrica da Interno, Potenza 2200 W, Ri",
     "brand": "Tefal",
-    "image": "https://m.media-amazon.com/images/I/7131Krd1HnL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41KQXxyjPZL._SL500_.jpg",
     "price": {
-      "value": 80.74,
+      "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
       "count": 488,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "COTTURA: Una griglia elettrica ottima nel suo genere, con una zona Boost ad alte prestazioni e potenza ottima, che si attiva al bisogno per rosolare i tuoi tagli preferiti di carne",
+      "SUPERFICIE ANTIADERENTE: L'ottimo rivestimento antiaderente Tefal Resist+ è dotato della tecnologia Thermo-Spot che si colora di rosso quando la griglia raggiunge la temperatura ottima per rosolare",
+      "SUPERFICIE XL: Griglia elettrica da interno con ampia superficie di cottura di 1300 cm2 per 6-8 persone",
+      "SUPERFICIE DI RISCALDAMENTO UNIFORME: Tecnologia con una superficie di cottura che assicura grigliate sempre uniformi",
+      "TERMOSTATO REGOLABILE: Termostato multi-posizione con 5 posizioni di cottura, per tutti gli alimenti"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B004APAE9S",
     "category": "piastre-grill",
     "title": "Ariete 1911 Toast&Grill, Piastra Elettrica Antiaderente, 1",
     "brand": "Ariete",
-    "image": "https://m.media-amazon.com/images/I/51x0KeYpUrL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41ol7+rYjmL._SL500_.jpg",
     "price": {
       "value": 29.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -185,38 +241,63 @@
         "Mancanza interruttore"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Design Elegante: adatto a tutte le cucine dalla moderna alla classica, con una forma compatta",
+      "Per tanti piatti: prepara ottimi sandwich, panini, hot dog, hamburger e spiedini",
+      "Comoda e pratica: grazie alla chiusura laterale puoi riporla in verticale in qualsiasi punto della cucina",
+      "Prodotto di ottima qualitÃ"
+    ],
+    "priceHistory": [
+      {
+        "value": 29.49,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0FC2KM6XW",
     "category": "piastre-grill",
     "title": "Ninja Sizzle Pro XL, Griglia Elettrica e Piastra Liscia In",
     "brand": "Ninja",
-    "image": "https://m.media-amazon.com/images/I/81KvLQrmaCL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41aYFa6mqvL._SL500_.jpg",
     "price": {
-      "value": 199.99,
+      "value": 146.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
       "count": 194,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "CAPACITÀ SUPERIORE DEL 40% (RISPETTO AL MODELLO NINJA SIZZLE GR101): l’ampia superficie di cottura può contenere fino a 10 hamburger, filetti di pollo o salmone. Perfetta per i pasti infrasettimanali e in famiglia.",
+      "L’AUTENTICO SAPORE DEL BARBECUE IN CASA: usa la griglia e la piastra liscia rivestite in ceramica antiaderente e facili da pulire per friggere, scottare e rosolare fajitas, hamburger e molto altro ancora.",
+      "MIGLIORE REGOLAZIONE DELLA TEMPERATURA CON PROTEMP IQ (RISPETTO A NINJA SIZZLE GR101): regola la temperatura da 120 °C a 260 °C per friggere e scottare in modo uniforme. Include la funzione timer.",
+      "3 MODALITÀ DI COTTURA CON IL COPERCHIO VENTILATO: cuoci con il coperchio aperto o chiuso oppure senza coperchio. Ideale per fondere il formaggio, mescolare o cucinare in stile teppanyaki senza coperchio.",
+      "INCLUDE: griglia da interni Ninja XL Sizzle Pro (spina UE), coperchio rimovibile, griglia e piastra antiaderenti, vassoio raccogli-grasso, guida rapida con ricettario."
+    ],
+    "priceHistory": [
+      {
+        "value": 146.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CZXH3BSH",
     "category": "piastre-grill",
     "title": "Moulinex Optigrill+, Griglia Elettrica, Inox, GI712D",
     "brand": "Moulinex",
-    "image": "https://m.media-amazon.com/images/I/61UTptw6W8L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31sQ-74VP0L._SL500_.jpg",
     "price": {
-      "value": 129.99,
+      "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -234,25 +315,51 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "OPTIGRILL+: la griglia elettrica da interno utilizza una tecnologia brevettata per regolare automaticamente il tempo di cottura in base allo spessore e alla quantità della carne. Ideale per una famiglia di 4 persone",
+      "COTTURA PERFETTA: la piastra Optigrill+ ti avverte quando la carne è pronta, garantendo una cottura impeccabile ogni volta, dal sangue a ben cotto. Ideale per un'ampia varietà di alimenti: hamburger, pollo, sandwich, salsicce, carni rosse e pesce",
+      "UTILIZZI: la bistecchiera elettrica è ideale per una famiglia fino a 4 persone, offrendo 6 programmi automatici e una modalità manuale per una varietà di opzioni di cottura",
+      "FACILITÀ DI PULIZIA: la griglia elettrica Optigrill+ è dotata di piastre antiaderenti lavabili in lavastoviglie rendendo la pulizia semplice e veloce",
+      "CARATTERISTICHE: la griglia Optigrill+ presenta una capiente vaschetta raccogligrassi con angolo a 7° per garantire la raccolta dei liquidi di cottura, per pasti più sani"
+    ],
+    "priceHistory": [
+      {
+        "value": 139.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C3M4GR6S",
     "category": "piastre-grill",
     "title": "Braun MultiGrill 9 CG 9043, Piastra Elettrica con Funzione",
     "brand": "Braun",
-    "image": "https://m.media-amazon.com/images/I/61p-AKXNBrL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41+OHOuTOIL._SL500_.jpg",
     "price": {
-      "value": 206.48,
+      "value": 217.35,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
       "count": 120,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "3 POSIZIONI DI COTTURA: regola la posizione del piatto a seconda del cibo da grigliare; Griglia Aperta, per la maggiore area di cottura; Griglia Forno, ideale per sciogliere; Griglia a Contatto, per una cottura veloce, ideale per panini croccanti.",
+      "ELEMENTI RISCALDANTI INTEGRATI: per un riscaldamento più veloce e un rapido recupero della temperatura una volta posizionati cibi freddi sui piatti.",
+      "DUE TERMOSTATI ELETTRONICI INDIPENDENTI: controlla separatamente la temperatura di ciascun piatto, permettendo di cucinare diversi alimenti contemporaneamente, senza compromettere la temperatura.",
+      "FACILE CONSERVAZIONE E PULIZIA: grazie al sistema di bloccaggio per la conservazione e al vassoio per il grasso integrato e rimovibile che drena l'olio in eccesso mentre cucini, aiutandoti a creare pasti più sani.",
+      "FUNZIONE SEAR: blocca i sapori, garantendo che la carne sia perfettamente grigliata all'esterno e tenera e succosa all'interno."
+    ],
+    "priceHistory": [
+      {
+        "value": 217.35,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

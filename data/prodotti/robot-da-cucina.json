@@ -4,19 +4,20 @@
     "category": "robot-da-cucina",
     "title": "Kenwood FP120A Robot da Cucina Compatto Frullatore, emulsionante",
     "brand": "Kenwood",
-    "price": {
-      "value": 72.73,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 8080,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61-67J1UMyL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41P0MwQYlQL._SL500_.jpg",
+    "features": [
+      "L'interblocco si trova sul contenitore stesso e il processore non si attiverà se non inserito correttamente",
+      "Potenza: 400 W e peso: 2,17 kg;",
+      "1,4 litri di capacità che lo rendono ideale per la preparazione di pasti abbondanti",
+      "Materiale corpo e vasca: plastica; Dimensioni (cm): 27.5L x 15W x 17.5H",
+      "Capacità a secco della ciotola di lavoro: 0,8 kg e capacità del liquido della ciotola di lavoro: 0,8L"
+    ]
   },
   {
     "asin": "B013DQF1DI",
@@ -26,8 +27,8 @@
     "price": {
       "value": 70.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -35,7 +36,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71VPOP7nGPL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41W1YoQsffL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -48,7 +49,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "POTENTE MOTORE DA 800 WATT: per lavorare con semplicità gli ingredienti difficicili.",
+      "PRATICO E VERSATILE: grazie alle 2 velocità e alla funzione Pulse ha più di 20 funzioni che lo rendono perfetto per tagliare, affettare e grattugiare.",
+      "DESIGN SALVASPAZIO: grazie alla capiente ciotola da 2,3 L puoi risparmare spazio riponendo gli accessori al suo interno.",
+      "PULIZIA SEMPLICE: parti e accessori lavabili in lavastoviglie per risparmiare tempo prezioso.",
+      "MADE IN EUROPE: prodotto progettato e prodotto negli stabilimenti europei secondo standard di altissima qualità."
+    ],
+    "priceHistory": [
+      {
+        "value": 70.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0859ZJVDH",
@@ -58,8 +72,8 @@
     "price": {
       "value": 329.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -67,7 +81,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61HA3whRaoL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31jIf7rOExL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -76,26 +90,33 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "MULTICOOKER INTELLIGENTE: Con il suo ampio touch screen interattivo e le 13 modalità di cottura (sia automatiche che manuali) per cucinare senza stress e senza sorveglianza, Cookeo Touch WiFi ti guiderà passo dopo passo alla scoperta di centinaia di gustose ricette",
+      "INTUITIVO: Tramite il suo schermo a colori da 4,5” puoi accedere in modo facile e veloce a tutte le ricette integrate e scaricabili dall’App. Potrai trovare in tutta semplicità le ricette, le cotture automatiche, impostare le cotture manuali e molto altro",
+      "CONNESSO: La connessione Wi-Fi offre a Cookeo un aggiornamento continuo e automatico delle infinite ricette gratuite di Moulinex e della community; con l’App My Cookeo puoi creare e condividere le tue ricette e chiedere consigli agli altri appassionati",
+      "VELOCE: Cookeo prepara centinaia di ricette in meno di 10 minuti, gestendo in autonomia la cottura in base al piatto selezionato; le pietanze vengono tenute in caldo in automatico, e puoi anche usare la funzione di avvio ritardato",
+      "LASCIATI ISPIRARE: Sei a corto di idee? Inserisci gli ingredienti a tua disposizione e Cookeo saprà trovare decine di ricette adatte a te"
+    ],
+    "priceHistory": [
+      {
+        "value": 329.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B084ZP1H7Z",
     "category": "robot-da-cucina",
     "title": "Moulinex HF80CBK Companion Robot da Cucina Multifunzione, 1500 W, 3L",
     "brand": "Moulinex",
-    "price": {
-      "value": 745.25,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 577,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51+v7yezdaL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31X9ACaLpvL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -106,7 +127,14 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "COMPANION: Prepara piatti in modo facile e veloce grazie alla potenza da 1500 W e alla grande capienza del recipiente da 4.5 litri (3 L capacità di funzionamento); trita, prepara, impasta e cuoce per tutta la famiglia, senza necessità di controllo",
+      "ROBOT CUCINA MULTIFUNZIONE: Pratico ed elegante pannello di comando con 12 programmi automatici: salse e sughi, zuppe e minestre, ricette con cottura a fuoco lento, cottura al vapore per cibi sani, impasti (pane, pizza, torte), dessert",
+      "MODALITÀ MANUALE: Puoi anche creare le tue ricette preferite con la modalità manuale che ti permette di impostare durata, temperatura e velocità",
+      "ROSOLATURA OTTIMALE: Rosola al meglio i tuoi ingredienti grazie all’ampia superficie piatta e all’opzione di cottura senza coperchio per un maggiore gusto e sapore",
+      "AMPIA CAPIENZA E TEMPERATURA: Questo robot da cucina Moulinex è pensato per tutta la famiglia, con la sua capacità utile di 3 L; prepara una grande varietà di ricette grazie al vasto intervallo di temperatura da 30 °C a 150 °C"
+    ]
   },
   {
     "asin": "B09X278W9V",
@@ -114,10 +142,10 @@
     "title": "BLACK+DECKER FP4200BC - Robot da cucina 3 in 1, per 8 tazze",
     "brand": "Black+Decker",
     "price": {
-      "value": 173.76,
+      "value": 193.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -125,7 +153,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71I8TacwpuL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31ClgAL7RzL._SL500_.jpg",
+    "features": [
+      "Facile da montare: il design intelligente consente di regolare il piano di lavoro alla base e utilizzare il coperchio come meccanismo di bloccaggio. Niente più problemi a bloccare la ciotola in posizione",
+      "Officina da 8 tazze: la grande capacità offre molto spazio per lavorare quando si preparano salse, burro di noci, humus e molto altro ancora. Le possibilità sono infinite",
+      "Lama S-Blade: la lama in acciaio inossidabile taglia e si mescola rapidamente per risultati rapidi e costanti",
+      "Disco reversibile per taglio/uncinetto: il disco in metallo reversibile consente di tagliare rapidamente le verdure o sminuzzare il formaggio senza affaticare gli avambracci",
+      "Motore da 450 W: il potente motore si prende cura del cibo in modo rapido e semplice. Parti lavabili in lavastoviglie: tutte le parti rimovibili sono lavabili in lavastoviglie per una facile pulizia."
+    ],
+    "priceHistory": [
+      {
+        "value": 193.49,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07HPRQJL1",
@@ -133,10 +174,10 @@
     "title": "Bosch MC812M844 Robot da Cucina, 1250 Watt, Motore Potente, Ciotola XXL",
     "brand": "Bosch",
     "price": {
-      "value": 253.99,
+      "value": 248.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -144,7 +185,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71Q0eSMs9kL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41maUiURsfL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -157,26 +198,33 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "MOTORE EXTRA POTENTE: grazie ai 1250 watt che ti permettono di lavorare in modo facile e veloce grandi quantità di ingredienti e impasti lievitati impegnativi.",
+      "CAPIENZA XXL: ciotola da 3,9 L e frullatore da 1,5 L ideali per grandi quantità.",
+      "VELOCITA' REGOLABILE: la regolazione continua della velocità con indicazione LED ti garantisce risultati ottimali nel modo più semplice possibile.",
+      "PRATICO E VERSATILE: scopri le più di 50 funzioni disponibili per affettare, macinare e frullare grazie agli accessori disponibili.",
+      "DESIGN SALVASPAZIO: grazie alla capiente ciotola da 2,3 L puoi risparmare spazio riponendo gli accessori al suo interno."
+    ],
+    "priceHistory": [
+      {
+        "value": 248.97,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07P9ZN1BQ",
     "category": "robot-da-cucina",
     "title": "Philips Robot da Cucina Compatto - 700W, 16 Funzioni",
     "brand": "Philips",
-    "price": {
-      "value": 86.89,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 1141,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51eH6qX+5KL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31YkXi-Ft9L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Prestazioni",
@@ -189,45 +237,54 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "16 funzioni in uno: accessori multifunzione per tagliare, frullare, sminuzzare, affettare, tritare, montare, frustare, impastare, emulsionare e molto altro",
+      "Lavorazione facile: il potente motore da 700 W gestisce facilmente vari ingredienti, dall'impasto del pane alle verdure più dure, ai formaggi e al cioccolato - Affetta e sminuzza con facilità",
+      "Preparazione veloce: l'ampia apertura di inserimento riduce al minimo il tempo speso a pre-tagliare - La guida con codifica a colori della velocità e degli accessori ne facilita l'abbinamento",
+      "Fino a 5 porzioni alla volta: design compatto con un ampio recipiente da 2,1 l - Frulla fino a 5 porzioni di zuppa alla volta - Gli accessori sono lavabili in lavastoviglie e riponibili nel recipiente",
+      "Cosa riceverai: robot da cucina compatto, unità lame, accessorio per emulsionare, accessorio per impastare, disco reversibile"
+    ]
   },
   {
     "asin": "B09GCHR5QV",
     "category": "robot-da-cucina",
     "title": "Cuisinart Robot da cucina multifunzione FP-110 Core Custom da 10 tazze",
     "brand": "Cuisinart",
-    "price": {
-      "value": 334.01,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 210,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71o-fDAPBKL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41q3Cn3uVbL._SL500_.jpg",
+    "features": [
+      "Funzione superiore: la piattaforma motore del robot da cucina multifunzione Cuisinart Core Custom da 10 tazze consente a questo versatile sistema di lavorazione degli alimenti di offrire una varietà di funzioni, accessori e accessori",
+      "CARATTERISTICHE DISTINTE: Design elegante e contemporaneo con paddle di controllo (Mix/Low/High/Pulse)",
+      "ACCESSORI DI BASE: Lama di triturazione/miscelazione, disco trituratore reversibile, disco regolabile per affettare, ciotola in Tritan e coperchio con guarnizione Spintori medi e piccoli",
+      "ACCESSORI AGGIUNTIVI: da vendere separatamente - Barattolo per frullatore da 1020,6 g, Centro spremiagrumi, kit per cubetti piccoli, dischi speciali e altro ancora - Disponibile anche in quattro colori: Sand Dollar, Marine Blue, Anchor Gray e Silver Sand",
+      "GARANZIA LIMITATA DI 3 ANNI: fare riferimento al manuale utente per i passaggi di risoluzione dei problemi e le domande relative alle politiche di garanzia: questo prodotto è privo di BPA"
+    ]
   },
   {
     "asin": "B0GLQZJWQG",
     "category": "robot-da-cucina",
     "title": "Ninja PrecisionPro, Robot da Cucina Multifunzione, 2,1 L, Verde Salvia",
     "brand": "Ninja",
-    "price": {
-      "value": 119.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 129,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51jv66UbijL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51jv66UbijL._SL500_.jpg",
+    "features": [
+      "DESIGN VERSATILE E COMPATTO: Robot da cucina versatile e multifunzione in grado di fare tutto: con la base compatta e gli accessori intercambiabili aiuta a tritare, miscelare e tanto altro",
+      "4 MODALITÀ AUTO-IQ PREIMPOSTATE: Le modalità automatiche Chop (Trita), Disc (Affetta), Dough (Impasta) e Purée (Purea) si occupano di tutto, con sequenze di miscelazione, pause e impulsi mirati, per una lavorazione ideale degli ingredienti",
+      "Robot da cucina con POTENTE MOTORE DA 850 WATT: il potente motore aziona le lame per tritare, affettare, grattugiare e sminuzzare gli ingredienti in pochi secondi",
+      "TECNOLOGIA AUTO-IQ: la tecnologia Auto-iQ si occupai di tutto: il robot da cucina lavora gli ingredienti in pochi secondi con sequenze di miscelazione, pause e impulsi mirati",
+      "INCLUDE: unità principale, ciotola, coperchio e pressino dello scivolo di alimentazione, lama da taglio, lama da impasto, disco per affettare/grattugiare reversibile, mandrino e ricettario. Dimensioni: H: xx cm L: xx cm P: xx cm. Peso: xx kg. Colore: Verde Salvia"
+    ]
   },
   {
     "asin": "B0CW1JTHZ6",
@@ -235,10 +292,10 @@
     "title": "nutribullet Triple Prep, Robot da cucina, Frullatore Multifunzione",
     "brand": "nutribullet",
     "price": {
-      "value": 179.9,
+      "value": 183.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -246,6 +303,19 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/616tDDvbFkL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41fAS-IGi2L._SL500_.jpg",
+    "features": [
+      "[1 BASE, 3 ACCESSORI] Il frullatore a dimensione standard e quello compatto monodose, insieme al robot da cucina completamente attrezzato e ai programmi intelligenti, offrono un ampio ventaglio di funzioni per la preparazione dei cibi",
+      "[PROGRAMMI INTELLIGENTI] I programmi semplici ed efficaci per ogni accessorio consentono di ottenere facilmente i risultati desiderati.",
+      "[LA CONFEZIONE INCLUDE] (1) Caraffa da 1.8l, (1) ciotola da lavoro da 7 tazze, (2) tazze monodose, (2) Coperchi per il trasporto (1) lama in acciaio inox, (1) disco per affettare e tritare (1) lama per impasto (1) lama per tritare",
+      "[SCHERMO TOUCH SCREEN]Il pannello elegante si illumina con le opzioni di miscelazione: è intuitivo e facile da usare.",
+      "[CARAFFA CAPIENTE] La caraffa da 1,8 l è dotata di un coperchio a scatto ventilato che consente di frullare in modo sicuro gli alimenti caldi per zuppe e puree, oltre a un beccuccio di facile versamento per ridurre gli sgocciolamenti e gli schizzi."
+    ],
+    "priceHistory": [
+      {
+        "value": 183.7,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

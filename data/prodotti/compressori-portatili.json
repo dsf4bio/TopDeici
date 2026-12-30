@@ -5,10 +5,10 @@
     "title": "AUTOWN 54 Pezzi Kit Riparazione Auto con Compressore Aria Portatile",
     "brand": "AUTOWN",
     "price": {
-      "value": 44.22,
+      "value": 39.91,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -16,26 +16,37 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71ITmO-3NrL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51VzZrRa9EL._SL500_.jpg",
+    "features": [
+      "Qualità professionale: i kit di riparazione pneumatici AUTOWN sono realizzati in acciaio raffinato di alta qualità e aggiornati per soddisfare rigorosi standard di controllo. Questo assicura che il kit sia di qualità professionale e possa riparare anche gli pneumatici più resistenti sul mercato.",
+      "Durevole e Sicuro: Il set di riparazione per forature dei pneumatici ha una grande adesione, flessibilità, assorbimento degli urti e non è facile che invecchi, fornendo una lunga durata. Può resistere alle riparazioni più difficili e ottenere la migliore tenuta dell'aria dei pneumatici.",
+      "Usi multipli: Il kit pesante per la riparazione di pneumatici AUTOWN da 54 pezzi può essere utilizzato per riparare tutti i tipi di pneumatici su auto, moto, ATV, trattori, tosaerba, camper, jeep, camion e altro. Questo lo rende uno strumento versatile ed essenziale per piloti e meccanici.",
+      "Facile da usare: I nostri kit di riparazione per pneumatici includono tutto ciò di cui hai bisogno, tra cui un manico a T e uno strumento con sonda a spirale che rendono facile perforare qualsiasi pneumatico. La valigetta da trasporto portatile occupa pochissimo spazio, rendendola facile da portare con te ovunque tu vada.",
+      "Azione Rapida: AUTOWN si impegna a fornire un eccellente servizio clienti e garantire la soddisfazione di tutti i nostri clienti. Ci assumiamo la responsabilità di garantire la qualità del prodotto e siamo sempre disponibili ad aiutare con qualsiasi domanda o dubbio."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.91,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
+    }
   },
   {
     "asin": "B09JZWJ2QY",
     "category": "compressori-portatili",
     "title": "Xiaomi Portable Electric Air Compressor 1S",
     "brand": "Xiaomi",
-    "price": {
-      "value": 49.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 18016,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61xbYphXP8L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/314waZhIO3L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -48,7 +59,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "PRESSIONE FINO A 150 PSI: Il blocco cilindri di alta precisione ottenuto per pressofusione e realizzato in materiali in lega si gonfia da 0 a 150 psi in soli 20 secondi*, il che lo rende adatto per l'utilizzo su ammortizzatori per mountain bike e pneumatici ad alta pressione per bici da corsa; Pronto a pedalare con te",
+      "SENOSORI PRECISI: I sensori di pressione dell'aria a controllo digitale migliorano la precisione di gonfiaggio a ±1 psi, mettendo fine al continuo passaggio dal controllo della pressione dello pneumatico alla pompa e viceversa",
+      "PRESSIONE PREIMPOSTATA: Il Compressore d'aria elettrico portatile 1S Xiaomi si arresta automaticamente quando raggiunge la pressione preimpostata desiderata; Inoltre, salva i valori di pressione in modo da non doverli impostare ogni volta",
+      "LEGGERO: Con un peso di soli 480 g, il design compatto lo rende ottimo quando si vuole viaggiare leggeri; Conservalo in borsa, in auto o lascialo a casa: l'ingombro di questo incantevole dispositivo è davvero minimo, ovunque tu lo riponga",
+      "PORTA TYPE-C E LUCE LED: Ricarica migliorata grazie alla porta Type-C, per viaggiare senza pensieri in tutto il mondo; Luce LED intergata per utilizzo notturno; Funzione SOS lampeggiante per qualsiasi imprevisto"
+    ]
   },
   {
     "asin": "B0CBBP8BQX",
@@ -56,10 +74,10 @@
     "title": "Xiaomi Portable Electric Air Compressor 2, Compressore ad Aria Portatile",
     "brand": "Xiaomi",
     "price": {
-      "value": 42.89,
+      "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -67,7 +85,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Vv7YKRjUL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31xNhi-clIL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -78,6 +96,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "AUMENTO VELOCITA' GONFIAGGIO - Con un motore magnetico ad alta potenza, il compressore offre un aumento della velocità del 25% rispetto al modello precedente. È in grado di riempire uno pneumatico vuoto in soli 8 minuti, con potenti prestazioni di gonfiaggio",
+      "FINO A 150 PSI - Grazie a un cilindro pressofuso in lega ad alta precisione da 19 mm, la pressione di gonfiaggio raggiunge i 150 psi. Sono necessari solo 86 secondi per riempire uno pneumatico ad alta pressione per bici",
+      "6 MODALITA' DI GONFIAGGIO PREIMPOSTATO - Usa sei modalità con un solo pulsante e imposta l'intervallo di pressione dell'aria predefinito per evitare un gonfiaggio eccessivo. La modalità manuale può ricordare i valori di pressione. Impostala una volta e dì addio alle impostazioni complicate",
+      "NUOVO ADATTATORE INCLUSO - Il nuovo adattatore per valvola dell'aria ad attacco rapido consente di installare la valvola dell'aria in modo semplice e rapido. Numerosi accessori per più casi di utilizzo",
+      "PORTA DI RICARICA TYPE-C - Porta di ricarica Type-C altamente compatibile. Design di ricarica semplice e moderno per una maggiore praticità"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 54.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -86,10 +121,10 @@
     "title": "Einhell Compressore per auto a batteria CE-CC 18 Li-Solo",
     "brand": "Einhell",
     "price": {
-      "value": 50.99,
+      "value": 54.45,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -97,7 +132,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61HlC29Pt8L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41-st5nMszL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -108,7 +143,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Power X-Change - Il compressore per auto a batteria CE-CC 18 Li-Solo fa parte della famiglia Power X-Change, in cui batterie, caricabatteria e apparecchi possono essere combinati in modo flessibile",
+      "Manometro digitale - La pressione d'esercizio può essere impostata da 0 a max. 11 bar tramite il display digitale, il quale mostra la pressione effettiva degli pneumatici per auto o per bicicletta",
+      "Funzione di spegnimento automatico - La funzione di spegnimento automatico assicura che l'apparecchio si arresti quando viene raggiunta la pressione desiderata, per non pompare troppa aria",
+      "Funzionamento manuale: non viene impostata alcuna pressione desiderata. Gli pneumatici delle biciclette vengono quindi, per es., gonfiati manualmente fino a raggiungere la pressione desiderata",
+      "Incl. vari adattatori - I tre adattatori in dotazione (ago a sfera per palloni, valvola per bicicletta e ugello ad alta pressione) possono essere riposti a portata di mano direttamente sulla scocca"
+    ],
+    "priceHistory": [
+      {
+        "value": 54.45,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B083HCM96X",
@@ -116,10 +164,10 @@
     "title": "Bosch Home and Garden 0603947100 Bosch Compressore d'Aria Elettrico",
     "brand": "Bosch",
     "price": {
-      "value": 46.98,
+      "value": 53.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -127,7 +175,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71dJOtkyEhL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41pBoHuaSFL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -141,6 +189,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Gonfiaggio rapido e potente con una pressione fino a 10,3 bar e una portata di 30 lmin",
+      "Pressione facilmente leggibile in tutte le condizioni di illuminazione grazie al manometro illuminato",
+      "Adattatore valvola-automobile saldamente agganciato all'estremità del tubo flessibile, gli altri adattatori sono avvitati a esso",
+      "Tutti gli accessori possono essere riposti nel vano accessori integrato; il tubo flessibile dell'aria a prova di attorcigliamento viene avvolto sul lato anteriore",
+      "Dotazione: UniversalPump, ago per palloni, adattatore valvola francese, adattatore palloncini, confezione in cartone"
+    ],
+    "priceHistory": [
+      {
+        "value": 53.81,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -149,10 +214,10 @@
     "title": "Lamicall Pompa Elettrica per Bicicletta, Compressore Aria Portatile",
     "brand": "Lamicall",
     "price": {
-      "value": 42.86,
+      "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -160,7 +225,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61HodKK0ijL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41C7elFi2GL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -169,7 +234,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【6000mAh Batteria & Gonfiaggio Rapido】2025 Lamicall compressore aria portatile auto ha una batteria 6000 mAh per autonomia prolungata. A carica completa funziona ininterrottamente per 40 min. Con cilindro in lega di alluminio ad alta precisione, raggiunge una pressione di gonfiaggio massima di 150 PSI/10,3 bar e gonfia un pneumatico di auto da 28 a 36 PSI in 1 min. Gonfiaggio efficiente e veloce per risparmiare tempo e fatica.",
+      "【Compatto & Portatile - Pronto all'Uso Ovunque】Questo compressore portatile per auto è piccolo e preciso (Dimensioni: 162×66×50 mm)e può essere facilmente riposta in auto, nella borsa del portabiciclette o nello zaino. È inclusa una piccola borsa per riporre compressore e altri accessori. Quotidiani, campeggio o attività outdoor - Lamicall gonfia pneumatici auto portatile soddisfa ogni esigenza.",
+      "【5 IN 1 Modalità & Display LED HD 】Questa pompa per pneumatici auto offre 5 modalità di gonfiaggio (auto, moto, bici, pallone, personalizzata) per soddisfare diverse esigenze. Commutabile liberamente tra 4 unità di gonfiaggio per standard globali (PSI/BAR/KPA/KG/CM²). Ampio schermo LED leggibile anche al buio per monitorare la pressione in tempo reale.",
+      "【Manometro Digitale & Arresto Automatico】Dotato di una funzione di arresto automatico, questo compressore gomme auto portatile interrompe automaticamente il gonfiatore gomme auto non appena viene raggiunta la pressione target impostata, prevenendo così il sovragonfiaggio. Allo stesso tempo, il display LED mostra la pressione corrente in tempo reale, in modo che il processo di gonfiaggio sia sempre sotto controllo. Sia i motociclisti principianti che quelli esperti possono utilizzare questa pompa in modo semplice e sicuro.",
+      "【Multifunzione - Oltre il Gonfiaggio】Uscita USB-A sulla parte superiore della pompa pneumatici auto portatile funge da power bank d'emergenza per telefono. L'illuminazione a LED superiore ha tre modalità: luce fissa, lampeggiante e SOS per sicurezza notturna. Include 3 diversi ugelli per gonfiare auto, moto, bici, palloni e altro. L'ugello metallico è inoltre ricoperto da uno strato di silicone, che evita efficacemente le ustioni da alta temperatura."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07QR4Q42L",
@@ -177,10 +255,10 @@
     "title": "AstroAI Compressore Aria Portatile Auto 12 Volt CC",
     "brand": "AstroAI",
     "price": {
-      "value": 32.48,
+      "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -188,7 +266,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71wzRtIbBLL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/418tVYTUTtL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -199,7 +277,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "< PIÙ PRECISIONE & VELOCITÀ DI GONFIAGGIO > Compressore d'aria portatile AstroAI 12V, è stato sviluppato un nuovo modo di connettersi alla valvola del pneumatico utilizzando due opzioni: fissaggio e mantenimento. Usare la clip appuntita è più semplice. E il valore di gonfiaggio finale sarà 0,5-1,5 PSI, che è superiore al valore desiderato per ridurre la pressione dopo aver rimosso l'ugello. E questo ha la capacità di gonfiare pneumatici di misura 195*65*R15 da zero a 2,5 bar in soli 5 minuti.",
+      "< UNITÀ GENERALI & DISPLAY DIGITALE > Il compressore d'aria portatile AstroAI 12V ha quattro unità di misura disponibili: PSI, KPA, BAR e KG/CM². Il display digitale LCD e la luce LED del compressore d'aria portatile AstroAI 12V sono in grado di visualizzare la pressione dei pneumatici con grande precisione, rendendolo facile da vedere in condizioni di scarsa illuminazione. Allo stesso modo, la luce LED integrata consente di esaminare lo stato delle ruote al buio.",
+      "< SPEGNIMENTO AUTOMATICO PROGRAMMABILE > Selezionare solo la pressione necessaria per gonfiare i pneumatici, poiché il compressore d'aria portatile AstroAI 12V si fermerà automaticamente al raggiungimento di tale pressione. NOTA: dopo un uso prolungato, il dispositivo di gonfiaggio deve essere spento e lasciato raffreddare per un periodo di 10-15 minuti per evitare il surriscaldamento.",
+      "< MULTIUSO > Compressore d'aria portatile AstroAI 12V Con un cavo da 3 metri, ha la capacità di gonfiare tutte le valvole Schrader e Presta di auto, SUV, moto, biciclette e scooter. Allo stesso modo è adatto per gonfiare palloni e materassi. Per l'uso con corrente alternata, sarà necessario un trasformatore da 10 A o 15 A. NOTA: il compressore d'aria portatile AstroAI da 12 V non è adatto per pneumatici LT, HT e per autocarri.",
+      "< ACCESSORI & ATTENZIONE > ATTENZIONE: Questo tipo di Compressore d'aria con filo può essere caricato esclusivamente utilizzando l'accendisigari dell'auto. Il contenuto della confezione include il compressore d'aria portatile AstroAI 12V * 1, il fusibile di ricambio * 1, gli adattatori per i coni di gonfiaggio * 2, l'ago di gonfiaggio * 1 e i cappucci delle valvole * 3. E il compressore d'aria portatile AstroAI 12V è utilizzabile universalmente. per auto, biciclette, palloni, salvagenti."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07F1X9F4P",
@@ -207,10 +298,10 @@
     "title": "DEWALT Gonfiatore sgonfiatore 18V XR con manometro digitale, DCC018N-XJ",
     "brand": "DEWALT",
     "price": {
-      "value": 146.22,
+      "value": 148.35,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -218,7 +309,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71X8rxMBBhL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41NWGhHZ8hL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -228,7 +319,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "PRESTAZIONI SUPERIORI: Il suo tubo ad alta pressione gonfia rapidamente oggetti come pneumatici (dimensione 235/70R17 gonfiato in 400 secondi)",
+      "DESIGN COMPATTO: Progettato meticolosamente per essere resistente, compatto e robusto, pur essendo leggero per una maggiore portabilità.",
+      "EFFICIENTE: La sua uscita ad alta pressione con un massimo di 11 BAR, 160 PSI è ideale per gonfiare i pneumatici, mentre la sua capacità di 0,35l/min@6,2 bar e 0,6l/min@2 bar consente un gonfiaggio rapido e senza sforzo.",
+      "RAPIDO E FACILE DA USARE: Contiene un tubo ad alto volume con adattatore per un rapido gonfiaggio e sgonfiaggio di vari tipi di gonfiabili.",
+      "LUCE LED: Contiene una luce LED che consente l'uso di notte o in condizioni di scarsa illuminazione."
+    ],
+    "priceHistory": [
+      {
+        "value": 148.35,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0D17RJP1T",
@@ -236,10 +340,10 @@
     "title": "ETENWOLF ZEPHYR S3-7800mAh Compressore Aria Portatile 11Bar/160PSI",
     "brand": "ETENWOLF",
     "price": {
-      "value": 65.54,
+      "value": 68.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -247,7 +351,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61SERB7ZHPL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41cFWEbG66L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza",
@@ -258,7 +362,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Il compressore d'aria senza fili ETENWOLF ZEPHYR S3 è perfetto per gonfiare auto, SUV, pickup leggeri, biciclette e palloni. Inoltre, ha una durata tre volte superiore rispetto a una pompa d'aria normale.",
+      "GONFIAGGIO ULTRARAPIDO: 1,25 CFM@0 PSI o 35 L/Min@0 PSI, la pompa ZEPHYR S3 gonfia un pneumatico da 26,3 pollici in 1 minuto (30–35 PSI/2.06-2.4 Bar), con un'accuratezza di misura di più o meno 1 PSI (0.06 Bar), massimo 160 PSI/11.03 Bar.",
+      "BATTERIA LITIO INTEGRATA DA 7800 mAh: Il ZEPHYR S3 può gonfiare sedici pneumatici (235/45 R18, 26,3 pollici) da 2.06 a 2.4 Bar con una carica completa. Grazie alla porta di ricarica rapida USB-C da 15 W, è compatibile con qualsiasi caricatore A-to-C o C-to-C.",
+      "100% DI TEMPO DI FUNZIONAMENTO: Grazie al resistente sistema a due cilindri e al sistema di raffreddamento speciale, puoi gonfiare tutti e quattro i pneumatici del tuo veicolo da 1.93 a 2.4 Bar in modo continuo, senza dover fare pause.",
+      "STOP AUTOMATICO: Il gonfiatore di pneumatici si ferma automaticamente quando viene raggiunto il valore target. Dispone inoltre di quattro modalità preimpostate e di una funzione di memoria per la pressione preimpostata. La luce di lavoro LED da 300 lumen fornisce un'illuminazione sufficiente al buio."
+    ],
+    "priceHistory": [
+      {
+        "value": 68.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DLBGZG3N",
@@ -266,10 +383,10 @@
     "title": "Xiaomi Portable Electric Air Compressor 2Pro",
     "brand": "Xiaomi",
     "price": {
-      "value": 60,
+      "value": 69,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -277,7 +394,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/41yJln8UUXL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31ME+yP-FBL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -290,6 +407,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Dotato di un cilindro in lega fusa da 27 mm. Con una pressione di 150 psi, può gonfiare un pneumatico di auto da 2,0 bar a 2,5 bar in 45 secondi e riempire completamente un pneumatico vuoto in 3,5 minuti",
+      "Xiaomi pompa per bicicletta è dotato di 3 batterie da 2500 mAh (totale 7500 mAh), con carica sufficiente per gonfiare 16 pneumatici di auto. Dispone di porta di ricarica Type-C e può essere ricaricato con un caricabatterie per cellulare",
+      "6 modalità di gonfiaggio preimpostate: Auto, Moto, Bicicletta, Monopattino elettrico, Pallone e modalità personalizzata. La precisione di misurazione della pressione è ±1 psi, arresta automaticamente al raggiungimento della pressione impostata",
+      "Multifunzione: dotato di luce multiuso per illuminare ambienti bui, luce rossa lampeggiante come segnale di avvertimento e modalità SOS per situazioni di emergenza",
+      "Dimensioni del Xiaomi gonfia palloncini elettrico: 152×100×63 mm. Accessori: 1 tubo di prolunga ad alta pressione, 1 adattatore per ugello, 1 ago per palloni, 1 adattatore ugello con attacco rapido, 1 cavo di ricarica USB-C, 1 manuale di istruzioni"
+    ],
+    "priceHistory": [
+      {
+        "value": 69,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 74.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   }
 ]

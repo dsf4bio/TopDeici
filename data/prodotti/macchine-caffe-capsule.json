@@ -4,13 +4,7 @@
     "category": "macchine-caffe-capsule",
     "title": "NESCAFÉ DOLCE GUSTO Krups Mini Me, Macchina per Caffè Esp",
     "brand": "Nescafé Dolce Gusto",
-    "image": "https://m.media-amazon.com/images/I/61ZSfWNiQ-L._AC_SL500_.jpg",
-    "price": {
-      "value": 72.85,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31GQYCpCY+L._SL500_.jpg",
     "rating": {
       "average": 4.6,
       "count": 23816,
@@ -27,19 +21,26 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Mini Me è la macchina automatica per capsule di caffè espresso e altre bevande Nescafé Dolce Gusto semplice e pratica da utilizzare",
+      "Play&Select: in pochi gesti personalizzi la lunghezza dei caffè o delle altre bevande",
+      "Serbatoio amovibile da 0,8 l: ti permette di ridurre la frequenza di ricarica e assicura una pulizia semplice e rapida",
+      "Hot&Cold: con un solo gesto puoi scegliere se erogare bevande calde o fredde, dal cappuccino al caffè freddo",
+      "Sistema Thermoblock integrato per avere la giusta temperatura in pochi secondi e spegnimento automatico dopo 5 minuti di inattività"
+    ]
   },
   {
     "asin": "B00G5YOVZA",
     "category": "macchine-caffe-capsule",
     "title": "Nespresso Inissia EN80.B Macchina per Caffè Espresso, Blac",
     "brand": "Nespresso",
-    "image": "https://m.media-amazon.com/images/I/61f4U34vuyL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31opC+SR-OL._SL500_.jpg",
     "price": {
-      "value": 79,
+      "value": 69.34,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -59,19 +60,30 @@
         "Rumorosità"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Macchina da caffè a marchio De'Longhi",
+      "Quantità di caffè automatica e programmabile",
+      "Manuali e contenuto in italiano"
+    ],
+    "priceHistory": [
+      {
+        "value": 69.34,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01IBOHDUQ",
     "category": "macchine-caffe-capsule",
     "title": "Macchina per Caffé Jolie Evo White, 10 bar, per capsule La",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/81D7Fvza7WL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/413XnghbD1L._SL500_.jpg",
     "price": {
-      "value": 78,
+      "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -89,19 +101,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Massimo silenzio (44 db in infusione)",
+      "Minimo ingombro (solo 12 cm)",
+      "Pulsante Stop & Go per scegliere ogni volta la quantità di espresso desiderata",
+      "Griglia Small/Large removibile per un espresso classico o un caffè lungo",
+      "Spegnimento automatico dopo 9 minuti"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01IBNX50E",
     "category": "macchine-caffe-capsule",
     "title": "Lavazza a Modo Mio Jolie - Macchina per Caffé, 10 bar, per",
     "brand": "Lavazza",
-    "image": "https://m.media-amazon.com/images/I/81fHsCrUhCL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41OGLPreZ7L._SL500_.jpg",
     "price": {
-      "value": 78,
+      "value": 83,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -119,19 +144,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Massimo silenzio (44 db in infusione)",
+      "Minimo ingombro (solo 12 cm)",
+      "Pulsante Stop & Go per scegliere ogni volta la quantità di espresso desiderata",
+      "Griglia Small/Large removibile per un espresso classico o un caffè lungo",
+      "Spegnimento automatico dopo 9 minuti"
+    ],
+    "priceHistory": [
+      {
+        "value": 83,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07M8J4ZXK",
     "category": "macchine-caffe-capsule",
     "title": "PHILIPS L'OR Barista LM8012/60 Macchina per caffè Capsule",
     "brand": "Philips",
-    "image": "https://m.media-amazon.com/images/I/61QnE6GYiSL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41mt5mBDY-L._SL500_.jpg",
     "price": {
-      "value": 100.99,
+      "value": 102.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -149,19 +187,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Con LOR Barista, goditi il tuo caffè preferito: Ristretto, Espresso, Lungo in forma singola o doppia e il tuo Grand Café Filtre!",
+      "19 bar di pressione per assaporare il gusto del vero espresso/caffè",
+      "Sistema di riconoscimento automatico delle capsule",
+      "Compatibile con tutte le capsule classiche e le capsule doppie XXL esclusive di LOR Barista",
+      "La nuova macchina da caffè LOR BARISTA, eletta Prodotto dell'anno 2020 dai consumatori"
+    ],
+    "priceHistory": [
+      {
+        "value": 102.96,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CF58PC87",
     "category": "macchine-caffe-capsule",
     "title": "Krups NESCAFÉ DOLCE GUSTO PICCOLO XS by bianco macchina pe",
     "brand": "Krups",
-    "image": "https://m.media-amazon.com/images/I/713+DwLT0AL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41K55w4FBVL._SL500_.jpg",
     "price": {
-      "value": 53.8,
+      "value": 54.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -179,20 +230,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "KRUPS KP1A31 Dolce Gusto Piccol espresso machine"
+    ],
+    "priceHistory": [
+      {
+        "value": 54.22,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0G36BS9YH",
     "category": "macchine-caffe-capsule",
     "title": "De'Longhi Nespresso Essenza Mini - Macchina da Caffè, Sist",
     "brand": "De'Longhi",
-    "image": "https://m.media-amazon.com/images/I/711n0WR-lXL._AC_SL500_.jpg",
-    "price": {
-      "value": 89,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/41h0OgGOxoL._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 7679,
@@ -209,25 +263,45 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "ELEVATE PRESTAZIONI: Pompa ad alta pressione da 19 bar e sistema di riscaldamento rapido in meno di 30 secondi; inserimento facile, perforazione automatica e preparazione di capsule di caffè",
+      "DIMENSIONI COMPATTE: La macchina Essenza Mini combina un design elegante e compatto con facilità d'uso per preparare un espresso perfetto; facile da posizionare in qualsiasi cucina o casa",
+      "FACILE DA USARE: personalizza la tua esperienza di caffè con 2 pulsanti selezionabili dedicati al caffè : Espresso (40 ml) e Lungo (110 ml), che ti consentono di adattare ogni ricetta ai tuoi gusti.",
+      "RISPARMIARE ENERGIA: Modalità ecologica dopo 2 minuti e spegnimento automatico dopo 9 minuti di inattività per risparmiare energia",
+      "VARIETÀ DI CAFFÈ: Nespresso offre un'ampia varietà di caffè per soddisfare tutti i gusti in qualsiasi momento della giornata"
+    ]
   },
   {
     "asin": "B0DFWH1QM5",
     "category": "macchine-caffe-capsule",
     "title": "Bosch - Macchina da caffè Tassimo Style Friendly, fino a 7",
     "brand": "Bosch",
-    "image": "https://m.media-amazon.com/images/I/61AtdgIk5-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31QqCz2FTYL._SL500_.jpg",
     "price": {
-      "value": 41.03,
+      "value": 53.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
       "count": 899,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Grande varietà: goditi fino a 70 specialità di bevande e una preparazione individuale con una sola macchina da caffè",
+      "Bevande di qualità: prepara deliziose bevande calde come un barista a casa grazie a Intellibrew",
+      "OneTouch: prepara la tua bevanda calda premendo un solo pulsante",
+      "Salvaspazio: macchina da caffè compatta che occupa poco spazio, con una larghezza di appena 17 cm che la rende adatta a qualsiasi piccola cucina",
+      "Sostenibile: questa caffettiera è realizzata al 57% in plastica riciclata (¹), a risparmio energetico con la classe di consumo energetico A+(²) ed è stata testata per 10 anni di utilizzo (³)"
+    ],
+    "priceHistory": [
+      {
+        "value": 53.51,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

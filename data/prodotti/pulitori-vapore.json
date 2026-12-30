@@ -4,12 +4,12 @@
     "category": "pulitori-vapore",
     "title": "Vileda Steam PLUS Scopa lavapavimenti a vapore, elimina fi",
     "brand": "Vileda",
-    "image": "https://m.media-amazon.com/images/I/61tQWpc7f+L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31GLyPIMVcL._SL500_.jpg",
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -29,20 +29,27 @@
         "Lunghezza del filo"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "\"IGIENE NATURALE - Questa scopa a vapore elimina fino al 99,9% di batteri e virus* da pavimenti e tappeti con il solo vapore, senza detergenti chimici, per una pulizia più igienica nelle aree di casa più frequentate. *Testato su batterio E. Coli e virus Vacciniamodificato Ankara (MVA) con 1 minuto di procedura a vapore (fare riferimento al manuale)\"",
+      "PIASTRA TRIANGOLARE - La piastra triangolare della scopa a vapore è perfetta per raggiungere angoli, bordi e muoversi facilmente sotto i mobili, scorrendo con facilità anche nelle zone strette.",
+      "PRONTA SUBITO - Questa scopa a vapore si riscalda in 15 secondi e puoi staccarlo e riattaccarlo in un'altra stanza senza aspettare.",
+      "PULIZIA CONTINUA - Il serbatoio da 400 ml della scopa a vapore lavapavimenti offre fino a 28 minuti di autonomia e la finestra livello acqua aiuta a controllare quando è il momento di riempirlo.",
+      "PULIZIA TAPPETI E COMPATTEZZA - Con l'accessorio pulisci tappeti incluso rinfresca tappeti e moquette, poi si ripone facilmente rimuovendo il manico e agganciandolo sul retro. Dimensioni: H122.3 x W27 x L20.5cm Quando è piegata - H70 x W27 x L24cm"
+    ],
+    "priceHistory": [
+      {
+        "value": 74.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CGMCFD8C",
     "category": "pulitori-vapore",
     "title": "KÄRCHER Pulitore a Vapore SC 2 EasyFix, Pronto in 6.5 min",
     "brand": "Kärcher",
-    "image": "https://m.media-amazon.com/images/I/61VPf2e7+CL._AC_SL500_.jpg",
-    "price": {
-      "value": 130.89,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31-QtuiPj2L._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 1642,
@@ -57,57 +64,90 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Caratteristiche tecniche: Controllo del Vapore su 2 differenti Livelli, Pronto da usare in 6,5 min, Serbatoio da 1l, Area di lavoro con serbatoio pieno 75m², 1500W, Pressione max vapore 3,2 Bar, Perfetto per tutte le superfici, anche quelle più delicate come il parquet.",
+      "Elimina fino al 99,999% di germi, virus e batteri da tutte le superfici senza l'uso di detergenti chimici. * I test hanno dimostrato che con una pulizia mirata per 30 secondi al massimo livello di vapore a diretto contatto con la superficie da pulire i pulitori a vapore Kärcher eliminano il 99,999% dei virus incapsulati su superfici lisce comuni domestiche (germe di prova: Modified-Vaccinia-Ankara-Virus).",
+      "EasyFix è il pratico panno in microfibra per la pulizia dei pavimenti con sistema per attaccarlo e staccarlo dalla bocchetta senza dover entrare in contatto con lo sporco. Caldaia In Alubest Made in Germany con tecnologia professionale. L'Alubest è una lega che permette una migliore distribuzione del calore garantendo cosi un riscaldamento più rapido, un vapore più secco e affidabilità nel tempo.",
+      "Tecnologia a Lamella: le lamelle presenti sulla bocchetta per pavimenti permettono una distribuzione ottimale del vapore, un'ampiezza di lavoro maggiore e di igienizzare fino agli angoli. La pulizia a vapore Kärcher è estremamente conveniente perché, oltre a non usare agenti chimici, fa risparmiare senza inquinare: Risparmio dell'80% di acqua rispetto ai metodi tradizionali, basta 1 solo litro di acqua per pulire un appartamento di 60 m2 e Risparmio del 25% di corrente elettrica rispetto alla concorrenza.",
+      "Nella confezione: Pulitore a vapore con valvola di sicurezza per bambini, Filtro Anticalcare, Kit Pulizia pavimenti: 2 Tubi prolunga da 0,5m e Bocchetta con Panno in microfibra EasyFix, Bocchetta manuale, Bocchetta tonda, Spazzola tonda piccola, Vano porta accessori."
+    ]
   },
   {
     "asin": "B0D6Z2C5VH",
     "category": "pulitori-vapore",
     "title": "Shark Scopa automatica a vapore con blaster e 6 cuscinetti",
     "brand": "Shark",
-    "image": "https://m.media-amazon.com/images/I/61VpOt4X1UL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31DPMuxfLNL._SL500_.jpg",
     "price": {
-      "value": 178.85,
+      "value": 215.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
       "count": 704,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Esclusiva Amazon: include 6 cuscinetti antiscivolo riutilizzabili e lavabili in lavatrice. Vaporizza e strofina allo stesso tempo, scivolando su pavimenti duri, sollevando e rimuovendo sporco, polvere, grasso, sporcizia e batteri bloccati",
+      "Pulisce e igienizza fino al 99,9% di germi e batteri domestici con la potenza del vapore. (Studi di sanificazione sono stati condotti in condizioni di prova controllate. Le condizioni e i risultati della famiglia possono variare.)",
+      "Modalità vapore: elimina le macchie ostinate con un ulteriore getto di vapore. Passa facilmente tra 3 impostazioni automatiche del vapore, leggero, normale e profondo",
+      "Facile da usare: adatto per l'uso su tutti i pavimenti duri sigillati, piastrelle, marmo, legno duro e pietra. Riutilizzabili, lavabili in lavatrice. Serbatoio dell'acqua rimovibile per un facile riempimento. Cavo di alimentazione lungo 8 m. I fari a LED illuminano lo sporco",
+      "Include: Shark Steam Mop, 4 panni lavabili in lavatrice e riutilizzabili (2 set). Cavo di alimentazione da 8 m (spina UK). Altezza: 119 cm. Peso: 3 kg. Colore: Bianco/Grigio"
+    ],
+    "priceHistory": [
+      {
+        "value": 215.22,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07RZ22TS1",
     "category": "pulitori-vapore",
     "title": "Shark Scopa a vapore leggera per pavimenti duri, con 2 pan",
     "brand": "Shark",
-    "image": "https://m.media-amazon.com/images/I/51lgpDWd1kL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31OJKrxUikL._SL500_.jpg",
     "price": {
-      "value": 72.22,
+      "value": 66.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 6382,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Pulisci i pavimenti duri con la potenza del vapore: pulisci con sicurezza tutti i tipi di pavimenti duri sigillati, tra cui legno duro, marmo, piastrelle e pietra. Niente sostanze chimiche aggressive, solo acqua.",
+      "Pulisce e igienizza fino al 99,9% dei batteri domestici con la potenza del vapore. (Studi di sanificazione sono stati condotti in condizioni di prova controllate. Le condizioni domestiche e i risultati possono variare)",
+      "Panni di pulizia riutilizzabili: i panni per la pulizia Shark Dirt Grip sono lavabili in lavatrice e riutilizzabili, realizzati in tessuto di microfibra assorbente ad asciugatura rapida",
+      "Facile da usare: basta riempire il grande serbatoio da 375 ml con acqua utilizzando il pallone di riempimento incluso e sei pronto per partire. Attivare il vapore con un'azione manuale della pompa per un controllo totale. Riscaldamento in 30 secondi",
+      "Include: scopa a vapore Shark (spina UK), 2 cuscinetti anti-sporco, fiaschetta di riempimento. Cavo di alimentazione da 5,5 m. 1050 W. Peso: 1,8 kg. Colore: bianco/verde"
+    ],
+    "priceHistory": [
+      {
+        "value": 66.58,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09G39CGZR",
     "category": "pulitori-vapore",
     "title": "Vileda Steam PLUS XXL con Power Pad, lavapavimenti a vapor",
     "brand": "Vileda",
-    "image": "https://m.media-amazon.com/images/I/71nYdHpjaRL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41hX3WAF5+L._SL500_.jpg",
     "price": {
-      "value": 79.99,
+      "value": 104.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -125,19 +165,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "\"PULIZIA IGIENICA - Il vapore di questa scopa a vapore rimuove sporco e macchie e aiuta a eliminare fino al 99,9% di batteri e virus senza detergenti, così i pavimenti restano puliti e la casa più igienizzata. Testato su batterio E. Coli e virus Vaccinia modificato Ankara con 1 minuto di procedura a vapore, come indicato nel manuale.\"",
+      "PRONTA SUBITO - La scopa a vapore si riscalda in 15 secondi e, grazie al rilevamento della temperatura, quando cambi stanza basta scollegarlo e ricollegarlo per ripartire senza lunghe attese.",
+      "AMPIA COPERTURA - La piastra da 40 cm pulisce più superficie a ogni passata, così salotto, corridoio e altri ambienti ampi richiedono meno tempo e meno movimenti.",
+      "MANEGGEVOLE - La struttura leggera e la testa snodabile aiutano a guidare la scopa lavapavimenti attorno ai mobili e negli spazi difficili, rendendo più semplice la pulizia quotidiana.",
+      "ACCESSORI INCLUSI - Nella confezione della scopa a vapore trovi l'accessorio per i tappeti, 2 panni in microfibra bianchi e 1 panno in microfibra bianco e rosso Power Pad, per affrontare la pulizia della casa di tutti i giorni e lo sporco più ostinato."
+    ],
+    "priceHistory": [
+      {
+        "value": 104.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09HL69NY8",
     "category": "pulitori-vapore",
     "title": "Vileda Steam PLUS: scopa a vapore per pavimenti e tappeti.",
     "brand": "Vileda",
-    "image": "https://m.media-amazon.com/images/I/61z2XnTknQL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41WhjAvYafL._SL500_.jpg",
     "price": {
-      "value": 67.99,
+      "value": 67.75,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -157,6 +210,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "PULIZIA IGIENICA - Il lavapavimenti a vapore Vileda pulisce pavimenti e tappeti senza detergenti e, grazie alla forza del vapore, elimina fino al 99,9% di batteri e virus, seguendo la procedura indicata nel manuale. Testato su batterio E. Coli e virus Vaccinia modificato Ankara (MVA) con 1 minuto di procedura a vapore (fare riferimento al manuale)",
+      "TAPPETI E MOQUETTE - Con l'accessorio in dotazione, la scopa a vapore Vileda rinfresca tappeti e moquette, oltre a pulire i pavimenti. I 2 panni inclusi sono ideali per la pulizia quotidiana dei pavimenti.",
+      "ANGOLI E SPAZI PICCOLI - La piastra triangolare aiuta la scopa a vapore a raggiungere angoli e spazi stretti e a pulire sotto i mobili, per una pulizia pratica anche nelle zone più difficili.",
+      "FACILE DA RIPORRE - La scopa a vapore è facile da riporre anche in spazi ridotti: basta rimuovere il manico e agganciarlo sul retro per sistemarla comodamente nell'armadio.",
+      "RISCALDAMENTO RAPIDO IN SOLI 15 SECONDI - Vileda Steam Plus Pro è pronta in soli 15 secondi e inizia a generare vapore per pulire i pavimenti senza fatica. Per cambiare stanza basta staccare e ricollegare la spina: la scopa a vapore è subito pronta all'uso, senza bisogno di aspettare un secondo riscaldamento."
+    ],
+    "priceHistory": [
+      {
+        "value": 67.75,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 84.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -164,12 +234,12 @@
     "category": "pulitori-vapore",
     "title": "Dupray Neat pulitore a vapore con kit 17 accessori per cas",
     "brand": "Dupray",
-    "image": "https://m.media-amazon.com/images/I/71G3TMspkdL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/412O5joHrAL._SL500_.jpg",
     "price": {
       "value": 179.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -187,7 +257,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "𝗣𝘂𝗹𝗶𝘇𝗶𝗮 𝗽𝗼𝘁𝗲𝗻𝘁𝗲 𝘀𝗲𝗻𝘇𝗮 𝗽𝗿𝗼𝗱𝗼𝘁𝘁𝗶 𝗰𝗵𝗶𝗺𝗶𝗰𝗶: Genera vapore surriscaldato fino a 135 °C/275 °F per rimuovere efficacemente sporco, grasso e macchie da una varietà di superfici senza usare prodotti chimici aggressivi.",
+      "𝗞𝗶𝘁 𝗮𝗰𝗰𝗲𝘀𝘀𝗼𝗿𝗶 𝘃𝗲𝗿𝘀𝗮𝘁𝗶𝗹𝗲 𝗱𝗮 𝟭𝟳 𝗽𝗲𝘇𝘇𝗶: Include strumenti per la pulizia di pavimenti, fughe, piastrelle, interni auto e altro, offrendo una soluzione completa tutto in uno",
+      "𝗟𝘂𝗻𝗴𝗵𝗲 𝘀𝗲𝘀𝘀𝗶𝗼𝗻𝗶 𝗱𝗶 𝗽𝘂𝗹𝗶𝘇𝗶𝗮: Dotato di serbatoio ad alta capacità che offre fino a 50 minuti di vapore continuo, consentendo sessioni di pulizia più lunghe e ininterrotte.",
+      "𝗗𝗲𝘀𝗶𝗴𝗻 𝗰𝗼𝗺𝗽𝗮𝘁𝘁𝗼 𝗲 𝗽𝗼𝗿𝘁𝗮𝘁𝗶𝗹𝗲: Leggero, facile da manovrare e dal design elegante—perfetto per pulire senza sforzo spazi stretti, angoli e zone difficili da raggiungere.",
+      "*Test eseguiti in laboratorio indipendente. I risultati possono variare. Dettagli su dupray.com/studies"
+    ],
+    "priceHistory": [
+      {
+        "value": 179.98,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0HHJ8F3ZC",
@@ -213,18 +296,35 @@
     "category": "pulitori-vapore",
     "title": "Pulitore a Vapore Portatile 105°C con Serbatoio Rimovibile",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/71VTIeGnT-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51MlmL21gYL._SL500_.jpg",
     "price": {
-      "value": 56.99,
+      "value": 51.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
       "count": 245,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
+    },
+    "features": [
+      "【Pulitore a vapore potente per la casa】Questo pulitore a vapore si riscalda in soli 30 secondi e genera un potente vapore ad alta pressione da 105 °C (221 °F) e 4 bar, sciogliendo rapidamente grasso, sporco e macchie ostinate utilizzando solo acqua. Questo pulitore a vapore portatile rimuove facilmente grasso da cucina, residui del forno, calcare del bagno e sporco dagli interni dell'auto senza detergenti aggressivi, rendendo la pulizia quotidiana più sicura e semplice per famiglie con bambini e animali domestici.",
+      "【3 livelli di vapore regolabili per superfici diverse】Progettato come versatile pulitrice a vapore, offre 3 livelli di vapore regolabili per adattarsi a diverse esigenze di pulizia. Il vapore fine e uniforme pulisce delicatamente divani, tappeti e giocattoli, mentre il livello più intenso rimuove lo sporco ostinato da mobili, lavelli, piani di lavoro, forni, griglie, WC, pavimenti duri e fughe delle piastrelle. Ideale per pulizia casa, cucina, bagno e auto.",
+      "【Sistema avanzato di distribuzione del vapore e pulizia efficace】Questo pulitore vapore ad alta pressione utilizza un sistema avanzato di distribuzione del vapore che produce un flusso più fine, denso e uniforme. Il vapore stabile penetra nel grasso e nelle aree difficili da raggiungere per risultati di pulizia più efficaci. In combinazione con l'ampio serbatoio rimovibile da 1,5 L, offre una copertura fino a 2,7 volte superiore rispetto ai tradizionali pulitori a vapore per ogni riempimento.",
+      "【Serbatoio rimovibile da 1,5 L e pulizia completa della casa】Dotato di un serbatoio dell'acqua rimovibile da 1500 ml, questo pulitore a vapore portatile potente consente sessioni di pulizia più lunghe con meno rabbocchi. L'impugnatura ergonomica, il cavo di alimentazione da 2 m e il tubo del vapore da 1,5 m garantiscono un utilizzo pratico in più ambienti. Perfetto come macchina a vapore per pulizie e pulitore a vapore per divani per una pulizia domestica semplice ed efficace.",
+      "【Pulizia senza prodotti chimici con protezione di sicurezza multipla】Questo vapore pulitore vapore casa multifunzione utilizza solo vapore puro, senza residui chimici né vapori irritanti, aiutando a rimuovere peli di animali, macchie, allergeni e acari della polvere. È dotato di blocco di sicurezza per bambini, arresto automatico del vapore al rilascio dell'impugnatura e protezione dal surriscaldamento. Queste doppie protezioni prolungano la durata del pulitore a vapore e garantiscono una pulizia più sicura per tutta la famiglia."
+    ],
+    "priceHistory": [
+      {
+        "value": 51.43,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -232,18 +332,31 @@
     "category": "pulitori-vapore",
     "title": "Vileda Steam Plus Pulitore a vapore con PowerPad e rivesti",
     "brand": "Vileda",
-    "image": "https://m.media-amazon.com/images/I/61cPdMhc3JL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/415B7Or0znL._SL500_.jpg",
     "price": {
-      "value": 78.6,
+      "value": 81.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
       "count": 591,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "La potenza del vapore per pavimenti igienicamente puliti: il pulitore a vapore Vileda Steam Plus rimuove fino al 99,9% di batteri e virus* da tutti i pavimenti. Con il PowerPad in microfibra aggiuntivo, anche lo sporco più ostinato non ha alcuna chance",
+      "Ideale per angoli e piccoli ambienti: il pulitore a vapore è dotato di una testina triangolare che rende particolarmente facile la pulizia di angoli, sotto i mobili e in piccoli spazi",
+      "Facile da riporre: per riporre il Vileda Steam Plus in un armadio, la maniglia può essere facilmente rimossa e appesa sul retro",
+      "RISCALDAMENTO RAPIDO IN 15 SECONDI: il pulitore a vapore si riscalda in soli 15 secondi e genera vapore caldo, che consente di pulire facilmente i pavimenti senza l'uso di sostanze chimiche",
+      "SEMPRE PRONTO ALL'USO: in caso di cambio di spazio, la spina può essere semplicemente tirata e ricollegata, il pulitore a vapore è pronto per l'uso senza dover riscaldare una seconda volta."
+    ],
+    "priceHistory": [
+      {
+        "value": 81.43,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

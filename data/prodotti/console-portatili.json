@@ -4,19 +4,17 @@
     "category": "console-portatili",
     "title": "Nintendo Switch (OLED model) with White Joy-Con",
     "brand": "Nintendo",
-    "price": {
-      "value": 561.43,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 30360,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61nqNujSF2L._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41zNqLiOenL._SL500_.jpg",
+    "features": [
+      "Nintendo Switch Gioca a casa sulla TV o in viaggio con un vivace schermo OLED da 7 pollici con il sistema Nintendo Switch",
+      "Oltre a un nuovo schermo con colori vivaci e contrasto nitido, il modello Nintendo Switch - OLED include un ampio supporto regolabile per angoli di visione più confortevoli"
+    ]
   },
   {
     "asin": "B0BHDDH5W1",
@@ -26,8 +24,8 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -35,7 +33,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81Sic9wi4zL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41IQTl7wwoL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -47,7 +45,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "La confezione contiene: console, base per Nintendo Switch, un Joy-Con sinistro (blu/neon), un Joy-Con destro (rosso/neon), impugnatura joy-con, alimentatore, un set di laccetti per Joy-Con, cavo HDMI",
+      "La trasportabilità di una console portatile si combina con la potenza di una console casalinga",
+      "Schermo da 6, 2 pollici di tipo capacitivo multi-touch",
+      "Gestione dei consumi energetici migliorata e di conseguenza la durata della batteria in modalità portatile maggiore",
+      "NUOVO: packaging più compatto rispetto all'edizione 2021."
+    ],
+    "priceHistory": [
+      {
+        "value": 299,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B092JL5NS2",
@@ -55,10 +66,10 @@
     "title": "Nintendo - Console Nintendo Switch Lite Blu - schermo LCD 5,5\" - 32GB",
     "brand": "Nintendo",
     "price": {
-      "value": 209,
+      "value": 219.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -66,7 +77,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/7148gs3mRnL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/414GoJtbdgL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -77,6 +88,22 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Nintendo Switch lite è l'opzione ideale per chi ha tante occasioni per giocare fuori casa.",
+      "Nintendo Switch lite è compatibile con tutti i software per Nintendo Switch che possono essere giocati in modalità portatile.",
+      "Fino a 8 giocatori possono collegare tra di loro le proprie console Nintendo Switch o Nintendo Switch lite per giocare insieme in multiplayer cooperativo o competitivo.",
+      "Con iscrizione a Nintendo Switch online puoi giocare con amici lontani e persone di tutto il mondo."
+    ],
+    "priceHistory": [
+      {
+        "value": 219.9,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 246.32,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -85,10 +112,10 @@
     "title": "Nintendo Console Switch 2",
     "brand": "Nintendo",
     "price": {
-      "value": 458.87,
+      "value": 478.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -96,7 +123,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61CIA5IVbvL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31NOUnDw5KL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -107,26 +134,40 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Nuovi controller Joy-Con 2, completamente riprogettati: possono essere usati come un mouse nei giochi compatibili e si collegano di scatto alla console grazie a connettori magnetici​",
+      "Elevata potenza di calcolo, capace di offrire una grafica più nitida e colori più vividi su uno schermo più grande (LCD da 7,9 pollici capace di​ supportare la risoluzione Full HD a 1080p)​",
+      "Risoluzione in TV fino a 4k, frame rate fino a 120 fps con i titoli e le TV compatibili; Nuovo stand regolabile a piacere e due porte USB-C​; Suono cristallino e audio spaziale 3D​",
+      "Retrocompatibile: potrai giocare alla quasi totalità dei titoli per Nintendo Switch anche su Nintendo Switch 2​; Memoria di sistema da 256 GB, ovvero 8 volte la capacità di archiviazione di Nintendo Switch, ulteriormente espandibile tramite apposite microSD​ express",
+      "Nuove funzionalità: GameChat. Premendo il pulsante C sul controller Joy-Con 2 destro e grazie al microfono integrato nella console si può avviare una chat vocale durante i giochi da un massimo di 12 utenti in luoghi differenti.​"
+    ],
+    "priceHistory": [
+      {
+        "value": 478.5,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CQ3L4726",
     "category": "console-portatili",
     "title": "Valve Steam Deck OLED 1TB Console di gioco portatile",
     "brand": "Valve",
-    "price": {
-      "value": 999.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 623,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61yx3cbytcL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41L0WC7H70L._SL500_.jpg",
+    "features": [
+      "SSD NVMe da 1 TB",
+      "Display OLED HDR 1280 x 800 con vetro inciso antiriflesso premium, dimensioni del display diagonale da 7,4 pollici fino a 90 Hz frequenza di aggiornamento",
+      "Wi-Fi 6E",
+      "Batteria da 50 Whr; 3-12 ore di gioco (dipendente dal contenuto)",
+      "Custodia per il trasporto con fodera rimovibile"
+    ]
   },
   {
     "asin": "B0DSPWD3RP",

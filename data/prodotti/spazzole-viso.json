@@ -7,8 +7,8 @@
     "price": {
       "value": 46.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51EReSs0vpL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41vs8oIJESL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Pulizia",
@@ -29,6 +29,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "SPAZZOLA VISO A 3 ZONE: Il dispositivo di pulizia viso con punti di contatto in silicone spessi, sottili e medi rimuove il 99.5% di sebo, sudore e trucco in 1' per una pelle pulita e rinfrescata",
+      "MASSAGGIATORE VISO T-SONIC: Essenziale in vacanza e in viaggio, il massaggio viso T-Sonic agisce in profondità stimolando la circolazione e il rinnovamento cellulare",
+      "SILICONE MORBIDO E ULTRAIGIENICO: 35 volte più igienico delle spazzole viso con setole in nylon; i punti di contatto in silicone prevengono la diffusione e la proliferazione dei batteri sul viso",
+      "MIGLIOR ASSORBIMENTO: Il massaggio viso T-Sonic rinvigorente insieme ai morbidi punti di contatto favoriscono un miglior assorbimento dei preziosi attivi della skincare per una pelle liscia e pulita",
+      "OTTIENI RISULTATI OTTIMALI: Usalo col cremoso e antiossidante Micro-Foam Cleanser che si trasforma in delicate microbolle per liberare delicatamente i pori ostruiti senza seccare la barriera cutanea"
+    ],
+    "priceHistory": [
+      {
+        "value": 46.09,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 51.85,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -37,10 +54,10 @@
     "title": "Foreo Luna 3 Pelle Mista, Spazzola Pulizia Viso",
     "brand": "Foreo",
     "price": {
-      "value": 59.9,
+      "value": 123.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -48,7 +65,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/719QOzpJC9L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41MbT7PxJ9L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Pulizia",
@@ -61,7 +78,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "SPAZZOLA VISO DA SPA: Dispositivo per la pulizia viso con morbidi punti di contatto in silicone e pulsazioni soniche; Elimina il 99,5% di sporco, sebo e sudore in 1 minuto per una bellissima pelle",
+      "MASSAGGIO RASSODANTE MIRATO: La spazzola viso in silicone massaggia il viso trasmettendo pulsazioni a bassa frequenza per massaggi energizzanti e rassodanti, rendendo la pelle fresca e impeccabile",
+      "SILICONE MORBIDO E ULTRAIGIENICO: 35 volte più igienico delle spazzole viso con setole in nylon; i punti di contatto in silicone prevengono la diffusione e la proliferazione dei batteri sul viso",
+      "MIGLIOR ASSORBIMENTO: Il massaggio viso sonico brevettato e il morbido silicone puro preparano perfettamente la pelle per un miglior assorbimento dei preziosi principi attivi e la massima efficacia",
+      "PULIZIA VISO OTTIMALE: Usa la modalità detersione col cremoso e antiossidante Micro-Foam Cleanser e le setole rassodanti con Serum a base di squalano e HA per massimizzare i risultati"
+    ],
+    "priceHistory": [
+      {
+        "value": 123.5,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0C746D5H1",
@@ -71,8 +101,8 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -80,7 +110,13 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61uVxcEUXUL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31cxKXO6poL._SL500_.jpg",
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B099F46Q16",
@@ -90,8 +126,8 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -99,26 +135,36 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71IXlBPj4oL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41Ec86xIUmL._SL500_.jpg",
+    "features": [
+      "❤️Microcircolazione Bidirezionale❤️ - A differenza di altri attrezzi attuali per la pulizia del viso, la nostra spazzola pulizia viso è dotata di una nuova tecnologia: microcircolazione bidirezionale, la quale può aiutare a pulire più profondamente e delicatamente contro acne, brufoli, pelle morta, punti neri, residui di trucco e impurità. Un uso costante della spazzola consente un buon risultato visibile con pelle più compatta, luminosa e levigata",
+      "❤️Per Tutte Pelli❤️ - In confezione ci sono 2 testine intercambiabili che ruotano 360°: uno con setole morbide e l’altro in silicone di livello alimentare. Inoltre ci sono 2 modalità e 2 livelli di potenza da scegliere, ideale per la pelle grassa, pelle mista, pelle sensibile, pelle secca, ecc.",
+      "❤️Impermeabile IPX7❤️ - La nostra spazzola per la pulizia del viso è tutta impermeabile resistente all’acqua, grazie alla Sua impermeabilità si può usare la spazzola sotto la doccia, molto comodo e conveniente",
+      "❤️Grande Capacità❤️ - La batteria dentro la spazzola viso è di 2500mAh. Quando è scarica, si può utilizzare il cavetto Type-C per caricarla. Occorrono circa 5 ore per una carica completa. Se si utilizza per 3 minuti al giorno, una carica completa può supportare 60 giorni di uso, utile per evitare il fastidio di caricare frequentemente",
+      "❤️Disegno Ergonomico❤️ - La figura della spazzola viso è semplicemente bella, comoda da tenerla a mano. Dopo l’uso del prodotto, si può pulirla sotto acqua e farla asciugare naturalmente lasciandola in piedi sul lavandino"
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CZ8H7FGR",
     "category": "spazzole-viso",
     "title": "PRITECH Spazzola per la pulizia del viso in silicone, ricaricabile",
     "brand": "PRITECH",
-    "price": {
-      "value": 31.4,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 4433,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/615YjrhJpAL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31FJ1J1+NmL._SL500_.jpg",
+    "features": [
+      "PRITECH Scrubber viso in silicone, spazzola ricaricabile per la pulizia del viso con estremità massaggiante termica, esfoliante vibrante, per donne e uomini, scrubber viso impermeabile per una pulizia profonda"
+    ]
   },
   {
     "asin": "B07GH87SNS",
@@ -126,10 +172,10 @@
     "title": "PMD Clean - Dispositivo intelligente per la pulizia del viso",
     "brand": "PMD",
     "price": {
-      "value": 94.18,
+      "value": 96.56,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -137,7 +183,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71-47dG0PfL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31n5RemTZYL._SL500_.jpg",
+    "features": [
+      "Pulizia profonda: sperimenta una pulizia accurata con la spazzola detergente per il viso, rimuovendo le impurità per una pelle più chiara e una maggiore luminosità. Una grande spazzola per la pulizia del viso per donne e uomini per l'uso quotidiano",
+      "Setole morbide in silicone: deterge delicatamente con la spazzola in silicone. Questa spazzola esfoliante per il viso non provoca irritazioni",
+      "Massaggiatore anti-invecchiamento: stimola la pelle utilizzando lo scrubber viso per ridurre l'aspetto delle linee sottili. Incorpora il pennello per il viso nel tuo regime per una carnagione giovanile",
+      "Design impermeabile: questa spazzola impermeabile per il lavaggio del viso consente comodità e facilità nella routine di cura della pelle. Goditi una pulizia senza soluzione di continuità con questa spazzola",
+      "Dispositivo alimentato a batteria: goditi questa soluzione per la pulizia della pelle della spazzola per il viso alimentata a batteria che offre prestazioni costanti"
+    ],
+    "priceHistory": [
+      {
+        "value": 96.56,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08HH883BK",
@@ -145,10 +204,10 @@
     "title": "Michael Todd Beauty Soniclear Petite",
     "brand": "Michael Todd Beauty",
     "price": {
-      "value": 94.73,
+      "value": 97.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -156,7 +215,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81o8uDf8byL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51RaTyskESL._SL500_.jpg",
+    "features": [
+      "Spazzola viso 2 in 1: goditi la potente ma delicata rimozione delle impurità che bloccano i pori e della pelle morta. Soniclear include sia una testina per infusione che una testina per il lavaggio del viso che lasciano la pelle più pulita, morbida e liscia. Innamorati di una carnagione fresca, radiosa e dall'aspetto sano con la nostra spazzola per la pulizia del viso consigliata dai dermatologi. Soniclear utilizza la tecnologia di vibrazione ad ultrasuoni - 18.000 micro-movimenti al minuto per una pulizia profonda.",
+      "4 velocità: questa spazzola per il viso funziona a 4 velocità per un'esperienza di pulizia personalizzabile, lasciando che linee sottili, rughe, secchezza, pori ostruiti e aree ruvide abbiano un aspetto e una sensazione notevolmente migliori. Questa spazzola per il viso ti consente di scegliere una velocità perfetta per il tuo tipo di pelle specifico e problemi di pelle",
+      "Pulizia ed esfoliante: ottieni la spazzola per il viso che deterge ed esfolia delicatamente la pelle tutto in una volta. Ogni setola è lucidata per essere sette volte più efficace della pulizia con le mani, permettendoti di goderti la migliore routine di cura della pelle. Queste testine per il viso rimangono fresche e pulite per 6 mesi prima di dover essere sostituite, utilizzando una protezione antimicrobica brevettata \"Clean & Fresh\" che inibisce la crescita batterica che causa macchie e odori sulle setole",
+      "Impermeabile e ricaricabile: lascia che il lusso arrivi ogni volta che ne hai bisogno. Questa spazzola per la pulizia del viso e la spazzola esfoliante per il viso è impermeabile e sommergibile in acqua e funziona su tutti i tipi di pelle, inoltre è abbastanza delicata da usare 2 volte al giorno. Fornisce una durata della batteria di oltre 2 ore di utilizzo continuo con una singola carica, questa spazzola ricaricabile per il viso è perfetta per l'uso domestico o in viaggio",
+      "Timer automatico: per una pulizia e un'esfoliazione uniformi e accurate, Soniclear dispone di un timer automatico integrato che emette un segnale acustico ogni 20 secondi per indicare che è ora di spostarsi in un'altra area di pulizia per la massima efficienza. Basta bagnare la pelle e la testina, applicare il detergente, selezionare la velocità e spostare delicatamente con movimenti circolari verso il basso, da lato a lato o circolare"
+    ],
+    "priceHistory": [
+      {
+        "value": 97.1,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B082965B6F",
@@ -166,8 +238,8 @@
     "price": {
       "value": 130.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -175,19 +247,32 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/7188XgeveOL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41bVqz2omQL._SL500_.jpg",
+    "features": [
+      "SPAZZOLA VISO COMPATTA: La spazzola con punti di contatto sottili e spessi in silicone e massaggio T-Sonic rimuove il 99.5% di sebo, sudore e trucco per la detersione ottimale di tutte le pelli",
+      "MODALITÀ GLOW BOOST DA 30 SECONDI: Essenziale in vacanza e in viaggio, la modalità Glow Boost offre una detersione veloce ma efficace; goditi una pelle pulita e fresca e un incarnato perfetto",
+      "SILICONE MORBIDO E ULTRAIGIENICO: 35 volte più igienico delle spazzole viso con setole in nylon; i punti di contatto in silicone prevengono la diffusione e la proliferazione dei batteri sul viso",
+      "MIGLIOR ASSORBIMENTO: Le pulsazioni T-Sonic brevettate offrono un massaggio viso rinvigorente insieme al morbido silicone per favorire l’assorbimento dei preziosi principi attivi della skincare",
+      "SKINCARE DAI RISULTATI OTTIMALI: Usalo col cremoso e antiossidante Micro-Foam Cleanser per liberare delicatamente i pori ostruiti senza seccare la barriera cutanea"
+    ],
+    "priceHistory": [
+      {
+        "value": 130.98,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0DD711CM5",
     "category": "spazzole-viso",
     "title": "VOYOR Spazzola Pulizia Viso Elettrica con 3 velocità regolabili FB101",
     "brand": "VOYOR",
-    "image": "https://m.media-amazon.com/images/I/61GiU+mTzZL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41PbCm+uhYL._SL500_.jpg",
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.4,
@@ -203,25 +288,39 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Rotazione A 360° E 3 Velocità Regolabili: La spazzola viso pulizia rotante segue i contorni del viso per una pulizia più completa. Le 3 velocità regolabili rispondono a diverse esigenze di detersione ed esfoliazione, lasciando la pelle liscia e fresca",
+      "6 Testine Di Ricambio: La spazzola pulizia elettrica include 6 testine in 3 tipi. Quella da 0,08 mm aiuta a rimuovere sporco e sebo; le fibre morbide da 0,06 mm sono delicate sulla pelle sensibile; la spugna aiuta a rimuovere i residui di trucco",
+      "Ricarica USB-C E 30 Giorni Di Autonomia: La spazzola elettrica per pulizia ha una porta USB-C per una ricarica pratica. Offre fino a 30 giorni di utilizzo con 3 minuti al giorno. L'autonomia effettiva varia in base alla velocità e alle modalità d'uso",
+      "Design Ergonomico E Presa Confortevole: Il corpo leggero ed ergonomico offre una presa comoda e riduce l'affaticamento della mano durante l'uso prolungato. Il design elegante la rende un regalo premuroso per familiari e amici",
+      "Pulizia Facile E Manutenzione Semplice: Le testine si staccano facilmente per essere pulite e asciugate separatamente. Leggera e semplice da usare, facilita la cura quotidiana. Conservare il kit pulizia viso in un luogo asciutto e ventilato"
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CB8VYNJ3",
     "category": "spazzole-viso",
     "title": "GESKE Spazzola facciale Sonic, spazzola elettrica in silicone, 5 in 1",
     "brand": "GESKE",
-    "image": "https://m.media-amazon.com/images/I/71+SohtfkvL._AC_SL500_.jpg",
-    "price": {
-      "value": 62.11,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/417jVchX-yL._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 127,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "Risultati immediati: dite addio ad altri strumenti di pulizia e raggiungete istantaneamente una pelle liscia e pulita. Aggiungi il dispositivo agli accessori spa di casa e rimuovi la pelle morta. Solvente ideale per trucco e punti neri.",
+      "Funzioni: oltre alla pulizia del viso, alla pulizia dei pori e al restringimento, il dispositivo funziona anche come scrubber e massaggiatore per la pelle. Il dispositivo è un dispositivo ricaricabile per la pulizia regolare della pelle",
+      "Caratteristiche innovative: la spazzola per il viso in silicone delicato sulla pelle si adatta alla struttura del viso e lo deterge delicatamente mentre esfolia accuratamente la pelle. Adatto per uomini, donne e tutti i sessi.",
+      "Ulteriori vantaggi: aggiungi ora questo dispositivo per la pulizia del viso per aggiornare il tuo kit di toeletta! Macchina ideale per strofinare, pulire ed esfoliare la pelle. Questo dispositivo è ecologico - salva il pianeta!",
+      "App intelligente: utilizza il dispositivo come indicato sull'app GESKE alimentata dalla tecnologia AI. Implementa la routine di cura della pelle personalizzata nel tuo sistema di cura della pelle quotidiano per ottenere i migliori risultati."
+    ]
   }
 ]

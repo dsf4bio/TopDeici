@@ -4,19 +4,13 @@
     "category": "ebook-reader",
     "title": "Amazon Kindle Paperwhite 16GB (modello 2024)",
     "brand": "Amazon",
-    "price": {
-      "value": 154.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 26257,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61PVIU1cJQL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41DHiH6l0rL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Velocità",
@@ -29,7 +23,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Kindle Paperwhite: schermo Paperwhite da 7\" con contrasto elevato e cambi di pagina rapidi.",
+      "Ideale per i viaggi: il design ultrasottile e lo schermo antiriflesso più grande, assicurano una facile lettura in qualsiasi momento e ovunque.",
+      "Immergiti nella lettura: sul tuo Kindle non avrai distrazioni da social media, notifiche o altre app.",
+      "Autonomia della batteria anche per romanzi più lunghi: una singola ricarica con il caricabatterie USB-C dura fino a 12 settimane.",
+      "Leggi con qualsiasi condizione di luce: regola la tonalità del colore dello schermo, da bianco ad ambra, per leggere comodamente sia al buio che in piena luce solare."
+    ]
   },
   {
     "asin": "B0CZXYV8GT",
@@ -37,10 +38,10 @@
     "title": "Kobo Clara BW / eReader / Display antiriflesso HD in bianco e nero E",
     "brand": "Kobo",
     "price": {
-      "value": 154.8,
+      "value": 169.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -48,7 +49,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61mhIlQ6XxL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41eRfXzbeVL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -62,7 +63,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Schermo HD E Ink Carta 1300 HD da 6” con cambio pagina veloce e Modalità Scura.",
+      "Impermeabile*, non teme schizzi d'acqua inaspettati *Soddisfa i requisiti IPX8. Impermeabile fino a 60 minuti e fino a due metri di profondità.",
+      "Riduci la luce blu con ComfortLight PRO",
+      "Ascolta gli audiolibri Kobo** con la tecnologia wireless Bluetooth **Audiolibri disponibili solo in alcuni Paesi. È necessario disporre di cuffie wireless Bluetooth o di un altoparlante.",
+      "Può contenere fino a 12.000 eBook o 75 audiolibri Kobo con 16GB di memoria e settimane di durata della batteria"
+    ],
+    "priceHistory": [
+      {
+        "value": 169.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CX8MQF7R",
@@ -70,10 +84,10 @@
     "title": "Amazon Kindle Colorsoft 16 GB (modello 2024)",
     "brand": "Amazon",
     "price": {
-      "value": 164.99,
+      "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -81,7 +95,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/519ynmHjFVL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41FH19sUlkL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Leggibilità",
@@ -94,26 +108,33 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Leggi a colori: lo schermo Colorsoft da 7\" è ad alto contrasto e delicato per gli occhi, con colori simili alla carta che danno vita a copertine e contenuti.",
+      "Esperienza Kindle Colorsoft: lo schermo di Kindle Colorsoft è ottimizzato per la lettura a colori ed è diverso dallo schermo di Kindle Paperwhite, che è ottimizzato per la lettura in bianco e nero.",
+      "Colora le tue pagine: evidenzia le tue scene preferite in giallo, arancione, blu, rosa e verde.",
+      "Ideale per le maratone di lettura: una singola ricarica con il caricabatterie USB-C dura fino a 8 settimane.",
+      "Leggi con qualsiasi condizione di luce: regola la tonalità del colore dello schermo, da bianco ad ambra, per leggere comodamente sia al buio che in piena luce solare."
+    ],
+    "priceHistory": [
+      {
+        "value": 299.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CZXX465Z",
     "category": "ebook-reader",
     "title": "Kobo Libra Colour / eReader / Display antiriflesso a colori E Ink",
     "brand": "Kobo",
-    "price": {
-      "value": 199.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 2612,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Dikpgx5EL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41v9A7EkAPL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -128,26 +149,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "7\" E Ink Kaleido 3 color anti-glare display",
+      "Annota i tuoi eBook e prendi appunti pieni di colori grazie alla compatibilità con Kobo Stylus 2* (*Kobo Stylus 2 venduta separatamente, non inclusa.)",
+      "ComfortLight PRO con cui regolare la luminosità e la temperatura del colore per ridurre la luce blu",
+      "Design ergonomico con pratici pulsanti per voltare pagina",
+      "Ottieni parti di ricambio e guide per la riparazione fai da te per contribuire a prolungare la durata del dispositivo"
+    ]
   },
   {
     "asin": "B0G4SHH6YH",
     "category": "ebook-reader",
     "title": "Amazon Kindle da 16 GB (ultimo modello)",
     "brand": "Amazon",
-    "price": {
-      "value": 139.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 787,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/713tx7AeCSL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31bAzAGEAAL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Leggerezza",
@@ -162,7 +184,14 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Il tuo Kindle, riprogettato: ora più sottile, leggero e veloce. Colore uniforme fino ai bordi e un elegante schermo frontale nitido, da 6”. I libri si aprono il 30% più velocemente rispetto al Kindle precedente.",
+      "Fino a 6 settimane con una singola ricarica: lo schermo consuma energia solo quando giri pagina o usi la luce frontale.",
+      "Non affatica gli occhi: leggi comodamente alla luce diretta del sole o di notte, grazie allo schermo antiriflesso, ad alto contrasto e con luminosità regolabile.",
+      "Progettato per durare, con batteria sostituibile: quando sarà il momento, ti basterà aprire il pannello posteriore per sostituire rapidamente la batteria. Riposiziona il pannello e continua a leggere.",
+      "Una pausa dai social: niente notifiche, e-mail o social media. Solo tu e un libro in cui perderti."
+    ]
   },
   {
     "asin": "B0FKCM425G",
@@ -172,8 +201,8 @@
     "price": {
       "value": 169,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -181,7 +210,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71pbsW7bl-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31+ACVQqa1L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Display",
@@ -196,7 +225,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Display antiriflesso a colori E Ink Kaleido 3 da 6”",
+      "Usa i colori per evidenziare i brani più importanti, con il semplice tocco delle dita",
+      "ComfortLight PRO con cui regolare la luminosità e la temperatura del colore per ridurre la luce blu",
+      "Esterno realizzato con almeno l’85% di materiale riciclato, di cui il 10% di plastica intercettata prima di finire nei mari Ottieni parti di ricambio e guide per la riparazione fai da te per contribuire a prolungare la durata del dispositivo",
+      "Può contenere fino a 12.000 eBook o 75 audiolibri Kobo con 16GB di memoria e settimane di autonomía"
+    ],
+    "priceHistory": [
+      {
+        "value": 169,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0FC254WQH",
@@ -204,10 +246,10 @@
     "title": "Amazon Kindle Scribe 64 GB (ultimo modello), schermo da 11''",
     "brand": "Amazon",
     "price": {
-      "value": 399.99,
+      "value": 535,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -215,7 +257,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/718jQPGY5xL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31PmMlO48XL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -225,6 +267,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Nuovo Kindle Scribe: con schermo antiriflesso da 11'', luce frontale, taccuino integrato, strumenti IA e supporto per i principali servizi cloud.",
+      "Come scrivere sulla carta stampata: superficie testurizzata e reattività ultra-rapida per un'esperienza di scrittura naturale. La penna premium inclusa non richiede ricarica.",
+      "Più sottile, leggero e veloce: riprogettato per offrire comfort e prestazioni fluide, con un ampio schermo da 11’’ che ti offre lo spazio per scrivere, leggere e pensare.",
+      "Perfetto con qualsiasi luce: lo schermo regola automaticamente la luminosità in base alle condizioni di luce. Puoi anche regolare la tonalità per una maggiore comodità di lettura serale.",
+      "Ottieni il massimo dalle tue note: prendi appunti nel taccuino integrato e lascia che l'IA perfezioni la tua scrittura a mano. Usa l'IA per trovare informazioni, fare domande su ciò che hai scritto e creare riepiloghi, oppure riordinare una pagina e convertila in testo."
+    ],
+    "priceHistory": [
+      {
+        "value": 535,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 569.99,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -235,8 +294,8 @@
     "price": {
       "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -244,6 +303,19 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71JjWn-ZfLL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31JpVQjo3YL._SL500_.jpg",
+    "features": [
+      "Il nuovo Kindle Colorsoft: più sottile e leggero, con schermo a colori da 7\". Nuovo colore uniforme fino ai bordi, design impermeabile e nessuna pubblicità.",
+      "Colora le tue pagine: colori simili alla carta, perfetti per fumetti, graphic novel e molto altro. Evidenzia i tuoi passaggi preferiti in giallo, arancione, blu, rosa e verde.",
+      "Fino a 8 settimane con una singola ricarica: lo schermo consuma energia solo quando giri pagina o usi la luce frontale.",
+      "Progettato per durare, con batteria sostituibile: quando sarà il momento, ti basterà aprire il pannello posteriore per sostituire rapidamente la batteria. Riposiziona il pannello e continua a leggere.",
+      "Non affatica gli occhi: leggi comodamente alla luce diretta del sole o di notte, grazie allo schermo antiriflesso, con luce calda regolabile e modalità Scura."
+    ],
+    "priceHistory": [
+      {
+        "value": 299.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

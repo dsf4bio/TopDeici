@@ -5,10 +5,10 @@
     "title": "LG 32LQ63006LA Smart TV 32\" Full HD",
     "brand": "LG",
     "price": {
-      "value": 184,
+      "value": 208.34,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61hEH794X+L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41niNspdDSL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -27,7 +27,20 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "PRONTO PER LO SWITCH OFF: il TV LG integra lo standard DVB-T2 HEVC Main 10 compatibile con il prossimo cambio di standard del Digitale Terrestre",
+      "RISOLUZIONE FULL HD: guarda i tuoi contenuti con una definizione più alta del 50% rispetto a un TV HD Ready da 32'', rendendo le immagini ancora più dettagliate e belle da vedere.",
+      "PROCESSORE α5 GEN 5: Il nuovo processore migliora i contenuti che guardi sul TV attraverso un'accurata elaborazione delle immagini e del suono",
+      "CLOUD GAMING CON GOOGLE STADIA E NVIDIA GeForce NOW: gioca ai migliori titoli senza usare una console o un PC. Ti basta collegare un controller compatibile e sei pronto per entrare nell'azione.",
+      "SMART TV WEBOS 22: la nuova smart TV di LG è ancora più intelligente e ti consiglia cosa guardare in base alla tua cronologia."
+    ],
+    "priceHistory": [
+      {
+        "value": 208.34,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B08WQ7STJF",
@@ -35,10 +48,10 @@
     "title": "LG OLED48A16LA Smart TV 4K 48\", TV OLED Serie A1 2021",
     "brand": "LG",
     "price": {
-      "value": 1146.76,
+      "value": 1180.82,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -46,7 +59,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81ynXiyEJHL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51DY++2ms6L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità dell'immagine",
@@ -59,26 +72,33 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "PIXEL AUTOILLUMINANTI: La tecnologia OLED ti offre milioni di pixel autoilluminanti in grado di riprodurre neri profondi e colori ricchi per regalarti un'incredibile esperienza di visione in 4K",
+      "PROCESSORE α7 GEN4 4K CON AI: Grazie al potente processore di ultima generazione e all’AI, LG OLED TV ottimizza automaticamente immagini e audio per permetterti di vedere qualsiasi cosa in modo spettacolare",
+      "SMART TV CON AI THINQ: Scegli il tuo assistente vocale preferito e gestisci il televisore con la tua voce grazie a una schermata home completamente rinnovata per offrirti ancora più controllo e comodità",
+      "FILM COME AL CINEMA: Scopri immagini e suoni da vero cinema con le tecnologie Dolby Atmos, Dolby Vision IQ e FILMMAKER MODE, per goderti appieno ogni tipo di contenuto",
+      "INTRATTENIMENTO ILLIMITATO: Accedi a Disney+, Apple TV, Netflix, YouTube, LG Channels e tanti altri; scegli tra i film più recenti, le serie TV, i documentari e gli eventi sportivi in diretta: tutto in un unico posto"
+    ],
+    "priceHistory": [
+      {
+        "value": 1180.82,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B087KB7WQL",
     "category": "smart-tv",
     "title": "Samsung TV UE55TU7190UXZT Smart TV 55\" Serie TU7190, Crystal UHD 4K",
     "brand": "Samsung",
-    "price": {
-      "value": 620,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 3461,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/918BRXuHAxL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51pcrMENrgL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -92,26 +112,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Crystal display: l'esperienza di visione è ancora più immersiva, colori vividi, intensi e realistici",
+      "Processore crystal 4K: il processore che trasforma tutto ciò che guardi nella ottima definizione 4K",
+      "Hdr: dettagli ultradefiniti e sfumature da non perdere, grazie alla tecnologia high dynamic range",
+      "Compatibilità con assistenti vocali: comanda tutto semplicemente con la voce, alexa, google assistant e bixby sono compatibili con il TV",
+      "I TV Samsung sono già predisposti a ricevere il digitale terrestre 2.0"
+    ]
   },
   {
     "asin": "B07QKDJVNG",
     "category": "smart-tv",
     "title": "Samsung UE43RU7170U Smart TV 4k Ultra HD 43\" Wi-Fi DVB-T2CS2",
     "brand": "Samsung",
-    "price": {
-      "value": 520,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 1293,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/91lJt4zBDCL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51isElbzsKL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -122,7 +143,14 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "HDR 10+: i TV UHD Samsung offrono un’esperienza visiva di ottima qualità grazie al sistema HDR powered by HDR10+",
+      "Clean Cable Solution: nessun cavo in vista con la soluzione Clean Cable",
+      "Slim Design: lasciati affascinare dall’eleganza di un design slim",
+      "Universal Guide: guarda di più e cerca di meno",
+      "Dimensioni con base (LxAxP) 970.2 x 636.3 x 210.3 mm Dimensioni senza base (LxAxP) 970.2 x 563.2 x 58.2 mm"
+    ]
   },
   {
     "asin": "B0FXZ21F3X",
@@ -130,10 +158,10 @@
     "title": "Roku Smart TV serie selezionata da 55 pollici 2026-4K (2160p) QLED TV TV",
     "brand": "Roku",
     "price": {
-      "value": 917.78,
+      "value": 904.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -141,26 +169,33 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81+lkZSpzAL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51MhCpKgOUL._SL500_.jpg",
+    "features": [
+      "Immagini mozzafiato: Sharp 4K mette in evidenza dettagli ricchi sul nostro TV a schermo piatto da 55 pollici, mentre lo schermo QLED e l'HDR10 creano colori luminosi e precisi. Roku Smart Picture pulisce i segnali TV in arrivo, li ottimizza e sceglie la giusta modalità immagine.",
+      "Streaming senza interruzioni: con Wi-Fi veloce e app che si avviano in un attimo, i televisori Roku Select Series ti consentono di divertirti rapidamente. Ottieni un'eccellente qualità delle immagini, un suono chiaro, aggiornamenti automatici e altro ancora. È semplice da usare. Difficile crescere troppo.",
+      "TV semplificata: con una configurazione che richiede solo pochi minuti, una schermata Home facile da navigare e un telecomando ordinato che fa tutto ciò di cui hai bisogno, Roku rende più facile guardare la TV che ami.",
+      "Un mondo di intrattenimento gratuito: goditi una vasta selezione di TV in diretta gratuita, notizie, sport, film, spettacoli e molto altro ancora, tutto a portata di clic.",
+      "Più streaming, meno ricerche: con scelte personalizzate direttamente sulla schermata Home, accesso rapido agli sport e all'intrattenimento che guardi di più e ricerca rapida e semplice in un unico posto: i giorni di scorrimento infinito sono finiti."
+    ],
+    "priceHistory": [
+      {
+        "value": 904.93,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0F9WRKNS3",
     "category": "smart-tv",
     "title": "TCL 65Q8C – Smart TV QD‑Mini LED 4K HDR10+ da 65\", 4.500nit, ZeroBorder",
     "brand": "TCL",
-    "price": {
-      "value": 999.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 282,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81RtgVsGozL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51IONtMJxgL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Qualità dell'immagine",
@@ -170,26 +205,27 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Design senza bordi (ZeroBorder): la serie Q8C rivoluziona l'aspetto tradizionale dei televisori LED. Il pannello è realizzato con materiali di alta qualità realizzati su misura e sfrutta la prima architettura Skywork al mondo e un processo di produzione di precisione personalizzato. Riducendo i bordi neri, il campo visivo viene ampliato e l'esperienza visiva viene ottimizzata.",
+      "QD Mini LED: l'esclusiva tecnologia di retroilluminazione crea un capolavoro visivo che offre immagini incredibilmente vivide con colori realistici e un rapporto di contrasto ultra-elevato. Inoltre, offre una luminosità massima più elevata, una gamma di colori più ampia, uno schermo più grande e una durata maggiore. È la tecnologia degli schermi più avanzata.",
+      "Pannello CrystGlow HVA: la tecnologia avanzata a cristalli liquidi con speciali nanomateriali controlla con precisione la luce e crea immagini vivide e straordinarie. Una pellicola antiriflesso riduce al minimo i riflessi sullo schermo e garantisce che ogni dettaglio sia visibile con straordinaria nitidezza. *L'angolo di visione del colore è più ampio del 40% rispetto a un pannello VA convenzionale.",
+      "La tecnologia 4K HDR PREMIUM 5000* combinata con Quantum Dot offre un'esperienza High Dynamic Range (HDR) superiore con colori precisi e dettagli raffinati.",
+      "La serie Q8C offre un'esperienza immersiva con l'audio Bang & Olufsen. Offre un suono DOLBY ATMOS e DTS:X accattivante per film, musica e giochi."
+    ]
   },
   {
     "asin": "B092W64XKW",
     "category": "smart-tv",
     "title": "Samsung TV UE65AU7170UXZT, Smart TV 65\" Serie AU7100, Modello AU7170",
     "brand": "Samsung",
-    "price": {
-      "value": 842,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 755,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61+gt2JuIwL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31D8TyE7sRL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -204,26 +240,27 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Questo TV è predisposto a ricevere il nuovo Digitale Terrestre 2.0",
+      "Smart TV con sistema TIZEN: Il meglio dell’intrattenimento e dello sport in streaming con Netflix, Disney+, Dazn e non solo.",
+      "PurColor: guarda colori più intensi, naturali e realistici e vivi un’esperienza visiva senza precedenti",
+      "Processore Crystal 4K: con questo processore di ultima generazione vedrai in 4K tutti i tuoi contenuti preferiti.",
+      "Adaptive Sound: il suono viene ottimizzato in base a quello che stai guardando, per offrirti un audio perfetto in ogni scena."
+    ]
   },
   {
     "asin": "B07R9XDTJJ",
     "category": "smart-tv",
     "title": "LG 55UM7100PLB 139.7 cm (55\") 4K Ultra HD Smart TV Wi-Fi Nero",
     "brand": "LG",
-    "price": {
-      "value": 599,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 721,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71k1OQrzKAL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41QNn+jLPCL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -234,26 +271,28 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Lg 55um7100plb TV 139.7 cm (55\") 4k ultra HD smart TV Wi-Fi nero",
+      "Design moderno",
+      "Ottima risoluzione e ottima qualità dell'immagine"
+    ]
   },
   {
     "asin": "B094KXD65K",
     "category": "smart-tv",
     "title": "LG Smart TV 55UP75006LF 55' 4K Ultra HD LED WiFi",
     "brand": "LG",
-    "price": {
-      "value": 599,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 255,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81a1qtDS9HL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/51nTSnHULbL._SL500_.jpg",
+    "features": [
+      "Smart TV LG 55UP75006LF 55' 4K Ultra HD LED WiFi"
+    ]
   },
   {
     "asin": "B0F1MHBWZ8",
@@ -261,10 +300,10 @@
     "title": "Hisense 43E63QT Smart TV 43\" Direct LED Ultra HD 4K HDR 10 - Bordeless",
     "brand": "Hisense",
     "price": {
-      "value": 272.91,
+      "value": 269,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -272,7 +311,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71polnCq65L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41CR2b0yabL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -285,6 +324,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Smart TV 4K 43\", Risoluzione 3840x2160",
+      "Dolby Vision / HDR 10+ / HLG",
+      "Smart TV VIDAA U8 con +1000 APP",
+      "Audio DTS Virtual X con Bluetooth",
+      "AirPlay2 + Android Screen Sharing"
+    ],
+    "priceHistory": [
+      {
+        "value": 269,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

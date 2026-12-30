@@ -5,10 +5,10 @@
     "title": "BLACK+DECKER LB700 - Soffiatore elettrico 7 Amp",
     "brand": "Black+Decker",
     "price": {
-      "value": 178.7,
+      "value": 215.61,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -16,7 +16,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61EDm2plHWL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/315cGtGwG6L._SL500_.jpg",
+    "features": [
+      "Il motore da 7 Amp offre prestazioni di soffiaggio potenti ed efficienti.",
+      "Si muove fino a 180 km/h per una pulizia rapida e semplice di foglie e sporcizia. Uso: ideale per rimuovere lo sporco da prato, vialetti, marciapiedi, ponti e ponti.",
+      "Il cablaggio integrato impedisce interruzioni frustranti durante la pulizia",
+      "Peso ridotto, solo 1,9 kg",
+      "Velocità dell'aria: fino a 180 km/h; componenti inclusi: (1) LB700 7 Amp ventilatore, (1) tubo di soffiaggio."
+    ],
+    "priceHistory": [
+      {
+        "value": 215.61,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07MY69GYY",
@@ -24,10 +37,10 @@
     "title": "BLACK+DECKER Soffiatore assiale da 1850 W, BEBL185-QS",
     "brand": "Black+Decker",
     "price": {
-      "value": 52.94,
+      "value": 53.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -35,7 +48,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/613gEOyGMNL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31M7SXn5V-L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza",
@@ -48,7 +61,19 @@
         "Regolabilità"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Nuovo sistema Assiale per spostare un elevato volume d'aria (fino a 764m3/h)",
+      "Pulizia rapida ed efficace: Velocità di soffiaggio fino a 190Km/h",
+      "Massima manovrabilità: design leggero, compatto ed ergonomico",
+      "Per una pulizia trasversale! Adatto a tutte le esigenze: ideale per le pulizie all'aperto, per il giardino, il garage, il patio, la tettoia, mantenendo le aree pulite e in ordine tutto l'anno"
+    ],
+    "priceHistory": [
+      {
+        "value": 53.95,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B081H8MQ46",
@@ -56,10 +81,10 @@
     "title": "Makita DUB184Z Soffiatore Batteria LXT 18V Solo Corpo",
     "brand": "Makita",
     "price": {
-      "value": 110.49,
+      "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -67,7 +92,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61Rl0AVS-aL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41gp7f+YvLL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza",
@@ -80,7 +105,18 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Velocità variabile controllata dal grilletto con leva di comando per il blocco in funzione",
+      "Controllo della velocità costante",
+      "Tracolla per comodità d'uso durante il funzionamento"
+    ],
+    "priceHistory": [
+      {
+        "value": 129.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07WH16LF3",
@@ -88,10 +124,10 @@
     "title": "Einhell Professional Soffiatore a batteria GP-LB 36/210 Li E-Solo",
     "brand": "Einhell",
     "price": {
-      "value": 134.99,
+      "value": 137.31,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -99,7 +135,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71rLQhBS9mL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31xLPj-BxsL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza",
@@ -113,7 +149,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Lo spazzafoglie a batteria Einhell GP-LB 36/210 Li E-Solo, grazie alla sua maneggevolezza permette di sgomberare velocemente superfici che vanno da appezzamenti di terreno ad angoli.",
+      "Appartiene alla serie PXC per cui questo spazzafoglie permette tutta la libertà senza filo: Le batterie con celle di accumulo agli ioni di litio possono essere utilizzate con tutti i componenti PXC.",
+      "Grazie alle regolazione elettronica del numero di giri, è possibile dosare con precisione il getto d'aria. Lo spazzafoglie è dotato di una funzione turbo per trattare le superfici più impegnative.",
+      "Brushless – Il potente motore a manutenzione ridotta garantisce massime prestazioni con un'autonomia maggiore rispetto ai motori convenzionali.",
+      "Il tubo di getto può essere facilmente regolato su 3 lunghezze. In questo modo è possibile adattare l'apparecchio a tutte le stature. Un robusto anello di metallo lo protegge dai danni."
+    ],
+    "priceHistory": [
+      {
+        "value": 137.31,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0B5D2PF1V",
@@ -121,10 +170,10 @@
     "title": "Einhell Soffiatore universale a batteria GE-UB 18/250 Li E-Solo",
     "brand": "Einhell",
     "price": {
-      "value": 59.49,
+      "value": 62.65,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -132,7 +181,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61I24NIReML._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31JnRwxY8VL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Leggerezza",
@@ -147,7 +196,20 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Power X-Change - Il soffiatore per foglie a batteria GE-UB 18/250 Li E-Solo fa parte della famiglia Power X-Change di Einhell, in cui le batterie e i caricabatteria sono liberamente intercambiabili.",
+      "Utilizzo flessibile – Versatile, grazie al kit in dotazione comprendente tre tubi con funzioni di ausilio per ravvivare fuochi , spazzatrice per il laboratorio o per le foglie.",
+      "Elevata potenza – Il soffiatore universale raggiunge una velocità di soffiatura che raggiunge i 250 km/ora che permettono di spazzare foglie umide o appiccicate senza problemi.",
+      "Potenza regolabile - La velocità dell'aria può essere impostata grazie alla regolazione elettronica dei giri. Il display LED indica il regime di giri impostato.",
+      "Ergonomico – Soffiatore di foglie dall'esiguo peso di 1,1 kg, con buona presa grazie alla maniglia Soft-Grip; raggiunge anche gli angoli più remoti grazie alla sua forma maneggevole."
+    ],
+    "priceHistory": [
+      {
+        "value": 62.65,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B07YFZTXCZ",
@@ -155,10 +217,10 @@
     "title": "WORX WG547E.9 Soffiatore 20 V, 600 m³/h, senza batteria e caricabatterie",
     "brand": "WORX",
     "price": {
-      "value": 71.54,
+      "value": 72.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -166,7 +228,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/41L2KpXKJ8L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21Qo3Pgv1HL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -179,6 +241,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Soffiatore ad alte prestazioni che sfrutta la tecnologia a turbina",
+      "2 livelli di velocità fino a 120 km/h",
+      "Muove 10 mq/min in volume, il più potente della sua categoria",
+      "Design leggero ed ergonomico per l'utilizzo con una sola mano",
+      "Piattaforma powershare; batteria rimovibile e intercambiabile con tutti gli utensili elettrici e da giardino della gamma worx 20v; non include batteria e caricatore"
+    ],
+    "priceHistory": [
+      {
+        "value": 72.05,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.79,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -187,10 +266,10 @@
     "title": "Einhell Professional Soffiatore a batteria GP-LB 18/200 Li E-Solo",
     "brand": "Einhell",
     "price": {
-      "value": 94,
+      "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -198,7 +277,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51tnwERgqjL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/319Qxl8E8rL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Potenza",
@@ -213,7 +292,20 @@
         "Rumorosità"
       ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Power X-Change - Il soffiatore per foglie a batteria GP-LB 18/200 Li E-Solo fa parte della famiglia Power X-Change di Einhell, in cui le batterie e i caricabatteria sono liberamente intercambiabili.",
+      "Brushless – Il potente motore a manutenzione ridotta garantisce massime prestazioni con un'autonomia maggiore rispetto ai motori convenzionali.",
+      "Prestazioni elevate - La funzione turbo integrata e la tecnologia della girante assiale garantiscono una portata potenza elevata (max. 670 m³/h) e prestazioni ottimali.",
+      "Regolazione della potenza - Grazie alla regolazione del numero di giri e al pratico indicatore LED, è possibile adattare la potenza di soffiaggio e la velocità dell'aria fino a 200 km/h max.",
+      "Ergonomico - Il soffiatore per foglie a batteria da 2,2 kg garantisce sempre una presa salda grazie alla maniglia Balance con antiscivolo."
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B085DYPC1D",
@@ -221,10 +313,10 @@
     "title": "Dewalt DCBL722B 20V MAX XR - Soffiatore senza fili senza spazzole agli",
     "brand": "Dewalt",
     "price": {
-      "value": 355.71,
+      "value": 288.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -232,7 +324,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/611u2SM0naL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41LnuxdevsL._SL500_.jpg",
+    "features": [
+      "Fino a 450 CFM di volume d'aria e fino a 125 Mph con concentratore",
+      "Design innovativo della ventola assiale che massimizza l'uscita dell'aria e il tempo di esecuzione",
+      "Basso rumore durante il funzionamento - 66 dB(A), ideale per regioni e proprietà sensibili al rumore",
+      "Il motore brushless ad alta efficienza aiuta a prolungare la durata e la durata del motore",
+      "Il design leggero ed ergonomico consente un facile controllo e movimento del braccio"
+    ],
+    "priceHistory": [
+      {
+        "value": 288.79,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B01BBZ1O1G",
@@ -240,10 +345,10 @@
     "title": "Einhell Soffiatore a batteria GC-CL 18 Li E Solo",
     "brand": "Einhell",
     "price": {
-      "value": 36.05,
+      "value": 36.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -251,7 +356,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51LfpatD5-L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/21G9zL6UyRL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -264,6 +369,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Compatto soffiatore per la pulizia del giardino",
+      "Regolazione del numero di giri integrata e softgrip per la massima comodità di lavoro",
+      "Design compatto e maneggevole per lavorare senza fatica",
+      "Massima potenza: passaggio aria a 210 km/h",
+      "Power X-Change: una batteria per tutti grazie al nuovo sistema di batterie agli ioni di litio di Einhell"
+    ],
+    "priceHistory": [
+      {
+        "value": 36.84,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.95,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -271,12 +393,12 @@
     "category": "soffiatori",
     "title": "Bosch Professional 18V Soffiatore a batteria GBL 18V-750 senza batt./c",
     "brand": "Bosch",
-    "image": "https://m.media-amazon.com/images/I/51FOLW73IML._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31dF-AwPJvL._SL500_.jpg",
     "price": {
-      "value": 182.31,
+      "value": 204.02,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -293,6 +415,19 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "POTENTE: motore BITURBO brushless e ventola assiale, per una portata volumetrica di 780 m³/h e una velocità dell’aria fino a 198 km/h",
+      "MASSIMO CONTROLLO: il controllo di velocità variabile consente di scegliere il livello ottimale di potenza, rumorosità o autonomia, in base al tipo d’impiego",
+      "RAPIDO INIZIO DEL LAVORO: il soffiatore da giardino è dotato di una robusta bocchetta con innesto a rotazione a scatto, agevolmente collegabile e rimovibile, per uno stivaggio in poco spazio.",
+      "Le batterie e il caricabatteria sono completamente compatibili con il Bosch Professional 18V System e con molti altri utensili del sistema di batterie condiviso multi-marchio AMPShare",
+      "Dotazione: GBL 18V-750, bocchetta"
+    ],
+    "priceHistory": [
+      {
+        "value": 204.02,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   }
 ]

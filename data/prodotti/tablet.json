@@ -5,10 +5,10 @@
     "title": "Apple iPad con chip A16: display Liquid Retina da 11'', 128 GB",
     "brand": "Apple",
     "price": {
-      "value": 449,
+      "value": 459,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -16,7 +16,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/616FFqht2sL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31-NvY2Tw8L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -27,6 +27,23 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "PERCHÉ IPAD – Ora iPad 11\" è più potente che mai. Disponibile in quattro splendidi colori, ha il velocissimo chip A16, uno spettacolare display Liquid Retina, fotocamere evolute, Wi-Fi veloce, e un connettore USB-C.* iPad è perfetto per lavorare, creare e rimanere in contatto con chi vuoi.",
+      "PRESTAZIONI E ARCHIVIAZIONE — Il velocissimo chip A16 spinge al massimo le prestazioni, mettendo il turbo a tutto quello che fai. E, con una batteria che dura tutto il giorno, puoi lanciarti nei giochi più coinvolgenti e ritoccare foto e video.* L’archiviazione parte da 128GB e può arrivare a 512GB.*",
+      "DISPLAY LIQUID RETINA DA 11\" — Lo splendido display Liquid Retina è perfetto per guardare film o disegnare il tuo prossimo capolavoro.* La tecnologia True Tone regola la temperatura del colore del display in base alle condizioni di luce in cui ti trovi, per una visione che non affatica gli occhi.",
+      "IPADOS + APP — iPadOS rende il tuo iPad più efficiente, intuitivo e versatile. Puoi usare più app insieme, scrivere a mano nei campi di testo con Apple Pencil, e ritoccare e condividere foto.* Hai già di serie tante app indispensabili come Safari, Messaggi e Keynote, e sull’App Store ne trovi oltre un milione create apposta per iPad.",
+      "CONNETTIVITÀ WI-FI ULTRARAPIDA — Con il Wi-Fi 6 accedi rapidamente ai tuoi file, fai upload e download veloci e guardi in streaming i tuoi programmi preferiti."
+    ],
+    "priceHistory": [
+      {
+        "value": 459,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 509,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -35,10 +52,10 @@
     "title": "Samsung Galaxy Tab S7, tablet Android con penna, WiFi, 3 fotocamere",
     "brand": "Samsung",
     "price": {
-      "value": 479.99,
+      "value": 336.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -46,7 +63,20 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61YXNx6FVnL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/41pxonmApwL._SL500_.jpg",
+    "features": [
+      "Geniale per lavorare, ottimo per giocare: con una frequenza di aggiornamento delle immagini di 120 Hertz è possibile eseguire molto sul display da 11,0 pollici del Galaxy Tab S7 Android e godere di giochi ricchi di azione.",
+      "Il tablet Samsung con batteria gigante: con la grande batteria da 8.000 mAh del Tab S7 e la funzione di ricarica super rapida da 45 Watt è possibile godere fino a 14 ore di riproduzione video ininterrotta sul tablet.",
+      "Molto più di un semplice tablet con penna: controlla il tuo tablet Android tramite il controllo gestibile con la versatile S Pen o scatta rapidamente appunti nell'app Samsung Notes.",
+      "Il tablet Samsung con Power: il nuovo Galaxy Tab S7 offre una memoria interna da 128 GB e 6 GB di RAM, per tutto ciò che ami, ed è disponibile nei colori bronzo, grigio e argento.",
+      "Suono che ti piace ascoltare: il tablet Android è dotato di quattro altoparlanti con tecnologia Dolby Atmos e Sound by AKG, in modo da poter godere di un'esperienza audio intensa e ricca."
+    ],
+    "priceHistory": [
+      {
+        "value": 336.99,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0CSJ3HCP4",
@@ -56,8 +86,8 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -65,7 +95,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/31Ti3Uv5TGL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31Ti3Uv5TGL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -78,7 +108,17 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "COMPRESSE",
+      "Samsung"
+    ],
+    "priceHistory": [
+      {
+        "value": 299,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0GQVLW917",
@@ -86,10 +126,10 @@
     "title": "Apple iPad Air 11'' (M4): display Liquid Retina, 128 GB",
     "brand": "Apple",
     "price": {
-      "value": 699,
+      "value": 759,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -97,7 +137,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71u9WvH1okL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31uRtFmOOML._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -109,6 +149,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "PERCHÉ IPAD AIR – iPad Air con chip Apple M4 ti offre prestazioni ancora più scattanti e uno splendido design in due taglie ultraportatili. Ha le potenti funzioni di Apple Intelligence,* uno spettacolare display Liquid Retina, Touch ID, fotocamere evolute e Wi‑Fi 7.*",
+      "PERFORMANCE E SPAZIO DI ARCHIVIAZIONE – Il chip M4 ti dà una grafica evoluta e prestazioni straordinarie per usare più app simultaneamente e gestire le attività AI più complesse. E con un giorno intero di autonomia, puoi continuare a lavorare e divertirti ovunque vai.* Scegli fino a 1TB di archiviazione per app, musica, film e altro.*",
+      "IPADOS + APP – Con le funzioni rivoluzionarie e il design intuitivo di iPadOS, le tue app girano a meraviglia e la tua produttività decolla. Il sistema flessibile di gestione delle finestre ti permette di organizzare e tenere sotto controllo ogni attività come mai prima d’ora.",
+      "APPLE INTELLIGENCE – Apple Intelligence è il sistema di intelligenza personale che rende più facile creare, comunicare e fare tutto ciò che vuoi, con funzioni di ultima generazione per la tutela della privacy.*",
+      "DISPLAY LIQUID RETINA 11\" – Lo splendido display Liquid Retina ha tecnologie evolute come il True Tone, un’ampia gamma cromatica P3 e una riflettanza ridotta al minimo: per questo ti dà immagini assolutamente spettacolari.*"
+    ],
+    "priceHistory": [
+      {
+        "value": 759,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ],
+    "listPrice": {
+      "value": 829,
+      "checkedAt": "2026-12-30T10:48:09.015Z"
     }
   },
   {
@@ -117,10 +174,10 @@
     "title": "Samsung Galaxy Tab A8 Tablet Android 10.5 Pollici Wi-Fi RAM 4 GB 64 GB",
     "brand": "Samsung",
     "price": {
-      "value": 224.9,
+      "value": 244.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -128,7 +185,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/71vScvyCWDL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41LR4iA0u3L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -142,26 +199,40 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Dai film epici ai contenuti guida per i tuoi hobby, il tablet Galaxy Tab A8 ti dà accesso a nuovi mondi, grazie a una visione migliorata e più ampia",
+      "Estetica giocosa con un tocco di stile: Galaxy Tab A8 ha un animo vivace e un aspetto giovanile",
+      "Realizzato per offrirti un’immersione totale anche quando sei in movimento, il tablet PC Galaxy Tab A8 apre un universo coinvolgente di contenuti, giochi e attività che i giovani amano",
+      "Dotato di processore Octa-core abbinato a un massimo di 4 GB di RAM e 128 GB di memoria interna¹, il tablet Galaxy Tab A8 è sempre pronto ad affrontare le sfide di ogni giorno senza consumare la velocità o la batteria",
+      "Con Samsung TV Plus, Galaxy Tab A8 offre contenuti TV gratuiti e istantanei sempre e ovunque. Goditi migliaia di ore di notizie, sport, film, una varietà di contenuti per bambini e altro ancora"
+    ],
+    "priceHistory": [
+      {
+        "value": 244.4,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0F1FR57K5",
     "category": "tablet",
     "title": "XIAOMI Pad 7 Tablet, 11,2-Zoll, 8+256GB, 3,2K 144Hz Display",
     "brand": "XIAOMI",
-    "price": {
-      "value": 384.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.9,
       "count": 257,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61j7hHAFeEL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/414weB8I6QL._SL500_.jpg",
+    "features": [
+      "Display cristallino 3.2K 144Hz + Vivid HDR: tablet ultra ad alta risoluzione con immagine nitida, luminosità di picco di 800 nit e display fluido a 144 Hz per un'esperienza visiva impressionante",
+      "Processore di punta Snapdragon 7+ Gen 3: piattaforma mobile 4nm avanzata per massime prestazioni, ideale per giochi, multitasking e applicazioni impegnative",
+      "Xiaomi HyperAI: tecnologia AI intelligente per prestazioni ottimizzate, maggiore efficienza e un'esperienza utente senza interruzioni alimentata da Xiaomi HyperOS",
+      "Esperienza simile a un desktop + modalità workstation: produttività di nuovo livello con multitasking senza interruzioni e operazioni ottimizzate per flussi di lavoro professionali",
+      "Audio potente: Audio immersivo con quattro altoparlanti high-end – perfetto per film, musica e gaming"
+    ]
   },
   {
     "asin": "B0CKVJF3Q6",
@@ -169,10 +240,10 @@
     "title": "Xiaomi Redmi Pad Se 8 GB/256 GB 11´´ Tablet One Size",
     "brand": "Xiaomi",
     "price": {
-      "value": 348.59,
+      "value": 348.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -180,7 +251,7 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/41RJzy2WZ3L._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/314ikBybPzL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
@@ -191,26 +262,38 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Tablet professionale",
+      "Schermo da 11 Pollici",
+      "Memoria da 8 GB"
+    ],
+    "priceHistory": [
+      {
+        "value": 348.87,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B0FF9NVPQ7",
     "category": "tablet",
     "title": "XIAOMI Redmi Pad 2 Tablet 8GB+256GB, Display 11\" 2.5K 90Hz",
     "brand": "XIAOMI",
-    "price": {
-      "value": 259.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 430,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/51jXT20vYkL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/4120d45UY0L._SL500_.jpg",
+    "features": [
+      "Display trasparente da 11\" 2,5K",
+      "Display cristallino da 11 pollici 2,5 K. Il Redmi Pad 2 dispone di un display da 11 pollici con risoluzione 2,5 K che offre immagini mozzafiato. Il display supporta 1,07 miliardi di colori e presenta contenuti con colori ricchi, vivaci e ad alta precisione nei dettagli, ideale per un'esperienza di intrattenimento coinvolgente e l'uso quotidiano.",
+      "Frequenza di aggiornamento fluida AdaptiveSync da 90 Hz",
+      "Grande batteria da 9000 mAh. Il Redmi Pad 2 dispone di una grande batteria da 9000 mAh, progettata per una resistenza imbattibile. Ideale per lunghe sessioni di gioco o la prossima maratona seriale.",
+      "Memoria espandibile fino a 2 TB Grazie allo spazio di archiviazione espandibile fino a 2 TB, è possibile memorizzare facilmente quasi centinaia di film HD, abbondante spazio per i tuoi contenuti preferiti."
+    ]
   },
   {
     "asin": "B07919MP9M",
@@ -220,8 +303,8 @@
     "price": {
       "value": 395,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -229,26 +312,33 @@
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/61zA0aNFSGL._AC_SL500_.jpg"
+    "image": "https://m.media-amazon.com/images/I/31DXZ3rbISL._SL500_.jpg",
+    "features": [
+      "Super schermo ad alta risoluzione offre un'esperienza senza pari visualizzazione mobile",
+      "La sua WUXGA (1920x1200) display dispone di un numero doppio di pixel come altri schermi standard HD, che consente di godere una qualità, se si sta visualizzando le foto, i video, e-book o pagine web",
+      "Sempre a portata di mano: sidesync permette di controllare e rispondere alle vostre notifiche smartphone e SNS messaggi dal tablet",
+      "Mai perdere nessuno dei momenti preziosi della vostra famiglia con la fotocamera da 8 megapixel con autofocus migliorato: con apertura F1.9 e il hdr avanzata (tono ricco) funzione, è possibile catturare le immagini anche in condizioni di scarsa illuminazione",
+      "Tv e tablet diventato uno: è sufficiente collegare via Wi-Fi Direct per condividere e guardare i contenuti tra il televisore e la tavoletta in modo intercambiabile senza il fastidio di cavi disordinati"
+    ],
+    "priceHistory": [
+      {
+        "value": 395,
+        "at": "2026-12-30T10:48:09.015Z"
+      }
+    ]
   },
   {
     "asin": "B09QLCB5H3",
     "category": "tablet",
     "title": "Samsung Galaxy Tab S8 11 Pollici Wi-Fi RAM 8/128 GB Tablet Android 12",
     "brand": "Samsung",
-    "price": {
-      "value": 598.95,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 326,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/81xbqDTuRWL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/519fIJH02kL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Funzionalità",
@@ -261,6 +351,13 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Un tablet pensato per quando sei fuori casa. Infinite possibilità grazie allo schermo 11” LCD. Batteria ultrapotente e fotocamera anteriore ultra-grandangolare da 12MP. E ovviamente, la S Pen è inclusa!",
+      "Scrivi, prendi appunti, scarabocchia e metti nero su bianco tutte le tue idee con la S Pen a bassissima latenza. Mille strumenti in uno, la nuova S Pen del tablet Android S8 ti regala livelli impressionanti di controllo.",
+      "Ti piace disegnare o dipingere? Clip Studio Paint1 è stato creato proprio per le persone creative come te. Ti sembrerà di tenere un mano un vero pennello, per dare vita alla tua immaginazione.",
+      "La funzione Auto Framing² di questo tablet pc ti mette al centro della scena. Così, mentre registri una lezione di danza, lo zoom della videocamera manterrà automaticamente la messa a fuoco su di te e sui tuoi movimenti seguendo le tue istruzioni.",
+      "Con l’app per videochiamate del tablet, puoi parlare con la tua dolce metà o chiamare fino a 31 dei tuoi amici più cari. La tecnologia di riduzione del rumore a tre microfoni ti permette di concentrarti sulla conversazione senza distrazioni."
+    ]
   }
 ]
