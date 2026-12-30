@@ -57,9 +57,11 @@ export function getRanking(slug: string): RankingResult {
 /** Una pagina va indicizzata solo quando ha una classifica abbastanza ricca. */
 export const isIndexable = (slug: string) => getRanking(slug).ranked.length >= RANKING.minProductsToIndex;
 
-/** Data dell'ultima verifica dei dati di una categoria (la più recente tra i prodotti in classifica). */
+/** Data dell'ultimo aggiornamento dei dati di una categoria (prezzi, segnali Amazon o stelle dei prodotti in classifica). */
 export function lastUpdated(slug: string): string | undefined {
-  const dates = getRanking(slug).ranked.map((p) => p.rating?.checkedAt).filter((d): d is string => Boolean(d));
+  const dates = getRanking(slug)
+    .ranked.flatMap((p) => [p.price?.source === "api" ? p.price.checkedAt : undefined, p.amazon?.checkedAt, p.rating?.checkedAt])
+    .filter((d): d is string => Boolean(d));
   return dates.sort().at(-1);
 }
 

@@ -13,7 +13,7 @@ export type Badge = { id: string; label: string; hint: string };
 const BADGES = {
   value: { id: "value", label: "Miglior rapporto qualità/prezzo", hint: "Il punteggio più alto in rapporto al prezzo, tra i 10 della classifica." },
   cheap: { id: "cheap", label: "Il più economico", hint: "Il prezzo più basso tra i 10 della classifica." },
-  popular: { id: "popular", label: "Il più scelto", hint: "Il prodotto con più recensioni su Amazon tra i 10." },
+  popular: { id: "popular", label: "Il più scelto", hint: "Il prodotto più scelto dagli acquirenti su Amazon tra i 10." },
   loved: { id: "loved", label: "Il più apprezzato", hint: "La valutazione media più alta tra i 10, a parità di affidabilità." },
 } satisfies Record<string, Badge>;
 
@@ -44,7 +44,9 @@ export function assignBadges(ranked: RankedProduct[]): Map<string, Badge> {
   const give = (winner: RankedProduct | undefined, badge: Badge) => {
     if (winner && winner.position !== 1 && !out.has(winner.asin)) out.set(winner.asin, badge);
   };
-  give(best(ranked, (p) => p.rating?.count, (a, b) => a > b), BADGES.popular);
+  // "Il più scelto": la classifica vendite Amazon quando c'è (dalle API), altrimenti il numero di recensioni.
+  const bySales = best(ranked, (p) => p.amazon?.salesRank, (a, b) => a < b);
+  give(bySales ?? best(ranked, (p) => p.rating?.count, (a, b) => a > b), BADGES.popular);
   give(best(ranked, (p) => p.breakdown.adjustedRating, (a, b) => a > b), BADGES.loved);
   give(best(ranked, (p) => p.price?.value, (a, b) => a < b), BADGES.cheap);
   // Per ultimo, il rapporto qualità/prezzo: punteggio diviso per la radice del prezzo relativo,

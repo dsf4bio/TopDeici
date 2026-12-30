@@ -16,7 +16,7 @@ export function GET() {
     "",
     `> ${SITE.name} pubblica classifiche dei 10 migliori prodotti su Amazon.it per quasi 150 categorie, in italiano. ` +
       `Ogni classifica segue criteri pubblici: niente prodotti sponsorizzati, valutazione media di almeno ${String(RANKING.minRating).replace(".", ",")} stelle, ` +
-      `più di ${RANKING.minReviewsFloor - 1} recensioni, prezzo da ${RANKING.minPrice} euro in su, un solo modello per prodotto.`,
+      `prezzo da ${RANKING.minPrice} euro in su, un solo modello per prodotto.`,
     "",
     "Ogni pagina di classifica contiene: i 10 prodotti in ordine, un riepilogo \"In breve\" (il migliore, il più scelto, il più economico, " +
       "il miglior rapporto qualità/prezzo), gli aspetti più apprezzati e più criticati nelle recensioni degli acquirenti, una tabella di " +

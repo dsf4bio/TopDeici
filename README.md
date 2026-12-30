@@ -59,8 +59,9 @@ templates/                   modello CSV per l'import
 
 Tutto in `src/lib/ranking.ts`, parametri in `src/lib/config.ts`, spiegazione pubblica in `/metodologia`.
 
-1. **Requisiti minimi**: prezzo ≥ 25 €, valutazione **≥ 4,4**, più di 100 recensioni (o soglia fissa per categoria,
-   `minReviews` in `categorie.ts`), dati verificati negli ultimi 90 giorni.
+1. **Requisiti minimi**: prezzo ≥ 25 €, valutazione **≥ 4 stelle** (filtro delle API Amazon, o stelle rilevate a mano),
+   prodotto disponibile, dati aggiornati negli ultimi 90 giorni. Nessuna soglia di recensioni (facoltativa per categoria
+   con `minReviews`). `requireVerifiedRating` in `config.ts` permette di richiedere stelle e recensioni verificate.
 2. **Media bayesiana**: le valutazioni con poche recensioni vengono avvicinate alla media della categoria.
 3. **Punteggio 0–100**: 55% valutazione corretta, 30% volume recensioni (scala logaritmica), 15% giudizio editoriale
    (`editorialScore` 0–1 nel file prodotto).
@@ -99,8 +100,8 @@ disponibili), li ordina e salva i candidati in `data/prodotti/`. Non gira da sol
 (workflow "Aggiorna classifiche Amazon", modo `popola`). Le parole chiave e il reparto Amazon di ogni categoria sono in
 `src/content/categorie.ts` (`SEARCH`) e `src/content/categorie-nuove.ts` (`EXTRA_SEARCH`).
 
-Stelle e recensioni: lo script chiede ad Amazon il campo `customerReviews`. Se l'account lo riceve vengono salvate con
-fonte `api`; altrimenti valgono quelle inserite con l'import CSV.
+Stelle e recensioni: le API non le restituiscono (`customerReviews` è vuoto). Valgono il filtro "almeno 4 stelle",
+l'ordine della ricerca per recensioni e la classifica vendite; stelle inserite con l'import CSV, se ci sono, hanno la precedenza.
 
 ### 2. Aggiornamento automatico da Amazon (immagini, prezzi, disponibilità)
 

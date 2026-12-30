@@ -24,8 +24,8 @@ export default function AffiliatePage() {
       </ul>
       <h2>Perché non influenzano le classifiche</h2>
       <p>
-        Le posizioni sono calcolate con la formula pubblicata nella pagina Metodologia, a partire da prezzo, valutazioni e numero
-        di recensioni. La commissione che Amazon riconosce per un prodotto non è tra i dati usati nel calcolo.
+        Le posizioni sono calcolate con la formula pubblicata nella pagina Metodologia, a partire da prezzo, valutazioni degli
+        acquirenti e popolarità su Amazon. La commissione che Amazon riconosce per un prodotto non è tra i dati usati nel calcolo.
       </p>
       <h2>Prezzi e disponibilità</h2>
       <p>

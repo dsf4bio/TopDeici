@@ -57,7 +57,8 @@ export function rankCategory(
     else if (p.price && p.price.value < RANKING.minPrice) exclude(p, "prezzo-basso");
     else if (p.price && !editorialOnly && isStale(p.price.checkedAt, now, maxAge)) exclude(p, "dati-scaduti");
     else if (editorialOnly) curated.push(p);
-    else if (p.rating) {
+    // Stelle rilevate a mano ma scadute: se ci sono i segnali freschi delle API si usano quelli.
+    else if (p.rating && !(p.amazon && isStale(p.rating.checkedAt, now, maxAge))) {
       if (!(p.rating.average >= RANKING.minRating)) exclude(p, "valutazione-bassa");
       else if (isStale(p.rating.checkedAt, now, maxAge)) exclude(p, "dati-scaduti");
       else withRating.push(p);

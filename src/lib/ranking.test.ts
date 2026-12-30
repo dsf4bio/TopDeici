@@ -30,7 +30,7 @@ test("esclude chi non rispetta i requisiti minimi", () => {
   const products = [
     ok,
     fake({ price: 24.99 }),
-    fake({ rating: 4.3 }), // sotto 4,4 stelle
+    fake({ rating: 3.9 }), // sotto 4 stelle
     fake({ checkedAt: "2026-08-01T00:00:00Z" }),
     fake({ active: false }),
     { ...fake(), price: undefined },
@@ -44,7 +44,7 @@ test("esclude chi non rispetta i requisiti minimi", () => {
 });
 
 test("non riempie la classifica con prodotti non idonei", () => {
-  const products = [fake(), fake(), fake({ rating: 4.3 }), fake({ price: 10 })];
+  const products = [fake(), fake(), fake({ rating: 3.9 }), fake({ price: 10 })];
   assert.equal(rankCategory(products, {}, NOW, { requireVerifiedRating: false }).ranked.length, 2);
 });
 
@@ -56,12 +56,13 @@ test("al massimo 10 posizioni, con posizione 1..10", () => {
   assert.equal(r.excluded.filter((e) => e.reason === "fuori-classifica").length, 4);
 });
 
-test("poche recensioni rispetto alla categoria escludono il prodotto", () => {
-  const few = fake({ rating: 4.9, count: 100 }); // servono più di 100 recensioni
+test("nessuna soglia di recensioni di default, ma una categoria può averne una (minReviews)", () => {
+  const few = fake({ rating: 4.9, count: 100 });
   const products = [few, fake({ count: 5000 }), fake({ count: 6000 }), fake({ count: 7000 })];
-  const r = rankCategory(products, {}, NOW, { requireVerifiedRating: false });
-  assert.equal(r.thresholds.minReviews, 101);
-  assert.equal(r.excluded.find((e) => e.product.asin === few.asin)?.reason, "poche-recensioni");
+  const free = rankCategory(products, {}, NOW, { requireVerifiedRating: false });
+  assert.ok(free.ranked.some((p) => p.asin === few.asin));
+  const strict = rankCategory(products, { minReviews: 101 }, NOW, { requireVerifiedRating: false });
+  assert.equal(strict.excluded.find((e) => e.product.asin === few.asin)?.reason, "poche-recensioni");
 });
 
 test("la media bayesiana premia valutazioni solide su molti voti", () => {
@@ -126,8 +127,17 @@ test("classifica della redazione con soli link e posizioni", () => {
   assert.deepEqual(r.ranked.map((p) => p.editorialRank), [1, 2, 3]);
 });
 
-test("di default servono stelle e recensioni verificate: i soli segnali API non bastano", () => {
-  const r = rankCategory([fromApi(1), fromApi(2)], {}, NOW);
+test("con requireVerifiedRating i soli segnali API non bastano", () => {
+  const r = rankCategory([fromApi(1), fromApi(2)], {}, NOW, { requireVerifiedRating: true });
   assert.equal(r.ranked.length, 0);
   assert.ok(r.excluded.every((e) => e.reason === "valutazione-mancante"));
+});
+
+test("stelle rilevate a mano ma scadute: valgono i segnali freschi delle API", () => {
+  const old = "2026-08-01T00:00:00Z";
+  const p = fromApi(1, { rating: { average: 4.6, count: 900, checkedAt: old, source: "manual" } });
+  const solo = { ...fromApi(2), amazon: undefined, rating: { average: 4.6, count: 900, checkedAt: old, source: "manual" as const } };
+  const r = rankCategory([p, solo], {}, NOW);
+  assert.deepEqual(r.ranked.map((x) => x.asin), [p.asin]);
+  assert.equal(r.excluded[0]!.reason, "dati-scaduti");
 });

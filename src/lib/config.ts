@@ -16,15 +16,15 @@ export const SITE = {
 export const RANKING = {
   /** Prezzo minimo per entrare in classifica, in euro. */
   minPrice: 25,
-  /** Valutazione media minima (inclusa). */
-  minRating: 4.4,
+  /** Valutazione media minima (inclusa): 4 stelle, lo stesso filtro che usano le API Amazon. */
+  minRating: 4,
   /**
-   * true: entrano in classifica solo prodotti con stelle e numero di recensioni verificati (dalle API o dalla redazione),
-   * come promette il sito. I soli segnali delle API ("almeno 4 stelle", senza numero di recensioni) non bastano.
+   * false: bastano i segnali delle API Amazon (almeno 4 stelle, ordine per recensioni, classifica vendite).
+   * true: entrerebbero solo prodotti con stelle e numero di recensioni verificati uno per uno.
    */
-  requireVerifiedRating: true,
-  /** Recensioni minime: più di 100. */
-  minReviewsFloor: 101,
+  requireVerifiedRating: false,
+  /** Recensioni minime per i prodotti con numero di recensioni noto: nessuna soglia (il sito non promette un numero). */
+  minReviewsFloor: 0,
   /** Soglia relativa: almeno questa frazione della mediana delle recensioni dei candidati. */
   minReviewsShareOfMedian: 0,
   /** Dati di valutazione più vecchi di così escludono il prodotto finché non vengono riverificati. */

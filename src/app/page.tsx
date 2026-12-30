@@ -9,7 +9,7 @@ export const revalidate = 3600; // 1 ora: i prezzi più vecchi di 24 ore sparisc
 export const metadata = pageMetadata({
   title: "TopDieci — I 10 migliori prodotti su Amazon.it per ogni categoria",
   description:
-    "Le classifiche dei 10 migliori prodotti su Amazon.it per quasi 150 categorie, senza annunci sponsorizzati né doppioni: solo articoli con almeno 4,4 stelle e più di 100 recensioni, con guida all'acquisto e confronto.",
+    "Le classifiche dei 10 migliori prodotti su Amazon.it per quasi 150 categorie, senza annunci sponsorizzati né doppioni: solo articoli con almeno 4 stelle su 5, con guida all'acquisto e confronto.",
   path: "/",
   absoluteTitle: true,
 });
@@ -72,7 +72,7 @@ export default function HomePage() {
             </li>
             <li>
               <strong>Solo prodotti promossi da chi li ha comprati</strong>
-              <span>Almeno 4,4 stelle su 5 e più di 100 recensioni: niente scommesse su articoli appena usciti o poco provati.</span>
+              <span>Almeno 4 stelle su 5 nelle valutazioni degli acquirenti: niente prodotti bocciati da chi li ha comprati.</span>
             </li>
             <li>
               <strong>Niente doppioni, ricambi o articoli fuori tema</strong>
@@ -105,9 +105,9 @@ export default function HomePage() {
               <span role="cell">Esclusi</span>
             </div>
             <div className="vs-row" role="row">
-              <span role="rowheader">Prodotti con poche recensioni</span>
+              <span role="rowheader">Prodotti con valutazioni basse</span>
               <span role="cell">Spesso in prima pagina</span>
-              <span role="cell">Esclusi (minimo 100)</span>
+              <span role="cell">Esclusi (minimo 4 stelle)</span>
             </div>
             <div className="vs-row" role="row">
               <span role="rowheader">Come scegliere tra i modelli</span>
