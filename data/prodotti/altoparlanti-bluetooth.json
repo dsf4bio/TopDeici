@@ -7,7 +7,7 @@
     "price": {
       "value": 135.01,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -38,19 +38,19 @@
     "priceHistory": [
       {
         "value": 135.01,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "JBL Charge 5",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 15463,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "salesRank": 15465,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -61,7 +61,7 @@
     "price": {
       "value": 38.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -92,12 +92,12 @@
     "priceHistory": [
       {
         "value": 38.98,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 44.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -110,13 +110,13 @@
     "price": {
       "value": 184.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Leggendario suono JBL Pro: sperimenta un audio sorprendentemente ricco e bassi potenti dal compatto JBL Clip 4.",
@@ -124,6 +124,12 @@
       "IP67 impermeabile e antipolvere: perfetto per le avventure all'aria aperta, dalla piscina al parco.",
       "10 ore di riproduzione: goditi musica di lunga durata con fino a 10 ore di riproduzione continua.",
       "Elegante e durevole: stile audace con tessuti colorati e dettagli espressivi, costruito per resistere agli elementi."
+    ],
+    "priceHistory": [
+      {
+        "value": 184.39,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -134,7 +140,7 @@
     "price": {
       "value": 90.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -167,7 +173,7 @@
     "priceHistory": [
       {
         "value": 90.72,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -179,7 +185,7 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -210,12 +216,12 @@
     "priceHistory": [
       {
         "value": 31.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -224,9 +230,9 @@
     "title": "JBL Go 4 - Altoparlante Bluetooth ultra portatile",
     "brand": "JBL",
     "price": {
-      "value": 44.5,
+      "value": 44.55,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -245,8 +251,8 @@
     ],
     "priceHistory": [
       {
-        "value": 44.5,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 44.55,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -258,7 +264,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -289,12 +295,12 @@
     "priceHistory": [
       {
         "value": 99.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 129.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -305,7 +311,7 @@
     "price": {
       "value": 47.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -336,7 +342,7 @@
     "priceHistory": [
       {
         "value": 47.72,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -348,7 +354,7 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -379,19 +385,19 @@
     "priceHistory": [
       {
         "value": 149,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "JBLCHARGE6BLK",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 700,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "salesRank": 699,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -404,14 +410,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 608,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "salesRank": 607,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Cassa bluetooth potente 40 watt con equalizzatore. 3 effetti sonori (modalità EQ): voce, musica e bassi. Commutabili con un solo clic. Che tu cerchi bassi martellanti nella dance o chiarezza vocale nel pop, troverai l'ascolto più adatto alle tue esigenze",
@@ -419,6 +425,12 @@
       "Connessione wireless. La connessione bluetooth è veloce e stabile. RIENOK S1 Pro bluetooth speaker può collegarsi a dispositivi finali che supportano la connessione Bluetooth, come telefoni cellulari e tablet abilitati alla tecnologia bluetooth",
       "Connettività. Speaker bluetooth supporta l'inserimento di cavi ausiliari e di una scheda TF con una capacità massima di 32GB. La scheda TF deve essere in formato FAT/FAT32 e il formato dei file deve essere MP3/WMA/WAV/APE/FLAC. Scheda TF non è inclusa",
       "30 ore di autonomia. Basato sul 30% del volume, solo per riferimento. Il tempo di autonomia effettivo dipende dal volume, dalla sorgente sonora, dal metodo di connessione e dall'accensione della luce RGB. Le luci possono essere spente/accese manualmente"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -431,14 +443,14 @@
     "price": {
       "value": 98.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 102380,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "salesRank": 103413,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SUONO JBL ORIGINAL PRO RICCO: Il leggendario suono JBL signature offre un audio sorprendentemente potente e bassi incisivi, nonostante le dimensioni ridotte di Clip 4.",
@@ -446,6 +458,12 @@
       "10 ORE DI AUTONOMIA: Non preoccuparti della ricarica della batteria. Clip 4 ti offre fino a 10 ore di riproduzione con una singola carica.",
       "STREAMING BLUETOOTH WIRELESS: Trasmetti musica senza fili dal tuo telefono, tablet o qualsiasi altro dispositivo abilitato al Bluetooth.",
       "IP67 IMPERMEABILE E RESISTENTE ALLA POLVERE: In piscina. Al parco. Sotto la doccia. JBL Clip 4 è completamente impermeabile e resistente alla polvere, così puoi portare il tuo diffusore ovunque."
+    ],
+    "priceHistory": [
+      {
+        "value": 98.84,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -458,16 +476,22 @@
     "price": {
       "value": 240.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Amplifica la tua esperienza di ascolto a livelli epici"
+    ],
+    "priceHistory": [
+      {
+        "value": 240.37,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -480,20 +504,26 @@
     "price": {
       "value": 232.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 214631,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "salesRank": 215593,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Per un suono grande, indipendentemente da ciò che ascolti",
       "Mantieni viva la tua colonna sonora fino a 22 ore",
       "Permette anche loro di sdraiarsi su un tavolo",
       "Numero di modello: 1"
+    ],
+    "priceHistory": [
+      {
+        "value": 232.22,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -506,14 +536,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 271,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Prendi e vai: Il compatto JBL Go 5 sta nel palmo della mano ma offre il leggendario suono JBL con dettagli nitidi e bassi ricchi, con una potenza in uscita di 4,8 W RMS e una risposta in frequenza di 87 Hz–20 kHz (−6 dB).",
@@ -521,7 +551,17 @@
       "Playtime Boost: Fino a 8 ore di riproduzione più 2 ore extra con Playtime Boost, per sfruttare al massimo ogni ricarica.",
       "Tutte le protezioni: Giornate in spiaggia, pioggia improvvisa o piccole cadute non sono un problema. Con protezione IP68 impermeabile e antipolvere e una struttura resistente agli urti, JBL Go 5 continua a suonare.",
       "Connettività: Avvicina due Go 5 con AirTouch per uno stereo immediato oppure collegali ad altri speaker JBL compatibili Auracast per un volume ancora più alto. *Associazione AirTouch non disponibile con Go 4."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0D6WD2QSQ",
@@ -533,14 +573,14 @@
     "price": {
       "value": 99.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 784,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LA MUSICA CHIAMA: l'altoparlante stereo bluetooth e portatile potente Bose SoundLink Flex (2ª Gen) assicura un suono potente e avvolgente in un formato super compatto, ideale per ascoltare musica e condividere momenti speciali ovunque ti trovi",
@@ -548,7 +588,17 @@
       "PERFETTAMENTE PORTATILE, CON UN’AUTONOMIA DELLA BATTERIA ECCEZIONALE: lo speaker portatile Bluetooth Bose, così compatto che sta in una mano o agganciato a una borsa con l'apposito passante, offre 12 ore di autonomia* per il massimo divertimento",
       "COLPI? CADUTE? NESSUN PROBLEMA: questo altoparlante portatile stereo Bose con grado di protezione IP67 è impermeabile e a prova di polvere, grazie al corpo robusto rivestito in silicone che lo protegge da cadute, urti e ruggine",
       "MANTIENI LA CONNESSIONE CON L’EVOLUTO BLUETOOTH 5.3: questo altoparlante waterproof da esterno con Bluetooth 5.3 garantisce una connessione stabile fino a 9 m ed è associabile a più dispositivi contemporaneamente grazie alla tecnologia multipoint"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 99.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 179.95,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DXKMXPXW",
@@ -560,22 +610,32 @@
     "price": {
       "value": 97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 903,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
-      "Prolunga il suono: tieni viva la festa con il diffusore portatile senza fili Flip 7, che offre fino a 14 ore di riproduzione con una carica e 2 ore extra con Playtime Boost; adatto per uso interno ed esterno",
+      "Prolunga il suono: tieni viva la festa con il diffusore Flip 7, fino a 14 ore di riproduzione con una carica e 2 ore extra con Playtime Boost; adatto per uso interno ed esterno",
       "Suono audace: goditi bassi definiti anche ad alto volume e alte frequenze nitide grazie al design del tweeter; l'AI Sound Boost assicura prestazioni acustiche ottimali con una minima distorsione",
-      "Per ogni avventura: puoi far cadere l'altoparlante JBL Flip 7 da un metro, portarlo sotto la doccia o esporlo alla polvere, resisterà a tutto senza perdere un colpo, così la festa non si fermerà mai",
-      "Portalo con te: dalle feste in spiaggia alle serate in casa, rendi ogni esperienza memorabile con JBL Flip 7 e potenzia il suono collegandolo a più speaker compatibili con Auracast",
-      "Personalizzabile e portatile: il sistema PushLock offre accessori intercambiabili, permettendoti di agganciare, appendere o trasportare a mano lo speaker; con cinturino da polso e moschettone inclusi"
-    ]
+      "Per ogni avventura: puoi far cadere il JBL Flip 7 da un metro, portarlo sotto la doccia o esporlo alla polvere senza perdere un colpo, così la festa non si ferma mai",
+      "Portalo con te: grande circa quanto una bottiglietta d'acqua, il JBL Flip 7 migliora ogni momento, dalle feste in spiaggia alle serate in casa. Con gli accessori intercambiabili PushLock lo agganci, appendi o porti a mano (cinturino e moschettone inclusi) e lo colleghi a più speaker Auracast",
+      "Articoli consegnati: 1 JBL Flip 7, 1 moschettone, 1 guida di avvio rapido, 1 scheda di sicurezza e scheda di garanzia. Cavo di ricarica USB-C non incluso — usa qualsiasi adattatore da 5V/3A"
+    ],
+    "priceHistory": [
+      {
+        "value": 97,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08F5BQZL8",
@@ -587,14 +647,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1241,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "salesRank": 1243,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "AUDIO USB POTENTE E AMPLIFICATO| Con driver full range da 2,25\", più grandi e a regolazione personalizzata, Creative Pebble V3 oggi ha un volume più elevato del 50% e offre un audio più ricco e potente, con riproduzione ottimizzata dei bassi. Inoltre, potrai pompare il tuo audio grazie all'interruttore del guadagno incorporato per ottenere un audio amplificato (richiede una porta USB-C o USB-A da 10W), e a una potenza acustica da 8W RMS e potenza di picco fino a 16W",
@@ -602,6 +662,12 @@
       "ALTOPARLANTE PLUG AND PLAY CON USB-C 2.0 | Creative Pebble V3 offre una connettività agevole e senza problemi con presenza minima di cavi: un solo cavo USB-C e nessun cavo audio da 3,5 mm, per avere una scrivania ordinata e priva di fastidiosi grovigli di cavi. Utilizzato con le nuove porte USB-C integrate nei PC di ultima generazione, Pebble V3 assorbe potenza in modo più efficiente per creare un audio USB più potente. Forniamo per comodità anche un adattatore da USB-C a USB-A",
       "SI CONNETTE ANCHE TRAMITE BLUETOOTH 5.0 O INGRESSO AUDIO DA 3,5 MM | È possibile riprodurre musica in wireless tramite Bluetooth 5.0! Perfetto per i momenti di relax, sdraiati sul letto a smaltire le fatiche della giornata. Per l’appaiamento, basta premere il pulsante Bluetooth su Creative Pebble V3 e connettere il tuo dispositivo mobile! Il jack AUX-in da 3,5 mm in dotazione garantisce compatibilità universale con tutti i dispositivi audio analogici. (cavo AUX-in non incluso)",
       "DESIGN MODERNO E MINIMALISTA CON DRIVER INCLINATI A 45° | Gli altoparlanti Creative Pebble V3 si inseriscono perfettamente in ogni ambiente domestico e lavorativo: la loro compattezza li rende perfetti per ogni scrivania. Abbiamo dotato Creative Pebble V3 di un cavo più lungo tra altoparlante destro e sinistro, per consentire maggiore flessibilità nella loro collocazione, e mantenuto l'inclinazione a 45° dei driver, così da indirizzare l'audio verso le orecchie"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -614,14 +680,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 4120,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "salesRank": 4122,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Qualità Sonora di Alta Qualità da 25W e Connessione Bluetooth 5.4 Stabile】:Cassa dotata di un altoparlante magnetico esterno da 52mm, la cassa bluetooth potente riproduce un suono chiaro, ricco e coinvolgente. Grazie alla tecnologia Bluetooth 5.4, la connessione rimane stabile fino a 15 metri di distanza, con un ritardo audio di soli 0,3 ms, compatibile con dispositivi iOS e Android. Il microfono integrato elimina problemi di sincronizzazione e interruzioni. Con un rapporto segnale-rumore di 80 dB, riduce al minimo i disturbi e garantisce un’esperienza audio impeccabile.",
@@ -629,7 +695,17 @@
       "【2 Modalità EQ e 5 Effetti Luminosi RGB】: Cassa bluetooth sono disponibili 2 modalità EQ preimpostate. La modalità EQ Bass Boost potenzia i bassi profondi, ideale per rock ed elettronica. La modalità EQ Vocale ottimizza la chiarezza della voce e riduce i rumori esterni, perfetta per uso all’aperto. Inoltre, la speaker bluetooth è dotata di 5 effetti di luce RGB che creano un’atmosfera dinamica e accogliente, perfetta per feste e momenti di relax.",
       "【IPX7 Impermeabile e Portatile】: Altoparlanti presenta una struttura sigillata e materiali resistenti alle cadute che proteggono i componenti interni dai danni anche immersi a una profondità di 1 metro per 30 minuti. Perfetto per campeggio, spiaggia e escursioni. La resistenza all'acqua IPX7 resiste a pioggia, schizzi e brevi immersioni nell'acqua. Con dimensioni compatte (105*82*80mm) e un peso di 730g, gli speaker bluetooth portatili possono essere facilmente trasportati in movimento, permettendo alla musica di essere sempre con te.",
       "【Regalo Ideale】: Grazie al suo design elegante e alle sue ricche funzionalità, l' M17 cassa bluetooth portatile è il regalo perfetto per amici, familiari o colleghi, adatto a varie occasioni (compleanni, Natale, anniversari). Supporta inoltre la scheda TF (supporta solo memoria fino a 32G) e l'interfaccia AUX, potendo essere utilizzato anche su dispositivi senza Bluetooth."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 35.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09B8X9RGM",
@@ -641,14 +717,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:04.216Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 2,
-      "checkedAt": "2026-12-30T12:15:04.216Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SUONO RICCO E AVVOLGENTE: goditi un’esperienza audio migliorata con voci più nitide e bassi più profondi per un’esperienza Echo Dot immersiva.",
@@ -656,6 +732,12 @@
       "FELICE DI AIUTARTI: chiedi ad Alexa le previsioni del tempo, di impostare dei timer, di rispondere alle tue domande o semplicemente raccontarti barzellette.",
       "LA TUA CASA, GESTITA IN TUTTA COMODITÀ: controlla con la voce i dispositivi per Casa Intelligente compatibili e crea routine che si attivano grazie ai sensori integrati di movimento o di temperatura interna.",
       "MIGLIORI INSIEME: sincronizza più dispositivi Echo compatibili o associa Fire TV per la massima esperienza visiva."
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {

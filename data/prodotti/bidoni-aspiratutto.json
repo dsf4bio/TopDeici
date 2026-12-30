@@ -9,14 +9,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 123,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Caratteristiche tecniche: gli aspiratori solidi-liquidi Kärcher sono indicati per aspirare sporco solido e liquido intenso in aree esterne, terrazzi e giardini, garage e all'interno della casa. Adatti per la pulizia degli interni auto grazie agli accessori dedicati e alle bocchette multifunzione. Dotati di fusto in plastica robusta da 12 litri, cavo elettrico da 4 m e tubo di aspirazione da 1,8 m.",
@@ -24,7 +24,17 @@
       "Filtro a cartuccia: Facile da montare e con gancio a rotazione che non necessita di ulteriori elementi di bloccaggio. Possibilità di aspirare liquidi senza cambiare il filtro. Sacchetto in tessuto non tessuto resistente, antistrappo, con un alto grado di ritenzione della polvere e dura tre volte di più rispetto ai normali sacchetti in carta.",
       "Tutti gli accessori sono riposti in modo compatto: il tubo di aspirazione può essere agganciato alla testa del WD, gli accessori riposti nel Vano porta accessori e il cavo sul porta cavo integrato. E' disponibile anche una posizione parking per le pause dal lavoro.",
       "Nella confezione: WD 2 Plus V-12/4/18/C, 1 Filtro a Cartuccia, 1 Sacchetto in tessuto non tessuto, 1 Bocchetta per pavimenti, 1 Bocchetta per fessure, Tubo di Aspirazione 1,8m con impugnatura, Tubo Rigido di Aspirazione in Plastica, Rotelle."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 75.5,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C468TYML",
@@ -36,14 +46,14 @@
     "price": {
       "value": 59.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 221,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Vuoto di solidi e liquidi di grande potenza con serbatoio metallico per aspirare tutti i tipi di sporcizia, compresi i liquidi, di qualsiasi angolo della tua casa.",
@@ -51,7 +61,17 @@
       "Doppio sistema di filtraggio che filtra l'acqua e purifica l'aria mantenendo efficacemente una grande percentuale di allergeni. Include la funzione di soffiaggio del sistema di soffiaggio",
       "Ottimo raggio d'azione con più di 5 metri che con il suo sistema di supporto accessorio lo rendono un prodotto facile da usare",
       "Include 4 accessori per pulire efficacemente qualsiasi superficie."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08C34L9X2",
@@ -61,16 +81,16 @@
     "model": "VQ1530SFDC-03",
     "image": "https://m.media-amazon.com/images/I/41T-WQvzj6L._SL500_.jpg",
     "price": {
-      "value": 106.31,
+      "value": 106.42,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1688,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "salesRank": 1687,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ASPIRAZIONI A UMIDO E A SECCO - Filtro a cartuccia disponibile per raccogliere sporco secco arido direttemente nell bidone o nell sachetto per la polvere opzionale o filtrante di Schiuma per smaltimento igienico",
@@ -78,6 +98,12 @@
       "DOPPIA MODALITÀ - puoi cambiare tra tappetto e pavimento.",
       "CONSTRUZIONE PESANTE - acciaio inossidabile e una maniglia per controllare il currente d'aria e un plug per lo smaltimento sicuro dei liquidi",
       "PRESTAZIONI DI SOFFIAGGIO - inserendo il tubo di aspirazione nella porta di uscita il cui viene convertito in vuoto in una potente ventola."
+    ],
+    "priceHistory": [
+      {
+        "value": 106.42,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -90,14 +116,14 @@
     "price": {
       "value": 96.41,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 219764,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "salesRank": 220499,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Capacità vano raccolta 17 L (plastica dura)",
@@ -105,6 +131,12 @@
       "Filtro a cartuccia che permette di aspirare sia solidi che liquidi senza essere sostituito",
       "Impugnatura estraibile che permette la facile montatura di tutti gli accessori",
       "Due tubi d'aspirazione inclusi: uno normale da 2 m e uno rigido da 0.5 m"
+    ],
+    "priceHistory": [
+      {
+        "value": 96.41,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -117,14 +149,14 @@
     "price": {
       "value": 109.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 2395,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Aspiratore per solidi e liquidi molto potente, dotato anche di funzione soffiante, con fusto raccolta in acciaio inossidabile robusto e resistente",
@@ -132,6 +164,12 @@
       "Tappo di scarico liquidi per svuotamento fusto",
       "Presa per elettroutensili integrata con avvio automatico START/STOP",
       "Potenza assorbita (kW) 1,6; Depressione (mbar) 190; Aria aspirata (l/s) 37; Capacità fusto (l) 30; Lunghezza cavo di alimentazione (m) 5; Diametro tubi aspirazione (mm) 35"
+    ],
+    "priceHistory": [
+      {
+        "value": 109.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -144,14 +182,14 @@
     "price": {
       "value": 39.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 988,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Aspirapolvere solidi e liquidi ad alta potenza con serbatoio in plastica per aspirare tutti i tipi di sporco, inclusi liquidi, da qualsiasi angolo della tua casa.",
@@ -159,7 +197,17 @@
       "Sistema a doppio filtraggio che filtra l'acqua e purifica l'aria trattenendo efficacemente una grande percentuale di allergeni. Include la funzione soffiante Blowing System.",
       "Ampio raggio d'azione con oltre 5 metri e porta accessori per poter pulire il più comodo fino all'ultimo angolo.",
       "Include 4 accessori per pulire efficacemente qualsiasi superficie."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 43.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00BLZVL7E",
@@ -171,14 +219,14 @@
     "price": {
       "value": 282.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 398046,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "salesRank": 400139,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Con una potenza di 1.150 Watt, l’aspirapolvere per liquidi e solidi Einhell TE-VC 2230 SA offre un’elevata potenza di aspirazione di 220 mbar.",
@@ -186,6 +234,12 @@
       "Angoli difficili da raggiungere, mobili ingombranti o il sistema di ventilazione dell’auto: grazie all’attacco di soffiaggio, i fastidiosi «angoli morti» vengono liberati dalla polvere rapidamente.",
       "I pavimenti lisci e i tessuti possono essere puliti a fondo, fino in profondità nelle fibre, con l’aspirazione a secco.",
       "Un regolatore di flusso d’aria è posizionato direttamente sull’impugnatura per un comodo utilizzo. Sul corpo dell’apparecchio è presente una presa di alimentazione automatica."
+    ],
+    "priceHistory": [
+      {
+        "value": 282.97,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -198,14 +252,14 @@
     "price": {
       "value": 55.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 4473,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Attacco di soffiaggio per soffiare aria in punti difficilmente accessibili",
@@ -213,7 +267,17 @@
       "Inclusa grande bocchetta combinata per pavimenti lisci o rivestiti in moquette e bocchetta per giunzioni",
       "Incluso adattatore per un flusso d’aria ottimale",
       "Incluso filtro in espanso per l’aspirazione di liquidi e sacco di raccolta dello sporco in carta"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 55.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 62.95,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B06Y2T25P5",
@@ -225,14 +289,14 @@
     "price": {
       "value": 119.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 2904,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Bidone aspiratutto per solidi e liquidi potente dotato di funzione soffiante, con fusto raccolta in acciaio inossidabile robusto e resistente, e adatto sia ad ambienti domestici che professionali come cantieri edili, ambiti industriali, automotive",
@@ -240,6 +304,12 @@
       "Accessori inclusi: 1 tubo di aspirazione flessibile e resistente alla torsione lungo 2 m; 2 tubi di aspirazione in metallo lunghi 47 cm; 1 spazzola per pavimenti per solidi e liquidi; 1 bocchetta per fessure",
       "Presa per elettroutensili integrata con avvio automatico start/stop: l'aspiratore è in grado di rilevare quando l'elettroutensile viene azionato ed avvia l'aspirazione immediatamente, per catturare la polvere prodotta",
       "Tappo di scarico liquidi per facile svuotamento del fusto"
+    ],
+    "priceHistory": [
+      {
+        "value": 119.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -252,14 +322,14 @@
     "price": {
       "value": 44.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 34354,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "salesRank": 34389,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Serbatoio capiente da 30 litri: struttura ampia e robusta ideale per utilizzi intensivi, riducendo la frequenza di svuotamento durante le operazioni di pulizia.",
@@ -267,6 +337,12 @@
       "Utilizzo versatile solidi/liquidi: soluzione multifunzione adatta sia per ambienti asciutti che bagnati, perfetta per officine, garage, cantieri e spazi domestici.",
       "Sistema filtrante efficiente: dotato di filtri edicati per diverse tipologie di sporco, facilmente intercambiabili per mantenere elevate prestazioni nel tempo.",
       "Accessori completi inclusi: fornito con tubo flessibile, prolunghe e bocchette specifiche per raggiungere anche angoli difficili e superfici diverse."
+    ],
+    "priceHistory": [
+      {
+        "value": 44.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -279,14 +355,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 21851,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "salesRank": 21853,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "POTENTE MOTORE BYPASS DA 1200 W – Il motore bypass da 1200 W genera 200 Watt di potenza dell'aria per l’aspirazione e l'estrazione sia a umido che a secco. Perfetto per la casa, il garage e il lavoro.",
@@ -294,6 +370,12 @@
       "COMPATTO E PORTATILE - Il serbatoio di raccolta da 23Litri è in polimero resistente agli urti e può gestire anche i compiti più difficili. Compatto, leggero e portatile, è completo di maniglia pieghevole per il trasporto.",
       "ESTRAZIONE DI LIQUIDI E SOLIDI – Aspirare sia i detriti liquidi che quelli solidi. L'aspirapolvere multiuso può affrontare qualsiasi cosa, dalla polvere ai detriti più grandi, dalle perdite d’acqua anche sporca.",
       "PORTATA DI LAVORO DI 13 m - Il cavo di alimentazione extra lungo da 10 m ti dà la libertà di muoverti senza che sia scollegato dalla presa di corrente."
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -306,20 +388,26 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 9240,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "salesRank": 9242,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "POTENTE MOTORE BYPASS DA 1250 W – Il motore bypass da 1250 W genera 200 Watt di potenza dell'aria per l’aspirazione e l'estrazione sia a umido che a secco. Perfetto per la casa, il garage e il lavoro.",
       "SOFFIATORE AD ALTE PRESTAZIONI 2 in 1 - Passa da un versatile aspirapolvere e aspiraliquidi ad un potente soffiatore da giardino portatile con la semplice pressione di un pulsante.",
       "COMPATTO E PORTATILE - Il serbatoio di raccolta da 20Litri è in polimero resistente agli urti e può gestire anche i compiti più difficili. Compatto, leggero e portatile, è completo di maniglia pieghevole per il trasporto.",
       "ESTRAZIONE DI LIQUIDI E SOLIDI – Aspirare sia i detriti liquidi che quelli solidi. L'aspirapolvere multiuso può affrontare qualsiasi cosa, dalla polvere ai detriti più grandi, dalle perdite d’acqua anche sporca."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -332,14 +420,14 @@
     "price": {
       "value": 39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:26.067Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 13154,
-      "checkedAt": "2026-12-30T12:37:26.067Z"
+      "salesRank": 13157,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MATERIALI - Aspiratore compatto progettato con struttura robusta e resistente per garantire affidabilità nelle operazioni di pulizia quotidiana in casa, garage, officina e ambienti di lavoro",
@@ -347,6 +435,12 @@
       "QUALITÀ - Motore da 600W con potenza di aspirazione fino a 15 kPa studiato per assicurare prestazioni efficaci nella raccolta di polvere, sporco e piccoli residui sia asciutti che liquidi",
       "CARATTERISTICHE - Capacità contenitore da 6 litri, filtro a cartuccia integrato, alimentazione 220-240V 50/60Hz, cavo di alimentazione da 2 metri e livello di rumorosità pari a 82 dB",
       "UTILIZZO - Ideale per la pulizia di superfici domestiche, laboratori, officine, garage, automobili e piccoli spazi di lavoro grazie alla sua versatilità e facilità di movimentazione"
+    ],
+    "priceHistory": [
+      {
+        "value": 39,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

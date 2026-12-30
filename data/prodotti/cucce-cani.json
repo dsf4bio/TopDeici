@@ -9,14 +9,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 114,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "La fodera della cuccia per cani è equipaggiata con una robusta cerniera a forma di L. Puoi rimuoverla facilmente e lavarla in lavatrice, eliminando sporco e cattivi odori, per offrire al tuo cane uno spazio di riposo pulito, igienico e confortevole.",
@@ -24,6 +24,12 @@
       "La schiuma è avvolta da una fodera interna impermeabile dedicata, che blocca urina, sporco e polvere impedendo che raggiungano l’imbottitura. Questa membrana interna si pulisce facilmente con un panno umido per mantenere le sue proprietà a lungo termine.",
       "La superficie di riposo è realizzata in velluto olandese poco attaccapelo, così il tuo cane può distendersi liberamente.",
       "Puoi posizionare la cuccia vicino al divano, ai piedi del letto, davanti alla finestra o all’interno della cuccia del tuo cane. Avvertenza importante: La cuccia viene spedita confezionata sottovuoto. Prima del primo utilizzo, stendila e lascia riposare per 24 ore affinché la schiuma recuperi completamente il suo volume."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -35,7 +41,7 @@
     "price": {
       "value": 81.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -64,12 +70,12 @@
     "priceHistory": [
       {
         "value": 81.22,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -81,7 +87,7 @@
     "price": {
       "value": 90.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -110,12 +116,12 @@
     "priceHistory": [
       {
         "value": 90.52,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 118,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -127,7 +133,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -159,15 +165,15 @@
     "priceHistory": [
       {
         "value": 69.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "Orthopedic Dog Sofa13XL-DE",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 429,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 430,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -179,7 +185,7 @@
     "price": {
       "value": 45.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -209,7 +215,7 @@
     "priceHistory": [
       {
         "value": 45.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -222,7 +228,7 @@
     "price": {
       "value": 51.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -253,7 +259,7 @@
     "priceHistory": [
       {
         "value": 51.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "B0P1A",
@@ -261,7 +267,7 @@
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 295,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -273,7 +279,7 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -305,7 +311,7 @@
     "priceHistory": [
       {
         "value": 39.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -319,14 +325,14 @@
     "price": {
       "value": 52.16,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 1851,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MATERIALI DI ALTA QUALITÀ: ① Base in Memory Foam solida per adattarsi perfettamente al corpo del tuo animale domestico per il massimo comfort; Fo Memory Foam con materiale ignifugo; ③ Il materiale inferiore del letto per cani è dotato di supporto in gomma antiscivolo incorporato Fodera interna perfetta per cani anziani con incidenti occasionali; ⑤ Il tessuto offre calore e comfort impareggiabili; ⑥ Il cuscino è grande e soffice, traspirante e di buona resilienza.",
@@ -334,7 +340,17 @@
       "FACILE DA MANTENERE: ① La fodera rimovibile è lavabile in lavatrice, basta rimuovere la fodera, chiusa con cerniera ② Facile da trovare e rimuovere i capelli; ③ Non immergere in acqua per lungo tempo e asciugare in asciugatrice, asciugare meglio.",
       "REGALI: giocattolo squeaker a forma di osso",
       "DIMENSIONE: misura dall'esterno del cuscino 80 x 56 x 18 cm. Zona notte all'interno del cuscino: 61 x 40.5 cm. La base in memory foam 73.5 x 51 x 5 cm. Ideale per cani di piccola e media taglia. Considera attentamente il somatotipo del corpo del cane e le dimensioni del letto."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 52.16,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 67.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FSR5WWJT",
@@ -346,14 +362,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 12681,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 12699,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Funzione di Supporto Ortopedico: la Cuccia per Cani COZY KISS Combina una Schiuma di Comfort Ad Alta Densità con una Schiuma Ortopedica a Nido D'Ape. la Schiuma di Comfort Si Adatta Esattamente alla Silhouette del Corpo e Riduce i Punti di Pressione Locali; la Schiuma a Nido D'Ape Distribuisce il Peso Uniformemente su Tutta la Superficie di Appoggio. Questa Combinazione di Materiali Garantisce un Equilibrio Ottimale tra Morbidezza e Stabilità della Forma. la Struttura Piatta Facilita L'Ingresso e L'Uscita ai Cani Anziani o Affetti da Malattie Articolari, Senza Dover Saltare o Sollevarsi Eccessivamente – un Divano per Cani Ideale per Cani con Mobilità Ridotta",
@@ -361,6 +377,12 @@
       "Sicurezza Certificata: la Copertura in Pelliccia Sintetica Rimovibile di Questa Cuccia per Cani è Certificata OEKO-TEX Standard 100 ed è Stata Esaminata da Istituti di Prova Accreditati per Tutte le Sostanze Nocive per la Salute. il Nucleo in Schiuma Porta il Marchio Certipur-US e Soddisfa Severi Requisiti di Assenza di Inquinanti e di Qualità Dell'Aria. L'Intero Prodotto Soddisfa i Requisiti di Sicurezza Europei CE. con Queste Prestigiose Certificazioni e la Marcatura CE la Cuccia per Cani COZY KISS Soddisfa i Più Rigorosi Standard di Sicurezza Europei – per una Totale Tranquillità a Ogni Utilizzo. Affidati a una Cuccia per Cani Che Soddisfa le Più Alte Esigenze di Sicurezza",
       "Impermeabile e Antiscivolo: un Rivestimento Idrorepellente Interno Impedisce la Penetrazione di Liquidi nel Nucleo in Schiuma e Preserva Così L'Igiene della Superficie di Appoggio di Questo Divano per Cani. il Fondo è Dotato di Gobbe in Gomma Antiscivolo Che Impediscono in Modo Affidabile lo Scivolamento su Pavimenti Lisci. un Robusto Maniglia di Trasporto e una Cerniera di Alta Qualità Facilitano lo Spostamento – la Cuccia per Cani Può Essere Portata Facilmente All'Interno della Casa o in Viaggio. una Cesta per Cani Ben Congegnata per L'Uso Quotidiano",
       "Rimovibile e Lavabile: la Copertura di Questa Cuccia per Cani Si Rimuove Completamente con la Cerniera in Pochi Semplici Passi e Può Essere Lavata in Lavatrice a 30 °C nel Ciclo Delicato; il Nucleo in Schiuma Rimane Asciutto e Conserva la Sua Stabilità. la Cuccia per Cani Viene Consegnata Confezionata Sottovuoto; Dopo L'Apertura è Necessario Prevedere un Tempo di Espansione di 24-48 Ore Finché il Materiale Raggiunge L'Altezza e la Sofficità Definitive. Così il Tuo Divano per Cani Rimane Igienico e Accogliente nel Tempo – una Cuccia per Cani Che Puoi Tenere Pulita Senza Problemi. Scopri le Nostre Ceste per Cani per il Massimo Comfort"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -372,7 +394,7 @@
     "price": {
       "value": 57.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -402,14 +424,14 @@
     "priceHistory": [
       {
         "value": 57.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 793,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 794,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -422,14 +444,14 @@
     "price": {
       "value": 61.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 57997,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 58263,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il bordo rialzato fornisce sicurezza e supporto aggiuntivo per il collo e la testa",
@@ -437,6 +459,12 @@
       "La pelliccia sintetica ultra morbida offre un comfort insuperabile",
       "Rivestimento rimovibile, intercambiabile e lavabile in lavatrice per una pulizia facile e senza problemi",
       "La base impermeabile protegge da incidenti e fuoriuscite"
+    ],
+    "priceHistory": [
+      {
+        "value": 61.37,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -449,14 +477,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 18646,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 18681,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Morbidezza vellutata in similpelle – come un dolce abbraccio】Un rivestimento in similpelle, morbido come il velluto. Dopo una lunga passeggiata, il vostro cane o gatto si rannicchia in questo nido soffice, piega le zampe e si addormenta con un sospiro di soddisfazione. La superficie morbida trattiene un calore confortevole e dona una sensazione di sicurezza assoluta – una carezza per tutti i sensi",
@@ -464,6 +492,12 @@
       "【Protezione completa – pulizia in un istante】Il rivestimento interno impermeabile protegge la schiuma da qualsiasi incidente. Niente perdite, niente disordine. Cerniera, rimuovere la fodera, in lavatrice – fatto. La base antiscivolo garantisce una stabilità perfetta – il vostro compagno può entrare e uscire in qualsiasi momento senza che il letto si muova",
       "【Per tutte le razze – cane o gatto】Disponibile in diverse taglie, dalla mini alla XXL. Che si tratti di un piccolo Chihuahua, di un robusto Labrador o del vostro gatto domestico – ogni animale trova la sua superficie di riposo ideale. Il pratico manico da trasporto rende lo spostamento dal soggiorno al balcone o in auto un gioco da ragazzi",
       "【Dopo il disimballaggio – un po' di pazienza】Lasciate riposare il letto per 24-48 ore affinché la schiuma recuperi la sua forma originale. Consiglio: solo la fodera va in lavatrice – pulite il nucleo solo in superficie per preservare la sua stabilità e il suo supporto duraturo"
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -476,14 +510,14 @@
     "price": {
       "value": 88.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 13677,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 13697,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "STILE MODERNO: Questa cuccia per cani da interni è elegante e raffinata, perfetta anche come complemento d'arredo",
@@ -491,6 +525,12 @@
       "RESISTENTE: La struttura di questo divano per cani è costruita in legno, gommapiuma e velluto (poliestere). Robusta e resistente la cuccia è adatta a cani di piccola taglia, con lunghezza del corpo inferiore a 35 cm e peso inferiore a 10 kg",
       "SOFFICE E CONFORTEVOLE: La base del divanetto per cani è dotata di un comodo materassino imbottito, rimovibile e facile da pulire",
       "DIMENSIONI: Dimensioni generali: 86L x 55P x 33A cm"
+    ],
+    "priceHistory": [
+      {
+        "value": 88.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -503,14 +543,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 433,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 434,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Imbottitura in gommapiuma ondulata: Questo letto per cani è imbottito con gommapiuma ondulata, che offre un buon supporto alle articolazioni del cane, aiuta a distribuire la pressione, ad alleviare i dolori articolari e assicura una buona traspirabilità",
@@ -518,6 +558,12 @@
       "Impermeabile e resistente: Il tessuto di flanella impermeabile limita la penetrazione dei liquidi, mentre il comfort accogliente favorisce un sonno tranquillo. È adatto ai cani anziani o con mobilità ridotta",
       "Fodera rimovibile, facile da pulire: Apri la cerniera invisibile, rimuovi la gommapiuma della base (l’imbottitura dei bordi non è rimovibile), quindi metti la fodera in lavatrice. Niente di più semplice per mantenere uno spazio pulito e igienico",
       "Versatilità e fondo antiscivolo: Che sia in casa, in un canile o in una gabbia, questo cuscino per cani si adatta a tutti gli spazi. Il fondo antiscivolo assicura stabilità su pavimenti o tappeti per un comfort e una sicurezza maggiori"
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -530,14 +576,14 @@
     "price": {
       "value": 45.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 558,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Soporte ortopédico: Disfrute de la combinación perfecta de dos de nuestros tejidos exclusivos. La espuma de alta densidad con memoria alivia la presión y protege las articulaciones, mientras que nuestra espuma tipo huevera distribuye el peso de manera uniforme. Esta mezcla acogedora ofrece un equilibrio óptimo entre suavidad y sujeción. Su mascota descansará plácidamente en un sofá pensado para un sueño reparador.",
@@ -545,6 +591,12 @@
       "Texturas muy suaves en un diseño minimalista versátil: Esta cama espaciosa, fabricada con piel sintética suave (sin materiales de origen animal), asegura un descanso reparador todo el año. Su elegante diseño de pana y sus colores actuales se integran perfectamente en cualquier hogar, aportando un toque minimalista, moderno y llamativo.",
       "Impermeable y fácil cuidado: El forro interior protege contra el agua y derrames de líquidos. La limpieza es sencilla: retire la funda con cremallera en segundos y lávela a máquina para una frescura duradera.",
       "Seguridad y estabilidad: Todas nuestras espumas contienen materiales no tóxicos que cumplen estrictos estándares de salud y seguridad. La base antideslizante, con puntos de goma, proporciona estabilidad, reduce resbalones y ofrece una sujeción estructurada."
+    ],
+    "priceHistory": [
+      {
+        "value": 45.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -556,14 +608,14 @@
     "price": {
       "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 690,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Supporto in schiuma a forma di uovo: Questa cuccia per cani è realizzata in schiuma a forma di uovo, in grado di sostenere delicatamente il corpo del vostro animale domestico. Il suo esclusivo design ondulato distribuisce uniformemente i punti di pressione, riducendo al minimo lo stress sulle ossa e sulle articolazioni, alleviando la pressione articolare e migliorando così la qualità del sonno.",
@@ -571,7 +623,17 @@
       "Facile da pulire: il cuccia per cani è lavabile, rimovibile e facile da pulire. La cerniera a L sul lato scorre facilmente lungo il letto, quindi non è necessario tirare gli angoli. Indipendentemente dalle dimensioni, il rivestimento rimovibile è facilmente lavabile in lavatrice. Lo strato interno impermeabile impedisce all'acqua o ad altri liquidi di penetrare nel letto e nella fodera interna. È sufficiente rimuovere la fodera e lavarla.",
       "Versatile: il cuscino cane può essere utilizzato in molti luoghi. A casa, può essere posizionato sul tappeto o sul divano per tenere compagnia al vostro cane; quando uscite, può essere posizionato dietro il sedile dell'auto per rendere più confortevole il viaggio al vostro cane; durante un picnic, può essere steso sul prato per proteggere le zampe del vostro cane dall'erba bagnata. È molto pratico sia per i viaggi in auto che per l'uso quotidiano.",
       "Diverse taglie: il nostro letto per cani impermeabile e lavabile è disponibile in 7 taglie adatte alla maggior parte dei cani e dei gatti. Ecco la nostra tabella delle taglie per diverse razze di cani: S per i bulldog, M per i corgi, L per gli shiba inu, L-plus per i border collie, XL per gli husky, XL-plus per i golden retriever, XXL per i labrador. Per garantire un maggiore comfort al vostro cane, potete scegliere un letto più grande."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 33.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 38.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FDB2N567",
@@ -583,14 +645,14 @@
     "price": {
       "value": 38.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 897,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 898,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Supporto Ortopedico Delicato: Vedere il tuo cane anziano alzarsi a fatica è straziante. Questa cuccia ortopedica cane con materasso a nido d'ape sostiene dolcemente le articolazioni, regalando riposo ristoratore e risvegli più sereni.",
@@ -598,7 +660,17 @@
       "Il Suo Divano Esclusivo: Perché cerca sempre il tuo divano? Per sicurezza e morbidezza. Con il bordo rialzato stile divano e la superficie in flanella, morbidissima e comoda, questo lettino diventa il suo angolo preferito.",
       "Stabilità e Sicurezza Totale: Il riposo sereno del tuo cane è la tua tranquillità. La base antiscivolo tiene fermo il letto anche quando salta, e l'imbottitura offre un sostegno costante notte dopo notte.",
       "Si Integra con la Tua Casa: Il tuo cane è famiglia. Con linee pulite e colori discreti, questo lettino si fonde naturalmente nell'arredamento. Amare non deve essere rinuncia allo stile, ma comfort ed eleganza per tutti."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 38.69,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 42.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CNLPJ4DM",
@@ -609,7 +681,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -638,19 +710,19 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 31.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "GD035-036",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 998,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 999,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -662,14 +734,14 @@
     "price": {
       "value": 29.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 3690,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 3688,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Supporto Ortopedico che si Adatta: La schiuma viscoelastica ad alta densità si modella delicatamente al corpo del tuo cane, distribuendo il peso in modo uniforme e alleviando la pressione su fianchi, gomiti e articolazioni. Ideale per cani anziani, in convalescenza o per la prevenzione dello stress articolare quotidiano.",
@@ -677,7 +749,17 @@
       "Igiene Totale e Pratica: Dotato di un rivestimento interno impermeabile che protegge l'anima in schiuma da incidenti, versamenti o umidità. Per una pulizia completa, basta rimuovere la fodera sfoderabile e lavarla in lavatrice a freddo. Mantienilo fresco e pulito senza fatica!",
       "Stabilità Totale con Base Antiscivolo: Il design moderno include una base in tessuto antiscivolo che assicura al letto di restare saldamente in posizione su pavimenti in legno, piastrelle o laminato, anche durante i giochi più vivaci.",
       "La Taglia Perfetta per la Tua Casa: Disponibile in dimensioni multiple, questo letto si adatta non solo ai cani di media taglia, ma anche alle razze piccole che amano lo spazio extra o ai cani più grandi che preferiscono raggomitolarsi. Trova la misura ideale per lo spazio del tuo animale domestico."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.77,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 31.34,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CF951HPB",
@@ -689,14 +771,14 @@
     "price": {
       "value": 31.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 538,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 537,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Schiuma ortopedica a nido d'ape: la superficie irregolare della schiuma funziona come un vassoio per uova, distribuendo meglio il peso rispetto a un blocco piatto, ripartendo uniformemente il peso del cane e alleviando la pressione sulle articolazioni per un sonno lungo e ristoratore.",
@@ -704,7 +786,17 @@
       "Traspirante e confortevole: il top in peluche a pelo corto trattiene meno sporco, si lava a fondo ed è delicato sul naso e sulle zampe del cane, rimanendo piacevole al tatto anche nelle calde giornate estive. Uno strato in TPU impermeabile tra la schiuma e il tessuto superiore aiuta a bloccare i piccoli versamenti, mentre il resistente tessuto Oxford sui lati resiste alla maggior parte degli sporchi accidentali.",
       "Base sicura e antiscivolo: la base in Oxford 300D è resistente allo sporco e ai graffi ed è dotata di densi puntini in gomma che mantengono il letto fermo su pavimenti in legno o piastrelle, evitando che il cane scivoli salendo o scendendo.",
       "Taglia XL, 105 x 70 x 8 cm, adatta per cani fino a 35 kg. La spaziosa forma rettangolare offre al cane molto spazio per distendersi e si adatta alle gabbie standard per cani, oppure può essere utilizzata direttamente a terra. Sono disponibili sette taglie, dai cuccioli e gattini ai cani di grossa taglia. Il letto viene spedito sottovuoto, quindi si prega di stenderlo in piano per 24-48 ore prima del primo utilizzo per consentire alla schiuma di espandersi completamente."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 31.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 34.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GJCXNQHH",
@@ -716,14 +808,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 795,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 796,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tissu mélangé de flanelle de haute qualité, résistant et extrêmement doux, idéal pour les chiens de taille moyenne à très grande.",
@@ -731,6 +823,12 @@
       "Bord haut sur trois côtés et base antidérapante pour un sentiment de sécurité ; les contours enveloppants favorisent un sommeil calme et reposant.",
       "Housse amovible à fermeture éclair lavable ; couche intérieure imperméable protège la mousse des salissures et liquides (les côtés imitation lin ne sont pas imperméables).",
       "Design moderne et épuré avec une finition solide, s’intègre parfaitement dans tous les intérieurs et très facile à entretenir."
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -743,14 +841,14 @@
     "price": {
       "value": 56.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 1956,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 1957,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Comodo Ben Imbottito - Questa cuccia ortopedica per cani si adatta alla forma dell'animale, distribuendo il peso, alleviando la pressione sulle articolazioni e mantenendo la sua forma. I bordi rialzati sostengono la testa e il collo per un effetto avvolgente e rassicurante.",
@@ -758,7 +856,17 @@
       "Sfoderabile＆Facile da pulire - Rivestimento completamente sfoderabile (cerniera invisibile): lavabile in lavatrice o a mano. Schiuma e rivestimento vengono consegnati separatamente per evitare pieghe. Puntini antiscivolo sotto la cuccia.",
       "Cuccia Divano per Cani Stile - Non solo solleva la testa del tuo cane favorendo una migliore respirazione e un sonno più riposante, ma aggiunge anche un tocco di eleganza alla tua casa.",
       "Design Resistente - Base impermeabile sotto la superficie morbida per proteggere la schiuma. Cuciture rinforzate per evitare sfilacciamenti. Design solido e resistente."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 56.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GLGB8JG1",
@@ -770,14 +878,14 @@
     "price": {
       "value": 59.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 1254,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "salesRank": 1253,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SUPPORTO EXTRA PER LE ARTICOLAZIONI: Materasso in schiuma a nido d'ape ad alta resilienza, spesso 10 cm, per distribuire il peso, ridurre la pressione sulle articolazioni e sostenere la colonna vertebrale. Ideale per cani anziani e di taglia grande.",
@@ -785,6 +893,12 @@
       "COMPLETAMENTE SFODERABILE E LAVABILE: Rimuovi facilmente la fodera, estraendo le imbottiture dei braccioli e il materasso in schiuma. Basta aprire la cerniera e lavarla per mantenere la cuccia sempre pulita.",
       "PROTEZIONE IMPERMEABILE: Lo strato impermeabile interno protegge l'imbottitura da urina e liquidi, aiutando a mantenere la schiuma asciutta e a preservarne la forma nel tempo.",
       "COMFORT AVVOLGENTE: I bordi rialzati su tutti i lati creano un accogliente effetto nido, offrendo al cane una sensazione di protezione. Ideale per chi ama rannicchiarsi e dormire comodamente."
+    ],
+    "priceHistory": [
+      {
+        "value": 59.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -797,14 +911,14 @@
     "price": {
       "value": 47.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:28:28.891Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
       "salesRank": 1851,
-      "checkedAt": "2026-12-30T12:28:28.891Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MATERIALI DI ALTA QUALITÀ: ① Base in Memory Foam solida per adattarsi perfettamente al corpo del tuo animale domestico per il massimo comfort; Fo Memory Foam con materiale ignifugo; ③ Il materiale inferiore del letto per cani è dotato di supporto in gomma antiscivolo incorporato Fodera interna perfetta per cani anziani con incidenti occasionali; ⑤ Il tessuto offre calore e comfort impareggiabili; ⑥ Il cuscino è grande e soffice, traspirante e di buona resilienza.",
@@ -812,7 +926,17 @@
       "FACILE DA MANTENERE: ① La fodera rimovibile è lavabile in lavatrice, basta rimuovere la fodera, chiusa con cerniera ② Facile da trovare e rimuovere i capelli; ③ Non immergere in acqua per lungo tempo e asciugare in asciugatrice, asciugare meglio.",
       "REGALI: giocattolo squeaker a forma di osso",
       "DIMENSIONE: misura dall'esterno del cuscino 68 x 50 x 15 cm. Zona notte all'interno del cuscino: 51 x 33 cm. La base in memory foam 64.5 x 44 x 5 cm. Ideale per cani di piccola taglia. Considera attentamente il somatotipo del corpo del cane e le dimensioni del letto"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 47.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F3QH8VPP",
@@ -836,13 +960,13 @@
     "price": {
       "value": 71.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 71.62,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

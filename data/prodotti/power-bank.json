@@ -9,14 +9,14 @@
     "price": {
       "value": 29.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 49,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Da INIU – il SAFE Fast Charge Pro Unisciti ai 38 milioni di utenti globali che si fidano di INIU per una ricarica sicura. Utilizziamo solo materiali di altissima qualità, quindi siamo fiduciosi nel offrire una garanzia INIU Care di 3 anni, leader del settore.",
@@ -24,7 +24,17 @@
       "Carica rapida 45W per iPhone 17 e Samsung S25 Con una potenza di uscita fino a 45W, questa power bank supporta PD, QC e altri protocolli di ricarica rapida. Carica il tuo iPhone 17 al 70% in soli 25 minuti e il tuo Samsung S25 Ultra all’80%.",
       "Cavo USB-C integrato, Pronta per partire Non dimenticare mai più il cavo grazie al cavo USB-C integrato – ricarica con la massima comodità.",
       "Ricarica una volta, potenza per una settimana Perfetta per i viaggiatori e gli amanti dell’outdoor, la 20.000mAh ricarica il tuo iPhone 16 fino a 4 volte. Ricarica una volta e vai avanti per una settimana!"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.69,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 36.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CZ9LH53B",
@@ -36,14 +46,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 275,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "20.000 mAh di Pura Energia: Ha la potenza necessaria per ricaricare il tuo iPhone 15 fino a 4 volte o il tuo Samsung S24 a 3,79 volte, rendendolo il power bank perfetto per lunghi viaggi e lunghe giornate.",
@@ -51,6 +61,12 @@
       "Il cavo USB-C integrato da 15,2 cm è comodo e sempre pronto all'uso: estrailo e collegalo direttamente al tuo dispositivo USB-C per iniziare subito la ricarica, a casa, in ufficio o in viaggio.",
       "Sicurezza Avanzata: La tecnologia ActiveShield 2.0 monitora la temperatura più di 3 milioni di volte al giorno e regola la potenza di uscita per garantire una ricarica sicura.",
       "Contenuto della Confezione: Anker Zolo Power Bank (20K, 30W, cavo USB-C integrato), manuale di istruzioni, garanzia di 18 mesi e assistenza clienti."
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -63,14 +79,14 @@
     "price": {
       "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 16532,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 16531,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ricarica rapida da 90W: La Power Bank con ricarica rapida da 90W può caricare i laptop al 52%, l'Phone 17 Pro al 70% e il S25 Ultra al 75% in 30 minuti a piena velocità, e supporta anche l'autoricarica fino al 100% in 1,8 ore. Supporta i protocolli PD/QC ed è altamente compatibile con laptop, smartphone di ultima generazione e altri dispositivi",
@@ -78,6 +94,12 @@
       "Grande capacità da 20000mAh: Con una riserva di energia di 20000mAh, consentita sui voli, il Power Bank può fornire 1,05 ricariche per laptop, 4 ricariche per telefoni e 2 ricariche per tablet. Fornisce alimentazione continua per molteplici cicli di ricarica. La grande capacità è adatta per viaggi di più giorni, situazioni di emergenza e ricariche di lunga durata.",
       "Display digitale LED intelligente con precisione dell'1% ti permette di monitorare la durata della batteria a colpo d'occhio. Doppio clic per attivare la modalità a bassa corrente—ideale per dispositivi di piccole dimensioni. La power bank portatile rimane accesa per 2 ore, prevenendo la sovraccarica di auricolari Bluetooth, cuffie e piccoli dispositivi come Nintendo Switch",
       "Sistemi di protezione multipli contro sovraccarica, surriscaldamento, cortocircuiti e sovracorrente. Chip intelligenti integrati monitorano tensione e corrente in tempo reale, e Power Bank regola automaticamente l'uscita per un funzionamento sicuro. Il contenuto della confezione include: 1 power bank Nobis da 90W 20000mAh con cavo USB-C integrato e 1 manuale utente. La power bank sicura è completamente protetta"
+    ],
+    "priceHistory": [
+      {
+        "value": 55.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -88,7 +110,7 @@
     "price": {
       "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -123,7 +145,7 @@
     "priceHistory": [
       {
         "value": 33.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -135,7 +157,7 @@
     "price": {
       "value": 92.74,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -168,12 +190,12 @@
     "priceHistory": [
       {
         "value": 92.74,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -186,14 +208,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 523,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 522,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ricarica Veloce Potente da 45W: Il Power Bank CUKTECH da 20.000mAh offre una rapida uscita da 45W, ricaricando velocemente il tuo iPhone 15 Pro Max, MacBook Air, Samsung Galaxy S24 Ultra, ecc. Perfetto per una ricarica rapida mentre sei in movimento, questo caricatore portatile assicura che i tuoi dispositivi rimangano alimentati durante viaggi, lavoro o situazioni di emergenza.（Peso: 498g，Dimensioni: 16,21 x 7,19 x 2,97 cm）",
@@ -201,6 +223,12 @@
       "Ricarica Ultra-Veloce: In soli 30 minuti, carica il tuo MacBook Air (A2337) fino al 42% o il tuo Samsung S24 Ultra fino al 70%. Il power bank USB-C si ricarica fino al 43% in soli 60 minuti con un adattatore PD da 40W, fornendo energia sufficiente per ricaricare il tuo iPhone 15 circa 1,6 volte. Sperimenta una velocità di ricarica senza pari per i tuoi dispositivi.",
       "Batteria ad Alta Capacità da 20.000mAh: Con una capacità massiccia di 20.000mAh, questo caricatore portatile è progettato per gestire più ricariche. Ricarica il tuo iPhone 15 fino a 4,1 volte, il Samsung Galaxy S24 Ultra 2,9 volte, l'iPad Air 1,9 volte o il MacBook Air (A2337) 1,2 volte. Che tu stia viaggiando, spostandoti o abbia bisogno di energia di riserva in caso di emergenza, questo power bank è ciò di cui hai bisogno.",
       "Ricarica Multi-Dispositivo: Dotato di 3 porte di uscita e 2 porte di ingresso, questo power bank può caricare fino a tre dispositivi contemporaneamente. Perfetto per le necessità di energia in caso di emergenza, assicura che il tuo telefono, tablet e altri gadget rimangano carichi e pronti all'uso ogni volta che ne hai bisogno."
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -213,14 +241,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 42179,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 42203,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Power Dock + Power Bank 2 in 1 B100: si aggancia magneticamente al tuo B100 per caricarlo o lo trasforma in un power bank per telefoni, tablet e laptop, estendendone l'uso oltre la realtà virtuale.",
@@ -228,6 +256,12 @@
       "2 porte + cavo integrato: una porta USB-C e una porta USB-A, più un cavo USB-C integrato per la ricarica rapida. Uscita singola fino a 30 W; condivisa fino a 15 W con più dispositivi.",
       "Display Live Power e controllo con un solo pulsante: lo schermo chiaro mostra la percentuale di batteria e la potenza. Un solo pulsante controlla tutto: tocca per cambiare visualizzazione, tieni premuto per interrompere l'erogazione, tocca due volte per la modalità a basso consumo. La modalità di sospensione automatica e la protezione completa lo mantengono al sicuro.",
       "Ecosistema pronto per il viaggio, intercambiabile e pronto all'uso: abbina PD100 a una base di ricarica BD3 B100 a 3 slot e a più batterie B100 per avere sempre almeno una batteria completamente carica. Sostituisci una batteria carica e usa PD100 come power bank: niente tempi di inattività, perfetto per casa o in viaggio."
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -240,14 +274,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 542,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 541,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "⚡【Grande Capacità e Design Compatto】 Power bank da 26800 mAh compatibile con smartphone e tablet di iPhone, Samsung, Huawei, Xiaomi, HONOR e Motorola. Questo power bank è leggermente più grande di un iPhone 17 Pro Max, con dimensioni di 16,2 x 9,18 x 1,55 cm e un peso di 338 g.",
@@ -255,6 +289,12 @@
       "⚡【Porta USB Type-C Bidirezionale】 La porta USB Type-C integrata supporta sia l’ingresso che l’uscita per una ricarica rapida. Si consiglia di utilizzare un cavo originale da USB-C a USB-C per caricare dispositivi compatibili come smartphone o Nintendo Switch, con una corrente fino a 3A in input e output. Il power bank si ricarica completamente in circa 9 ore.",
       "⚡【Sistema Intelligente e Sicuro】 Il sistema di protezione avanzato permette di monitorare lo stato della batteria tramite 4 indicatori LED (ognuno corrisponde al 25% della carica). Grazie alla batteria al litio polimero di qualità A+, è in grado di sopportare oltre 500 cicli di ricarica. Il power bank protegge i dispositivi da sovratensioni, sovraccarichi e cortocircuiti.",
       "⚡【Contenuto della Confezione】 1 power bank portatile da 26800 mAh, 1 cavo USB-A → USB-C, 1 cavo USB-A → Micro USB, 1 manuale utente, 1 sacchetto in rete. Garanzia produttore di 24 mesi e supporto tecnico dedicato incluso."
+    ],
+    "priceHistory": [
+      {
+        "value": 26.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -265,7 +305,7 @@
     "price": {
       "value": 25.68,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -298,7 +338,7 @@
     "priceHistory": [
       {
         "value": 25.68,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -310,7 +350,7 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -343,7 +383,7 @@
     "priceHistory": [
       {
         "value": 35.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -357,14 +397,14 @@
     "price": {
       "value": 54.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 124649,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 125662,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potenza rugged, meno ingombro: Il power bank rugged INIU da 10.000 mAh misura solo 9,1 × 5,8 × 2,8 cm e pesa 196 g, per uno zaino più leggero nelle escursioni giornaliere.",
@@ -372,6 +412,12 @@
       "Protezione pronta per il trail: Il power bank rugged INIU IP67 aiuta ad affrontare pioggia, schizzi, sporco, polvere del sentiero e urti quotidiani nelle escursioni di un giorno e nei weekend outdoor.",
       "Utilità outdoor pronta al montaggio: La filettatura integrata da 1/4\" funziona con la maggior parte dei treppiedi e con supporti bici compatibili per illuminazione o ricarica a mani libere. Vite D-ring rimovibile e moschettone permettono di agganciarlo allo zaino o al setup da campo.",
       "Backup da 10.000 mAh per escursioni giornaliere: Conforme TSA per il bagaglio a mano, il power bank INIU aiuta a mantenere carichi telefoni, auricolari e dispositivi GPS durante le uscite di un giorno, con protezione di sicurezza a 18 livelli."
+    ],
+    "priceHistory": [
+      {
+        "value": 54.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -384,14 +430,14 @@
     "price": {
       "value": 76.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 123542,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 124563,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potenza robusta. Pronta a durare: Pensato per viaggi di più giorni, questo resistente power bank INIU combina 20.000 mAh e fino a 65 W per smartphone e attrezzatura professionale, con una ricarica d'emergenza per un laptop ultraportatile.",
@@ -399,6 +445,12 @@
       "Ricarica rapida 65 W. Bassa corrente: Ricarica rapidamente smartphone, fotocamere e hub di ricarica per droni compatibili, oppure porta un MacBook Air da 13 pollici dal 20% al 54% in 30 minuti. La modalità a bassa corrente supporta GPS, lampade frontali, smartwatch e auricolari.",
       "Cattura la luce. Continua: Abbina RG20000 al pannello solare INIU da 28 W (venduto separatamente) per ricariche alla luce del giorno quando non ci sono prese.",
       "Monta. Aggancia. Luce dopo il tramonto: Montalo tramite la filettatura da 1/4 di pollice o aggancialo allo zaino con vite ad anello a D e moschettone inclusi. Quattro modalità luce supportano le attività in campeggio, la visione notturna e la visibilità nel gruppo."
+    ],
+    "priceHistory": [
+      {
+        "value": 76.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -411,14 +463,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 34269,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 34263,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potenza ultra elevata, soddisfa le esigenze di ricarica rapida di più dispositivi: sia per il lavoro in ufficio, l’intrattenimento domestico o i viaggi di lavoro, questo caricabatterie garantisce un’uscita potente per ricaricare rapidamente più dispositivi contemporaneamente, tra cui laptop, tablet e smartphone. Ricarica completamente i tuoi dispositivi nel tempo necessario per bere una tazza di caffè",
@@ -426,6 +478,12 @@
       "Leggero e portatile, nessun ingombro per i viaggi: grazie alla tecnologia al nitruro di gallio (GaN), le sue dimensioni sono circa il 40% ridotte rispetto ai caricabatterie tradizionali, con una struttura leggera. La spina ripiegabile gli permette di essere riposto facilmente in tasca o nello zaino. Goditi la ricarica rapida ovunque ti trovi: hotel, aeroporti e caffè",
       "13 protezioni di sicurezza intelligenti per una ricarica senza preoccupazioni: integrato con molteplici meccanismi di protezione, tra cui sovratensione, sovracorrente, surriscaldamento, cortocircuito e protezione antifulmine, monitora attivamente lo stato di ricarica in tempo reale. Realizzato con rivestimento ignifugo e materiali antifuoco di grado V0, ha superato le certificazioni di sicurezza internazionali. La ricarica notturna non danneggia la batteria dei tuoi dispositivi",
       "Design minimalista ed elegante, adatto a ogni contesto: caratterizzato da un corpo arrotondato ergonomico e una finitura opaca, esprime una raffinatezza discreta. Diventa un accessorio tecnologico raffinato da posizionare sulla scrivania dell’ufficio, sul comodino o sul mobile della TV. Perfetto per l’uso personale o come regalo raffinato e premuroso"
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -438,14 +496,14 @@
     "price": {
       "value": 26.59,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 709,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ricarica rapida bidirezionale 45W: la porta Type-C supporta 45W in entrata e in uscita. Ricarica un iPhone 17 fino al 60% e un Samsung S25 fino al 50% in 30 minuti, e la batteria si ricarica completamente in sole 2 ore",
@@ -453,7 +511,17 @@
       "4 uscite e 2 ingressi: Il power bank ricarica ultra rapida è dotato di 2 porte di uscita USB A e 2 porte di tipo C (supporto Input & Output), che possono alimentare 4 dispositivi contemporaneamente, più persone possono condividere l'alimentazione senza fare la coda.",
       "Visualizza energia & Modalità Bassa Corrente: Lo schermo LED digitale mostra rapidamente la percentuale esatta di batteria. Doppio clic sul pulsante per attivare la modalità a bassa corrente, che ricarica in sicurezza piccoli dispositivi (auricolari, smartwatch) per 2h. Il numero delle unità scorre ogni 3s per indicare il funzionamento",
       "Ricarica rapida bidirezionale: La porta Type-C supporta 45W di potenza massima in uscita, in grado di caricare l'Phone 15 al 61% in 30 minuti, e supporta anche 45W di potenza massima in ingresso, per cui questo power bank fast charge può essere completamente caricato in sole 2 ore."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 26.59,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 33.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CH33F5P2",
@@ -465,14 +533,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 311,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[ Ricarica Wireless Qi 7.5 W ] Grazie alla semplicità della ricarica wireless rapida (Qi 7.5 W), questa batteria esterna MagSafe è progettata appositamente per iPhone Duo/ iPhone 18 Pro/ iPhone 18 Pro Max/ iPhone 17/ iPhone 17 Air/ iPhone 17 Pro/ iPhone 17 Pro Max e per le serie iPhone 16/ 15/ 14/ 13/ 12 (tutti i modelli tranne l'iPhone 16e), eliminando così la necessità di utilizzare più cavi. *Si prega di utilizzare una custodia MagSafe o di non utilizzare alcuna custodia.",
@@ -480,6 +548,12 @@
       "[ Modalità a Bassa Corrente ] Questo power bank USB-C supporta in tutta sicurezza la modalità a bassa corrente: basta tenere premuto il pulsante per 3 secondi per attivarla. È compatibile con AirPods, iWatch, ecc.",
       "[ Capacità 10000mAh ] Con una capacità di 10000mAh (in grado di ricaricare l'iPhone 17 Pro fino a 1,7 volte) e un design sottile e leggero (10,5 x 6,8 x 1,9 cm, 220 ± 5 g), questa batteria esterna a ricarica rapida è adatta al trasporto aereo (in cabina, senza bagaglio in stiva), ideale per l'intrattenimento, il lavoro o i viaggi.",
       "[ Sistema di Protezione Intelligente ] Dotata di protezioni contro sovratensioni, sovracorrenti, surriscaldamento e cortocircuiti, questa batteria di emergenza magnetica rileva automaticamente la potenza richiesta dal dispositivo per evitare surriscaldamento o prestazioni insufficienti."
+    ],
+    "priceHistory": [
+      {
+        "value": 35.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -492,14 +566,14 @@
     "price": {
       "value": 28.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 341,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Mai Più alla Ricerca di Cavi o Prese: Con i suoi 3 cavi integrati (USB-C, Lightning, Micro-USB), è pronto per caricare il tuo iPhone, Samsung Galaxy, iPad o AirPods non appena lo tiri fuori dalla scatola. Adatto alla scrivania, all'auto o alla borsa da viaggio: il disordine dei cavi è ufficialmente finito.",
@@ -507,6 +581,12 @@
       "Ricarica Super Rapida da 22,5W: Dotato di tecnologia PD3.0 e QC4.0, fornisce una spinta di velocità significativa. Ricarica il tuo telefono dallo 0 al 65% in circa 30 minuti: perfetto per una ricarica veloce durante una breve sosta, tra una riunione e l'altra o mentre prendi il caffè del mattino.",
       "Capacità Enorme ma Sottile da 20000mAh: Con energia sufficiente per 3-4 ricariche complete del telefono, è progettato per giornate lunghe e viaggi ancora più lunghi. Il suo profilo sottile (16 x 7.2 x 1.9 cm, 340 g) scivola facilmente in qualsiasi tasca dello zaino.",
       "Alimentazione Portatile a Prova di Aereo: Questo power bank soddisfa tutti gli standard di sicurezza delle compagnie aeree, con protezioni intelligenti contro sovraccarico, sovratensione, sovracorrente, cortocircuiti e surriscaldamento. È il compagno di viaggio perfetto."
+    ],
+    "priceHistory": [
+      {
+        "value": 28.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -519,14 +599,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 923,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 921,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[ PD 45W Cavo Integrato ] Questo power bank 20000mAh integra un cavo USB C in nylon intrecciato e una porta USB C compatibili con la ricarica rapida PD 45W e Galaxy 45W. Ricarica iPhone 17 fino al 55% e Galaxy S25 Ultra fino al 61% in 30 min. Con un caricatore da 45W+ (non incluso), si ricarica completamente in 4 h, e può alimentare anche un PC portatile.",
@@ -534,6 +614,12 @@
       "[ 3 IN 1 Ricarica Simultanea ] Questo power bank portatile dispone di 3 porte: C1 o C2 fino a 45W ciascuna in uso singolo, e A3 fino a 22.5W. Durante la ricarica simultanea, la potenza viene distribuita automaticamente tra le porte, con una potenza totale di 15W per 2 o 3 dispositivi. Supporta inoltre la ricarica e la scarica simultanee.",
       "[ CE Certificazione & Sicurezza ] Certificato solo CE, senza certificazione CCC. Verificare i requisiti con la propria compagnia aerea. Questo power bank 45W combina materiale ignifugo UL94 V-0 con il sistema di dissipazione del calore ThermalGuard. Integra protezioni contro sovratensione, sovracorrente, sovraccarico, surriscaldamento e cortocircuito. Il display LED mostra in tempo reale il livello di batteria residuo. Dimensioni: 15.2 × 7.1 × 3.0 cm (468g).",
       "[ Ampia Compatibilità ] Questo caricatore portatile supporta i protocolli di ricarica PD3.0, QC4.0, SCP, PPS e FCP. Compatibile con iPhone 18 Pro/18 Pro Max, iPhone 17/17 Air/17 Pro/17 Pro Max, iPhone 16/15/14/13, Galaxy S26/S25/S24/A56/A16, Pixel 10/9/8, MacBook Pro/Air/Neo, iPad Pro/Air/Mini e Galaxy Tab S11/S10. Tenere premuto il pulsante per 3 s per attivare la modalità a bassa corrente, compatibile con AirPods, iWatch e altri dispositivi di piccole dimensioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -546,14 +632,14 @@
     "price": {
       "value": 42.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1041,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 1040,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "87W di potenza da condividere: Distribuisce 87W su tre dispositivi diversi, 65W su un singolo dispositivo. Per caricare rapidamente iPhone e smartphone Samsung, ricarica rapidamente un MacBook Pro da 14” da 0 a 50% in meno di 40 minuti.",
@@ -561,7 +647,17 @@
       "20.000 mAh per un uso prolungato: mai più senza batteria grazie al power bank da 20.000 mAh che garantisce una ricarica costante e affidabile per tutti i vostri dispositivi, anche durante i viaggi in aereo.",
       "Ricarica rapida e senza sforzo: il cavo USB-C integrato è sempre pronto all'uso. Basta estrarlo e collegarlo direttamente al tuo dispositivo USB-C, a casa, in ufficio o in viaggio.",
       "La confezione contiene: Power Bank Anker (20K, 87W, cavo USB-C integrato), guida di benvenuto, 18 mesi di garanzia, il nostro cordiale servizio clienti."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 42.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F2FWKY7P",
@@ -573,14 +669,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
       "salesRank": 292,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ottima Compatibilità: Questo power bank magnetico con la straordinaria batteria da 10000 mAh è progettato per iPhone Duo, iPhone 18 Pro, iPhone 18 Pro Max, iPhone Air, iPhone 17, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro e iPhone 12 Pro Max",
@@ -588,6 +684,12 @@
       "10000mAh Power Bank Magnetico: Podoru power bank wireless, dotato di una batteria ad alta densità da 10000 mAh, garantisce energia per l'intera giornata. Grazie alla sua elevata capacità, è il compagno di viaggio ideale. Questo caricabatterie wireless è in grado di ricaricare circa 1,5 volte i modelli iPhone 12-18 Pro/Pro Max e 12-16 Plus, e circa 2,2 volte i modelli iPhone 12-18 e iPhone Air",
       "Ricarica Rapida Wireless e Cablata di 5 Dispositivi: Questo power bank per iPhone supporta una ricarica wireless fino a 15 W; uscita USB-C PD fino a 20 W; supporta un ingresso lighting fino a 10 W e un ingresso USB-C fino a 18 W; supporta la ricarica simultanea di fino a 5 dispositivi, ricarica congiunta senza tempi di attesa; inoltre, il pacco batteria portatile utilizza un morbido materiale in silicone per proteggere il telefono da eventuali danni durante la ricarica wireless",
       "Sicurezza Superiore: Questo power bank magnetico per iPhone è dotato di 8 nuclei di ghiaccio a bassa temperatura integrati, utilizza chip intelligenti di alta qualità, un sistema intelligente integrato e un circuito di sicurezza in grado di prolungare la durata della batteria proteggendo i tuoi dispositivi da incidenti quali sovraccarico e sovracorrente, scarica eccessiva, surriscaldamento e influenza delle alte temperature"
+    ],
+    "priceHistory": [
+      {
+        "value": 26.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -600,14 +702,14 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
       "salesRank": 349,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[FORMATO MINI. POTENZA PRO.] 45W. 10.000mAh. La più piccola sul mercato. Grande quanto una custodia per AirPods Pro, racchiude giorni di energia in uno spazio incredibilmente ridotto. Infilala nei jeans aderenti o in una borsetta per la sera: massima potenza, zero ingombro.",
@@ -615,7 +717,17 @@
       "[CAVO-LACCETTO RIMOVIBILE.] Costruita per durare. Il nostro cavo USB-C in nylon intrecciato, completamente rimovibile, dura 3 volte di più. Essendo sostituibile, un filo sfilacciato non ti costringerà mai a buttare l'intera power bank. Agganciala allo zaino per un weekend fuori porta, o prendila al volo per il tragitto quotidiano.",
       "[ECOSISTEMA PRO. PRONTA PER IL VIAGGIO.] Un solo hub per tutta la tua tecnologia. Con 45W di pura energia, alimenta senza sforzo iPhone 17, MacBook Air, iPad Pro e persino Steam Deck. Approvata per il bagaglio a mano e progettata per viaggiare: la batteria di riserva definitiva per voli lunghi, lounge aeroportuali e smart working.",
       "[3 ANNI DI CURA INIU. FIDUCIA GLOBALE.] Ricarica sicura, garantita. Unisciti agli oltre 38 milioni di utenti che si affidano agli standard di sicurezza INIU, leader del settore. Realizzata con materiali premium e progettata per resistere. Problemi di qualità entro 3 anni? Ti inviamo un prodotto nuovo, zero stress e senza complicazioni."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 36.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 47.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GDDYF7X7",
@@ -627,14 +739,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
       "salesRank": 1274,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Doppio cavo USB-C integrato] Prova una ricarica pulita e ordinata con due cavi USB-C integrati che eliminano la necessità di cavi aggiuntivi. Entrambi i cavi del power bank USB-C sono stati testati per resistere a oltre 10.000 trazioni e piegature. Ricarica i tuoi dispositivi in modo istantaneo e duraturo con questo caricatore portatile USB-C, oppure condividi il cavo con qualcun altro quando necessario.",
@@ -642,7 +754,17 @@
       "[Sottile e tascabile] Progettato per essere trasportato facilmente ogni giorno, questo power bank 20000mAh misura solo 10,9 × 6,6 × 3,0 cm e pesa 363 g. Il suo profilo sottile e leggero si adatta facilmente a tasche, borse piccole e astucci da viaggio. Che tu sia in viaggio, al lavoro o durante gli spostamenti quotidiani, il power bank a ricarica rapida è una soluzione per garantire energia sempre a portata di mano, senza ingombri.",
       "[Comodità di ricarica quattro in uno] Ricarica quattro dispositivi contemporaneamente con una combinazione di cavo USB-C1 integrato, cavo USB-C2 integrato, porta USB-C e porta USB-A. Questo all-in-one powerbank per iPhone supporta smartphone, tablet, auricolari, console di gioco e altri dispositivi alimentati tramite USB. Ovunque tu vada, fornisce energia flessibile e senza cavi: tutto ciò che ti serve da power bank 20000mAh portatile affidabile.",
       "[Fresco, sicuro e pronto per il viaggio] Progettato con il controllo della temperatura Baseus NTC, il power bank per iPhone non si surriscalda durante l'uso, anche durante la ricarica ad alta velocità. Molteplici protezioni di sicurezza proteggono da sovracorrente, sovratensione, surriscaldamento, scarica eccessiva e cortocircuiti. Con una capacità approvata dalle compagnie aeree e una struttura compatta, è un powerbank e un compagno di viaggio sicuro per voli, viaggi su strada e uso quotidiano."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 35.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HHN3YQZN",
@@ -654,14 +776,14 @@
     "price": {
       "value": 43.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 5230,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 5233,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Grande Capacità di 90000mAh】Questa power bank da 90000mAh è ideale per caricare smartphone, tablet, torce, dispositivi GPS, smartwatch, cuffie, Kindle e altri dispositivi elettronici più volte. Con una capacità di 90000mAh, può ricaricare completamente un iPhone fino a 24 volte, garantendo una durata della batteria di 10-15 giorni.",
@@ -669,7 +791,17 @@
       "【5 uscite e 2 ingressi】 la power bank CUZAR è dotata di 4 porte USB e 1 porta Type-C caricare 5 dispositivi contemporaneamente! È adatta per l'uso in diverse situazioni come raduni di più persone o per l'intrattenimento e l'ufficio.",
       "【Compatibilità universale】CUZAR Power Bank fornisce più interfacce, ampiamente compatibile con smartphone e cuffie, attrezzature per il fitness, orologi intelligenti, fotocamere, console di gioco portatili e una varietà di dispositivi elettronici comuni.",
       "【Protezione di sicurezza】diversi sistemi di protezione possono proteggere completamente il dispositivo e mantenere sano il power bank, tra cui protezione da sovraccarico, protezione da cortocircuito, protezione da sovratensione, protezione da sovracorrente, ecc."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 43.3,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 47.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C2KKSTLP",
@@ -681,14 +813,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 1901,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 1903,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "✅【30000mAh di Mega Capacità Reale per Massima Autonomia】Le vere celle di marca ad alta capacità da 30000mAh richiedono spazio e comportano un peso di 612g. Questo non è un power bank tascabile ultraleggero, ma una potente riserva di energia! Perfetta per giorni di campeggio all'aperto, festival, escursioni o viaggi in auto. Offre la massima potenza e un'autonomia affidabile quando sei lontano da una presa di corrente.",
@@ -696,7 +828,17 @@
       "✅【4 porte di uscita del pacco batteria】Questo power bank a ricarica rapida è abbinato a una porta TYP-C (ingresso e uscita) e a 3 porte USB-A, in modo da poter caricare fino a 4 dispositivi contemporaneamente. Ideale per la ricarica da condividere con gli amici.",
       "✅【3 opzioni di ricarica】Con le porte di ingresso Micro, USB-C e Lighting, la Powerbank ha 1-2 opzioni in più rispetto a una normale batteria, in modo da poter scegliere il metodo di ricarica più conveniente. Con una corrente di ingresso massima di 18W, il power bank può essere caricato rapidamente. (Si consiglia di utilizzare un adattatore da 18W o superiore per la ricarica).",
       "✅【Facilità d'uso e display】Grazie all'intuitivo display digitale, è possibile vedere chiaramente quanta energia è rimasta in questo generatore. Il Powerbank ha un design moderno e semplice con una struttura antiscivolo nella parte inferiore."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 46.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B097P345BC",
@@ -708,14 +850,14 @@
     "price": {
       "value": 29.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 3632,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 3633,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "𝐏𝐨𝐰𝐞𝐫 𝐛𝐚𝐧𝐤 𝐝𝐢 𝐠𝐫𝐚𝐧𝐝𝐞 𝐜𝐚𝐩𝐚𝐜𝐢𝐭à 𝟑𝟎𝟎𝟎𝟎𝐦𝐀𝐡 | Questa Power bank da 30000 mAh offre numerose ricariche complete per una vasta gamma di dispositivi. La sua batteria a lunga durata è ideale per le attività all'aria aperta come il campeggio o per le lunghe percorrenze in auto.",
@@ -723,7 +865,17 @@
       "𝟒 𝐮𝐬𝐜𝐢𝐭𝐞 𝐞 𝟐 𝐢𝐧𝐠𝐫𝐞𝐬𝐬𝐢 | Con 4 uscite e 2 ingressi, il power bank supporta la ricarica di 4 telefoni cellulari contemporaneamente. E ci sono 2 scelte per ricaricare la batteria.",
       "𝐏𝐨𝐰𝐞𝐫 𝐛𝐚𝐧𝐤 𝐜𝐨𝐧 𝐝𝐢𝐬𝐩𝐥𝐚𝐲 𝐚 𝐥𝐞𝐝 | Il display a LED per mostrare il livello della batteria in tempo reale, display accurato 0-100% per ricordare agli utenti di caricare la batteria in tempo.",
       "𝐂𝐨𝐬𝐚 𝐫𝐢𝐜𝐞𝐯𝐨𝐧𝐨 | 1x Power bank 30000mah, 1x cavo USB a USB C , 1x manuale."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.77,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 32.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FWC73CM3",
@@ -735,14 +887,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:20.509Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 1629,
-      "checkedAt": "2026-12-30T12:15:20.509Z"
+      "salesRank": 1630,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ricarica Rapida PD Bidirezionale: Questo pratico power bank ricarica rapida offre massima velocità sia per i tuoi dispositivi che per sé stesso. La sua versatilità portatile e l'elevata potenza lo rendono ideale per laptop e non solo",
@@ -750,7 +902,17 @@
       "Compatibilità Universale: Questo power bank è ampiamente compatibile con la maggior parte di laptop, smartphone, tablet e dispositivi per il gaming. Ottimizzato per fornire una ricarica rapida e stabile per vari modelli di laptop, questo caricatore portatile è la tua fonte di alimentazione affidabile per il lavoro e il tempo libero",
       "Alta Capacità 20000mAh: Questa power bank 20000 mah fornisce energia di lunga durata per laptop, telefoni e tablet. Perfetta per voli a lungo raggio, campeggio, fotografia all'aperto e riunioni consecutive: il tuo caricatore portatile ideale per mantenere tutti i dispositivi essenziali sempre carichi, ovunque tu sia",
       "Display LED per la Carica: Il display LED integrato mostra chiaramente il livello della batteria in tempo reale e le informazioni sulla ricarica. Questo caricatore portatile ti permette di monitorare la potenza rimanente a colpo d'occhio, eliminando qualsiasi incertezza. Una batteria esterna intelligente e portatile per un utilizzo semplice e pratico."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 42.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DGKWTQQC",
@@ -760,7 +922,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -791,7 +953,7 @@
     "priceHistory": [
       {
         "value": 49.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -803,7 +965,7 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -836,12 +998,12 @@
     "priceHistory": [
       {
         "value": 36.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 45.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -852,7 +1014,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -885,7 +1047,7 @@
     "priceHistory": [
       {
         "value": 79.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -897,7 +1059,7 @@
     "price": {
       "value": 187.23,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -927,12 +1089,12 @@
     "priceHistory": [
       {
         "value": 187.23,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -943,7 +1105,7 @@
     "price": {
       "value": 116.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -963,12 +1125,12 @@
     "priceHistory": [
       {
         "value": 116.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 149.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -979,7 +1141,7 @@
     "price": {
       "value": 104.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -1011,7 +1173,7 @@
     "priceHistory": [
       {
         "value": 104.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   }

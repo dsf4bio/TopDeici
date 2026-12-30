@@ -9,14 +9,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:52.245Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 17664,
-      "checkedAt": "2026-12-30T12:15:52.245Z"
+      "salesRank": 17659,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design a conduzione ossea open-ear per la sicurezza stradale: a differenza delle tradizionali cuffie in-ear, la tecnologia a conduzione ossea trasmette il suono attraverso le ossa senza ostruire il condotto uditivo. Il design aperto consente di continuare a sentire i suoni ambientali come il traffico o i segnali di avvertimento, ideale per la corsa, il ciclismo e gli allenamenti all'aperto in sicurezza.",
@@ -24,7 +24,17 @@
       "Microfoni resistenti al vento: un microfono posizionato strategicamente nella zona ottimale con poco vento, insieme a un design interno che devia efficacemente il vento dal microfono, garantisce una comunicazione cristallina anche in condizioni di vento.",
       "Suono che ti accompagna: l'avanzata tecnologia a conduzione ossea offre un'esperienza audio stereo bilanciata con alti cristallini, medi definiti e bassi potenti. Ogni battito e melodia viene riprodotto con precisione, per allenamenti motivanti senza essere isolati dall'ambiente circostante.",
       "Vestibilità stabile e comfort per tutto il giorno: la struttura leggera e monoblocco combina una molla flessibile in nitinol con memory foam, ganci auricolari ergonomici e silicone morbido e delicato sulla pelle. Questo garantisce che le cuffie rimangano saldamente e comodamente in posizione, anche durante l'uso prolungato e le attività intense, senza punti di pressione, scivolamenti o dolore."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CYFSQPJH",
@@ -35,7 +45,7 @@
     "price": {
       "value": 99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:52.245Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -68,19 +78,19 @@
     "priceHistory": [
       {
         "value": 99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 139,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "S805",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 1946,
-      "checkedAt": "2026-12-30T12:15:52.245Z"
+      "salesRank": 1948,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -93,14 +103,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:52.245Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 1070,
-      "checkedAt": "2026-12-30T12:15:52.245Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Impermeabilità IPX8 & Uso Cuffie Subacquee: Progettata per la piscina e lo sport, questa cuffia a conduzione ossea resiste all'immersione totale fino a 5 metri di profondità. La protezione massima IPX8 respinge efficacemente acqua, sudore e sale. In quanto cuffie nuoto ad alte prestazioni con design ergonomico antiscivolo, rimangono perfettamente stabili durante le immersioni, il surf e le sessioni più intense, garantendoti una totale libertà di movimento sott'acqua in sicurezza.",
@@ -108,7 +118,17 @@
       "Download Ultra-Rapido 16MB/s & MP3: Non perdere più tempo per trasferire le tue playlist! Questi auricolari conduzione ossea offrono una velocità di trasferimento fino a 16 MB/s via cavo magnetico USB, copiando centinaia di brani in pochi secondi sulla memoria interna. Passa all'istante alla modalità MP3 offline con un semplice doppio clic. Perfetti come cuffie musica piscina, ti permettono di ascoltare brani ad alta fedeltà sott'acqua senza lo smartphone!",
       "Materiali Premium & Ascolto Open-Ear: Realizzato in silicone ultra-morbido, questo auricolare ossea offre una piacevole sensazione al tatto. Perfetto come cuffie da corsa e da piscina, il design a orecchie libere favorisce una maggiore percezione dell'ambiente circostante (traffico, pedoni). La sua struttura aperta impedisce l'accumulo di sudore nel canale uditivo, riducendo al minimo il rischio di irritazioni o infezioni cutanee durante lo sport all'aperto.",
       "Acustica Incomparabile & Fit Premium: Dotata di due driver stereo, questa cuffia a conduzione ossea offre bassi profondi, medi chiari e un suono dalla precisione insuperabile. Il suo design ultra-leggero rimane perfettamente fisso anche durante i movimenti più intensi durante l'allenamento. Si abbina in modo fluido con occhialini da nuoto, cuffia o casco da bici, garantendo il massimo del comfort per le tue sessioni sportive all'aperto e in acqua senza alcuna pressione."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 179.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09BW29FJS",
@@ -119,7 +139,7 @@
     "price": {
       "value": 64,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:52.245Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -152,19 +172,19 @@
     "priceHistory": [
       {
         "value": 64,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 89.95,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "S661",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 4881,
-      "checkedAt": "2026-12-30T12:15:52.245Z"
+      "salesRank": 4884,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -176,7 +196,7 @@
     "price": {
       "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -209,12 +229,12 @@
     "priceHistory": [
       {
         "value": 33.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -226,7 +246,7 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:52.245Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -261,19 +281,19 @@
     "priceHistory": [
       {
         "value": 149,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "SHOKZ S820",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 1928,
-      "checkedAt": "2026-12-30T12:15:52.245Z"
+      "salesRank": 1930,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -285,7 +305,7 @@
     "price": {
       "value": 159,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -304,12 +324,12 @@
     "priceHistory": [
       {
         "value": 159,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -321,7 +341,7 @@
     "price": {
       "value": 118.24,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -354,12 +374,12 @@
     "priceHistory": [
       {
         "value": 118.24,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 125.61,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -371,7 +391,7 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -401,7 +421,7 @@
     "priceHistory": [
       {
         "value": 179.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -414,7 +434,7 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -444,7 +464,7 @@
     "priceHistory": [
       {
         "value": 129.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -458,14 +478,14 @@
     "price": {
       "value": 40.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:52.245Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 63745,
-      "checkedAt": "2026-12-30T12:15:52.245Z"
+      "salesRank": 63876,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design impermeabile IP68: cuffie subacquee completamente sommergibili, appositamente progettate per i nuotatori. Auricolari da nuoto con classe di protezione IP68 possono resistere a una profondità fino a 3 metri per più di 60 minuti e sono quindi perfetti per nuotare, fare surf, fare kayak o per correre sotto forte pioggia. Non lasciarti mai più disturbare dal sudore o dall'acqua durante l'allenamento. (Quando nuoti sott'acqua, passa dalla modalità Bluetooth alla modalità MP3.)",
@@ -473,7 +493,17 @@
       "【Lettore MP3 da 8 GB incorporato】Lascia il tuo telefono a casa! Archivia più di 2000 brani direttamente su queste cuffie Bluetooth con spazio di archiviazione di 8 GB. Perfetto per nuotare o fare trail running dove portare un telefono cellulare è scomodo. Sincronizza tramite un cavo magnetico e immergiti liberamente in acqua o sui sentieri.",
       "Bluetooth 6.0 e chiamate chiare: connessione wireless ultra stabile tramite Bluetooth 6.0 per associazione rapida, bassa latenza e portata estesa. Abbi conversazioni cristalline mentre corri o guidi. Passa senza problemi dalla musica memorizzata allo streaming del telefono (La modalità Bluetooth non è supportata sott'acqua, si prega di passare alla modalità MP3.)",
       "Batteria da 8 ore e leggera: perfette cuffie aperte per lo sport, progettate per l'endurance: la batteria dura 8 ore e è sufficiente per una maratona, un'intera giornata in bicicletta o più sessioni di nuoto. Ultra-leggero (28 g) telaio in titanio con adattamento flessibile che rimane sicuro anche durante sprint, curve o su sentieri di montagna. Resistente al sudore e infrangibile."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 40.84,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 42.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HNS3Z55K",

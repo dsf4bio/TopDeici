@@ -9,14 +9,14 @@
     "price": {
       "value": 59.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 12,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "GENGIVE PIÙ SANE IN 1 SOLA SETTIMANA, rimuovendo il 100% in più di placca rispetto ad uno spazzolino manuale con la TECNOLOGIA PIÙ AVANZATA DI ORAL-B",
@@ -24,7 +24,17 @@
       "OTTIMIZZA IL TUO SPAZZOLAMENTO con il TIMER ANELLO LUMINOSO di iO che rispetta i 2 minuti di spazzolamento consigliati dai dentisti e con l'INDICATORE PER SOSTITUIRE LA TESTINA",
       "PERSONALIZZA LO SPAZZOLAMENTO scegliendo tra 3 modalità di pulizia: Pulizia Quotidiana, Denti Sensibili, Sbiancante",
       "Le testine ROTONDE Oral-B RAGGIUNGONO ZONE DELLA BOCCA dove quelle rettangolari degli spazzolini manuali NON arrivano: prova l’esperienza dell’IGIENE ORALE PIÙ PROFONDA di Oral-B, la marca di spazzolini più usata dai dentisti nel mondo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 139.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01B1J95M2",
@@ -34,7 +44,7 @@
     "price": {
       "value": 51.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -65,12 +75,12 @@
     "priceHistory": [
       {
         "value": 51.49,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -81,7 +91,7 @@
     "price": {
       "value": 111.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -114,7 +124,7 @@
     "priceHistory": [
       {
         "value": 111.81,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -128,14 +138,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 44,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DENTI 100% PIÙ PULITI rispetto ad uno spazzolino manuale tradizionale. Tecnologia iO di Oral-B: EFFICACE SULLA PLACCA, DELICATO SULLE GENGIVE",
@@ -143,7 +153,17 @@
       "Proteggi le tue gengive con il SENSORE DI PRESSIONE AUTOMATICO che rallenta la velocità e ti avvisa con una spia rossa quando spazzoli i denti con troppa forza",
       "SCEGLI IN MODO FACILE LA TUA PULIZIA PERFETTA con 3 LIVELLI DI INTENSITÀ SILENZIOSI: Super Delicata, Delicata, Pulizia Quotidiana",
       "TIMER DI 2 MINUTI, COME CONSIGLIATO DAL DENTISTA, che ti avvisa ogni 30 secondi per cambiare la zona di spazzolamento"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.97,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C6MK8R1T",
@@ -155,14 +175,14 @@
     "price": {
       "value": 37.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 317,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ottieni una pulizia profonda rispetto ad uno spazzolino manuale: delicato sulle gengive, igiene perfetta su ogni singolo dente e azione efficace contro la carie grazie alla tecnologia di pulizia professionale Oral-B",
@@ -170,6 +190,12 @@
       "MASSIMA IGIENE ORALE con 3 MODALITÀ DI PULIZIA FACILI DA USARE + quadrante del timer integrato nel manico, per spazzolare i denti come consigliato dai dentisti",
       "Utilizza le TESTINE Oral-B per PERSONALIZZARE IL TUO SPAZZOLAMENTO scegliendo quelle più adatte alle tue esigenze personali di igiene orale, es. Deep Clean (Pulizia Profonda), Gentle Clean (Pulizia Delicata), Whitening (Sbiancante)",
       "Le testine ROTONDE Oral-B RAGGIUNGONO ZONE DELLA BOCCA dove quelle rettangolari degli spazzolini manuali NON arrivano: prova l’esperienza dell’IGIENE ORALE PIÙ PROFONDA di Oral-B, la marca di spazzolini più usata dai dentisti nel mondo"
+    ],
+    "priceHistory": [
+      {
+        "value": 37.8,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -182,21 +208,31 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 5195,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 5196,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PULIZIA ROTANTE CON TESTINA TONDA – FINO A 50.000 MOVIMENTI AL MINUTO: Lo spazzolino elettrico rotante Nevoke utilizza una testina tonda progettata per pulire dente per dente seguendo la naturale forma della dentatura. Con fino a 50.000 movimenti al minuto, contribuisce a una rimozione efficace della placca e delle macchie superficiali rispetto a uno spazzolino manuale. Ideale per chi cerca uno spazzolino elettrico con testina tonda per una pulizia quotidiana accurata.",
       "3 LIVELLI DI INTENSITÀ E 5 MODALITÀ PERSONALIZZATE: Soft, Standard e Strong permettono di adattare la pulizia alle proprie esigenze. Le modalità Clean, Sensitive, White, Polish e Massage offrono un'esperienza personalizzata per adulti e ragazzi. Perfetto come spazzolino elettrico per adulti e bambini dai 6 anni in su.",
       "8 TESTINE INCLUSE – FINO A 2 ANNI DI UTILIZZO: Il set comprende 8 testine (6 Standard + 2 Sensitive). Gli anelli colorati facilitano il riconoscimento delle testine all'interno della famiglia. Una soluzione pratica per chi cerca spazzolini elettrici completi con ricambi inclusi e lunga durata.",
       "TIMER INTELLIGENTE DA 2 MINUTI E MEMORIA AUTOMATICA: Il timer professionale da 2 minuti con avvisi ogni 30 secondi aiuta a rispettare il tempo di spazzolamento consigliato dai dentisti. La funzione memoria salva automaticamente modalità e intensità utilizzate nell'ultimo utilizzo, rendendo l'esperienza più semplice e immediata."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 41.11,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H7JCYNRV",
@@ -208,14 +244,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 47265,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 47564,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Trasforma lo spazzolamento in un gioco con l’app Sonicare for Kids: guidato da Sparkly, il tuo bambino guadagna ricompense, esplora nuovi mondi e impara a spazzolare meglio e più a lungo.",
@@ -223,6 +259,12 @@
       "Si prende cura del sorriso del tuo bambino in ogni fase: le modalità delicata ed extra delicata assicurano il massimo comfort; la testina baby e le vibrazioni ridotte garantiscono una pulizia dolce.",
       "Con il pannello genitori Sonicare for Kids puoi visualizzare i progressi e impostare gli obiettivi, in modo da avere tutto sotto controllo quando il tuo bambino usa lo spazzolino Philips Sonicare.",
       "Create insieme abitudini sane e durature: luci e segnali musicali guidano il bambino per ricordargli di cambiare zona ogni 30 secondi e dopo 2 minuti si celebra il successo della sessione."
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -231,9 +273,9 @@
     "title": "Oral-B Pro - Spazzolino da denti a batteria",
     "brand": "Oral-B",
     "price": {
-      "value": 46.46,
+      "value": 46.41,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -264,13 +306,13 @@
     ],
     "priceHistory": [
       {
-        "value": 46.46,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 46.41,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 49,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -281,7 +323,7 @@
     "price": {
       "value": 69.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -301,7 +343,7 @@
     "priceHistory": [
       {
         "value": 69.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -313,7 +355,7 @@
     "price": {
       "value": 220.18,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -347,7 +389,7 @@
     "priceHistory": [
       {
         "value": 220.18,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -359,16 +401,16 @@
     "model": "abz-37",
     "image": "https://m.media-amazon.com/images/I/41tax-6PlhL._SL500_.jpg",
     "price": {
-      "value": 38.87,
+      "value": 40.64,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 55418,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 55718,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Elimina fino al 100% di placca batterica in più per denti più puliti e gengive più sane rispetto a uno spazzolino manuale",
@@ -376,6 +418,12 @@
       "Lo spazzolino Oral-B Precision Clean è dotato di 3 tipi di filamenti per una pulizia accurata",
       "Compatibilità garantita con tutti gli spazzolini elettrici ricaricabili Oral-B ad eccezione degli spazzolini Pulsonic e iO",
       "Indicatore di utilizzo della spazzola: i filamenti passano dal verde al giallo ricordando di cambiare la spazzola per mantenere l'efficienza di pulizia ottimale"
+    ],
+    "priceHistory": [
+      {
+        "value": 40.64,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -388,14 +436,14 @@
     "price": {
       "value": 61.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 88462,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 88756,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SCOPRI CAM – LO SPAZZOLINO SONICO SQUISHMALLOWS CHE I BAMBINI AMERANNO: a Cam piace saltare nelle scatole e costruire fortini con gli amici. Ora è pronto per rendere divertente il brossaggio.",
@@ -403,6 +451,12 @@
       "PULIZIA SONICA PER DENTINI PICCOLI: tecnologia sonica potente ma delicata rimuove la placca senza sfregamenti bruschi. Due testine incluse coprono ogni fase: ovale e rotonda per bocche più piccole.",
       "OLTRE 5 SETTIMANE DI AUTONOMIA | RICARICABILE: una carica completa alimenta oltre 5 settimane di brossaggio due volte al giorno. Niente ricerca di pile, solo potenza affidabile ogni giorno.",
       "MIGLIOR REGALO PER BAMBINI DAI 4+: un brillante regalo di Natale, sorpresa di compleanno o piccola attenzione per bambini dai 4 anni in su. Personaggi iconici e cura orale professionale insieme."
+    ],
+    "priceHistory": [
+      {
+        "value": 61.09,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -415,14 +469,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 371,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "RIMUOVE FINO AL 100% DI PLACCA in più rispetto ad uno spazzolino manuale lungo il bordo gengivale, proteggendo le gengive grazie alla tecnologia professionale con testina rotonda Oral-B",
@@ -430,7 +484,17 @@
       "MASSIMA IGIENE ORALE con 3 MODALITÀ DI PULIZIA FACILI DA USARE + quadrante del timer integrato nel manico che ti avvisa ogni 30 secondi per cambiare la zona di spazzolamento",
       "Utilizza le TESTINE Oral-B per PERSONALIZZARE IL TUO SPAZZOLAMENTO scegliendo quelle più adatte alle tue esigenze personali di igiene orale, es. Deep Clean (Pulizia Profonda), Gentle Clean (Pulizia Delicata), Whitening (Sbiancante)",
       "Le TESTINE ROTONDE ORAL-B raggiungono zone della bocca dove quelle rettangolari degli spazzolini manuali NON arrivano: prova l’esperienza dell’IGIENE ORALE PIÙ PROFONDA di Oral-B, la marca di spazzolini più usata dai dentisti nel mondo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FM68YXC9",
@@ -442,14 +506,14 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 160,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PULIZIA GUIDATA con CONNESSIONE ALL'APP ORAL-B per arrivare anche nelle aree difficili da raggiungere",
@@ -457,7 +521,17 @@
       "DISPLAY INTERATTIVO per raggiungere la tua PULIZIA PERFETTA monitorando il tempo e la pressione di spazzolamento. Ti ricorda quando sostituire la testina per mantenere una pulizia efficace",
       "SENSORE DI PRESSIONE VISIBILE A 360° per gengive e denti più sani: segnala se il tuo spazzolamento è TROPPO FORTE, TROPPO DELICATO o CORRETTO",
       "SCEGLI TRA 5 MODALITÀ DI PULIZIA: Pulizia Quotidiana, Pulizia Profonda, Denti Sensibili, Super Delicata, Sbiancante"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 249.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DP1GJB7P",
@@ -469,14 +543,14 @@
     "price": {
       "value": 69.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 623,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 624,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DENTI 100% PIÙ PULITI rispetto ad uno spazzolino manuale tradizionale; Tecnologia iO di Oral-B: EFFICACE SULLA PLACCA, DELICATO SULLE GENGIVE",
@@ -484,7 +558,17 @@
       "Proteggi le tue gengive con il SENSORE DI PRESSIONE AUTOMATICO che rallenta la velocità e ti avvisa con una spia rossa quando spazzoli i denti con troppa forza",
       "SCEGLI IN MODO FACILE LA TUA PULIZIA PERFETTA con 3 LIVELLI DI INTENSITÀ SILENZIOSI: Super Delicata, Delicata, Pulizia Quotidiana",
       "TIMER DI 2 MINUTI, COME CONSIGLIATO DAL DENTISTA, che ti avvisa ogni 30 secondi per cambiare la zona di spazzolamento"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 69.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0G7K2VGSJ",
@@ -496,14 +580,14 @@
     "price": {
       "value": 37.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 612,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 613,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Fino a 5 volte più efficace nel rimuovere la placca¹: la testina W Optimal White con setole fitte rimuove la placca in modo mirato per una pulizia profonda e una piacevole sensazione di freschezza",
@@ -511,7 +595,17 @@
       "Aiuta a proteggere le gengive grazie al sensore di pressione: il sensore ottico smart rileva l'eccessiva pressione e ti avverte con una leggera vibrazione, così da mantenere le gengive sempre protette",
       "Scegli tra i livelli di intensità Alta, Media o Bassa per una pulizia personalizzata: un’azione delicata o potente, sei tu a scegliere",
       "La funzionalità Easy Start facilita il passaggio dallo spazzolino manuale a quello elettrico, aumentando gradualmente e delicatamente la potenza di spazzolamento durante le prime 14 sessioni"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 37.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GVJKWK2J",
@@ -523,14 +617,14 @@
     "price": {
       "value": 26.25,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1291,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 1292,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ottieni una pulizia più profonda: lo spazzolino elettrico ricaricabile è dotato di un potente motore e di una rotazione circolare delle setole per concentrarsi sulla pulizia di ogni dente. Fino a 10 volte più efficace rispetto a uno spazzolino manuale.",
@@ -538,7 +632,17 @@
       "5 modalità di pulizia – Sensitive, Clean, White, Polish, Massage. La modalità Sensitive offre una cura delicata per denti e gengive sensibili, ideale per principianti o persone con sensibilità orale. Le modalità Whitening e Polish, abbinate a polvere sbiancante, contribuiscono a migliorare visibilmente l’aspetto dei denti in poche settimane. La modalità Massage stimola le gengive e favorisce una cura orale più completa e personalizzata.",
       "Con 8 testine incluse: le setole DuPont di alta qualità sono delicate sulle gengive e garantiscono uno spazzolamento confortevole. Lo spazzolino è disponibile in 3 diversi colori per distinguere facilmente gli utenti. Si consiglia di sostituire la testina ogni 3 mesi.",
       "Promemoria con timer intelligente da 2 minuti: lo spazzolino elettrico si interrompe ogni 30 secondi per ricordare di passare a un’altra area di spazzolamento. La base di ricarica induttiva multifunzionale inclusa può essere posizionata sul piano di lavoro o montata a parete. Pratica e facile da trasportare, ideale sia per l’uso domestico che in viaggio."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 26.25,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 29.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F66MJHPK",
@@ -550,14 +654,14 @@
     "price": {
       "value": 25.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 1328,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 1329,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ottieni una pulizia più profonda: lo spazzolino elettrico ricaricabile è dotato di un motore potente e di una rotazione circolare delle setole per concentrarsi sulla pulizia di ogni dente. Pulizia 10 volte migliore rispetto a uno spazzolino manuale.",
@@ -565,7 +669,17 @@
       "Con 8 testine: le setole DuPont di alta qualità sono delicate sulle gengive e garantiscono una spazzolatura confortevole. Lo spazzolino è disponibile in 3 colori diversi per distinguere i diversi utenti. Si consiglia di sostituire la testina dello spazzolino ogni 3 mesi.",
       "Promemoria timer intelligente da 2 minuti: lo spazzolino elettrico si fermerà ogni 30 secondi per ricordarti di spostarlo su un'altra area di spazzolamento. Viene fornito con una custodia da viaggio, adatta per lunghi viaggi o viaggi di coppia. Il portaspazzolino ti aiuta a mantenere lo spazzolino asciutto senza residui d'acqua.",
       "Accessori inclusi: custodia da viaggio e supporto a parete. La custodia da viaggio garantisce una conservazione igienica e una facile trasportabilità, mentre il supporto a parete mantiene lo spazzolino elettrico asciutto, riduce l'accumulo di tartaro e fa risparmiare spazio."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 28,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C6MJC9HJ",
@@ -577,14 +691,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 866,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 867,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "GENGIVE PIÙ SANE rimuovendo il 100% in più di placca rispetto ad uno spazzolino manuale con la TECNOLOGIA PROFESSIONALE DI ORAL-B",
@@ -592,6 +706,12 @@
       "MASSIMA IGIENE ORALE con 3 MODALITÀ DI PULIZIA FACILI DA USARE + quadrante del timer integrato nel manico che ti avvisa ogni 30 secondi per cambiare la zona di spazzolamento",
       "Utilizza le TESTINE Oral-B per PERSONALIZZARE IL TUO SPAZZOLAMENTO scegliendo quelle più adatte alle tue esigenze personali di igiene orale, es. Deep Clean (Pulizia Profonda), Gentle Clean (Pulizia Delicata), Whitening (Sbiancante)",
       "Le TESTINE ROTONDE ORAL-B raggiungono zone della bocca dove quelle rettangolari degli spazzolini manuali NON arrivano: prova l’esperienza dell’IGIENE ORALE PIÙ PROFONDA di Oral-B, la marca di spazzolini più usata dai dentisti nel mondo"
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -604,14 +724,14 @@
     "price": {
       "value": 99.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1318,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 1319,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "GENGIVE PIÙ SANE IN 1 SOLA SETTIMANA, rimuovendo il 100% in più di placca rispetto ad uno spazzolino manuale con la TECNOLOGIA PIÙ AVANZATA DI ORAL-B",
@@ -619,6 +739,12 @@
       "OTTIMIZZA IL TUO SPAZZOLAMENTO con il TIMER ANELLO LUMINOSO di iO che rispetta i 2 minuti di spazzolamento consigliati dai dentisti e con l'INDICATORE PER SOSTITUIRE LA TESTINA",
       "PERSONALIZZA LO SPAZZOLAMENTO scegliendo tra 3 modalità di pulizia: Pulizia Quotidiana, Denti Sensibili, Sbiancante",
       "Le testine ROTONDE Oral-B RAGGIUNGONO ZONE DELLA BOCCA dove quelle rettangolari degli spazzolini manuali NON arrivano: prova l’esperienza dell’IGIENE ORALE PIÙ PROFONDA di Oral-B, la marca di spazzolini più usata dai dentisti nel mondo"
+    ],
+    "priceHistory": [
+      {
+        "value": 99.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -631,14 +757,14 @@
     "price": {
       "value": 199.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:03.942Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 1076,
-      "checkedAt": "2026-12-30T12:25:03.942Z"
+      "salesRank": 1077,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "GENGIVE PIÙ SANE IN 1 SOLA SETTIMANA, rimuovendo il 100% in più di placca rispetto ad uno spazzolino manuale con la TECNOLOGIA PIÙ AVANZATA DI ORAL-B",
@@ -646,7 +772,17 @@
       "OTTIMIZZA LA TUA IGIENE ORALE grazie al RILEVAMENTO DELLA POSIZIONE con l'INTELLIGENZA ARTIFICIALE PIÙ INNOVATIVA in grado di monitorare modalità e area di spazzolamento in tempo reale, l’igiene orale sarà totale",
       "Combina l’ESCLUSIVA TESTINA ROTONDA dello spazzolino Oral-B con DELICATE MICRO-VIBRAZIONI, per una sensazione di freschezza con la pulizia personalizzata iO",
       "Prova lo SPAZZOLAMENTO INTELLIGENTE DI ORAL-B: 7 modalità di pulizia e display interattivo a colori per guidarti durante lo spazzolamento in tempo reale, l’igiene orale sarà totale"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 199.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 419.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0G2CYQ99M",
@@ -656,7 +792,7 @@
     "price": {
       "value": 69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -686,7 +822,7 @@
     "priceHistory": [
       {
         "value": 69,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -698,7 +834,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -718,7 +854,7 @@
     "priceHistory": [
       {
         "value": 49.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -728,9 +864,9 @@
     "title": "Philips Sonicare AdvancedClean Limited Edition, Spazzolino elettrico",
     "brand": "Philips",
     "price": {
-      "value": 127.92,
+      "value": 128.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -758,13 +894,13 @@
     ],
     "priceHistory": [
       {
-        "value": 127.92,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 128.52,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -806,7 +942,7 @@
     "price": {
       "value": 23.44,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -837,12 +973,12 @@
     "priceHistory": [
       {
         "value": 23.44,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 34.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   }
 ]

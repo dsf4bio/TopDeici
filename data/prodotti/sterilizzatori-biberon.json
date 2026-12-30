@@ -7,16 +7,16 @@
     "model": "00007392100000",
     "image": "https://m.media-amazon.com/images/I/31ojZkom13L._SL500_.jpg",
     "price": {
-      "value": 59.8,
+      "value": 63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 125,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "STERILIZZATORE BIBERON: Lo sterilizzatore Chicco sterilizza biberon, tiralatte e ciucci in soli 5 minuti escluso il tempo di riscaldamento tramite il vapore naturale, senza bisogno di aggiungere nessun tipo di additivo chimico",
@@ -24,7 +24,17 @@
       "È possibile scegliere tra 3 configurazioni con dimensioni diverse in base agli oggetti da sterilizzare; full Size(fino a 6 biberon da 330 ml, Compact fino a 2 biberon da 330, 1 tiralatte o ciucci e succhietti e Microwave per sterilizzare in microonde; inoltre è possibile scegliere tra 3 cicli di utilizzo: STERILIZZAZIONE DURATA 5 MINUTI, DRYER 30 MINUTI E STERILIZZAZIONE + ASCIUGATURA 45 MINUTI",
       "Grazie alle ridotte dimensioni della configurazione Microwave, lo sterilizzatore è adatto alla maggior parte dei forni a microonde; permette di sterilizzare ancora più velocemente in soli tre minuti a 1200W",
       "Gli oggetti sterilizzati rimangono disinfettati per 24 ore se il coperchio rimane chius"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 63,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 84,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C2631SP1",
@@ -33,15 +43,15 @@
     "brand": "Dr. Brown's",
     "image": "https://m.media-amazon.com/images/I/41hB8vj0MzL._SL500_.jpg",
     "price": {
-      "value": 160.82,
+      "value": 162.67,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sterilizzatore per biberon. Lo sterilizzatore elimina il 99,9% dei batteri, muffe e lievito che causa il mughetto. Sterilizzatore e asciugatrice multifunzione per bottiglie. Il funzionamento facile da usare consente di sterilizzare solo, asciugare solo o combinare sterilizzare e asciugare.",
@@ -49,6 +59,12 @@
       "Si adatta a tutti i modelli DR. BROWN'S BOTTLE. Lo sterilizzatore e l'essiccatore Dr. Brown per biberon include un cestino rimovibile progettato per adattarsi perfettamente a tutti i biberon Dr. Brown.",
       "24 ore di sterilizzazione. Se lo sterilizzatore e l'asciugatrice non sono aperti, il contenuto rimane sterilizzato fino a 24 ore dopo il completamento del ciclo. Fino a 12 mesi di filtrazione. Lo sterilizzatore e l'essiccatore per biberon viene fornito con due filtri HEPA inclusi che durano fino a 6 mesi per un intero anno di filtrazione.",
       "Latte e biberon essenziali. Utilizza l'anello adattatore rimovibile per trovare la misura perfetta per la tua bottiglia. Il pratico cestino sollevabile mantiene le mani al sicuro e consente una facile rimozione di piccole parti. Posizionare gli oggetti nel cestino, posizionare il cestino all'interno dello scaldavivande e utilizzare la maniglia per rimuovere il cestino quando il riscaldamento o la sterilizzazione è completata."
+    ],
+    "priceHistory": [
+      {
+        "value": 162.67,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -61,14 +77,14 @@
     "price": {
       "value": 45.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 125,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "STERILIZZATORE BIBERON: Lo sterilizzatore Chicco sterilizza biberon, tiralatte e ciucci in soli 5 minuti (escluso il tempo di riscaldamento) tramite il vapore naturale, senza bisogno di aggiungere nessun tipo di additivo chimico",
@@ -76,7 +92,17 @@
       "3 CONFIGURAZIONI: La modalità Full Size permette di sterilizzare fino a 6 biberon da 330 ml; la modalità Compact fino a 2 biberon da 330, 1 tiralatte o ciucci e succhietti e la modalità Microwave è ideale per sterilizzare in microonde",
       "UTILIZZABILE NEL MICROONDE: Grazie alle ridotte dimensioni della configurazione Microwave, lo sterilizzatore è adatto alla maggior parte dei forni a microonde; permette di sterilizzare ancora più velocemente in soli tre minuti a 1200W",
       "COMPATIBILE: Lo sterilizzatore è compatibile con la maggior parte dei biberon, tiralatte, ciucci, succhietti e accessori in commercio"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 45.5,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B089QWNQXC",
@@ -85,9 +111,9 @@
     "brand": "Dr. Brown's",
     "image": "https://m.media-amazon.com/images/I/31xhfXDMWUL._SL500_.jpg",
     "price": {
-      "value": 113.26,
+      "value": 114.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -105,8 +131,8 @@
     ],
     "priceHistory": [
       {
-        "value": 113.26,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 114.8,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -120,16 +146,22 @@
     "price": {
       "value": 100.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Momcozy Sterilizzatore e asciugatrice per biberon"
+    ],
+    "priceHistory": [
+      {
+        "value": 100.3,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -142,14 +174,14 @@
     "price": {
       "value": 55.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 607,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 611,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Consiglio di sicurezza: Al termine del ciclo di sterilizzazione o asciugatura, non aprire immediatamente il coperchio per evitare scottature",
@@ -157,7 +189,17 @@
       "Design Compatto con Ampia Capacità: Grande capacità, ingombro ridotto! Lo sterilizzatore per biberon COZYPEPE contiene 5 biberoni e accessori per il tiralatte. Il suo layout modulare è facile da personalizzare, rendendolo un'aggiunta perfetta e salvaspazio per qualsiasi piano di lavoro della cucina",
       "Conservazione Pronta all'Uso: Igiene da portare con sé! Al termine del ciclo di asciugatura, i biberon vengono mantenuti perfetti e privi di polvere in un ambiente di conservazione sterile per 24 ore. Questo riduce drasticamente le faccende quotidiane e garantisce una sicurezza continua, lasciandoti più tempo per riposare",
       "Soluzione 5-in-1 per i Genitori : Libera il tuo piano di lavoro. Il nostro sterilizzatore con asciugatura combina sterilizzare, asciugare, conservare e modalità automatiche. Basta caricare, premere un pulsante e lasciare che la macchina faccia il resto per te"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 55.09,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 65.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08DPPY1SC",
@@ -168,7 +210,7 @@
     "price": {
       "value": 115,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -200,19 +242,19 @@
     "priceHistory": [
       {
         "value": 115,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 136.49,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "SCF293/00",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 1108,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 1111,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -225,14 +267,14 @@
     "price": {
       "value": 78.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 125,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "STERILIZZATORE BIBERON: Lo sterilizzatore Chicco sterilizza biberon e piccoli accessori in soli 5 minuti (escluso il tempo di riscaldamento), eliminando il 99.9% dei germi grazie al vapore naturale, senza bisogno di aggiungere additivi chimici.",
@@ -240,6 +282,12 @@
       "SCALDABIBERON CASA: Lo Scaldabiberon Casa riscalda il latte e la pappa velocemente e in modo sicuro; scongela e riscalda il latte materno portandolo alla temperatura di somministrazione gradualmente, aiutando così a preservarne tutti i nutrienti",
       "SCALDABIBERON CON 3 PROGRAMMI SPECIFICI: Lo scalda biberon è dotato di tre programmi specifici dedicati a latte in formula, latte materno e pappa, a seconda di cosa si desideri riscaldare",
       "BIBERON INCLUSI: 1 biberon 150 ml flusso lento, 1 biberon 250 ml flusso medio e 1 biberon 330 ml flusso veloce. Tettarella similseno in silicone che offre al neonato un’esperienza di allattamento istintiva per un facile passaggio tra biberon e seno."
+    ],
+    "priceHistory": [
+      {
+        "value": 78.84,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -251,14 +299,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 969,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 972,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CORPO COMPATTO E AMPIA CAPIENZA: Caratterizzato da una struttura ottimizzata e più piccola del 19% rispetto ai modelli standard sul mercato, occupa pochissimo spazio in cucina. Nonostante le dimensioni ridotte, offre un ampio vano interno in grado di ospitare fino a 6 biberon e piccoli accessori come ciucci, tettarelle e parti del tiralatte.",
@@ -266,6 +314,12 @@
       "CONSERVAZIONE PROTETTA FINO A 72 ORE: Mantiene gli oggetti trattati freschi, puliti e pronti per l'allattamento fino a 72 ore all'interno del contenitore chiuso. Permette alle mamme di organizzare le poppate quotidiane secondo i propri orari, riducendo al minimo lo stress e garantendo la massima freschezza.",
       "STRUTTURA IMPILABILE E STENDINO INCLUSO: Dotato di un'ingegnosa struttura modulare a incastro che ne facilita la scomposizione e la conservazione quando non è in uso. Il set include un comodo stendibiancheria interno progettato per disporre in modo ordinato e igienico le parti più piccole, le tettarelle e i componenti del tiralatte.",
       "DISPOSITIVO 4-IN-1 SENZA FUNZIONE LAVAGGIO: Realizzato interamente con materiali sicuri al 100% e privi di BPA. Si precisa che l'apparecchio è specificamente progettato per svolgere le funzioni di sterilizzazione, asciugatura e conservazione protettiva per gli articoli del neonato, e non include la funzione di lavaggio attivo dell'acqua."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -277,7 +331,7 @@
     "price": {
       "value": 26.33,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -301,7 +355,7 @@
     "priceHistory": [
       {
         "value": 26.33,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -315,14 +369,14 @@
     "price": {
       "value": 41.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 2438,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 2446,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Grande potenza per la sterilizzazione di 600 W. Tempo di sterilizzazione 8 minuti, il tempo di sterilizzazione è più veloce dopo 2 minuti di riscaldamento.",
@@ -330,7 +384,17 @@
       "Schermo: visualizza l'ora di ogni regolazione con maggiore comodità e facilità. Dispone di 3 modalità: puoi sterilizzare in 10 minuti, asciugare in 30, 40 o 50 minuti oppure fare le 2 di fila in 40, 50 o 60 minuti, scegliendo il tempo massimo/minimo.",
       "Rivestimento in ceramica della piastra riscaldante per una pulizia molto più semplice e veloce. Senza BPA: senza BPA, sicuro per conservare acqua, latte e cibo.",
       "Include diversi accessori: bicchiere con dosatore per versare l'acqua nel serbatoio e pinza per afferrare i prodotti appena sterilizzati."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 41.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FRM4RHM7",
@@ -341,14 +405,14 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 969,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 972,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DISPOSITIVO MULTIFUNZIONE 8-IN-1: Offre una soluzione completa per sterilizzare, asciugare, scongelare e riscaldare gli alimenti del neonato. Include una comoda funzione di conservazione protettiva fino a 24 ore, mantenendo gli oggetti pronti all'uso e offrendo la massima praticità quotidiana.",
@@ -356,6 +420,12 @@
       "CONTROLLO LED E SICUREZZA AUTOMATICA: Dispone di un funzionamento completamente automatico e di un moderno display LED con conto alla rovescia, che assicura una gestione precisa e intuitiva. Semplifica la routine quotidiana riducendo i tempi di attesa in totale sicurezza.",
       "GRANDE CAPACITÀ FINO A 8 BIBERON: Lo scomparto interno eccezionalmente spazioso consente di disporre in modo ordinato fino a 8 biberon contemporaneamente, oltre ad accessori come ciucci e tettarelle. Ottimizza lo spazio per soddisfare facilmente il fabbisogno giornaliero.",
       "MATERIALI PREMIUM E COMPONENTI SICURI: Realizzato interamente con materiali di alta qualità, privi di BPA e inodori, per garantire prestazioni stabili e una lunga durata nel tempo. Un prodotto affidabile firmato Momcozy, ideale per semplificare ogni momento della pappa."
+    ],
+    "priceHistory": [
+      {
+        "value": 84.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -368,14 +438,14 @@
     "price": {
       "value": 66,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 4994,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 4996,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dimentica lo stress dell’attesa:Lo sterilizzatore elettrico a vapore Grownsy sterilizza in soli 8 minuti, eliminando il 99,9% dei batteri, e asciuga i biberon fino al 31% più velocemente rispetto ad altri modelli. Ti fa risparmiare tempo ed energia, garantendo biberon puliti, sicuri e pronti all’uso quando ne hai più bisogno — anche alle 2 di notte.",
@@ -383,7 +453,17 @@
       "Massima tranquillità e igiene:Dopo la sterilizzazione, il filtro integrato previene la contaminazione dell’aria, mantenendo i biberon asciutti e sicuri. Perfetto per poppate notturne o mattutine, assicura biberon sempre pronti, igienizzati e senza batteri, eliminando la necessità di risciacquare e ogni preoccupazione per la sicurezza.",
       "Semplicità 5 in 1 per neogenitori:Ideale per mamme e papà alle prime esperienze. Lo sterilizzatore e asciugatore Grownsy offre 5 funzioni automatiche in un solo dispositivo:Sterilizza · Asciuga · Sterilizzazione rapida + asciugatura · Sterilizzazione profonda + asciugatura · Conservazione sterile.Rende la routine quotidiana più semplice e intuitiva.",
       "Compatibilità universale:Compatibile con biberon di tutte le principali marche come MAM, Chicco e Philips Avent, oltre a succhietti, parti del tiralatte e massaggiagengive. Dotato di spegnimento automatico in caso di pressione eccessiva o mancanza d’acqua, garantisce un utilizzo sicuro e affidabile ogni giorno."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 66,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0171X8UFK",
@@ -395,14 +475,14 @@
     "price": {
       "value": 37.32,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 18976,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 19043,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "STERILIZZAZIONE A VAPORE - VapoMat tratta biberon e piccoli accessori del bambino utilizzando vapore acqueo, senza aggiunta di disinfettanti chimici. Un ciclo dura circa 10 minuti, secondo le indicazioni del prodotto.",
@@ -410,6 +490,12 @@
       "USO QUOTIDIANO - Inserisci gli oggetti preventivamente puliti nei supporti dedicati, aggiungi l'acqua come indicato dal manuale e avvia il ciclo. La funzione di spegnimento automatico interviene al termine dell'operazione.",
       "PINZA IN DOTAZIONE - Una pinza pratica permette di estrarre gli accessori dopo il trattamento, evitando il contatto diretto con gli elementi appena riscaldati. Attendi sempre il raffreddamento prima di aprire e svuotare.",
       "DESIGN FUNZIONALE - Il contenitore e il coperchio sono in polipropilene; le dimensioni sono circa Ø 22,5cm e 27,5cm di altezza. Con coperchio chiuso, il contenuto resta trattato fino a 3 ore secondo le condizioni indicate."
+    ],
+    "priceHistory": [
+      {
+        "value": 37.32,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -422,14 +508,14 @@
     "price": {
       "value": 63.01,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 11454,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 11526,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Spia anti-incrostazioni: il design migliorato della piastra riscaldante previene il surriscaldamento, mentre la nuova spia anti-incrostazioni avvisa quando è necessario eseguire il ciclo di decalcificazione, per assicurare prestazioni ottimali dello sterilizzatore",
@@ -437,7 +523,17 @@
       "Conservazione dei biberon sterilizzati: al termine del ciclo di sterilizzazione, i contenuti rimarranno sterili fino a 24 ore lasciando il coperchio chiuso, per organizzare i biberon e gli accessori in modo pratico e sicuro​",
       "Sterilizzazione senza sostanze chimiche: elimina i virus** e il 99,9% dei batteri in modo naturale con il solo vapore, per allattare con il biberon in sicurezza senza bisogno di prodotti chimici aggressivi​",
       "Contiene sei biberon: compatibile con i biberon dei principali brand e formati per la massima versatilità. Può essere utilizzato anche per sterilizzare componenti del tiralatte, ciucci e altri accessori per l’allattamento​"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 63.01,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0D2R6LMPY",
@@ -449,14 +545,14 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1162,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 1166,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "STERILIZZA E RISCALDA 2 IN 1: Scaldabiberon e sterilizzatore Suavinex 2 in 1. Sterilizza biberon e ciucci e riscalda e scongela pappe, latte materno, pappe e biberon. Adatto per latte materno e formula. Dispone di 5 programmi automatici: modalità vapore rapido, modalità pappa, modalità bagnomaria, modalità scongelamento e modalità sterilizzazione. Si alimenta tramite cavo",
@@ -464,6 +560,12 @@
       "MODALITÀ VAPORE VELOCE: Usalo per scaldare il latte o l'acqua utilizzando il vapore. Sono necessari solo dai 2 ai 5 minuti affinché una bottiglia raggiunga circa 37ºC. Può essere utilizzato con biberon di plastica o di vetro",
       "MODALITÀ PAPPA: Riscalda gradualmente pappe, pappa o contenitori per alimenti per bambini. Può essere utilizzato con alimenti per l'infanzia congelati, da frigorifero o a temperatura ambiente, in contenitori di vetro o plastica",
       "MODALITÀ BAGNOMARIA: Riscalda gradualmente il latte materno fino a raggiungere una temperatura compresa tra 22ºC e 42ºC. Questo riscaldamento delicato preserva tutte le sostanze nutritive del latte materno"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -475,14 +577,14 @@
     "price": {
       "value": 72.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 27070,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 27142,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Soluzione 4 in 1 per genitori impegnati: Questo sterilizzatore e asciugatore biberon fa tutto: modalità Automatica (Sterilizza + Asciuga), solo Sterilizzazione, solo Asciugatura e Conservazione. Sterilizza in soli 10 minuti e asciuga in 30 minuti, con spegnimento automatico – tempo prezioso in più con il tuo neonato.",
@@ -490,6 +592,12 @@
       "Sempre pronto – fino a 48 ore: Questo sterilizzatore biberon conserva biberon, tettarelle e accessori fino a 48 ore dopo la sterilizzazione. Perfetto per le poppate notturne e il latte in polvere: biberon puliti ogni volta che ti servono.",
       "2 livelli e 3 combinazioni modulari: Questo sterilizzatore con asciugatura ad assetto modulare 3 in 1 ospita 6 biberon standard e accessori; i scomparti rimovibili tengono in ordine i pezzi piccoli. PARTI LAVABILI IN LAVASTOVIGLIE: solo coperchio, campana trasparente, vassoio e pinza, sotto i 60 °C. Meno faccende, più tempo con il tuo bambino.",
       "Facile da usare con protezioni multiple: Aggiungi 100 ml di acqua pura, carica gli accessori e scegli la modalità – lo sterilizzatore fa il resto e si spegne automaticamente a fine ciclo. Protezione anti-funzionamento a secco, anti-surriscaldo e avviso di livello acqua basso, per cicli sicuri e sereni."
+    ],
+    "priceHistory": [
+      {
+        "value": 72.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -500,16 +608,16 @@
     "model": "NU-ALST1088",
     "image": "https://m.media-amazon.com/images/I/31WbCbQhHUL._SL500_.jpg",
     "price": {
-      "value": 79.98,
+      "value": 79.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 9259,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 9264,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sterilizzazione Efficace al 99,99% – Elimina naturalmente batteri e germi con la sterilizzazione a vapore ad alta temperatura, garantendo una pulizia profonda di biberon, ciucci e accessori per bambini in pochi minuti.",
@@ -517,7 +625,17 @@
       "Conservazione Sterile fino a 72 Ore – Mantiene biberon e accessori sterilizzati per fino a 72 ore, attivando automaticamente un ciclo di asciugatura di 5 minuti ogni ora. Offre una protezione superiore rispetto ai prodotti standard con conservazione di sole 24 ore.",
       "Programmi Flessibili e Facili da Usare – Scegli tra 5 modalità: Sterilizzazione + Asciugatura Automatica, Solo Sterilizzazione (5 min), Solo Asciugatura, Conservazione Sterile 72H e Avvio Ritardato (fino a 24h) per la massima praticità.",
       "Grande Capacità e Design Intelligente – Sterilizza fino a 6 biberon a collo largo o 11 biberon a collo stretto contemporaneamente, più accessori. Presenta un design compatto ed elegante, display digitale touch e parti rimovibili lavabili in lavastoviglie per una pulizia facile e veloce."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.88,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00GN9D8FQ",
@@ -527,16 +645,16 @@
     "model": "ZEDMM280",
     "image": "https://m.media-amazon.com/images/I/31SiZZZCoeL._SL500_.jpg",
     "price": {
-      "value": 28.72,
+      "value": 28.74,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:06.110Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 2752,
-      "checkedAt": "2026-12-30T12:29:06.110Z"
+      "salesRank": 2755,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sterilizzazione sicura – nel pratico sterilizzatore microonde è possibile disinfettare biberon, ciucci, tettarelle e accessori per neonati in modo sicuro e igienico",
@@ -544,7 +662,17 @@
       "Molto capiente – Nello sterilizzatore trovano posto fino a 6 biberon con rispettivi accessori, su due livelli; il modo più semplice per sterilizzare biberon MAM",
       "Misure pratiche – grazie alle misure compatte (28 cm di diametro x 16,5 cm in altezza), lo sterilizzatore è perfetto per la maggior parte dei microonde",
       "Confezione – sterilizzatore mam a vapore per microonde, per sterilizzare biberon, ciucci e accessori, sterilizzatore capiente ma compatto, istruzioni in italiano, verde"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 28.74,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FR8NDLM1",
@@ -553,9 +681,9 @@
     "brand": "Momcozy",
     "image": "https://m.media-amazon.com/images/I/412OrSnu4EL._SL500_.jpg",
     "price": {
-      "value": 62.99,
+      "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -580,8 +708,8 @@
     ],
     "priceHistory": [
       {
-        "value": 62.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 55.99,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -594,7 +722,7 @@
     "price": {
       "value": 71.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -626,7 +754,7 @@
     "priceHistory": [
       {
         "value": 71.4,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -637,9 +765,9 @@
     "brand": "Nuby",
     "image": "https://m.media-amazon.com/images/I/31clVg9DmVL._SL500_.jpg",
     "price": {
-      "value": 105.09,
+      "value": 88.45,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -657,8 +785,8 @@
     ],
     "priceHistory": [
       {
-        "value": 105.09,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 88.45,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -668,12 +796,6 @@
     "title": "GROWNSY Scaldabiberon, Riscaldamento Rapido e Temperatura",
     "brand": "Grownsy",
     "image": "https://m.media-amazon.com/images/I/31iJ2th+uUL._SL500_.jpg",
-    "price": {
-      "value": 59,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.4,
       "count": 13314,

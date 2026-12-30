@@ -6,17 +6,11 @@
     "brand": "Hsweeth",
     "model": "F5052",
     "image": "https://m.media-amazon.com/images/I/41Ji84e5M-L._SL500_.jpg",
-    "price": {
-      "value": 32.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 5471,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 5474,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Vincitore del test 2026 e display digitale intelligente】 Hsweeth idropulsore dentale è un dispositivo per la pulizia dei denti di prima qualità dotato di controllo intelligente della pressione. Mira e rimuove con precisione il 99,99% della placca, prevenendone l'accumulo. Il display digitale intelligente mostra la percentuale di batteria in tempo reale e il livello di pressione in modalità personalizzabili. Suggerimento: puntare l'ugello verso i denti prima di accendere l'irrigatore.",
@@ -36,14 +30,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 80,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【DESIGN IMPERMEABILE】 Il design impermeabile IPX7 è adottato sia per l'interno che per l'esterno della macchina per fornire una doppia protezione, che impedisce perdite e consente di utilizzare l'idropulsore in sicurezza per la doccia in bagno.",
@@ -51,7 +45,17 @@
       "【BATTERIA A LUNGA DURATA】 L'irrigatore orale ricaricabile con potente batteria al litio da 1500 mAh è in grado di durare 10-15 giorni una volta completamente carico. La ricarica dell'interfaccia USB è applicabile a un power bank, un caricatore del telefono e un PC, ecc.",
       "【PORTATILE E GARANZIA DI QUALITÀ】 La caratteristica cordless e leggera lo rende ideale per i viaggi e i piccoli bagni.",
       "【DESIGN TRANQUILLO】 il basso rumore non disturberà gli altri e non interferirà con il tuo buon inizio di giornata."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 26.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 35.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09YRGSTYZ",
@@ -61,15 +65,15 @@
     "model": "F5020D",
     "image": "https://m.media-amazon.com/images/I/41kTK8V5O8L._SL500_.jpg",
     "price": {
-      "value": 111.04,
+      "value": 108.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Igiene dentale completa: porta la tua routine dentale a quella successiva rimuovendo ogni traccia di placca. Utilizzando l'alta pressione dell'acqua e un ugello rotante, nessun deposito di placca è fuori portata. L'aggiunta ideale alla tua routine dentale regolare",
@@ -77,6 +81,12 @@
       "Lunga durata: utilizzando una batteria ad alta capacità, una volta carica, funzionerà per 25-30 giorni dopo una ricarica completa di 4 ore. Il filo interdentale contiene anche un serbatoio d'acqua da 300 ml in modo da poter ottenere una pulizia completa di denti e gengive ogni volta",
       "Smart Tech: il detergente per denti ad acqua Tovendor ha una funzione di memoria, quindi mantiene la preferenza delle 3 modalità tra gli usi. Per proteggere il motore, il filo interdentale si spegne dopo 120 secondi dall'uso in modo che possa accendersi più a lungo tra una carica e l'altra e il suo periodo di utilizzo complessivo",
       "Il miglior compagno di viaggio: ogni confezione viene fornita con 5 punte per filo interdentale e un cavo di ricarica USB, in modo da poter portare il filo interdentale ovunque nel mondo e mantenere denti e gengive sani. Carica tramite il cavo e qualsiasi presa 5V 1A con una porta USB (come una banca di potere 5V 1A o porta USB del PC)"
+    ],
+    "priceHistory": [
+      {
+        "value": 108.84,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -89,14 +99,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 87209,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 87501,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "IDROPULSORE AVANZATO PER LA PULIZIA DEI DENTI: Il getto a doppio flusso da 0,3 mm di OPERAN, con 1200–1800 impulsi/min e pressione regolabile da 40–120 PSI, raggiunge lo spazio tra i denti e sotto il margine gengivale, rimuovendo i residui di cibo e aiutando a ridurre la placca che il filo interdentale tradizionale non riesce a raggiungere",
@@ -104,6 +114,12 @@
       "SERBATOIO DA 300 ML CON SFERA GRAVITAZIONALE: Il serbatoio da 300 ml copre un'intera sessione di pulizia senza doverlo riempire a metà. La sfera gravitazionale mantiene il getto costante da qualsiasi angolazione, anche inclinando l'impugnatura, così non perdi pressione durante il risciacquo. Il serbatoio si stacca in pochi secondi per una pulizia rapida e mantiene l'idropulsore sempre igienico",
       "BATTERIA DA 21 GIORNI E DESIGN PORTATILE: La batteria da 1500 mAh si ricarica in circa 4 ore e dura fino a 21 giorni. Leggero e senza fili, questo idropulsore da viaggio è ideale per ufficio, vacanze e uso quotidiano, e sta in qualsiasi borsa: la tua routine di igiene orale resta costante anche fuori casa",
       "IMPERMEABILE IPX7 E UTILIZZABILE SOTTO LA DOCCIA: Idropulsore senza fili con protezione IPX7, sicuro anche sotto la doccia. L'impugnatura antiscivolo garantisce una presa stabile; il getto mirato favorisce il comfort gengivale, pulisce delicatamente e lascia una sensazione di freschezza. Adatto anche a chi porta apparecchi ortodontici, è un idropulsore affidabile per l'uso quotidiano"
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -114,7 +130,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -147,7 +163,7 @@
     "priceHistory": [
       {
         "value": 99.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "WP-660EU",
@@ -155,7 +171,7 @@
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 1882,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -168,14 +184,14 @@
     "price": {
       "value": 40.12,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 2314,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 2315,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Efficacemente pulito】 Rispetto ai normali spazzolini da denti, stuzzicadenti, filo interdentale che non possono raggiungere le parti nascoste,Idropulsore TUREWELL dotato di motore di potenza 1250-1700 volte/min, pressione 30-125 psi,può raggiungere in profondità le parti nascoste per pulire il residui di cibo e massaggia le gengive, prenditi cura della tua bocca.",
@@ -183,6 +199,12 @@
       "【8 ugelli per tutta la famiglia】TUREWELL Idropulsore viene fornito con 3 punte ordinarie ad alta pressione di diversi colori, 5 altre punte per getto d'acqua per uso speciale, che puoi condividere con tutta la tua famiglia. Con questi ugelli a 360 gradi, puoi accedere facilmente a tutte le aree della bocca per pulire a fondo il tartaro, i residui di cibo tra i denti e le gengive.",
       "【Serbatoio ad alto volume e spazio di conservazione degli ugelli】 Contiene una capacità d'acqua di 22 once (600 ML) e fornisce 90 secondi di flusso d'acqua: non è necessario rabboccare. Il contenitore per ugelli con una scanalatura di separazione sulla parte superiore del filo interdentale può conservare gli ugelli in modo igienico per evitare perdite.",
       "【Timer di 3 minuti】 Dopo averlo utilizzato per 3 minuti, il filo interdentale si fermerà automaticamente per garantire un tempo di pulizia moderato e la durata del filo interdentale per acqua. Il serbatoio utilizza anelli a doppia tenuta per evitare in modo affidabile perdite d'acqua. La ventosa di base può trattenere superfici lisce come piastrelle, marmo."
+    ],
+    "priceHistory": [
+      {
+        "value": 40.12,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -195,14 +217,14 @@
     "price": {
       "value": 31.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 29811,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 29844,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Irrigazione orale a pulizia profonda: goditi una freschezza duratura e una pulizia duratura con questo potente filo interdentale elettrico BarberBoss. I getti d'acqua forti ma delicati rimuovono efficacemente particelle di cibo e detriti tra denti e gengive per un sorriso più pulito ogni giorno.",
@@ -210,6 +232,12 @@
       "5 modalità di pressione con impostazione personalizzata: seleziona tra modalità morbida, media, forte, getto o personalizzata (con 7 livelli di pressione regolabili) per soddisfare le tue esigenze di comfort e pulizia, perfetto per gengive sensibili, bretelle e pulizia profonda.",
       "Design compatto, impermeabile e sicuro per i viaggi: costruito con protezione impermeabile IPX8 per un uso sicuro in doccia. Dispone di un lucchetto da viaggio integrato e di un timer di arresto automatico di 2 minuti per una maggiore sicurezza. Un corpo elegante e leggero si adatta perfettamente alla borsa o al bagaglio.",
       "Grande serbatoio d'acqua da 340 ml resistente alle perdite: goditi il filo interdentale ininterrotto con il generoso serbatoio dell'acqua da 340 ml. Il suo design twist-lock staccabile previene le perdite, mentre l'ampia apertura garantisce un facile riempimento e una pulizia igienica dopo ogni utilizzo."
+    ],
+    "priceHistory": [
+      {
+        "value": 31.13,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -222,14 +250,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 1649,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tecnologia UV‑C avanzata per una migliore igiene: l'idropulsore F5056 utilizza la tecnologia UV‑C per effettuare una pulizia profonda di 10 minuti dopo ogni utilizzo, sanificando efficacemente componenti come il serbatoio dell’acqua e gli ugelli.",
@@ -237,6 +265,12 @@
       "Capacità serbatoio e impermeabilità IPX7: il serbatoio da 300 ml basta per una pulizia completa senza ricariche intermedie. Design modulare facile da smontare e pulire, l’apparecchio portatile è interamente impermeabile IPX7.",
       "Durata batteria e livello di rumorosità: batteria da 1400 mAh ricaricabile in sole 4 ore tramite porta USB‑C, fino a 40 giorni di autonomia, ideale per casa e viaggi. Funziona tra 68 e 73 decibel: potente ma silenzioso.",
       "Ugelli sostituibili: l'idropulsore portatile F5056 è dotato di quattro ugelli standard intercambiabili. Dopo ogni utilizzo, riponi semplicemente l’ugello sulla base per conservarlo e pulirlo, pronto per essere riutilizzato in tutta sicurezza."
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -249,14 +283,14 @@
     "price": {
       "value": 31.53,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 62267,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 62559,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Igiene orale completa con 4 ugelli versatili: BarberBoss idropulsore dentale include 2 ugelli standard, 1 ortodontico e 1 parodontale, offrendo una soluzione completa con il tuo irrigatore orale per la pulizia dei denti, la cura delle gengive e degli apparecchi ortodontici.",
@@ -264,6 +298,12 @@
       "Serbatoio capiente da 340 ml per uso continuo: L’irrigatore orale è dotato di un ampio serbatoio da 340 ml, che consente sessioni complete di filo interdentale elettrico senza interruzioni. Il design rimovibile con apertura larga facilita il riempimento e la pulizia, garantendo la massima igiene.",
       "Tecnologia a sfera gravitazionale a 360° per pulizia multi-angolo: Il meccanismo avanzato con sfera gravitazionale a 360° e punte rotanti permette all’idropulsore di erogare un getto d'acqua efficace da ogni angolazione, raggiungendo facilmente denti posteriori e spazi difficili.",
       "Impermeabile IPX8 e adatto all’uso sotto la doccia: Questo irrigatore orale portatile è completamente impermeabile grazie alla certificazione IPX8. Può essere utilizzato in ambienti umidi come la doccia, offrendo sicurezza e comodità senza rischi di danneggiamento."
+    ],
+    "priceHistory": [
+      {
+        "value": 31.53,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -274,7 +314,7 @@
     "price": {
       "value": 30.06,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -294,15 +334,15 @@
     "priceHistory": [
       {
         "value": 30.06,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "Y208",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 25377,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 25403,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -313,7 +353,7 @@
     "price": {
       "value": 62.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -333,19 +373,19 @@
     "priceHistory": [
       {
         "value": 62.69,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 65.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "C10",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 37998,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 38059,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -356,7 +396,7 @@
     "price": {
       "value": 49.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -389,15 +429,15 @@
     "priceHistory": [
       {
         "value": 49.5,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "AQ100_COLOR",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 2042,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 2043,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -410,14 +450,14 @@
     "price": {
       "value": 36.75,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 2777,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 2778,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "8 punte per ugelli multifunzionali per uso familiare: l'irrigatore orale domestico TUREWELL viene fornito con 8 punte, tra cui 3 punte per getto classiche, 1 pulisci lingua, 1 punta per placca dentale, 1 punta ortodontica, 1 punta parodontale e punta per spazzolino da denti. Queste punte a getto multifunzione possono aiutarti a pulire dove lo spazzolino da denti non può facilmente toccarsi. Gli ugelli a getto possono essere conservati in modo igienico e conveniente nel coperchio sigillato e sepa",
@@ -425,6 +465,12 @@
       "Pressione personalizzata e potente: dispone di 10 impostazioni di pressione dell'acqua (intervallo di 30-125 PSI). Prova le diverse pressioni dell'acqua per trovare un ambiente confortevole per denti e gengive. 1250-1700 volte / min per impulsi d'acqua ad alta frequenza assicurano la migliore igiene orale, che la tradizionale spazzolatura e il filo interdentale non riescono a raggiungere.",
       "Punta a getto ruotabile a 360°: l'ugello a getto rotante a 360° può raggiungere tutte le aree. Può raggiungere in profondità le parti nascoste per pulire il 99,99% dei residui di cibo e massaggiare le gengive, prendersi cura della propria bocca e fare un regalo ideale per la famiglia e gli amici.",
       "Servizio post-vendita amichevole 24 ore su 24: il flosser per acqua è realizzato in materiale ABS sicuro ed è approvato IPX4, FDA, CE, FCC ecc. Quindi puoi usarlo in sicurezza. Con 12 mesi di garanzia, la tua soddisfazione sarà di nuovo supportata! Il nostro team è dedicato a rispondere in modo rapido ed efficiente a tutte le domande e le esigenze. Non esitate a contattarci in caso di problemi."
+    ],
+    "priceHistory": [
+      {
+        "value": 36.75,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -437,14 +483,14 @@
     "price": {
       "value": 54.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 10968,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 10976,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Scopri un modo delicato ed efficace per rimuovere la placca: questo idropulsore rimuove fino al 99,9% della placca tra i denti e lungo il bordo gengivale in soli 60 secondi¹",
@@ -452,7 +498,17 @@
       "Portalo ovunque: grazie alle dimensioni compatte e al serbatoio pieghevole da 200 ml, con acqua sufficiente per una pulizia completa di 1 minuto, l’idropulsore è pratico da usare sia a casa che in viaggio",
       "Personalizza la tua routine di igiene interdentale con 3 modalità: Clean per un’efficacia quotidiana, Pulse per massaggiare e stimolare le gengive e Sensitive per una maggiore delicatezza",
       "Utilizza la punta Standard per una pulizia quotidiana efficace tra i denti e lungo il bordo gengivale, oppure passa alla punta Comfort, con bordo morbido, appositamente progettata per denti e gengive sensibili"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 54.17,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 74.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09XTX1NPB",
@@ -464,14 +520,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 5623,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 5626,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Facile ed efficiente, pulizia profonda】 Rispetto agli spazzolini da denti tradizionali, gli spazzolini tradizionali non possono pulire a fondo tra i denti e le parti nascoste. Idropulsore dentale Sawgmore ha impulsi d'acqua ad alta frequenza di 1250-1700 RPM, che possono pulire efficacemente tra denti e punti ciechi, rimuovere il 99,99% di residui di cibo e tartaro, massaggiare efficacemente le gengive, pulire i denti, prevenire l'alitosi e proteggere la salute orale.",
@@ -479,7 +535,17 @@
       "【Serbatoio d'acqua grande da 600 ml】 Irrigatore orale con una capacità di 600 ml, dotato di un tubo di ingresso flessibile da 1 metro, che può scaricare continuamente l'acqua per 90 secondi e può pulire l'intera bocca con un deposito d'acqua. Il design accurato a prova di perdite e il design antiscivolo possono garantire che il liquido non si rovesci durante l'uso e ridurre il rumore durante l'uso.",
       "【8 ugelli per soddisfare varie esigenze di pulizia】 L'irrigatore orale è dotato di 3 testine ordinarie ad alta pressione e 5 testine speciali per ugelli. La testina dell'ugello può essere ruotata di 360° per raggiungere tutte le aree della bocca per una pulizia igienica completa dei residui di cibo difficili da pulire con uno spazzolino o un filo interdentale.",
       "【Certificazione affidabile e assistenza post-vendita】 Sawgmore idropulsore ha certificazioni FDA, FCC, CE, RoHS e altre. In caso di problemi durante l'uso, non esitare a contattarci, ti risponderò entro 24 ore e fornirò una soluzione soddisfacente."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 35.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CJFFQRV7",
@@ -491,14 +557,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 4546,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 4548,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PULIZIA PROFONDA, MIGLIORAMENTO DELLA SALUTE DELLE GENGIVE: COSLUS C20 questo filo interdentale per denti con getto d'acqua a doppio filo ultra fine da 0,3 mm + 0,3 mm, 1400-1800 impulsi al minuto e pressione dell'acqua di 30-120 PSI. Lo stuzzicadenti con filo dentale ad acqua dispone di una potente pompa e tecnologia di stabilizzazione della pressione che mantiene stabile la pressione dell'acqua, delicato sulle gengive, rimuove efficacemente il 3 volte più della placca dentale e mantiene il respiro fresco",
@@ -506,7 +572,17 @@
       "SERBATOIO D'ACQUA DISTACABILE DA 300ML EXTRA: Non è necessario riempirlo frequentemente. Il design a spinta-estrazione rende facile sostituire il serbatoio d'acqua. Questo filo interdentale a getto d'acqua è dotato di un serbatoio da 300 ml, senza bisogno di riempirlo ripetutamente. L'ampia apertura rende facile la pulizia e il riempimento, rendendo la pulizia della bocca più comoda ed efficiente.",
       "4 MODALITÀ PER TUTTA LA FAMIGLIA: COSLUS C20 idropulsore orale con 4 modalità: Normale, Soft, Massaggio, Bambini. Ideale per una pulizia profonda e personalizzata. Scegli Normale per rimuovere i residui di cibo, Soft per una pulizia delicata su denti sensibili, Massaggio per lenire e massaggiare delicatamente le gengive, Bambini per una pulizia sicura e dolce ai più piccoli. Perfetto per l’igiene orale quotidiana di adulti e bambini.",
       "5 PUNTE MULTIFUNZIONE JET, PULIZIA A 360°: COSLUS C20 questo pulitore per denti d'acqua viene fornito con 5 punte di ricambio per il jet. L'ugello girevole a 360° consente una facile pulizia in qualsiasi angolazione, aiutando carie, scolorimento dei denti, problemi gengivali e denti sensibili. Adatto a persone con denti sensibili e soddisfa le diverse esigenze dei membri della famiglia in materia di pulito dentistiche"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07D1B7PM5",
@@ -518,14 +594,14 @@
     "price": {
       "value": 44.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:10.839Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 4440,
-      "checkedAt": "2026-12-30T12:25:10.839Z"
+      "salesRank": 4441,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PULIZIA TRA I DENTI, DOVE LO SPAZZOLINO NON ARRIVA: Aquapik PRO è un idropulsore dentale fisso che completa lo spazzolino con un getto d’acqua a pressione e pulsato. Raggiunge gli spazi tra i denti e il bordo gengivale, aiuta a eliminare i residui di cibo e rende più semplice la pulizia intorno ad apparecchi ortodontici e brackets. Finisci la tua routine con la sensazione di bocca pulita.",
@@ -533,6 +609,12 @@
       "OGNUNO CON IL SUO UGELLO, TUTTO IN ORDINE: 8 ugelli inclusi. I 3 standard hanno colori diversi, così fino a 3 persone usano il proprio, e in più hai l’ugello ortodontico, parodontale, spazzolino, pulisci lingua e per la placca. Si cambiano con il tasto di sgancio sull’impugnatura e si ripongono nel coperchio del serbatoio: niente ugelli persi o sparsi sul lavandino.",
       "COMODO DA USARE OGNI GIORNO: orienti il getto verso ogni zona della bocca ruotando la ghiera dell’impugnatura, che gira di 360°. Fisso e con filo, resta pronto accanto al lavandino senza batterie da ricaricare, con i fermi della base per tenerlo al suo posto. Il serbatoio da 600 ml si stacca per riempirlo al rubinetto e si rimette in un attimo. Disponibile in bianco e in blu.",
       "3 ANNI DI GARANZIA E MANUTENZIONE SEMPLICE: Aquapik PRO, progettato in Europa e con assistenza diretta al cliente, ha 3 anni di garanzia dalla data di acquisto. Per farlo durare, svuota il serbatoio dopo ogni utilizzo e lascialo asciugare capovolto; con acqua dura usa acqua distillata per evitare ostruzioni nella pompa. Nella confezione: idropulsore con serbatoio, 8 ugelli e manuale di istruzioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 44.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -543,7 +625,7 @@
     "price": {
       "value": 38.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -563,7 +645,7 @@
     "priceHistory": [
       {
         "value": 38.69,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -575,7 +657,7 @@
     "price": {
       "value": 42.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -591,7 +673,7 @@
     "priceHistory": [
       {
         "value": 42.58,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -601,9 +683,9 @@
     "title": "Panasonic EW1614AW503 PACK Irrigatore Orale per la Famiglia",
     "brand": "Panasonic",
     "price": {
-      "value": 117.83,
+      "value": 117.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -631,8 +713,8 @@
     ],
     "priceHistory": [
       {
-        "value": 117.83,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 117.85,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -644,7 +726,7 @@
     "price": {
       "value": 28.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -664,7 +746,7 @@
     "priceHistory": [
       {
         "value": 28.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

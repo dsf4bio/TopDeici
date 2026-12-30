@@ -9,14 +9,14 @@
     "price": {
       "value": 399,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:44.969Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 34177,
-      "checkedAt": "2026-12-30T12:24:44.969Z"
+      "salesRank": 34385,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Funzionamento a freddo I decespugliatori sono dotati di uno speciale tipo di cuscinetto senza contatto. Questi cuscinetti, uguali a quelli utilizzati dalla NASA, sono rinomati per la loro resistenza alla contaminazione da polvere e sono i migliori per l'estrema velocità di funzionamento. Questi cuscinetti girano liberamente con poca resistenza e sono estremamente silenziosi. Durano più a lungo rispetto a quelli tradizionali con guarnizione in gomma a contatto totale, soggetti alla contaminazione",
@@ -24,6 +24,12 @@
       "Tenersi alla larga dalla polvere I nostri decespugliatori sono progettati per lavorare in un ambiente irregolare e ostile. Abbiamo sviluppato un'unità di trasmissione per impieghi gravosi, resistente agli urti, diversa dal tradizionale tipo in acciaio stampato, e rielaborata per offrirti la migliore protezione contro la polvere che potrai trovare sul mercato.",
       "Solo Honda fa tutto questo. Il nostro albero di trasmissione a sei scanalature non teme alcun confronto, Le carene esterne del motore e della trasmissione hanno una finitura di qualità con un'impugnatura ergonomica e un rivestimento in gomma che garantisce un migliore grip.",
       "2 ANNI DI GARANZIA - Semplicemente inarrestabili. Questo è il motivo per cui siamo in grado di offrire una solida garanzia per l'uso domestico sulla nostra gamma di prodotti principali che copre sia i ricambi che la manodopera. Durata della garanzia Anche la nostra garanzia mantiene lo stesso valore per tutta la sua durata, perciò l'ultimo giorno di copertura è esattamente identico al primo. Solida e affidabile, proprio come i nostri decespugliatori."
+    ],
+    "priceHistory": [
+      {
+        "value": 399,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -36,14 +42,14 @@
     "price": {
       "value": 103.75,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:44.969Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 3064,
-      "checkedAt": "2026-12-30T12:24:44.969Z"
+      "salesRank": 3066,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "FACILE DA INIZIARE: Collegare e iniziare: con il tagliabordi elettrico da 1200 W, potete iniziare a tagliare il prato immediatamente e non dovete preoccuparvi dei filtri del gas o dell'olio",
@@ -51,6 +57,12 @@
       "COMFORT FUNZIONALE: La barra in alluminio in due pezzi con attacco in acciaio fornisce la stabilità necessaria per il tagliabordi e grazie all'impugnatura supplementare è possibile raggiungere facilmente ogni angolo del giardino",
       "FACILE DA UTILIZZARE: con il suo peso ridotto di 5.5 kg, il tagliabordi è leggero e convince con un buon rapporto peso/potenza, rendendo più facile il lavoro in giardino",
       "LA PIATTAFORMA AC: la nostra gamma Eletric Range è adatta ai clienti con aree di giardino più piccole che vogliono comunque ottenere il massimo dal loro giardino e che apprezzano maggiormente il prezzo e il comfort"
+    ],
+    "priceHistory": [
+      {
+        "value": 103.75,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -60,9 +72,9 @@
     "brand": "Bosch",
     "image": "https://m.media-amazon.com/images/I/31YDWXXDyKL._SL500_.jpg",
     "price": {
-      "value": 177.53,
+      "value": 182.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -88,8 +100,8 @@
     ],
     "priceHistory": [
       {
-        "value": 177.53,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 182.96,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -103,14 +115,14 @@
     "price": {
       "value": 123.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:44.969Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 3373,
-      "checkedAt": "2026-12-30T12:24:44.969Z"
+      "salesRank": 3374,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【La Sicurezza Prima di Tutto】 ① Il design sicuro con inversione di rotazione impedisce la caduta delle lame rotanti; ② Dotato di doppi blocchi di sicurezza per prevenire efficacemente l'avvio accidentale; ③ Design con scudo anti-detriti per bloccare erba tagliata e detriti volanti. Il design di questo decespugliatore a batteria, che mette al primo posto la sicurezza, offre maggiore tranquillità durante il taglio.",
@@ -118,7 +130,17 @@
       "【2*4000 mAh Batteries, Lunga Durata】Il decespugliatore elettrico è dotato di due batterie al litio da 4,0 Ah, con una capacità superiore del 50% rispetto alle normali batterie sul mercato, che offrono 60-90 minuti di autonomia continua, garantendo operazioni di giardinaggio su larga scala ininterrotte. Consiglio: più leggera è la lama, maggiore è l'autonomia. Scegliere la lama appropriata in base al diametro dell'erba per la migliore esperienza utente.",
       "【5 Lame per Diverse Esigenze di Diserbo】Il decespugliatore è dotato di 5 lame per soddisfare diverse esigenze di diserbo. ①1 * Filo Taglio in Nylon --- Adatta per tagliare erba giovane ed erbacce leggere; ②2 * Dritta Lama --- Adatte per tagliare erbacce europee di dimensioni standard; ③1 * Triangolare Lama --- Adatta per erbacce spesse e siepi; ④2 * Rotonda Lama --- Eccellenti per la potatura di arbusti. ⑤1 * Pazzola in Acciaio --- Per rimuovere il muschio dalle fessure del selciato.",
       "【Design Ultraleggero 2KG per Taglio Confortevole】 ①Design ultraleggero 2KG, progettato per utilizzo prolungato, riducendo l'affaticamento. ②Asta telescopica regolabile da 100-140cm, eliminando la necessità di chinarsi e prevenendo il mal di schiena. ③Testina di taglio regolabile da 0 a 90° per una facile pulizia di prati in pendenza o angoli difficili da raggiungere.④La larghezza di taglio di 20cm, riduce il numero di spostamenti avanti e indietro quando si lavora su prati di grandi dimensioni."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 123.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08XY3JXQ7",
@@ -129,7 +151,7 @@
     "price": {
       "value": 133.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -161,7 +183,7 @@
     "priceHistory": [
       {
         "value": 133.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -174,7 +196,7 @@
     "price": {
       "value": 69.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -207,7 +229,7 @@
     "priceHistory": [
       {
         "value": 69.05,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -219,16 +241,16 @@
     "model": "AH1522",
     "image": "https://m.media-amazon.com/images/I/31uRKe+kS3L._SL500_.jpg",
     "price": {
-      "value": 70.99,
+      "value": 71.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:44.969Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 301886,
-      "checkedAt": "2026-12-30T12:24:44.969Z"
+      "salesRank": 302075,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "La testina di ricambio è compatibile esclusivamente con il tagliabordi EGO POWER+ POWERLOAD (modello ST1510T e ST1510T-FC).",
@@ -236,6 +258,12 @@
       "Linea a doppia alimentazione da 2,4 cm.",
       "Testa pre-ferita con 40 cm di linea professionale.",
       "Le parti originali EGO garantiscono compatibilità, qualità e prestazioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 71.81,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -247,7 +275,7 @@
     "price": {
       "value": 63.67,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -280,7 +308,7 @@
     "priceHistory": [
       {
         "value": 63.67,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -294,14 +322,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:44.969Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 1386,
-      "checkedAt": "2026-12-30T12:24:44.969Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Conciliare efficienza e praticità】Questa decespugliatore a batteria è dotato di una potenza di 800W e di un'elevata velocità di rotazione di 11.000 giri/min, che si combinano perfettamente per garantire un taglio efficiente senza necessità di ripetute passaggi, migliorando notevolmente l'efficacia di lavoro e adattandosi a una vasta gamma di situazioni, in grado di soddisfare le esigenze di diversi utenti. L'erogazione di potenza è uniforme e duratura, rendendolo adatto a una varietà di terreni complessi e garantendone la massima praticità.",
@@ -309,6 +337,12 @@
       "【Coniugare praticità ed efficienza】Grazie al suo peso ridotto,Questa decespugliatore a batteria può essere utilizzato con facilità anche da donne e anziani; la lama è ruotabile di 90 gradi, consentendo di raggiungere senza difficoltà angoli difficili come quelli vicino ai muri, ai bordi delle aiuole e ai cespugli, senza doversi accovacciare per tagliare a mano, garantendo così una “potatura senza punti morti” e aumentando ulteriormente la praticità d'uso.",
       "【Adattarsi alle diverse esigenze】Questa decespugliatorea a batteria è dotato di quattro diverse lame, che consentono una regolazione precisa in base alle diverse condizioni d'uso e ai tipi di erba. Che si tratti della manutenzione quotidiana del giardino, della potatura o della rimozione delle erbacce negli angoli, è possibile trovare la lama adatta a ogni esigenza. L'utente può sostituire liberamente le lame in base alle proprie necessità.",
       "【Coniugare resistenza e sicurezza】Questa decespugliatorea a batteria coniuga resistenza e sicurezza: la sua robustezza riduce al minimo gli interventi di manutenzione, mentre la sua sicurezza garantisce un utilizzo senza preoccupazioni. Grazie a questi due vantaggi, ogni volta che ti occupi della cura del giardino risparmierai tempo, fatica e stress. Non dovrai preoccuparti di guasti dovuti all’usura né dei rischi legati all’utilizzo: facile da usare e stabile durante il lavoro, renderà la cura del giardino più semplice e tranquilla."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -320,7 +354,7 @@
     "price": {
       "value": 84.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -351,12 +385,12 @@
     "priceHistory": [
       {
         "value": 84.98,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 119.95,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -369,14 +403,14 @@
     "price": {
       "value": 149.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:44.969Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 2683,
-      "checkedAt": "2026-12-30T12:24:44.969Z"
+      "salesRank": 2681,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🍀 【Compatibile con batterie Makita】 Questo tagliabordi può funzionare con batterie agli ioni di litio Makita compatibili da 18 V–21 V. Caricare le batterie fornite esclusivamente con il caricabatterie in dotazione.",
@@ -384,6 +418,12 @@
       "🍀 【Kit professionale 4 in 1 – Ora con aggiornamenti】 Accessori disponibili. Filettatura: M10 × 1,5 mm. Spazzola per erbacce extra larga da 15 cm (6\") – pulisce le fughe molto più velocemente dei modelli da 8 cm. Inoltre, testina a filo automatica: nessuna regolazione necessaria, bordi perfetti in un solo passaggio – ideale come tagliabordi. Include anche una lama per sega massiccia da 25 cm (10\") per rami spessi e un disco a 3 denti per la vegetazione fitta.",
       "🍀 【Display LCD intelligente e doppia batteria】 Sono incluse due potenti batterie da 21 V e 4000 mAh. Ogni batteria garantisce fino a 20 minuti di autonomia (a seconda dell’utensile da taglio), sufficiente per la maggior parte dei lavori di rifinitura e bordatura in giardino. Il display LED mostra il tempo residuo in tempo reale. Consigliato anche come decespugliatore.",
       "🍀 【Stelo più lungo, maggiore sicurezza】 Grazie alla lunghezza totale di 168 cm, non sarà necessario chinarsi – protegge la schiena ed è adatto a persone fino a 185 cm di altezza. Il sistema a doppio interruttore e il robusto scudo di protezione garantiscono la massima sicurezza. L’impugnatura morbida e la tracolla distribuiscono il peso in modo ottimale – ideale per donne e anziani per un taglio senza affaticamento."
+    ],
+    "priceHistory": [
+      {
+        "value": 149.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -396,14 +436,14 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:44.969Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 2488,
-      "checkedAt": "2026-12-30T12:24:44.969Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "POTENZA A BENZINA: Motore a scoppio 2 tempi da 52 cc con elevata forza di taglio, adatto alla rimozione di erba alta, sterpaglie e vegetazione resistente in giardini e aree esterne.",
@@ -411,6 +451,12 @@
       "IMPUGNATURA ERGONOMICA: Struttura studiata per garantire una presa stabile e un buon controllo durante il lavoro, facilitando la guida dell’attrezzo anche su superfici irregolari.",
       "TRACOLLA PROFESSIONALE: Tracolla inclusa per una migliore distribuzione del peso, utile per ridurre l’affaticamento e lavorare in modo più equilibrato durante sessioni prolungate.",
       "UTILIZZO VERSATILE: Ideale per il taglio di bordi, prati, rovi e cespugli, indicato per utenti domestici che necessitano di un decespugliatore potente e flessibile per la cura del giardino."
+    ],
+    "priceHistory": [
+      {
+        "value": 149,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -422,14 +468,14 @@
     "price": {
       "value": 62.92,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:44.969Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 27228,
-      "checkedAt": "2026-12-30T12:24:44.969Z"
+      "salesRank": 27438,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Decespugliatore Elettrico Senza Fili: dotato di un potente motore in rame puro da 800W con una velocità massima di 18.000 giri/min. Include due batterie potenziate da 21V 2,0mAh ad alta capacità e lunga durata (tempo di funzionamento a vuoto 70-100 minuti, tempo di lavoro 55-75 minuti) per garantire un'ottima autonomia, ideale per tutte le esigenze quotidiane di taglio e manutenzione del prato.",
@@ -437,6 +483,12 @@
       "Bordatore a batteria con 3 tipi di lame: lama in nylon rinforzato (3 volte più resistente delle lame ordinarie) per il taglio dell'erba; lame in acciaio inossidabile per erbacce folte e piccoli arbusti; lame per sega circolare per arbusti più spessi, rami e giovani alberi. Il diserbo del prato del giardino può essere effettuato facilmente.",
       "Design Sicuro e Confortevole: il decespugliatore elettrico presenta un sistema a doppio pulsante di sicurezza; è necessario premere contemporaneamente il blocco di sicurezza e il grilletto per l'avvio. Include un paraspruzzi per l'erba che impedisce gli schizzi d'erba durante il taglio. Il dispositivo pesa solo 1,8 kg, risultando leggero e facile da maneggiare per chiunque.",
       "Molteplici scenari di utilizzo: progettato per eliminare le erbacce in eccesso in esterni o sui terrazzi, questo decespugliatore senza fili con ruote è uno strumento essenziale per la cura del verde, prevenendo la proliferazione delle erbacce. Ideale per case, patii e giardini. Il motore efficiente e silenzioso permette di lavorare senza disturbare voi o i vostri vicini."
+    ],
+    "priceHistory": [
+      {
+        "value": 62.92,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -446,9 +498,9 @@
     "brand": "WORX",
     "image": "https://m.media-amazon.com/images/I/31UiMs7psqL._SL500_.jpg",
     "price": {
-      "value": 93.15,
+      "value": 106.67,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -475,8 +527,8 @@
     ],
     "priceHistory": [
       {
-        "value": 93.15,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 106.67,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -489,7 +541,7 @@
     "price": {
       "value": 107.31,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -508,7 +560,7 @@
     "priceHistory": [
       {
         "value": 107.31,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -521,7 +573,7 @@
     "price": {
       "value": 109,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -553,12 +605,12 @@
     "priceHistory": [
       {
         "value": 109,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
-      "value": 184.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "value": 119.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -570,7 +622,7 @@
     "price": {
       "value": 255,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -589,7 +641,7 @@
     "priceHistory": [
       {
         "value": 255,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -602,7 +654,7 @@
     "price": {
       "value": 219,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -621,12 +673,12 @@
     "priceHistory": [
       {
         "value": 219,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 264.95,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   }
 ]

@@ -9,14 +9,14 @@
     "price": {
       "value": 52.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 261,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Macchina per caffè espresso e cappuccino espresso, prepara tutti i tipi di caffè premendo un pulsante; include un doppio braccio di scarico e due portafiltri per la preparazione di uno o due caffè alla volta",
@@ -24,7 +24,17 @@
       "Include piroscafo regolabile con protezione per l'uso, per schiumare il latte, emettere acqua calda per infusi, riscaldare liquidi e preparare cappuccini e ha anche indicatori luminosi in ogni funzione",
       "Include misurino con pressa da caffè e serbatoio dell'acqua rimovibile con capacità di 1,5 litri e vassoio raccogligocce rimovibile per una facile pulizia",
       "Valvola di sicurezza che rilascia automaticamente la pressione, indicatori luminosi in ogni funzione."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 52.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B092SQYHV9",
@@ -36,14 +46,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 4439,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 4443,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "☕ PORTAFILTRO COMPLETO DI FILTRO: braccetto portafiltro di ricambio fornito già completo di filtro, pronto da montare per sostituire il portafiltro usurato, danneggiato o smarrito della tua macchina da caffè espresso.",
@@ -51,6 +61,12 @@
       "✅ COMPATIBILE CON SAECO: ricambio adattabile per le macchine da caffè espresso Saeco compatibili, ideale per ripristinare il corretto uso quotidiano della macchina. Prodotto compatibile, non originale Saeco.",
       "📏 VERIFICA LA COMPATIBILITÀ: prima dell'acquisto confronta modello della macchina, forma, diametro e attacco con il tuo portafiltro originale, per evitare resi inutili e ricevere il ricambio giusto.",
       "🧼 FACILE DA USARE E PULIRE: si aggancia al gruppo erogatore come il portafiltro originale, senza attrezzi; dopo ogni utilizzo basta sciacquare filtro e braccetto con acqua calda per mantenerli puliti."
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -63,14 +79,14 @@
     "price": {
       "value": 55.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 209806,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 211953,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Facile rimozione: picchiettare il portafiltro contro la barra per uno smaltimento rapido e senza disordine dei fondi di caffè.",
@@ -78,6 +94,12 @@
       "Conservazione: può contenere fino a 10 dischi a doppio colpo.",
       "Facile da pulire: la barra è rimovibile per una facile pulizia.",
       "Finitura premium: elegante finitura in acciaio inossidabile."
+    ],
+    "priceHistory": [
+      {
+        "value": 55.72,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -90,14 +112,14 @@
     "price": {
       "value": 139.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 26083,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 26100,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "INIZIA LA GIORNATA CON UN CAPPUCCINO: La nostra macchina da caffè ti consente di preparare fino a 1 o 2 tazzine di caffè espresso, ma non solo. Dispone inoltre di contenitore per latte da 0.5L per cappuccino, latte macchiato molto altro.",
@@ -105,6 +127,12 @@
       "SCHIUMA COME AL BAR: Questa macchina caffè con montalatte crea schiuma come al bar, per un esperienza di gusto totale anche a casa. Il suo serbatoio da 1.8L ti consente di preparare diverse tazze di caffè e può essere facilmente rimosso e riempito.",
       "CONTROLLI TOUCH PER UN FACILE UTILIZZO: Le nostre macchine per caffè espresso sono facili da usare e da pulire. Utilizza la funzione di pulizia automatica per pulire l'interno e decalcificarlo, garantendo un uso prolungato della macchina caffè.",
       "ELEGANZA, STILE E FUNZIONE: Questa macchina del caffè ha un design compatto e raffinato in acciaio inossidabile lucido e curve fluide che si adattano a qualsiasi cucina moderna. L’accessorio perfetto per il tuo caffè ogni mattina o dopo pranzo."
+    ],
+    "priceHistory": [
+      {
+        "value": 139.58,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -117,14 +145,14 @@
     "price": {
       "value": 55.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 10315,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 10321,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Macchina per caffè espresso dal design elegante e compatto. Potenza massima di 1100 W che prepara tutti i tipi di caffè.",
@@ -132,7 +160,17 @@
       "Include vaporizzatore orientabile con protezione che testurizza il latte e ti offre la migliore schiuma. Inoltre, emette acqua calda alla temperatura ideale per le infusioni.",
       "Braccio portafiltri con doppia uscita e due filtri per preparare automaticamente fino a due caffè.",
       "Serbatoio dell'acqua rimovibile con capacità di 1,25 litri. Vassoio riscaldato tazze in acciaio inossidabile."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 55.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 80.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FR4T7LHY",
@@ -143,14 +181,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 35102,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 35144,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Offriamo kit per espresso nelle misure da 51 mm, 54 mm e 58 mm; seleziona la dimensione compatibile con il tuo portafiltro.",
@@ -158,6 +196,12 @@
       "【Distribuzione Uniforme e Pressatura Costante】Il distributore regolabile con assistenza gravitazionale livella il caffè macinato in modo uniforme, creando una superficie perfettamente liscia prima della pressatura. Il pressino a molla applica una pressione costante di circa 30 lb e può essere regolato ruotando l'impugnatura, garantendo una compattazione uniforme per un'estrazione più precisa e risultati ripetibili.",
       "【Strumento WDT Professionale con 12 Aghi in Acciaio Inox】Lo strumento WDT è dotato di 12 aghi ultrafini da 0,35 mm in acciaio inox 304 che eliminano efficacemente i grumi e distribuiscono il caffè in modo omogeneo. Questo migliora il flusso dell'acqua, riduce il channeling e massimizza l'estrazione, permettendo di ottenere un espresso più corposo e dal gusto più equilibrato.",
       "【Imbuto Dosatore e Puck Screen Riutilizzabile】L'imbuto dosatore mantiene il caffè all'interno del portafiltro durante la preparazione, riducendo sprechi e disordine. Il puck screen riutilizzabile in acciaio inox da 1,7 mm favorisce una distribuzione uniforme dell'acqua, migliora l'estrazione, riduce il channeling e aiuta a mantenere pulita la doccetta del gruppo erogatore, prevenendo accumuli e ostruzioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -168,7 +212,7 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -202,7 +246,7 @@
     "priceHistory": [
       {
         "value": 149.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -216,14 +260,14 @@
     "price": {
       "value": 149.18,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 5822,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 5824,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Montalatte automatico integrato: puoi gustare cappuccino e bevande cremose ogni volta che vuoi, a preparare il latte ci pensa lei",
@@ -231,7 +275,17 @@
       "Sistema brevettato per cialde: l'esclusivo sistema in dotazione ottimizza l’erogazione, per ottenere un espresso cremoso anche con la praticità delle cialde in carta",
       "Display touch a colori con 9 programmi: passa con un gesto dall’espresso al cappuccino, dal caffè lungo a quello freddo, oppure scegli solo latte o schiuma",
       "Cialde e caffè macinato: puoi utilizzare sia cialde in carta che caffè macinato grazie all’adattatore e ai 2 filtri inclusi"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 149.18,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 159,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B087WM4T7J",
@@ -243,14 +297,14 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 19156,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 19169,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Questo portafiltro senza fondo per caffè è realizzato in acciaio inossidabile 304 di alta qualità per uso alimentare, ecologico e atossico, più igienico e sicuro.",
@@ -258,6 +312,12 @@
       "Design di precisione con fori fini, filtro circostante per filtrare uniformemente la polvere di caffè, risparmio di lavoro e leggero da usare, alta efficienza di lavoro.",
       "Progettato con manico ergonomico in legno massiccio per una presa comoda e una maneggevolezza stabile.",
       "Design staccabile, comodo e veloce da smontare, più facile da usare, e il manico senza fondo è facile da pulire e non ha angoli morti."
+    ],
+    "priceHistory": [
+      {
+        "value": 37.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -268,16 +328,16 @@
     "model": "E6EC1-6BST",
     "image": "https://m.media-amazon.com/images/I/41kqElY9leL._SL500_.jpg",
     "price": {
-      "value": 99.99,
+      "value": 76.67,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 2594,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 2598,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ESPRESSO E CAPPUCCINO A CASA: La macchina caffè espresso Electrolux Explore 6 prepara fino a 2 tazze di espresso cremoso o un cappuccino come al bar.",
@@ -285,6 +345,12 @@
       "TECNOLOGIA THERMOBLOCK: Il sistema ThermoBlock porta rapidamente l'acqua alla temperatura ideale, per un'estrazione costante tazza dopo tazza.",
       "MONTALATTE INTEGRATO: Lancia a vapore con montalatte per una schiuma di latte vellutata, perfetta per cappuccino e latte macchiato.",
       "FACILE DA USARE E PULIRE: Serbatoio acqua rimovibile e vaschetta estraibile; design compatto nero elegante, ideale per ogni cucina."
+    ],
+    "priceHistory": [
+      {
+        "value": 76.67,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -297,14 +363,14 @@
     "price": {
       "value": 51.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 65646,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 65803,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Set Completo 7 Pezzi per un Espresso】Questo kit barista caffè accessori contiene tutto il necessario: tamper graduato 51mm, distributore, strumento WDT, anello dosatore magnetico, filtro puck, spazzola e stazione di pressatura in legno. Niente acquisti, pronto all’uso.",
@@ -312,6 +378,12 @@
       "【Materiali per Una Lunga Durata】Tamper e distributore di questo kit barista caffè tamper sono in acciaio inox 304 e alluminio, il filtro puck in acciaio 316 resistente alla corrosione. Lo strumento wdt caffè barista combina ABS con aghi in acciaio, pensato per durare.",
       "【Stazione di Pressatura in Legno per Ordine e Praticità】La stazione in legno di Sapelli con base in silicone di questo kit barista caffè accessori offre un appoggio stabile per tamper, distributore e strumenti. Tutto in ordine e sempre a portata di mano.",
       "【Anello Dosatore Magnetico per Un Lavoro Pulito】L’anello dosatore magnetico di questo wdt caffè barista accessori tiene saldamente il portafiltro, niente caffè che si rovescia. Piano di lavoro pulito e riempimento preciso senza sprechi."
+    ],
+    "priceHistory": [
+      {
+        "value": 51.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -324,14 +396,14 @@
     "price": {
       "value": 109.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 17751,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 17765,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "KRUPS MINI MAESTRO: La macchina per caffè espresso manuale dal formato mini che porta a casa l'autentico espresso, con aroma intenso, crema vellutata e gusto ricco, proprio come al bar",
@@ -339,6 +411,12 @@
       "ULTRA COMPATTA: Con soli 12 cm di larghezza trova facilmente posto in qualsiasi cucina, senza rinunciare alle prestazioni",
       "CAPPUCCINI CREMOSI: La lancia vapore crea una schiuma di latte densa e vellutata per preparare facilmente cappuccini, caffellatte e latte macchiato; erogatore di acqua calda integrato",
       "SEMPLICE E VELOCE: Il display touch con 3 ricette one touch ti permette di preparare espresso, doppio o americano con un solo tocco; il riscaldamento rapido la porta in temperatura in meno di un minuto"
+    ],
+    "priceHistory": [
+      {
+        "value": 109.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -348,17 +426,11 @@
     "brand": "Neretva",
     "model": "PE3690SU",
     "image": "https://m.media-amazon.com/images/I/51Qe9mIj5GL._SL500_.jpg",
-    "price": {
-      "value": 184.43,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 381154,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 383257,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Indicatore di pressione integrato: la macchina portafiltro Neretva dispone di un manometro integrato che visualizza con precisione la pressione di infusione e consente di regolare le impostazioni in base al tuo gusto personale. Il sistema di pressione da 15 bar e la potente caldaia da 1450 W garantiscono un'estrazione dell'espresso di alta qualità e consentono la preparazione di latte, cappuccino e altre specialità di caffè. Anche i principianti possono preparare facilmente deliziosi caffè.",
@@ -378,18 +450,24 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 145551,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 147700,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "100% di alta qualità di ricambio adattabile. L'articolo si adatta al modello indicato. Verificare la compatibilità dell'articolo con il prodotto in vostro possesso.",
       "Istruzioni per il reso dell'oggetto ricevuto .... dopo aver aperto la richiesta di reso e stampato l'indirizzo di spedizione.. 1 l'oggetto non deve essere usato, deve essere inviato con la sua confezione originale , imballato in modo che non vengono attaccate etichette o nastri sulla confezione originale. ..... 2 La spedizione del reso e' a carico del cliente..... 3 Verra' rimborsato l'oggetto restituito, non vengono rimborsate le spese di spedizione."
+    ],
+    "priceHistory": [
+      {
+        "value": 31.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -399,17 +477,11 @@
     "brand": "Gaggia",
     "model": "EG2111/03",
     "image": "https://m.media-amazon.com/images/I/41JpYvoPTnL._SL500_.jpg",
-    "price": {
-      "value": 115.69,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:25.706Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 41548,
-      "checkedAt": "2026-12-30T12:19:25.706Z"
+      "salesRank": 41608,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "100% PROGETTATO E MADE IN ITALY - Autentico espresso italiano a casa, la gamma Gaggia Espresso è 100% made in Italy che la rende la scelta veramente italiana sul mercato.",
@@ -426,7 +498,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -446,13 +518,9 @@
     "priceHistory": [
       {
         "value": 119.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
-    ],
-    "listPrice": {
-      "value": 129.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
+    ]
   },
   {
     "asin": "B0GWM1X68C",
@@ -462,7 +530,7 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -482,7 +550,7 @@
     "priceHistory": [
       {
         "value": 89.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -494,7 +562,7 @@
     "price": {
       "value": 269.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -514,7 +582,7 @@
     "priceHistory": [
       {
         "value": 269.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -526,7 +594,7 @@
     "price": {
       "value": 699.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -555,12 +623,12 @@
     "priceHistory": [
       {
         "value": 699.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 829.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {

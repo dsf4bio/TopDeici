@@ -6,9 +6,9 @@
     "brand": "Tefal",
     "image": "https://m.media-amazon.com/images/I/41o58RIMMjL._SL500_.jpg",
     "price": {
-      "value": 138.36,
+      "value": 137.27,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -23,20 +23,20 @@
     ],
     "priceHistory": [
       {
-        "value": 138.36,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 137.27,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 157.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "GC722D",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 151880,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 154025,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -48,7 +48,7 @@
     "price": {
       "value": 115.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -75,7 +75,7 @@
     "priceHistory": [
       {
         "value": 115.49,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -89,14 +89,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 246,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "POTENTE CONTACT GRILL CON RISCALDAMENTO RAPIDO DA 2200 W: si scalda velocemente e mantiene una temperatura precisa e costante per una cottura uniforme. Ideale come griglia elettrica, pressa per panini e tostiera.",
@@ -104,7 +104,17 @@
       "APERTURA A 180° PER UNA COTTURA VERSATILE: si apre completamente per creare un'area di cottura più ampia e grigliare più alimenti contemporaneamente.",
       "CONTROLLO DELLA TEMPERATURA REGOLABILE: seleziona il livello di calore giusto per bistecche, hamburger, verdure, sandwich e panini.",
       "PIASTRE ANTIADERENTI RIMOVIBILI PER UNA PULIZIA FACILE: le piastre rimovibili e la vaschetta raccogli-grasso estraibile rendono la pulizia del grill elettrico rapida e semplice."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 104.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DFYY8VGL",
@@ -116,14 +126,14 @@
     "price": {
       "value": 290.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 4374,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 4381,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "3 POSIZIONI: Con la regolazione della piastra per panini, grigliate il cibo dal basso e dall'alto simultaneamente, la posizione aperta offre 2 ampie superfici di cottura o potete usare la griglia come un forno.",
@@ -131,7 +141,17 @@
       "TEMPERATURE REGOLABILI INDIVIDUALMENTE: la temperatura delle due piastre di riscaldamento può essere regolata singolarmente; in questo modo, ottieni risultati di grigliatura ottimali a seconda del cibo da grigliare.",
       "TERMOPROBE INTEGRATA: grazie alla precisione di un grado della termoprobe integrata, puoi gustare la tua carne preferita grigliata da al sangue a ben cotta.",
       "BOOST FUNCTION: rosola il tuo cibo con un extra di potenza, portando la griglia a 265°C per alcuni minuti per formare una crosta marrone ricca che amplifica il sapore delle tue carni spesse preferite."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 290.96,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 369.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B003UD7ZS4",
@@ -162,13 +182,13 @@
     "price": {
       "value": 107.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 107.19,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -180,16 +200,16 @@
     "model": "HD6307/70",
     "image": "https://m.media-amazon.com/images/I/41aYtIEzM2L._SL500_.jpg",
     "price": {
-      "value": 107.99,
+      "value": 106.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 246,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "FUNZIONI PREIMPOSTATE INTELLIGENTI: I programmi per scongelamento, hamburger, pesce, pollo, verdure e cottura della carne rendono questo grill da tavolo Philips facile da usare.",
@@ -197,7 +217,17 @@
       "RISCALDAMENTO RAPIDO E POTENTE DA 2200 W: Si riscalda rapidamente e mantiene una temperatura precisa e costante per risultati di cottura uniformi. Ideale come griglia elettrica.",
       "CONTROLLO DIGITALE PRECISO DELLA TEMPERATURA: La sonda di temperatura e i controlli digitali aiutano a monitorare la cottura di carne, pesce, verdure e altro ancora.",
       "PIASTRE ANTIADERENTI RIMOVIBILI PER UNA PULIZIA FACILE: le piastre rimovibili e la vaschetta raccogli-grasso estraibile rendono la pulizia del grill elettrico rapida e semplice."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 106.94,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 154.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CPJ23RHZ",
@@ -208,7 +238,7 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -238,12 +268,12 @@
     "priceHistory": [
       {
         "value": 39.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 64.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -256,14 +286,14 @@
     "price": {
       "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 120626,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 120985,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Griglia elettrica a contatto con tecnologia intelligente: Misura lo spessore e il numero di ingredienti e regola automaticamente il tempo di cottura e il ciclo di cottura.",
@@ -271,6 +301,12 @@
       "Grande e resistente: 2.200 Watt di potenza su una grande superficie XL di 800 cm² garantiscono un vero divertimento, bistecche succose e pronte velocemente e altri cibi grigliati per fino a 8 persone contemporaneamente.",
       "Facile da usare: L'assistente intelligente per il barbecue vi guida attraverso i programmi e il processo di grigliata, durante il conto alla rovescia accurato al secondo e vi informa con un segnale acustico quando il risultato perfetto è raggiunto.",
       "Semplice da pulire: Le piastre antiaderenti e la vaschetta di raccolta dei liquidi sono rimovibili e lavabili in lavastoviglie."
+    ],
+    "priceHistory": [
+      {
+        "value": 299.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -283,14 +319,14 @@
     "price": {
       "value": 85.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 4374,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 4381,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "3 POSIZIONI DI COTTURA: regola la posizione del piatto; aperto, per una grande superficie di cottura; forno, per friggere; a contatto, per una cottura rapida, per panini croccanti.",
@@ -298,6 +334,12 @@
       "DUE TERMOSTATI ELETTRONICI INDIPENDENTI: controlla separatamente la temperatura di ciascun piatto, permettendo di cucinare diversi alimenti contemporaneamente senza compromettere la temperatura.",
       "LAVABILE IN LAVASTOVIGLIE: le piastre antiaderenti e il vassoio raccogligocce sono tutti lavabili in lavastoviglie, rendendo la pulizia semplice e veloce.",
       "FACILITÀ DI STOCCAGGIO E PULIZIA: sistema di bloccaggio per lo stoccaggio e vassoio per grasso rimovibile integrato per eliminare l'olio in eccesso, ti aiuterà a preparare pasti sani."
+    ],
+    "priceHistory": [
+      {
+        "value": 85.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -309,7 +351,7 @@
     "price": {
       "value": 29.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -340,15 +382,15 @@
     "priceHistory": [
       {
         "value": 29.49,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "00C191110AR0",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 771,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 772,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -361,14 +403,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 6442,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 6453,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "OPTIGRILL+ XL: la griglia elettrica da interno utilizza una tecnologia brevettata per regolare automaticamente il tempo di cottura in base allo spessore e alla quantità della carne. Supercifie di cottura XL, per servire fino a 6 persone",
@@ -376,6 +418,12 @@
       "UTILIZZI: la bistecchiera elettrica è ideale per una famiglia fino a 6 persone, offrendo 9 programmi automatici e una modalità manuale per una varietà di opzioni di cottura",
       "FACILITÀ DI PULIZIA: la griglia elettrica Optigrill+ XL è dotata di piastre antiaderenti lavabili in lavastoviglie rendendo la pulizia semplice e veloce",
       "CARATTERISTICHE: la griglia Optigrill+ presenta una capiente vaschetta raccogligrassi con angolo a 7° per garantire la raccolta dei liquidi di cottura, per pasti più sani"
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -388,21 +436,31 @@
     "price": {
       "value": 29.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 3491,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 3498,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "la griglia elettrica contact grill con 1500w di potenza e il rivestimento in pietra rockstone isce la massima non adesione e la migliore p izia.",
       "Rivestimento privo di PTFE, pfoa e altre sostanze tossiche",
       "Piastre adattate con beccuccio per grasso per un uso più comodo e p ito e vassoio per grasso per un utilizzo e una p izia migliori.",
       "Piastra superiore galleggiante che si adatta automaticamente allo spessore del cibo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 32.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GVY1113X",
@@ -414,14 +472,14 @@
     "price": {
       "value": 62.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 9588,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 9602,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "BISTECCHIERA ELETTRICA 2000 W: È pronta in 3-5 minuti e griglia bistecche, hamburger e verdure con righe decise, tenere dentro e dorate fuori, senza padella e senza schizzi di grasso.",
@@ -429,6 +487,12 @@
       "PIASTRA PER PANINI E TOAST: Panini, toast e piadine dorati in modo uniforme con le righe della griglia; il coperchio flottante si regola in altezza per non schiacciare pane alto o pesce delicato. La tostiera elettrica di tutti i giorni.",
       "APERTURA A 180° COME GRIGLIA ELETTRICA: Aprendo le piastre a libro si raddoppia la superficie di cottura per grigliare per famiglia e amici, ideale per cucinare carne, pesce e verdure in casa.",
       "PIASTRE RIMOVIBILI FACILI DA PULIRE: Piastre antiaderenti senza PFAS che si estraggono con un pulsante e si lavano in acqua calda e sapone; vaschetta raccogligrasso estraibile, maniglia atermica e protezione dal surriscaldamento."
+    ],
+    "priceHistory": [
+      {
+        "value": 62.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -441,14 +505,14 @@
     "price": {
       "value": 44.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 776,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 777,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Grill a contatto con potenza di 2400 W con rivestimento in pietra RockStone che garantisce la massima non aderenza e una migliore pulizia.",
@@ -456,7 +520,17 @@
       "Distribuzione ottimale del calore per un riscaldamento rapido e uniforme su tutta la superficie di cottura di 28,5 x 2,5 cm.",
       "Vassoio per grasso per un utilizzo migliore e una facile pulizia.",
       "Rivestimento privo di PTFE, PFOA e altre sostanze tossiche."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 44.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0G3PFGYQQ",
@@ -468,14 +542,14 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 61700,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 61858,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PIASTRA TEPPANYAKI XL DA 70X23 CM: La piastra elettrica ha un’ampia superficie antiaderente ideale per cuocere contemporaneamente carne, pesce, verdure, uova, pancetta e molto altro. Perfetta per famiglie e cene tra amici.",
@@ -483,7 +557,17 @@
       "5 LIVELLI DI TEMPERATURA REGOLABILI: La griglia elettrica possiede un termostato staccabile per scegliere la cottura ideale e mantenere sempre un calore uniforme per ogni pietanza.",
       "MANICI TERMOISOLANTI E CAVO RIMOVIBILE: Porta la piastra direttamente in tavola in totale sicurezza, trasformando ogni pasto in un momento conviviale.",
       "VASSOIO RACCOGLI-GRASSI REMOVIBILE: La piastra elettrica è facilmente estraibile e lavabile in lavastoviglie per una pulizia veloce e pratica. Potenza 2000W per prestazioni elevate."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0D6Z5P63D",
@@ -495,14 +579,14 @@
     "price": {
       "value": 119,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 13952,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 13955,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "OPTIGRILL+: la griglia elettrica da interno utilizza una tecnologia brevettata per regolare automaticamente il tempo di cottura in base allo spessore e alla quantità della carne, adatta per una famiglia di 4 persone",
@@ -510,6 +594,12 @@
       "PROGRAMMI DI COTTURA: la bistecchiera elettrica offre 6 programmi automatici e una modalità manuale per una varietà di opzioni di cottura, adatta per una famiglia fino a 4 persone",
       "FACILITÀ DI PULIZIA: la griglia elettrica Optigrill+ è dotata di piastre antiaderenti lavabili in lavastoviglie rendendo la pulizia semplice e veloce",
       "VASCHETTA RACCOGLIGRASSI: la griglia Optigrill+ presenta una capiente vaschetta raccogligrassi con angolo a 7° per garantire la raccolta dei liquidi di cottura, per pasti più sani"
+    ],
+    "priceHistory": [
+      {
+        "value": 119,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -522,14 +612,14 @@
     "price": {
       "value": 37.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 21613,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 21625,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Cucina come un professionista con 2000 W di potenza, prepara tutti i tipi di ricette e ottieni risultati deliziosi grazie alla sua ampia superficie di cottura (279 x 229 mm), ideale per carni, verdure o fino a 4 fette alla volta.",
@@ -537,7 +627,17 @@
       "Risultati perfetti indipendentemente dallo spessore: la piastra superiore flottante si adatta all'altezza del cibo, evitando che venga schiacciato e garantendo una cottura uniforme.",
       "Cottura pulita e senza problemi: il rivestimento antiaderente RockStone impedisce al cibo di attaccarsi e facilita la pulizia, insieme a una vaschetta raccogli-gocce per raccogliere l'olio in eccesso.",
       "Controllo completo della cottura: regola la temperatura in base a ogni ricetta e sfrutta la spia luminosa che ti avvisa quando è acceso e pronto all'uso."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 37.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 40.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DCCCG2G9",
@@ -549,18 +649,28 @@
     "price": {
       "value": 37.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 13999,
-      "checkedAt": "2026-12-30T12:21:08.855Z"
+      "salesRank": 14002,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "?POTENZA E DIMENSIONI? Grill elettrico da 1500W con piastre da 27,5 x 17,3 cm che assicurano una distribuzione uniforme del calore per una cottura rapida e omogenea."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 37.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08XBSLSZB",
@@ -571,7 +681,7 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -590,7 +700,7 @@
     "priceHistory": [
       {
         "value": 89.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -603,7 +713,7 @@
     "price": {
       "value": 146.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -622,7 +732,7 @@
     "priceHistory": [
       {
         "value": 146.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -635,7 +745,7 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -665,7 +775,7 @@
     "priceHistory": [
       {
         "value": 139.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -678,7 +788,7 @@
     "price": {
       "value": 217.35,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -697,7 +807,7 @@
     "priceHistory": [
       {
         "value": 217.35,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -732,6 +842,18 @@
       "TERMOSTATO REGOLABILE E SPIRALE CONTINUA: la temperatura è regolabile in modo continuo tramite la manopola frontale con spia led; la spirale riscaldante continua garantisce un riscaldamento rapido e uniforme su tutta la superficie",
       "POTENZA 1300W E CAVO LUNGO: i 1300 watt di potenza assicurano un riscaldamento rapido della piastra combinata; il cavo lungo (140 cm) offre flessibilità nel posizionare la raclette al centro del tavolo",
       "PULIZIA FACILE: la piastra in pietra e la piastra antiaderente sono staccabili per una pulizia semplice; le 8 padelline antiaderenti impediscono al cibo di attaccarsi e facilitano il lavaggio"
+    ],
+    "price": {
+      "value": 49.55,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 49.55,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

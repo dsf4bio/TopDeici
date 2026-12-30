@@ -9,14 +9,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 2556,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 2560,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🧵 RIPARA I TUOI VESTITI IN POCHI MINUTI Dimentica il sarto: accorcia pantaloni, sistema cuciture e ripara capi rovinati direttamente a casa in modo semplice e veloce.",
@@ -24,6 +24,12 @@
       "👖 CUCE ANCHE JEANS E TESSUTI PIÙ SPESSI A differenza delle mini macchine, offre stabilità e potenza per lavorare su più strati di tessuto (uso domestico reale).",
       "✂️ 17 PUNTI PER OGNI LAVORO Dal punto dritto allo zig-zag fino ai punti elastici: tutto ciò che serve per riparazioni, modifiche e progetti creativi.",
       "🔄 PERFETTA PER MANICHE E PANTALONI Il braccio libero permette di lavorare facilmente su capi difficili e dettagli stretti."
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -36,14 +42,14 @@
     "price": {
       "value": 249.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 6128,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 6133,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【FACILE DA USARE】Adatta per sarte provette, ma anche per chi si addentra per la prima volta nel mondo del cucito e vuole una macchina completa ed affidabile sin da subito. Il tasto Start/Stop ti permette di usarla senza dover ricorrere al reostato avendo così ancora più praticità nel gestire il tessuto liberamente con le vostre mani. Grazie all'apposito cursore è ancor più semplice e comodo regolare la velocità di cucitura in base alle proprie necessità e abitudini. La Brother CX70PE è dotata di un infilatore d’ago e di un sistema semplificato per l’inserimento della spoline",
@@ -51,7 +57,17 @@
       "【ROBUSTA E DIVERTENTE】Corpo in metallo. Grazie alla struttura interna in metallo CX70PEs è solida e robusta. Qualità che permettono l’esecuzione di precise cuciture sia tessuti pesanti (jeans, velluto, etc) che leggeri (cotone, tela, etc.). Lasciati ispirare! Brother CX70PEs è dotata di numerose funzioni, attivabili attraverso comodi e pratici pulsanti, atte a soddisfare ogni esigenza di cucito: da quello utile a quello creativo (patchwork ed quilting)",
       "【SPECIALE SU TUTTI I TESSUTI】Dotata di doppia alzata del piedino, placca in metallo, robusto crochet, potente motore e griffa di trasporto del tessuto a 6 rangh, struttura interna in metalloi e comdodo piano di lavoro illuminato tramite Led; tutte queste importanti caratteristiche assicurano una cucitura perfetta sia su tessuti leggeri che spessi come il Jeans a più strati. Garanzia Ufficiale Brother di 3 anni",
       "【TANTI ACCESSORI IN DOTAZIONE】La macchina per cucire Brother CX70PES contiene in dotazione innumerevoli accessori, tra cui: Piedino per asole “A”; Spolina; Piedino per sopraggitto “G”; Set di aghi; Piedino per monogrammi “N ”; Piedino per cerniere “I”; Spazzolino di pulizia; Piedino per zig-zag “J” (sulla macchina); Cacciavite; Piedino per punto invisibile “R”; Piedino di cucitura bottone “M”; Pedale reostato; Taglia asole; Libretto d'uso; Bustina morbida copri polvere"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 249.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 299.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B006GAU4TU",
@@ -63,14 +79,14 @@
     "price": {
       "value": 112,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 3880,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 3883,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "14 programmi tra punti utili, essenziali, decorativi e 1 asola a 4 tempi",
@@ -78,6 +94,12 @@
       "Impuntura centrale a lunghezza variabile predefinita",
       "Cucitura di rinforzo a ritroso",
       "Zig-zag ad ampiezza regolabile"
+    ],
+    "priceHistory": [
+      {
+        "value": 112,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -90,17 +112,23 @@
     "price": {
       "value": 127,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 415003,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 417093,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Singer M1605 è ideale per tutti i tipi di lavori di cucito quotidiani. Numerose funzioni di cucito: 6 programmi di punta, cucitura di base e decorativa, asola in quattro fasi, lunghezza dei punti di cucitura regolabili, retromarcia. Braccio libero: essenziale per una macchina da cucire, permette di effettuare delle cuciture circolari che servono a seguire i contorni di qualsiasi abbigliamento, come pantaloni, polsi delle camicie, guanti, maniche, ecc. Semplice e facile da usare: Singer M1605 è un'ottima macchina da cucire per gli amanti e i principianti"
+    ],
+    "priceHistory": [
+      {
+        "value": 127,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -113,18 +141,28 @@
     "price": {
       "value": 130,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 7413,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 7418,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "M 2405 è l’ideale per i lavori di cucito quotidiani. Dispone di 8 punti in totale, utility, allungamento e accessori per soddisfare tutte le tue esigenze. È particolarmente leggera e quindi facile da trasportare. Un resistente alloggiamento in metallo garantisce una lunga durata di vita. La selezione del punto è chiara e la lunghezza e la larghezza del punto sono regolabili in modo personalizzato (regolazione della larghezza del punto solo a zig zag). Asola in 4 passaggi, spolina a caricamento frontale, infilatura rapida grazie al percorso colorato e alla modalità a braccio libero per cucitura tubolare di pantaloni o polsini."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 130,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 154,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H36GR6RP",
@@ -136,14 +174,14 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 272720,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 274852,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[SPECIALE SERVOMOTORE E CUCITURA SU OGNI TESSUTO] La macchina per cucire Prêt-à-porter PT34 è dotata di servomotore che adatta automaticamente la potenza di cucitura allo spessore del tessuto, garantendo risultati precisi e uniformi su stoffe sottili, pesanti e sovrapposte. La struttura interna in alluminio, la doppia alzata del piedino e la pressione del piedino consentono di lavorare facilmente anche materiali stratificati come feltro e più strati di jeans.",
@@ -151,6 +189,12 @@
       "[FACILE DA USARE E RICCA DI FUNZIONI] Infilatura automatica dell’ago, guida numerata per l’infilatura superiore, pulsante Start/Stop per cucire anche senza pedale, regolazione della velocità, posizione ago su/giù, cucitura all’indietro con doppio punto, taglierino laterale e avvolgimento automatico della spolina per lavorare con praticità e precisione.",
       "[COMFORT E FUNZIONI AVANZATE] Il crochet rotativo orizzontale con sportellino trasparente consente di controllare il filo residuo e sostituire facilmente la spolina. Il trasporto a 7 griffe, il disinnesto del trasporto per cuciture a mano libera e applicazione bottoni, il braccio libero per tessuti tubolari, la luce LED e la possibilità di utilizzare l’ago gemello (non incluso) offrono massima versatilità in ogni lavorazione.",
       "[RICCA DOTAZIONE DI ACCESSORI] Include kit aghi, taglia-asole/pennellino, cacciavite per placca ago, doppio portarocchetto ausiliario, 4 bobine (1 installata nella macchina), piedino standard, piedino per cerniere, piedino per applicazione bottoni, piedino antiaderente, piedino per asole, copertina morbida copri polvere, manuale d’uso multilingua e pedale. La pratica maniglia e il peso contenuto facilitano trasporto e riposizionamento della macchina."
+    ],
+    "priceHistory": [
+      {
+        "value": 299,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -163,14 +207,14 @@
     "price": {
       "value": 145,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 8262,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 8266,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Scocca interna in metallo",
@@ -178,6 +222,12 @@
       "Braccio libero per cuciture tubolari (come pantaloni e maniche)",
       "Lunghezza del punto regolabile",
       "Ventitré punti: 6 base, 7 elastici, 9 decorativi"
+    ],
+    "priceHistory": [
+      {
+        "value": 145,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -190,14 +240,14 @@
     "price": {
       "value": 548.92,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 1296947,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 1299042,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Punto 24 selezioni",
@@ -205,6 +255,12 @@
       "Lunghezza del punto variabile",
       "Larghezza del punto variabile",
       "Velocità massima: : 700 SPM"
+    ],
+    "priceHistory": [
+      {
+        "value": 548.92,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -215,16 +271,16 @@
     "model": "3323",
     "image": "https://m.media-amazon.com/images/I/31BPgc52lBL._SL500_.jpg",
     "price": {
-      "value": 167.09,
+      "value": 169.65,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 15292,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 15300,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Impuntura centrale elasticizzata a lunghezza variabile",
@@ -232,7 +288,17 @@
       "Quattordici punti elasticizzati e 5 punti per decorazioni e ricami",
       "Funzione twin-needle (+) per i punti diversi dal punto dritto, questa funzione riduce la larghezza del punto per la cucitura con un ago doppio, in modo che gli aghi liberino il piedino mentre si cuce",
       "Occhiellatore automatico ad un tempo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 169.65,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 188.8,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01BFF4TYQ",
@@ -244,20 +310,26 @@
     "price": {
       "value": 109,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 23438,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 23447,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "7 punti fissi disponibili; Crochet oscillante verticale",
       "Lunghezza punto 4mm; Larghezza punto 5mm",
       "Regolazione pressione piedino; sgancio rapido del piedino",
       "Tagliafilo laterale; Braccio libero"
+    ],
+    "priceHistory": [
+      {
+        "value": 109,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -270,14 +342,14 @@
     "price": {
       "value": 199.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 35313,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 35355,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【ADATTA A TUTTI】Inizia a cucire o porta le tue creazioni al livello successivo con questa macchina per cucire adatta sia ai principianti che agli esperti! Il suo design semplice e intuitivo è perfetto per chi muove i primi passi, mentre la struttura robusta e l’ampia gamma di funzioni avanzate soddisfano anche chi ha già esperienza nel cucito. Che tu stia iniziando a cucire un orlo o progettando un capo di abbigliamento su misura, questa cucitrice sarà la tua alleata ideale: facile per chi comincia, potente per chi sa già creare. Libera la tua creatività, punto per punto!",
@@ -285,6 +357,12 @@
       "【SUPER COMPLETA】I suoi 27 programmi di cucitura soddisferanno tutte le vostre esigenze! Lo zig-zag è programmabile in tre larghezze differenti, potrete eseguire inoltre zig-zag elastico, punto overlock, punto flatlock, punto applicazione patchwork, nido d'ape, e tanti splendidi punti di utilità, in più cuce con doppio ago permettendovi l'esecuzione di una doppia cucitura per bordare maglie elastiche in maglina, felpe, tute; anche rammendi e applicazioni di cerniere lampo saranno eseguiti perfettamente in un attimo",
       "【ALTRE FUNZIONI IMPORTANTI DI CUCITO】Infilatore automatico dell'ago, sollevamento extra del piedino per tessuti pesanti, lunghezza punto 4 mm, ricami doppi bi-colorati con i due aghi, asola automatica in 1 tempo, pulsante rinforzo punto/marcia indietro, applicazione di cerniere, attaccatura di bottoni, inserimento e attaccatura di elastici, penetrazione ago su ogni tipo di tessuto, avvolgimento della spolina con blocco automatico, taglia filo, esclusione della griffa di trasporto tramite placca copri-griffe per rammendare a mano libera, sgancio rapido per la sostituzione semplificata dei piedini",
       "【ACCESSORI INCLUSI】Piedino ‘J’ per zigzag (sulla macchina), piedino ‘A’ per asola, piedino ‘I’ per cerniere, piedino ‘M’ per bottoni, piedino punto invisibile, perno rocchetto supplementare, ferma rocchetto ‘A’, ferma rocchetto ‘B’, 4 bobine (una sulla macchina), ago gemello (2.0/75), set di aghi (90/14), cacciavite a disco, taglia asole, pennellino per pulizia, pedale reostato, copertina morbida"
+    ],
+    "priceHistory": [
+      {
+        "value": 199.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -297,14 +375,14 @@
     "price": {
       "value": 179,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 12900,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 12904,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Per cucire tutti i tessuti - grazie alla doppia alzata del piedino, al robusto crochet oscillante in metallo, all'elevata velocità di cucitura, al potente motore di nuova generazione, alla griffa di trasporto a 6 ranghi e al telaio interno in metallo resistente, questa nuova macchina da cucire è ideale per cucire su qualsiasi tipo di tessuto, sia pesante che leggero; singer m3505 è una cucitrice professionale e automatica molto completa, ideale per le tutti i tipi di lavori di cucito quotidi",
@@ -312,7 +390,17 @@
       "Semplice e facile da usare - singer m3505 è un'ottima macchina per cucito sia per gli hobbisti che per i principianti; le molteplici funzioni di cucitura sono facilmente impostabili tramite l’apposita manopola posta sulla parte centrale della cucitrice, questa macchina da cucire vi colpirà da subito per la semplicità e velocità di utilizzo; le molteplici innovazioni tecniche adottate su questa nuova macchina per cucire singer vi faranno vivere un’esperienza di cucito senza stress o difficoltà",
       "Robusta e di grande qualita' - la nuova arrivata di casa singer, è un modello di cucitrice esclusiva dalle caratteristiche tecniche innovative, creata con materiali di altissima qualità, che fanno di singer m3505 una macchina per cucito affidabile, semplice, completa e molto robusta grazie anche al telaio interno in metallo di nuova generazione; creata per durare nel tempo e per accompagnarti in tutti i tuoi progetti di cucito",
       "Cucitrice a braccio libero - questa importante caratteristica, fondamentale per una macchina per cucire, permette di effettuare delle cuciture circolari che servono per seguire i contorni di qualsiasi capo di abbigliamento, come i pantaloni, i polsi delle camicie, i guanti, maniche etc., e su tutti tipo di tessuto d'abbigliamento e sartoria"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 179,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0B26FGND9",
@@ -324,14 +412,14 @@
     "price": {
       "value": 179,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 35026,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 35068,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "40 punti",
@@ -339,6 +427,12 @@
       "Larghezza Punto – 7mm",
       "Display LCD",
       "Illuminazione a LED"
+    ],
+    "priceHistory": [
+      {
+        "value": 179,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -351,14 +445,14 @@
     "price": {
       "value": 88.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 16235,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 16252,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Grazie ai suoi 15 punti incorporati, questa macchina da cucire è versatile, adatta sia ai progetti più semplici che a quelli più elaborati. Include punto dritto in 6 varianti, elastico, zigzag e rovescio per rinforzo. Il suo design intuitivo e le funzioni semplici lo rendono ideale per i principianti che desiderano migliorare facilmente le proprie competenze. Compatta e maneggevole, è perfetta per chi è alle prime armi con il cucito e cerca la semplicità.",
@@ -366,6 +460,12 @@
       "La tensione del filo è completamente regolabile, consentendo di controllare e adattare la tensione in base al tipo di tessuto e allo stile di cucito utilizzato in ogni progetto. Dotata di 6 griffe di trasporto, questa macchina assicura un avanzamento fluido e uniforme del tessuto, evitando pieghe e grinze indesiderate durante la cucitura.",
       "Il suo design a braccio libero consente di cucire facilmente maniche, polsini e orli dei pantaloni, mentre lo spazio di archiviazione integrato mantiene rocchetti, aghi e altri accessori organizzati e facilmente accessibili. La luce LED integrata fornisce un'illuminazione brillante e precisa dell'area di lavoro, facilitando la visione dei dettagli e garantendo cuciture precise anche in condizioni di scarsa illuminazione.",
       "Include una varietà di utili accessori, come piedini, asole, cerniere, bobine vuote, set di aghi e cacciavite, nonché un pedale per un controllo comodo e pratico. Progettata per essere facilmente trasportabile, questa macchina da cucire è leggera e compatta, con una maniglia integrata che la rende facile da trasportare e riporre ovunque."
+    ],
+    "priceHistory": [
+      {
+        "value": 88.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -378,14 +478,14 @@
     "price": {
       "value": 139,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 40695,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 40750,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "19 punti disponibili; Crochet oscillante verticale",
@@ -393,6 +493,12 @@
       "Regolazione pressione piedino; Sgancio rapido del piedino",
       "Tagliafilo laterale; Braccio Libero",
       "Infila ago automatico"
+    ],
+    "priceHistory": [
+      {
+        "value": 139,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -405,14 +511,14 @@
     "price": {
       "value": 157,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 22889,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 22902,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dotato di 32 operazioni di cucito: 6 punti utili, 6 punti elastici e 19 punti decorativi;",
@@ -420,6 +526,12 @@
       "Occhiellatore automatico ad 1 tempo; Provvisto d’infila ago automatico;",
       "Con braccio libero;",
       "Nota: per ottenere i migliori risultati si consigliano bobine con marchio SINGER o INSPIRA."
+    ],
+    "priceHistory": [
+      {
+        "value": 157,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -432,17 +544,23 @@
     "price": {
       "value": 294,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 16984,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 16993,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Con spina Schuko (CEE 7/7), compatibile con le prese tedesche di tipo F, progettato per circa 230 V / 50 Hz."
+    ],
+    "priceHistory": [
+      {
+        "value": 294,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -455,14 +573,14 @@
     "price": {
       "value": 175.16,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 34010,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 34042,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Impuntura centrale elasticizzata a lunghezza variabile",
@@ -470,7 +588,17 @@
       "Cucitura con doppio ago (opzionale)",
       "Zig-zag fino a 6 mm di ampiezza",
       "Cordoncino per giunzioni e bordi"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 175.16,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B019CABSR2",
@@ -482,14 +610,14 @@
     "price": {
       "value": 129,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 106644,
-      "checkedAt": "2026-12-30T12:36:06.286Z"
+      "salesRank": 107005,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "8 punti disponibili; Crochet Oscillante verticale",
@@ -497,6 +625,12 @@
       "Regolazione pressione piedino; Sgancio rapido del piedino",
       "Tagliafilo laterale; Braccio libero",
       "Infila ago automatico"
+    ],
+    "priceHistory": [
+      {
+        "value": 129,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

@@ -9,14 +9,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 63,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Certificato ENISO, capacità 375 KG, peso massimo dell'utente 150 KG】Testato da enti indipendenti e certificato ASTM per 827 libbre: una specifica che la maggior parte delle panche in questa fascia di prezzo non riesce nemmeno ad avvicinare. Telaio in acciaio a doppio triangolo progettato per garantire stabilità e silenziosità durante le press con manubri pesanti, gli hip thrust con carico e gli esercizi con il bilanciere. Ogni componente è stato testato e certificato. Non è una promessa: è un risultato di test.",
@@ -24,7 +24,17 @@
       "【84 posizioni regolabili per ogni angolazione richiesta dal tuo allenamento】 7 regolazioni dello schienale + 4 del sedile + 3 delle gambe sbloccano ogni piano di allenamento di cui la tua palestra domestica ha bisogno: distensione su panca piana, fly con manubri su panca inclinata, crunch su panca declinata, pressa per spalle in posizione eretta, split squat bulgaro, curl da seduto. Cambia gli angoli in pochi secondi con il sistema ladder-lock: nessuna perdita di tempo tra un esercizio e l'altro, nessuna perdita di slancio tra le serie. Una sola panca. Ogni muscolo.",
       "【Seduta larga 32 cm e schienale da 71 cm: progettata per allenamenti intensi】La seduta larga 33 cm e lo schienale esteso da 71 cm sostengono perfettamente la colonna vertebrale e i fianchi durante ogni serie: niente più scivolamenti durante le distensioni su panca inclinata, né esposizione della zona lombare durante gli esercizi su panca declinata. L'imbottitura in schiuma ad alta densità con rivestimento in pelle PU di alta qualità mantiene le stesse prestazioni anche dopo anni di utilizzo, proprio come il primo giorno. Realizzata per chi si allena davvero.",
       "【Si ripiega in pochi secondi, scompare fino all'ora di andare in palestra】Basta tirare due perni: fatto. Si ripiega fino a 80 x 33 x 20 cm, scivola sotto il letto, dietro il divano, in qualsiasi angolo dell'armadio. La maniglia di trasporto integrata permette a una sola persona di spostarlo ovunque. Con i suoi 10,2 kg è abbastanza leggero da essere spostato, ma abbastanza robusto da rimanere al suo posto durante le serie più intense. Il tuo salotto rimane un salotto... finché non lo è più."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GSYX9T71",
@@ -34,16 +44,16 @@
     "model": "FBxNP",
     "image": "https://m.media-amazon.com/images/I/41gX2HrFo+L._SL500_.jpg",
     "price": {
-      "value": 66.49,
+      "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 213,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Ideale per il fitness domestico】La panca per pesi base è facile da montare e completamente funzionale, la soluzione perfetta per tutti i principianti del fitness. Su richiesta vi inviamo inoltre una guida di allenamento dettagliata. Grazie alle dimensioni compatte, si adatta senza sforzo a ogni palestra domestica.",
@@ -51,6 +61,12 @@
       "【Dimensioni ergonomiche adatte alla maggior parte degli utenti】Lo schienale lungo 745 mm supporta uniformemente testa e collo, garantisce una trasmissione di forza ottimale e maggiore stabilità in ogni movimento. La struttura è studiata per le esigenze della maggior parte degli utilizzatori e garantisce migliori risultati di allenamento.",
       "【Telaio in acciaio robusto per la massima stabilità】L'acciaio di alta qualità supporta un carico massimo di 300 kg. Tubi a parete spessa e una struttura ben progettata assicurano stabilità totale durante ogni allenamento. I piedini antiscivolo regolabili si adattano a tutti i pavimenti e li proteggono dai graffi.",
       "【Facile da piegare, riponibile in poco spazio】Per un magazzinaggio compatto basta estrarre due perni e piegare la panca con una sola mano. Una volta piegata misura solo 76 × 41 × 24 cm e si ripone comodamente sotto il divano, sotto il letto o in qualsiasi angolo della casa."
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -62,13 +78,13 @@
     "price": {
       "value": 552.76,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Realizzata in acciaio a tubo quadrato allargato di grado commerciale, questa panca per pesi vanta un'impressionante capacità di peso di 544,3 kg. Il telaio principale integrale saldato offre resistenza, stabilità e durata eccezionali per la panca e l'esperienza di allenamento della forza di tutto il corpo.",
@@ -76,6 +92,12 @@
       "Le panche per pesi per la palestra domestica sono dotate di un poggiatesta, che consente di regolare la lunghezza dello schienale tra 83,8 cm e 91,4 cm, per adattarsi ad altezze fino a 1,8 m e 12,7 cm. Fornisce un ampio supporto per la schiena e la testa, proteggendo efficacemente il collo e la colonna vertebrale, garantendo la sicurezza durante gli allenamenti in palestra a casa.",
       "Goditi il massimo comfort con una panca regolabile con cuscino spesso 5,8 cm, che offre un generoso supporto con un cuscinetto quadrato largo 30,5 cm durante l'allenamento della forza. Il rivestimento in pelle PU resistente è impermeabile e resistente all'usura, garantendo tranquillità anche durante sessioni di allenamento intense.",
       "Dite addio ai problemi che tirano le puntine. L'alto profilo e il fermo di bloccaggio a forma di C ispessito garantiscono una sicurezza assoluta, con l'angolo facile da regolare spingendo lo schienale. La panca da allenamento TYRSEN per palestra a casa offre 8 schienali, 3 posizioni di seduta e 3 posizioni delle gambe, questa panca offre versatilità per una varietà di esercizi per core, braccia, spalle, schiena e petto."
+    ],
+    "priceHistory": [
+      {
+        "value": 552.76,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -88,14 +110,14 @@
     "price": {
       "value": 189.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 27537,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 27953,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【CAPACITÀ DI PESO 450 KG】JOROTO MD80 è progettato come panca addominali regolabile , pieghevole e resistente con un peso netto di 24 kg , strutture triangolari multiple, materiale in acciaio commerciale da 77 mm * 70 mm * 2 mm, doppi tubi di supporto posteriore e stabilizzatore antiscivolo allargato da 100 mm. Il limite di carico di questa panca è di 550 kg in più di 200 test e la CAPACITÀ DI PESO SICURA è di 450 kg .",
@@ -103,7 +125,17 @@
       "【LUNGA DURATA UTILE】Il sedile e lo schienale della panca pesi sono progettati con una spessa tavola di supporto, imbottita con spugne anti-collasso ad alta densità e completamente avvolti in pelle resistente al sudore, totale 6 cm , insieme al telaio acciaio commerciale stabile e durevole , questa panca per esercizi può sempre supportare perfettamente il corpo dell'utente negli allenamenti a lungo termine e avere una lunga durata.",
       "【DETTAGLI ECCELLENTI ED ERGONOMIA】① Questa panca palestra per casa È costruito con pratiche ruote e comode maniglie per spostarlo agevolmente. ② Lo schienale esteso di 86 cm può sostenere perfettamente la testa e il collo per persone di diverse altezze. ③ Utilizzare viti tampone anziché viti ordinarie, anti-allentamento e anti-abrasione, più sicure e più stabili. ④ L'altezza del sedile della panca è standard di 45 cm , può ospitare un'ampia gamma di utenti in una posizione stabile.",
       "【ACQUISTA CON FIDUCIA】 JOROTO si è sviluppato nel settore dell'esercizio fisico e del fitness per tre decenni e ha servito più di 100.000 famiglie. Per tutti i prodotti JOROTO, la misurazione e la capacità sono i risultati effettivi, NON UN NUMERO DI RIPARAZIONE ! Il pacchetto include strumenti di installazione. La nuova panca ha 1 anno di pezzi di ricambio gratuiti . Risposta dal team del servizio clienti entro 24 ore via e-mail e tel. Soluzione soddisfacente al 100% in caso di problemi ."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 189.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DVJXZMF3",
@@ -113,15 +145,15 @@
     "model": "8010",
     "image": "https://m.media-amazon.com/images/I/41cJXpZjJaL._SL500_.jpg",
     "price": {
-      "value": 428.4,
+      "value": 428.38,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design più ampio e spazioso: il telaio extra largo, più lungo e più alto ospita utenti di tutte le dimensioni. L'imbottitura di alta qualità con rivestimento resistente fornisce un supporto ottimale durante gli allenamenti intensi. Il sistema a doppia chiusura garantisce un supporto stabile della schiena",
@@ -129,6 +161,12 @@
       "Design versatile: 8 posizioni dello schienale e 4 regolazioni del sedile consentono allenamenti personalizzati per ogni gruppo muscolare. Perfetto per distensioni su panca, mosche con manubri, presse per spalle ed esercizi di base. La barra di supporto a regolazione rapida consente cambi di posizione",
       "Soluzione salvaspazio: l'innovativo meccanismo pieghevole con blocco di sicurezza trasforma questa panca professionale in un'unità compatta. Due maniglie integrate consentono un facile trasporto. Arriva completamente assemblato per un uso immediato",
       "Stabilità superiore: la base rinforzata con ingombro esteso elimina l'oscillazione. Le spille da balia nella parte posteriore e centrale forniscono ulteriore sicurezza. Nessun pezzo regolabile esigente sui cuscinetti delle gambe. I componenti di livello commerciale offrono prestazioni di qualità da palestra a casa tua"
+    ],
+    "priceHistory": [
+      {
+        "value": 428.38,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -141,14 +179,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 601,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Panca Allenamento Regolabile】La Panca Pesi Pieghevole ha 10 posizioni dello schienale che possono soddisfare tutte le tue esigenze durante l'allenamento. Puoi fare molti esercizi per gli arti superiori e inferiori mentre usi i manubri per aiutarti a raggiungere i tuoi obiettivi e lavorare / mantenere i muscoli.Il design a fessura consente di regolare la posizione ideale dello schienale semplicemente sollevando l'asta di supporto dello schienale.",
@@ -156,6 +194,12 @@
       "【Costruzione Robusta e Antiscivolo】 La Panca Per Addominali da allenamento è realizzata in acciaio ad alte prestazioni, che è molto robusto e durevole. Con un design triangolare unico, la panca pesi può supportare 230 kg. La copertura del piedino antiscivolo regolabile mantiene l'inclinazione panca stabile durante l'allenamento e protegge il pavimento dai graffi, offrendoti un'esperienza di allenamento sicura!",
       "【Altezza Utente Fino a 185 cm】 Lo schienale e il sedile sono realizzati in pelle antistrappo e antiscivolo e riempiti con morbida schiuma.Buona resilienza, nessuna piega, antiscivolo e resistente al sudore, migliora il comfort.La lunghezza dello schienale è di 75 cm, adatto per utenti fino a 185 cm.",
       "【1 Anno Di Garanzia】 Offriamo 1 anno di garanzia e servizio post-vendita professionale a vita, se avete domande non esitate a contattarci. Servizio clienti 24 ore tutti i giorni della settimana per risolvere i problemi in tempo. Soluzioni soddisfacenti al 100%！"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -167,14 +211,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 55034,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 55451,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Pieghevole e salvaspazio: massimizza lo spazio con il design pieghevole della panca regolabile MAHAO. Basta regolare il pulsante per piegare la panca e riporla quando non in uso. Questo li rende ideali per palestre domestiche. Le dimensioni da piegato sono di 41 x 11 x 5,4 pollici. Risparmia spazio e mantieni in ordine la tua area di allenamento",
@@ -182,6 +226,12 @@
       "Comfort migliorato: la nostra panca piatta compatta è realizzata con materiali di alta qualità a 5 strati con uno spesso tubo in acciaio. È stata accuratamente progettata con angoli ergonomici per garantire una vestibilità e un comfort ottimali durante l'allenamento",
       "Diversi metodi di allenamento: utilizzare questa panca per rafforzare i muscoli con una varietà di metodi di allenamento, come distensioni su panca, sollevamento gambe, tricipiti, manubri corti, ecc. Puoi anche usarli con altri dispositivi di potenza per raggiungere efficacemente i tuoi obiettivi di fitness",
       "ALTRI DETTAGLI POSSIBILI: il poggiapiedi antiscivolo offre una maggiore sicurezza e garantisce un ambiente di allenamento stabile e sicuro. E la superficie in poliuretano di alta qualità offre comfort. Goditi un'esperienza di allenamento stabile e confortevole con la panca da allenamento MAHAO"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -193,14 +243,14 @@
     "price": {
       "value": 66.48,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 451,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 452,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Robusto telaio in acciaio e capacità di carico di 300 kg: la panchina di peso regolabile è realizzata in acciaio spessore di alta qualità ed è realizzata con tecnologia di saldatura robotica completamente automatica. Di conseguenza, la panchina di allenamento offre la massima stabilità, alta durata e una capacità di carico fino a 300 kg - ideale per allenamenti intensivi di forza, banchetta e fitness domestico.",
@@ -208,7 +258,17 @@
       "Design ergonomico e imbottitura comfort: la spessa imbottitura in schiuma ad alta densità e la copertura in pelle PU resistente garantiscono un comfort ottimale durante l'allenamento. La panchina ergonomica riduce la pressione sulla schiena, sulle ginocchia e sulle caviglie e supporta una postura di allenamento sana.",
       "Banca di allenamento multifunzionale per l'allenamento del corpo intero: Con questa panchina pieghevole per pesi, puoi eseguire oltre 20 esercizi di allenamento: pressa a panchina, pressa a spalla, allenamento addominale, esercizi a mancini, tuffo, push-up e molto altro ancora. Perfetto per palestra a casa, palestra o studio.",
       "Storaggio pieghevole e risparmiante spazio: la panchina YOLEO è pieghevole e particolarmente risparmiante spazio. Con una dimensione pieghevole compatta di 80 x 33 cm, può essere facilmente conservato sotto il letto, nell'armadio o sulla parete. Nessun montaggio necessario - pronto per l'uso."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 66.48,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 75.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DRMZDGTG",
@@ -219,14 +279,14 @@
     "price": {
       "value": 125.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 52301,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 52716,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Qualità da palestra commerciale: la panca da allenamento Pooboo è realizzata in acciaio quadrato di grado commerciale, offrendo un'eccellente stabilità e una capacità di carico di 680 kg. Il telaio principale integrato offre resistenza, stabilità e durata senza pari, rendendo questa panca regolabile una scelta affidabile per la tua routine di fitness per gli anni a venire",
@@ -234,7 +294,17 @@
       "Regolazione rapida e sicura: con 8 posizioni regolabili dello schienale e 3 impostazioni di seduta, la panca inclinata/declina offre un'ampia varietà di esercizi per indirizzare diversi gruppi muscolari, tra cui inclinazione, piatta e declino. Sperimenta regolazioni facili e sicure con la nostra serratura a forma di C, che consente di regolare l'angolo semplicemente spingendo lo schienale",
       "Molteplici caratteristiche di sicurezza: i tappi in gomma antiscivolo sui tubi posteriori delle gambe garantiscono stabilità in posizione sdraiata, inclinata o abbassata durante l'esercizio. I grandi cuscinetti in schiuma morbida da 10 cm proteggono le gambe e aiutano a prevenire lesioni durante l'allenamento",
       "Comfort della pelle di alta qualità: per migliorare la tua esperienza di fitness, la nostra panca pesi utilizza pelle morbida di alta qualità con cuciture impeccabili per una lunga durata. L'imbottitura spessa 6,3 cm migliora il comfort di seduta e sdraiata, mentre lo schienale lungo 80 cm rende la vita e il nucleo più stabili"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 125.6,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 148.86,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H1QNYMFZ",
@@ -246,14 +316,14 @@
     "price": {
       "value": 85.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 213,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【FLYBIRD】Progettiamo e produciamo attrezzature per il fitness da 20 anni. I nostri designer sviluppano in particolare le panche per pesi con la consulenza di istruttori professionisti di fitness, e tutti i prodotti vengono sottoposti a rigorosi test prima della spedizione.",
@@ -261,7 +331,17 @@
       "【Portata certificata di 300 kg】Realizzata in acciaio di qualità professionale e supportata da una struttura triangolare rinforzata 3X, la panca per allenamento FLYBIRD offre una stabilità estremamente elevata. La portata di 300 kg, rigorosamente testata, e l'imbottitura compatta garantiscono sicurezza e stabilità anche durante gli esercizi con carichi elevati.",
       "【Blocco estremamente stabile e antiscivolo】A differenza delle panche instabili con scanalature poco profonde, la panca per pesi FLYBIRD è dotata di una scanalatura di blocco più profonda, fissata tramite un perno di sicurezza a estrazione. Una volta bloccato, lo schienale rimane saldamente in posizione, riducendo il rischio di movimenti improvvisi e permettendoti di allenarti in tutta sicurezza.",
       "【Superficie in pelle antiscivolo e resistente al sudore】Spingi al massimo senza scivolare. La superficie in pelle testurizzata di alta qualità mantiene un'eccellente aderenza anche durante la sudorazione, una caratteristica importante durante gli allenamenti più intensi. È inoltre resistente all'usura e alle pieghe per garantire prestazioni durature."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 85.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HB9FZWLT",
@@ -272,14 +352,14 @@
     "price": {
       "value": 189.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 2813,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 2818,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【La panca pesi professionale ad alta stabilità】 La panca pesi YOLEO è la scelta perfetta per un allenamento di forza impegnativo, su cui è possibile eseguire diversi esercizi con o senza pesi e manubri, ideale per allenamenti intensi. La panca pesi YOLEO è un attrezzo completamente commerciale e progettato appositamente per l'uso nelle palestre.",
@@ -287,7 +367,17 @@
       "【Regolabilità versatile e ampia gamma di esercizi】 Il sedile può essere regolato su tre diverse altezze. Lo schienale ha 10 possibili angoli di inclinazione, che vanno da -15° (negativo) a 90° (verticale). Consente di eseguire distensioni negative su panca, distensioni sulle spalle, distensioni convenzionali su panca ed esercizi di vogata in posizione prona.",
       "【Comfort e durata】 L'imbottitura è costituita da un comodo rivestimento e da un robusto rivestimento in pelle che spesso offrono maggiore comfort e sostegno per un uso prolungato. Elementi di regolazione rinforzati con indicatori angolari, pratiche ruote di trasporto e una maniglia antiscivolo a L consentono di spostarlo senza sforzo.",
       "【Qualità commerciale leggera】 L'altezza della panca è di 45,7 cm, la larghezza di 27 cm e i sedili rinforzati di 6 cm. È conforme agli standard IPF."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 189.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HS7N138G",
@@ -298,20 +388,26 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 2243,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 2245,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "La panca per allenamento con manubri è dotata di uno schienale regolabile in 7 diverse posizioni, permettendo di modificare l'inclinazione in base alle proprie esigenze di esercizio. Una soluzione versatile per chi desidera una panca regolabile, con una struttura progettata per offrire diverse configurazioni di utilizzo durante le sessioni di allenamento.",
       "La panca è realizzata con imbottitura in schiuma EPE Foam e rivestimento in pelle sintetica PVC. I pannelli imbottiti presentano uno spessore di 5 cm, offrendo una superficie di appoggio durante gli esercizi. La combinazione dei materiali e della struttura in acciaio unisce caratteristiche funzionali e una finitura adatta all'utilizzo come attrezzatura per l'allenamento.",
       "Realizzata con una struttura in acciaio, questa panca per manubri presenta tubolari quadrati da 35 × 35 mm e tubolari rotondi con diametro di 38 mm. La capacità di carico massima dichiarata è di 200 kg, mentre il peso netto della panca è di 8,2 kg.",
       "Una combinazione di caratteristiche tecniche pensata per chi cerca un attrezzo con struttura metallica e schienale regolabile. Con dimensioni di 130,5 × 41 × 104,5 cm, questa panca per allenamento combina una struttura in acciaio con superfici imbottite in EPE Foam e rivestite in PVC. Il peso netto di 8,2 kg, lo schienale regolabile su 7 posizioni e i pannelli con spessore di 5 cm completano le caratteristiche del prodotto, offrendo una soluzione per l'allenamento con manubri."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -324,14 +420,14 @@
     "price": {
       "value": 59.83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 2489,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 2493,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "96 Configurazioni di Allenamento: Schienale in 8 posizioni, seduta in 4 e supporto gambe in 3 creano 96 combinazioni su questa panca pesi regolabile. Allenati in posizione declinata, piana, inclinata o verticale con distensioni, rematori, addominali ed esercizi per il core",
@@ -339,6 +435,12 @@
       "Spazio e Imbottitura: Lo schienale lungo 72 cm e la seduta larga 32,5 cm offrono spazio per schiena e fianchi. La seduta spessa 8 cm aggiunge imbottitura sotto i fianchi; lo schienale da 4 cm offre sostegno durante distensioni, rematori ed esercizi per il core su questa panca fitness multifunzione",
       "Ripiega, Trasporta e Riponi: Rimuovi il supporto gambe e ripiega questa panca pesi pieghevole fino a 76,5 × 32,5 × 23,5 cm. La maniglia integrata permette di spostarla e riporla accanto alla parete, nell'armadio o sotto il letto, liberando spazio in dormitorio, palestra domestica o garage",
       "Pronta in Tre Passaggi: Il telaio principale di questa panca palestra per casa è preassemblato. Apri la struttura, inserisci il perno di bloccaggio e monta il supporto gambe: tre passaggi per dedicare meno tempo al montaggio e iniziare prima l'allenamento"
+    ],
+    "priceHistory": [
+      {
+        "value": 59.83,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -351,14 +453,14 @@
     "price": {
       "value": 62.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1487,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 1488,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Panca regolabile – La panca multifunzione Rockvale ha uno schienale regolabile in 9 posizioni (da -30° a 90°) per soddisfare tutte le vostre esigenze durante l'allenamento per tutto il corpo. Usalo anche in combinazione con manubri per raggiungere obiettivi e costruire/mantenere i muscoli",
@@ -366,7 +468,17 @@
       "80% salvaspazio: si piega in 3 secondi e consente di risparmiare l'80% di spazio, basta tirare la penna di sicurezza e piegarla! Dimensioni compatte (81 L x 30 L x 20 H) si adatta sotto letti, armadi o bagagliaio. Nessun assemblaggio richiesto: basta aprirlo e iniziare subito l'allenamento. Adatto per piccoli appartamenti, sale da allenamento o garage",
       "Panca da allenamento per tutto il corpo: questa panca fitness permette di eseguire molti tipi di esercizi di allenamento, tra cui panca, spalle e flessioni con manubri, addominali, esercizi di immersione e altro ancora. Realizzato in pelle traspirante di alta qualità, cuscino in spugna da 1,8 pollici, può ridurre l'affaticamento muscolare ed è più comodo per il contatto con la pelle",
       "Servizio clienti garantito: offriamo 1 anno di garanzia e servizio clienti professionale. Se avete qualsiasi domanda, non esitate a contattarci. Servizio clienti 24/7 per risolvere il problema in modo tempestivo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 62.69,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0G54CY78M",
@@ -377,14 +489,14 @@
     "price": {
       "value": 62.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 4961,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 4967,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Adatta il banco a diverse routine di forza: La configurazione permette di lavorare petto, spalle, schiena, braccia e addome con manubri ed esercizi di appoggio a casa.",
@@ -392,6 +504,12 @@
       "Allenati su una struttura in acciaio fino a 200 kg: Il telaio in acciaio al carbonio supporta 200 kg di carico statico e i piedini con terminali in PVC aiutano a mantenere un appoggio stabile.",
       "Appoggiati su un’imbottitura pensata per l’uso frequente: Rivestimento in PU e schiuma EPE da 16 kg/m³ offrono una superficie imbottita resistente al sudore e all’usura abituale.",
       "Piegalo per ridurre l’ingombro: Chiuso misura circa 32 x 23 x 82,5 cm. Viene fornito preassemblato e include utensili e istruzioni per completare il montaggio."
+    ],
+    "priceHistory": [
+      {
+        "value": 62.7,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -403,18 +521,28 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 3766,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 3771,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Panca Regolabile: La panca regolabile multifunzione ha uno schienale regolabile in 8 posizioni per tutte le vostre esigenze durante l'allenamento per tutto il corpo, può essere utilizzato anche in combinazione con manubri corti per raggiungere obiettivi e sviluppare muscoli. Come ad esempio panca, pressa sul petto, spalline, volantini inversi, canottaggio, riccioli incline e tricipiti dips"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 65.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FMXV9TC8",
@@ -426,14 +554,14 @@
     "price": {
       "value": 185.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 2813,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 2818,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【La panca pesi professionale ad alta stabilità】 La panca pesi YOLEO è la scelta perfetta per un allenamento di forza impegnativo, su cui è possibile eseguire diversi esercizi con o senza pesi e manubri, ideale per allenamenti intensi. La panca pesi YOLEO è un attrezzo completamente commerciale e progettato appositamente per l'uso nelle palestre.",
@@ -441,7 +569,17 @@
       "【Regolabilità versatile e ampia gamma di esercizi】 Il sedile può essere regolato su tre diverse altezze. Lo schienale ha 10 possibili angoli di inclinazione, che vanno da -15° (negativo) a 90° (verticale). Consente di eseguire distensioni negative su panca, distensioni sulle spalle, distensioni convenzionali su panca ed esercizi di vogata in posizione prona.",
       "【Comfort e durata】 L'imbottitura è costituita da un comodo rivestimento e da un robusto rivestimento in pelle che spesso offrono maggiore comfort e sostegno per un uso prolungato. Elementi di regolazione rinforzati con indicatori angolari, pratiche ruote di trasporto e una maniglia antiscivolo a L consentono di spostarlo senza sforzo.",
       "【Qualità commerciale leggera】 L'altezza della panca è di 45,7 cm, la larghezza di 27 cm e i sedili rinforzati di 6 cm. È conforme agli standard IPF."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 185.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09M7WVZD3",
@@ -453,14 +591,14 @@
     "price": {
       "value": 132.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
       "salesRank": 1727,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MULTIFUNZIONALE PER L'ALLENAMENTO DEL CORPO TOTALE: Dispone di 7 posizioni regolabili dello schienale (modalità eretta, inclinata, declinata e sdraiata) + 2 livelli di aggancio per i piedi. Con le bande di resistenza incluse e il cuscinetto per lo schienale della sedia romana, è possibile eseguire una varietà di allenamenti per panca, sit-up, leg curl e altro ancora. Con alcuni manubri (diametro del foro 2,5 cm) appesi alla base della panca per manubri, è anche possibile eseguire sollevamenti ponderati delle gambe per allenare i muscoli delle gambe.",
@@ -468,7 +606,17 @@
       "PANCA FITNESS COMODA E DUREVOLE: La panca pesi è perfetta per gli appassionati di fitness che si aspettano qualità e durata dai loro attrezzi ginnici. Lo schienale è costituito da quattro strati di materiale ispessito di alta qualità: Pelle PU, uno strato di schiuma ad alta resistenza, una piastra multistrato e un tessuto non tessuto. Ogni strato svolge il proprio compito e insieme forniscono un comfort e un sostegno impareggiabili.",
       "SPAZIO E PIEGHEVOLE: Massimizzate l'efficienza dell'allenamento riducendo al minimo l'ingombro con la nostra innovativa panca da allenamento pieghevole. Progettata all'insegna della funzionalità e della praticità, questa attrezzatura compatta per la palestra domestica è perfetta per chi ha poco spazio, sia che si viva in un appartamento accogliente o meno.",
       "ASSISTENZA DEL MARCHIO: L'attrezzo per manubri JOROTO è dotato di un manuale utente multilingue per garantire la tua esperienza. Se riscontri problemi con i nostri prodotti entro un anno, ti preghiamo di contattarci e saremo lieti di aiutarti. Il nostro servizio clienti ti risponderà entro 24 ore!"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 132.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 159.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DPHXXW29",
@@ -480,14 +628,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 2000,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 2001,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Panca regolabile per sollevamento pesi, allenamento della forza e allenamenti",
@@ -495,6 +643,12 @@
       "L'attrezzatura da palestra pieghevole offre una facile installazione e piegatura per una comoda conservazione",
       "Panca pesi con schienale regolabile in 7 posizioni e sedile a 3 posizioni",
       "Capacità portante: 299,4 kg"
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -506,14 +660,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 3826,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 3831,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Capacità di carico di 300 kg: la panca pesi pieghevole Roygym è realizzata in acciaio legato rinforzato con tubolari di spessore commerciale e gambe di supporto allargate, per un sostegno stabile e sicuro in una vasta gamma di esercizi. I piedini antiscivolo regolabili mantengono la stabilità durante l'allenamento e proteggono il pavimento dai graffi.",
@@ -521,6 +675,12 @@
       "Montaggio e chiusura rapidi: la panca si assembla in circa 3 minuti e si piega in 3 secondi tirando il fermo. Il design pieghevole risparmia fino all'85% dello spazio, permettendole di scivolare dietro una porta o sotto un divano, trasformando casa o ufficio in una palestra privata.",
       "Imbottitura spessa e duratura: progettati con trainer professionisti, i cuscinetti in schiuma ad alta densità sono rivestiti in pelle di alta qualità resistente al sudore, traspirante, antiusura e antiscivolo. Le cuciture rinforzate rendono la panca comoda e resistente per un uso quotidiano a lungo termine.",
       "Dimensioni pratiche: circa 123 cm di lunghezza e 44 cm di larghezza in uso, con schienale da 70 cm, seduta larga 33 cm e altezza sedile di circa 47 cm. Piegata, misura circa 44 x 28 x 80 cm per un facile riposizionamento."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -533,14 +693,14 @@
     "price": {
       "value": 169.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 9473,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 9479,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PANCA PALESTRA PROFESSIONALE: La panca pesi JOROTO MD65 è realizzata in acciaio rinforzato e utilizza la tecnologia di saldatura antideflagrante ad alta densità. I test dimostrano che la capacità di carico massima è fino a 800KG(1700LBS). La struttura non si allenta nemmeno durante l'esecuzione di allenamenti di forza a lungo termine (come stacchi da terra e distensioni su panca). È una panca da palestra regolabile ideale per l'uso domestico.",
@@ -548,6 +708,12 @@
       "SCHIENALE REGOLABILE IN 9 POSIZIONI E SEDUTA REGOLABILE IN 3 POSIZIONI: Offrono la massima flessibilità e varietà di allenamento, consentono di passare rapidamente da una posizione del corpo all'altra e regolano con precisione l'angolo di forza per diversi gruppi muscolari. Non solo soddisfa le rigorose esigenze degli appassionati di fitness professionisti, ma offre anche un'esperienza confortevole per principianti e utenti domestici, ed è dotato di una panca palestra adatta all'allenamento di tutto il corpo.",
       "REGOLAZIONE A TRE POSIZIONI DEL GANCIO PER I PIEDI E DEL SUPPORTO PER LE GAMBE: Tre posizioni regolabili in base alla conformazione del corpo e alle abitudini di allenamento. Posizione bassa: fissa le gambe durante la distensione su panca. Posizione media/alta: stabilizza le gambe durante i sit-up o gli squat. La panca palestra JOROTO MD65 è ideale per l'allenamento di forza e core.",
       "COMFORT E SUPPORTO PERFETTI: Lo schienale e la seduta della panca palestra JOROTO MD65 sono realizzati in materiale ad alta densità che si adatta alle curve naturali della schiena, distribuendo uniformemente la pressione e prevenendo disagi durante l'allenamento. La superficie in pelle di alta qualità è anti-sudore, antiscivolo e facile da pulire, resistente a strappi anche dopo un uso prolungato. Costruzione rinforzata: ogni componente, dai materiali alla struttura, è progettato per durare."
+    ],
+    "priceHistory": [
+      {
+        "value": 169.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -560,14 +726,14 @@
     "price": {
       "value": 75.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:54.311Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 3265,
-      "checkedAt": "2026-12-30T12:36:54.311Z"
+      "salesRank": 3270,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ALLENAMENTO VERSATILE - La panca è adatta a esercizi con manubri e a corpo libero, oltre a sit-up e allenamenti per petto e spalle nella palestra di casa, per svolgere sessioni di forza complete usando un solo attrezzo.",
@@ -575,6 +741,12 @@
       "TELAIO IN ACCIAIO ROBUSTO - La struttura triangolare distribuisce il peso in modo uniforme e sostiene un carico totale fino a 230 kg, di cui un massimo di 110 kg è destinato al peso dell'utilizzatore.",
       "IMBOTTITURA CONFORTEVOLE - Il supporto multistrato spesso 5 cm con rivestimento protetto dall'umidità e rulli in schiuma sostiene gambe e ginocchia durante allenamenti più lunghi, sit-up ed esercizi a corpo libero.",
       "CONSERVAZIONE SALVASPAZIO - Dopo l'allenamento la panca si richiude in pochi secondi; le dimensioni da chiusa di 89x43x30 cm consentono di riporla in un armadio, ripostiglio oppure sotto il letto."
+    ],
+    "priceHistory": [
+      {
+        "value": 75.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

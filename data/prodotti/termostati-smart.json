@@ -7,7 +7,7 @@
     "price": {
       "value": 85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -38,7 +38,7 @@
     "priceHistory": [
       {
         "value": 85,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -49,17 +49,11 @@
     "brand": "tado",
     "model": "V3P-SRT01-TC-ML-00",
     "image": "https://m.media-amazon.com/images/I/21a+s3RBmFL._SL500_.jpg",
-    "price": {
-      "value": 87.79,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1800,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 1799,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "RISPARMIA ENERGIA E DENARO: più radiatori e stanze gestisci con tado°, più massimizzi il risparmio energetico e il comfort; progettato in Germania, già usato da milioni di persone in tutta Europa",
@@ -79,14 +73,14 @@
     "price": {
       "value": 154.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 19425,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 19424,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Connettività WiFi e controllo dell'app: Controlla facilmente il tuo sistema di riscaldamento ovunque ti trovi con l'app TuyaSmart. Goditi una perfetta integrazione nella tua configurazione smart home per la massima comodità",
@@ -94,7 +88,17 @@
       "Programmi programmabili: Personalizza i programmi di riscaldamento giornalieri e settimanali in base al tuo stile di vita. Risparmia energia e riduci i costi con un controllo preciso della temperatura",
       "Funzionamento a batteria e wireless: facile installazione senza cablaggio. Il PNI CT440 è alimentato a batteria e offre un'installazione senza problemi e prestazioni affidabili",
       "Regolazione temperatura precisa: Imposta la temperatura desiderata tra 5 e 35 gradi Celsius con incrementi di 0,5 gradi per un controllo accurato del clima domestico"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 154.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 173.31,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0G5P8VYZN",
@@ -106,14 +110,14 @@
     "price": {
       "value": 77.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 47514,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 47621,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Controllo preciso della temperatura e commutazione automatica: controlla i riscaldatori a infrarossi Könighaus, i climatizzatori o i ventilatori con una precisione di 0,5 °C. Funzionamento completamente automatico o secondo programmi settimanali personalizzabili per il massimo risparmio energetico.",
@@ -121,6 +125,12 @@
       "Include 2 sensori di temperatura impermeabili (5 cm e 3 m): installazione flessibile per misurazioni precise in ambienti di qualsiasi dimensione. Con protezione antigelo e blocco bambini per una maggiore sicurezza.",
       "Smart Home e controllo vocale: compatibile con Amazon Alexa, Google Assistant, Tuya e Smart Life. Controlla il dispositivo con comandi vocali o tramite App ovunque ti trovi, ideale per il controllo e l'automazione Smart Home.",
       "Potente e sicuro: supporta fino a 3.860 W / 16 A ed è testato secondo DIN VDE 0620-1. Alloggiamento in materiale difficilmente infiammabile, protezione antigelo integrata, allarme temperatura e protezione dal surriscaldamento per dispositivi di riscaldamento e raffreddamento."
+    ],
+    "priceHistory": [
+      {
+        "value": 77.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -133,14 +143,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 7706,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 7711,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "3 programmi automatici settimanali selezionabili (7 giorni su 7, 5+2 e 6+1) e 6 fasce orarie diverse, precisione temperatura impostabile: 0,5C° in manuale e 1C° in modalità automatica.",
@@ -148,7 +158,17 @@
       "Viene utilizzato quando i cavi di accensione della caldaia entrano in casa e necessita di alimentazione tramite 220-240V (Fase e Neutro) NO BATTERIE. Perfetto per il posizionamento a parete e su scatola 503 (senza incasso, copre completamente la scatola).",
       "Accendi il riscaldamento quando torni a casa dal lavoro con il tuo smartphone, oppure chiedi ad Alexa di aumentare la temperatura di 2°C mentre sei seduto sul divano",
       "Incluso nella consegna: display digitale per 503 con staffa, viti di montaggio, manuale di istruzioni in italiano."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CG99MN3B",
@@ -158,7 +178,7 @@
     "price": {
       "value": 55,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -189,7 +209,7 @@
     "priceHistory": [
       {
         "value": 55,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -201,7 +221,7 @@
     "price": {
       "value": 159.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -236,7 +256,7 @@
     "priceHistory": [
       {
         "value": 159.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -248,7 +268,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -281,15 +301,15 @@
     "priceHistory": [
       {
         "value": 69.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "MTS200BHK-EU",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 9286,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 9294,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -302,14 +322,14 @@
     "price": {
       "value": 39.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 191177,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 191895,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Caldo alle 18, non solo a partire dalle 18: imposti 22 °C per le 18:00 e il termostato si accende da solo in anticipo, in base alla velocità con cui si scalda il tuo locale. È l'avvio adattivo. Per riscaldamento a pavimento elettrico di vari produttori.",
@@ -317,6 +337,12 @@
       "Finestra aperta, riscaldamento spento: se la temperatura scende di 6 °C in 4 minuti, il termostato riconosce la finestra aperta e spegne il riscaldamento. Manca la corrente? Le impostazioni restano in memoria. Se era acceso, riprende a funzionare; se era spento, resta spento.",
       "App, voce o tasti: con Tuya Smart o Smart Life spegni il riscaldamento anche a distanza, con Alexa e Google Home basta chiederlo. Serve una rete WiFi a 2,4 GHz. A parete bastano quattro tasti: menu, su, giù, acceso/spento. Il programma settimanale accetta fino a 6 fasce orarie al giorno. Custodia in policarbonato ignifugo, classe di protezione II, il termostato sporge dalla parete solo 13 mm.",
       "Tutto per un collegamento ordinato è incluso: cacciavite, puntalini per i cavi, viti, istruzioni multilingue, anche in italiano, e sonda a pavimento nera con cavo da 3 m, meglio protetta dagli ambienti aggressivi. Tensione 230 V, corrente fino a 16 A, carico consigliato per termostato: fino a 3.000 W. Montaggio in scatola da incasso rotonda da 68 mm di diametro, non adatto alla scatola rettangolare 503. Collegamento a cura di un elettricista qualificato. Garanzia 24 mesi."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -327,7 +353,7 @@
     "price": {
       "value": 159.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -361,19 +387,19 @@
     "priceHistory": [
       {
         "value": 159.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 197.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "SXG8002",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 2391,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 2389,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -384,7 +410,7 @@
     "price": {
       "value": 147.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -417,19 +443,19 @@
     "priceHistory": [
       {
         "value": 147.37,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 159.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "VX-2SRT02-IB02-AZ-ML-00",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 3125,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 3126,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -440,7 +466,7 @@
     "price": {
       "value": 123,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -474,15 +500,15 @@
     "priceHistory": [
       {
         "value": 123,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "02912",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 820,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 821,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -495,14 +521,14 @@
     "price": {
       "value": 194.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 6879,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "TUO 4G-LTE: Grazie alla connessione 4G LTE integrata, il termostato consente di gestire e monitorare il riscaldamento a distanza, anche in assenza di una connessione WiFi. Ideale per abitazioni principali, seconde case, uffici o ambienti privi di rete fissa, offre sicurezza e comfort da remoto, con un semplice tocco",
@@ -510,6 +536,12 @@
       "COMPATIBILITA' E CONFIGURAZIONE: Adatto a caldaie, pompe di calore e sistemi di riscaldamento misti, questo termostato 4G LTE si integra facilmente con qualsiasi impianto. La configurazione avviene con APP tramite Bluetooth, rendendo l’installazione semplice e veloce",
       "GESTIONE INTELLIGENTE E PROGRAMMABILE – Dotato di funzioni smart, il termostato permette di impostare programmazioni settimanali e ridurre i consumi energetici. La soluzione ideale per chi desidera una gestione completamente automatizzata e adattiva, perfetta per abitudini domestiche e aziendali",
       "INSTALLAZIONE SEMPLICE E APP INTUITIVA – Installazione rapida e controllo tramite app gratuita su smartphone, sia per Android che iOS, perfetto per chi cerca un sistema di riscaldamento senza rete WiFi fissa e con accesso da remoto. Grazie alla gestione intuitiva, il termostato unisce facilità d'uso e controllo intelligente per un comfort costante"
+    ],
+    "priceHistory": [
+      {
+        "value": 194.66,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -520,16 +552,16 @@
     "model": "8750002861",
     "image": "https://m.media-amazon.com/images/I/31cLKZqjOBL._SL500_.jpg",
     "price": {
-      "value": 77.45,
+      "value": 76.67,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 46398,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 46516,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Regolazione smart della temperatura: termostato di riscaldamento per una precisa temperatura benessere individualmente impostabile per ogni singolo ambiente, i cui valori vengono visualizzati nell'app",
@@ -537,7 +569,17 @@
       "Uso flessibile: integrabile nei sistemi Matter con il controller Bosch Smart Home nel sistema Bosch Smart Home o senza controller. Uso selezionabile durante l'installazione",
       "Confortevole clima ambiente: più termostati ambiente vengono raggruppati nel sistema in una temperatura ambiente e possono essere controllati con precisione mediante il termostato ambiente",
       "Controllo flessibile: utilizzo del sistema di riscaldamento direttamente da dispositivo, con termostato ambiente, dall'app, con automazione totale o comando vocale"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 76.67,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 87.09,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07JNT72J3",
@@ -549,14 +591,14 @@
     "price": {
       "value": 79.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 4609,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 4613,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Termoconvettore in vetro con piedini e wifi da 1000 watt; la sua tecnologia è progettata per riscaldare ambienti fino a 10 m2 in modo rapido ed efficiente; moderno ed elegante; progettato con vetro temperato e linee pulite",
@@ -564,7 +606,17 @@
       "Dispone di un sistema di controllo remoto tramite wifi; è possibile controllarne il funzionamento dal tuo smartphone tramite l'app «tuya smart»; ha un sistema di riscaldamento in alluminio di alta qualità; include piedini e supporto a parete",
       "Timer programmabile 24 ore al giorno 7 giorni su 7; protezione contro il surriscaldamento, in cui durante il surriscaldamento si arresta automaticamente per evitare danni sia al riscaldatore stesso che alla stanza; ambiente piacevole con il massimo silenzio e comfort",
       "Utilizzando il suo smartcontrol dotato di un display LED e di un pannello touch; sistema di blocco bambini; per selezionare questa modalità o disattivarla, tenere premuto il pulsante per 3 secondi; peso leggero 5,1 kg; indicatore luminoso di alimentazione"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.55,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BMTT6FJL",
@@ -576,13 +628,13 @@
     "price": {
       "value": 145.61,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Controlla il tuo AC da qualsiasi luogo: Cielo Breez Lite rende intelligente qualsiasi condizionatore d'aria o pompa di calore senza condotto. Usa l'app gratuita iOS o Android per controllare il tuo AC da qualsiasi luogo e in qualsiasi momento. NESSUN abbonamento mensile.",
@@ -590,6 +642,12 @@
       "Più opzioni, migliore controllo: parla con il tuo condizionatore d'aria utilizzando le scorciatoie Google Assistant, Amazon Alexa e Siri. Cielo Breez Lite è anche compatibile con SmartThings e IFTTT!",
       "Maggiore comfort e risparmio: progettato per dare priorità al risparmio energetico senza compromettere il comfort. Il controller intelligente del condizionatore d'aria Cielo Breez Lite è dotato di funzionalità di nuova generazione per aiutarti a risparmiare sulle bollette di riscaldamento e raffreddamento.",
       "Temperatura perfetta sempre: sensori di temperatura e umidità integrati, in combinazione con funzioni intelligenti, garantiscono una temperatura ambiente perfetta. Puoi sempre impostare trigger intelligenti per un clima domestico automatizzato."
+    ],
+    "priceHistory": [
+      {
+        "value": 145.61,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -602,14 +660,14 @@
     "price": {
       "value": 99.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 62100,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 62256,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "COMFORT CONNESSO E SENZA SFORZO: Questo termoconvettore elettrico si controlla ovunque con l'app Tuya Smart WiFi 2.4 GHz ed è compatibile con Alexa e Google Home per comandi vocali a mani libere. Include anche pannello touch LED e telecomando intuitivo",
@@ -617,6 +675,12 @@
       "MENO SPRECHI, PIÙ CONTROLLO: Questo radiatore elettrico conforme ERP offre 4 modalità: Libera, Timer Settimanale, Antigelo per proteggere i tubi dal gelo e Finestra Aperta, che mette in pausa il riscaldamento in caso di correnti fredde improvvise",
       "TEMPERATURA SEMPRE PRECISA: Il termoconvettore elettrico con termostato elettronico regolabile da 5-35 °C mantiene il calore desiderato in automatico. Usa il timer 24 ore preciso all'ora e la programmazione settimanale 7 giorni precisa al minuto",
       "SICUREZZA E DOPPIO MONTAGGIO: Questo termoconvettore elettrico offre materiali ignifughi V0, spegnimento automatico contro il surriscaldamento, spina di sicurezza e protezione IP24 contro gli spruzzi, ideale anche in bagno. Con staffe e piedini, uso a parete o autoportante"
+    ],
+    "priceHistory": [
+      {
+        "value": 99.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -629,14 +693,14 @@
     "price": {
       "value": 66.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 12880,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 12887,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🔥 RISCALDAMENTO CERAMICO PTC FINO A 2000W – Termoventilatore a colonna con resistenza ceramica PTC per ambienti interni fino a 20 m². La potenza viene regolata in funzione della temperatura ambiente per offrire comfort ed efficienza. Modalità Solo Ventilazione, Eco 1000W e Aria Molto Calda 2000W.",
@@ -644,6 +708,12 @@
       "🌡️ TERMOSTATO 5-45°C E TIMER 24H – Regola la temperatura desiderata da 5°C a 45°C e programma i periodi di funzionamento tramite timer, telecomando o App. La programmazione quotidiana e settimanale permette di adattare il riscaldamento alle proprie abitudini.",
       "↔️ OSCILLAZIONE AUTOMATICA E COMANDI TOUCH – L’oscillazione automatica destra/sinistra distribuisce l’aria calda in modo più uniforme nella stanza. Dotato di pannello con comandi elettronici a sfioro, display retroilluminato e telecomando per controllare comodamente le principali funzioni.",
       "🛡️ SICUREZZA E DESIGN COMPATTO – Dotato di interruttore antiribaltamento e interruttore generale O/I. Corpo in plastica con pratica maniglia integrata per facilitarne lo spostamento. Dimensioni: 185 × 450 × 185 mm; peso 2,5 kg; alimentazione 220-240V~ 50Hz; potenza 1800-2000W."
+    ],
+    "priceHistory": [
+      {
+        "value": 66.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -656,14 +726,14 @@
     "price": {
       "value": 139.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 21294,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 21307,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "𝐂𝐚𝐥𝐨𝐫𝐞 𝐢𝐦𝐦𝐞𝐝𝐢𝐚𝐭𝐨 𝐜𝐨𝐧 𝐬𝐭𝐢𝐥𝐞: Termoconvettore da 2500W con pannello in vetro temperato e display LED: riscalda rapidamente ambienti fino a 30m² con design moderno e silenzioso",
@@ -671,6 +741,12 @@
       "𝐌𝐚𝐬𝐬𝐢𝐦𝐚 𝐯𝐞𝐫𝐬𝐚𝐭𝐢𝐥𝐢𝐭à: Installabile a 𝐩𝐚𝐫𝐞𝐭𝐞 𝐨 𝐩𝐚𝐯𝐢𝐦𝐞𝐧𝐭𝐨 con i supporti inclusi. Termostato regolabile (5–50°C) e due livelli di potenza: 1250W e 2500W",
       "𝐌𝐨𝐝𝐚𝐥𝐢𝐭à 𝐢𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐭𝐢: Scegli tra 𝐄𝐜𝐨, 𝐂𝐨𝐦𝐟𝐨𝐫𝐭 𝐞 𝐀𝐧𝐭𝐢-𝐅𝐫𝐨𝐬𝐭t per un riscaldamento efficiente in ogni stagione, perfetto per casa, ufficio",
       "𝐒𝐢𝐜𝐮𝐫𝐞𝐳𝐳𝐚 𝐚𝐯𝐚𝐧𝐳𝐚𝐭𝐚: Dotato di 𝐛𝐥𝐨𝐜𝐜𝐨 𝐛𝐚𝐦𝐛𝐢𝐧𝐢, protezione 𝐚𝐧𝐭𝐢-𝐫𝐢𝐛𝐚𝐥𝐭𝐚𝐦𝐞𝐧𝐭𝐨 e 𝐚𝐧𝐭𝐢-𝐬𝐮𝐫𝐫𝐢𝐬𝐜𝐚𝐥𝐝𝐚𝐦𝐞𝐧𝐭𝐨, certificato 𝐈𝐏𝟐𝟒 contro spruzzi d’acqua"
+    ],
+    "priceHistory": [
+      {
+        "value": 139.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -682,14 +758,14 @@
     "price": {
       "value": 225.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 543425,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 545513,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Stiloso e Pratico】 Il design a 2+3+4 livelli di riscaldamento offre più livelli di asciugatura per asciugamani e vestiti contemporaneamente. Il tubo piatto unilaterale massimizza la superficie di contatto con i tessuti, garantendo un effetto di asciugatura più rapido e uniforme. La superficie liscia facilita la pulizia e riduce l'accumulo di polvere e calcare.",
@@ -697,6 +773,12 @@
       "【Materiali di Alta Qualità】 Realizzato in acciaio di alta qualità con rivestimento resistente alla corrosione e grado di protezione IPX5, questo scaldasalviette è perfetto per ambienti umidi. È durevole, resistente ai graffi e verniciato con un colore resistente alle scottature, che non sbiadisce con il tempo. Utilizza la tecnologia di riscaldamento in fibra di carbonio più avanzata per evitare il rischio di fuoriuscite di liquidi.",
       "【Controllo della Temperatura Intelligente】 Con il touchscreen LCD integrato, puoi facilmente regolare la temperatura e il tempo. Inoltre, l'asciugamani elettrico è controllabile tramite WiFi e l'app Tuya, oltre che tramite comandi vocali. Imposta comodamente la temperatura desiderata (30°C-70°C), il timer da 1 a 9 ore e la modalità di temperatura costante a 55°C - per un utilizzo semplice e che fa risparmiare tempo.",
       "【Affidabile】 Radiatore di asciugamani elettrico con protezione elettrica affidabile per la massima sicurezza. Istruzioni dettagliate per un'installazione semplice e veloce. Diritto di restituzione condizionato e servizio di riparazione di due anni per una perfetta esperienza di acquisto."
+    ],
+    "priceHistory": [
+      {
+        "value": 225.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -709,14 +791,14 @@
     "price": {
       "value": 216.68,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 42885,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 42940,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "RISCALDAMENTO RAPIDO: Con 600 W, i pannelli radianti a infrarossi riscaldano rapidamente ambienti fino a 12 m², offrendo comfort immediato in ogni stanza della casa.",
@@ -724,6 +806,12 @@
       "INSTALLAZIONE VERSATILE: Puoi montare i pannelli radianti a infrarossi a parete oppure usarli come unità indipendenti, adattandoli facilmente a qualsiasi ambiente.",
       "CONTROLLO SMART: Gestisci facilmente i pannelli radianti a infrarossi tramite app, telecomando o assistenti Smart Home, per avere il riscaldamento a infrarossi sempre a portata di mano.",
       "SICUREZZA TOTALE: Blocco bambini, protezione contro il surriscaldamento e design impermeabile rendono i pannelli radianti a infrarossi perfetti per un riscaldamento affidabile in qualsiasi ambiente."
+    ],
+    "priceHistory": [
+      {
+        "value": 216.68,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -735,14 +823,14 @@
     "price": {
       "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:39.050Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 132654,
-      "checkedAt": "2026-12-30T12:17:39.050Z"
+      "salesRank": 134807,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Riscaldamento efficiente】 questo scalda salviette da bagno elettrico con barra riscaldante, dimensioni 1041×400×59mm(A × L × P), 400 W, peso 15.5 kg, ideale per bagni fino a 4 m². Il tubo piatto bianco allargato riscalda rapidamente il bagno e asciuga gli asciugamani umidi, Mantiene il bagno asciutto e confortevole. Può fungere anche da radiatore elettrico bagno, perfetto per l’inverno.",
@@ -750,6 +838,12 @@
       "【Controllo preciso di temperatura e timer】 dotato di display LCD ad alta definizione che mostra chiaramente la temperatura attuale e lo stato di funzionamento. Supporta timer da 1 a 8 ore e regolazione della temperatura da 7 a 30 °C, con incrementi di 1 °C, garantendo un utilizzo flessibile in tutte le stagioni e un’esperienza confortevole con il termoarredo bagno elettrico.",
       "【Memoria e protezione di sicurezza】 questo scalda salviette elettrico per bagno, alla successiva accensione, ripristina automaticamente l’ultimo stato impostato. Dotato di blocco bambini, protezione antigelo a 7 °C e spegnimento automatico in caso di surriscaldamento, garantisce un uso sicuro e stabile in bagno, funzionando anche come radiatore bagno.",
       "【Installazione semplice e contenuto della confezione】 Il termosifone elettrico da parete è dotato di cavo da 70–140 cm e supporta il cablaggio a destra o sinistra. L’elemento riscaldante è già montato sullo scaldasalviette elettrico bagno, è sufficiente installare il termostato. Installare il prodotto con apparecchio spento e collegare solo dopo il controllo. Si consiglia il montaggio su parete portante (mattone pieno o cemento). La confezione include termoarredo elettrico, elemento riscaldante con termostato, kit di montaggio e manuale."
+    ],
+    "priceHistory": [
+      {
+        "value": 219.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -760,7 +854,7 @@
     "price": {
       "value": 169,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -794,7 +888,7 @@
     "priceHistory": [
       {
         "value": 169,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -806,7 +900,7 @@
     "price": {
       "value": 187.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -836,7 +930,7 @@
     "priceHistory": [
       {
         "value": 187.49,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -848,7 +942,7 @@
     "price": {
       "value": 156,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -880,7 +974,7 @@
     "priceHistory": [
       {
         "value": 156,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   }

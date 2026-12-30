@@ -9,20 +9,26 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 2503,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 2509,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design ultracompatto e ordinato. L’alimentazione e la connettività di Perfection V39II sono gestite mediante un singolo cavo USB, per una postazione di lavoro sempre ordinata. Lo scanner è anche provvisto di un supporto integrato, che assicura la massima flessibilità di scansione in base allo spazio disponibile.",
       "Scansioni rapide e di alta qualità. Grazie alla risoluzione di 4800 dpi e all'elevata velocità di scansione, Perfection V39II esegue in modo semplice e rapido scansioni di alta qualità. Valorizza le tue foto con il software Epson Easy Photo Fix, che migliora la qualità delle tue scansioni rimuovendo la polvere, ripristinando i colori sbiaditi e correggendo la luminosità. Per quanto riguarda la scansione dei documenti, le funzionalità di miglioramento offerte da Perfection V39II rendono i testi più nitidi ed eliminano il fastidioso \"effetto trasparenza\" tipico dei documenti fronte/retro.",
       "Produttività. Perfection V39II è dotato di pulsanti personalizzabili che consentono di acquisire, copiare e convertire foto e documenti in file PDF di più pagine con funzionalità di ricerca*, per un processo di scansione estremamente semplice e rapido. Grazie al suo coperchio removibile, questo scanner è ideale per acquisire con facilità libri con molte pagine, album fotografici e altri fascicoli rilegati, assicurando un'elevata flessibilità. La scansione può essere effettuata direttamente su Cloud mediante appositi servizi di archiviazione.",
       "*Vedere epson.it/scannerfootnotes"
+    ],
+    "priceHistory": [
+      {
+        "value": 84.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -35,14 +41,14 @@
     "price": {
       "value": 299.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 4842,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 4840,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Crea fino a 25 destinazioni preimpostate per le scansioni",
@@ -50,7 +56,17 @@
       "Supporto per App mobile",
       "Software di editing PDF incluso",
       "Compatibile con Barcode Utility"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 299.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 400,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08QCTS33K",
@@ -82,21 +98,21 @@
     "priceHistory": [
       {
         "value": 545,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "price": {
       "value": 545,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "model": "PA03820-B401",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 48658,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 48917,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -107,7 +123,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -141,15 +157,15 @@
     "priceHistory": [
       {
         "value": 79.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "LiDE 400",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 1155,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 1157,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -161,14 +177,14 @@
     "price": {
       "value": 109,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 27227,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 27497,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PORTATILE & PRONTO IN POCHI SECONDI – apri il tappetino di scansione, collega via USB/USB-C, appoggia il documento, scatta – fatto. Funziona anche direttamente con iPad e con smartphone o tablet Android dotati di USB-C. Pieghevole, con tappetino protettivo magnetico (protezione per il trasporto e sottomano allo stesso tempo), solo 690 g, 355 × 68 × 51 mm da chiuso. Braccio di scansione robusto e nervato in alluminio.",
@@ -176,6 +192,12 @@
       "NITIDEZZA ASSOLUTA FINO ALL'A4 – sensore da 13 megapixel per immagini chiare anche con caratteri piccoli: scontrini, ricevute, fatture, contratti, moduli, biglietti da visita e foto – a colori o in bianco e nero, anche documenti forati o appoggiati storti.",
       "100% OFFLINE & RISPETTOSO DELLA PRIVACY – riconoscimento del testo (OCR) in 30 lingue direttamente sul tuo dispositivo. Esportazione in PDF ricercabile, PDF immagine, PDF/A (archiviazione), Word (DOCX) e JPG/PNG. Niente cloud, niente account, niente tracciamento – i tuoi documenti restano a te.",
       "SOFTWARE INCLUSO & VERSATILE – con l'app di scansione professionale JOURIST ScanFellow per Windows, macOS 26 o successivo, iPad (USB-C, da iPadOS 18), Android (USB-C, da Android 10), Linux e Chromebook; driver TWAIN per l'integrazione nel software aziendale. Inoltre profili di scansione, riconoscimento di codici a barre/QR, protezione con PIN e filigrane."
+    ],
+    "priceHistory": [
+      {
+        "value": 109,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -188,14 +210,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 8424,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 8416,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Con una linea sofisticata, elegante e compatta, questo scanner piano A4 leggero è dotato di 4 pulsanti di funzionamento EZ per un utilizzo e scansioni semplici",
@@ -203,6 +225,12 @@
       "Stampa, copia e scansiona direttamente dal tuo smartphone o tablet o accedendo ai servizi cloud tramite PIXMA Cloud Link; tutto merito dell'app Canon PRINT",
       "Esegui la stampa e la scansione di documenti su servizi cloud come Google Drive, OneDrive e Dropbox; potrai anche allegare e inviare le scansioni direttamente via e-mail, tutto senza PC",
       "Taglia gli sprechi e riduci i costi fino al 50% rispetto alle nostre cartucce standard con cartucce di inchiostro XL opzionali e stampa fronte/retro automatica"
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -215,14 +243,14 @@
     "price": {
       "value": 445,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 5081,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 5079,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Prestazioni ultraveloci: scansione fino a 45 pagine al minuto/90 immagini al minuto con scansione fronte/retro, ideale per flussi di lavoro ad alto volume in uffici domestici o piccole imprese",
@@ -230,7 +258,17 @@
       "ADF ad alta capacità – L'alimentatore automatico di documenti da 100 fogli gestisce facilmente tipi e dimensioni di documenti misti, riducendo l'input manuale e risparmiando tempo",
       "Qualità dell'immagine cristallina: cattura ogni dettaglio con una risoluzione ottica fino a 600 dpi, perfetta per testi, immagini, ricevute e documenti dettagliati",
       "Funzionamento intelligente del touchscreen: l'intuitivo LCD a colori da 5\" consente di scansionare, visualizzare in anteprima e inviare documenti con un solo tocco, senza bisogno di PC"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 445,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 484.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07KF78D57",
@@ -238,9 +276,9 @@
     "title": "Epson WorkForce ES-50 Scanner Portatile Compatto Leggero",
     "brand": "Epson",
     "price": {
-      "value": 109.99,
+      "value": 109,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -270,13 +308,13 @@
     ],
     "priceHistory": [
       {
-        "value": 109.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 109,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 153.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -314,13 +352,13 @@
     "price": {
       "value": 167.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 167.39,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -332,7 +370,7 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -350,7 +388,7 @@
     "priceHistory": [
       {
         "value": 179.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -364,14 +402,14 @@
     "price": {
       "value": 141.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 22399,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 22419,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VELOCITA': Scansione fronte/retro a colori e monocromatica fino a 15 pagine al minuto e 30 immagini al minuto, per digitalizzare rapidamente entrambi i lati dei documenti.",
@@ -379,6 +417,12 @@
       "CONNETTIVITA': Connessione USB 3.2 Gen 1 Type-C e alimentazione diretta tramite USB, per utilizzare lo scanner con un unico cavo.",
       "COMPATIBILITA': Compatibile con Windows e macOS, con software Brother iPS per la gestione dei flussi di scansione.",
       "PORTABILITA': Scanner documentale compatto e leggero, pesa solo 461 g ed è alimentato direttamente tramite USB, ideale per l'ufficio e per l'utilizzo in mobilità. Sistema di alimentazione della carta U-path, progettato per ridurre lo spazio necessario dietro lo scanner e ottimizzare lo spazio sulla scrivania"
+    ],
+    "priceHistory": [
+      {
+        "value": 141.97,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -389,7 +433,7 @@
     "price": {
       "value": 219,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -423,15 +467,15 @@
     "priceHistory": [
       {
         "value": 219,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "001",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 6487,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 6478,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -444,14 +488,14 @@
     "price": {
       "value": 839,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 35545,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 35811,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Fotocamera Ultra-HD da 38 MP: Il nuovo scanner per libri CZUR ET Max è dotato di una fotocamera ad alta risoluzione da 38 MP (7168 × 5376 pixel, 410 DPI, profondità colore a 24 bit). Garantisce immagini di scansione straordinariamente nitide e un riconoscimento OCR del testo notevolmente migliorato. Grazie alla porta HDMI 4K integrata, il dispositivo può essere collegato direttamente a grandi display – ideale per conferenze, lezioni online e presentazioni",
@@ -459,6 +503,12 @@
       "Supporto OCR: Il software CZUR ET Max integra la tecnologia OCR (ABBYY), in grado di riconoscere oltre 180 lingue con un’elevata precisione (l’elenco delle lingue supportate è disponibile). Le immagini scansionate possono essere facilmente convertite in PDF, Word, Excel, TIFF e PDF ricercabili. Lo scanner ET Max consente di digitalizzare facilmente vari tipi di documenti, libri, disegni tecnici, moduli, ricevute, documenti d’identità, biglietti da visita e oggetti fisici",
       "Scansione rapida: Il display integrato nella parte superiore dell'ET Max consente un'anteprima diretta dei risultati della scansione. Con il pedale incluso, le pagine possono essere scansionate rapidamente e senza l’uso delle mani. Il software supporta anche la scansione automatica al cambio pagina. La velocità di scansione è di soli 1,5 secondi per pagina. L’illuminazione LED laterale riduce i riflessi su superfici lucide come carta patinata o copertine",
       "Ampia compatibilità e utilizzo semplice: Il software ET Max è compatibile con Windows, macOS (da 10.13 in su) e Linux (Solo per Kubuntu 22.04/Linux Mint 21.2/MX-3.1/Ubuntu 16.04/Ubuntu 18.04.2/Ubuntu 20.04/Ubuntu 22.04/TUXED0-0S-2). Dopo aver scaricato il software, è sufficiente inserire il numero di serie del dispositivo per iniziare subito. L’interfaccia intuitiva permette sia ai principianti che ai professionisti di utilizzare lo scanner in modo sicuro dopo una breve formazione"
+    ],
+    "priceHistory": [
+      {
+        "value": 839,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -469,16 +519,16 @@
     "model": "DS640ETJ1",
     "image": "https://m.media-amazon.com/images/I/31OWCYV1XnL._SL500_.jpg",
     "price": {
-      "value": 109,
+      "value": 108.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:51.851Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 14498,
-      "checkedAt": "2026-12-30T12:26:51.851Z"
+      "salesRank": 14485,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VELOCITA': Scansione a colori e monocromatica fino a 15 pagine al minuto, ideale per digitalizzare rapidamente i documenti.",
@@ -486,6 +536,12 @@
       "CONNETTIVITA': Connessione USB 3.2 Gen 1 Type-C per un utilizzo semplice tramite un unico cavo.",
       "COMPATIBILITA': Compatibile con Windows e macOS, con software Brother iPS per la gestione dei flussi di scansione",
       "PORTABILITA': Scanner documentale compatto e leggero, pesa solo 461 g ed è alimentato direttamente tramite USB, ideale per l'ufficio e per l'utilizzo in mobilità. Sistema di alimentazione della carta U-path, progettato per ridurre lo spazio necessario dietro lo scanner e ottimizzare lo spazio sulla scrivania"
+    ],
+    "priceHistory": [
+      {
+        "value": 108.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -496,7 +552,7 @@
     "price": {
       "value": 305.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -525,7 +581,7 @@
     "priceHistory": [
       {
         "value": 305.3,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -559,13 +615,13 @@
     "price": {
       "value": 329,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 329,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -618,6 +674,18 @@
       "ScanSnap iX1400 Scanner documenti per ufficio - Fronte retro, Duplex, A4, ADF, USB3.2",
       "ScanSnap iX1400 Scanner documenti per ufficio - Fronte retro, Duplex, A4, ADF, USB3.2",
       "ScanSnap iX1400 Scanner documenti per ufficio - Fronte retro, Duplex, A4, ADF, USB3.2"
+    ],
+    "price": {
+      "value": 416.92,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 416.92,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

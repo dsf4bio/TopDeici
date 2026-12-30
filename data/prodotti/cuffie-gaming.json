@@ -9,14 +9,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 49,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 50,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CONNESSIONE: USB-C 2.0 (e adattatore da USB-C a USB-A), per una qualità audio straordinaria per chiamate e chat nitide, con un'uscita cuffie AUX da 3,5 mm",
@@ -24,7 +24,17 @@
       "COMANDI INTEGRATI: Grazie ai controlli presenti direttamente sul padiglione delle cuffie Cloud III, basta un istante per regolare il volume delle cuffie o disattivare il microfono",
       "COMPATIBILITÀ: Le cuffie Cloud III sono compatibili con PC, PS4, PS5, Xbox, Nintendo Switch, Mac e dispositivi mobili, a prescindere da dove giocherai",
       "DESIGN: L'archetto di resistente metallo pieno e ricoperto di memory foam, e i cuscinetti auricolari rivestiti in similpelle morbida offrono una comodità superiore in ogni dettaglio"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07W6J6TG5",
@@ -36,14 +46,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 107,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 106,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design leggero: con un peso di soli 240 g, G335 è più piccola e leggera della G733, è dotata di fascia di sospensione per distribuire il peso ed è regolabile per una vestibilità personalizzata",
@@ -51,7 +61,17 @@
       "Plug and Play: salta rapidamente nel tuo gioco e collegati facilmente con il jack audio da 3,5 mm; le cuffie colorate sono compatibili con PC, laptop, console di gioco e specifici dispositivi mobili",
       "Controlli delle cuffie: usa la rotellina del volume sul padiglione per alzare rapidamente il volume del gioco o della musica; basta alzare il microfono per silenziarlo e togliersi dall'azione di gioco",
       "Suono impressionante: con i driver del neodimio da 40 mm, la cuffia auricolare gaming per computer G335 offre un suono stereo nitido che rende vivo il tuo gioco"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07Y2G7VX5",
@@ -61,7 +81,7 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -81,15 +101,15 @@
     "priceHistory": [
       {
         "value": 39.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "HV-H2002d",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 6488,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 6536,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -102,14 +122,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 29,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Esperienza di Gaming Eccellente: questa cuffie gaming adotta un driver al neodimio magnetico da 50 mm ad alta precisione, combinato con una maggiore sensibilità e tecnologia audio ad alta frequenza, fornisce un campo sonoro vivido a tutti gli effetti e un suono simile allo shock. Puoi sentire i cambiamenti nel feroce campo di battaglia in modo più chiaro e comportarti in modo eccellente.",
@@ -117,6 +137,12 @@
       "Comfort Ergonomico e per Tutto il Gaming: la cuffie gaming ps4 adotta un design ergonomico con morbidi cuscinetti per cuffie proteici e cuffie antirumore e archetto regolabile per adattarsi alle orecchie e alla testa. Riducono la sensazione di affaticamento generato dal gioco a lungo termine, offrendo un comfort duraturo.",
       "Ampia Compatibilità: jack da 3,5 mm, puoi usarlo su PS4, PS5, PC, Xbox One/S/X, laptop, Mac e altri dispositivi in base alle tue esigenze. (Nota: non compatibile con Xbox 360 e PS3, è necessario un adattatore Microsoft aggiuntivo per la versione precedente di Xbox One, non incluso)",
       "Cuffie Gaming PC Cool: 7 luci LED a conversione automatica possono creare una meravigliosa atmosfera di gaming e offrirti un'esperienza di gioco coinvolgente. Nota: il connettore USB è solo per l'illuminazione a LED, non influisce sul normale funzionamento delle cuffie gaming."
+    ],
+    "priceHistory": [
+      {
+        "value": 26.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -129,14 +155,14 @@
     "price": {
       "value": 68.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 19915,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 19910,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LIBERTÀ WIRELESS TRI-MODALITÀ: Gioca senza limiti. Passa senza interruzioni tra il wireless a 2,4 GHz a bassissima latenza per il gaming competitivo su PC e console, il Bluetooth per l'uso occasionale su mobile e laptop, o una affidabile connessione USB via cavo per continuare a giocare durante la ricarica.",
@@ -144,6 +170,12 @@
       "POTENTI DRIVER DA 53 MM: Sperimenta una fedeltà estrema. Dotate di driver audio ad alta densità da 53 mm che offrono una gamma di frequenze più ampia (20 Hz-20 kHz), garantendo bassi più ricchi e alti nitidi e senza distorsioni che danno vita a giochi e musica.",
       "COMUNICAZIONE CHIARA E POTENTE: Comanda la tua squadra senza sforzo. Dotate di un microfono ad alta qualità, rimovibile e con cancellazione del rumore, che riduce efficacemente le interferenze di fondo, assicurando che la tua voce sia trasmessa in modo chiaro e naturale su tutte le piattaforme.",
       "COMODITÀ TUTTO IL GIORNO E ATMOSFERA RGB: Progettate per sessioni di gioco maratona. Il telaio leggero da 276 g è dotato di cuscinetti per le orecchie in memory foam premium rivestiti in tessuto traspirante e resistente per il massimo comfort. L'illuminazione RGB integrata aggiunge un'estetica vibrante alla tua postazione da battaglia."
+    ],
+    "priceHistory": [
+      {
+        "value": 68.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -156,21 +188,31 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 103,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 102,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Audio spaziale a 360° - Il suono surround immersivo ti trasporta nel mondo del gaming, permettendoti di sentire ogni passo, ricarica o indizio vocale per avvantaggiarti nel gioco. *Compatibilità completa con Tempest 3D Audio per PS5 / Microsoft Spatial Sound",
       "Regolabili per una vestibilità perfetta - Il ComfortMAX System comprende padiglioni rotanti e regolabili in altezza con cuscinetti in memory foam AirWeave e una fascia elastica. La struttura leggera delle cuffie garantisce il massimo comfort, indipendentemente dalla durata del gioco. Con cavo audio da 1.2m e estensione da 1.5m",
       "Microfono a cancellazione di rumore - Il microfono ClearCast Gen 2 silenzia i rumori di fondo fino a 25 dB su qualsiasi piattaforma per offrire comunicazioni cristalline. Il microfono rientra completamente nel padiglione per un look più elegante.",
       "Supporto multipiattaforma - Si collegano facilmente a qualsiasi console di gioco con un jack da 3,5 mm, ad es. PC, Mac, PlayStation, Xbox o Switch. Perfettamente adatte anche ai dispositivi mobili."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07W7KT2B3",
@@ -182,14 +224,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 1328,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LIBERTÀ SENZA FILI: supera ogni limite e gioca fino a 29 ore per ricarica. L'audio wireless LIGHTSPEED e il raggio d'azione di 20 metri ti offrono una libertà totale. Gioca in stereo su PS4",
@@ -197,7 +239,17 @@
       "COMFORT E COLORE: il confortevole archetto a sospensione con design reversibile delle cuffie G733 è ideale per lunghe sessioni di gioco. Dal rosa al blu elettrico, scegli il tuo colore preferito",
       "TECNOLOGIA BLUE VO!CE: fatti sentire chiaro e forte con il microfono rimovibile e la tecnologia BLUE VO!CE. I filtri vocali avanzati garantiscono alla tua voce un suono pulito, ricco e professionale",
       "DRIVER PRO-G: grazie all'audio immersivo sei sempre al centro dell'azione e non perdi nemmeno un suono. Progettato con driver PRO-G, l'headset riduce le distorsioni, per un sound dettagliato e vivido"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07WJRF4XY",
@@ -209,14 +261,14 @@
     "price": {
       "value": 54.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 38273,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 38336,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CONNESSIONE: Uscita cuffie AUX da 3,5 mm, per una qualità audio straordinaria per chiamate e chat nitide; il cavo delle cuffie è lungo 1,3 m, la prolunga per il PC misura 1,7 m",
@@ -224,6 +276,12 @@
       "COMANDI: grazie ai controlli presenti direttamente sul cavo delle cuffie CloudX Stinger, basta un istante per regolare il volume delle cuffie o attivare la cancellazione del rumore per il microfono",
       "COMPATIBILITÀ: Le cuffie CloudX Stinger sono compatibili con Xbox Series X; Xbox Series S; Xbox One, e sono state create appositamente per i giocatori che desiderano praticità, comfort e audio di qualità superiore",
       "DESIGN: L'archetto di resistente acciaio, e i cuscinetti auricolari in memory foam e rivestiti in morbida similpelle premium offrono tutto il comfort che ti occorre per affrontare le lunghe sessioni di gioco"
+    ],
+    "priceHistory": [
+      {
+        "value": 54.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -234,7 +292,7 @@
     "price": {
       "value": 94.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -267,7 +325,7 @@
     "priceHistory": [
       {
         "value": 94.79,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -281,14 +339,14 @@
     "price": {
       "value": 30.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 361,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 359,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il suono è sopravvivenza: compatibili con PC, Mac, Xbox, PlayStation e Nintendo Switch, le Quantum 100 sono pensate per i fan di videogames che desiderano affrontare ogni sfida con un audio immersivo",
@@ -296,6 +354,12 @@
       "Dotato di funzioni di silenziamento, il microfono Boom voice focus di alta qualità con braccio direzionale rimovibile assicura una comunicazione chiara e cristallina tra i compagni di squadra",
       "Confortevoli da indossare: i padiglioni in memory foam rivestiti in morbida pelle PU e il leggero archetto di JBL Quantum 100 offrono ai giocatori un comfort di lunga durata durante le maratone di gioco",
       "Articolo consegnato: 1 x JBL Quantum 100, Cuffie Gaming Over Ear con Boom mic rimovibile, Jack 3,5 mm, compatibili con PC, Mac, PlayStation, Nintendo Switch, Xbox, Dispositivi mobili e VR"
+    ],
+    "priceHistory": [
+      {
+        "value": 30.3,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -306,7 +370,7 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -337,7 +401,7 @@
     "priceHistory": [
       {
         "value": 36.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "OW810",
@@ -345,7 +409,7 @@
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 31,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -358,14 +422,14 @@
     "price": {
       "value": 38.38,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 32819,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 32872,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Goditi un campo di battaglia realistico nei tuoi giochi: l'altoparlante HiFi da 40 mm di diametro offre una grande sensibilità e riduzione del suono, consentendo di ascoltare nei minimi dettagli. In questo modo potrai goderti ancora di più i tuoi giochi.",
@@ -373,6 +437,12 @@
       "Fascia malleabile: la fascia è realizzata in plastica elastica con una leggera fascia in acciaio, in modo da garantire una robustezza che evita fratture e rotture.",
       "Super comodi da indossare: i paraorecchie sono dotati di una morbida pelle che è comoda da indossare senza sentirsi stretti, in modo da consentire di prolungare le sessioni di gioco senza doversi preoccupare di dolori alle orecchie. Inoltre, grazie al suo design, facilita l'isolamento del rumore ambientale.",
       "Utile telecomando: l'A6 è dotato di un telecomando sul cavo, che consente di regolare facilmente e rapidamente il volume o silenziare il microfono durante il gioco."
+    ],
+    "priceHistory": [
+      {
+        "value": 38.38,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -385,17 +455,23 @@
     "price": {
       "value": 72.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 24339,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 24384,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Redragon Lamia 2 H320 RGB Caschi Gaming USB - Cuffie con microfono - Include supporto - Caschi Potenti - 7.1 Virtuale - Headset da gioco - PC compatibile"
+    ],
+    "priceHistory": [
+      {
+        "value": 72.94,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -408,13 +484,13 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Comfort e vestibilità dinamici: cuffia wireless con microfono progettata per garantire un comfort leggero (210 g) con fascia spessa per la testa, tessuto a maglia ad elevata elasticità e copriorecchie in memory foam",
@@ -422,7 +498,17 @@
       "Microfono a 16 kHz: il microfono su braccio con funzione flip-to-mute permette comunicazioni cristalline per una chat del team precisa e un facile controllo della disattivazione audio durante il gioco",
       "Abilitazione Bluetooth: Pair and Play per un accesso rapido alla chat Discord, ai giochi per dispositivi mobili, alla musica e molto altro ancora, perfetto per i giochi Bluetooth \"grab and go\"",
       "Driver audio ad alte prestazioni: suono ricco e dettagliato per un gaming coinvolgente; migliora il modo in cui senti i passi, percepisci le esplosioni e rilevi gli indizi nel gioco fin dall'inizio"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DHY29PSM",
@@ -434,14 +520,14 @@
     "price": {
       "value": 89.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 194,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 193,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tripla possibilità di connessione, dongle USB-C 2.4Ghz, Bluetooth e cavo USB-C, per un’incredibile esperienze di gioco su console, PC e dispositivi mobili",
@@ -449,7 +535,17 @@
       "Controlli intuitivi: i pulsanti presenti sopra i padiglioni offrono il controllo immediato del volume, il silenziamento del microfono e il suo spegnimento",
       "Comfort perfetto: design leggero da 309 grammi con un archetto elastico e regolabile in tre diversi livelli, per diminuire la pressione e aumentare la comodità",
       "Durata della batteria e ricarica rapida: gioca fino a 60 ore in modalità 2,4 GHz, con una ricarica rapida di 15 minuti potrai avere fino a 3 ore di utilizzo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 89.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HLGTVZF7",
@@ -461,14 +557,14 @@
     "price": {
       "value": 36,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 231,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 230,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🚀【Latenza ultra-bassa per un vantaggio competitivo】 WESEARY WG1, la cuffia gaming wireless, offre una latenza di soli 20 ms tramite connessione a 2,4 GHz, permettendoti di percepire passi, spari e azioni senza ritardi. Dagli intensi combattimenti FPS alle gare più veloci, rimani sempre concentrato. La modalità Bluetooth mantiene la latenza sotto i 48 ms per un audio fluido e reattivo. Goditi la libertà del wireless, un controllo fluido e un audio posizionale preciso per un'immersione totale in ogni gioco.",
@@ -476,7 +572,17 @@
       "🎁【Un'idea regalo per i gamer】 Con il suo elegante design e la confezione regalo nera e verde, questa cuffia gaming è un regalo pratico e originale per diverse occasioni. È ideale per gli appassionati di videogiochi, amici, bambini, la tua partner o la tua migliore amica. Una piacevole sorpresa per tutti gli amanti del gaming!",
       "🎧【Ascolta i passi e individua la direzione】 I potenti driver da 50 mm offrono un coinvolgente audio stereo 3D, con bassi profondi, medi equilibrati e alti cristallini. Percepisci meglio i passi, i cambi di caricatore e i segnali direzionali per capire immediatamente da dove proviene l'azione. Questa cuffia gaming wireless dà vita anche ai dialoghi, alle colonne sonore e agli ambienti dei giochi open world.",
       "🎙️【Comunicazione chiara, migliore gioco di squadra】 Il microfono flessibile può essere regolato nella posizione desiderata, mentre la riduzione del rumore ENC attenua i clic della tastiera, il rumore delle ventole e le conversazioni di sottofondo. La tua voce rimane chiara mentre coordini un attacco, avvisi i compagni di squadra o chiacchieri tra una partita e l'altra. Questa cuffia con microfono è adatta anche per streaming, telefonate e riunioni online."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 36,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 41.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HHF1PXPH",
@@ -488,14 +594,14 @@
     "price": {
       "value": 35.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 157,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 156,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LIBERTÀ SENZA FILI – Scegli come connetterti con le Rayne II. Grazie alla connessione USB-C a 2.4G (con adattatore USB-A) o Bluetooth, queste cuffie gaming wireless si adattano al tuo modo di giocare",
@@ -503,7 +609,17 @@
       "ENERGIA CHE DURA – Grazie alla batteria ricaricabile, queste cuffie gaming wireless offrono fino a 60 ore di autonomia con una sola carica, così puoi giocare tutto il giorno (e tutta la notte!)",
       "MORBIDE FUORI, POTENTI DENTRO – Il design leggero e i morbidi cuscinetti in tessuto coccolano orecchie e testa durante il gaming, mentre i potenti driver da 50 mm catturano ogni sfumatura sonora",
       "FATTI SENTIRE – Con le Rayne II il tuo team ti sente sempre forte e chiaro grazie al microfono cardioide flip-to-mute, che cattura la tua voce riducendo i rumori di fondo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 35.69,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B096G2761H",
@@ -515,14 +631,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 398,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 396,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il suono è sopravvivenza: compatibili con PC, Mac, PlayStation e Nintendo Switch, le Quantum 100 sono pensate per i fan di videogames che desiderano affrontare ogni sfida con un audio immersivo",
@@ -530,6 +646,12 @@
       "Dotato di funzioni di silenziamento, il microfono Boom voice focus di alta qualità con braccio direzionale rimovibile assicura una comunicazione chiara e cristallina tra i compagni di squadra",
       "Confortevoli da indossare: i padiglioni in memory foam rivestiti in morbida pelle PU e il leggero archetto di JBL Quantum 350 offrono un comfort di lunga durata durante le maratone di gioco",
       "Articolo consegnato: 1 x JBL Quantum 350, 1 x Cavo da USB-A a USB-C, 1 x Boom Mic Rimovibile con Spugna Antivento, Compatibili con PC, Mac, PlayStation, Nintendo Switch, Dispositivi Mobili e VR"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -542,14 +664,14 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 308,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 306,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Compatibile con le console di gioco: PlayStationⓇ 5 e PlayStationⓇ 4 (solo audio stereo wireless USB), Nintendo Switch (audio stereo wireless quando inserito nel dock)",
@@ -557,6 +679,12 @@
       "Cuffia con microfono gaming PRO X ad alte prestazioni con tecnologia wireless LIGHTSPEED, durata dela batteria di oltre 20 ore e raggio d'azione wireless a 2,4 GHz di oltre 13 m",
       "Microfono professionale staccabile con tecnologia Blue VO!CE in tempo reale,* incluso isolamento passivo dai rumori, compressore, limiter e tanto altro, per offrirti comunicazioni vocali nitide e di qualità professionale",
       "Canale audio Surround DTS Headphone:X 2.0* 7.1 di ultima generazione con audio Surround object-based per una migliore resa della posizione e della distanza degli oggetti nel gioco"
+    ],
+    "priceHistory": [
+      {
+        "value": 109.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -569,14 +697,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 456,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 455,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sound is Survival: ascolta ogni dettaglio e resta concentrato con le cuffie da gioco JBL Quantum 100N; per un'esperienza di gioco superiore su PC, Mac, Xbox, PS4/PS5, Nintendo Switch, dispositivi mobili e VR",
@@ -584,7 +712,17 @@
       "Mantieni il controllo: il microfono omnidirezionale con Voice Focus è facilmente rimovibile e dispone di una funzione Mute per una chiara comunicazione multigiocatore",
       "Comfort per tutto il giorno: che stia giocando su Xbox, PS5 o PC, l'archetto leggero e i cuscinetti in Memory Foam sono progettati per offrire il giusto comfort anche durante le sessioni di gioco più impegnative",
       "Design iconico Nintendo: per gli appassionati di giochi per Nintendo Switch, le affascinanti cuffie da gioco rendono omaggio al classico colore blu e rosso dell'estetica di Nintendo Switch"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08X3HCW5Q",
@@ -596,14 +734,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 258,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 257,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Passa dal gioco alla realtà senza soluzione di continuità: G06 si collega contemporaneamente al PC/PS4/PS5 e ai telefoni. Senza mettere in pausa il gioco, rispondi o riaggancia con un semplice clic oppure disattiva l'audio tenendo premuto per 1 secondo.",
@@ -611,6 +749,12 @@
       "Predisposizione Bluetooth: sperimenta una connettività audio rapida e senza ritardi. Passa alla modalità Bluetooth con un semplice tocco triplo e goditi i tuoi contenuti multimediali preferiti senza problemi. Ricorda: la funzionalità del microfono può variare in modalità Bluetooth a seconda del dispositivo.",
       "Connessione cablata supportata: per coloro che preferiscono una configurazione cablata, è possibile connettersi a vari dispositivi di gioco utilizzando un cavo standard da 3,5 mm. Alcuni sistemi potrebbero richiedere adattatori aggiuntivi (non inclusi). Nota: la funzionalità di disattivazione del microfono può variare in modalità cablata.",
       "Ore di gioco estese: resta in gioco più a lungo grazie alla durata della batteria fino a 100 ore. Quando è il momento di ricaricarti, torna alla piena potenza in sole 4 ore. Migliora le tue sessioni di gioco con cuffie progettate per la resistenza."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -623,14 +767,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:16.007Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 256,
-      "checkedAt": "2026-12-30T12:27:16.007Z"
+      "salesRank": 255,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Bassa Latenza & Suono Immersivo: Grazie alla tecnologia wireless 2.4GHz e Bluetooth 5.4, le cuffie MANKIW garantiscono una latenza ultra-bassa (≤20ms) e sincronizzazione audio in tempo reale. I driver da 50mm offrono un suono stereo ricco per un’esperienza di gioco profonda e coinvolgente.",
@@ -638,6 +782,12 @@
       "Microfono con Cancellazione del Rumore & Comandi Intuitivi: Microfono flessibile e removibile con tecnologia di cancellazione del rumore per comunicazioni cristalline. I controlli integrati permettono di regolare il volume, silenziare il microfono e cambiare modalità in un attimo.",
       "Comfort a Lunga Durata & Batteria da 40 Ore: Fascia regolabile e cuscinetti in memory foam ultra morbidi per lunghe sessioni di gioco. Fino a 40 ore di autonomia (20 ore con RGB attivo) e ricarica completa in sole 2 ore via USB-C.",
       "Illuminazione RGB & Design Resistente: Struttura elegante e resistente con illuminazione RGB dinamica, perfetta per completare il tuo setup da gamer. Prestazioni professionali, sia in casa che in movimento."
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -648,7 +798,7 @@
     "price": {
       "value": 39.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -682,12 +832,12 @@
     "priceHistory": [
       {
         "value": 39.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 79.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -698,7 +848,7 @@
     "price": {
       "value": 108.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -731,7 +881,7 @@
     "priceHistory": [
       {
         "value": 108.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -743,7 +893,7 @@
     "price": {
       "value": 83.55,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -763,7 +913,7 @@
     "priceHistory": [
       {
         "value": 83.55,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -775,7 +925,7 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -806,7 +956,7 @@
     "priceHistory": [
       {
         "value": 34.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -819,7 +969,7 @@
     "price": {
       "value": 127.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -851,12 +1001,12 @@
     "priceHistory": [
       {
         "value": 127.66,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 149,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -867,7 +1017,7 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -901,7 +1051,7 @@
     "priceHistory": [
       {
         "value": 34.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

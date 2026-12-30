@@ -9,16 +9,22 @@
     "price": {
       "value": 65.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Importato"
+    ],
+    "priceHistory": [
+      {
+        "value": 65.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -27,9 +33,9 @@
     "title": "Honeywell Kaz HT-904 ventilatore da tavolo, 3 velocità",
     "brand": "Honeywell",
     "price": {
-      "value": 51.94,
+      "value": 52.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -45,8 +51,8 @@
     ],
     "priceHistory": [
       {
-        "value": 51.94,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 52.5,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -57,15 +63,15 @@
     "brand": "LONGSHENG - SINCE 2001 -",
     "image": "https://m.media-amazon.com/images/I/41Nl4Q8P2ML._SL500_.jpg",
     "price": {
-      "value": 30.3,
+      "value": 30.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Materiale cristallo: i tiri del ventilatore sono realizzati con sfera di cristallo di alta qualità incrinata di ghiaccio, non plastica o acrilico.",
@@ -73,6 +79,12 @@
       "Applicazione: facile da sostituire per maniglia o catena di estensione; adatto per plafoniere, ventilatore a soffitto, lampada da scrivania, finestra.",
       "Confezione: confezione da 2 pezzi, lunghezza della catena: 50 cm, dimensione sfera: 30 mm, con connettore extra.",
       "Avviso: si tratta di una palla rotta di ghiaccio, si prega di tenere lontano dalla portata dei bambini, è facile da rompere."
+    ],
+    "priceHistory": [
+      {
+        "value": 30.6,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -83,7 +95,7 @@
     "price": {
       "value": 142.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -116,15 +128,15 @@
     "priceHistory": [
       {
         "value": 142.22,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "DR-HPF002 Silver",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 49922,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "salesRank": 50009,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -137,13 +149,13 @@
     "price": {
       "value": 275.82,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Installazione Plug and Play: il ventilatore da soffitto per esterni viene fornito con un cavo di alimentazione da 3 m (pronto per il collegamento) per una facile configurazione e non richiede cablaggio. Tutti gli accessori di montaggio e le istruzioni chiare sono inclusi per un'installazione rapida e senza problemi.",
@@ -151,6 +163,12 @@
       "Flusso d'aria regolabile ed efficiente: il ventilatore da soffitto Gazebo è dotato di un motore reversibile con impostazioni a 6 velocità per un controllo ottimale del flusso d'aria. Il funzionamento efficiente dal punto di vista energetico aiuta a ridurre i costi di raffreddamento durante le stagioni calde.",
       "Ottimizzato per esterni e versatile: progettato per luoghi umidi, questo ventilatore da soffitto è perfetto per cortili coperti, gazebo, pergolati, verande e terrazze. Il design senza luce si integra perfettamente con la configurazione di illuminazione esterna esistente.",
       "Supporto affidabile: sosteniamo i nostri prodotti con un servizio clienti 24/7. Se hai domande o dubbi, il nostro team è qui per aiutarti a garantire la tua completa soddisfazione."
+    ],
+    "priceHistory": [
+      {
+        "value": 275.82,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -161,7 +179,7 @@
     "price": {
       "value": 33.45,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -181,7 +199,7 @@
     "priceHistory": [
       {
         "value": 33.45,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -195,14 +213,14 @@
     "price": {
       "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 7506,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "salesRank": 7512,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tre impostazioni di velocità: con questo ventilatore da pavimento in metallo è possibile scegliere tra impostazioni di bassa, media o alta potenza. Così puoi impostare la temperatura perfetta: sia a casa che in palestra, questo ventilatore è ideale per qualsiasi ambiente.",
@@ -210,6 +228,12 @@
       "3 pale: le tre pale offrono un potente flusso d'aria che consente all'aria fresca di circolare in tutta la stanza. Che tu lo usi al mattino o alla sera, questo ventilatore super silenzioso è proprio ciò di cui hai bisogno.",
       "Portatile: questo ventilatore è portatile e facile da montare. Include una maniglia integrata per il trasporto per garantire che non abbiate problemi a spostare il prodotto. Il montaggio è senza attrezzi.",
       "VENTILATORE AD ALTA VELOCITÀ: Il ventilatore da pavimento ad alta velocità Senelux da 30 cm / 12 pollici è una perfetta combinazione di design, prestazioni e qualità. Il ventilatore a piantana fornisce aria fresca su una vasta area, mentre la posizione trasversale con piedini in gomma garantisce una base solida e stabile."
+    ],
+    "priceHistory": [
+      {
+        "value": 44.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -218,9 +242,9 @@
     "title": "Gaiatop Ventilatore da scrivania USB, 3 velocità, forte flusso d'aria",
     "brand": "Gaiatop",
     "price": {
-      "value": 29.91,
+      "value": 30.21,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -239,8 +263,8 @@
     ],
     "priceHistory": [
       {
-        "value": 29.91,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 30.21,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -250,9 +274,9 @@
     "title": "Craftsman V20 Ventilatore personale senza fili, compatto e pieghevole, solo strumento nudo (CMCE010B)",
     "brand": "Craftsman",
     "price": {
-      "value": 50.53,
+      "value": 51.08,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -271,15 +295,15 @@
     ],
     "priceHistory": [
       {
-        "value": 50.53,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 51.08,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "CMCE010B",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -292,14 +316,14 @@
     "price": {
       "value": 29.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 19393,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "salesRank": 19405,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Leggero e trasportabile: la dimensione di 17,8 cm lo rende adatto per l'uso in spazi ridotti, su scrivanie, comodini e piani di lavoro in camera da letto, soggiorno o cucina.",
@@ -307,7 +331,17 @@
       "Inclinazione regolabile: la testa si inclina fino a 90° per cambiare facilmente la direzione del flusso d'aria.",
       "Nessun assemblaggio richiesto: basta collegarlo ed è pronto per l'uso.",
       "Tensione: 220-240 V."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 34.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GK93T4W4",
@@ -319,14 +353,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 33358,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "salesRank": 33389,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🔄【Funzione di oscillazione automatica】Questa ventola da tavolo è dotata di oscillazione automatica a 120° (attivabile tramite il tasto S) e di inclinazione manuale regolabile a 90°. Garantisce un’ottimale circolazione dell’aria in tutta la stanza e previene dolori al collo e mal di testa causati dal flusso d’aria diretto prolungato.",
@@ -334,7 +368,17 @@
       "🍃【Re del Vento Dolce】Pale a forma curva bionica e motore in rame puro senza spazzole, per un vento dolce e confortevole anche alla velocità massima, simile ai ventilatori circolatori professionali; grazie alla funzione di oscillazione automatica, unisce perfettamente refrigerio e comfort.",
       "🌙【Esperto del Silenzio】Adottiamo un avanzato motore DC senza spazzole in rame, che garantisce un funzionamento silenzioso e un flusso d’aria dolce. Nella velocità più bassa, il rumore è inferiore a 30dB, quasi impercettibile. Che tu stia lavorando o riposando, è il tuo perfetto compagno di raffreddamento, senza disturbi.",
       "🔋【4500mAh】Dotato di una potente batteria interna da 4500mAh, funzionamento doppia modalità: può essere utilizzato collegato alla presa come un normale ventilatore da tavolo, oppure a batteria, senza limiti di spazio. Ricarica USB-C compatibile con caricabatterie e power bank. Ricarica completa in 4 ore e autonomia di quasi un’intera giornata alla velocità 1."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 27.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 29.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0B3JKL243",
@@ -346,14 +390,14 @@
     "price": {
       "value": 55.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 7001,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "salesRank": 7008,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il ventilatore a soffitto è stato progettato per formare un apparecchio misto che garantisce un'illuminazione elegante senza diminuire l'efficienza nella distribuzione dell'aria. Le pale sono retrattili, in modo da poterle nascondere quando lo si desidera, a differenza di altri ventole.",
@@ -361,7 +405,17 @@
       "Il suo diametro con le pale aperte è di 42 pollici (106 cm), misura eccezionale per essere posizionato in qualsiasi stanza. Potrai controllare tutte le funzioni in modo comodo e semplice grazie al telecomando.",
       "La ventola è dotata di un innovativo sistema di inversione di rotazione che consente di utilizzarlo tutto l'anno. In estate potrete godere di una piacevole brezza e in inverno si può abbassare l'aria calda che si accumula nella parte superiore della stanza. Il miglior alleato del tuo riscaldamento.",
       "Grande potenza da 40 W, con motore in rame ad alte prestazioni che aumenta la portata d'aria e la sensazione di freschezza, con la massima affidabilità e durata. La ventola contiene un timer che consente di selezionare 1, 2, 4 o 8 ore di funzionamento ininterrotto. Una volta completato il tempo selezionato, la ventola si spegne."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 55.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FW5B6B48",
@@ -373,14 +427,14 @@
     "price": {
       "value": 52.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 10487,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "salesRank": 10493,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design moderno con pale retrattili: ventilatore a soffitto bianco con pale pieghevoli che aggiungono un tocco contemporaneo a soggiorni e camere da letto",
@@ -388,6 +442,12 @@
       "Illuminazione LED regolabile: luce LED integrata da 36 W con tre temperature di colore (3000 K, 4000 K e 6500 K) per adattarsi a ogni momento della giornata, dalla lettura rilassata ai pasti in famiglia",
       "Telecomando multifunzione: regola le sei velocità del ventilatore e imposta il timer per lo spegnimento automatico senza alzarti dal divano",
       "Efficiente modalità inverno: ridistribuisce l'aria calda che si accumula a livello del soffitto, migliorando la sensazione di calore senza aumentare il consumo energetico"
+    ],
+    "priceHistory": [
+      {
+        "value": 52.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -400,14 +460,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 649,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design rivoluzionario: si trasforma da elegante lampada a ventilatore in pochi secondi. Le sue pale si nascondono per offrire una luce LED minimalista, o si dispiegano per una brezza fresca. La soluzione 2 in 1 perfetta per modernizzare il tuo soggiorno o la tua camera da letto.Il design compatto lo rende ideale per stanze con spazio limitato. Goditi bellezza e praticità in un lampadario ventilatore.",
@@ -415,7 +475,17 @@
       "Climatizzazione efficiente per tutte le stagioni: con un semplice cambio nel senso di rotazione delle pale, questo ventilatore ottimizza l'ambiente della tua casa. In modalità estate, spinge l'aria fresca dal pavimento per una piacevole sensazione di brezza. In modalità invernale, ridistribuisce delicatamente l'aria calda accumulata nella parte alta della stanza, aiutando a mantenere una temperatura uniforme e riducendo la spesa per il riscaldamento. Design pratico per un comfort duraturo.",
       "Controllo programmabile con telecomando: imposta facilmente un timer di 2 o 4 ore per lo spegnimento automatico del ventilatore, offrendoti comodità e risparmio energetico senza sforzo.",
       "IMPORTANTE: Questo modello NON richiede né include una centralina separata. Il ricevitore per il telecomando è integrato nella luce LED."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 64.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CDWG3MLK",
@@ -427,14 +497,14 @@
     "price": {
       "value": 50.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 66968,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "salesRank": 67130,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "RINFRESCA L’INTERO AMBIENTE: scegli tra le 3 velocità per rinfrescare il soggiorno, la camera da letto, l’ufficio o la cucina. Premendo un pulsante puoi attivare l’oscillazione a 60° per far circolare l’aria in tutta la stanza",
@@ -442,6 +512,12 @@
       "FACILE DA USARE: seleziona la tua velocità con la manopola e attiva/disattiva l’oscillazione premendo l’apposito pulsante",
       "DESIGN SALVASPAZIO: il design semplice e sottile della torre permette di collocarlo in un angolo, occupando uno spazio minimo. La dimensione compatta facilita anche lo stoccaggio",
       "SEMPLICE DA MONTARE: segui la procedura nel manuale d’uso incluso (lingua italiana non garantita) per montare e fissare la base alla struttura"
+    ],
+    "priceHistory": [
+      {
+        "value": 50.62,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -454,14 +530,14 @@
     "price": {
       "value": 33.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 244899,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "salesRank": 247037,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potente motore da 45 watt per un flusso d'aria rinfrescante",
@@ -469,6 +545,12 @@
       "Altezza facilmente regolabile tra 105 e 125 cm",
       "È in grado di oscillare di 85 gradi per raffreddare intere stanze",
       "Sicuro grazie ai piedini antiscivolo e alla protezione contro il surriscaldamento"
+    ],
+    "priceHistory": [
+      {
+        "value": 33.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -481,14 +563,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 43894,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "salesRank": 43950,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potente ventilatore da tavolo: questo mini ventilatore da 20 cm di diametro con pinza presenta un potente motore da 15W e una clip ad alta resistenza che ne consente il montaggio su qualsiasi superficie, rendendolo ideale per letti, tavoli, scrivanie e scaffali.",
@@ -496,6 +578,12 @@
       "Testa della ventola inclinabile di 100°: ruota la testa della ventola lungo un angolo verticale di 100° per darti il controllo completo sulla direzione del flusso d'aria delle ventole di raffreddamento.",
       "2 impostazioni di velocità: scegli tra una modalità ad alta potenza perfetta per le calde giornate estive e un'impostazione a bassa potenza che crea un flusso d'aria silenzioso, ideale per l'uso durante il sonno.",
       "Massima tranquillità: una griglia a rete copre le pale della ventola per una protezione di sicurezza avanzata. Pro Breeze offre una garanzia completa di 1 anno, così puoi fare acquisti in totale sicurezza."
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -508,14 +596,14 @@
     "price": {
       "value": 54.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 43950,
-      "checkedAt": "2026-12-30T12:17:31.903Z"
+      "salesRank": 44007,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "RAFFRESCA GLI AMBIENTI CON POTENZA EFFICIENTE DA 50W: Il ventilatore da parete Duronic FN42 è dotato di un motore da 50W progettato per offrire una potente circolazione dell’aria e un funzionamento affidabile anche durante utilizzi prolungati, riducendo il rischio di surriscaldamento.",
@@ -523,6 +611,12 @@
       "TIMER PROGRAMMABILE FINO A 7 ORE E 30 MINUTI CON TELECOMANDO: Il timer integrato consente di impostare il funzionamento da 30 minuti fino a 7 ore e 30 minuti con intervalli di 30 minuti. Grazie al telecomando incluso con portata fino a 5 metri puoi controllare il ventilatore comodamente dal divano o dal letto.",
       "FUNZIONAMENTO SILENZIOSO CON 10 PALE AERODINAMICHE: Le 10 pale sottili e la griglia a maglia ottimizzata migliorano la circolazione dell’aria riducendo il rumore. Con un livello sonoro di soli 52,8 dB, è ideale per camera da letto, soggiorno e ambienti dove è richiesto un funzionamento discreto.",
       "INSTALLAZIONE A PARETE FACILE E DESIGN SALVASPAZIO: Il ventilatore può essere montato facilmente alla parete utilizzando un semplice cacciavite a croce. Con un peso di soli 2,8 kg e un cavo di alimentazione da 120 cm, offre una soluzione pratica senza occupare spazio su mobili o pavimenti."
+    ],
+    "priceHistory": [
+      {
+        "value": 54.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {

@@ -8,14 +8,14 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 1775,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 1777,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Motore Super Veloce, Asciugatura Lampo】 Il phon capelli professionale AOWOKA è dotato di un motore brushless all'avanguardia che raggiunge un'incredibile velocità di 160.000 giri/min, significativamente più veloce dei modelli tradizionali. Il flusso d'aria ad altissima velocità asciuga rapidamente ogni ciocca, riducendo drasticamente i tempi di asciugatura e l'esposizione al calore. Questo protegge i capelli dai danni. Ideale per mattine frenetiche o appuntamenti dell'ultimo minuto, ti permette di ottenere la tua pettinatura perfetta in pochi minuti. Un vero phon professionale per risultati da salone.",
@@ -23,6 +23,12 @@
       "【Controllo Intelligente del Calore - Protezione Totale】 La sicurezza dei tuoi capelli è prioritaria. Il phon professionale AOWOKA è dotato di un sistema di controllo intelligente della temperatura che monitora il calore 110 volte al secondo. Garantisce una temperatura dell'aria costante in uscita, prevenendo surriscaldamenti e danni a capelli e cuoio capelluto. Si adatta automaticamente alle esigenze specifiche dei tuoi capelli, regolando temperatura e flusso d'aria per un'asciugatura perfetta. Simula un flusso d'aria naturale, preservando l'integrità dei tuoi capelli ad ogni utilizzo.",
       "【Portatile & Silenzioso - Comfort Estremo】 Goditi la massima praticità con questo phon da viaggio! Compatto, ergonomico e pesante solo circa 400 grammi, l'asciugacapelli AOWOKA è facile da maneggiare anche durante asciugature prolungate, senza affaticare il braccio. La sua dimensione ridotta lo rende il compagno di viaggio ideale. Grazie alla tecnologia di riduzione del rumore a 8 strati, all'elevata insonorizzazione e ai materiali fonoassorbenti tedeschi PI, il livello di rumore è mantenuto sotto i 56 dB. Silenzioso ed efficiente, questo phon con diffusore è perfetto per chi desidera risultati rapidi e professionali senza complicazioni.",
       "【Styling Versatile con Accessori Magnetici】 Libera la tua creatività! L'asciugacapelli professionale AOWOKA include un diffusore magnetico e un ugello concentratore magnetico per realizzare diverse acconciature. Il diffusore è perfetto per capelli ricci o mossi (phon capelli ricci), distribuendo uniformemente l'aria per esaltare le onde naturali, ridurre l'effetto crespo e aumentare volume ed elasticità. L'ugello concentratore focalizza il flusso d'aria, ideale per stirare o definire con precisione, creando stili lisci e lucenti. Che tu preferisca ricci o stile liscio, questi accessori magnetici offrono opzioni di styling flessibili e facili da cambiare."
+    ],
+    "priceHistory": [
+      {
+        "value": 129.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -35,14 +41,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 65,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ASCIUGATURA VELOCE 2200W: Dimentica attese infinite, i 2200 Watt di potenza ti garantiscono capelli asciutti in un soffio, liberando più tempo per te ogni mattina.",
@@ -50,7 +56,17 @@
       "PHON ADATTO A TUTTI I TIPI DI CAPELLI: 2 velocità e 3 temperature per personalizzare l'asciugatura. Colpo d'aria fredda per fissare la piega.",
       "PULIZIA FACILE, DURATA ASSICURATA: Il filtro removibile garantisce prestazioni ottimali nel tempo .",
       "DESIGN COMPATTO, GRANDE COMODITÀ: L'anello di aggancio e il cavo da 1,8m offrono praticità d'uso e facilità di riponimento, rendendo ogni sessione di styling un'esperienza piacevole e organizzata."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 26.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 34.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C9V91171",
@@ -62,14 +78,14 @@
     "price": {
       "value": 32.83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 153,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Asciuga i capelli senza stress grazie alla tecnologia ThermoShield: il sensore di rilevamento del surriscaldamento ottimizza e controlla attivamente la temperatura dell'aria, proteggendo i capelli da eventuali danni¹",
@@ -77,7 +93,17 @@
       "Uno strumento indispensabile tra i prodotti per lo styling dei capelli: un getto d'aria più potente da 2300 W rende l'asciugatura più efficiente e più veloce del 20%², proteggendo allo stesso tempo i capelli",
       "Capelli lucidi con asciugacapelli agli ioni Philips: un sistema agli ioni ultrapotente che emette fino a 80 milioni di ioni a ogni sessione di asciugatura, per capelli luminosi e senza effetto crespo",
       "Il pulsante getto d'aria fredda fornisce un intenso flusso di aria fredda: abbassa la temperatura senza limitare le prestazioni dell'asciugacapelli, utile per rifinire e fissare la piega desiderata"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 32.83,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 64.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00IBDVTSU",
@@ -87,7 +113,7 @@
     "price": {
       "value": 37.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -121,15 +147,15 @@
     "priceHistory": [
       {
         "value": 37.88,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "45506560100",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1282,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 1284,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -138,9 +164,9 @@
     "title": "Parlux Alyon Asciugacapelli Professionale, Nero Opaco",
     "brand": "Parlux",
     "price": {
-      "value": 129.55,
+      "value": 125.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -172,8 +198,8 @@
     ],
     "priceHistory": [
       {
-        "value": 129.55,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 125.51,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -185,16 +211,16 @@
     "model": "4322-0470",
     "image": "https://m.media-amazon.com/images/I/31310cnRgGL._SL500_.jpg",
     "price": {
-      "value": 89.94,
+      "value": 89.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 37416,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 37443,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Precisione a Ogni Passata: motore digitale ad alta velocità con 101.000 RPM che garantisce un flusso d'aria forte e costante per un'asciugatura più uniforme e rapida",
@@ -202,6 +228,12 @@
       "Personalizzazione Semplice: seleziona fra tre velocità e tre impostazioni di calore, con funzione di memoria per richiamare le preferenze precedenti, oltre al colpo d'aria fredda",
       "Manutenzione Senza Sforzo: la funzione di auto-pulizia semplifica la cura dell'attrezzo, mentre il funzionamento a bassa rumorosità e gli attacchi magnetici aggiungono semplicità a ogni sessione",
       "Wahl: Da oltre 100 anni, Wahl produce prodotti per la cura del corpo che combinano maestria, innovazione e affidabilità. Grazie all'impegno per la soddisfazione dei clienti, Wahl continua a essere una scelta di fiducia per privati e aziende"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.93,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -214,14 +246,14 @@
     "price": {
       "value": 56.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 6421,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 6422,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Asciugatura rapida, più tempo per te: Il phon capelli professionale Haokoo combina un motore brushless da 150.000 giri/min, 1500 W e un flusso d'aria di 20 m/s per asciugare rapidamente anche i capelli lunghi e folti. Capelli corti: circa 1 min; medi: 3 min; lunghi: 5 min. Ideale dopo la doccia, nelle mattine di fretta, prima di uscire o dopo lo sport. I tempi variano in base allo spessore e all'umidità dei capelli.",
@@ -229,7 +261,17 @@
       "Leggero da usare, comodo da portare: Con un corpo di soli 365 g e una rumorosità di circa 59 dB, questo phon capelli è maneggevole e aiuta a ridurre l'affaticamento di braccia e polsi, soprattutto con capelli lunghi e folti. Il design compatto è pratico a casa e occupa poco spazio nella borsa della palestra, della piscina o in valigia.",
       "8 impostazioni per le esigenze dei tuoi capelli: Questo asciugacapelli professionale offre 4 modalità di temperatura (aria fredda, tiepida, calda e alternanza caldo-freddo) e 2 velocità. Scegli un calore più delicato per capelli fini o fragili, un flusso d'aria più intenso per capelli spessi e folti o una velocità bassa per definire i ricci. Personalizza l'asciugatura e lo styling per capelli lisci, mossi e ricci.",
       "Ricci definiti o una piega liscia, a casa: Il phon con diffusore magnetico distribuisce l'aria in modo uniforme per valorizzare i capelli ricci e mossi, favorendo volume e definizione. Il concentratore magnetico dirige il flusso d'aria per una piega più liscia e precisa. Gli accessori si cambiano facilmente, il filtro rimovibile facilita la pulizia periodica e il cavo da 1,6 m offre libertà di movimento."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 56.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H94LV5WL",
@@ -241,14 +283,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 18174,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Motore ad Alta Velocità, Asciugatura Rapida】‌ Asciugacapelli è dotato di un avanzato motore brushless ad alta velocità, con una velocità fino a ‌160.000 giri/min‌, molto più rapido dei modelli tradizionali. Grazie alla nuovissima tecnologia ‌ADM‌ di moltiplicazione e ottimizzazione del flusso d'aria, il getto ad alta velocità asciuga ogni ciocca in pochi secondi, riducendo notevolmente i tempi di asciugatura e l'esposizione al calore, proteggendo i capelli dai danni termici. È perfetto per le mattine frenetiche o per gli impegni dell'ultimo minuto: styling e messa in piega in pochi minuti.",
@@ -256,6 +298,12 @@
       "‌【Doppio Controllo Termico Intelligente NTC, Nessun Danno da Calore】‌ Phon capelli professionale è dotato di un sistema di controllo della temperatura intelligente e di precisione a ‌doppio NTC‌ che monitora la temperatura dell'aria in uscita ‌138 volte al secondo‌ e trasmette i dati al microprocessore per garantire una temperatura costante, evitando la perdita di umidità e nutrienti dei capelli. Regola automaticamente temperatura e flusso d'aria in base alle esigenze dei capelli, imitando il flusso naturale per preservarne l'integrità.",
       "‌【Design Portatile, Multiple Tecnologie di Riduzione del Rumore】‌ Questo asciugacapelli da viaggio unisce design ergonomico e praticità: pesa solo ‌oltre 400 g‌ e il corpo compatto consente di maneggiarlo facilmente anche durante asciugature prolungate, senza affaticare il braccio. Grazie a ‌8 canali d'aria a spirale ottimizzati + riduzione multidimensionale del rumore‌, le frequenze acute vengono modulate su valori impercettibili all'orecchio umano, con un livello sonoro di soli ‌56 dB‌ per un funzionamento silenzioso ed efficiente. Perfetto per chi cerca risultati professionali senza complicazioni.",
       "【Accessori Per lo Styling, Protezione Sicura】‌ Questo asciugacapelli professionale include due accessori (rotazione a 360°) per ogni esigenza: beccuccio concentratore magnetico, per un controllo preciso del flusso e un finish liscio e luminoso; diffusore magnetico, per distribuire uniformemente l'aria, esaltare i ricci naturali e aggiungere volume. Dotato di ‌spegnimento automatico in caso di surriscaldamento‌ per un uso sicuro. Filtro metallico ultrafine da ‌0,2 mm‌ contro polvere e aspirazione dei capelli. Nota: «Non utilizzare nella vasca da bagno o sotto la doccia»."
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -268,14 +316,14 @@
     "price": {
       "value": 29.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1093,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 1095,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ASCIUGATURA DA 2200 W – Potenza adatta alla routine quotidiana, con flusso d'aria regolabile in base allo styling.",
@@ -283,6 +331,12 @@
       "3 LIVELLI DI CALORE – Abbina le tre temperature alle due velocità per scegliere un'asciugatura più delicata o più rapida.",
       "BOCCHETTA E DIFFUSORE – Concentratore per direzionare il flusso; diffusore per accompagnare la forma di ricci e onde.",
       "COMODO DA TENERE IN ORDINE – Griglia posteriore removibile, cavo da 1,8 m, colpo d'aria fredda e anello di aggancio."
+    ],
+    "priceHistory": [
+      {
+        "value": 29.19,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -293,7 +347,7 @@
     "price": {
       "value": 115.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -324,19 +378,19 @@
     "priceHistory": [
       {
         "value": 115.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 159,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "99350147068",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 1316,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 1318,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -348,14 +402,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 155513,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 155902,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Asciugatura rapida 5 volte. Questo potente asciugacapelli dispone di un motore brushless ad alta velocità da 160.000 giri/min e un flusso d'aria di 36 m/s. Il potente flusso d'aria rimuove l'umidità rapidamente: i capelli fini lunghi alle spalle sono in soli circa 2 minuti di asciugatura. Il pratico asciugacapelli agli ioni ti consente di risparmiare tempo prezioso ogni giorno.",
@@ -363,6 +417,12 @@
       "15 modalità di styling individuali: questo asciugacapelli agli ioni offre 5 livelli di temperatura, 3 livelli di ventola, un ciclo caldo e freddo e una funzione di aria fredda con un clic. Si ottengono 15 modalità di styling individuali per tutti i tipi di capelli. Il pratico asciugacapelli offre un'asciugatura digna del salone a casa.",
       "Controllo preciso della temperatura NTC: questo asciugacapelli compatto ha un controllo intelligente della temperatura NTC. Monitora la temperatura di soffiaggio 110 volte al secondo e la regola in modo permanente. In questo modo vengono efficacemente prevenire danni causati dal calore ai capelli e al cuoio capelluto.",
       "Ultraleggero e silenzioso: l'asciugacapelli portatile da viaggio pesa solo 407 grammi e dispone di un manico ergonomico che riduce efficacemente l'affaticamento delle braccia durante un uso prolungato. Il volume di funzionamento è inferiore a 57 decibel. L'asciugacapelli è perfetto per l'uso quotidiano domestico e per tutti i tipi di viaggi."
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -374,14 +434,14 @@
     "price": {
       "value": 47.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1891,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 1893,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Asciugatura ultrarapida: Alimentato da un motore da 160.000 giri/min e un flusso d'aria di 65 m/s, questo asciugacapelli professionale asciuga i capelli fini in 2 minuti e quelli spessi in 5. Guadagna 10 minuti preziosi per dormire o fare colazione. Mostrati al meglio ogni mattina, senza sforzo.",
@@ -389,7 +449,17 @@
       "5 anni di tranquillità: Testato per oltre 5.000 ore, questo motore brushless dura molto più a lungo dei classici modelli AC/DC. Oltre all'eccezionale durata, il sistema a tripla protezione con spina di sicurezza e spegnimento automatico garantisce la massima sicurezza per tutta la famiglia.",
       "Dettagli premium e silenziosità: Eleva la tua routine con una finitura opaca e un'asciugatura piacevolmente silenziosa. Filtro anti-aspirazione da 0,2 mm e un display LED a 4 colori: ogni dettaglio è pensato per un controllo totale. Il lusso di un salone senza il sovrapprezzo dei grandi marchi, in una confezione perfetta da regalare.",
       "Protezione 3X per i capelli: Il sensore NTC monitora il calore 100 volte al secondo per prevenire i \"danni termici\", mentre 500 milioni di ioni negativi domano all'istante l'effetto crespo. Goditi un'azione riparatrice che liscia i capelli grossi e ribelli, proteggendo le ciocche più delicate."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 47.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 82.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H87LSS5W",
@@ -400,13 +470,13 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Flusso d’aria potente】Motore AC per uno styling rapido ed efficiente. Il nostro asciugacapelli è dotato di un motore AC ad alta velocità, in grado di fornire un flusso d’aria più potente per un’asciugatura rapida e uno styling efficace, offrendo inoltre una durata maggiore rispetto agli asciugacapelli con motore DC.",
@@ -414,6 +484,12 @@
       "【2 concentratori e 1 diffusore】Include 1 concentratore lisciante, 1 concentratore a spazzola e 1 diffusore per soddisfare diverse esigenze di styling. I 2 concentratori sono ideali per personalizzare lo styling di capelli lisci e naturali. Il diffusore è perfetto per capelli ricci e per creare acconciature vaporose.",
       "【Bassa radiazione】L’asciugacapelli dispone di 3 velocità del flusso d’aria, funzione aria calda e aria fredda, e pulsante di raffreddamento rapido. È dotato di una copertura posteriore rimovibile per una facile pulizia dalla polvere e di un gancio per appenderlo alla parete. Dispone inoltre di protezione contro il surriscaldamento e basso campo elettromagnetico. La struttura a basse onde magnetiche consente di risparmiare energia e garantisce una radiazione inferiore rispetto ad asciugacapelli simili.",
       "【Nota】Per la vostra sicurezza, non ostruire l’uscita dell’aria posteriore e non appoggiare l’asciugacapelli con l’uscita dell’aria rivolta verso il basso sul tavolo mentre è in funzione. Utilizzare l’asciugacapelli a 220V-240V."
+    ],
+    "priceHistory": [
+      {
+        "value": 139.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -426,14 +502,14 @@
     "price": {
       "value": 28.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1503,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 1505,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ASCIUGACAPELLI: Pro Expert di Rowenta è dotato di una tecnologia avanzata che offre una potenza di asciugatura di livello professionale e assicura una piega come dal parrucchiere con un tocco di lucentezza in più",
@@ -441,7 +517,17 @@
       "SEMPLICE UTILIZZO: Il controllo completo sullo styling è più semplice che mai, con 6 impostazioni di temperature/velocità per regolare il flusso d'aria e la temperatura durante l'asciugatura",
       "CAPELLI LUCENTI: La tecnologia ionica avanzata emette milioni di ioni negativi, che riducono l'elettrostaticità e l'effetto crespo, lasciando i capelli lisci come seta e ancora più lucenti",
       "ACCESSORI INCLUSI: Dotato di concentratore da 6 mm per una piega liscia, un concentratore da 9 mm per una piega extra voluminosa e il diffusore di volume per ricci definiti e massimo volume"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 28.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 34.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00ECBKOCW",
@@ -453,14 +539,14 @@
     "price": {
       "value": 34.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 597,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Asciugacapelli AC potente e resistente da 2400 watt per risultati simili a quelli di un parrucchiere",
@@ -468,6 +554,12 @@
       "3 livelli di riscaldamento e 2 ventilatori separati, impostazione a freddo per fissare lo stile, funzione turbo per un flusso d'aria più veloce del 10%",
       "Ugello da 7 mm per uno styling preciso, diffusore per maggiore pienezza e volume",
       "Anello in ceramica proteica di seta, gancio per appenderlo, cavo lungo 3 m da salone"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.88,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -480,14 +572,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 3554,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 3555,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "POTENTE 2400W PER ASCIUGATURA RAPIDA: Il phon capelli 2400W con motore AC genera un flusso d’aria potente e stabile per un’asciugatura rapida capelli in pochi minuti. Perfetto per capelli lunghi, spessi o bagnati, riduce i tempi di asciugatura quotidiana migliorando comfort ed efficienza",
@@ -495,6 +587,12 @@
       "3 TEMPERATURE E 2 VELOCITÀ REGOLABILI: Questo asciugacapelli offre 3 livelli di temperatura (aria fredda, tiepida, calda) e 2 velocità regolabili (II-III stessa intensità) per adattarsi a diversi tipi di capelli. Ideale per styling quotidiano, piega liscia o asciugatura naturale",
       "DIFFUSORE E CONCENTRATORE INCLUSI: L’asciugacapelli con diffusore è ideale per capelli ricci e mossi, mentre il concentratore permette uno styling preciso per capelli lisci. Perfetto per creare diversi look a casa con un unico phon capelli multifunzione",
       "LEGGERO, PRATICO E PERFETTO PER OGNI GIORNO: Il phon capelli leggero e compatto è facile da usare e trasportare, ideale per casa o viaggio. Il design ergonomico garantisce comfort durante l’uso prolungato, rendendolo un asciugacapelli affidabile per tutta la famiglia"
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -507,14 +605,14 @@
     "price": {
       "value": 37.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 2165,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 2166,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "2200W e una velocità dell'aria fino a 130 * KM/H per risultati professionali",
@@ -522,7 +620,17 @@
       "2 volte più ioni** per un'acconciatura perfettamente liscia e senza effetto crespo",
       "6 impostazioni di velocità e calore",
       "Getto d'aria fredda per fissare la piega e gancio per appendere l'apparecchio"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 37.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 62.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0G16Q26WY",
@@ -534,14 +642,14 @@
     "price": {
       "value": 34.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 8145,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 8142,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ASCIUGATURA RAPIDA ANCHE CON LE IMPOSTAZIONI DI TEMPERATURA PIÙ BASSE: motore da 2200 W con un potente flusso d'aria ad alta velocità",
@@ -549,7 +657,17 @@
       "3 IMPOSTAZIONI DI CALORE E 2 VELOCITÀ, PIÙ GETTO D'ARIA FREDDA: per risultati a lunga durata su ogni tipo di capello",
       "3 ACCESSORI DI PRECISIONE: si fissano facilmente grazie al meccanismo twist-and-lock per offrire uno styling di qualità professionale su tutti i tipi di capelli",
       "FILTRO POSTERIORE RIMOVIBILE: per una facile pulizia, previene il surriscaldamento e mantiene prestazioni sempre ottimali"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 34.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 54.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HFJF9XPD",
@@ -561,14 +679,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
       "salesRank": 2128,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Tecnologia Ionica】Sistema avanzato di ionizzazione che riduce l'effetto crespo e l'elettricità statica, lasciando i capelli morbidi, lucenti e facili da gestire",
@@ -576,7 +694,17 @@
       "【Controllo Temperatura】Tre diverse impostazioni di calore per adattarsi a tutti i tipi di capelli, con funzione aria fredda per fissare l'acconciatura",
       "【Accessori Versatili】Include 1 diffusore per capelli ricci e ondulati e 2 concentratori per styling preciso e professionale",
       "【Design Ergonomico】Struttura leggera e maneggevole in elegante colore grigio, progettata per un comfort ottimale durante l'utilizzo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FMG33NKJ",
@@ -588,14 +716,14 @@
     "price": {
       "value": 28.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:30.040Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 3272,
-      "checkedAt": "2026-12-30T12:25:30.040Z"
+      "salesRank": 3273,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ASCIUGACAPELLI COMPATTO AD ALTA POTENZA — Ottieni risultati di asciugatura rapidi con l’asciugacapelli Cosmos ultra compatto e leggero. Il suo design elegante offre 2100W di potenza con un flusso d’aria potente per uno styling efficiente e una facile maneggevolezza.",
@@ -603,7 +731,17 @@
       "STYLING PERSONALIZZATO PER OGNI TIPO DI CAPELLO — Scegli tra 3 impostazioni di calore e 2 di flusso d’aria, più un colpo d’aria fredda per fissare lo stile. Regola le impostazioni per la combinazione perfetta di velocità e calore.",
       "STYLING SENZA SFORZO — Usa il beccuccio concentratore sottile per look lisci e dritti o il grande diffusore per aumentare il volume, definire i ricci e valorizzare la texture naturale — senza crespo.",
       "PROGETTATO PER DURARE — Include tecnologia ceramica, filtro posteriore rimovibile, cavo di alimentazione da 1,95 m e garanzia di 3 anni per una maggiore tranquillità."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 28.4,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B086GHJFJY",
@@ -613,7 +751,7 @@
     "price": {
       "value": 44.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -646,7 +784,7 @@
     "priceHistory": [
       {
         "value": 44.98,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -659,7 +797,7 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -689,7 +827,7 @@
     "priceHistory": [
       {
         "value": 89.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -702,7 +840,7 @@
     "price": {
       "value": 155.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -733,12 +871,12 @@
     "priceHistory": [
       {
         "value": 155.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 229,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -750,7 +888,7 @@
     "price": {
       "value": 75.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -769,7 +907,7 @@
     "priceHistory": [
       {
         "value": 75.79,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

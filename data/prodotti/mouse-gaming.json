@@ -7,7 +7,7 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -38,19 +38,19 @@
     "priceHistory": [
       {
         "value": 34.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 59.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "910-005471",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 35,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -88,13 +88,13 @@
     "price": {
       "value": 162.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 162.51,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -104,9 +104,9 @@
     "title": "Razer Viper Mini - Mouse da Gioco Cablato Ultraleggero (Design",
     "brand": "Razer",
     "price": {
-      "value": 71.63,
+      "value": 71.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -138,14 +138,10 @@
     ],
     "priceHistory": [
       {
-        "value": 71.63,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 71.98,
+        "at": "2026-12-30T22:05:06.686Z"
       }
-    ],
-    "listPrice": {
-      "value": 75.16,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
+    ]
   },
   {
     "asin": "B07CGPZ3ZQ",
@@ -155,7 +151,7 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -186,19 +182,19 @@
     "priceHistory": [
       {
         "value": 32.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 59.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "910-005283",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 26,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -209,7 +205,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -240,7 +236,7 @@
     "priceHistory": [
       {
         "value": 49.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -253,7 +249,7 @@
     "price": {
       "value": 41.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -283,7 +279,7 @@
     "priceHistory": [
       {
         "value": 41.72,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -297,14 +293,14 @@
     "price": {
       "value": 78.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 25168,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "salesRank": 25214,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
@@ -312,6 +308,12 @@
       "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
       "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
       "REDRAGON NOTHOSAUR M606 GAMING MOUSE"
+    ],
+    "priceHistory": [
+      {
+        "value": 78.51,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -323,14 +325,14 @@
     "price": {
       "value": 75.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1462,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "salesRank": 1464,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Mouse gaming wireless ultraleggero da 39 g: Con soli 39 g ±3 g, il compatto F1 AIR agevola scatti rapidi e sollevamenti facili per mani piccole e medie; la batteria ad alta densità da 250 mAh offre fino a 720 ore a 1000 Hz in condizioni controllate",
@@ -338,7 +340,17 @@
       "20.000 FPS & LOD a 5 livelli: La modalità HUNTING SHARK porta la scansione statica ad almeno 20.000 FPS; le distanze 0,7 / 0,9 / 1,2 / 1,4 / 1,6 mm affinano il controllo su diversi mousepad",
       "Connessione tri-mode & doppio polling 8000 Hz: Passa tra wireless 2,4 GHz, Bluetooth 5.2 e USB-C cablato; via cavo e 2,4 GHz raggiunge 8000 Hz e 0,168 ms di latenza con il ricevitore SHARK 8K incluso",
       "Switch ottici da 100 mln & rotella TTC Gold: I microswitch ottici offrono clic nitidi e uniformi per il gaming competitivo, mentre l’encoder TTC Gold garantisce uno scorrimento preciso e tattile"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 75.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B082PZB7J6",
@@ -348,7 +360,7 @@
     "price": {
       "value": 50.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -368,14 +380,14 @@
     "priceHistory": [
       {
         "value": 50.72,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "9011965",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -400,20 +412,20 @@
     "price": {
       "value": 50.67,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 50.67,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "M612-RGB",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -424,16 +436,16 @@
     "model": "RZ83-03850400-B3M1",
     "image": "https://m.media-amazon.com/images/I/51I-p2HqrHL._SL500_.jpg",
     "price": {
-      "value": 139.65,
+      "value": 141.32,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 130646,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "salesRank": 130884,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SENSORE OTTICO DA 6.400 DPI AD ALTA PRECISIONE - Questo mouse offre una regolazione della sensibilità al volo tramite pulsanti DPI dedicati (riprogrammabili) per il gioco e il lavoro creativo",
@@ -441,6 +453,12 @@
       "5 pulsanti programmabili: consentono la rimappatura dei pulsanti e l'assegnazione di funzioni macro complesse tramite Razer Synapse",
       "Interruttori meccanici durevoli: il mouse DeathAdder Essental supporta fino a 10 milioni di clic, coperto da una garanzia di 2 anni",
       "SLICK, TAUT WEAVE FOR SPEED GAMEPLAY - Il tappetino Goliathus è progettato per ridurre la necessità di sollevare e riposizionare i topi"
+    ],
+    "priceHistory": [
+      {
+        "value": 141.32,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -453,14 +471,14 @@
     "price": {
       "value": 150.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 6172,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "salesRank": 6219,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Realizzato con e per i gamer professionisti, il mouse Logitech G è progettato con i migliori professionisti di eSport con un obiettivo: offrire il più alto livello di prestazioni per vincere",
@@ -468,6 +486,12 @@
       "LIGHTSPEED Wireless: con prestazioni USB wireless di livello professionale, LIGHTSPEED offre una connessione stabile e ultraveloce da 1 ms, senza fastidiosi fili",
       "Sensore HERO 44K: il mouse gaming è dotato del sensore da gaming HERO di ultima generazione; ancora più preciso, performante ed efficiente, supera i 400 fps e offre un tracciamento da 25600 DPI",
       "Disponibile in 2 colori: il mouse gaming wireless Logitech G PRO X SUPERLIGHT è disponibile in bianco e nero"
+    ],
+    "priceHistory": [
+      {
+        "value": 150.14,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -480,14 +504,14 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 174,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "salesRank": 173,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Forma ergonomica e iconica con 9 comandi personalizzabili per una maneggevolezza e un controllo mai visti Scelta da milioni di giocatori, la forma distintiva del mouse sostiene perfettamente la tua mano in varie prese, con tasti facili da raggiungere per una combinazione infinita di comandi e macro",
@@ -495,7 +519,17 @@
       "Fino a 285 ore di autonomia per prestazioni prolungate Con fino a 535* ore in Bluetooth e 285 ore con Razer HyperSpeed Wireless, questo mouse è progettato per durare più a lungo, così puoi continuare a combattere *Può variare in base all'uso",
       "Sensore ottico avanzato 5G Razer da 18K per una precisione perfetta Personalizza il mouse in base al tuo stile di gioco, con un nuovo e ampio set di impostazioni per la sensibilità Sfrutta una mira responsiva e precisa al pixel, con un sensore ultra affidabile che tiene perfettamente traccia dei tuoi movimenti senza perderne neanche uno",
       "Switch meccanici per mouse Razer di 2a generazione per una maggiore precisione e più clic di durata Con i nuovi punti di contatto placcati in oro, gli switch si usurano meno e hanno una maggiore durata, fino a 60 milioni di clic: goditi un'esecuzione precisa e omogenea"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07W5JKP66",
@@ -507,14 +541,14 @@
     "price": {
       "value": 103,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 234,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "salesRank": 233,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il nostro mouse gaming wireless per vincere campionati, è ora ancora migliore: aggiornamento a 8 kHz, ricarica USB-C, 95 ore di batteria e compatibilità con POWERPLAY in appena 60 g",
@@ -522,7 +556,17 @@
       "Il sensore ottico più avanzato nel gaming: HERO 2 con tracciamento di oltre 888 IPS, fino a 44.000 DPI, calibrazione precisa del sensore senza smoothing, accelerazione o filtraggio con questo mouse per gaming",
       "Precisione professionale: gli switch ibridi LIGHTFORCE forniscono precisione e affidabilità di livello professionale con clic tattile",
       "Nota: statistiche della serie PRO basate sui dati 2024 di prosettings.net"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 103,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 159.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07W7MJ46M",
@@ -534,14 +578,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 170,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "salesRank": 169,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Un’icona reinventata: partendo dall'eredità leggendaria del design di G502, il mouse wireless G502 X PLUS per desktop o laptop è stato ripensato con le più recenti tecnologie gaming",
@@ -549,7 +593,17 @@
       "Connettività professionale: la tecnologia LIGHTSPEED offre una reattività di livello professionale superiore a quella delle generazioni precedenti, per un'esperienza di gioco wireless affidabile e ricaricabile",
       "Controlli programmabili: personalizzazione totale a portata di mano grazie a 13 controlli programmabili posizionati strategicamente sulla superficie ergonomica per un accesso immediato",
       "Illuminazione RGB adattiva: questo mouse gaming dispone di illuminazione LIGHTSYNC RGB personalizzabile su 8 LED con 16,8 milioni di colori che si adattano durante il gioco e contribuiscono a preservare la batteria grazie al rilevamento dell'attività"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0D2BJTX1L",
@@ -561,14 +615,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 3130,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "salesRank": 3132,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CONNESSIONE: la connettività wireless a 2,4 GHz offre una comunicazione a bassa latenza; utilizza il dongle USB-A per passare alla modalità Bluetooth 5.2 e collegarlo ai dispositivi compatibili",
@@ -576,7 +630,17 @@
       "SENSIBILITA': risposta stabile e immediata grazie al sensore ottico a 12000 DPI che permette di raggiungere una precisione accurata del puntatore e studiato per cogliere ogni movimento del polso",
       "COMPATIBILITA': il mouse Pulsefire Haste 2 Core è adatto per PC, PS5, PS4, Xbox Series X|S e Xbox One, oltre ad essere compatibile con il software HyperX NGENUITY",
       "DESIGN: il mouse è dotato della familiare forma simmetrica e di una struttura di soli 70 grammi; i pattini a basso attrito permettono al mouse di scivolare alla perfezione sui tappetini in tessuto"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FCMHJBMW",
@@ -588,14 +652,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 575,
-      "checkedAt": "2026-12-30T12:27:21.860Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Sensore ad alte prestazioni】Il mouse offre un'impressionante frequenza di polling di 1000 Hz. Può comunicare con il computer 1000 volte al secondo, garantendo un tracciamento estremamente reattivo. Con un'accelerazione di 20 G, può adattarsi rapidamente ai movimenti rapidi, garantendo un controllo del cursore fluido e preciso anche durante sessioni di gioco intense o lavori di grafica frenetici.",
@@ -603,6 +667,12 @@
       "【Personalizzazione potente】È possibile personalizzare ogni pulsante del mouse in base alle proprie abitudini. Per i giocatori, questo potrebbe consentire di assegnare macro complesse a pulsanti specifici per azioni rapide nei giochi. Inoltre, è possibile scegliere tra 12 diversi effetti di luce RGB a respirazione ciclica. I pulsanti avanti e indietro sono posizionati per una facile navigazione e il pulsante di fuoco rapido è progettato per azioni di fuoco rapido, migliorando la tua esperienza di gioco.",
       "【Design ergonomico】 Presenta una forma comoda che si adatta alla mano. I lati e la parte inferiore sono dotati di cuscinetti in silicone antiscivolo, garantendo una presa sicura durante il gioco intenso o quando le mani sudano. Inoltre, il design cablato offre una connessione più stabile, eliminando il rischio di ritardi o disconnessioni dovuti a interferenze di segnale.",
       "【Ampia compatibilità】 Compatibile con Windows 11/10/8/7 per l'utilizzo programmabile e Mac OS per l'utilizzo normale. Adatto a desktop, laptop, PC, MacBook Pro 2011-2015, MacBook Air 2011-2017, Mac mini 2011-2014, iMac 2011-2015 e altri dispositivi."
+    ],
+    "priceHistory": [
+      {
+        "value": 27.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -626,7 +696,7 @@
     "price": {
       "value": 19.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -646,7 +716,7 @@
     "priceHistory": [
       {
         "value": 19.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   }

@@ -9,14 +9,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 682,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "TECNOLOGIA CICLONICA: Aspirapolvere a traino con un livello eccezionale di separazione di aria e polvere per risultati di pulizia di lunga durata con motore da 900W a basso consumo**",
@@ -24,6 +24,12 @@
       "PRESTAZIONI ELEVATE: tecnologia ciclonica combinata con la spazzola di aspirazione ad alta efficienza per risultati ottimali e una pulizia profonda e semplificata",
       "IGIENE E FILTRAGGIO ESTREMI: sistema avanzato che garantisce un filtraggio del 99,98%",
       "PULIZIA FACILE: Contenitore per la polvere facile da ripulire. Svuotamento e pulizia progettati per la massima comodità, eliminando l'impegno di doverlo ripulire. svuotamento e pulizia progettati per la massima comodità, eliminando l'impegno di doverlo ripulire"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -36,14 +42,14 @@
     "price": {
       "value": 144.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1436,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 1439,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "COMPATTO E POTENTE: Prestazioni eccellenti e design compatto garantiscono la pulizia in tutta la casa. Questo aspirapolvere senza sacco rimuove il 99,9% della polvere¹, rendendolo l’aspirapolvere a traino ideale per pavimenti in legno duro.",
@@ -51,6 +57,12 @@
       "ASPIRAZIONE SENZA SFORZO: Aspirapolvere leggero, compatto e maneggevole con spazzola morbida integrata nel manico, si adatta facilmente a qualsiasi attività di pulizia quotidiana.",
       "ADATTO PER CHI SOFFRE DI ALLERGIE: Il sistema di filtro H13 completamente sigillato cattura polline, peli di animali domestici e acari della polvere. Il contenitore dell’aspirapolvere senza sacco Philips è facile da svuotare e pulire.",
       "INCLUSI: Aspirapolvere senza sacco, bocchetta TriActive, spazzola integrata, filtro HEPA H13 antiallergico e filtro lavabile."
+    ],
+    "priceHistory": [
+      {
+        "value": 144.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -63,18 +75,24 @@
     "price": {
       "value": 569,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dyson Big Ball Multif Loo rpro Aspirapolvere",
       "Incredibile potenza di aspirazione/Potenza di pulizia",
       "Su tutte le superfici"
+    ],
+    "priceHistory": [
+      {
+        "value": 569,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -87,14 +105,14 @@
     "price": {
       "value": 68.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 2153,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 2155,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Avanzata Tecnologia Ciclonica: scopri l'aspirapolvere a traino con un livello eccezionale di separazione di aria e polvere per risultati di pulizia di lunga durata.",
@@ -102,6 +120,12 @@
       "Prestazioni elevate: tecnologia ciclonica combinata con la spazzola di aspirazione ad alta efficienza per risultati ottimali e una pulizia profonda e semplificata. Contenitore per la polvere facile da ripulire: svuotamento e pulizia progettati per la massima comodità, eliminando l'impegno di doverlo ripulire.",
       "Formato del traino per la massima praticità: tutti i vantaggi della pulizia senza sacco in un design aerodinamico. Igiene e filtraggio estremi: sistema avanzato che garantisce un filtraggio del 99,98%.",
       "Dimensioni compatte: pratico da muovere e da riporre. Prestazioni elevate su pavimenti duri: il motore Effitech garantisce efficienza di pulizia e di raccolta della polvere su pavimenti duri."
+    ],
+    "priceHistory": [
+      {
+        "value": 68.5,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -114,14 +138,14 @@
     "price": {
       "value": 66.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 1706,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 1707,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "10 anni di garanzia sul motore: prestazioni elevate e sempre costanti grazie alla tecnologia del motore Bosch made in Germany.",
@@ -129,7 +153,17 @@
       "Sacchetti Large: meno cambi di sacchetto grazie alla capacità da 3.5 litri.",
       "Sostenibile: realizzato con il 48% di plastica riciclata, con imballaggio 100% riciclabile, e motore ad alte prestazioni e lunga durata.",
       "Facile da riporre e da utilizzare grazie al suo design compatto e leggero."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 66.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FQWN7MCM",
@@ -141,14 +175,14 @@
     "price": {
       "value": 209.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 71018,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 71176,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MOTORE 900W – Il motore da 900W genera un'elevata potenza di aspirazione per una pulizia rapida ed efficiente su pavimenti e tappeti. Questo aspirapolvere a traino è dotato di una potenza nominale IEC di 750W e un massimo di 900W.",
@@ -156,6 +190,12 @@
       "SISTEMA S‑BAG 4L – L'aspirapolvere con sacco Philips Serie 6000 è dotato di un contenitore per la polvere da 4 litri con sacchetti s-bag sigillati, che mantengono la potenza di aspirazione fino al completo riempimento.",
       "MINI SPAZZOLA TURBO INCLUSA – La Mini Spazzola Turbo rimuove peli, pelucchi e polvere da divani, cuscini e altri tessuti, rendendola adatta alle famiglie con animali domestici.",
       "SISTEMA FILTRO HEPA – Il filtro di scarico HEPA cattura oltre il 99,99% di particelle fini come polline, peli di animali domestici e acari della polvere, contribuendo a una migliore qualità dell'aria per le case sensibili alle allergie."
+    ],
+    "priceHistory": [
+      {
+        "value": 209.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -168,14 +208,14 @@
     "price": {
       "value": 469,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 199597,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 201751,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Con Dyson Cyclone V10 puoi dire addio al tuo aspirapolvere con filo.",
@@ -183,6 +223,12 @@
       "Genera l'aspirazione potente di un aspirapolvere a traino.",
       "Il motore, il contenitore e la struttura a cicloni sono allineati, creando il 20% di aspirazione in più rispetto all'aspirapolvere Dyson V8.",
       "Fino a 60 minuti di aspirazione senza cali di prestazione."
+    ],
+    "priceHistory": [
+      {
+        "value": 469,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -195,14 +241,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1147,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 1148,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ASPIRAPOLVERE SENZA SACCO: L'aspirapolvere senza sacco Rowenta Compact Power XXL offre una pulizia dai risultati eccezionali con un motore da 900 W a basso consumo e un design compatto",
@@ -210,6 +256,12 @@
       "CAPACITÀ XXL: Il contenitore raccoglipolvere da 2,5L è facile da rimuovere e permette un maggiore livello di autonomia, capienza e la massima praticità per una pulizia profonda",
       "PULIZIA COMPLETA: L'aspirapolvere senza sacco Rowenta Compact Power XXL ha un ampio raggio d'azione.",
       "Gli 6,20 m di lunghezza del cavo permettono la copertura di grandi superfici (8,80 m), senza dover cambiare presa di corrente"
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -222,14 +274,14 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 13286,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 13291,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Elevata potenza ed efficienza costante: con 890 W e un sistema ciclonico, questo aspirapolvere a traino garantisce una pulizia efficace e duratura, senza perdite di aspirazione durante l'uso.",
@@ -237,7 +289,17 @@
       "Serbatoio igienico e capiente: il serbatoio da 2,5 L impedisce il contatto con lo sporco e consente sessioni di pulizia prolungate senza doverlo svuotare frequentemente.",
       "Ambiente più pulito e sano: il filtro dell'aria trattiene le particelle fini e gli allergeni.",
       "Design pratico e confortevole: compatto, leggero e con un raggio d'azione di 7 metri, ti consente di muoverti liberamente in casa."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07WP5GGZX",
@@ -249,14 +311,14 @@
     "price": {
       "value": 100,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 7600,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 7610,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Filtro igienico PureAir: per un'aria in uscita più pulita, lavabile e adatto a chi soffre di allergie",
@@ -264,7 +326,17 @@
       "Facile da riporre: risparmia spazio grazie alla pratica clip che consente di fissare il tubo all'aspirapolvere; può essere anche riposto in spazi stretti",
       "Compatto e con contenitore della polvere capiente: facile da pulire e da utilizzare grazie alle sue dimensioni ridotte e al design leggero e funzionale",
       "Accessori inclusi: Aspirapolvere Senza Sacco con Spazzola Universale e Bocchetta 2in1 per Fessure e Mobili, Bocchetta per Pavimenti duri, Spazzola Mini Turbo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 100,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.65,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B079NRL6PF",
@@ -276,14 +348,14 @@
     "price": {
       "value": 99.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 8510,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 8516,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Filtro igienico PureAir: per un'aria in uscita più pulita, lavabile e adatto a chi soffre di allergie",
@@ -291,6 +363,12 @@
       "Facile da riporre: risparmia spazio grazie alla pratica clip che consente di fissare il tubo all'aspirapolvere; può essere anche riposto in spazi stretti",
       "Compatto e con contenitore della polvere capiente: facile da pulire e da utilizzare grazie alle sue dimensioni ridotte e al design leggero e funzionale",
       "Accessori inclusi: Aspirapolvere Senza Sacco con Spazzola Universale e Bocchetta 2in1 per Fessure e Mobili"
+    ],
+    "priceHistory": [
+      {
+        "value": 99.1,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -303,20 +381,26 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 3391,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 3396,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PULIZIA POTENTE: il motore da 850 watt offre una forte aspirazione per una pulizia accurata di pavimenti e moquette",
       "DESIGN VERSATILE: adatto a una vasta gamma di applicazioni di pulizia quotidiana",
       "CARATTERISTICHE CONVENIENTI: Ampio contenitore per la polvere da 1,7 litri, design leggero e manovrabilità a 360°",
       "NELLA CONFEZIONE: Include utensile per fessure, bocchetta per tappezzeria, spazzola antipolvere, spazzola per parquet e supporto per accessori"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -329,14 +413,14 @@
     "price": {
       "value": 199.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 27171,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 27194,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "POTENTE: Motore da 900 W per un’aspirazione potente e beccuccio PowerGlide Silent ad alta efficienza per una pulizia silenziosa su tutti i tipi di pavimenti",
@@ -344,6 +428,12 @@
       "CAPACITÀ XXL: Per una pulizia illimitata, il contenitore raccoglipolvere XXL da 2,5 L garantisce sessioni di pulizia più lunghe con un minor numero di svuotamenti",
       "AMPIA COPERTURA DELLE SUPERFICI: Lungo raggio d'azione di 9 m per ampi spazi abitativi, senza bisogno di cambiare presa di corrente, per una totale comodità e praticità",
       "FILTRAGGIO HEPA: Il filtraggio minimo del 99,98% cattura fino a 0,3 µm di particelle di polvere, per un’aria pura per le famiglie e per le persone sensibili alla polvere"
+    ],
+    "priceHistory": [
+      {
+        "value": 199.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -356,14 +446,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 3121,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 3126,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ALTE PRESTAZIONI: tecnologia ciclonica combinata con una testa di aspirazione ultra efficiente per risultati ottimali e pulizia profonda",
@@ -371,6 +461,12 @@
       "TECNOLOGIA CICLONICA AVANZATA: un aspirapolvere a canestro che garantisce una separazione ottimale di aria e polvere per risultati di lunga durata",
       "EFFICIENZA ENERGETICA: motore Effitech a basso consumo da 900 W che riduce significativamente il consumo energetico",
       "RIPARABILITÀ DI 15 ANNI AL GIUSTO PREZZO: impegno di riparabilità di 15 anni al giusto prezzo grazie alla nostra rete di 6.200 riparatori in tutto il mondo, per contribuire alla tutela dell'ambiente e alla riduzione dei rifiuti"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -383,14 +479,14 @@
     "price": {
       "value": 84.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 2281,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 2283,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ASPIRAPOLVERE POTENTE DA 750 W – Grazie alla bocchetta AllFloor, questo aspirapolvere con sacco raccoglie polvere e sporco da pavimenti duri e tappeti. Seleziona la modalità desiderata comodamente con il piede.",
@@ -398,7 +494,17 @@
       "FILTRO HEPA LAVABILE – Il sistema di filtraggio cattura fino al 99,99%* delle particelle da 0,3 a 10 micron. *Test interni secondo IEC 62885-2:2021, sezione 5.14.",
       "COMPATTO E PRATICO – Aspirapolvere con sacco da 3 L, dotato di impugnatura ergonomica e accessori integrati per averli sempre a portata di mano.",
       "ACCESSORI INTEGRATI – Include una bocchetta 2 in 1 per fessure e una piccola spazzola per mobili, comodamente riposte nell'apposito vano."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 84.7,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01N1738SK",
@@ -410,14 +516,14 @@
     "price": {
       "value": 138,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 17794,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 17805,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PRESTAZIONI DI ASPIRAZIONE POTENTI - Il motore da 900 W offre un forte flusso d'aria; garantisce un'aspirazione ad alta efficienza della polvere; progettato per risultati di pulizia profonda su diverse superfici",
@@ -425,6 +531,12 @@
       "MANTIENE L'ASPIRAZIONE PIÙ A LUNGO - La tecnologia PowerCyclone 5 separa la polvere in modo efficiente; garantisce un'aspirazione costante e prestazioni di pulizia durante ogni sessione",
       "SISTEMA DI SVUOTAMENTO IGIENICO - Smaltimento del contenitore della polvere con una mano; sistema facile da usare che riduce al minimo le nuvole di polvere e migliora la comodità della pulizia",
       "COMPATTO E AMICO DELL'ALLERGIA - Design leggero per un facile trasporto; sistema di filtraggio completamente sigillato con filtro Allergy H13 che cattura >99,9% di allergeni e polvere fine"
+    ],
+    "priceHistory": [
+      {
+        "value": 138,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -437,14 +549,14 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 13269,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 13274,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ASPIRAPOLVERE CON SACCO POWER XXL: L'aspirapolvere con sacco Power XXL di Rowenta offre prestazioni di aspirazione eccellenti grazie alla massima potenza di 900W, 3 livelli di filtraggio dell'aria (min. 99,98%) e una capienza XXL",
@@ -452,6 +564,12 @@
       "PULIZIA IMPECCABILE: L'aspirapolvere con sacco Power XXL è dotato di un ampio raggio d'azione di 12m che permette di pulire diverse stanze senza staccare continuamente la presa",
       "SISTEMA DI FILTRAGGIO AVANZATO: La tecnologia avanzata raggiunge un elevato livello di separazione aria / polvere. Il 99,98% della polvere aspirata passa attraverso un sistema di filtraggio avanzato",
       "IGIENE IMPECCABILE: Il sacchetto Hygiene + di lunga durata è dotato di un sistema autochiudente, garantendo zero contatto con la polvere e maggiore igiene"
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -464,14 +582,14 @@
     "price": {
       "value": 47.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 7646,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 7652,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Compatto e leggero (4,76 kg): Aspirapolvere a traino facile da trasportare. Design salvaspazio.",
@@ -479,7 +597,17 @@
       "Raggio d’azione 9 metri: Cavo 5 m + tubo 1,5 m. Riavvolgimento automatico.",
       "Kit accessori 3-in-1: Bocchetta fessure, spazzola polvere, accessorio imbottiti. Tubo telescopico inox.",
       "Sistema con sacco e filtro HEPA: Sistema sigillato, ideale per allergie e peli di animali. Capacità 2,1 L."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 47.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 55.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CFG2P8NC",
@@ -491,14 +619,14 @@
     "price": {
       "value": 64.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 49545,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 49621,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potenza d’aspirazione straordinaria e tecnologia ciclonica - Garantisce una pulizia profonda, eliminando efficacemente anche le particelle più fini da ogni superficie, con un funzionamento efficiente e a basso consumo energetico.",
@@ -506,7 +634,17 @@
       "Filtro HEPA per un’aria più sana - Il filtro avanzato cattura polvere, pollini e allergeni, restituendo aria pulita e fresca. Ideale per chi soffre di allergie o ha animali in casa.",
       "Accessori speciali inclusi - Oltre alla spazzola standard e alla bocchetta per fessure con setole, la turbospazzola rimuove efficacemente peli di animali e pulisce a fondo tappezzeria, divani, materassi e interni auto.",
       "Massima praticità e comfort d’uso - Cavo lungo con avvolgimento automatico, tubo telescopico regolabile e design compatto per trasportare e riporre l’aspirapolvere senza fatica."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 64.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07C3NFCYC",
@@ -518,14 +656,14 @@
     "price": {
       "value": 75.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:12.593Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 3391,
-      "checkedAt": "2026-12-30T12:36:12.593Z"
+      "salesRank": 3396,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Aspirapolvere ciclonico a cilindro senza sacco da 700 W",
@@ -533,6 +671,12 @@
       "consumo annuale pari a 25 kWh",
       "La bocchetta a tripla azione assorbe completamente sia le particelle di sporco sottili sia quelle più grosse: basta semplicemente ruotare la manopola per regolare l'aspirazione",
       "Il filtro HEPA 12 lavabile cattura oltre il 99,5% delle particelle, ripulendo maggiormente l'aria in uscita"
+    ],
+    "priceHistory": [
+      {
+        "value": 75.19,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

@@ -9,13 +9,13 @@
     "price": {
       "value": 60.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:43.655Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:18:43.655Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Stile di design e sicurezza superiore con questo prodotto della serie Kwikset Signature",
@@ -23,6 +23,12 @@
       "Con tecnologia di sicurezza SmartKey che protegge dalle moderne tecniche di intrusione e consente la sostituzione della serratura in pochi secondi",
       "La tecnologia di chiusura di sicurezza SmartKey è compatibile con il profilo chiave Kwikset (KW1) o le opzioni di profilo chiave (SC1)",
       "La serratura dispone di 2 piastre intercambiabili: angoli arrotondati e angoli rettangolari"
+    ],
+    "priceHistory": [
+      {
+        "value": 60.54,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -61,21 +67,21 @@
     "price": {
       "value": 449.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:43.655Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 449.93,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "221145",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 64964,
-      "checkedAt": "2026-12-30T12:18:43.655Z"
+      "salesRank": 65702,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -87,7 +93,7 @@
     "price": {
       "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -117,7 +123,7 @@
     "priceHistory": [
       {
         "value": 299.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -130,7 +136,7 @@
     "price": {
       "value": 232.57,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -149,7 +155,7 @@
     "priceHistory": [
       {
         "value": 232.57,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -161,15 +167,15 @@
     "model": "96600-882",
     "image": "https://m.media-amazon.com/images/I/31nGmVtNTML._SL500_.jpg",
     "price": {
-      "value": 48.24,
+      "value": 48.76,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:43.655Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T12:18:43.655Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Chiave: da utilizzare su porte che richiedono un alto livello di sicurezza, girare il blocco interno del pezzo, chiusura esterna utilizzando una chiave. Consigliato per porte rivolte verso l'esterno",
@@ -177,6 +183,12 @@
       "Facile da installare: fai da te, si installa in pochi minuti con un solo cacciavite, se alla porta manca un foro di supporto sul fondo della maniglia avrai bisogno di un trapano, istruzioni fornite",
       "Adatto per porte standard: si adatta a porte di dimensioni standard da 2,5 a 1 cm a 2,5-1,9 cm di spessore, il fermo si adatta a 5-1 cm o 2-1,9 cm facendo scorrere il perno di regolazione durante l'installazione",
       "Chiusura regolabile: con una semplice rotazione durante l'installazione, il fermo può essere regolato a 5-1 cm o 5-1,9 cm per adattarsi a tutte le porte standard"
+    ],
+    "priceHistory": [
+      {
+        "value": 48.76,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -188,7 +200,7 @@
     "price": {
       "value": 125,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -218,12 +230,12 @@
     "priceHistory": [
       {
         "value": 125,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 148.8,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -235,7 +247,7 @@
     "price": {
       "value": 104.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -250,7 +262,7 @@
     "priceHistory": [
       {
         "value": 104.52,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -263,7 +275,7 @@
     "price": {
       "value": 150,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -282,7 +294,7 @@
     "priceHistory": [
       {
         "value": 150,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -295,7 +307,7 @@
     "price": {
       "value": 189,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -327,12 +339,12 @@
     "priceHistory": [
       {
         "value": 189,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 226.8,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -344,7 +356,7 @@
     "price": {
       "value": 199,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -363,7 +375,7 @@
     "priceHistory": [
       {
         "value": 199,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -377,14 +389,14 @@
     "price": {
       "value": 199.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:43.655Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 2559,
-      "checkedAt": "2026-12-30T12:18:43.655Z"
+      "salesRank": 2560,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ultra veloce, silenziosa e intelligente: SwitchBot Lock Ultra apre la porta in soli 1,75 secondi grazie al motore di nuova generazione. Prima dell’installazione, verificare che la serratura sia compatibile, che il chiavistello giri facilmente a mano e che la porta si chiuda correttamente; se la serratura richiede troppa forza o la porta non è allineata, regolare la serratura o l’incontro prima dell’uso. Risultati possono variare in base all’ambiente di utilizzo e alle condizioni della porta.",
@@ -392,7 +404,17 @@
       "Triplo sistema di alimentazione per la massima tranquillità SwitchBot Lock Ultra è dotato di una batteria principale ricaricabile e di una batteria di emergenza, per garantire sempre uno sblocco della porta senza intoppi. Durante la ricarica della batteria principale, quella di backup si attiva automaticamente. E se entrambe si scaricano, entra in funzione la tecnologia Micro-Electric Unlock, che utilizza la minima energia residua, evitando di restare bloccati fuori. Per prestazioni ottimali, ricarica il dispositivo non appena ricevi l'avviso di batteria scarica.",
       "Design sottile e perfettamente integrato, compatibile con ancora più serrature SwitchBot Lock Ultra è dotato di una struttura interamente in metallo più sottile del 50%, con un sistema di rilascio rapido magnetico e un anello di montaggio perfettamente aderente, per un’installazione a filo senza bisogno di attrezzi né fori. Si applica facilmente senza danneggiare la serratura esistente. Include tre rivestimenti effetto legno per integrarsi perfettamente con lo stile della casa. Il kit accessori opzionale (venduto separatamente) supporta il 99% dei tipi di serratura non standard.",
       "Funzioni di sicurezza avanzate Aggiornamenti in tempo reale sullo stato della porta e della serratura, con avvisi in caso di porta non chiusa correttamente. Il sistema di blocco magnetico automatico garantisce la corretta chiusura della porta in base al suo stato, per una maggiore sicurezza. Le impronte digitali vengono archiviate localmente per una migliore protezione dei dati. In qualsiasi momento è possibile controllare tramite l'app i registri del dispositivo per monitorare le aperture e chiusure della porta, con dettagli su modalità e utenti."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 199.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 249.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BMQ3B3SC",

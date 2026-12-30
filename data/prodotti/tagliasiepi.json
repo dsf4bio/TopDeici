@@ -9,16 +9,22 @@
     "price": {
       "value": 140.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Corpo in alluminio forgiato ultraleggero. Lame dritte in acciaio al carbonio. [br]Auto lubrificazione vite centrale[br]Bimateriale(gomma-termoplastico)[br]Cromo indurito"
+    ],
+    "priceHistory": [
+      {
+        "value": 140.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -27,9 +33,9 @@
     "title": "BLACK+DECKER Tagliasiepi elettrico, 43,2 cm, con cavo, 3,2 Amp",
     "brand": "Black+Decker",
     "price": {
-      "value": 205.04,
+      "value": 206.76,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -48,8 +54,8 @@
     ],
     "priceHistory": [
       {
-        "value": 205.04,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 206.76,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -63,13 +69,13 @@
     "price": {
       "value": 781.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Nessun gas, emissioni, miscelazione dell'olio o avviamento a strappo",
@@ -77,6 +83,12 @@
       "La manutenzione ridotta riduce i costi operativi e riduce al minimo i tempi di fermo",
       "Makita - Il motore brushless integrato offre fino a 4.000 SPM per un taglio più veloce",
       "Velocità di taglio fino al 50% più elevate a 4000 SPM*"
+    ],
+    "priceHistory": [
+      {
+        "value": 781.72,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -87,7 +99,7 @@
     "price": {
       "value": 65.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -118,7 +130,7 @@
     "priceHistory": [
       {
         "value": 65.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -130,7 +142,7 @@
     "price": {
       "value": 369,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -150,7 +162,7 @@
     "priceHistory": [
       {
         "value": 369,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -162,7 +174,7 @@
     "price": {
       "value": 337.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -178,7 +190,7 @@
     "priceHistory": [
       {
         "value": 337.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -190,7 +202,7 @@
     "price": {
       "value": 125.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -209,14 +221,14 @@
     "priceHistory": [
       {
         "value": 125.54,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "CMCHT810B",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -241,13 +253,13 @@
     "price": {
       "value": 468.41,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 468.41,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -273,13 +285,13 @@
     "price": {
       "value": 154.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 154.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -293,14 +305,14 @@
     "price": {
       "value": 182.75,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 9235,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "salesRank": 9247,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Lama da 600 mm",
@@ -308,7 +320,17 @@
       "Barra di guida in alluminio",
       "Interruttore maniglia anteriore",
       "Indicatore LED"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 182.75,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 197,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0G87VR7F5",
@@ -318,15 +340,15 @@
     "model": "970823501",
     "image": "https://m.media-amazon.com/images/I/31D9P7s-ZtL._SL500_.jpg",
     "price": {
-      "value": 136.87,
+      "value": 116.74,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tagli precisi e finitura liscia: le lame diamantate a doppia azione da 45 cm con taglio laser garantiscono un taglio uniforme di rami fino a 15 mm senza la necessità di passaggi multipli.",
@@ -334,6 +356,12 @@
       "Ridotto sforzo, controllo migliorato: progettato per il comfort, il manico ad anello consente di regolare la presa per un migliore controllo e ridurre lo sforzo durante il taglio di bordi dritti o modellare le curve.",
       "Facile e salvaspazio: un gancio integrato consente di appendere il trimmer saldamente a una parete, mantenendo il capannone o il garage pulito e organizzato.",
       "Pronto quando lo sei: viene fornito con tutto il necessario per iniziare, tra cui una batteria e un caricabatterie."
+    ],
+    "priceHistory": [
+      {
+        "value": 116.74,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -346,19 +374,25 @@
     "price": {
       "value": 202.15,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 84454,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "salesRank": 84662,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Impugnatura avvolgente per una presa confortevole",
       "Durata prolungata: fino a 75 minuti di taglio per carica (con una batteria da 5,0 Ah)",
       "Lame tagliate al laser a doppia azione da 55 cm con distanza di taglio di 19 mm e acciaio temprato per una lunga durata e una nitidezza duratura"
+    ],
+    "priceHistory": [
+      {
+        "value": 202.15,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -371,14 +405,14 @@
     "price": {
       "value": 75.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 1218,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Potenza Brushless 600W Robusta】 Con un motore brushless da 600W e 28500 giri/min, questo tagliasiepi a batteria offre una forza di taglio estrema. Taglia rami spessi senza blocchi, aiutandoti a rifinire siepi e cespugli con prestazioni costanti.",
@@ -386,7 +420,17 @@
       "【Lama di Precisione da 52cm】 Ogni tagliasiepi elettrico richiede lame affilate. La lama da 52 cm in acciaio di alta qualità assicura un taglio netto. Rifinisci grandi aree in meno tempo con un risultato professionale e liscio.",
       "【Doppia Sicurezza per Taglia Siepe】 La sicurezza è fondamentale per ogni taglia siepe. Il funzionamento inizia solo premendo contemporaneamente le impugnature anteriore e posteriore, prevenendo avvii accidentali per la massima protezione.",
       "【Design Ergonomico per Giardino】 Addio cavi con questo taglia siepe giardino a batteria! Il design bilanciato e l'impugnatura ergonomica riducono l'affaticamento, ideale per la cura quotidiana e la sagomatura delle chiome."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 75.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FB9NW189",
@@ -398,14 +442,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 735,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "salesRank": 733,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Lama da 52 cm, con lunghezza di taglio di 45 cm, progettata per un lavoro rapido e confortevole",
@@ -413,7 +457,17 @@
       "Maniglia girevole ergonomica per adattarsi comodamente a qualsiasi attività",
       "Sistema di sicurezza che consente il funzionamento solo quando più interruttori vengono azionati contemporaneamente.",
       "Elevata capacità di taglio per rami di grande diametro, garantendo efficienza."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 46.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01N1Q5I2H",
@@ -425,14 +479,14 @@
     "price": {
       "value": 71.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1120,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "salesRank": 1119,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il 650Watt forte aiuto in giardino con una lunghezza di taglio di 600millimetri e 3.000.Tagli al minuto",
@@ -440,6 +494,12 @@
       "Flash velocemente abgeschalten: coltello stop sotto un secondo e großflächiger protezione mano supplementare; cavo passacavo per utilizzo",
       "Con collezionisti, taglio pratico bene integrato",
       "Consegna inclusa di stabile portapenne per lo stoccaggio e il trasporto e messe in alluminio rab di copertura per l protezione dei coltelli"
+    ],
+    "priceHistory": [
+      {
+        "value": 71.89,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -452,14 +512,14 @@
     "price": {
       "value": 59.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 2536,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "salesRank": 2535,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tagliasiepi leggero e ben bilanciato per tagliare piccole siepi",
@@ -467,7 +527,17 @@
       "Leggerezza, equilibrio e impugnatura ergonomica, per lavorare comodamente in ogni posizione",
       "Barra da 45 cm e spessore di taglio da 16 mm, per tagli di siepi medio-piccole",
       "Dotazione: EasyHedgeCut 45, confezione in cartone"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.85,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 72.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GTQYY22X",
@@ -477,16 +547,16 @@
     "model": "SP-XLLJY-EU",
     "image": "https://m.media-amazon.com/images/I/41ceWOmk0eL._SL500_.jpg",
     "price": {
-      "value": 69.99,
+      "value": 66.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 3908,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "salesRank": 3912,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Taglia siepe giardino a batteria: Stanco di passare ore a tagliare il tuo giardino? Il nostro tagliasiepi a batteria ha un robusto motore in ottone con frequenza di taglio alternativa di 2200 giri/min. Abbinato a lame in acciaio 65Mn a doppia azione da 53 cm, taglia rapidamente rami fino a 16 mm. La doppia azione riduce le vibrazioni, garantendo tagli puliti, precisi e minimizzando l'inceppamento. Ideale per siepi, arbusti, rami fini, piante ornamentali e cespugli: un alleato indispensabile per la manutenzione del giardino",
@@ -494,6 +564,12 @@
       "Tagliasiepi a batteria leggero con impugnatura rotante a 180° senza fili: l'impugnatura rotante a 180° regola liberamente gli angoli, consentendo un accesso senza sforzo a superfici verticali difficili da raggiungere e angoli elevati senza affaticare il corpo. Con un peso di soli 2,53 kg e un'impugnatura ergonomica antiscivolo, riduce significativamente l'affaticamento durante l'uso prolungato, rendendolo facile da maneggiare anche per i principianti e gli utenti più anziani",
       "Kit di protezione multi-sicurezza: il taglia siepi elettrico ricaricabile è dotato di doppio interruttore di sicurezza, necessita pressione simultanea di blocco e interruttore di alimentazione per attivarsi, prevenendo l'attivazione accidentale. Durante il funzionamento, impugnatura ausiliaria garantisce presa sicura, mentre la protezione per le mani protegge dai detriti volanti. Il kit comprende protezione della lama, cacciavite e manuale di istruzioni completo, garantendo protezione completa per la sicurezza operativa e di stoccaggio",
       "Servizio clienti cordiale: SundpeyPRO vanta un team di assistenza clienti dedicato. Se avete domande sul vostro tagliasiepe elettrico o decespugliatori da giardino, non esitate a contattarci. Entro tre anni dall'acquisto, qualora dovessero sorgere problemi di qualità sul tagliasiepe elettrico, avvisateci tempestivamente e provvederemo a organizzare una sostituzione"
+    ],
+    "priceHistory": [
+      {
+        "value": 66.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -506,14 +582,14 @@
     "price": {
       "value": 51.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1120,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "salesRank": 1119,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Distanza fra i denti: 16 mm",
@@ -521,6 +597,12 @@
       "Impugnatura supplementare per una migliore maneggevolezza",
       "Copri lama in alluminio",
       "Ingranaggi in metallo per prestazioni durevoli"
+    ],
+    "priceHistory": [
+      {
+        "value": 51.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -533,21 +615,31 @@
     "price": {
       "value": 124.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 1910,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "salesRank": 1911,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il tagliasiepi telescopico a batteria UniversalHedgePole 18 è ottimo per tagliare siepi alte e di larghezza elevata",
       "Lavoro senza interruzioni e taglio pulito, grazie al sistema elettronico Anti-Blocking",
       "Ottimale autonomia della batteria e massimo sfruttamento dell’energia, grazie alla tecnologia Syneon Chip Bosch",
       "Dotazione: UniversalHedgePole 18, batteria 2.5 A, caricabatteria da 1 ora, confezione in cartone"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 124.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 204.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08W8LD89H",
@@ -559,21 +651,31 @@
     "price": {
       "value": 79.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:05.444Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 274,
-      "checkedAt": "2026-12-30T12:24:05.444Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il tagliasiepi a bastone a batteria Einhell fa parte della serie flessibile e potente Power X-Change di Einhell.",
       "Le lame del tagliasiepi a stelo sono realizzate in acciaio tagliato al laser e diamantato; la lunghezza di taglio massima è di 410 mm con una velocità massima di 1.400 tagli al minuto.",
       "La testa del motore è inclinabile in 7 posizioni e, grazie all’impugnatura principale girevole, garantisce un utilizzo flessibile.",
       "Il robusto ingranaggio metallico del tagliasiepi a bastone a batteria Einhell è progettato per garantire lunga durata."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.4,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.95,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0866BSKN2",
@@ -583,7 +685,7 @@
     "price": {
       "value": 324.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -601,7 +703,7 @@
     "priceHistory": [
       {
         "value": 324.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

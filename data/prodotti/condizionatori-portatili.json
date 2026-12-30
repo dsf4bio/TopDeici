@@ -9,16 +9,22 @@
     "price": {
       "value": 35.01,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:12.352Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:35:12.352Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Condizionatore d'aria portatile (colore: MJSKTGF-02)"
+    ],
+    "priceHistory": [
+      {
+        "value": 35.01,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -31,14 +37,14 @@
     "price": {
       "value": 209,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:12.352Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 40742,
-      "checkedAt": "2026-12-30T12:35:12.352Z"
+      "salesRank": 40794,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il condizionatore d'aria utilizza il gas R-290 e poco inquinante. Il condizionatore d'aria è dotato di un tubo di scarico dell'acqua per poterlo mantenere sempre in funzione. Il filtro dell'aria è in grado di frenare le particelle più grandi dell'aria e ottenere così una qualità superiore.",
@@ -46,7 +52,17 @@
       "Sistema che fornisce un funzionamento più silenzioso e riduce le possibili vibrazioni per creare un maggiore comfort. Dispone di un telecomando per controllare il condizionatore d'aria comodamente da qualsiasi luogo senza doversi avvicinare a esso per modificare le impostazioni. Il display a LED mostra tutte le impostazioni possibili ed evidenzia quelle utilizzate in ogni momento per un facile controllo del condizionatore.",
       "L'aria condizionata dispone di 4 modalità di funzionamento: modalità ventilatore, modalità raffreddamento, modalità deumidificazione e modalità notte. Le 2 velocità del condizionatore d'aria consentono di adattare il suo funzionamento secondo le necessità in ogni momento, bassa o bassa velocità e alta o alta velocità. La sua modalità deumidificazione è in grado di cogliere un massimo di 20 litri al giorno, per un ambiente più sano nella tua casa. Il timer può essere programmato fino a 24 ore.",
       "Le ruote multidirezionali a 360° e le maniglie consentono di spostare l'aria condizionata da una stanza all'altra in modo semplice, comodo e senza sforzo. Include kit di installazione per finestre."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 209,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 279.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GL3HVLZS",
@@ -58,14 +74,14 @@
     "price": {
       "value": 48.44,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:12.352Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 338790,
-      "checkedAt": "2026-12-30T12:35:12.352Z"
+      "salesRank": 340896,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[MOBILITÀ COMODA] Trascina facilmente questa ventola del condizionatore d'aria portatile in qualsiasi posizione comodità di raffreddamento immediata.",
@@ -73,7 +89,17 @@
       "[EFFICIENZA ENERGETICA] Minore consumo energetico rispetto ai tradizionali condizionatori d'aria, risparmiando denaro e riducendo l'impatto ambientale.",
       "[AMICO DELL'AMBIENTE] Utilizza metodi di raffreddamento sicuri ed ecologici, garantendo un'esperienza di raffreddamento e priva di inquinamento.",
       "[DESIGN COMPATTO] Il design raffinato e salvaspazio rende questo piccolo refrigeratore d'aria un elettrodomestico elegante ed essenziale."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 48.44,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 53.11,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HKC5DFWK",
@@ -85,14 +111,14 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:12.352Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 646078,
-      "checkedAt": "2026-12-30T12:35:12.352Z"
+      "salesRank": 648145,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【RAFFRESCATORE D’ARIA E RISCALDATORE PORTATILE PER TUTTO L’ANNO】Questo raffrescatore d’aria e riscaldatore portatile combina un raffrescamento ad acqua da 45 W con un riscaldamento in ceramica PTC da 1.800 W. Tre velocità di raffrescamento e due livelli di riscaldamento consentono di regolare il flusso d’aria in base alle diverse stagioni.",
@@ -100,6 +126,12 @@
       "【OSCILLAZIONE GRANDANGOLARE DI 120°】L’oscillazione a 120° distribuisce il flusso d’aria su un’area più ampia, mentre le tre velocità di raffrescamento permettono di scegliere il livello di ventilazione desiderato. La direzione regolabile del flusso d’aria è adatta ad ambienti condivisi, spazi personali e attività quotidiane.",
       "【RISCALDAMENTO IN CERAMICA PTC DA 1.800 W CON 2 LIVELLI】Attivare il riscaldamento in ceramica PTC quando è necessario un flusso d’aria calda e scegliere tra due livelli di riscaldamento. Il da 1.800 W è progettato per l’uso in ambienti interni come camere da letto, uffici, zone giorno e altri spazi compatibili.",
       "【COMANDI TOUCH, TELECOMANDO E TIMER DA 1–7 ORE】Utilizzare il pannello di controllo touch o il telecomando wireless per regolare l’apparecchio. Il timer da 1 a 7 ore consente di programmare il funzionamento, mentre il filtro integrato aiuta a limitare l’ingresso della polvere nel percorso del flusso d’aria durante l’uso."
+    ],
+    "priceHistory": [
+      {
+        "value": 179.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -112,13 +144,13 @@
     "price": {
       "value": 903.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:12.352Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "checkedAt": "2026-12-30T12:35:12.352Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Fresco d'estate, caldo d'inverno: raffresca con 3,5 kW (12.000 BTU/h) e riscalda con 3,5 kW; inoltre deumidifica fino a 28,8 l/giorno e ventila, per ambienti fino a 47 m² o 117 m³",
@@ -126,6 +158,12 @@
       "Silenzioso in camera e in ufficio: con il compressore all'esterno, l'unità interna lavora a soli 51 dB(A); 5 velocità di ventilazione con modalità Mute e Turbo, e modalità notte automatica",
       "Controllo dallo smartphone: WiFi integrato con l'app Trotec-Assistent per iOS e Android, telecomando e pannello di controllo; timer da 1 a 24 ore e temperatura da 16 a 30 °C a passi di 1 °C",
       "Efficiente e completo: classe energetica A+ in raffrescamento (SEER 5,6), refrigerante R32 e funzionamento con temperatura esterna da -10 °C a 45 °C; inclusi supporto da finestra, guarnizione, tubo di scarico, guaina termica e telecomando"
+    ],
+    "priceHistory": [
+      {
+        "value": 903.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -138,14 +176,14 @@
     "price": {
       "value": 579.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:12.352Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 609617,
-      "checkedAt": "2026-12-30T12:35:12.352Z"
+      "salesRank": 611694,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🔥 # 5 in 1 # Il climatizzatore ha una buona capacità di 12000/14000 BTU. Ci sono 5 modalità di riscaldamento / raffreddamento (16-32°C), deumidificazione (38,4L per giorno), ventola (3 velocità) e modalità notturna (aumenta 1°C all'ora). Con timer per 24 ore e funzionamento silenzioso. È ideale per tutto l'anno.",
@@ -153,6 +191,12 @@
       "🔥 # Controllo intelligente & installazione # Il condizionatore d'aria può essere azionato tramite il pannello a LED e il telecomando. Può essere collegato all'app \"Smart Life\" per un facile controllo a distanza. Forniamo un kit di finestre, un adattatore e un tubo di scarico in modo che possiate collegare il condizionatore d'aria direttamente ad esse. Nota: Guarnizione NON Incluso.",
       "🔥 # Design comodo e sicuro # Ha la protezione da sovraccarico. Il filtro può essere facilmente rimosso e pulito. Grazie al sistema di sbrinamento automatico, e al tubo di drenaggio, il condizionatore d'aria mobile non ti farà più essere disturbato dallo sgocciolamento dell'acqua.",
       "🔥 # Portabile e servizio # Grazie alle 4 ruote girevoli a 360 gradi e le maniglie, può essere mosso in qualsiasi direzione in modo facile e comodo, quindi è perfetto per la casa e l'ufficio. Potete contattarci via e-mail per qualsiasi domanda pre e post vendita e vi risponderemo entro 24 ore lavorative."
+    ],
+    "priceHistory": [
+      {
+        "value": 579.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

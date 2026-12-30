@@ -9,14 +9,14 @@
     "price": {
       "value": 154.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 487,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "salesRank": 486,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Idropulitrice ideale per la pulizia dello sporco resistente presente su superfici domestiche esterne, auto, moto, pavimenti, scale, piscine, utensili e muri",
@@ -24,6 +24,12 @@
       "In dotazione: pistola, lancia e tubo ad alta pressione (6 m); testina a getto rotante, testina a getto regolabile, kit schiumogeno (0,4 l) applicabile alla pistola, spazzola fissa e Patio Cleaner",
       "Avvolgitubo statico con sistema di bloccaggio: dopo l’uso, il tubo ad alta pressione può essere riavvolto facilmente e rimane sempre in ordine nell’apposito vano",
       "Attacco rapido ingresso acqua con filtro ispezionabile che trattiene le impurità e garantisce il perfetto funzionamento dell’idropulitrice"
+    ],
+    "priceHistory": [
+      {
+        "value": 154.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -36,14 +42,14 @@
     "price": {
       "value": 395.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 2935,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "salesRank": 2937,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Prestazioni elevate: Con una pressione fino a 145 bar, la K 5 Comfort Premium Car rimuove lo sporco ostinato in giardino e nelle aree esterne con estrema potenza.",
@@ -51,7 +57,17 @@
       "Con il 2Way!Wash 2-in-1 è possibile dosare il prodotto in modo adeguato e distribuirlo o tramite la macchina e l’ugello Multi Jet oppure tramite l’ugello schiumogeno, che produce più schiuma per una pulizia ancora più profonda.",
       "Car Kit: Include spazzola rotante con inserto Car & Bike, shampoo per auto e panno in microfibra per una cura completa e delicata del veicolo.",
       "Dotazione: Kärcher K 5 Comfort Premium Car, pistola Comfort, lancia Multi Jet, tubo (10 m), detergente RM 626 (1 l), spazzola rotante, panno microfibra, shampoo auto 3-in-1 (1 l)"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 395.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 449.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09T3L346B",
@@ -63,14 +79,14 @@
     "price": {
       "value": 99.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 148,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Per un uso versatile: l'idropulitrice Kärcher K 3 è adatta per pulire, ad esempio, biciclette e moto, attrezzi da giardino, mobili da esterno, recinzioni e sentieri.",
@@ -78,6 +94,12 @@
       "Dotato di pompa assiale a tre pistoni, di valvola di sicurezza e della funzione di arresto del motore e di filtro dell'acqua premontato.",
       "Applicazione dei detergenti: il pratico serbatoio per i detergenti semplifica la loro applicazione durante la pulizia.",
       "La confezione include: l'idropulitrice Kärcher K 3, una pistola ad alta pressione, un tubo flessibile ad alta pressione di 6 metri, una lancia e un ugello rotante."
+    ],
+    "priceHistory": [
+      {
+        "value": 99.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -88,15 +110,15 @@
     "model": "GPW2400",
     "image": "https://m.media-amazon.com/images/I/41XNCO-f2sL._SL500_.jpg",
     "price": {
-      "value": 330.24,
+      "value": 333.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potente pulizia per vialetti, patii e veicoli: offre fino a 2400 PSI e 1,2 GPM, ideale per la pulizia di vialetti, cortili, marciapiedi, ponti, rivestimenti, mobili da esterno e veicoli.",
@@ -104,6 +126,12 @@
       "Sistema di ugelli multiuso per un controllo preciso: include 5 ugelli intercambiabili: 0° per macchie difficili e aree difficili da raggiungere, 15° per la pulizia di calcestruzzo e vialetto, 25° per la pulizia generale su terrazze e ponti, un ugello turbo per lo sporco ostinato e un ugello per sapone per l'applicazione del detergente. La pistola a spruzzo ergonomica e la bacchetta in metallo a connessione rapida consentono un facile cambio dell'ugello.",
       "Tubo flessibile e cavo di alimentazione GFCI da 10,7 m: dotato di un tubo flessibile ad alta pressione per una migliore manovrabilità e un cavo di alimentazione protetto da GFCI da 10,7 m per una portata e una sicurezza estese.",
       "Facilità d'uso: alimentazione portatile completa senza cavi elettrici e include un tubo sifone autoadescato che consente di prelevare acqua da una fonte d'acqua stagnante, serbatoio dell'acqua o collegarlo a un tubo da giardino, dotato di robusta pistola in metallo e tubo intrecciato in acciaio resistente alle pieghe da 25 piedi; punte da 15°, 25° e 40°, oltre a ugelli per sapone e turbo"
+    ],
+    "priceHistory": [
+      {
+        "value": 333.88,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -116,14 +144,14 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 161,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Grande potenza da 1400 W per rimuovere lo sporco più difficile in modo rapido ed efficiente. Massima pressione di 105 bar. Ideale per terrazze, balconi, cortili e cordoli della piscina.",
@@ -131,7 +159,17 @@
       "Pompa HardPump in alluminio per una maggiore affidabilità che consente tempi di utilizzo superiori alle pompe di materiali compositi grazie a una minore fatica. Manico di grandi dimensioni per trasportare l'idropulitrice senza sforzo ed eseguire comodamente le attività che richiedono spostamento.",
       "Raggio d'azione di 9 metri per un uso confortevole e totale libertà di movimento. Filtro anti impurità che aiuta a collegare rapidamente e facilmente il tubo dell'acqua all'idropulitrice.",
       "Collegamento rapido e facile del tubo ad alta pressione e della lancia alla pistola tramite sistema iClick. Trigger con sistema Auto Start-Stop per una maggiore sicurezza e controllo. Protegge il motore e risparmia acqua."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 64.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BRN58RNM",
@@ -141,21 +179,27 @@
     "model": "QRFLSV3-S001X600ML",
     "image": "https://m.media-amazon.com/images/I/41Mt+HzS7yL._SL500_.jpg",
     "price": {
-      "value": 122.77,
+      "value": 124.23,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MJJC Foam Cannon S V3.0 è stato rilasciato di recente. Dotato di tecnologia di schiuma di neve più spessa, rende una schiuma ancora più spessa e cremosa come la schiuma da barba.",
       "Adattatore connettore rapido da 1/4 di pollice incluso. Può essere collegato a \"Karcher PS Series\" che adotta 1/4 di pollice Quick Connect. (K1700, K1700 Cube, K1800PS, K1800PS Cube, K1900PS, K2100PS, K2300PS) Non può essere collegato a Karcher K2, K3, K4, K5 o K7.",
       "✅ 6 aggiornamenti – Nuove funzionalità e funzioni della V3.0 Foam Cannon S. (1) V3.0 Foam Technology: una piccola quantità di sapone dà una schiuma spessa e simile alla crema da barba. (2) Struttura V3.0 – più facile e più liscia per controllare spray a 360 gradi. (3) Tubo di paglia V3.0 – più facile consumare tutto il liquido in bottiglia. (4) Bottiglia V3.0 e tappo – più facile da attaccare bottiglia al corpo Foam Cannon. (5) Collegamento/montaggio MJJC – più facile e veloce da attaccare il montaggio, senza bisogno di colla o nastro PTFE. (6) Nuova bottiglia di stile - meno possibilità di ribaltarsi.",
       "Intervallo di pressione di esercizio: da 1300 psi a 3600 psi; si prega di utilizzare diversi ugelli per orifizio a seconda delle prestazioni di pressione del pulitore ad alta pressione. (Maggiore è la pressione, l'ugello dell'orifizio di diametro maggiore richiesto.) L'ugello dell'orifizio di 1,25 mm (1600-2200psi) è pre-collegato al corpo principale. Se la pressione del pulitore ad alta pressione è 1300-1600 psi, sostituire l'ugello con l'ugello dell'orifizio da 1,1 mm incluso. Se si utilizza con il pulitore ad alta pressione a 2200 psi o superiore, sostituire con un ugello orifizio da 1,35 mm o più grande (venduto separatamente)."
+    ],
+    "priceHistory": [
+      {
+        "value": 124.23,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -164,9 +208,9 @@
     "title": "Westinghouse ePX3100v idropulitrice elettrica, 2100 PSI max 1,76 GPM",
     "brand": "Westinghouse",
     "price": {
-      "value": 203.78,
+      "value": 205.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -185,8 +229,8 @@
     ],
     "priceHistory": [
       {
-        "value": 203.78,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 205.98,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -200,14 +244,14 @@
     "price": {
       "value": 94.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 501,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Idropulitrice a freddo ideale per la pulizia, senza fatica, dello sporco resistente presente su molteplici superfici domestiche esterne e su auto, moto, biciclette",
@@ -215,7 +259,17 @@
       "Accessori inclusi: pistola, lancia e tubo ad alta pressione (6 m); testina a getto rotante, testina a getto regolabile, kit schiumogeno (0,4 l) applicabile alla pistola",
       "Avvolgitubo statico con sistema di bloccaggio: dopo l’uso, il tubo ad alta pressione può essere riavvolto facilmente e rimane sempre in ordine nell’apposito vano",
       "Attacco rapido ingresso acqua con filtro ispezionabile che trattiene le impurità e garantisce il perfetto funzionamento dell’idropulitrice"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 94.79,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 101.55,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B06XRDTQFP",
@@ -225,7 +279,7 @@
     "price": {
       "value": 162.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -259,19 +313,19 @@
     "priceHistory": [
       {
         "value": 162.72,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 189.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "06008A7C00",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 353,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -284,13 +338,13 @@
     "price": {
       "value": 363.82,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Contenuto della confezione: include idropulitrice Kärcher K 5 Classic Home, pistola ad alta pressione, tubo ad alta pressione da 8 m, lancia a spruzzo, blaster per lo sporco, detergente per superfici T 5, \"stone and facade cleaner\" (1 l)",
@@ -298,6 +352,12 @@
       "Pratica e leggera: l'idropulitrice leggera può essere facilmente manovrata utilizzando il manico telescopico in alluminio e si adatta al bagagliaio di un'auto per una maggiore comodità di trasporto",
       "Semplice applicazione del detergente: i detergenti Kärcher possono essere applicati tramite il tubo di aspirazione integrato sul retro del dispositivo",
       "Kit per la casa incluso: il set include il detergente per pietre e facciate e il detergente per superfici T 5, che può essere utilizzato per pulire a fondo superfici come patii o vialetti del giardino"
+    ],
+    "priceHistory": [
+      {
+        "value": 363.82,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -310,14 +370,14 @@
     "price": {
       "value": 149.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 401380,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "salesRank": 401625,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "⚠️ LEGGI: Si prega di verificare di avere un tubo M22-14mm prima dell'acquisto. Gli adattatori maschio hanno una spina con un diametro di 14 mm, non 15 mm. Pertanto, non è compatibile con idropulitrici elettriche di: Sun Joe, AR Blue, Simoniz e altri. Se la rondella richiede un raccordo da 15 mm, l'utilizzo di questo raccordo causerà perdite. Compatibile con tutte le idropulitrici a gas con connettori M22.",
@@ -325,6 +385,12 @@
       "✅ Funzionamento fluido: l'acciaio inossidabile resistente alla corrosione aiuta a garantire un funzionamento regolare dei collegamenti.",
       "✅ Lavorato in acciaio inossidabile: ogni connettore è realizzato in acciaio inossidabile 304 di grado medico, che non arrugginisce e non si ossida.",
       "O-ring aggiornati: realizzati in Viton, una mescola di gomma resistente alle temperature e agli agenti chimici, e molto più robusta rispetto ai tradizionali materiali o-ring."
+    ],
+    "priceHistory": [
+      {
+        "value": 149.81,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -337,13 +403,13 @@
     "price": {
       "value": 222.56,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Idropulitrice elettrica: con una portata massima dell'acqua di 2,5 GPM, questa idropulitrice BULOFE offre una potente pulizia profonda. È efficiente dal punto di vista idrico ed energetico pur mantenendo elevate prestazioni di pulizia, rendendolo ideale per l'uso su auto, vialetti e terrazze, ecc.",
@@ -351,6 +417,12 @@
       "Facile da usare: questa idropulitrice BULOFE presenta un design a doppia ruota, che lo rende facile da spostare. Include anche un meccanismo anti-ribaltamento alla base per un posizionamento stabile. Il suo semplice assemblaggio e la compatibilità con un sistema di alimentazione dell'acqua del rubinetto o del secchio rendono la pulizia più efficiente e conveniente.",
       "Facile da riporre: questa idropulitrice presenta un design di archiviazione monopezzo, completa di un gancio per cavo di alimentazione e un supporto per accessori, in modo che non occupi spazio extra ed è pronta per l'uso ogni volta che ne hai bisogno. Inoltre, il suo design leggero e compatto lo rende facile da riporre in un garage o in un armadio quando non in uso.",
       "Sicuro ed efficiente: l'idropulitrice portatile BULOFE utilizza un flusso d'acqua ad alta pressione per rimuovere lo sporco, risparmiando acqua ed energia fornendo allo stesso tempo una pulizia efficiente. Nota: Prima di avviare la macchina, assicurarsi di eliminare tutta l'aria dal tubo ad alta pressione e dal tubo di ingresso dell'acqua per garantire che la macchina possa fornire un normale flusso d'acqua ad alta pressione."
+    ],
+    "priceHistory": [
+      {
+        "value": 222.56,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -363,14 +435,14 @@
     "price": {
       "value": 155.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 508,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "IDROPULITRICE AR BLUE CLEAN BLACK EDITION: ideata e sviluppata in Italia da Annovi Reverberi S.p.A. con dotazione e design esclusivi.",
@@ -378,7 +450,17 @@
       "SISTEMA DOPPIA VELOCITÀ: possibilità di modulare le prestazioni dell'idropulitrice in base alle diverse esigenze di pulizia, scegliendo tra due modalità: MAX SPEED, indicata per lo sporco più ostinato e per i lavori che richiedono maggiore potenza, e LOW SPEED, ideale per lo sporco più leggero e per gli interventi di pulizia meno impegnativi.",
       "FUNZIONE AUTOADESCANTE: se non è possibile collegarla alla rete idrica, è in grado di aspirare acqua da un serbatoio esterno.",
       "SPEGNIMENTO AUTOMATICO: nel momento in cui si rilascia la leva della pistola l’idropulitrice si arresta (Total Stop System). Il risultato è un risparmio di energia e un aumento della durata della vita della macchina."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 155.66,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 189.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07CXTG7JY",
@@ -388,16 +470,16 @@
     "model": "BXPW1400PE",
     "image": "https://m.media-amazon.com/images/I/31CQZREf2eL._SL500_.jpg",
     "price": {
-      "value": 94.9,
+      "value": 54.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 404,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "salesRank": 403,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Pressione (bar) max. 110; Potenza assorbita (kW) 1,4; Portata (l/h) max. 390; Temperatura di alimentazione (°C) max. 50",
@@ -405,7 +487,17 @@
       "8 accessori agganciabili: Patio Cleaner, spazzola fissa, pistola con sicura, prolunga lancia, cavo ad alta pressione, testina a getto rotante, testina a getto regolabile, kit schiumogeno",
       "Attacco rapido ingresso acqua con filtro ispezionabile che trattiene le impurità e garantisce il perfetto funzionamento dell’idropulitrice",
       "Manico integrato sulla parte superiore della macchina per un trasporto agevolato"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 54.39,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 94.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H2Z5SB57",
@@ -417,14 +509,14 @@
     "price": {
       "value": 179.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 2640,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PRESTAZIONI MODULABILI CON DUAL SPEED SYSTEM: possibilità di adattare le prestazioni dell’idropulitrice alle diverse esigenze di pulizia, scegliendo tra due livelli di potenza: modalità ad alta potenza, ideale per lo sporco più ostinato, e modalità a potenza ridotta, indicata per lo sporco più leggero;",
@@ -432,6 +524,12 @@
       "PRATICA DA MOVIMENTARE E ORDINATA DOPO L’USO: idropulitrice ad acqua fredda dotata di due ruote da 16 cm di diametro, manico ergonomico pieghevole, avvolgitubo statico e supporti posteriori per riporre ordinatamente tutti gli accessori dopo l’uso;",
       "FUNZIONE AUTOADESCANTE: se non è disponibile il collegamento diretto alla rete idrica, è in grado di aspirare acqua da un serbatoio esterno;",
       "TOTAL STOP SYSTEM: spegnimento automatico del motore al rilascio della leva della pistola, per ridurre consumi elettrici e usura della macchina;"
+    ],
+    "priceHistory": [
+      {
+        "value": 179.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -442,7 +540,7 @@
     "price": {
       "value": 97.01,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -472,15 +570,15 @@
     "priceHistory": [
       {
         "value": 97.01,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "06008A7901",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 973,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "salesRank": 972,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -493,18 +591,28 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
       "salesRank": 148,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Kärcher K 3 FJ"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08H23GZMM",
@@ -514,16 +622,16 @@
     "model": "MPX25DTS",
     "image": "https://m.media-amazon.com/images/I/41+0G-eTcdL._SL500_.jpg",
     "price": {
-      "value": 188.91,
+      "value": 181.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 2040,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "salesRank": 2041,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Idropulitrice ad acqua fredda dotata dell’esclusivo Dualtech System che prevede la presenza di 2 gruppi pompa-motore all’interno della macchina. Si può attivare una sola power unit oppure entrambe, ottenendo prestazioni superiori del 50% rispetto ad una tradizionale idropulitrice home&garden",
@@ -531,7 +639,17 @@
       "Attivando la modalità Fast Cleaning (2 POWER UNITS) la portata dell’acqua aumenta fino a 850 l/h (più del doppio di una normale idropulitrice da casa), consentendo di eliminare senza fatica e in meno tempo lo sporco più ostinato da grandi superfici o di pulire pareti verticali fino a 5 m di altezza",
       "In dotazione l’innovativo adattatore TWIN NOZZLE da applicare alla lancia: grazie alla possibilità di collegare ad esso due testine, si raddoppia la superficie lavata, facendo risparmiare fino al 70% del tempo per pulire la stessa area",
       "Dotata di funzione autoadescante: se non è possibile collegarla alla rete idrica, l'idropulitrice è in grado di aspirare acqua da un serbatoio"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 181.3,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 209.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B06XQJMZFK",
@@ -541,7 +659,7 @@
     "price": {
       "value": 128.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -572,7 +690,7 @@
     "priceHistory": [
       {
         "value": 128.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "Aquatak Hydrocleaner 06008A7A00",
@@ -580,7 +698,7 @@
       "minStars": 4,
       "reviewSortRank": 18,
       "salesRank": 353,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -593,14 +711,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
       "salesRank": 2834,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potenza: Con una potenza di 1600 W e una pressione di 130 bar, l'apparecchio è perfetto per rimuovere efficacemente lo sporco ostinato da superfici come veicoli, terrazze o mobili da giardino.",
@@ -608,7 +726,17 @@
       "Pompa: La pompa in alluminio di alta qualità dell'idropulitrice garantisce durata e prestazioni. Grazie al suo design robusto, è resistente all'usura e offre prestazioni di pulizia sempre elevate, anche in caso di uso intenso.",
       "Funzione Auto-stop: Grazie alla funzione auto-stop, l'idropulitrice funziona solo quando lo si desidera. Quando si rilascia il grilletto della pistola, il motore si spegne automaticamente e interrompe il flusso d'acqua. In questo modo si risparmia acqua, energia e tempo.",
       "Accessori versatili: L'idropulitrice Lehmann Jukon viene fornita con un'ampia gamma di accessori che consentono una pulizia flessibile ed efficace."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01AUL92AC",
@@ -620,14 +748,14 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 6107,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "salesRank": 6119,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Con il diffusore detergente in dotazione a ONE 120 è possibile disinfettare tutte le superfici esterne, semplicemente aggiungendo il prodotto disinfettante scelto",
@@ -635,7 +763,17 @@
       "Compatta, potente e leggera; facilmente trasportabile ovunque necessario e riponibile anche in spazi ridotti",
       "Accessori compresi: pistola con attacco rapido, tubo ad alta pressione da 3 metri, lancia ad alta pressione, diffusore detergente/disinfettante",
       "Servizio post vendita con presa e riconsegna a domicilio su tutto il territorio nazionale"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 84.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HKNKK7S6",
@@ -647,14 +785,14 @@
     "price": {
       "value": 179.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
       "salesRank": 2264,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "La Galaxy più potente della gamma: Grazie a 180 bar di pressione massima, 510 l/h di portata massima e 2500 W di potenza, rimuove rapidamente sporco ostinato, incrostazioni e residui difficili con il minimo sforzo.",
@@ -662,7 +800,17 @@
       "Dotazione completa per ogni tipo di pulizia: Include spazzola rotante, spazzola fissa e lavapatio ad ampia copertura per adattarsi a superfici, materiali e livelli di sporco differenti.",
       "Più praticità, più comfort d'utilizzo: L'ugello Variojet permette di regolare il getto in base alla superficie, l'ugello Turbo aumenta la forza pulente contro le incrostazioni e l'avvolgitubo mantiene sempre la macchina ordinata dopo l'uso.",
       "Azienda italiana e assistenza capillare: Lavor è un'azienda italiana specializzata nelle soluzioni per la pulizia. Inoltre, offre assistenza post-vendita con presa e riconsegna a domicilio in tutta Italia."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 179.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C3RJ3F1R",
@@ -672,7 +820,7 @@
     "price": {
       "value": 159.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -705,19 +853,19 @@
     "priceHistory": [
       {
         "value": 159.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 169.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "ARXP BOX4 180DSS",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 1194,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "salesRank": 1193,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -730,14 +878,14 @@
     "price": {
       "value": 61.74,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:47.698Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 23,
       "salesRank": 219,
-      "checkedAt": "2026-12-30T12:23:47.698Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Motore Brushless Avanzato per una Potenza Superiore】Dotato di un motore brushless ad alta efficienza, questo idropulitore supera i motori tradizionali a spazzole, offrendo più potenza, una durata maggiore e una minore manutenzione. Il design brushless riduce l'attrito e l'usura, garantendo un funzionamento più fluido e una maggiore affidabilità. Con una pressione massima di 1160 PSI e un assorbimento d'acqua di 500L/H, affronta facilmente i compiti di pulizia più impegnativi con straordinaria efficienza.",
@@ -745,7 +893,17 @@
       "【Libertà di Pulire, Senza Confini】Scordati i limiti! Che tu sia in un appartamento senza balcone o in una villa con giardino, la tua energia non ha più freni. Collega la tua idropulitrice al rubinetto o immergila in un semplice secchio: la potenza e la comodità sono finalmente tue, pronte per seguirti ovunque, in piena libertà. Perché la pulizia perfetta non deve avere ostacoli.",
       "【Fino a 70 Minuti di Pulizia Senza Fili】Dotata di due batterie da 4000mAh e motore brushless ad alta efficienza, questa idropulitrice offre un'autonomia eccezionale: da 50 a 70 minuti a seconda del livello di pressione scelto. Passa dal interno all'esterno, dal giardino all'auto, senza mai cercare una presa. La libertà di pulire ovunque, senza limiti.",
       "【Ugello Spray 6-in-1 Versatile】Questo idropulitore cordless è dotato di un ugello spray 6-in-1, che consente di passare facilmente tra sei modalità con una semplice rotazione. Scegli tra angoli di 0°, 15°, 25° e 40°, e le modalità schiuma e nebbia, per affrontare ogni lavoro di pulizia. Che tu stia rimuovendo lo sporco dalle superfici dure o risciacquando le piante, l'ugello flessibile ti offre il controllo sull'intensità e sulla copertur. Nota: quando si cambia modalità, spegnere l'idropulitrice senza fili."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 61.74,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07JGZT1FJ",
@@ -755,7 +913,7 @@
     "price": {
       "value": 251.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -787,7 +945,7 @@
     "priceHistory": [
       {
         "value": 251.05,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -799,7 +957,7 @@
     "price": {
       "value": 127.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -830,7 +988,7 @@
     "priceHistory": [
       {
         "value": 127.95,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -842,7 +1000,7 @@
     "price": {
       "value": 239.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -873,7 +1031,7 @@
     "priceHistory": [
       {
         "value": 239.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -883,9 +1041,9 @@
     "title": "Greenworks Idropulitrice da 1800 PSI 1,2 GPM (telaio aperto)",
     "brand": "Greenworks",
     "price": {
-      "value": 262.22,
+      "value": 265.02,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -902,8 +1060,8 @@
     ],
     "priceHistory": [
       {
-        "value": 262.22,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 265.02,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

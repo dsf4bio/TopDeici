@@ -9,14 +9,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 282,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Regolabarba uomo PRO King C. Gillette con selettore di precisione dotato di 40 impostazioni di lunghezza",
@@ -24,6 +24,12 @@
       "80 minuti di rasatura con una ricarica completa",
       "Pulizia facile sotto l’acqua, completamente lavabile",
       "1 rasoio elettrico barba uomo, 2 pettini regolatori di lunghezza, 1 pennello per realizzare lo stile che desideri"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -36,14 +42,14 @@
     "price": {
       "value": 42.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 1419,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tecnologia OneBlade: la lama dai movimenti estremamente rapidi (12.000 al minuto) è efficace anche sui peli più lunghi; il doppio sistema di protezione, costituito da un rivestimento scorrevole e punte arrotondate, rende la rasatura più semplice e confortevole",
@@ -51,7 +57,17 @@
       "Progettato per tagliare la barba, non la pelle: rifinisci la barba a una lunghezza uniforme con il pettine 5 in 1 (1-5 mm); crea contorni perfetti grazie alla lama a doppia direzione di taglio e radi facilmente i peli di qualsiasi lunghezza",
       "Grooming semplice ovunque: può essere utilizzato sotto la doccia e su pelle asciutta o bagnata con una batteria da 60 minuti, con ricarica USB e una'impugnatura compatta che lo rende il compagno di viaggio perfetto. Per ricaricare il prodotto, utilizzare esclusivamente un adattatore USB certificato con connettore di tipo A e uscita nominale di 5 V, ≥ 1 A.",
       "Non si smussa facilmente: lama in acciaio inossidabile che dura fino a 4 mesi di utilizzo per mantenere una sensazione di freschezza; quando è il momento di una nuova lama, sul blade viene visualizzata un'icona di rimozione"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 42.1,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 54.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DCFP3Z14",
@@ -63,14 +79,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 21,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tecnologia OneBlade: la lama dai movimenti estremamente rapidi (12.000 al minuto) è efficace anche sui peli più lunghi. Il doppio sistema di protezione, costituito da un rivestimento scorrevole e punte arrotondate, rende la rasatura più semplice e confortevole",
@@ -78,7 +94,17 @@
       "Progettato per tagliare la barba, non la pelle: rifinisci la barba a una lunghezza uniforme con i 3 pettini per barba ispida (1, 3, 5 mm). Crea contorni perfetti grazie alla lama a doppia direzione di taglio e radi facilmente i peli di qualsiasi lunghezza",
       "Rasoio elettrico impermeabile al 100% per una rasatura semplice ovunque: utilizzabile su pelle asciutta o bagnata e sotto la doccia; la batteria NiMH da 45 minuti e l'impugnatura compatta lo rendono il compagno di viaggio perfetto",
       "Non si smussa facilmente: lama in acciaio inossidabile che dura fino a 4 mesi, per mantenere una sensazione di freschezza; sulla lama compare un'icona di rimozione quando è il momento di sostituirla"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F725KDWK",
@@ -90,14 +116,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 1433,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "salesRank": 1432,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Lame autoaffilanti con punte arrotondate progettate per essere delicate sulla pelle, rimanendo sempre affilate senza bisogno di lubrificazione; le lame non corrosive facilitano anche la pulizia",
@@ -105,7 +131,17 @@
       "Regolabarba da uomo con innovativo sistema Lift&Trim: un pettine che solleva e indirizza i peli verso la lama per una rifinitura uniforme, precisa, efficiente e delicata.",
       "Rasoio 100% impermeabile per una pulizia quotidiana semplice e completa, l'impugnatura ergonomica assicura massimo controllo e comfort durante la rifinitura",
       "La comoda custodia morbida permette di tenere tutti gli accessori in ordine, a casa o in viaggio."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CG6TB95V",
@@ -114,9 +150,9 @@
     "brand": "Philips",
     "image": "https://m.media-amazon.com/images/I/41GxRIQOEBL._SL500_.jpg",
     "price": {
-      "value": 73.19,
+      "value": 70.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -147,8 +183,8 @@
     ],
     "priceHistory": [
       {
-        "value": 73.19,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 70.19,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -160,7 +196,7 @@
     "price": {
       "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -191,12 +227,12 @@
     "priceHistory": [
       {
         "value": 55.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 84.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -207,7 +243,7 @@
     "price": {
       "value": 40.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -241,12 +277,12 @@
     "priceHistory": [
       {
         "value": 40.3,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 64.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -257,7 +293,7 @@
     "price": {
       "value": 29.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -292,7 +328,7 @@
     "priceHistory": [
       {
         "value": 29.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -306,14 +342,14 @@
     "price": {
       "value": 109.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 2060,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "salesRank": 2061,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PRECISIONE PROFESSIONALE E 100% CONTROLLO: il miglior regolabarba uomo di Braun, ti permette di tagliare, radere, rifinire e curare i dettagli con strumenti da barbiere di alta qualità per linee perfette, sfumature morbide e finiture uniformi",
@@ -321,7 +357,17 @@
       "PERFETTO AD OGNI PASSATA: regola anche i peli più ostinati con la lama ultra affilata ProBlade a vita e ottieni linee perfette con la testina PrecisionShave",
       "MASSIMA PRECISIONE: mantieni il pieno controllo grazie al blocco e al selettore di precisione con 52 impostazioni di lunghezza a intervalli di 0,25 mm",
       "COSTRUITO PER DURARE: tagliacapelli uomo 100% impermeabile con batteria Li-Ion di lunga durata e fino a 180 minuti di utilizzo senza fili"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 109.97,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 179.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DQWW7LNZ",
@@ -331,7 +377,7 @@
     "price": {
       "value": 42.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -366,19 +412,19 @@
     "priceHistory": [
       {
         "value": 42.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "7500435245029",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 470,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -389,7 +435,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -420,19 +466,19 @@
     "priceHistory": [
       {
         "value": 49.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 74.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "7500435244947",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 1383,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "salesRank": 1384,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -445,14 +491,14 @@
     "price": {
       "value": 54.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 4090,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Le lame in metallo autoaffilanti offrono maggiore resistenza per la massima precisione, rimanendo sempre affilate senza bisogno di lubrificazione; queste lame non corrosive facilitano anche la pulizia",
@@ -460,7 +506,17 @@
       "Regolabarba con innovativo raccoglitore che cattura in modo efficiente fino all'80% dei peli tagliati¹, riducendo il fastidio durante la rasatura",
       "Tecnologia BeardSense: il rasoio analizza la densità della barba 125 volte al secondo e aumenta la potenza esattamente quando serve per affrontare anche le barbe folte, molto folte o lunghe",
       "Il rifinitore di precisione ad aggancio assicura massima definizione, per un look impeccabile. I pettini per sfumatura creano sfumature su entrambi i lati della barba per un risultato impeccabile"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 54.72,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DQWHKHN2",
@@ -470,16 +526,16 @@
     "model": "7500435244824",
     "image": "https://m.media-amazon.com/images/I/41-+QFPawjL._SL500_.jpg",
     "price": {
-      "value": 153.21,
+      "value": 153.55,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 3417,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PRECISIONE PROFESSIONALE E 100% CONTROLLO: il miglior regolabarba uomo di Braun, ti permette di tagliare, radere, rifinire e curare i dettagli con strumenti da barbiere di alta qualità per linee perfette, sfumature morbide e finiture uniformi",
@@ -487,6 +543,12 @@
       "PERFETTO AD OGNI PASSATA: regola anche i peli più ostinati con la lama ultra affilata ProBlade a vita e ottieni linee perfette con la testina PrecisionShave",
       "MASSIMA PRECISIONE: mantieni il pieno controllo grazie al blocco e al selettore di precisione con 52 impostazioni di lunghezza a intervalli di 0,25 mm",
       "COSTRUITO PER DURARE: tagliacapelli uomo 100% impermeabile con batteria Li-Ion di lunga durata e fino a 180 minuti di utilizzo senza fili"
+    ],
+    "priceHistory": [
+      {
+        "value": 153.55,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -499,14 +561,14 @@
     "price": {
       "value": 48.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 4821,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "salesRank": 4825,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Le lame in metallo autoaffilanti offrono maggiore resistenza per la massima precisione, rimanendo sempre affilate senza bisogno di lubrificazione; le lame non corrosive facilitano anche la pulizia",
@@ -514,7 +576,17 @@
       "Styler per barba dotato di manopola di precisione con 40 impostazioni: basta ruotare la rotella dello zoom con incrementi di 0,2 mm per modellare la barba esattamente alla lunghezza desiderata.",
       "Tecnologia BeardSense: il rasoio analizza la densità della barba 125 volte al secondo e aumenta la potenza esattamente quando serve per affrontare anche barbe folte, molto folte o lunghe.",
       "Regolabarba da uomo con innovativo sistema Lift & Trim: un pettine che solleva e indirizza i peli verso la lama per una rifinitura uniforme, precisa, efficiente e delicata."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 48.77,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B000OS72Y0",
@@ -526,14 +598,14 @@
     "price": {
       "value": 25.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:24.640Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 8334,
-      "checkedAt": "2026-12-30T12:25:24.640Z"
+      "salesRank": 8339,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LAME IN CERAMICA – Rivestimento ceramico per una regolazione controllata della barba; lame autoaffilanti progettate per mantenere la capacità di taglio.",
@@ -541,7 +613,17 @@
       "RIFINITORE A SCOMPARSA – Il trimmer integrato aiuta a definire basette, baffi e contorni, senza cambiare apparecchio.",
       "RETE O BATTERIA – Fino a 40 minuti di autonomia senza filo; utilizzabile anche collegato alla presa per proseguire la rifinitura.",
       "PRATICO DA IMPUGNARE – Design ergonomico con superficie opaca, testina removibile e indicatore di ricarica per una manutenzione ordinata."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.17,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 29.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F3BPSCL6",
@@ -552,7 +634,7 @@
     "price": {
       "value": 44.83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -571,12 +653,12 @@
     "priceHistory": [
       {
         "value": 44.83,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 49.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {

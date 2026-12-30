@@ -7,7 +7,7 @@
     "price": {
       "value": 1138.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -27,15 +27,15 @@
     "priceHistory": [
       {
         "value": 1138.95,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "4728C006",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 658277,
-      "checkedAt": "2026-12-30T12:15:09.918Z"
+      "salesRank": 659257,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -48,14 +48,14 @@
     "price": {
       "value": 859.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 12667,
-      "checkedAt": "2026-12-30T12:15:09.918Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sensore APS-C X-Trans CMOS 4 (BSI) da 26MP, con X-Processor 5 HIGH SPEED, scatto a raffica 8fps (MS), 20fps (ES no-crop), 30fps (ES crop1.25x)",
@@ -63,6 +63,12 @@
       "Filmati 6.2K OPEN-GATE 30p, 4K/4KDCI 60p, HIGH SPEED FHD 240p, codec H.265 10bit 4:2:2 (ProResRAW e BRAW 12bit su HDMI)",
       "Mirino elettronico EVF 2.36MP e schermo LCD 3\" Touch 1,62M orientabile 2 way-tilt, funzione Webcam 4K, batteria NP-W126S, 425 scatti (CIPA)",
       "Solo corpo"
+    ],
+    "priceHistory": [
+      {
+        "value": 859.89,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -73,7 +79,7 @@
     "price": {
       "value": 1149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -106,7 +112,7 @@
     "priceHistory": [
       {
         "value": 1149,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -118,7 +124,7 @@
     "price": {
       "value": 469.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -149,19 +155,19 @@
     "priceHistory": [
       {
         "value": 469.81,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 739.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "6052C013",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 3620,
-      "checkedAt": "2026-12-30T12:15:09.918Z"
+      "salesRank": 3622,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -174,14 +180,14 @@
     "price": {
       "value": 1949,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 26032,
-      "checkedAt": "2026-12-30T12:15:09.918Z"
+      "salesRank": 26031,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Fotocamera Mirrorless Full Frame Professionale – La Canon EOS R6 Mark II è una fotocamera mirrorless full frame progettata per i creatori ibridi, capace di offrire qualità d’immagine straordinaria e velocità sia per la fotografia che per i video.",
@@ -189,7 +195,17 @@
       "Avanzato Dual Pixel CMOS AF II – Goditi un autofocus intelligente con riconoscimento dei soggetti basato su deep learning, in grado di seguire persone, animali e veicoli. Offre risultati rapidi e precisi in una fotocamera full frame progettata anche per scatti in condizioni di bassa luminosità.",
       "Video Cinematici 4K e 6K RAW – Registra in 4K 60p oversampled o in 6K RAW a pieno formato. La Canon EOS R6 Mark II è la fotocamera 4K ideale per vlogging e streaming, pensata per i creatori che cercano la massima qualità video.",
       "Connettività smart per creatori – Questa fotocamera con Wi-Fi e Bluetooth rende la condivisione immediata. Usala come fotocamera per streaming o webcam con supporto plug-and-play UVC: la scelta ideale per i creatori che vogliono scattare e condividere ovunque. + 2x Batterie ( Kit Batteria Aggiuntiva)"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 1949,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 2059,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09JZT6YK5",
@@ -209,18 +225,18 @@
     "price": {
       "value": 1749,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 1749,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 1868.88,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -231,7 +247,7 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -262,7 +278,7 @@
     "priceHistory": [
       {
         "value": 699,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -274,7 +290,7 @@
     "price": {
       "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -309,7 +325,7 @@
     "priceHistory": [
       {
         "value": 1299,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -323,14 +339,14 @@
     "price": {
       "value": 649,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 17082,
-      "checkedAt": "2026-12-30T12:15:09.918Z"
+      "salesRank": 17079,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "AUTOFOCUS VELOCE E PRECISO: sfrutta l'AF in 0,02s, Real Time Eye AF e Real Time Tracking per mantenere il tuo soggetto a fuoco in ogni situazione",
@@ -338,7 +354,17 @@
       "CATTURA I MOMENTI DECISIVI: Fino a 11fps in scatto continuo con AF/AE tracking",
       "CATTURA I SOGGETTI DA DIVERSE ANGOLAZIONI: fotografa il tuo soggetto con semplicità scattando da diverse angolazioni grazie al monitor touch ribaltabile",
       "IDEALE PER: chi vuole un'ottica compatta per tutti i giorni (Sony 16-50mm)"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 649,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 999,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DP5D8657",
@@ -350,14 +376,14 @@
     "price": {
       "value": 1315.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 18733,
-      "checkedAt": "2026-12-30T12:15:09.918Z"
+      "salesRank": 18726,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Compattezza e prestazioni: amplia le tue possibilità creative con la Nikon Z50II, che unisce potenza di elaborazione delle immagini a un’interfaccia intuitiva; che si tratti di foto, video, vlog o streaming live, esprimi al meglio la tua creatività. Garanzia Estesa Nital V.I.P. – acquistando da Nikon Store Amazon Italia ricevi 6 anni di garanzia totale su fotocamere mirrorless Z e obiettivi NIKKOR Z: un'estensione gratuita esclusiva Nital che protegge il tuo investimento nel tempo. Estensione valida solo su prodotti nuovi. Non applicabile all'usato",
@@ -365,7 +391,17 @@
       "Fatti ispirare dai colori con Nikon Imaging Cloud: connetti la tua Z50II a Nikon Imaging Cloud e scarica fino a nove esclusivi profili di imaging direttamente sulla tua fotocamera mirrorless, visualizzabili come profili Picture Control",
       "AF avanzato con rilevamento degli oggetti: grazie alla messa a fuoco automatica avanzata, effettuare riprese perfette è un gioco da ragazzi; anche se la scena è retroilluminata o devi catturare piccoli soggetti su sfondi complessi",
       "NIKKOR Z DX 16-50mm f/3.5-6.3 VR: grazie alla sua versatile lunghezza focale (24-75 mm equivalenti), questo zoom grandangolare dalla messa a fuoco rapida e precisa è l’obiettivo ideale per immortalare qualsiasi situazione attiri la tua attenzione; perfetto sia per le esperienze quotidiane che per quelle straordinarie, l’obiettivo ti permette di catturare foto e video straordinariamente nitidi"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 1315.05,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 1399,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BV6TXW8W",
@@ -377,14 +413,14 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 14541,
-      "checkedAt": "2026-12-30T12:15:09.918Z"
+      "salesRank": 14539,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "COMPATIBILE CON OBIETTIVI RF: inclusi RF-S 55-210mm, RF 100-400mm e RF 75-300mm – ideali per fauna selvatica, viaggi e fotografia quotidiana – scopri di più nel Canon Brand Store",
@@ -392,7 +428,17 @@
       "LEGGERA E COMPATTA: con un peso di soli 461 g(2), questa fotocamera mirrorless full frame EOS R8 è perfetta per creatori di contenuti, viaggiatori e fotografi di eventi in cerca di una maggiore mobilità.",
       "MESSA A FUOCO INTELLIGENTE: Goditi una messa a fuoco nitida anche in condizioni di scarsa illuminazione o per scene dinamiche con l'avanzato Dual Pixel CMOS AF II, che riconosce i soggetti anche vicino ai bordi dell’inquadratura (3) e continua a tracciare anche se escono brevemente dal campo visivo.",
       "MACCHINA FOTOGRAFICA WIFI BLUETOOTH: grazie al Wi-Fi integrato e Bluetooth 4.2 \"sempre attivo\" puoi condividere facilmente i contenuti, utilizzare il controllo remoto o usarla come webcam. Inoltre, puoi connettere questa macchina fotografica professionale al tuo smartphone, caricare o elaborare RAW direttamente su cloud utilizzando una connessione USB-C diretta."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 699,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 731.96,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DJC2HXF9",
@@ -404,14 +450,14 @@
     "price": {
       "value": 888,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 10924,
-      "checkedAt": "2026-12-30T12:15:09.918Z"
+      "salesRank": 10928,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sensore APS-C X-Trans CMOS 4 (BSI) da 26MP, con X-Processor 5 HIGH SPEED",
@@ -419,7 +465,17 @@
       "Face/Eye AF, rilevamento oggetti AI \"Deep Learning\" (Animali/ Uccelli/ Automobili/ Motocicli & biciclette/ Aerei/ Treni)",
       "Filmati 6.2K OPEN-GATE 30p, 4K/4KDCI 60p, internal recording: H.265 10bit 4:2:2. (ProResRAW e BRAW 12bit su HDMI)",
       "Filmati HIGH SPEED FHD 240p, funzione Webcam 4K, Modalità Vlog, adatta a SNS (low bitrate 25/8Mbps & Full HD 9:16 verticale)"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 888,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 1049.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GHSRSM6P",
@@ -431,14 +487,14 @@
     "price": {
       "value": 132.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 338160,
-      "checkedAt": "2026-12-30T12:15:09.918Z"
+      "salesRank": 339041,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Praktica – Combinando oltre 70 anni di eccellenza ottica con innovazione moderna. Affidabile dal 1949, con assistenza clienti con sede nel Regno Unito per la massima tranquillità",
@@ -446,6 +502,12 @@
       "Fotocamera anteriore e posteriore – perfetta per selfie o scatti di gruppo",
       "Registrazione video 4K Ultra HD – cattura la vita con dettagli cinematografici",
       "Zoom digitale 16x: avvicinati all'azione"
+    ],
+    "priceHistory": [
+      {
+        "value": 132.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {

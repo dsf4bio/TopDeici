@@ -9,14 +9,14 @@
     "price": {
       "value": 238.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 201,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "salesRank": 200,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SSD 990 PRO offre una velocità di lettura fino a 7.450 MB/s, e fino a 6.900 MB/s in scrittura.",
@@ -24,7 +24,17 @@
       "Fino a 4 TB di spazio per accelerare le velocità di caricamento e download del gioco, riducendo al minimo i tempi di attesa.",
       "Il dissipatore di calore regola la temperatura del chip NAND, mentre la tecnologia Dynamic Thermal Guard mantiene livelli di temperatura ottimali.",
       "Contenuto: 1x Samsung 990 PRO (MZ-V9P1T0BW) M.2 1000 GB PCI Express 4.0 V-NAND MLC NVMe"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 238.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 359.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08TJ2649W",
@@ -36,14 +46,14 @@
     "price": {
       "value": 347.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 7549,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "salesRank": 7538,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tecnologia 1.NVMe PCIe 3.0",
@@ -51,6 +61,12 @@
       "Protezione termica dinamica",
       "M.2 piccolo fattore di forma",
       "Luce di velocità inclusa"
+    ],
+    "priceHistory": [
+      {
+        "value": 347.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -63,14 +79,14 @@
     "price": {
       "value": 469.2,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 38337,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "salesRank": 38602,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Migliora le prestazioni di archiviazione sulla PS5 con la tecnologia Gen4: aumenta la capacità di archiviazione della tua PS5 con un'unità SSD PCIe Gen4 x 4, che raggiunge fino a 7.100 MB/sec.",
@@ -78,6 +94,12 @@
       "Più spazio per i tuoi giochi: aumenta la capacità di archiviazione della tua console aggiungendo 500 GB, 1 TB, 2 TB o fino a 4 TB di spazio per soddisfare le esigenze della tua libreria di giochi.",
       "Esperienza gaming più veloce: MP600 PRO LPX supera di gran lunga i requisiti relativi alle prestazioni necessari per installare un'unità M.2 in una PS5, caricando i giochi più pesanti direttamente.",
       "Dissipatore di calore preinstallato a basso profilo in alluminio: disperde il calore e riduce il throttling, assicurando prestazioni elevate e costanti nel tempo all'unità SSD subito dopo."
+    ],
+    "priceHistory": [
+      {
+        "value": 469.2,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -87,17 +109,11 @@
     "brand": "Kingston",
     "model": "SNV3S/1000G",
     "image": "https://m.media-amazon.com/images/I/41jo8xhgyfL._SL500_.jpg",
-    "price": {
-      "value": 157.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 224,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "salesRank": 223,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Prestazioni di livello Gen 4x4 NVMe PCIe, upgrade del sistema con velocità in lettura/scrittura fino a 6.000/5.000MB/s¹",
@@ -114,16 +130,16 @@
     "model": "MZ-V7S1T0BW",
     "image": "https://m.media-amazon.com/images/I/41p4Hqb1bTL._SL500_.jpg",
     "price": {
-      "value": 352,
+      "value": 447.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 40169,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "salesRank": 40433,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SSD 970 EVO PLUS offre una Lettura casuale (4 KB, QD32) Fino a 250.000 IOPS* Le prestazioni possono variare in base all'hardware e alla configurazione del sistema",
@@ -131,6 +147,12 @@
       "Fino a 2 TB di spazio per garantire prestazioni elevate a lungo termine, navigazione in Internet e tempi di rendering accelerati.",
       "Intelligent Turbo Write: accelera la velocità di scrittura. Software Samsung Magician 6: gestisce la tua unità con una serie di strumenti utili per aiutarti a stare al passo con gli ultimi aggiornamenti, monitorare la salute e lo stato dell'unità",
       "Contenuto: 1x Samsung 970 EVO PLUS (MZ-V7S1t0BW) da 1 TB"
+    ],
+    "priceHistory": [
+      {
+        "value": 447.22,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -143,14 +165,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 328,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Velocità di lettura incredibili: Con l'SSD FA100 M.2, goditi velocità di lettura fino a 3500 Mo/s, grazie alla NAND 3D di alta qualità, alla lettura e scrittura HMB e alla cache SLC a simulazione dinamica. Ideale per aumentare l'efficienza del lavoro e ottenere prestazioni di gioco eccezionali.",
@@ -158,7 +180,17 @@
       "Consumo di energia estremamente basso: l'SSD FA100 M.2 supporta il moderno stato di standby e la gestione dinamica dell'alimentazione, con un consumo di soli 3,96 W. Ideale per ridurre il consumo di energia dei laptop con una durata della batteria più lunga.",
       "Prestazioni migliorate: Migliora notevolmente l'efficienza del flusso di lavoro e le esperienze di gioco grazie alla sua tecnologia di punta e alla sua costruzione robusta, il che lo rende l'ideale per qualsiasi applicazione che richiede un alto throughput.",
       "Garanzia limitata di 5 anni: Con l'SSD FA100 M.2 da 256 GB, puoi stare tranquillo con una garanzia limitata di 5 anni e un'allocazione di dati scritti fino a 150 TBW."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 94.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HK87PDH7",
@@ -170,14 +202,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 165,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "salesRank": 164,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Flusso dati fluido: Alte prestazioni, con velocità di lettura/scrittura sequenziale fino a 6.400/2.900 MB/s, che garantiscono velocità di trasferimento fulminee che eliminano il ritardo e migliorano la reattività",
@@ -185,6 +217,12 @@
       "Tecnologia NAND 3D avanzata: La NAND 3D di alta qualità vanta affidabilità e resistenza. Questa tecnologia SSD Gen4 NVMe assicura una maggiore resistenza per applicazioni impegnative",
       "Gestione efficiente dell'alimentazione: Con una buona gestione dell'alimentazione, è possibile controllare in modo intelligente il consumo energetico in base al carico",
       "Compatibile con PS5: Compatibile con PC, laptop e PS5"
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -197,14 +235,14 @@
     "price": {
       "value": 460.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 44056,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "salesRank": 44319,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Velocità di lettura sequenziale fino a 550 MB/s e velocità di scrittura sequenziale fino a 520 MB/s",
@@ -212,6 +250,12 @@
       "Fattore di forma 2.5 pollici, ottimo sia per computer portatili che fissi",
       "Capacità disponibile: fino a 4 TB",
       "Progettato per PC e laptop tradizionali per uso personale, di gioco e aziendale"
+    ],
+    "priceHistory": [
+      {
+        "value": 460.3,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -224,14 +268,14 @@
     "price": {
       "value": 239.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 473,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "salesRank": 474,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SSD interno progettato per appassionati di gaming e professionisti, Perfetto per montare video in 4K, generare contenuti con l’AI, creare elaborazioni grafiche in 3D e per il gaming più estremo",
@@ -239,7 +283,17 @@
       "Capacità e compatibilità eccezionali: spazio di archiviazione da 1TB, Compatibile con PC, laptop e Playstation 5",
       "Software Samsung Magician: protegge i tuoi dati più importanti e monitora lo stato del drive, permettendo la massima efficienza del tuo SSD",
       "Contenuto: 1x Samsung Memorie MZ-VAP1T0BW 9100 PRO SSD Interno da 1TB, Colore: Nero, Dimensioni (LxAxP): 80.15 x 22.15 x 2.38 mm"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 239.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 379.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07MTQTNVR",
@@ -251,14 +305,14 @@
     "price": {
       "value": 467.11,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 230322,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "salesRank": 230558,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Interfaccia M.2 PCIe Gen3 x4.",
@@ -266,6 +320,12 @@
       "Supporta Gestione Energetica per APST / ASPM / L1.2.",
       "Supporta comandi SMART e TRIM. Supporta interfaccia ONFi 2.3, ONFi 3.0, ONFi 3.2 e ONFi 4.0",
       "Con tutti gli SSD Sabrent si riceve gratuitamente il software Acronis True Image per Sabrent per una facile Clonazione. Per chi necessita di una specifica dimensione dei settori per clonare altri SSD esistenti: una nuova utility rilasciata da Sabrent permette agli utenti di riformattare il drive Rocket e scegliere liberamente la dimensione dei settori tra 512 byte e 4K byte."
+    ],
+    "priceHistory": [
+      {
+        "value": 467.11,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -278,14 +338,14 @@
     "price": {
       "value": 92.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:50.824Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 313,
-      "checkedAt": "2026-12-30T12:35:50.824Z"
+      "salesRank": 314,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PCIe Gen 4×4 per prestazioni eccezionali: NV7400 supporta PCIe Gen 4x4 e utilizza la memoria flash NAND di ultima generazione, che offre una velocità di trasferimento fino a 7400 MB/s e una velocità di lettura/scrittura casuale fino a 1000K IOPS, soddisfacendo le esigenze della maggior parte dei professionisti creativi e degli appassionati di gaming",
@@ -293,6 +353,16 @@
       "Eccellente controllo della temperatura per la sicurezza dei dati: Biwin NV7400 è dotato di un algoritmo di controllo della temperatura e di un pad termoconduttivo in grafene per garantire un'efficace dissipazione del calore ed evitare rallentamenti e perdite di dati in condizioni di carico elevato",
       "Garanzia di 5 anni: Biwin NV7400 offre una garanzia limitata di 5 anni con un MTBF (Mean Time Between Failure) fino a 1,5 milioni di ore, con l'obiettivo di garantire agli utenti una scelta affidabile e un'esperienza d'uso senza preoccupazioni",
       "【Eredità di affidabilità】Da decenni, Biwin produce memorie e archiviazioni critiche presenti in molti dispositivi digitali di punta che hanno plasmato il nostro mondo digitale. La marca Biwin offre una gamma di SSD, DRAM, schede di memoria, USB e accessori correlati che ti aiuteranno a tirare il massimo dai tuoi dispositivi."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 92.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   }
 ]

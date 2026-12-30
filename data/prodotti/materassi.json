@@ -9,14 +9,14 @@
     "price": {
       "value": 89.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 1406,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 1408,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "⭐ La collezione LEGNOFILATO nasce dall’esperienza consolidata di Dormiland nella produzione di materassi di alta qualità e dalla rinomata Foppapedretti, leader nel settore dell’infanzia, per offrire il massimo del comfort e della sicurezza al tuo bambino.",
@@ -24,6 +24,12 @@
       "⭐ Struttura alta 14 cm, composta da una lastra in Memory Foam all'Aloe Vera da 3 cm abbinata a Water Foam da 11 cm, per un comfort superiore e un sostegno ottimale.",
       "⭐ Fibra di Legno Innovativa: Il rivestimento è realizzato in Fibra di Legno, un materiale naturale, anallergico e antibatterico, studiato per la pelle sensibile dei neonati. La qualità del materiale è superiore e delicata, ideale per i più piccoli.",
       "⭐ Materassino Sfoderabile e Facile da Pulire: La fodera è completamente sfoderabile e può essere lavata facilmente a 30° in lavatrice, per garantire igiene e praticità d'uso."
+    ],
+    "priceHistory": [
+      {
+        "value": 89.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -36,20 +42,26 @@
     "price": {
       "value": 123.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 93,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SOSTEGNO ORTOPEDICO CONTRO IL MAL DI SCHIENA. Materasso matrimoniale ortopedico alto 20 cm, con memory trapuntato nel tessuto per un supporto compatto e mirato. Ideale per ogni corporatura, aiuta a prevenire mal di schiena e dolori cervicali, mantenendo la colonna vertebrale nella posizione corretta durante il riposo.",
       "MORBIDA ACCOGLIENZA E SOSTEGNO. L’imbottitura in fibre anallergiche offre un comfort avvolgente, assicurando un riposo piacevole e il giusto supporto per la tua schiena.",
       "TRASPIRANTE E IGIENICO. Il rivestimento fresco e antiacaro favorisce la ventilazione del materasso, evitando il ristagno di calore e garantendo un riposo sempre alla giusta temperatura, in un ambiente sano e protetto.",
       "100% MADE IN ITALY – QUALITÀ ITALIANA GARANTITA. Il materasso RelaxOne 20 è realizzato interamente in Italia, con materiali certificati e sicuri per la salute e l’ambiente. La filiera è controllata e garantita, e tutti i foam utilizzati sono testati e conformi allo standard OEKO-TEX Standard 100."
+    ],
+    "priceHistory": [
+      {
+        "value": 123.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -61,14 +73,14 @@
     "price": {
       "value": 190.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 73,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SOSTEGNO ORTOPEDICO PER CHI SOFFRE DI MAL DI SCHIENA – Le molle insacchettate sostengono il corpo in modo puntuale e favoriscono una posizione stabile della colonna durante il riposo. Rigidità media, adatta a chi dorme sulla schiena o sul fianco.",
@@ -76,6 +88,12 @@
       "MATERASSO IBRIDO ED ERGONOMICO CON DPS: SOSTEGNO E ACCOGLIENZA INSIEME – Le molle insacchettate sostengono, il foam Memory Lite accoglie e segue la forma del corpo, per un comfort elevato. In più, la speciale tecnologia DPS (Dynamic Posture System) rinforza il molleggio dove il corpo pesa di più, al centro e sui bordi, per un sostegno che non cede e una superficie utilizzabile fino al bordo.",
       "TRASPIRANTE E IGIENICO, PER UN RIPOSO PIÙ CONFORTEVOLE – L'aria circola tra le molle e aiuta a disperdere calore e umidità. Il rivestimento traspirante e antiacaro contribuisce a mantenere il materasso fresco e asciutto.",
       "DISPOSITIVO MEDICO, MADE IN ITALY 100%, SENZA INTERMEDIARI – È un Dispositivo Medico: puoi usufruire della detrazione fiscale del 19%. Lo produciamo e lo controlliamo noi in Italia dal 1975, senza intermediari: qualità affidabile al prezzo giusto. Foam CertiPUR, tessuto OEKO-TEX, garantito 10 anni. Arriva arrotolato e sottovuoto: lo usi dopo 48 ore."
+    ],
+    "priceHistory": [
+      {
+        "value": 190.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -87,13 +105,13 @@
     "price": {
       "value": 353.34,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Copertura intelligente PureCool: realizzata con materiali certificati delicati sulla pelle e inodore, il tessuto PureCool Intelligent assicura che la superficie del sonno rimanga igienicamente fresca e fresca. Il piccolo materasso matrimoniale fornisce un tocco costantemente fresco che aiuta attivamente a prevenire la sudorazione notturna e il surriscaldamento. La struttura avanzata del materasso matrimoniale favorisce un aumento del 19% della circolazione del flusso d'aria e un miglioramento misurabile del 6,7% della traspirabilità complessiva.",
@@ -101,6 +119,12 @@
       "Stabilità, notte dopo notte: affonda in un sonno calmo e sostenuto poiché ogni molla MaxSupport si adatta delicatamente al tuo corpo. Il tuo partner si muove? Non lo sentirai: il materasso a molle in memory foam isola completamente il movimento. Il supporto dei bordi rinforzati garantisce stabilità e longevità eccezionali, fornendo un comfort costante e senza rotolamento su tutta la superficie.",
       "Dove il comfort incontra il supporto: stanco di essere troppo morbido o troppo rigido? Il nostro materasso di media durezza artigianale è la soluzione. Il materasso in memory foam fornisce un'ammortizzazione delicata per alleviare la pressione mantenendo il supporto fondamentale di cui la schiena ha bisogno. Questo materasso ibrido intelligente fonde strati di supporto con comfort soffice, creando una sensazione perfettamente bilanciata, come se galleggiasse su una nuvola di supporto.",
       "Supporto profondo, comfort duraturo: il tuo piccolo materasso matrimoniale viene spedito in scatola. Si prega di consentire 72 ore per la piena espansione e fino a 4 settimane per un adattamento ottimale. Garantiamo la tua soddisfazione con una prova a domicilio di 100 notti. Ogni materasso matrimoniale piccolo è il nostro impegno solenne: sostenere e proteggere la pace delle tue notti per gli anni a venire."
+    ],
+    "priceHistory": [
+      {
+        "value": 353.34,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -113,13 +137,13 @@
     "price": {
       "value": 1136,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Coprimaterasso di raffreddamento con infuso di rame, Twin XL: infuso con rame naturalmente rinfrescante, questo coprimaterasso Twin XL da 7,6 cm migliora il flusso d'aria, resiste agli odori e offre una freschezza di lunga durata. Ideale per dormitori universitari, offre comfort simile a una nuvola, supporto delicato sulla pelle e sollievo dalla pressione per un sonno più profondo.",
@@ -127,6 +151,12 @@
       "Fodera lavabile con cinghie antiscivolo: include una fodera traspirante traspirante CoolTech lavabile certificata OEKO-TEX e facile da pulire. Dispone di cinghie angolari regolabili e un fondo antiscivolo che mantiene il topper saldamente in posizione per tutto il semestre.",
       "Supporto durevole per dormitori: progettato per condizioni di dormitorio difficili, questo resistente materasso in rame Twin XL aggiunge un supporto ergonomico e prolunga la durata del materasso. Ideale per dormitorio universitario, camera degli ospiti o biancheria da letto extra per appartamenti per studenti.",
       "CERTIPUR-US CERTIFICATO + 5 ANNI DI GARANZIA: realizzato con schiuma sicura, atossica, certificata CertiPUR-US e tecnologia di raffreddamento infusa di rame. Uno dei migliori coprimaterasso XL Twin Copper da 7,6 cm per letti da dormitorio universitario, coperto da una garanzia di 5 anni per comfort e sicurezza a lungo termine."
+    ],
+    "priceHistory": [
+      {
+        "value": 1136,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -139,14 +169,14 @@
     "price": {
       "value": 119.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 7064,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 7070,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MEMORY FOAM E WATERFOAM: Materasso 120x200 alto 20 cm, realizzato con una struttura che combina Memory Foam e Waterfoam. Il primo si adatta alle forme del corpo, mentre il secondo costituisce la base portante del materasso, contribuendo alla stabilità",
@@ -154,6 +184,12 @@
       "ALOE VERA E TRASPIRABILITÀ: Rivestimento arricchito con Aloe Vera, realizzato in tessuto anallergico, traspirante e antiacaro. Una scelta pensata per chi dà importanza anche ai materiali, al comfort e alla piacevolezza al tatto. Fodera non sfoderabile",
       "MADE IN ITALY: I nostri materassi sono realizzati in Italia con tessuti certificati OEKO-TEX Standard 100 e collanti SIMALFA a base acqua, privi di solventi. Una scelta attenta ai materiali e alle lavorazioni, per offrire qualità e affidabilità nel tempo",
       "SPEDIZIONE SOTTOVUOTO: Il materasso arriva arrotolato e compresso in un imballo pratico da trasportare e spostare in casa. Dopo l'apertura, basta lasciarlo distendere e seguire le indicazioni del produttore per consentirgli di recuperare la propria forma"
+    ],
+    "priceHistory": [
+      {
+        "value": 119.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -192,13 +228,13 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 149,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -210,7 +246,7 @@
     "price": {
       "value": 235.78,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -230,7 +266,7 @@
     "priceHistory": [
       {
         "value": 235.78,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -242,7 +278,7 @@
     "price": {
       "value": 320.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -262,7 +298,7 @@
     "priceHistory": [
       {
         "value": 320.79,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -276,14 +312,14 @@
     "price": {
       "value": 67.74,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 223,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sostegno ortopedico per la tua schiena: Progettato per mantenere la colonna vertebrale in posizione naturale, il nostro materasso combina materiali avanzati e zone a portanza differenziata per offrire un supporto bilanciato e alleviare dolori lombari e cervicali. Perfetto contro il mal di schiena.",
@@ -291,7 +327,17 @@
       "Fresco, pulito, sicuro: Il rivestimento traspirante, unito a materiali antiacaro e antibatterici, assicura un ambiente di riposo sempre igienico e ben ventilato, ideale per chi soffre di allergie o sensibilità cutanee.",
       "100% Made in Italy: Realizzato interamente in Italia con materiali testati e certificati, il nostro materasso è sinonimo di qualità, sicurezza e rispetto per l’ambiente.",
       "Consegna comoda ed ecosostenibile: Spedito arrotolato sottovuoto in imballaggio compatto, riduce l’impatto ambientale e arriva direttamente a casa tua in modo pratico e igienico, pronto per offrirti il massimo comfort entro 48 ore."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 67.74,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 87.61,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HJ61NHDQ",
@@ -303,14 +349,14 @@
     "price": {
       "value": 238.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 46054,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 46113,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Freschezza più costante: il tessuto rinfrescante, il memory foam e i lati in tessuto 3D favoriscono il passaggio dell’aria. Questo materasso traspirante aiuta a limitare calore e umidità per un riposo più asciutto anche quando la stanza è calda",
@@ -318,7 +364,17 @@
       "Accoglienza avvolgente e stabile: la schiuma memory segue spalle, zona lombare e bacino, poi recupera forma gradualmente. Il materasso memory distribuisce il peso in modo uniforme, mantenendo stabilità anche cambiando postura",
       "Bordi più sicuri nell’uso quotidiano: le schiume di supporto rinforzano il perimetro e resistono meglio alle sedute ripetute. Il materasso per letto adulto resta pratico quando ci si siede, ci si alza o si dorme vicino al bordo, anche in camera ospiti",
       "Sonno più quieto e materiali controllati: la struttura senza molle assorbe parte di movimenti e rumori. Questo materasso senza molle unisce tessuto OEKO-TEX, schiume CertiPUR-US e base stabili per un riposo sereno e una sensazione pulita"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 238.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 328.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DYJZMWCZ",
@@ -330,14 +386,14 @@
     "price": {
       "value": 159,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1934,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 1935,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Materasso NEW AIR MEMORY matrimoniale 160X190 ⭐ ⭐ ⭐ ⭐ ⭐ | Materasso ortopedico con doppio comfort per un sostegno compatto. Si adatta a ogni corporatura SENZA DEFORMARSI mantenendo la colonna vertebrale nella posizione corretta. Un NUOVO CONCETTO DI MEMORY FOAM Made in Italy",
@@ -345,6 +401,12 @@
       "CERTIFICATO E MADE IN ITALY: Materasso 100% Made in Italy, realizzato con materiali certificati e sicuri. Dispositivo Medico conforme al Regolamento Europeo, detraibile al 19% come spesa sanitaria. Interno e tessuto certificati OEKO-TEX, testati per le sostanze nocive.",
       "Spedizione e massima assistenza. I materassi sono spediti arrotolati e messi sottovuoto. Sono spediti piegati a metà in una scatola di cartone che li protegge durante il viaggio così da garantire praticità, comodità di trasporto e alti livelli igienici. Estratto il materasso dal sottovuoto, questo potrebbe impiegare 24 ore perché riprenda la sua forma originale. I nostri materassi riprendono la forma in poche ore! Per qualsiasi informazione, siamo e restiamo a completa disposizione",
       "Prodotto in Italia: orgogliosi di produrre il materasso in Italia, garantendo la massima qualità e attenzione ai dettagli. Ogni materasso viene realizzato con cura in tutto il 🌎 mondo 🌎 per offrirti un prodotto durevole e confortevole."
+    ],
+    "priceHistory": [
+      {
+        "value": 159,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -356,14 +418,14 @@
     "price": {
       "value": 198,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 3455,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 3460,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "GRANDEUR : Materasso in MEMORY AIR, alto 24 cm, a sette zone di portanza differenziata, portanza medio/rigida.",
@@ -371,6 +433,12 @@
       "Il rivestimento è in COTONE E FIBRA D'ARGENTO, capace di offrire un'eccellente azione antibatterica, antiacaro e antistatica. Completamente anallergico.",
       "Siamo produttori ARTIGIANALI dell'intera struttura di riposo. Situati a Prato, in Toscana, capitale mondiale del tessile. MADE IN ITALY 100%",
       "Grandeur è certificato Certipur, CFC free e CATAS. Garanzia di 10 anni e 30 giorni di prova"
+    ],
+    "priceHistory": [
+      {
+        "value": 198,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -382,14 +450,14 @@
     "price": {
       "value": 239,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 1912,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 1913,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MATERASSO A MOLLE INDIPENDENTI E NEW AIR MEMORY: Materasso SEMI RIGIDO matrimoniale 160X190 ⭐ ⭐ ⭐ ⭐ ⭐ ortopedico a portanza differenziata, capovolgibile, lato rigido e semirigido Altezza totale 27 cm, struttura interna con molleggio centrale progettato per offrire sostegno deciso e supporto sicuro fino a 130 Kg",
@@ -397,6 +465,12 @@
       "COMFORT DIFFERENZIATO A ZONE – 4 cm superiori di NEW AIR MEMORY A ZONE DIFFERENZIATE. 500 Molle insacchettate nel singolo e 1000 nel matrimoniale. Per le altre taglie, il numero delle molle è direttamente proporzionale alla misura del materasso. Un NUOVO CONCETTO DI MEMORY FOAM Made in Italy",
       "COMFORT MEDIO E SUPPORTO ERGONOMICO: Materasso capovolgibile, ideale per chi cerca equilibrio tra sostegno e morbidezza, favorisce il corretto allineamento della colonna vertebrale e riduce i punti di pressione. Potrai utilizzare il materasso dal lato rigido o dal lato più avvolgente",
       "MATERASSO IN SINTESI – Rivestito in tessuto anallergico imbottito in microfibra anti-acaro, ideale estate/inverno. Struttura ibrida ortopedica e anatomica: 4 cm di NEW AIR MEMORY avvolgenti sul lato superiore, Protezione del molleggio in Eliocell, molleggio centrale molle indipendenti insacchettate. Altezza 27 cm, perfetto per chi preferisce un sostegno robusto ma rilassante. Adatto per pesi fino a 130 kg. 4 maniglie."
+    ],
+    "priceHistory": [
+      {
+        "value": 239,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -409,14 +483,14 @@
     "price": {
       "value": 98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 3897,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 3900,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MEMORY FOAM E WATERFOAM: Struttura studiata per offrire un’accoglienza soffice e un comfort avvolgente. Base in Waterfoam da 18 cm, strato in Memory da 5 cm e fodera da 1 cm. Materasso alto 24 cm, si adatta al corpo riducendo i punti di pressione.",
@@ -424,6 +498,12 @@
       "ALOE VERA: Il rivestimento della fodera è costituito da microcapsule di Aloe Vera ad azione lenitiva e rinfrescante. Materiali anallergici, antibatterici e antiacaro, ideali per un ambiente di riposo igienico e adatto anche a pelli sensibili.",
       "MADE IN ITALY: Prodotto in Italia con materie prime selezionate e lavorazioni controllate. Tessuti certificati OEKO-TEX Standard 100 e collanti a base acqua privi di solventi garantiscono sicurezza, igiene, affidabilità e lunga durata nel tempo.",
       "PRATICO E COMPATIBILE: Spedito arrotolato e sottovuoto per un trasporto semplice e protetto. Materasso singolo memory foam compatibile con qualsiasi rete letto tradizionale o a doghe, mantiene nel tempo forma e sostegno costanti senza deformarsi."
+    ],
+    "priceHistory": [
+      {
+        "value": 98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -436,14 +516,14 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 5154,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 5157,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Supporto a 7 Zone: Progettato per adattarsi a testa, spalle, schiena e fianchi, questo materasso allevia i punti di pressione in qualsiasi posizione di riposo e riduce la necessità di girarsi.",
@@ -451,6 +531,12 @@
       "Fodera Traspirante e Lavabile: Il tessuto dissipa rapidamente l'umidità, mentre la comoda cerniera permette di rimuovere l'intera fodera del materasso per lavarla direttamente in lavatrice e ottenere una pulizia profonda.",
       "Materasso Sottovuoto 160x190: Compresso e arrotolato in una scatola compatta, questo modello da 190x160x20 cm è facile da trasportare da soli e si espande in 48-72 ore dopo l'apertura per offrirti subito un sonno riposante.",
       "Sonno Sicuro e Affidabile: Una scelta ideale per la tua camera da letto, offrendo comfort in totale serenità per un riposo ottimale."
+    ],
+    "priceHistory": [
+      {
+        "value": 139.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -463,14 +549,14 @@
     "price": {
       "value": 118.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1149,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 1150,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Materasso Ilaria: Il materasso ILARIA e il nostro prodotto piu ricercato dai nostri clienti, realizzato in Waterfoam alto 20 cm.",
@@ -478,6 +564,12 @@
       "Specifiche: Ilaria e un prodotto certificato OEKO TEK Standard 100 ed ecosostenibile CertiPUR.",
       "Spedizione: tutti i nostri materassi sono controllati dai nostri operatori prima della spedizione e spediti in imballaggi sicuri e garantiti, allo scopo di fornire al cliente un prodotto sempre sicuro e certificato.",
       "Il cliente prima di tutto: I nostri operatori sono sempre pronti a supportarvi per qualsiasi informazioni abbiate bisogno. Aiutarvi nella scelta del giusto materasso per noi e la nostra mission."
+    ],
+    "priceHistory": [
+      {
+        "value": 118.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -490,14 +582,14 @@
     "price": {
       "value": 134.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 918,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 920,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MEMORY FOAM E WATERFOAM: Struttura studiata per offrire sostegno e comfort progressivo. Base in Waterfoam da 17 cm combinata con uno strato in Memory da 2 cm cucito nella fodera da 1 cm. Materasso alto 20 cm, senza zone cedevoli o avvallamenti.",
@@ -505,6 +597,12 @@
       "ALOE VERA: Il rivestimento della fodera è costituito da microcapsule di Aloe Vera ad azione lenitiva e rinfrescante. Materiali anallergici, antibatterici e antiacaro, ideali per un ambiente di riposo igienico e adatto anche a pelli sensibili.",
       "MADE IN ITALY: Prodotto in Italia con materie prime selezionate e lavorazioni controllate. Tessuti certificati OEKO-TEX Standard 100 e collanti a base acqua privi di solventi garantiscono sicurezza, igiene, affidabilità e lunga durata nel tempo.",
       "PRATICO E COMPATIBILE: Spedito arrotolato e sottovuoto per un trasporto semplice e protetto. Materasso matrimoniale memory foam compatibile con qualsiasi rete letto tradizionale o a doghe, mantiene nel tempo forma e sostegno senza deformarsi."
+    ],
+    "priceHistory": [
+      {
+        "value": 134.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -517,14 +615,14 @@
     "price": {
       "value": 219,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 4665,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 4669,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MATERASSO ORTOPEDICO E NEW AIR MEMORY: Materasso SEMI RIGIDO matrimoniale 160X190 ortopedico a sostegno ergonomico, struttura interna in schiuma di Waterfoam/Poliuretano con rigidità 7/8 e trapuntatura imbottita con 4 cm di New Air Memory. Altezza totale 27 cm progettato per offrire supporto stabile, comfort equilibrato e corretta distribuzione del peso.",
@@ -532,6 +630,12 @@
       "STRUTTURA SEMI RIGIDA 7/8: anima interna in Waterfoam/Poliuretano ad alta densità studiata per garantire supporto stabile, corretta distribuzione del peso e maggiore comfort notturno.",
       "TRAPUNTATURA CON 4 CM DI NEW AIR MEMORY: un materiale innovativo che simula l'effetto del materasso memory foam senza riscaldarsi a contatto con il corpo. Migliora l’accoglienza del corpo e contribuisce a ridurre i punti di pressione durante il sonno.",
       "SINTESI HIP-HOP H27: materasso in Waterfoam/Poliuretano alto 27 cm, con rigidità 7/8, trapuntatura con 4 cm di NEW AIR MEMORY e tessuto anallergico antiacaro; progettato per offrire sostegno ergonomico, comfort equilibrato e traspirabilità"
+    ],
+    "priceHistory": [
+      {
+        "value": 219,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -544,14 +648,14 @@
     "price": {
       "value": 119.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 2205,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 2208,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Materasso Memory Matrimoniale 160x190: Materasso ortopedico alto 22 cm, traspirante con rivestimento Silver antibatterico. Garantisce sostegno rigido, massimo comfort e qualità certificata.",
@@ -559,6 +663,12 @@
       "Rivestimento Silver Antibatterico: Fodera in tessuto Silver con proprietà antibatteriche, anallergiche e antiacaro, che garantisce un ambiente di riposo igienico e fresco.",
       "Traspirabilità Superiore: Materiali di alta qualità e design innovativo che favoriscono la circolazione dell'aria, mantenendo il materasso asciutto e fresco durante tutta la notte, in ogni stagione.",
       "Made in Italy: Questo materasso è interamente progettato e realizzato in Italia, un paese rinomato per la sua tradizione artigianale e l'attenzione ai dettagli. Il marchio \"Made in Italy\" rappresenta una garanzia di qualità, sicurezza e sostenibilità, grazie a rigorosi controlli lungo tutta la filiera produttiva."
+    ],
+    "priceHistory": [
+      {
+        "value": 119.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -571,14 +681,14 @@
     "price": {
       "value": 69.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 1149,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 1150,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Materasso Ilaria: Il materasso ILARIA e il nostro prodotto piu ricercato dai nostri clienti, realizzato in Waterfoam alto 20 cm.",
@@ -586,6 +696,12 @@
       "Specifiche: Ilaria e un prodotto certificato OEKO TEK Standard 100 ed ecosostenibile CertiPUR.",
       "Spedizione: tutti i nostri materassi sono controllati dai nostri operatori prima della spedizione e spediti in imballaggi sicuri e garantiti, allo scopo di fornire al cliente un prodotto sempre sicuro e certificato.",
       "Il cliente prima di tutto: I nostri operatori sono sempre pronti a supportarvi per qualsiasi informazioni abbiate bisogno. Aiutarvi nella scelta del giusto materasso per noi e la nostra mission."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -598,14 +714,14 @@
     "price": {
       "value": 199.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 57868,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 57956,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Comfort su misura – Struttura a doppio strato con Memory Foam automodellante e Water Foam traspirante: sostiene la colonna vertebrale, previene dolori articolari e regala un riposo rigenerante.",
@@ -613,6 +729,12 @@
       "Sfoderabile e lavabile – Rivestimento dotato di comoda zip, completamente sfoderabile e lavabile in lavatrice a 30°C per un'igiene totale.",
       "Marchio CE - Dispositivo Medico Classe I dal Ministero della Salute con detrazione fiscale del 19%",
       "Spedizione sottovuoto – Imballaggio compatto per una consegna igienica e rispettosa dell’ambiente; il materasso torna alla sua forma originale entro 48/72 ore"
+    ],
+    "priceHistory": [
+      {
+        "value": 199.77,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -625,14 +747,14 @@
     "price": {
       "value": 195.32,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 4834,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 4839,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Bedshire Essential Matrimoniale 160x190 cm in Memory Foam HD (ad altissima densità), alto 23 cm dona una piacevole sensazione di comfort a tutto il corpo e garantisce un eccellente traspirabilità",
@@ -640,7 +762,17 @@
       "La parte superiore dell’interno è realizzato con effetto massaggiante che grazie alla sua speciale forma dona una piacevole sensazione di comfort durante tutto il sonno rafforzando ancora di più i benefici a livello ortopedico.",
       "Il rivestimento del nostro materasso Essential è realizzato in cotone 100% traspirante e soffice al tatto nella parte superiore, mentre la parte inferiore è in tessuto traspirante che lo rende ancora più fresco durante il sonno.",
       "Il prodotto è Made in Italy 100%. 10 anni di garanzia e 100 giorni di prova."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 195.32,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 229.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HP1ZNG4V",
@@ -652,14 +784,14 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:44.199Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 57001,
-      "checkedAt": "2026-12-30T12:17:44.199Z"
+      "salesRank": 57092,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "✅ 𝗧𝗲𝗿𝗺𝗼𝗿𝗲𝗴𝗼𝗹𝗮𝘇𝗶𝗼𝗻𝗲 𝗶𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝘁𝗲: tecnologia Thermo Control con PCM, progettata per assorbire il calore in eccesso e rilasciarlo quando necessario.",
@@ -667,6 +799,12 @@
       "✅ 𝗥𝗶𝗴𝗶𝗱𝗶𝘁𝗮̀ 𝗺𝗲𝗱𝗶𝗼-𝗮𝗹𝘁𝗮 𝟴/𝟭𝟬: il giusto equilibrio tra sostegno deciso e accoglienza, senza un'eccessiva sensazione di sprofondamento.",
       "✅ 𝗠𝗲𝗺𝗼𝗿𝘆 𝗙𝗼𝗮𝗺 𝗢𝗽𝗲𝗻 𝗖𝗲𝗹𝗹: strato di 3 cm a cellule aperte che si adatta alle forme del corpo e favorisce la traspirazione.",
       "✅ 𝗦𝗼𝘀𝘁𝗲𝗴𝗻𝗼 𝗲𝗿𝗴𝗼𝗻𝗼𝗺𝗶𝗰𝗼 𝗮 𝟳 𝘇𝗼𝗻𝗲: struttura progettata per offrire un supporto differenziato alle principali zone del corpo."
+    ],
+    "priceHistory": [
+      {
+        "value": 299,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -677,7 +815,7 @@
     "price": {
       "value": 294.25,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -697,7 +835,7 @@
     "priceHistory": [
       {
         "value": 294.25,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -709,7 +847,7 @@
     "price": {
       "value": 264.27,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -729,7 +867,7 @@
     "priceHistory": [
       {
         "value": 264.27,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -741,7 +879,7 @@
     "price": {
       "value": 290.78,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -761,7 +899,7 @@
     "priceHistory": [
       {
         "value": 290.78,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -773,7 +911,7 @@
     "price": {
       "value": 135.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -793,7 +931,7 @@
     "priceHistory": [
       {
         "value": 135.87,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

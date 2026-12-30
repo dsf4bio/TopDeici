@@ -9,14 +9,14 @@
     "price": {
       "value": 25.68,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 34,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Caffè Espresso Napoli da gustare in tazza corta, intensità 13/13",
@@ -24,7 +24,17 @@
       "Capsule originali per macchine NESCAFÉ DOLCE GUSTO",
       "Capsule compatibili con macchina per caffè espresso e altre bevande NESCAFÉ DOLCE GUSTO",
       "6 confezioni da 16 capsule: 96 capsule totali"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.68,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 30.24,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BXYK15H2",
@@ -36,14 +46,14 @@
     "price": {
       "value": 94.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 35,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Macchina per Caffè con sistema Nespresso Original Line e pompa ad alta pressione (19 bar)",
@@ -51,7 +61,17 @@
       "Serbatoio dell’acqua removibile da 0,7l",
       "Selezione da 100 capsule Nespresso: 20 capsule di Arpeggio, Roma e Livanto, Ristretto e 10 capsule di Venezia e Napoli",
       "La Selezione Ispirazione Italiana è un viaggio fra le note aromatiche del caffè italiano. Utilizzando e mixando combinazioni di tostatura scura e chiara con caffè di diversa intensità (da 6 a 13 su 13)"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 94.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 146.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00C7N1QRO",
@@ -63,14 +83,14 @@
     "price": {
       "value": 25.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 198,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "salesRank": 197,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Caffè intenso dalla tostatura medio-scura da gustare in tazza corta",
@@ -78,6 +98,12 @@
       "Capsule originali per macchine NESCAFÉ DOLCE GUSTO",
       "Capsule compatibili con macchina per caffè espresso e altre bevande NESCAFÉ DOLCE GUSTO",
       "6 confezioni da 16 capsule: 96 capsule totali"
+    ],
+    "priceHistory": [
+      {
+        "value": 25.14,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -90,14 +116,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 86,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Macchina automatica per capsule di caffé espresso e altre bevande Nescafé Dolce Gusto, pratica e moderna",
@@ -105,7 +131,17 @@
       "In pochi semplici gesti selezioni la lunghezza della bevanda e con la funzione XL potrai prolungare il tuo piacere con una tazza extra large (fino a 300 ml)",
       "Hot&Cold + Selezione della temperatura: con un solo gesto puoi scegliere se erogare bevande calde o fredde, selezionando più livelli di temperatura: fredda, bassa, media, alta",
       "Serbatoio removibile da 0,8 l: ti permette di ridurre la frequenza di ricarica e assicura una pulizia semplice e rapida"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09YMPFMJD",
@@ -116,14 +152,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 63899,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "salesRank": 64017,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Confezione assortita di Cortado Espresso Macchiato e Cortado Espresso Macchiato Deca, per rendere speciale ogni tua pausa",
@@ -131,6 +167,12 @@
       "5 confezioni di Caffè Cortado Espresso Macchiato (80 capsule); 1 confezione di Caffè Cortado Espresso Macchiato Deca (16 capsule)",
       "Capsule originali per macchina per caffè espresso e altre bevande Nescafé Dolce Gusto",
       "Capsule compatibili con macchina per caffè espresso e altre bevande Nescafé Dolce Gusto"
+    ],
+    "priceHistory": [
+      {
+        "value": 35.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -163,12 +205,6 @@
       "Hot&Cold: con un solo gesto puoi scegliere se erogare bevande calde o fredde, dal cappuccino al caffè freddo",
       "Sistema Thermoblock integrato per avere la giusta temperatura in pochi secondi e spegnimento automatico dopo 5 minuti di inattività"
     ],
-    "price": {
-      "value": 79.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
     "priceHistory": [
       {
         "value": 79.99,
@@ -185,7 +221,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -215,7 +251,7 @@
     "priceHistory": [
       {
         "value": 79.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "D40-ME-BK-NE4",
@@ -223,7 +259,7 @@
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 35,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -236,14 +272,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 126874,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "salesRank": 128392,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Autopanasciante ed estrazione automatica】 Questa macchina da caffè portatile da viaggio è dotata di una funzione di autopanasciamento. Riscalda 50 ml di acqua a 86-92 °C in 5 minuti per preparare un espresso. Una pressione di 20 bar assicura un'estrazione perfetta delle capsule NS/del caffè macinato e garantisce un aroma ottimale. Il risultato: un espresso corposo e morbido, paragonabile a quello ottenuto con le macchine professionali da ufficio!",
@@ -251,7 +287,17 @@
       "【Sicura, resistente e dotata di batteria ricaricabile】 La macchina da caffè portatile è realizzata in acciaio inossidabile di qualità alimentare, con isolamento anti-perdita e sistema anti-ebollizione a secco. La mini macchina per caffè espresso è dotata di una batteria da 7500 mAh che può essere ricaricata in auto o tramite USB. Il LED rosso si accende durante la ricarica, il LED verde si accende una volta completata la ricarica. (Si prega di ricaricarla completamente prima primo utilizzo).",
       "【Compatta e portatile】 La macchina per caffè espresso automatica pesa solo 700 g. Ha all'incirca le dimensioni di una bottiglia d'acqua ed è quindi facile da riporre e trasportare. La macchina per caffè espresso elettrica supporta sia la preparazione con acqua fredda che con acqua calda, consentendo di gustare diversi tipi di caffè.",
       "【Il compagno di viaggio perfetto】 La macchina da caffè portatile è l'ideale per gli amanti dell'espresso aromatico. Goditi il tuo espresso in viaggio con facilità, anche senza macchina per caffè espresso: basta un tocco, ovunque ti trovi. Un regalo fantastico per amici o familiari che amano il campeggio e i viaggi, ma anche l'espresso."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07M8J4ZXK",
@@ -260,9 +306,9 @@
     "brand": "Philips",
     "image": "https://m.media-amazon.com/images/I/41mt5mBDY-L._SL500_.jpg",
     "price": {
-      "value": 102.96,
+      "value": 102.23,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -291,8 +337,8 @@
     ],
     "priceHistory": [
       {
-        "value": 102.96,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 102.23,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -306,14 +352,14 @@
     "price": {
       "value": 89.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 265,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MACCHINA DA CAFFÈ TINY E CAPSULE QUALITÀ ROSSA: La confezione include la macchina per caffè A Modo Mio Tiny e 64 capsule Qualità Rossa",
@@ -321,6 +367,12 @@
       "A MODO MIO QUALITÀ ROSSA: Queste capsule Lavazza sono realizzate con caffè Arabica e Robusta proveniente dal Sud America e dall'Africa, attraverso una tostatura media. Presentano note aromatiche di cioccolato e frutta secca e un'intensità 10/13",
       "GUSTO E PRATICITÀ: Lavazza A Modo Mio Tiny è il miglior modo di iniziare la tua giornata. Questa selezione Lavazza è ideale per gustare un vero espresso italiano",
       "LAVAZZA: Il Gruppo Lavazza opera in ogni settore dell'industria del caffè, offrendo prodotti di alta qualità, ottenuti attraverso un modello sostenibile basato su innovazione, passione e competenza"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -333,14 +385,14 @@
     "price": {
       "value": 79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 1000,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "salesRank": 1002,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Macchina automatica per capsule di caffé espresso e altre bevande Nescafé Dolce Gusto, semplice e pratica da utilizzare. Genio S Plus ti permette di preparare in pochi secondi un espresso ancora più corposo e intenso",
@@ -348,7 +400,17 @@
       "In pochi semplici gesti selezioni la lunghezza della bevanda e con la funzione XL potrai prolungare il tuo piacere con una tazza extra large (fino a 300 ml)",
       "Hot&Cold + Selezione della temperatura: con un solo gesto puoi scegliere se erogare bevande calde o fredde, dal cappuccino al caffè freddo",
       "Serbatoio amovibile da 0,8 l: ti permette di ridurre la frequenza di ricarica e assicura una pulizia semplice e rapida"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08XWKZFRW",
@@ -360,14 +422,14 @@
     "price": {
       "value": 53.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 2357,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "salesRank": 2360,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Compattezza e colore: 14 cm di larghezza, 28 cm di altezza, 27 cm di profondità.",
@@ -375,6 +437,12 @@
       "Porta capsule intuitivo: accende la macchina non appena viene azionata (preriscaldamento rapido 30 secondi) e può essere pulito in lavastoviglie.",
       "15 bar di pressione: per tutte le bevande, dall'espresso alle bevande al latte, fredde o calde.",
       "Serbatoio trasparente e rimovibile: 0,8 l, di facile accesso con coperchio completamente rimovibile per una facile manutenzione e riempimento."
+    ],
+    "priceHistory": [
+      {
+        "value": 53.6,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -387,14 +455,14 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1776,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "salesRank": 1778,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【WARRIORS1 5 IN 1, PIÙ SCELTA】: La macchina da caffè compatta Warriors1 (28,5 × 13,7 × 27,5 cm; P × L × A) è compatibile con capsule per Nespresso Original, Dolce Gusto, Lavazza A Modo Mio e Lavazza Espresso Point in formato FAP, oltre al caffè macinato. Prepara ristretto, espresso o lungo; con le capsule per bevande e latte adatte consente anche di realizzare cappuccino, latte macchiato, caffellatte e cioccolata calda. Un'unica macchina per gusti diversi a casa e in ufficio",
@@ -402,6 +470,12 @@
       "【VERSIONE MIGLIORATA: TEMPERATURA PIÙ STABILE E CIRCUITO MEGLIO CONTROLLATO】: La potenza aumenta da 1100 a 1400 W per offrire una maggiore riserva termica quando cresce il flusso d'acqua. Due sensori NTC controllano separatamente il thermoblock e la temperatura all'uscita, consentendo alla regolazione di reagire più rapidamente alle variazioni. La pompa eroga fino a 20 bar e la nuova elettrovalvola gestisce con maggiore precisione il circuito a fine erogazione, aiutando a controllare la pressione residua e il rischio di gocciolamento. Pronta in circa 35 secondi",
       "【TEMPERATURA, VOLUME E SPAZIO PER OGNI RICETTA】: Seleziona 87, 92 o 96 °C e programma il tempo di erogazione da 10 a 180 secondi per adattare la quantità alla capsula, al caffè macinato e alla bevanda. Il vassoio raccogligocce regolabile su due livelli avvicina le tazzine espresso all'uscita e aiuta a limitare gli schizzi. Rimuovendolo, rimane spazio per tazze e bicchieri alti fino a 15 cm, pratici per caffè lungo, caffellatte, latte macchiato e bevande preparate con due capsule",
       "【MANUTENZIONE GUIDATA E CENTRO ASSISTENZA IN ITALIA】: Il serbatoio estraibile da 0,82 L e il vassoio removibile facilitano il riempimento e la pulizia. Dopo circa 200 erogazioni, le tre spie verdi lampeggiano insieme per richiedere la decalcificazione: è un avviso di manutenzione, non un guasto. Il programma di decalcificazione completa la procedura e azzera l'avviso. Lo spegnimento automatico dopo 9 minuti riduce il consumo in standby. Warriors1 è coperta dalla garanzia ufficiale CAPXSNOB e supportata dal nostro centro di assistenza europeo con sede in Italia"
+    ],
+    "priceHistory": [
+      {
+        "value": 129.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -414,14 +488,14 @@
     "price": {
       "value": 138.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:13.775Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 1858,
-      "checkedAt": "2026-12-30T12:20:13.775Z"
+      "salesRank": 1861,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【VERSATILITÀ 5 IN 1 ED ESPANDIBILITÀ】: La macchina da caffè Magician1 Mini include 5 adattatori compatibili con capsule Nespresso Original, Dolce Gusto e Lavazza A Modo Mio, cialde E.S.E. da 44 mm e caffè macinato. È inoltre possibile acquistare separatamente adattatori compatibili con i sistemi Lavazza Blue, Caffitaly/Caffissimo e Bialetti. Prepara diverse bevande, dall’espresso alle bevande tipo cappuccino, utilizzando un solo apparecchio compatto e salvaspazio",
@@ -429,7 +503,17 @@
       "【CONTROLLO AVANZATO E MEMORIA INTELLIGENTE】: Regola la temperatura dell’acqua da 85 °C a 97 °C e scegli tra 7 livelli di volume. Per una maggiore precisione, puoi modificare il tempo di erogazione di ciascun livello: tieni premuto il pulsante per 5 secondi, imposta il tempo desiderato, ad esempio da 17 a 15 secondi, e l’impostazione verrà salvata automaticamente dopo 3 secondi. Il display LED retroilluminato mostra temperatura, volume e tempo di erogazione",
       "【DESIGN COMPATTO E MATERIALI SENZA BPA】: Con dimensioni di 27,4 × 14,4 × 28,5 cm e un serbatoio dell’acqua rimovibile da 0,6 L, Magician1 Mini è ideale per cucine con spazio limitato, uffici o camper. I componenti testati destinati al contatto con acqua e caffè sono realizzati con materiali senza BPA. È consigliabile utilizzare tazze con altezza e diametro massimi di 8 cm; verificare le dimensioni della tazza prima dell’uso",
       "【EFFICIENZA ENERGETICA E ASSISTENZA LOCALE IN ITALIA】: Dopo 9 minuti di inattività, la macchina entra automaticamente in modalità standby per contribuire a ridurre i consumi energetici. Il serbatoio dell’acqua, il vassoio raccogligocce e gli adattatori rimovibili facilitano la pulizia quotidiana. CAPXSNOB dispone di un team dedicato di assistenza clienti e post-vendita in Italia, a disposizione per fornire istruzioni sull’utilizzo del prodotto, assistenza tecnica e supporto post-vendita"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 138.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01IBOHDUQ",
@@ -440,7 +524,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -470,7 +554,7 @@
     "priceHistory": [
       {
         "value": 79.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -483,7 +567,7 @@
     "price": {
       "value": 83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -513,7 +597,7 @@
     "priceHistory": [
       {
         "value": 83,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -526,7 +610,7 @@
     "price": {
       "value": 54.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -552,7 +636,7 @@
     "priceHistory": [
       {
         "value": 54.22,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -565,7 +649,7 @@
     "price": {
       "value": 53.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -584,7 +668,7 @@
     "priceHistory": [
       {
         "value": 53.51,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

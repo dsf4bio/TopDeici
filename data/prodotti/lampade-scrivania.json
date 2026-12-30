@@ -9,14 +9,14 @@
     "price": {
       "value": 27.07,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 23,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Lampada da Scrivania LED a Doppia Testa con Fascio Luminoso da 120° e Ampia Copertura】Migliora la tua postazione con questa lampada da scrivania LED a doppia testa, ideale come lampada ufficio, lampada per computer e luce da tavolo per smart working. Grazie all'estensione massima di 47 cm e all'angolo di illuminazione ultra ampio di 120°, i 120 LED ad alta efficienza diffondono una luce uniforme su una superficie fino a 180 × 150 cm. Perfetta come lampada studio, lampada da lettura o lampada da tavolo LED per casa e ufficio. Rispetto alle tradizionali lampadine a incandescenza, questa luce LED da scrivania consuma fino all'85% in meno di energia, offrendo elevata luminosità e lunga durata",
@@ -24,7 +24,17 @@
       "【Collo d'Oca Flessibile a 360° e Teste Regolabili a 180°】Progettata per offrire la massima versatilità, questa lampada led da tavolo LED è dotata di una solida base pesata, un collo d'oca in silicone ruotabile a 360° e due teste regolabili fino a 180°. Con un'altezza massima di 39 cm, puoi orientare la luce esattamente dove serve. Perfetta come lampada per disegno, lampada per cucire, lampada per hobby creativi, lampada per manicure, lampada per trucco o lampada per computer. Una pratica luce da scrivania professionale per ogni esigenza",
       "【Funzione Memoria Intelligente e Timer di Spegnimento Automatico da 60 Minuti】La funzione memoria salva automaticamente l'ultima combinazione di luminosità e temperatura colore utilizzata, garantendo un utilizzo immediato ogni giorno. Il timer da 60 minuti spegne automaticamente la lampada, aiutando a risparmiare energia e rendendola ideale come lampada da comodino o lampada da lettura serale. Con il suo design moderno e multifunzionale, questa lampada da tavolo LED è perfetta per leggere, studiare, lavorare, dipingere, truccarsi e svolgere attività di precisione",
       "【Portapenne Integrato e Installazione Rapida in 1 Minuto】Più di una semplice lampada scrivania: la base extra stabile integra un pratico portapenne per organizzare penne, forbici, taglierini e altri accessori, mantenendo la scrivania sempre ordinata. Il montaggio richiede solo un minuto: basta inserire il collo d'oca nella base e fissarlo con la vite e il cacciavite inclusi. Robusta, facile da spostare e durevole, questa lampada ufficio LED è la soluzione ideale per studio, camera da letto, ufficio domestico, postazione PC e smart working"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 27.07,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 29.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DBHLMCLX",
@@ -36,13 +46,13 @@
     "price": {
       "value": 194.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Alte prestazioni: la nostra lampada per unghie Unipy curva al chiaro di luna utilizza lampade a LED ad alte prestazioni per un'illuminazione eccezionale. Ideale per professionisti delle unghie e appassionati di unghie domestiche, offre una lunga durata e un basso consumo energetico. Il design curvo fornisce una distribuzione uniforme della luce, riducendo le ombre per risultati impeccabili ogni volta",
@@ -50,6 +60,12 @@
       "Modalità di illuminazione e colori regolabili. Questa lampada per unghie ha 3 colori di luce regolabili e 10 livelli di luminosità per soddisfare diverse esigenze. Passa facilmente tra luce calda, neutra e fredda e regolazione fine della luminosità da bassa a alta. Il semplice funzionamento del pulsante touch garantisce un processo uniforme ed efficiente delle unghie che si adatta perfettamente alle tue esigenze specifiche",
       "CON SUPPORTO PER TELEFONO La lampada da tavolo Nail-Tech ha un supporto per telefono integrato per una maggiore comodità. Perfetto per guardare tutorial sulle unghie, comunicare con i clienti o ascoltare musica durante le sessioni di unghie. Il robusto supporto si adatta a diverse dimensioni del telefono, migliorando la tua esperienza complessiva e fornendo una configurazione confortevole e a mani libere",
       "Qualità professionale da salone: la nostra lampada professionale per nail tech offre una qualità professionale, adatta per salone e uso domestico. Realizzato con materiali di alta qualità con processo di produzione avanzato, garantisce durata e affidabilità. Che tu sia un professionista o un amante della casa, la lampada Unipy Curved Moonlight offre ottimi risultati per le unghie"
+    ],
+    "priceHistory": [
+      {
+        "value": 194.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -60,7 +76,7 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -91,7 +107,7 @@
     "priceHistory": [
       {
         "value": 34.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -105,13 +121,13 @@
     "price": {
       "value": 56.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design a doppia testa e telecomando: design a doppia testa della lampada rotante, regolabile da diverse angolazioni. Questa lampada per monitor è dotata di un telecomando wireless per un uso più conveniente. Si adatta perfettamente a schermi singoli o doppi, offrendo un ambiente luminoso ideale per il lavoro, lo studio, il disegno, ecc",
@@ -119,6 +135,12 @@
       "【Sorgente luminosa ultra-ampia 72 cm/28 pollici】128 chip LED anti-fatica integrati (64 luci bianche fredde, 64 luci calde). 5 temperature di colore × 5 livelli di luminosità per ottenere molte modalità di illuminazione. Il corpo in lega di alluminio di alta qualità assicura un'eccellente dissipazione del calore e una lunga durata di vita",
       "Collo d'oca regolabile e base rimovibile: il robusto supporto in lega di alluminio abbinato al collo d'oca flessibile consente di regolare liberamente l'altezza e diversi angoli di illuminazione. La base metallica rimovibile si adatta a più scenari di ufficio e facilita lo spostamento",
       "【Cosa riceverete】1 × lampada da scrivania (materiale: lega di alluminio); 1 × telecomando; 1 × adattatore CE (lunghezza: 180 cm/71 pollici); 1 × manuale utente. Non esitate a contattarci se avete domande"
+    ],
+    "priceHistory": [
+      {
+        "value": 56.96,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -129,7 +151,7 @@
     "price": {
       "value": 58.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -162,15 +184,15 @@
     "priceHistory": [
       {
         "value": 58.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "HD20203",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 5154,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 5158,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -181,7 +203,7 @@
     "price": {
       "value": 37.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -214,7 +236,7 @@
     "priceHistory": [
       {
         "value": 37.39,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -226,7 +248,7 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -257,15 +279,15 @@
     "priceHistory": [
       {
         "value": 59.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "3907",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 2992,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 2993,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -277,7 +299,7 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -307,7 +329,7 @@
     "priceHistory": [
       {
         "value": 59.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -319,7 +341,7 @@
     "price": {
       "value": 51.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -350,7 +372,7 @@
     "priceHistory": [
       {
         "value": 51.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -364,14 +386,14 @@
     "price": {
       "value": 25.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 119,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Risparmio di nervi, protezione degli occhi: la lampada da scrivania a LED non produce sfarfallio. È quindi adatto per la lettura a lungo termine e per il tudio. La lampada non fa ombra e illumina la mano migliore, vitando la stanchezza oculare e la luce lampeggiante e la radiazione. È confortevole per gli occhi, e l'intensità della luce può variare a seconda del vostro sguardo, della vostra vista e dell'ambiente",
@@ -379,7 +401,17 @@
       "Controllo touch semplice: questa lampada da tavolo LED funziona con l'interruttore tattile. Grazie alla funzione di m moire, basta far scorrere la modalità di luminosità prima di tingerla per tornare automaticamente dopo averla riaccesa",
       "Braccio flessibile: getti l'angolo della lampada come preferisci con il braccio flessibile a 180 e l'asse della base a 90. Puoi scegliere il miglior angolo di illuminazione per soddisfare le tue diverse esigenze. Grazie alla sua base robusta e stabile, la lampada da lettura manterrà la sua posizione e l'angolo, offrendo al contempo il miglior supporto di ricarica per smartphone, tablet o lettore",
       "Opaco in lega di alluminio: lampada da tavolo LED senza piombo né mercurio, nessuna radiazione UV o infrarossi. Il dissipatore di calore in lega di alluminio ha una fino a 50.000 ore, 40 volte più lunga delle lampade a incandescenza tradizionali."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.79,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 27.69,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0958STBXY",
@@ -391,14 +423,14 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 7570,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 7577,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Blivuself Lampada Da Tavolo Tiffany Dimensioni: Lampadario In Vetro Colorato Dimensioni Paralume: Larghezza 30 Cm, Altezza Totale 48 Cm (19 in), Larghezza Base 16,6 Cm (6.5 in), Spina Nera E Cavo, Con Interruttore A Pressione Sul Cavo, Lunghezza Cavo 145 Cm (57in), Sorgente Di Luce: E26x1, (Lampadina Led Inclusa) Ac110v L'Olio Minerale Che Abbiamo Aggiunto Alla Lampada Può Essere Pulito Con Un Panno Asciutto. Questa Bella Lampada Di Stile Mid Century Si Adatta Perfetto Per Una Mensola Della Camera Da Letto. Lampara De Mesa De Noche",
@@ -406,6 +438,12 @@
       "Base in metallo, con intricati dettagli intagliati. Lampade splendide e ben realizzate. Il colore bronzo retrò aggiunge un tocco vintage e si abbina a vari stili d'interni. La base robusta pesa 1 kg, progettata per una maggiore stabilità e un uso duraturo. La lampada è stata estremamente ben confezionata e semplice da montare, non ha richiesto tempo. Dona un po' di luce alla lampada di accento, il paralume scuro diventerà presto vibrante",
       "Blivuself Scelta della lampada: questa lampada da tavolo in stile Tiffany è assolutamente incredibile! I colori del vetro colorato sono notevoli. Questo tipo di grazioso comodino decorativo è adatto per divano, libreria, comò, tavolino laterale, corridoio, soggiorno, sala da pranzo, camera da letto delle figlie, bar, caffetteria, cucina, corridoio, ufficio, dormitorio; questo è anche il miglior regalo, regalo di San Valentino, festa del papà, festa della mamma. La divertente lampada da tavolo rende la tua stanza più eccitante. LáMpara De Mesa",
       "Bella lampada decorativa: questa lampada presenta paralumi fatti a mano. Trasuda un'atmosfera elegante e retrò. Aggiunge uno stile rurale vintage al tuo arredamento, si fonde perfettamente con varie estetiche di design, ed è perfetto per stili interni retrò, medievali, rurali e altri. Quando è chiuso, può diventare un bellissimo oggetto decorativo per la casa. Quando accendi la lampada, la lampadina emette una bella luce, creando una bella atmosfera per la tua casa"
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -418,14 +456,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 9418,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 9433,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Stile artistico： La copertina di un libro d'arte in rilievo vintage è un drago volante con un tocco irregolare. La lampada libro emana un'aura mitologica/fantastica. Questa lampada estetica è un regalo drago per gli uomini",
@@ -433,6 +471,12 @@
       "Regalo di lettura, regalo di libri： Questo è un libro regalo, può essere usato come decorazione per scrivanie o amanti dei libri. È un regalo per fidanzati e fidanzate, studenti, feste in famiglia e in ufficio e bambini per rilassarsi. La luce notturna del libro può essere utilizzata come regali di festa, regali di compleanno, regali di inaugurazione della casa e regali di Natale",
       "Decorazioni per la casa： Le luci decorative per libri sono appositamente progettate per essere utilizzate come parte di una libreria per decorare una stanza, un comodino, una libreria, un tavolino da caffè, qualsiasi piano del tavolo, completare il design degli interni e ottenere l'aspetto dell'arredamento che desideri, creare un atmosfera accademica, migliora lo stile di vita degli interni, libri decorativi unici portano stile e interesse visivo nel tuo spazio",
       "Relax Design： La lampada pieghevole proietta colori tenui, le luci a LED sono una lampada che cambia colore ， che può rendere il tuo soggiorno, camera da letto e sala da pranzo caldi e confortevoli.Inviare casualmente scatole di imballaggio nere o colorate senza compromettere la qualità della lampada da scrivania"
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -445,14 +489,14 @@
     "price": {
       "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 224,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 223,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Personalizza la tua luce】: Con 3 modalità a 5 colori, i livelli di luminosità, il timer e la funzione di memoria, la lampada da tavolo a LED può essere utilizzata per adattarsi in modo ottimale alle tue esigenze.",
@@ -460,7 +504,17 @@
       "【Adattatore e protezione degli occhi】: questa lampada da tavolo è dotata di un adattatore che fornisce una luce stabile, morbida e senza sfarfallio, illuminando ogni angolo della stanza. È perfetta per leggere, lavorare o studiare. È delicata sugli occhi e non provoca affaticamento.",
       "【Semplice ed efficiente dal punto di vista energetico】 Questa lampada da tavolo ha un design raffinato, semplice ed elegante. È robusta e sottile, perfetta per gli spazi ridotti. Questa lampada da comodino consuma il 75% in meno rispetto alle tradizionali lampadine a incandescenza con la stessa luminosità.",
       "【Sicurezza e lunga durata】: La tensione di esercizio è di 12 V, più sicurezza e calore estremamente basso stabile, questa lampada da tavolo non è né tossica né emette raggi UV. Questa lampada da tavolo dal design minimalista è ideale per adulti e bambini. È anche usato come decorazione in ufficio."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 33.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 37.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0D1DLY4H4",
@@ -472,14 +526,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 84,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Crea un ambiente di lavoro confortevole iniziando con una lampada da scrivania: La lampada da scrivania a LED SKYLEO non solo offre un'illuminazione brillante fino a 1300 lumen (112 sfere della lampada), ma fornisce anche varie temperature di colore e opzioni di colore per mantenere vivace il tuo spazio di lavoro",
@@ -487,7 +541,17 @@
       "Più funzionalità, più possibilità: Non è solo una lampada da scrivania, è il tuo assistente di vita. La semplice installazione consente di risparmiare spazio e la regolazione multidirezionale della testa della lampada amplia il campo visivo. Inoltre, può connettersi facilmente a qualsiasi interfaccia USB da 5 V/2 A, fornendo alimentazione ovunque e ogni volta che ne hai bisogno",
       "Design ragionevole, esperienza ponderata: Con la funzione timer integrata, puoi impostare facilmente la lampada da scrivania in modo che si spenga automaticamente dopo 45 minuti, mentre la funzione di memoria ricorda l'ultima impostazione di luminosità, offrendoti un'esperienza di illuminazione personalizzata. La lunghezza del cavo USB da 180 cm garantisce un utilizzo conveniente",
       "Che si tratti di casa, ufficio, studio o relax: la lampada da scrivania SKYLEO è la tua scelta preferita. Posizionalo sulla scrivania per sessioni di lavoro più produttive o nel soggiorno per creare un'atmosfera accogliente. Anche durante la nanna del bambino, la luce soffusa nutrirà ogni suo dolce sogno"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GK8NP71B",
@@ -499,14 +563,14 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 325,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Telecomando e touch: il telecomando ti permette di regolare la luminosità e la temperatura del colore con precisione a distanza senza doverti alzare, mentre il pulsante touch sulla testa della lampada la accende e alterna le modalità di temperatura del colore con un solo tocco, e la spegne con una pressione prolungata.",
@@ -514,6 +578,12 @@
       "Doppia testa regolabile e braccio flessibile: ogni testa luminosa ruota di 180 gradi e il braccio a collo di cigno si piega liberamente, così puoi dirigere la luce esattamente dove desideri e creare un ambiente di lavoro confortevole ed efficiente.",
       "Morsetto compatto, timer e memoria: il robusto morsetto in metallo da 5,5 cm si adatta a scrivanie fino a 5,5 cm di spessore e mantiene il tuo tavolo in ordine. Il timer spegne la lampada per te e la funzione memoria recupera la tua impostazione di luminosità preferita la volta successiva che l'accendi.",
       "Alimentazione USB e LED efficienti: alimentata via USB per una connessione flessibile a vari dispositivi, i LED da 12 W forniscono una luce stabile e senza sfarfallio che risparmia energia e protegge i tuoi occhi. Durevole e pratica per lavorare al computer, progettazione architettonica, disegno o studio."
+    ],
+    "priceHistory": [
+      {
+        "value": 37.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -526,14 +596,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 84,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design minimalista: La base ultrasottile della lampada da tavolo e robusta, stabile e libera piu spazio di lavoro, potendo essere incastrata direttamente in vari scenari.Posando una pianta sulla base, ottieni uno spazio pratico ed estetico",
@@ -541,6 +611,12 @@
       "Leggero, Portatile, Pronto: A differenza dei lampada da scrivania con morsetto, senza dover considerare lo spessore del tavolo o rimuovere il morsetto. Facilmente spostabile, regolabile a diversi angoli, con funzione antiscivolo",
       "Luce del tempo: In lavoro impegnato, la lampada scrivania LED timer-memoria ricorda di riposare gli occhi ogni 45 min, promuovendo l'uso scientifico degli occhi. Diventa l'assistente invisibile per una produttività ottimale",
       "Lascia respirare gli occhi: Skyleo luce da scrivania utilizza tecnologia Eye Care anti-sfarfallio per ridurre l'affaticamento. Con tecnologia LED energetica, Riduce il consumo ed e, pittura,cucito,artigianato,lettura etc"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -552,14 +628,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 3582,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 3583,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "✅【Cura degli occhi, dimmerazione continua temperatura colore regolabile】 - Testa della lampada da 34 cm che fornisce un'emissione luminosa uniforme Sorgente luminosa brillante che copre l'intera scrivania. Temperature di colore regolabili con dimmerazione continua (da 3000K a 5500K) con funzione di memoria, ideale per ogni occasione: lettura, lavoro, gioco, disegno, hobby, artigianato, ecc.",
@@ -567,6 +643,12 @@
       "✅ 【Funzione di memoria, modalità di lettura】 -La nostra lampada per architetti ha una funzione di memoria: quando si accende la lampada, torna all'ultima modalità di illuminazione. Accesso con un solo clic alla modalità lettura (4000K e 100% di luminosità), per godere di un piacevole tempo di lettura in modo rilassato.",
       "✅ 【Clip di metallo extra larghe, compatibili con gli interruttori a parete】 - La luce può essere facilmente attaccata alla scrivania o al tavolo dell'ufficio, risparmiando spazio sulla scrivania. La luce si accende e si spegne istantaneamente quando si controlla la luce con l'interruttore a parete o l'altoparlante intelligente.",
       "✅ 【Risparmio energetico, cosa si ottiene】 - Gli 84 LED ad alta efficienza consumano l'80% di energia in meno rispetto alle tradizionali lampadine a incandescenza, spegnimento automatico incorporato di 10/40 minuti, per non sprecare mai l'elettricità dimenticando di spegnere la luce.1 x lampada a morsetto da scrivania, 1 x adattatore di alimentazione CE (lunghezza del cavo di alimentazione 1,8 metri), 1 x manuale di istruzioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -579,14 +661,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 2080,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 2078,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "REGOLAZIONE CONTINUA DELLA TEMPERATURA DI COLORE & LUMINOSITÀ – Sia la temperatura di colore che la luminosità supportano la regolazione continua, rendendo lampada da scrivania estremamente adattabile a qualsiasi ambiente. Regolate in modo continuo la temperatura da 3000K caldi a 6500K freddi e variate la luminosità dal 10% al 100% – per una personalizzazione precisa, dal lavoro concentrato all’illuminazione rilassante.",
@@ -594,6 +676,12 @@
       "RESA CROMATICA ACCURATA PER ATTIVITÀ PROFESSIONALI – Un indice di resa cromatica (CRI) >90 garantisce una riproduzione naturale e fedele dei colori. Questo rende lampada da scrivania una scelta essenziale per graphic design, disegno, lavori artigianali di dettaglio e videochiamate dove i colori precisi contano, riducendo al contempo l’affaticamento degli occhi durante lunghe sessioni al computer.",
       "POSIZIONAMENTO PRECISO CON REGOLAZIONE 180° + 300° – lampada da scrivania è dotato di un braccio pieghevole orizzontalmente a 180°, un collo flessibile per regolazioni precise e una rotazione verticale di 300°. Questo consente di dirigere la luce esattamente sulla superficie di lavoro, eliminando i riflessi sullo schermo – un vantaggio ergonomico per lunghe sessioni lavorative.",
       "CONTROLLO DOPPIO CON TOUCH & TELECOMANDO – Controllate lampada da scrivania tramite il pannello touch reattivo sulla base o utilizzate il telecomando incluso per regolare senza fili luminosità, temperatura di colore, timer e alimentazione. La funzione memoria ripristina le ultime impostazioni dopo lo spegnimento, mantenendo condizioni di lavoro costanti."
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -606,14 +694,14 @@
     "price": {
       "value": 45.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 943,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Illuminazione Ultra-Ampia 200cm per Cure Oculari: Questa lampada da scrivania a LED eroga 1500 lumen con 24W di potenza. Con CRI>90 per colori realistici e tecnologia flicker-free, riduce l'affaticamento degli occhi. Il braccio allargato garantisce luce uniforme fino a 200cm.",
@@ -621,6 +709,12 @@
       "Regolazione Smooth della Luminosità 10%-100%: Modifica la luminosità da luce notturna morbida a simulazione di luce diurna. Regola finemente la tua illuminazione da ufficio per sincronizzarti con il ritmo circadiano, migliorando la concentrazione.",
       "Doppie Porte di Ricarica contro i Cavi: Dotata di porta USB-A (5V/2A) E porta Type-C (5V/2A) per ricaricare smartphone e tablet simultaneamente. Mantiene la scrivania in ordine.",
       "Doppia Modalità di Controllo per Flessibilità: Regola tutto tramite i comandi touch sulla lampada o il telecomando incluso (portata 10m). Controlla la tua lampada da studio comodamente dalla sedia.(Batteria non inclusa)"
+    ],
+    "priceHistory": [
+      {
+        "value": 45.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -633,14 +727,14 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
       "salesRank": 21,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🛡️🔌 Protezione della batteria durante la ricarica: Questa lampada è progettata per una ricarica USB delicata, in modo da proteggere la durata della batteria. Si consiglia di utilizzare, quando possibile, il cavo di ricarica USB incluso. Con alcuni caricabatterie rapidi, come PD/QC, la ricarica potrebbe non avviarsi correttamente",
@@ -648,6 +742,12 @@
       "💡 48 LED e 3 livelli di luminosità: in totale 48 LED (20 interni, 28 esterni) per un’illuminazione uniforme. Tre livelli di luminosità per soddisfare diverse esigenze",
       "🔋 Doppia batteria e lunga autonomia: design a doppia batteria per un uso prolungato: Livello 1 (16 h), Livello 2 (9 h), Livello 3 (7 h). Ideale per interni ed esterni senza ricariche frequenti",
       "🏡Uso versatile: funzionamento senza cavi, adatta per ufficio, camera da letto, soggiorno, caffè, giardino o terrazza. Crea ovunque un’atmosfera accogliente e rilassante"
+    ],
+    "priceHistory": [
+      {
+        "value": 36.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -660,14 +760,14 @@
     "price": {
       "value": 28.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
       "salesRank": 476,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Luminosità Variabile: Accendete la Lampade LED quando e dove volete e regolate il livello di luce e la modalità che vi serve (3 modalità di luce x 10 livelli di luminosità)",
@@ -675,7 +775,17 @@
       "Risparmiare Spazio: Pronto per essere riposto quando non viene utilizzato, non c'è bisogno di pensare allo spazio che occuperà sul tavolo. Inoltre, conferirà alla scrivania un aspetto più integrato e minimalista! All'accensione successiva sarà sufficiente portarlo all'angolo desiderato per continuare a lavorare",
       "Alleviare Stanchezza: Scoprirai che l'uso di SKELEO Lampada LED scrivania è più comodo e la luce fornisce un uso adattivo più lungo per i tuoi occhi (3200K-6500K, luce calda, luce diurna)",
       "Risparmio Energetico: SKYLEO Lampada Scrivania LED facili da usare, semplicemente collegando un adattatore da 5 V/2 A. Regolare la luminosità alla potenza massima di soli 13 W. L'aspettativa di vita ufficiale della lampada da scrivania a LED è di 50.000 ore"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 28.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C277LF46",
@@ -687,14 +797,14 @@
     "price": {
       "value": 46.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 2138,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 2137,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Lampada da scrivania a LED per la protezione degli occhi】-- la piccola lampada da scrivania HWT-H01 adotta le sfere della lampada a LED a spettro completo Bridgelux Vesta Thrive per emettere una luce naturale morbida e persino stabile, senza sfarfallio, senza immagini fantasma. Il design del tallone della lampada RG0 può assorbire il 99% della luce blu ad alta energia, la lampada da lettura certificata IEC non danneggerà gli occhi.",
@@ -702,6 +812,12 @@
       "【Lampada da scrivania con doppia porta di ricarica USB A+C】-- oltre all'illuminazione, la lampada da comodino ricaricabile Honeywell è dotata anche di porte di ricarica USB A e USB C (5 V/2,1 A), non solo è possibile caricare rapidamente il telefono, ma anche facilmente il tuo tablet, power bank o qualsiasi altro dispositivo alimentato tramite USB. In caso di collegamento, sia che la lampada da tavolo sia accesa o spenta, è disponibile la funzione di ricarica.",
       "【Grande lampada da tavolo rettangolare con illuminazione】-- LED da 11 W e 48 perline a spettro completo forniscono fino a 500 lumen di luminosità, luminosità sufficiente, la luce della lampada da tavolo a LED copre l'intero tavolo da lavoro, ideale per l'home office, lo studio, la lettura e altre luci scenari. Oltre 30.000 ore di perline LED di lunga durata possono ridurre fino al 75% della bolletta elettrica e sono la scelta migliore per risparmiare bollette elettriche ed energia.",
       "【Luce da scrivania pieghevole portatile】-- la luce da scrivania pieghevole ha un design moderno e semplice, raffinato e compatto, non solo facile da trasportare, facile da riporre, basta piegare e riporre; ma risparmia anche il 70% dello spazio sul desktop. Inoltre, il pannello luminoso opaco e l'asta della testa della lampada da lavoro sono migliorati e rinforzati, indipendentemente da quanto tempo viene utilizzata la luce della scrivania, la testa della lampada non si abbasserà facilmente."
+    ],
+    "priceHistory": [
+      {
+        "value": 46.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -714,14 +830,14 @@
     "price": {
       "value": 77.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 5853,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 5856,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【82,5 CM Lampada da Scrivania Pieghevole con Retroilluminazione】La lampada da scrivania Quntis presenta un design pieghevole a 3 sezioni brevettato. La sua luce frontale si accende per segmenti: ① accensione simultanea; ② centrale; ③ 2 estremi. Il suo paralume si piega orizzontalmente e la sua altezza massima raggiunge i 78 cm, illuminando uniformemente una superficie del tavolo di 1 × 1,8 m. La nuova illuminazione posteriore riduce efficacemente l'abbagliamento del contrasto chiaro-scuro, offrendo una doppia protezione per gli occhi.",
@@ -729,7 +845,17 @@
       "【Sensore Radar Intelligente】 La lampada da tavolo è dotata di una tecnologia avanzata con sensore radar con un angolo di rilevamento di 120°. È sufficiente premere il pulsante radar sul telecomando per attivare la funzione del sensore (la spia blu lampeggerà quando è attivata). Rileva con precisione i movimenti umani entro un raggio di 75 cm, consentendo un controllo intelligente che accende la luce quando qualcuno si avvicina e la spegne quando si allontana. Dopo aver rilevato l'assenza di movimenti, la luce si spegnerà automaticamente dopo 5 minuti.",
       "【Doppio controllo, 4 Livelli di Luminosità & 5 Temperature di Colore】 Controllo touch (4 pulsanti) + telecomando wireless 2.4G (2 batterie AAA incluse). La luce anteriore offre la regolazione della temperatura del colore (4 livelli + infinito: 3000k-4000k-5000k-6500k) e la regolazione della luminosità (5 livelli + infinito: 5%-15%-40%-70%-100%). La retroilluminazione ha una regolazione della luminosità indipendente.",
       "【Funzione Memoria & Timer】 Funzione Memoria: La lampada da tavolo memorizza con precisione le ultime impostazioni di luminosità e temperatura del colore. All'accensione, ripristina rapidamente la configurazione precedente senza necessità di nuove regolazioni. Funzione Timer: Tenere premuto il pulsante di accensione per 3 secondi per attivare il timer di 2 ore (indicato dal lampeggiamento della lampada), ideale per sessioni di lavoro o studio concentrate."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 77.39,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 85.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GXB1NBXL",
@@ -741,14 +867,14 @@
     "price": {
       "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 2544,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 2545,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【AMPIA ILLUMINAZIONE DA 80 CM PER GRANDI SUPERFICI DI LAVORO】 Questa lampada da scrivania LED con morsetto è dotata di una barra luminosa lunga 80 cm e larga 4 cm, offrendo un’illuminazione ampia e uniforme su scrivanie, banchi da lavoro o postazioni da cucito. Perfetta per ufficio, smart working, lettura, studio, disegno, cucito, montaggio video, videoconferenze e altri lavori di precisione.",
@@ -756,7 +882,17 @@
       "【LUCE CONFORTEVOLE PER GLI OCCHI CON CRI Ra95】 Con 1000 lumen e CRI Ra95, questa lampada a luce diurna offre un’illuminazione chiara e piacevole con una resa cromatica naturale. La luce morbida e a basso abbagliamento riduce i riflessi sullo schermo, è priva di luce blu nociva e aiuta a proteggere gli occhi. Perfetta per lunghe ore di lavoro alla scrivania, al computer o durante attività creative.",
       "【COLLO D’OCA FLESSIBILE & MORSETTO ROBUSTO】 Il robusto supporto in lega di alluminio e il resistente morsetto in metallo garantiscono una presa salda e una posizione stabile senza oscillazioni. Allo stesso tempo, la lampada per monitor può essere regolata in modo flessibile e fluido per orientare la luce esattamente dove serve. Adatta a piani con uno spessore di circa 1,5–7 cm.",
       "【FACILE UTILIZZO CON TIMER & FUNZIONE MEMORIA】 Tramite i pulsanti è possibile regolare comodamente la temperatura di colore e la luminosità. Tenendo premuto il pulsante di accensione/spegnimento si attiva il timer di 2 ore. Grazie alla funzione memoria, la lampada da scrivania LED dimmerabile ricorda l’ultima impostazione utilizzata per l’uso successivo."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 55.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.49,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09XF23WY2",
@@ -766,7 +902,7 @@
     "price": {
       "value": 31.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:16.350Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -797,15 +933,15 @@
     "priceHistory": [
       {
         "value": 31.19,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "PR310006-DWW",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 1484,
-      "checkedAt": "2026-12-30T12:26:16.350Z"
+      "salesRank": 1485,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -816,7 +952,7 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -836,7 +972,7 @@
     "priceHistory": [
       {
         "value": 35.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -848,7 +984,7 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -868,7 +1004,7 @@
     "priceHistory": [
       {
         "value": 59.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

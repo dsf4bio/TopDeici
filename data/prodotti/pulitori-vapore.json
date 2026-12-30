@@ -9,14 +9,14 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 987,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 989,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Alta pressione 5 bar】Dotato di una camera ad alta pressione da 5 bar migliorata e ben sigillata, questo pulitore a vapore a serbatoio heavy duty offre una potenza di pulizia superiore rispetto ai comuni apparecchi da 3,5 bar. È dotato di un blocco di sicurezza che impedisce l'accensione accidentale e di una funzione di spegnimento automatico: si spegne immediatamente in caso di sovrapressione o di livello dell'acqua troppo basso. L'impugnatura ergonomica antiscivolo riduce l'affaticamento della mano durante i lunghi lavori di pulizia.",
@@ -24,7 +24,17 @@
       "【Kit di 21 accessori】Questo pulitore a vapore a serbatoio multifunzione include un set completo di 21 accessori intercambiabili, più completo della maggior parte dei concorrenti con 10–15 pezzi. Include testine di pulizia in nylon e ottone, panni per stirare, panni in microfibra per lavapavimenti, tubi di prolunga, misurino, guanto protettivo, spazzole assortite e ugelli vari. Questo pulitore a vapore a serbatoio funziona benissimo su superfici piane, fessure e macchie ostinate, e serve anche come pratico generatore a vapore per tappeti per sollevare lo sporco incrostato dai tappeti per tappeto",
       "【Pulizia naturale ed ecologica】Questo pulitore a vapore a serbatoio heavy duty adotta una tecnologia di pulizia fisica con vapore puro ad alta temperatura, senza necessità di detergenti chimici, sicuro per famiglie, bambini e proprietari di animali. È un generatore a vapore versatile, ampiamente adatto a tappeti morbidi, pavimenti, forni da cucina, cappe aspiranti, finestre, WC, interni auto, cuce per animali, pavimenti in laminato e grill da esterno, soddisfacendo ogni esigenza di pulizia della casa e dell'auto.",
       "【Serbatoio grande da 1,1 l】Dotato di un serbatoio dell'acqua ad alta capacità da 1,1 l (38 oz), questo pulitore a vapore a serbatoio professionale riduce notevolmente la fatica dei rabbocchi frequenti. Riscalda rapidamente l'acqua fino a 160 °C e fornisce un'alimentazione continua e stabile di vapore ad alta pressione. Il volume d'acqua consigliato è di 900 ml (30 oz) per garantire un vapore più sicuro e stabile, consentendo la pulizia dell'intera stanza in un'unica soluzione per l'uso domestico quotidiano."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 210,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HS3QNCDT",
@@ -36,14 +46,14 @@
     "price": {
       "value": 52.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 7189,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 7196,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Pulizia estrema: il pulitore a vapore Klona produce un potente vapore ad alta temperatura di 221°F / 105 °C per eliminare facilmente batteri, sporco, polvere, grasso e molto altro ancora. Riporta la tua casa in condizioni impeccabili.",
@@ -51,6 +61,12 @@
       "Risparmio di tempo e fatica: sperimenta la comodità del nostro pulitore a vapore a mano, che richiede solo acqua per la pulizia, rinunciando quindi a strumenti complessi o procedure impegnative. Con il pulitore a vapore Klona è possibile svolgere le attività di pulizia in modo efficiente e godersi più tempo libero.",
       "Ampio set di accessori da 10 pezzi: il pulitore a vapore manuale Klona è adatto sia per le attività di pulizia che per la stiratura. Con un versatile set di accessori da 10 pezzi, tra cui una testina angolata, una prolunga pieghevole, una testina per spazzola, uno strumento a vapore per tessuti, un tergivetro in gomma per finestre. In questo modo si possono raggiungere fessure difficili da raggiungere, angoli, angoli e una varietà di superfici.",
       "Potente emissione di vapore: il nostro pulitore a vapore si riscalda rapidamente in soli 3 minuti e fornisce un potente vapore caldo. Con una potenza di 1050 W e un serbatoio d'acqua da 350 ml (quantità di acqua consigliata 250 ml), consente tempi di funzionamento continui di 10 minuti o più, garantendo così una pulizia efficiente ed efficace."
+    ],
+    "priceHistory": [
+      {
+        "value": 52.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -63,14 +79,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 30169,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 30200,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Riscaldamento Rapido a 110°C in 15 secondi, Pulitore a Vapore ad alta Pressione】TOPALL pulitore vapore casa è dotato di un motore in rame puro da 1200 W che si riscalda rapidamente fino a 110°C in soli 15 secondi, erogando 4 bar di vapore ad alta pressione per una pulizia profonda e accurata. Un sistema di vapore regolabile su tre livelli consente di adattare facilmente l'intensità del vapore alle diverse esigenze di pulizia.",
@@ -78,6 +94,12 @@
       "【Pulitore a Vapore Portatile per la Pulizia di Casa e Auto】 Il pulitore a vapore di un cavo di alimentazione e di un tubo per il vapore extra lunghi, per una lunghezza totale di 3,5 metri, è ideale per pulire sotto i mobili bassi, gli interni delle auto e le grandi superfici senza dover spostare frequentemente l'apparecchio. Il tubo in ABS rinforzato e di spessore maggiore mantiene la sua resistenza anche sotto vapore ad alta temperatura e pressione, garantendo durata.",
       "【Steam Cleaner ad alta Pressione Sicuro e Senza Sostanze Chimiche】 Questo pratico portatile per la casa utilizza solo acqua per una pulizia sicura e affidabile, senza l'utilizzo di sostanze chimiche. Questo metodo di pulizia sicuro ed ecologico protegge delicatamente i giocattoli dei bambini e le aree frequentate dagli animali domestici, rimuovendo efficacemente batteri e allergeni e permettendovi di godere di un ambiente interno fresco e pulito in tutta tranquillità.",
       "【Accessori per la Pulizia Completi】 Il potente pulitore a vapore professionale 20 in 1 include 2 accessori dedicati, 7 spazzole, guanti in silicone per la pulizia, panni per la pulizia e altri accessori. Ogni accessorio è progettato per specifiche esigenze di pulizia, garantendo risultati di pulizia efficaci e accurati."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -87,16 +109,10 @@
     "brand": "SQKMYSU",
     "model": "SC-06",
     "image": "https://m.media-amazon.com/images/I/410rvhKhG3L._SL500_.jpg",
-    "price": {
-      "value": 118.39,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Pulizia profonda ad alta temperatura: la scopa a vapore SQKMYSU pulisce la tua casa risparmiando tempo e fatica. Basta aggiungere acqua di rubinetto, questa scopa a vapore può raggiungere una temperatura molto elevata e lavorare rapidamente per generare vapore in soli 15 secondi.",
@@ -116,14 +132,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 12700,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 12704,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🔥 POTENTE PULIZIA A VAPORE DA 1500W: Si riscalda in circa 15 secondi ed eroga fino a 3 bar di vapore pressurizzato con una produzione di 25–35 g/min per sciogliere grasso, sporco e residui incrostati. Ideale per piani cottura, lavelli, rubinetti, piastrelle, fughe, griglie, forni e altre aree domestiche difficili da raggiungere, contribuendo a ridurre la dipendenza da detergenti chimici aggressivi.",
@@ -131,6 +147,12 @@
       "🎚️ VAPORE REGOLABILE SU 3 LIVELLI: Scegli tra 3 livelli di vapore per adattarti a diversi lavori di pulizia, dalla pulizia quotidiana più leggera al grasso ostinato della cucina e all'accumulo del bagno. L'emissione di vapore regolabile ti offre un migliore controllo sull'umidità e sulla potenza di pulizia, contribuendo a evitare che le superfici diventino inutilmente bagnate e rendendo la pulizia dettagliata più precisa.",
       "🛠️ STRUMENTI MULTIUSO E PROTEZIONE INTEGRATA: Usa l'ugello incluso, le spazzole in nylon, la spazzola per fughe, il raschietto e il tergivetro per finestre per affrontare angoli, fessure, linee delle piastrelle, vetro, elettrodomestici e altro ancora. Il rilevamento del livello basso dell'acqua, la protezione contro il surriscaldamento e una spia luminosa forniscono protezione aggiuntiva durante l'uso, mentre il tubo flessibile e l'impugnatura portatile rendono più facile pulire in tutta la casa e l'auto.",
       "📞 ASSISTENZA CLIENTI 24 ORE: Il tuo acquisto è supportato dal nostro team professionale di prodotto e da un team reattivo di assistenza post-vendita. Se hai domande su configurazione, accessori, funzionamento o prestazioni del prodotto, contattaci tramite Amazon. Risponderemo entro 24 ore e collaboreremo con te per risolvere i problemi relativi al prodotto."
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -143,14 +165,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 2449,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 2453,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【1500W ad Altissima Potenza & Vapore Istantaneo in 15s】 Progettato con un potente motore da 1500W, questo pulitore a vapore raggiunge temperature fino a 105 °C ed eroga vapore ad alta pressione in soli 15 secondi. A differenza dei modelli a bassa potenza che perdono rapidamente calore, il nostro apparecchio garantisce un getto continuo e ad alta velocità, capace di sciogliere anche il grasso bruciato, lo sporco più ostinato e le macchie più difficili. Perfetto per tutta la casa, cucina, bagno, auto e molto altro.",
@@ -158,7 +180,17 @@
       "【Grande Capacità da 1600ml per 40 Minuti di Vapore Continuo】 Dì addio alle continue interruzioni per ricaricare l'acqua: dotato di un capiente serbatoio trasparente da 1600 ml, questo pulitore a vapore portatile offre fino a 40 minuti di autonomia continua con un solo riempimento. Il livello dell'acqua visibile consente di monitorare la capacità residua a colpo d'occhio. Perfetto per la pulizia profonda di tutta la casa, dal soffitto della cucina al pavimento del bagno.",
       "【Kit di Accessori Multifunzione per Tutte le Superfici】 Un solo strumento per ogni tipo di sporco: il nostro versatile pulitore a vapore include un set completo di accessori dedicati – 1x lancia prolungata per angoli stretti, 1x spazzola in acciaio per le incrostazioni più resistenti di forno e barbecue, 2x spazzole in nylon per piastrelle e fughe delicate, e 2x tergivetri/raschietti per finestre e specchi. Dallo sgrassaggio profondo della cucina alle fughe del bagno, fino al rinfresco di divani e interni auto: questo dispositivo all-in-one raggiunge facilmente ogni angolo nascosto.",
       "【Controllo di Precisione a 3 Livelli & Elegante Luce LED Pulsante】 Mantieni il pieno controllo su ogni pulizia: l'innovativa regolazione meccanica a 3 pulsanti ti consente di passare con precisione tra le modalità di vapore Delicato, Standard e Jet (Potente). Arricchito da una sofisticata luce LED \"a respiro\", il pulitore offre un indicatore visivo intuitivo: pulsa delicatamente durante il riscaldamento e rimane fissa non appena l'apparecchio è pronto all'uso."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 139.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HTJSSCH6",
@@ -170,14 +202,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 15147,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 15156,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Pulizia a vapore efficiente per la casa: il pulitore a vapore AKPIAN genera un vapore caldo costante con una temperatura fino a 105 °C. Rimuove in modo affidabile sporco ostinato, grasso e impurità da diverse superfici, per una casa igienicamente pulita senza troppa fatica.",
@@ -185,7 +217,17 @@
       "Risparmio di tempo e pronto all'uso immediato: il pulitore a vapore portatile non richiede lunghi tempi di preparazione. Riempi il serbatoio con acqua e dopo soli 3 minuti di riscaldamento puoi iniziare. In questo modo potrai completare le fastidiose operazioni di pulizia in modo rapido ed efficiente.",
       "Set di accessori versatile per diverse applicazioni: la confezione include 10 pratici accessori, tra cui un ugello angolare, un'estensione flessibile, spazzole, uno strumento per la pulizia dei tessuti e un tergivetri. Potrai pulire senza sforzo lavelli da cucina, rubinetteria, piastrelle, tappezzeria dell'auto, divani e molto altro, sempre con l'accessorio giusto.",
       "Potente e durevole: con una potenza di 1050 W, il dispositivo genera vapore a lungo per una pulizia accurata. Il serbatoio dell'acqua da 350 ml consente un tempo di funzionamento di oltre 10 minuti (si consiglia il riempimento di 250 ml per i migliori risultati), ideale per l'uso quotidiano in ogni stanza."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FVL4CVYL",
@@ -197,14 +239,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1653,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 1654,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Riscaldamento Rapido in 15s, Vapore ad Alta Pressione 105°C】Questo pulitore a vapore raggiunge i 105 °C in soli 15 secondi ed eroga una pressione di 4 bar, sciogliendo istantaneamente grasso ostinato, sporco, macchie e batteri.",
@@ -212,6 +254,12 @@
       "【Serbatoio Trasparente Capiente da 1800 ml, meno ricariche】Dotato di un serbatoio dell’acqua trasparente da 1800 ml, questo steam cleaner ha un serbatoio di grandi dimensioni visibile che riduce notevolmente la frequenza delle ricariche: puoi completare la pulizia profonda di tutta la casa senza interruzioni.",
       "【Pulitore a Vapore Multiuso】Pulizia profonda tutto in uno per diverse superfici. Il nostro pulitore a vapore multiuso garantisce una pulizia approfondita su fughe delle piastrelle, angoli del bagno, interni dell’auto e superfici dei mobili. Un solo apparecchio per cucina, bagno e cura dell’auto, sostituisce diversi strumenti di pulizia.",
       "【Pulitore a Vapore Senza Prodotti Chimici】Pulizia a vapore puro senza sostanze chimiche. Il pulitore a vapore sfrutta la forza naturale del vapore puro ad alta temperatura per rimuovere sporco e unto, senza aggiungere alcun additivo chimico: più sicuro per la tua famiglia e i tuoi animali domestici."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -224,14 +272,14 @@
     "price": {
       "value": 83.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 6975,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 6982,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "2500 W Potente Pulitore a Vapore: grazie al suo robusto motore da 2500 W, questo pulitore vapore genera un vapore denso ad alta temperatura (105 °C) che scioglie senza sforzo grasso e sporco ostinati. Il vapore puro non contiene additivi chimici, il che lo rende totalmente sicuro e adatto alle famiglie con animali domestici e bambini. Goditi una pulizia profonda, igienica e sicura utilizzando nient’altro che vapore d’acqua",
@@ -239,6 +287,12 @@
       "Set di 18 Accessori per la Pulizia di Tutta la Casa: Questo apparecchio include un kit per la pulizia dei pavimenti che consente di pulire senza fatica tutti i pavimenti duri, oltre a una vasta gamma di spazzole e ugelli. Che si tratti di grasso in cucina, sporco in bagno, sporco sui pavimenti, finestre, tappezzeria o interni dell’auto, un unico apparecchio si occupa di tutto. Con i 18 accessori versatili del pulitore a vapore, avrai una soluzione completa per ogni angolo della tua casa",
       "Design Intuitivo e Funzionamento Flessibile: KingSom pulitore a vapore è dotato di un pulsante one-touch sull’impugnatura ergonomica, che consente di regolare facilmente i 3 livelli di vapore. Il raggio d’azione di 5,25 metri garantisce la massima libertà di movimento senza dover scollegare la spina, mentre la base con ruote rimovibile permette di spostarsi agevolmente da una stanza all’altra. Leggero e compatto, questo pulitore a vapore si ripone facilmente in spazi ridotti quando non viene utilizzato",
       "Sicurezza, Comfort e Assistenza Affidabile: KingSom pulitore a vapore dotato di un sistema di aggancio di precisione, garantisce che tutti gli accessori rimangano saldamente fissati durante l’uso, evitando oscillazioni e consentendo una pulizia sicura e senza sforzo. L’impugnatura ergonomica, progettata con cura, riduce l’affaticamento della mano, permettendoti di pulire più a lungo con maggiore comfort e sicurezza. Mettiamo inoltre a disposizione un team di assistenza clienti professionale, sempre pronto ad aiutarti"
+    ],
+    "priceHistory": [
+      {
+        "value": 83.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -251,14 +305,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1823,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 1824,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VAPORE CALDO POTENTE: 1050 W, riscaldamento rapido in 3-5 minuti, produce vapore caldo potente pressurizzato a 135 ℃ (275 ℉). Il pulitore a vapore è dotato di un ampio serbatoio dell'acqua con una capacità di 440 ml (la capacità di carico consigliata è di 250 ml) e dura fino a 10-12 minuti. Grazie all’elevata temperatura del vapore, elimina facilmente sporco, polvere, grasso e batteri senza l’utilizzo di prodotti chimici, garantendo una pulizia profonda e igienica di ogni angolo della casa.",
@@ -266,6 +320,12 @@
       "MULTIUSO E VERSATILI: i pulitori a vapore Rolipo sono adatti a diverse superfici e utilizzi, dalla cucina al bagno, dai tessuti ai sedili delle auto, offrendo una soluzione completa per diverse esigenze di pulizia. È perfetto per pulire fessure, angoli, spigoli difficili da raggiungere e una varietà di superfici e materiali, tra cui lavelli da cucina, griglie, servizi igienici, tende da doccia, pavimenti, giocattoli per bambini, automobili, divani (evitare la pelle)e vestiti.",
       "FACILE DA USARE: Progettato per essere portatile e facile da usare, il pulitore a vapore Rolipo è perfetto per pulire facilmente superfici come pavimenti, tappeti, divani, vetri e persino gli interni delle auto. Il cavo di alimentazione da 9,8 piedi garantisce un funzionamento efficiente e il suo design leggero lo rende facile da trasportare da una stanza all'altra della casa.",
       "ACCESSORI POTENTI: il nostro pulitore a vapore portatile Rolipo è dotato di un set di 12 accessori per garantire risultati di pulizia eccezionali. Il kit comprende una spazzola in rame, un ugello inclinabile, una prolunga pieghevole, tre ugelli a spazzola, un vaporizzatore per tessuti, un tergicristallo in gomma per finestre/porte e molti altri extra. Il nostro pulitore a vapore multifunzione garantisce una pulizia approfondita della tua casa. Se avete domande, non esitate a contattarci."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -278,14 +338,14 @@
     "price": {
       "value": 159.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 305856,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 307976,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Pulizia a Vapore Alta Pressione 2000W a 135°C】Grazie al potente sistema di riscaldamento da 2000W, questo pulitore a vapore genera vapore caldo fino a 135°C con una pressione di 65 PSI per aiutare a rimuovere grasso, calcare, residui di sapone e sporco ostinato. Come pulitore a vapore alta pressione, penetra nelle fughe, nelle piastrelle e nelle superfici difficili da pulire di cucina, bagno e zone molto utilizzate, utilizzando solo acqua",
@@ -293,6 +353,12 @@
       "【16 Accessori e Tubi di Estensione per Tutta la Casa】Dotato di 16 accessori versatili e 2 tubi di estensione, questo pulitore a vapore si adatta a diverse esigenze di pulizia. Può essere utilizzato per piastrelle, fughe, finestre, specchi, piano cucina, forno, griglia, divano, materassi, tappeti e tessuti. Con l’accessorio corretto diventa anche un efficace pulitore a vapore per divano e per gli interni dell’auto",
       "【Portata Totale di 5,3 m per Pulire Senza Limitazioni】Grazie al cavo di alimentazione da 3,5 m e al tubo vapore da 1,8 m, questo apparecchio offre una portata totale di circa 5,3 m. Puoi muoverti più liberamente tra corridoi, scale, bagni e grandi ambienti senza cambiare continuamente presa. Il pulitore a vapore fughe aiuta a raggiungere gli spazi più difficili, mentre il pulitore a vapore per auto facilita la pulizia dell’abitacolo",
       "【Pulizia a vapore di materassi e tessuti】 Il vapore caldo aiuta a pulire in profondità materassi, divani, biancheria da letto e cucce per animali domestici. Ideale per rinfrescare gli spazi dedicati al riposo e prendersi cura dei tessuti senza aggiungere detergenti. Utilizzare solo su superfici resistenti al vapore"
+    ],
+    "priceHistory": [
+      {
+        "value": 159.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -304,7 +370,7 @@
     "price": {
       "value": 51.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -323,19 +389,19 @@
     "priceHistory": [
       {
         "value": 51.43,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "S7888",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 3500,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 3505,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -348,14 +414,14 @@
     "price": {
       "value": 65.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 3328,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 3332,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Pulitore a vapore ad alta pressione】Si riscalda in soli 8 secondi e raggiunge una temperatura del vapore fino a 145 °C. Il getto scioglie il grasso ostinato e ammorbidisce lo sporco incrostato, facilitando la pulizia di forni, griglie, cappe aspiranti e altre superfici",
@@ -363,7 +429,17 @@
       "【Serbatoio da 1,8 L e raggio d’azione fino a 5 m】Il cavo di alimentazione da 3 m e il tubo del vapore da 2 m offrono un raggio d’azione complessivo fino a 5 m, per raggiungere comodamente diverse zone della casa. A serbatoio pieno, il pulitore a vapore portatile consente oltre un’ora di pulizia continua",
       "【Kit completo con 18 accessori】Il pulitore a vapore è adatto a cucina, cappe aspiranti, armadietti, vetri, lavabi, vasche, box doccia, piastrelle, pavimenti, barbecue e zone dedicate agli animali domestici. Con la prolunga puoi raggiungere più facilmente divani, mobili imbottiti e interni dell’auto. Puoi anche usare il vapore per distendere le pieghe dei capi. Pulisce in profondità con il solo vapore ed è pratico per le famiglie con bambini e animali domestici",
       "【Tubo flessibile rinforzato】Il tubo interno è realizzato in plastica di alta qualità, mentre il rivestimento esterno è in materiale plastico flessibile ed estensibile. Il tubo ha superato le prove di trazione e flessione a 100 °C e a 0 °C senza mostrare crepe, a conferma della sua resistenza durante l’uso"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 65.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HMBPQQK7",
@@ -375,14 +451,14 @@
     "price": {
       "value": 54.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 4927,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 4931,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "2500W di potenza e 4bar di pressione: Pulitore a vapore ad alte prestazioni è dotato di un motore da 2500W e si riscalda in soli 15 secondi. La pressione di 4 bar rimuove facilmente sporco ostinato, grasso e incrostazioni, garantendo una pulizia profonda",
@@ -390,7 +466,17 @@
       "Vapore ad alta temperatura da 105 °C: Pulitore a vapore ad alta pressione produce vapore tra 105 °C, permettendo una pulizia profonda e igienica senza detergenti chimici. Elimina fino al 99,99%* di batteri, virus e acari. Una soluzione naturale ideale per famiglie con bambini, donne in gravidanza e animali domestici",
       "Pulitore a Vapore Portatile per la Pulizia di Casa e Auto: Pulitore a vapore di un cavo di 1.5m alimentazione e di un 2m tubo per il vapore extra lunghi, per una lunghezza totale di 3,5 metri, gli interni delle auto e le grandi superfici senza dover spostare frequentemente l'apparecchio",
       "Robusto, durevole e facile da trasportare: Pulitore a Vapore Portatile corpo in ABS resistente al calore offre un'elevata resistenza agli urti e all'usura per una maggiore durata"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 54.14,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F9FJSHHD",
@@ -402,14 +488,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 11240,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 11256,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "⚡【Pulitore a Vapore Portatile 2500W – Riscaldamento in 15 Secondi, 100°C e 4 Bar di Pressione】Questo potente pulitore a vapore multifunzione da 2500W genera vapore caldo fino a 100°C e 4 bar di pressione in soli 15 secondi. Che si tratti di macchie di grasso ostinate in cucina, depositi di calcare in bagno o macchie seccate sui tessuti – il vapore caldo rimuove facilmente e igienicamente anche lo sporco più ostinato. Questo pulitore a vapore portatile è la scelta ideale per famiglie con bambini, animali domestici o persone con problemi respiratori.",
@@ -417,6 +503,12 @@
       "🌿【Senza Additivi – Solo Acqua, Nessun Residuo】Questo pulitore a vapore portatile garantisce una pulizia profonda con il solo vapore acqueo puro. Il vapore caldo a 100°C pulisce le superfici a fondo, non contiene detergenti irritanti e non lascia alcun residuo. È ideale per famiglie con bambini piccoli, donne in gravidanza e allergici che tengono molto a un ambiente domestico pulito e sano.",
       "💧【Serbatoio Acqua da 1250 ml – 30 Minuti di Pulizia Continua Senza Rabbocco】Il generoso serbatoio da 1250 ml consente una pulizia ininterrotta fino a 30 minuti – ideale per la pulizia profonda di interi appartamenti, più stanze o l'interno dell'auto. Niente fastidiosi stop per rabboccare, niente pause di raffreddamento – semplicemente una pulizia potente e continua dall'inizio alla fine.",
       "🏡【Compatto e Leggero – Solo 1,8 kg, Facile da Riporre e Sempre Pronto All'uso】Con dimensioni di 24*15*15 cm e un peso di circa 1,8 kg, il pulitore a vapore portatile è piacevolmente leggero e maneggevole – pulizia senza affaticamento anche per sessioni prolungate. Il design compatto consente un riporre salvaspazio in qualsiasi armadio. Perfetto per un uso rapido tra un'attività e l'altra, per la pulizia settimanale o in viaggio – soddisfa perfettamente tutte le esigenze ogni volta che serve."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -429,14 +521,14 @@
     "price": {
       "value": 59.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 3328,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 3332,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Vapore pronto in 15 secondi】Il pulitore a vapore portatile da 1200 W si riscalda rapidamente. Il getto di vapore caldo aiuta ad ammorbidire grasso, macchie e sporco incrostato, facilitando la pulizia di cucina e bagno, in particolare di piastrelle, fughe, lavelli, piani di lavoro e altre superfici resistenti al calore",
@@ -444,7 +536,17 @@
       "【Compatto e leggero, solo 0,92 kg】Con un peso di soli 0,92 kg, questo pulitore a vapore portatile è facile da maneggiare e riduce l’affaticamento durante l’uso. Il design compatto facilita la pulizia di angoli, fughe, rubinetti, bordi delle finestre e altri punti difficili da raggiungere",
       "【Serbatoio trasparente da 400 ml e blocco di sicurezza】Il serbatoio trasparente consente di controllare il livello dell’acqua in qualsiasi momento senza aprirlo. Il blocco di sicurezza per bambini aiuta a prevenire l’accensione accidentale del pulitore a vapore durante l’uso quotidiano",
       "【10 accessori per diverse superfici】Il pulitore a vapore include accessori per vetri, fughe, tessuti d’arredo, angoli e superfici resistenti al calore. È adatto alla pulizia di cucina, bagno, pavimenti, interni dell’auto, finestre, divani, tappeti, persiane, radiatori e microonde"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HX6WZYJY",
@@ -456,14 +558,14 @@
     "price": {
       "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 26253,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 26272,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "⚡ Riscaldamento rapido in 10 secondi: il pulitore a vapore portatile Muvano, con potenza 1500W, genera vapore pressurizzato a 110°C in soli 10 secondi. Questo pulitore vapore casa scioglie facilmente grasso, sporco e macchie ostinate su piani cucina, piastrelle del bagno, fughe e altro, rendendo le pulizie quotidiane più veloci e senza attese.",
@@ -471,7 +573,17 @@
       "🔧 Accessori a incastro: il sistema di aggancio rapido permette di montare saldamente gli accessori in un attimo. Passa facilmente da uno strumento all’altro per pulire fughe, fornelli, lavandini, tappezzeria e altre superfici, mantenendo prestazioni costanti del vapore.",
       "💧 Serbatoio visibile da 450ml: il design trasparente ti consente di controllare il livello dell’acqua in ogni momento. Con capienza 450ml, puoi pulire più a lungo senza frequenti rabbocchi. Aggiungi acqua in qualsiasi momento senza attendere il raffreddamento, per una pulizia continua con il tuo pulitore a vapore.",
       "🏠 Pulizia multiuso senza prodotti chimici: il vapore ad alta temperatura aiuta a rimuovere grasso, sporco e residui usando solo acqua, riducendo l’uso di detergenti aggressivi. Perfetto per cucina, bagno, piastrelle, fughe, lavandini, piani cottura, tappezzeria, finestre e interni auto. Questo vaporella pulitore vapore casa offre una pulizia ecologica e versatile per tutta la casa."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 55.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B016L3IJFW",
@@ -483,14 +595,14 @@
     "price": {
       "value": 81.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 4669,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 4674,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Pulizia quotidiana pratica e versatile: ideale per la pulizia di numerose superfici della casa, aiuta a rimuovere sporco e residui utilizzando il vapore e la sola acqua di rubinetto, senza necessità di detergenti.",
@@ -498,6 +610,12 @@
       "Vapore regolabile per diverse esigenze di pulizia: regola l'emissione di vapore fino a 85 g/min per adattare il trattamento alle diverse superfici e ai differenti livelli di sporco.",
       "Approvato dalla British Allergy Foundation: Polti Vaporetto Smart 30_R ha ottenuto il sigillo di approvazione BAF (British Allergy Foundation), a seguito di test condotti per valutarne l’efficacia nella rimozione degli allergeni.",
       "Caldaia ad alta pressione fino a 3 bar: garantisce prestazioni efficaci per le attività di pulizia quotidiana; dotata di tappo di sicurezza per un utilizzo pratico e controllato. Capacità caldaia 1,6 L."
+    ],
+    "priceHistory": [
+      {
+        "value": 81.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -510,14 +628,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 17167,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 17179,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Potente Pulitore a Vapore ad Alta Temperatura】: Dotato di una potenza di 2500 W, il nostro pulitore a vapore ad alta temperatura raggiunge i 105 °C (221 °F) in soli 10 secondi a una pressione di 3 BAR. Pulisce efficacemente sporco, polvere e macchie da una varietà di superfici, rendendo le tue attività di pulizia quotidiane facili e senza l'uso di sostanze chimiche.",
@@ -525,6 +643,12 @@
       "【1200ml Capacità del Serbatoio Dell'acqua】: Il nostro pulitore a vapore portatile è dotato di un ampio serbatoio dell'acqua da 1200 ml (42,24 oz). Per evitare un riempimento eccessivo, si consiglia di mantenere il livello dell'acqua a una capacità pari o inferiore a questa. Una volta riempito fino al livello consigliato, il pulitore a vapore può funzionare ininterrottamente per 35-45 minuti, offrendo tempo sufficiente per una pulizia accurata.",
       "【Include 9 Accessori per la Pulizia】: il nostro pulitore a vapore multifunzione è dotato di un kit completo di 9 accessori. Questi strumenti versatili consentono di pulire facilmente piani cottura, pentole, piastrelle, fughe, divani, tappeti e interni auto, offrendo una soluzione completa per le esigenze di pulizia della casa.",
       "【Pulitore a Vapore Portatile】: il nostro pulitore a vapore è dotato di un tubo di uscita del vapore da 2 metri e di un cavo di alimentazione da 1,5 metri, che lo rendono facile da trasportare e utilizzare. Puoi spostarlo facilmente da una stanza all'altra e pulire anche le aree difficili da raggiungere della casa."
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -537,14 +661,14 @@
     "price": {
       "value": 186,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:38.635Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 2510,
-      "checkedAt": "2026-12-30T12:18:38.635Z"
+      "salesRank": 2515,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Pulizia veloce ed efficace, senza detersivi, solo acqua di rubinetto; Versatile e pratico da usare per una pulizia completa della casa",
@@ -552,6 +676,12 @@
       "Serbatoio estraibile trasparente, ampia capacità 2 litri, autonomia illimitata sistema autorefill",
       "9 accessori in dotazione con spazzola Vaporforce, parking accessori integrato",
       "Spia pronto vapore e segnale mancanza acqua, tasto accensione ON/OFF; Sistema di pulizia caldaia e maniglia di trasporto ergonomica"
+    ],
+    "priceHistory": [
+      {
+        "value": 186,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -563,7 +693,7 @@
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -595,7 +725,7 @@
     "priceHistory": [
       {
         "value": 74.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -630,13 +760,13 @@
     "price": {
       "value": 127.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 127.96,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -649,7 +779,7 @@
     "price": {
       "value": 215.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -668,7 +798,7 @@
     "priceHistory": [
       {
         "value": 215.22,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -678,12 +808,6 @@
     "title": "Shark Scopa a vapore leggera per pavimenti duri, con 2 pan",
     "brand": "Shark",
     "image": "https://m.media-amazon.com/images/I/31OJKrxUikL._SL500_.jpg",
-    "price": {
-      "value": 66.58,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.4,
       "count": 6382,
@@ -713,7 +837,7 @@
     "price": {
       "value": 104.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -743,7 +867,7 @@
     "priceHistory": [
       {
         "value": 104.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -756,7 +880,7 @@
     "price": {
       "value": 67.75,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -788,12 +912,12 @@
     "priceHistory": [
       {
         "value": 67.75,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 84.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -805,7 +929,7 @@
     "price": {
       "value": 179.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -835,7 +959,7 @@
     "priceHistory": [
       {
         "value": 179.98,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -848,7 +972,7 @@
     "price": {
       "value": 81.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -867,7 +991,7 @@
     "priceHistory": [
       {
         "value": 81.43,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

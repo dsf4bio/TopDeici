@@ -9,14 +9,14 @@
     "price": {
       "value": 30.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 23,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Cancellazione adattiva rumore in tempo reale L’ANC riduce il rumore fino a 52 dB. La tecnologia adattiva rileva l’ambiente circostante e seleziona la cancellazione del rumore più adatta a te.",
@@ -24,7 +24,17 @@
       "Traduzione AI in tempo reale in +100 lingue Comunica bene in +100 lingue. L’AI traduce istantaneamente la voce con grande precisione, mantenendo le sessioni fluide e naturali.",
       "6 microfoni potenziati dall’AI per chiamate chiare 6 microfoni e un algoritmo AI di riduzione rumore per separare la voce dai rumori di fondo e mantiene le chiamate chiare anche all’aperto.",
       "Autonomia lunga e ricarica rapida 10 ore di riproduzione con una carica (50 ore con la custodia). 8 ore per carica e 40 ore totali con riduzione rumore. Ricarica di 10 minuti per 3,5 ore di ascolto."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 30.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HR56FV79",
@@ -36,14 +46,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 17149,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 17148,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Audio personalizzato con l'app Zemyee Life – 48 modalità EQ e equalizzatore a 10 bande】Personalizza il suono dei tuoi auricolari Bluetooth con l'app Zemyee Life. Scegli tra 48 modalità EQ preimpostate, organizzate per genere musicale, e visualizza le caratteristiche sonore attraverso il grafico radar. Regola le 10 bande dell'equalizzatore per creare il tuo profilo audio: bassi più potenti per il fitness, voci più chiare per i podcast o un suono equilibrato per la musica quotidiana. Con EQ Community puoi scoprire, applicare e condividere le configurazioni audio di altri utenti. Puoi inoltre personalizzare i comandi touch in base alle tue preferenze.",
@@ -51,7 +61,17 @@
       "【Audio Hi-Fi immersivo – Driver da 14,2 mm e bassi profondi】 I driver da 14,2 mm con membrana composita offrono un suono ricco e dettagliato, con bassi profondi, voci naturali e alti nitidi. Il supporto ai codec audio AAC e SBC contribuisce a offrire un'esperienza di ascolto piacevole e coinvolgente. Che tu preferisca ascoltare musica, podcast o guardare video, questi auricolari Bluetooth sportivi ti permettono di apprezzare i dettagli sonori durante la giornata, a casa, in viaggio o durante l'allenamento.",
       "【4 microfoni ENC – Chiamate più chiare e voce nitida】 Dotati di 4 microfoni HD e tecnologia ENC, questi auricolari Bluetooth aiutano a ridurre i rumori ambientali durante le chiamate, migliorando la chiarezza della voce. Che tu sia in ufficio, in viaggio, per strada o all'aperto, puoi conversare con maggiore naturalezza. Ideali per telefonate di lavoro, conversazioni quotidiane e chiamate durante gli spostamenti.",
       "【Auricolari sportivi con ganci ergonomici – Comfort, stabilità e protezione IPX8】 Progettati per running, fitness, palestra e allenamenti quotidiani, questi auricolari sportivi con ganci ergonomici inclinati a 45° offrono una vestibilità stabile anche durante i movimenti. Ogni auricolare pesa solo 4 g, per una sensazione di leggerezza e comfort anche durante l'utilizzo prolungato. I gommini in silicone inclusi in 3 misure (S/M/L) permettono di scegliere la vestibilità più adatta alle tue orecchie. La certificazione IPX8 offre protezione dall'acqua, rendendoli adatti a diverse attività sportive."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 27.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GXVSD8BD",
@@ -63,14 +83,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 9637,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 9640,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Stereo HiFi e Chiamate Chiare: Cuffie wireless utilizzano altoparlanti professionali da 13 mm, aggiungono un design a diaframma composito, offrono un fantastico suono coinvolgente con bassi profondi, medi pastosi e alti nitidi. può captare la tua voce con maggiore precisione anche in un ambiente affollato. Auricolare bluetooth con doppio microfono crea un suono avvolgente e calibrato sul tuo orecchio, ti fa immergere nella tua musica e nei tuoi film preferiti.",
@@ -78,6 +98,12 @@
       "40 Ore di Riproduzione e Display a LED: Progettati con un display digitale a LED, gli cuffie senza fili consentono di capire l'energia residua della custodia di ricarica e lo stato di carica degli auricolari in tempo reale. Auricolari wireless offrono 8 ore di riproduzione con una singola carica e fino a 40 ore di riproduzione con la custodia di ricarica portatile. Non preoccupatevi della durata della batteria anche durante i viaggi più lunghi.",
       "Design Ergonomico e Impermeabilità IP7: Cuffie Bluetooth Sport sono ergonomiche e dotate di 3 tappi(S/M/L) in silicone, I cuscinetti sono comodissimi, e tengono ben fermi gli i63, progettati per diverse forme di orecchio per garantire una comoda vestibilità. Auricolari bluetooth sport hanno un design impermeabile IP7, la tecnologia impermeabile protegge efficacemente cuffie in ear da eventuali danni causati dal sudore e dalla pioggia per garantirne la vita utile.",
       "Controllo Touch e Mini Design: Cuffie in ear adotta la tecnologia touch avanzata, vi offre È possibile alzare/abbassare il volume, passare alla canzone precedente/successiva, rispondere/rifiutare il telefono, attivare siricambiare canzone e attivare l'assistente vocale senza utilizzare il telefono stesso. Auricolari sport sono progettati per adattarsi comodamente alle orecchie e pesano solo 3.8g ciascuno. la custodia di ricarica è piccola, solo 40g e può essere facilmente riposta in tasca."
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -90,14 +116,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 617,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 616,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "COMODITÀ PER TUTTO IL GIORNO, OVUNQUE TU VADA: Il design con clip auricolare si aggancia delicatamente e rimane stabile. Perfetto per il tragitto mattutino, il lavoro alla scrivania o una chiacchierata mentre porti a spasso il cane",
@@ -105,7 +131,17 @@
       "PASSAGGIO FACILE TRA DISPOSITIVI: Collegati a due dispositivi alla volta con Bluetooth 5.4. Rispondi a una telefonata mentre guardi un video sul tablet, senza bisogno di ricollegarti",
       "CHIAMATE CHIARE IN MOVIMENTO: Se passeggi per la città o lavori da un bar, il microfono e la tecnologia di riduzione del rumore mantengono la voce nitida e facile da sentire",
       "PRONTI PER LA PIOGGIA: Con impermeabilità IPX4, sono ideali per allenarsi o per una passeggiata sotto la pioggia"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DGKKK77M",
@@ -114,17 +150,11 @@
     "brand": "HUAWEI",
     "model": "Orca-T100",
     "image": "https://m.media-amazon.com/images/I/31e5vZpi4HL._SL500_.jpg",
-    "price": {
-      "value": 79.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 332121,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 333008,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design compatto: gli auricolari Huawei Free Buds 6i T0019 presentano una struttura elegante e leggera per un comodo utilizzo tutto il giorno.",
@@ -142,7 +172,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -162,7 +192,7 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -176,14 +206,14 @@
     "price": {
       "value": 35.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 578,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 577,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VI PRESENTIAMO LE CUFFIE SONY WF-C510: Incredibilmente comode, con una fantastica qualità del suono e ricche di funzioni, i suoi auricolari sono tra i più piccoli e leggeri di sempre!",
@@ -191,7 +221,17 @@
       "COMODE E LEGGERE: Con un peso di soli 4,6 g e un design compatto ed ergonomico, queste cuffie wireless offrono un'incredibile stabilità, permettendoti di goderti la tua musica anche durante la corsa",
       "RIPRODUZIONE NON-STOP: Goditi una durata totale della batteria di 22 ore (11 ore dagli auricolari + 11 ore dalla custodia). La funzione di ricarica rapida fornisce 1 ora di riproduzione in soli 5 minuti",
       "CONNETTI DUE DISPOSITIVI CONTEMPORANEAMENTE: con la Connessione Multipoint, associa contemporaneamente due dispositivi tramite Bluetooth e passa agilmente da uno all'altro, perfetto per iPhone, Android, PC o Mac"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 35.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GY4SMG41",
@@ -203,14 +243,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 18401,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 18397,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SECUREFIT COMODO: I gommini auricolari testurizzati assicurano una vestibilità più leggera e stabile con una tenuta forte per un ascolto migliore",
@@ -218,6 +258,12 @@
       "6 MIC PER CHIAMATE CHIARE: Tre microfoni su ciascun lato oltre alla riduzione del rumore IA assicurano un’acquisizione più chiara della voce negli ambienti rumorosi",
       "48 ORE DI RIPRODUZIONE: Fino a 12 ore con gli auricolari oltre a 36 ore con l’alloggiamento compatto; 10 minuti di ricarica rapida aggiungono 2 ore extra",
       "BLUETOOTH 6.0 E AURACAST: Connessione multipoint stabile con supporto per trasmissioni pubbliche e accoppiamento rapido"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -228,7 +274,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -257,7 +303,7 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -271,14 +317,14 @@
     "price": {
       "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 88525,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 89555,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Cancellazione attiva del rumore 55dB con banda ultra ampia 5000Hz】 Le OPPO Enco Air5 Pro offrono una cancellazione attiva del rumore profonda di 55dB su una banda ultra ampia di 5000Hz. L'algoritmo ANC dinamico si adatta in tempo reale al condotto uditivo e all'ambiente, riducendo efficacemente voci umane e rumori di fondo. Protezione IP55 contro sudore e pioggia.",
@@ -286,7 +332,17 @@
       "【Driver 12mm rivestito titanio con Audio Hi-Res e LHDC 5.0】 Il driver dinamico da 12mm con membrana in PET titanato offre una risposta ai transienti rapida e bassi incisivi. Audio Hi-Res con LHDC 5.0 supporta campionamenti fino a 96kHz e bitrate wireless fino a 1Mbps per una riproduzione fedele. OPPO Alive Audio crea un palcoscenico sonoro a 360°, con Sound Master EQ per un suono personalizzato.",
       "【Fino a 54 ore di autonomia con doppia connessione tra sistemi】 Goditi fino a 54 ore di riproduzione totale con la custodia di ricarica, liberandoti dall'ansia della batteria durante lunghi viaggi. La doppia connessione consente l'abbinamento simultaneo con due dispositivi su Android, iOS e Windows – passa senza problemi dalle chiamate di lavoro all'intrattenimento senza perdere un colpo.",
       "【Controlli touch intelligenti con Bluetooth 6.0 e Traduzione IA】 Bluetooth 6.0 garantisce connessioni wireless più rapide e stabili. Il controllo del volume a scorrimento ti permette di regolare l'audio con un semplice gesto, mentre Spotify Tap offre accesso immediato a consigli musicali personalizzati. La traduzione IA abilita conversazioni in tempo reale in più lingue, abbattendo le barriere comunicative durante i tuoi spostamenti."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 55.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DHL7WWMQ",
@@ -298,14 +354,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1546,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 1547,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "La tua musica sempre con te: con le cuffie JBL Endurance Race 2 potrai goderti 12 ore di ascolto, più altre 36 ore nella custodia di ricarica; e con soli 10 minuti di ricarica tramite USB-C otterrai 4 ore extra",
@@ -313,7 +369,17 @@
       "Ascolto senza distrazioni: resta concentrato ed effettua chiamate nitide grazie alla cancellazione attiva del rumore e ai due microfoni beamforming su ogni auricolare; e con Smart Ambient mantieni il contatto con l'ambiente circostante",
       "Modalità Sport: abbina il tuo workout a una delle 6 impostazioni disponibili sull'app JBL Headphones o rilassati con la modalità Relax per suoni suggestivi dopo l'allenamento",
       "Connessione Multi-point: collega le cuffiette senza fili a più dispositivi e passa facilmente dal tablet al cellulare o rispondi a una chiamata con un semplice gesto"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DK3W2XK3",
@@ -325,14 +391,14 @@
     "price": {
       "value": 70.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 1726,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 1729,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Suono di qualità: gli auricolari senza fili JBL Tune Beam 2 offrono il potente suono JBL Pure Bass con cancellazione adattiva del rumore per filtrare i suoni indesiderati e Smart Ambient per controllare ciò che vuoi sentire del mondo esterno",
@@ -340,7 +406,17 @@
       "Musica in ogni condizione: le cuffie in-ear JBL Tune Beam 2 sono resistenti ad acqua e polvere IP54, per usarle anche con la pioggia o il vento senza problemi",
       "Batteria di lunga durata: goditi 8 ore di ascolto più altre 24 ore con la custodia di ricarica con ANC attivato, oppure fino a 12 ore più 36 ore con ANC disattivato",
       "Connessione Multipoint: con Fast Pair e Microsoft Swift Pair per Android e computer Microsoft, colleghi rapidamente le cuffiette a più dispositivi Bluetooth insieme e passi facilmente dal tablet al cellulare"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 70.1,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FCS5SLLZ",
@@ -349,17 +425,11 @@
     "brand": "Samsung",
     "model": "SM-R410NZKAMEA",
     "image": "https://m.media-amazon.com/images/I/31coTGUme6L._SL500_.jpg",
-    "price": {
-      "value": 56.79,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1444,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 1445,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Bassi audaci, suono bilanciato: goditi un suono accuratamente realizzato con alti chiari e bassi profondi e ben sintonizzati che rimangono fedeli al ritmo.",
@@ -379,14 +449,14 @@
     "price": {
       "value": 27.26,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 617,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 616,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "COMODITÀ PER TUTTO IL GIORNO, OVUNQUE TU VADA: Il design con clip auricolare si aggancia delicatamente e rimane stabile. Perfetto per il tragitto mattutino, il lavoro alla scrivania o una chiacchierata mentre porti a spasso il cane",
@@ -394,7 +464,17 @@
       "PASSAGGIO FACILE TRA DISPOSITIVI: Collegati a due dispositivi alla volta con Bluetooth 5.4. Rispondi a una telefonata mentre guardi un video sul tablet, senza bisogno di ricollegarti",
       "CHIAMATE CHIARE IN MOVIMENTO: Se passeggi per la città o lavori da un bar, il microfono e la tecnologia di riduzione del rumore mantengono la voce nitida e facile da sentire",
       "PRONTI PER LA PIOGGIA: Con impermeabilità IPX4, sono ideali per allenarsi o per una passeggiata sotto la pioggia"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 27.26,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DK3TBCRD",
@@ -406,14 +486,14 @@
     "price": {
       "value": 72.28,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 4126,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "salesRank": 4127,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Suono di qualità: gli auricolari senza fili JBL Tune Flex 2 offrono il potente suono JBL Pure Bass con cancellazione adattiva del rumore per filtrare i suoni indesiderati e Smart Ambient per controllare ciò che vuoi sentire del mondo esterno",
@@ -421,7 +501,17 @@
       "Musica in ogni condizione: le cuffie in-ear JBL Tune Flex 2 sono resistenti ad acqua e polvere IP54, per usarle anche con la pioggia o il vento senza problemi",
       "Batteria di lunga durata: goditi 8 ore di ascolto più altre 24 ore con la custodia di ricarica con ANC attivato, oppure fino a 12 ore più 36 ore con ANC disattivato",
       "Connessione Multipoint: con Fast Pair e Microsoft Swift Pair per Android e computer Microsoft, colleghi rapidamente le cuffiette a più dispositivi Bluetooth insieme e passi facilmente dal tablet al cellulare"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 72.28,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HTSHM3LW",
@@ -433,14 +523,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:45.139Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 59,
-      "checkedAt": "2026-12-30T12:14:45.139Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Nuova Tecnologia Bluetooth 5.4 e ENC Chiari Chiamate: Cuffie bluetooth dotate di bluetooth 5.4 e di una nuova generazione di antenne di segnale, un miglioramento del 75% del segnale,un'eccellente stabilità della connessione(raggio di trasmissione 15 metri) e forti capacità anti-interferenza. Le auricolari bluetooth sfruttano un potente e innovativo algoritmo di cancellazione dei rumori di fondo che garantisce chiamate chiare e cristalline anche negli ambienti più rumorosi.",
@@ -448,7 +538,17 @@
       "56Ore di Riproduzione e Doppio Display a LED: Cuffiette bluetooth utilizzano l'esclusiva tecnologia di visualizzazione a LED per visualizzare con precisione la potenza residua negli cuffie in ear sinistra e destra e nella custodia di ricarica. Auricolari wireless offrono 6-8 ore di durata della batteria con una singola usb-c carica e un totale di 56ore di durata della batteria con la custodia di ricarica. Usa gli cuffie senza fili Drsaec per goderti un'intera giornata di felicità.",
       "Design Leggero Ergonomico e IP7 Impermeabile: Cuffie bluetooth sport sono ergonomiche (Auricolari senza fili pesa solo 3 grammi), per adattarsi perfettamente al comfort dell'orecchio. La tecnologia avanzata wind flow aiuta a ridurre la pressione del condotto uditivo e riduce al minimo il rumore, per darti comfort e nitidezza del suono. L'auricolari bluetooth sport è dotato di un nano rivestimento liscio ed è per proteggere dal sudore e dalla pioggia.",
       "Controllo Touch Intelligente e Compatibilità Universale: Cuffiette in ear dotato di sensori tattili ad alta precisione, vi offre È possibile alzare/abbassare il volume, passare alla canzone precedente/successiva, rispondere/rifiutare il telefono, attivare siricambiare canzone e attivare l'assistente vocale senza utilizzare il telefono stesso. Cuffie usb-c compatibilità con la maggior parte con la maggior parte dei dispositivi abilitati Bluetooth, tra cui IOS, Android Smartphone, PC, ecc"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DZ8DLQGK",
@@ -458,7 +558,7 @@
     "price": {
       "value": 54.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -489,7 +589,7 @@
     "priceHistory": [
       {
         "value": 54.6,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -501,7 +601,7 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -534,7 +634,7 @@
     "priceHistory": [
       {
         "value": 31.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -546,7 +646,7 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -580,12 +680,12 @@
     "priceHistory": [
       {
         "value": 39.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 49,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {

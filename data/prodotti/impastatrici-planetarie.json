@@ -9,14 +9,20 @@
     "price": {
       "value": 257.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
-    }
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    },
+    "priceHistory": [
+      {
+        "value": 257.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ]
   },
   {
     "asin": "B0C5JSPBQQ",
@@ -28,14 +34,14 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 5579,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 5584,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "6 VELOCITÀ E FUNZIONE IMPULSI: Le impastatrice planetaria Fentic è dotato di un potente motore da 2000 W. Utilizza il quadrante illuminato a LED per le sei diverse velocità o la funzione a impulsi per la massima potenza. Grazie alle diverse impostazioni, le impastatrice planetaria può essere utilizzata per quasi tutte le ricette. Sia che tu voglia montare la panna o fare un impasto sodo. Anche alla massima velocità (impostazione 6), le impastatrice planetaria fa poco rumore, circa 75 dB.",
@@ -43,7 +49,17 @@
       "ACCESSORI AGGIUNTIVI: è inclusa una pratica spatola in silicone per rimuovere facilmente l'ultimo impasto dalla ciotola. È incluso anche un separatore di uova. Per separare facilmente il tuorlo dall'albume.",
       "CIOTOLA IN ACCIAIO INOSSIDABILE (6,2 L): Le impastatrice planetaria è dotato di una spaziosa ciotola da 6,2 L. Ciò ti offre una capacità sufficiente per mescolare, impastare o sbattere direttamente grandi quantità di ingredienti. Sopra il boccale è fissato un paraspruzzi dotato di apertura di riempimento. Ciò semplifica l'aggiunta degli ingredienti mentre il robot da cucina è in uso. In questo modo, sia il piano di lavoro che il robot da cucina rimangono ordinati e puliti.",
       "SICURO E STABILE: Oltre al fatto che la impastatrice planetaria Fentic ha un bell'aspetto e un design, la impastatrice planetaria è protetto dal surriscaldamento. Se il motore si surriscalda, si spegnerà automaticamente dopo alcuni minuti. Sotto la impastatrice planetaria sono presenti ventose antiscivolo in modo che la macchina sia sempre stabile sul posto."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HKRZ5J12",
@@ -55,14 +71,14 @@
     "price": {
       "value": 93.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 933,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 935,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ciotola inox da 5 litri: permette di lavorare fino a 1,8 kg di impasti soffici per dolci, fino a 1,2 kg di impasti più duri come pasta e pizza e fino a 1 kg di pasta all’uovo.",
@@ -70,7 +86,17 @@
       "Movimento planetario: favorisce una lavorazione uniforme e aiuta ad amalgamare impasti, creme e composti nella ciotola.",
       "3 accessori inclusi: gancio impastatore, mescolatore in alluminio e frusta inox permettono di impastare, mescolare, sbattere e montare.",
       "Compatta, stabile e sicura: il formato contenuto facilita la sistemazione sul piano di lavoro; i piedini a ventosa favoriscono la stabilità durante la lavorazione, mentre il sistema di sicurezza previene gli avvii accidentali."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 93.77,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DFCJXCFQ",
@@ -82,14 +108,14 @@
     "price": {
       "value": 123.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 8817,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 8825,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "7,5Litri: L'impastatrice planetaria ha una ciotola in acciaio inox a doppio manico da 7,5 litri, di grande capacità, adatta per famiglie o feste per preparare pizza, biscotti, pane, insalate, purè di patate e altri piatti deliziosi",
@@ -97,7 +123,17 @@
       "6+P Velocità: L'impastatrice con 6 velocità regolabili soddisfa le diverse esigenze di miscelazione e realizza facilmente una varietà di compiti di cottura, con una funzione aggiuntiva a impulsi che raggiunge la velocità massima in meno di un secondo per montare rapidamente gli albumi",
       "Facile da Usare: l'Impastatrice pizza è dotata di una testa inclinabile progettata per facilitare il montaggio e lo smontaggio della vasca e dei 3 accessori, e di piedini multipli antiscivolo sul fondo per evitare che la macchina si muova durante il funzionamento",
       "Accessori Aggiornati: questa impastatrice elettrica ha uncino impastatore, mescolatore e frusta sbattitrice che possono essere lavati direttamente in lavastoviglie, se riscontri problemi durante l'uso, non esitare a contattarci"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 123.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FH6GH8W3",
@@ -109,14 +145,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 429,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 430,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "6L: L'impastatrice planetaria è dotata di una ciotola in acciaio inox da 6L con due manici, Il design a doppio manico è stabile e facile da trasportare, è adatta per preparare pizza, biscotti, pane, insalate, torte alla crema e purè di patate, ideale per l'uso quotidiano in cucina",
@@ -124,6 +160,12 @@
       "Funzionamento Semplice: Questo mixer professionale è dotato di un design con testa inclinabile che consente di rimuovere facilmente la ciotola e gli accessori, permettendo di passare senza difficoltà da un'operazione di miscelazione all'altra, la base è dotata di diversi cuscinetti antiscivolo che impediscono efficacemente lo spostamento della macchina durante il funzionamento",
       "Motore potenziato: Il motore da 550W (potenza nominale) raggiunge fino a 1300W di picco, per lavorare gli ingredienti in modo rapido e uniforme e soddisfare ogni vostra ricetta. Il sistema di raffreddamento posteriore garantisce un'efficace dissipazione del calore e una maggiore durata nel tempo",
       "Accessori Aggiornati: Questa impastatrice elettrica ha uncino impastatore, mescolatore e frusta sbattitrice che possono essere lavati direttamente in lavastoviglie, se riscontri problemi durante l'uso, non esitare a contattarci"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -134,7 +176,7 @@
     "price": {
       "value": 535.18,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -165,7 +207,7 @@
     "priceHistory": [
       {
         "value": 535.18,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -179,14 +221,14 @@
     "price": {
       "value": 63.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 429,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 430,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Capacità da 3,5 L: Questa piccola impastatrice planetaria è progettata per piccole porzioni, ideale per pasticceri alle prime armi, famiglie di 1-2 persone o coppie. Soddisfa facilmente le esigenze di miscelazione di ogni tipo di ricetta",
@@ -194,7 +236,17 @@
       "10 Velocità e Impulsi: Impastatrice pizza ha 10 controlli di velocità con impulsi, può sbattere rapidamente gli albumi, passare stabilmente dalla velocità bassa a quella alta, gestire facilmente una varietà di ingredienti per soddisfare le varie esigenze di ricetta",
       "Facile da usare: Questa Impastatrice è progettata con una testa inclinabile che facilita l'installazione o la rimozione di ciotole e accessori, mentre i piedini di aspirazione in silicone sul fondo garantiscono un funzionamento stabile durante l'uso",
       "Molteplici Accessori: L’impastatrice viene fornita con tre accessori: Uncino Impastatore, Mescolatore e Frusta Sbattitric, per preparare pasta, pane, torte, biscotti e insalate. Tutti gli accessori sono lavabili in lavastoviglie"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 63.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00NEK6OJO",
@@ -204,7 +256,7 @@
     "price": {
       "value": 299.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -235,7 +287,7 @@
     "priceHistory": [
       {
         "value": 299.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -249,14 +301,14 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 2973,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 2978,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DESIGN COMPATTO: che tu lo tenga sopra i pensili o dentro un cassetto, Kenwood Go è compatto e si adatta ovunque grazie alla sua altezza di soli 30cm. Ideale per chi ha poco spazio ma ama cucinare.",
@@ -264,7 +316,17 @@
       "STRUMENTI VERSATILI: qualunque cosa tu stia preparando in cucina, questa planetaria Kenwood ha proprio ciò di cui hai bisogno: uno strumento per impastare, una frusta a filo e una frusta K, utensili in metallo per tutte le tue ricette preferite.",
       "CARATTERISTICHE INNOVATIVE: con il paraschizzi rotante, puoi usare il tuo impastatore senza sforzo, a qualsiasi angolazione e con qualsiasi configurazione della cucina. Inoltre il cucchiaio dosatore integrato in dotazione facilita la misurazione degli ingredienti. Dotato di maniglia per un facile trasporto.",
       "INTERFACCIA E UTILIZZO FRONTALE: l'interfaccia frontale non solo risulta intuitiva per una migliore user experience, ma è anche salvaspazio; ideale per qualsiasi tipo di cucina, anche le più piccole. Grazie al regolatore di velocità potrai selezionare fino a 6 Velocità + Pulse."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 179.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B089KTWM77",
@@ -274,7 +336,7 @@
     "price": {
       "value": 149.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -308,19 +370,19 @@
     "priceHistory": [
       {
         "value": 149.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 179.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "IM4600",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 933,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 935,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -333,14 +395,14 @@
     "price": {
       "value": 399.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 185208,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 187367,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "7 litri di grande capacità： Per 200-1500g di farina secca(2-20 albumi, 0,1-2 litri di panna Il coperchio trasparente incluso impedisce la fuoriuscita di cibo e può essere aggiunto mentre si monta. La rete dello sbattitore d'uovo ha un design brevettato di 20 fili d'acciaio e richiede solo 90 secondi per montare una schiuma dura.",
@@ -348,6 +410,12 @@
       "Display LCD ad alta tecnologia：Lo schermo LCD di questo frullatore ad alta tecnologia è dotato di funzioni di conto alla rovescia, pausa e riavvio e, una volta attivata l'alimentazione, la luce illuminerà il cibo nella ciotola in acciaio inossidabile anche al buio, senza influenzare il processo di preparazione dei cibi.",
       "11 modalità di velocità：L'unico regolatore di velocità a 11 velocità sul mercato, si può scegliere in base alle diverse quantità di cibo, dal mescolamento lento al mescolamento veloce. Può funzionare per 60 minuti alla volta e la temperatura superficiale è inferiore a 35 gradi Celsius. È il complemento perfetto per la cucina di casa, la pasticceria, l'uso domestico o commerciale.",
       "Accessori multifunzionali：Questo robot da cucina supporta anche altri accessori di espansione, come la macchina per la pasta, il tritatutto, il tritacarne, la pasta di silicone, ecc. (Nota: gli accessori di estensione sono venduti separatamente). È un regalo perfetto per le donne, la famiglia e gli amici."
+    ],
+    "priceHistory": [
+      {
+        "value": 399.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -360,14 +428,14 @@
     "price": {
       "value": 334.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 66192,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 66351,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MOVIMENTO PLANETARIO: Un'ottima rotazione planetaria è la migliore garanzia per ottenere preparati omogenei e perfettamente amalgamati in tempi contenuti",
@@ -375,6 +443,12 @@
       "FUNZIONE SMOOTH START: La partenza Smooth Start, a velocità ridotta, evita che gli ingredienti fuoriescano e ne favorisce l'amalgamazione quando si aziona la macchina",
       "ACCESSORI: L'impastatrice è dotata di diversi accessori inclusi tra cui la frusta piatta, la frusta a filo, il gancio impastatore, la ciotola da 4,8 L di capacità e il coperchio versatore antispruzzo",
       "PERFORMANCE E STILE: Con il suo mix di tecnologia e di stile retrò, l'impastatrice Smeg rende ogni momento in cucina più speciale"
+    ],
+    "priceHistory": [
+      {
+        "value": 334.17,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -384,17 +458,11 @@
     "brand": "Ariete",
     "model": "1583",
     "image": "https://m.media-amazon.com/images/I/414HMHcBZRL._SL500_.jpg",
-    "price": {
-      "value": 86.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 17478,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 17489,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Impasta i dolci con più facilità:La lavorazione a mano degli impasti per dolci è lunga e faticosa: con Gourmet Essence è tutto più semplice utilizzando la frusta a fili;",
@@ -412,14 +480,14 @@
     "price": {
       "value": 98.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 3411,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 3416,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "TUTTOFARE PER LA CUCINA: Questo potente robot da cucina con funzione sollevamento è un vero tuttofare; con gli accessori giusti puoi mescolare, tritare, grattugiare, raspolare o spremere senza sforzo – risparmiando tempo prezioso nella preparazione quotidiana",
@@ -427,7 +495,17 @@
       "DESIGN PENSATO PER UN COMFORT MASSIMO: La ciotola per mescolare con manico ergonomico e orientabile in modo flessibile si adatta sia ai mancini che ai destrorsi e si impugna perfettamente, per mescolare, agitar e impastare senza fatica.",
       "LAVORARE PULITO SENZA SCHIZZI: La protezione multistadio contro gli schizzi con misurino integrato consente una dosatura precisa direttamente durante la miscelazione – mantenendo la tua area di lavoro e la cucina piacevolmente pulite",
       "TUTTO AL SUO POSTO: Gli attrezzi possono essere riposti direttamente sulla macchina – per una cucina ordinata e un lavoro efficiente senza lunghe ricerche"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 98.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 179.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DHY3HTLB",
@@ -439,14 +517,14 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 4608,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 4612,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "𝗙𝗲𝗻𝘁𝗶𝗰 𝗜𝗺𝗽𝗮𝘀𝘁𝗮𝘁𝗿𝗶𝗰𝗲 𝗣𝗹𝗮𝗻𝗲𝘁𝗮𝗿𝗶𝗮 𝗰𝗼𝗻 𝗠𝗮𝗰𝗰𝗵𝗶𝗻𝗮 𝗽𝗲𝗿 𝗣𝗮𝘀𝘁𝗮: Questo potente apparecchio da 2000W è perfetto per impastare pasta pesante, come quella per la pizza. Il rullo per pasta in acciaio inossidabile consente di preparare facilmente fogli di pasta fresca. Con un solo apparecchio, puoi realizzare tutte le tue creazioni culinarie, dall'impasto perfetto ai fogli di pasta sottili. Adatto per cuochi amatoriali e professionisti.",
@@ -454,7 +532,17 @@
       "𝟲,𝟮𝗟 𝗖𝗶𝗼𝘁𝗼𝗹𝗮 𝗶𝗻 𝗔𝗰𝗰𝗶𝗮𝗶𝗼 𝗜𝗻𝗼𝘀𝘀𝗶𝗱𝗮𝗯𝗶𝗹𝗲 𝗰𝗼𝗻 𝟯 𝗔𝗰𝗰𝗲𝘀𝘀𝗼𝗿𝗶: La planetaria è dotata di una grande ciotola in acciaio inossidabile da 6,2 litri e viene fornita con tre accessori: una frusta, un gancio per impastare e una spatola. La ciotola è coperta da uno schermo antispruzzo con apertura per il riempimento, permettendoti di aggiungere facilmente gli ingredienti senza fermare la macchina, evitando schizzi e mantenendo la cucina pulita.",
       "𝗣𝗼𝘁𝗲𝗻𝘇𝗮 𝗲 𝗖𝗼𝗻𝘁𝗿𝗼𝗹𝗹𝗼 𝗶𝗻 𝘂𝗻𝗼: La manopola illuminata a LED ti consente di scegliere tra 6 velocità e una funzione a impulsi. Grazie alle diverse impostazioni, la planetaria è adatta per quasi tutte le ricette. Anche alla massima velocità, resta silenziosa, a circa 75 dB. Oltre al design elegante, è protetta contro il surriscaldamento. In caso di eccessivo riscaldamento, la macchina si spegne automaticamente.",
       "𝗦𝗶𝗰𝘂𝗿𝗲𝘇𝘇𝗮 𝗲 𝗦𝘁𝗮𝗯𝗶𝗹𝗶𝘁à: Oltre al design elegante, l’Impastatrice Planetaria con Macchina per la Pasta Fentic è dotata di protezione contro il surriscaldamento. Se il motore diventa troppo caldo, si spegne automaticamente. Questo può accadere in caso di utilizzo prolungato o sovraccarico. Grazie ai piedini a ventosa antiscivolo, la macchina resta sempre stabile."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 179.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CN9NZL97",
@@ -466,14 +554,14 @@
     "price": {
       "value": 79.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 4087,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 4090,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MOTORE DA 1500W A BASSA RUMOROSITÀ – L'impastatrice planetaria lavora impasti per pane e pizza, ingredienti densi e grandi quantità con un funzionamento poco rumoroso, adatto all'uso quotidiano in casa.",
@@ -481,6 +569,12 @@
       "10 VELOCITÀ E FUNZIONE PULSE – Velocità basse per amalgamare gli ingredienti, alte per montare panna e albumi; la funzione pulse dà un'azione rapida e decisa per gli impasti più duri o per rifinire le preparazioni.",
       "GANCIO, FRUSTA E BATTITORE INCLUSI – Gancio impastatore per pane e pizza (velocità 1-6), frusta per panna e albumi (velocità 8-10) e battitore per torte e biscotti (velocità 1-7), con manuale e ricettario.",
       "IMPASTATRICE PER PIZZA, PANE E DOLCI, COLORE NERO – Con dimensioni di 40 x 22 x 31 cm la planetaria compatta trova posto sul piano della cucina e prepara impasti dolci e salati, creme e composti morbidi."
+    ],
+    "priceHistory": [
+      {
+        "value": 79.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -493,14 +587,14 @@
     "price": {
       "value": 199.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 24552,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 24567,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Capienza da 8 litri: permette di preparare fino a 3 kg di impasti soffici, 2,5 kg per pane e pizza e 2 kg per pasta all’uovo.",
@@ -508,6 +602,12 @@
       "6 velocità + Pulse: consente di regolare velocità e intensità in base alla ricetta e alle diverse fasi della preparazione.",
       "Accessori per lavorazioni diverse: gancio impastatore in alluminio, mescolatore in alluminio e frusta inox permettono di lavorare impasti, creme e composti montati; il paraschizzi aiuta a mantenere pulito il piano.",
       "Stabilità e sicurezza: i piedini a ventosa favoriscono una presa stabile sul piano di lavoro, mentre il sistema di sicurezza previene gli avviamenti accidentali."
+    ],
+    "priceHistory": [
+      {
+        "value": 199.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -518,16 +618,16 @@
     "model": "KMX750AWH",
     "image": "https://m.media-amazon.com/images/I/41zhAQGkU6L._SL500_.jpg",
     "price": {
-      "value": 328.28,
+      "value": 331.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 16324,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 16333,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "INDISPENSABILE: Kmix è il compagno adatto in cucina, per coloro che amano sperimentare ed esprimere se stessi con i loro piatti; struttura in metallo pressofuso dalla linea morbida ed avvolgente",
@@ -535,6 +635,12 @@
       "PRATICO: La regolazione elettronica delle velocità di lavorazione permette di lavorare senza sbalzi, evitando così di far fuoriuscire gli ingredienti dalla ciotola",
       "3 GANCI DI MISCELAZIONE: Frusta K per ingredienti secchi, Gancio Impastatore per facilitare la lavorazione di pane, pizza e focacce, Frusta a Filo per preparare soffici composti spugnosi",
       "PERSONALIZZABILE: Oltre 20 accessori optional acquistabili separatamente, per preparare tante ricette diverse con una sola macchina"
+    ],
+    "priceHistory": [
+      {
+        "value": 331.63,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -547,14 +653,14 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 34301,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 34336,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Impastatrice planetaria multifunzione per pane, pizza e dolci fatti in casa: La LEHMANN Teyles è una impastatrice planetaria professionale e robot cucina multifunzione progettato per impastare, mescolare e preparare ricette fatte in casa con facilità. Grazie al potente motore da 2100W lavora senza sforzo impasti per pane, pizza, brioche, creme e dessert. Ideale per uso domestico quotidiano",
@@ -562,6 +668,12 @@
       "Impastatrice professionale con 12 velocità e modalità HOOK: Il sistema di miscelazione planetaria garantisce impasti omogenei e risultati più precisi. Questa impastatrice per pizza dispone di 12 velocità, funzione Pulse e modalità HOOK dedicata agli impasti più pesanti. Ideale come impastatrice pane, macchina impastatrice e planetaria professionale per uso quotidiano",
       "Blender in vetro, tritacarne e accessori inclusi: Il blender in vetro da 1,5L con 6 lame in acciaio inox è perfetto per smoothie, vellutate, salse e frullati. La planetaria include anche tritacarne, accessorio per salsicce, taglia verdure e accessorio per biscotti. Una soluzione pratica per preparare ricette fresche e fatte in casa con un solo elettrodomestico cucina",
       "Touchscreen LED, sicurezza intelligente e massima stabilità: Il display touch LED a colori con manopola permette di controllare facilmente velocità, timer e temperatura. Il sistema di sicurezza Poka-Yoke impedisce l’avvio se i componenti non sono montati correttamente. I 4 piedini antiscivolo garantiscono stabilità anche durante la lavorazione di impasti pesanti"
+    ],
+    "priceHistory": [
+      {
+        "value": 229.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -574,14 +686,14 @@
     "price": {
       "value": 234,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 31400,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 31433,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "GRANDE CAPACITÀ DA 8 L - La ciotola in acciaio inox 304 offre spazio per impasti abbondanti, creme, albumi montati e preparazioni dolci o salate per tutta la famiglia.",
@@ -589,6 +701,12 @@
       "BILANCIA INTEGRATA FINO A 5 KG - Pesa gli ingredienti direttamente nella ciotola durante la preparazione: meno passaggi, meno accessori e meno tempo sul piano cucina.",
       "DISPLAY TOUCH A COLORI E PROGRAMMI AUTOMATICI - Il pannello digitale mostra tempo, velocità e temperatura e permette di avviare i programmi automatici con un tocco.",
       "FUNZIONE FERMENTAZIONE 25–45°C - Mantiene la temperatura ideale per la lievitazione direttamente nella ciotola: perfetta per impasti di pane, pizza e dolci lievitati."
+    ],
+    "priceHistory": [
+      {
+        "value": 234,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -601,14 +719,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 26203,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 26222,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design a Doppia Ciotola per Versatilità: Il impastatrice planetaria YASHE è dotato di due ciotole in acciaio inossidabile (4,5L e 5L), ideali per gestire più ricette contemporaneamente. Il design compatto e impilabile consente una facile conservazione, offrendo la flessibilità di mescolare diversi ingredienti separatamente",
@@ -616,7 +734,17 @@
       "Paraschizzi Multifunzione: A differenza dei paraschizzi standard, il paraschizzi innovativo di YASHE è dotato di taglia-impasto integrato, separatore per uova e scivolo per ingredienti, rendendo la preparazione dei dolci più comoda e pulita. Goditi un processo di miscelazione senza problemi e con aggiunte facili degli ingredienti",
       "Accessori Versatili e Extra Inclusi: Questo robot da cucina include una frusta, un gancio impastatore e una frusta piatta, oltre a una spatola in silicone aggiuntiva per una raschiatura senza sforzo. La guaina in silicone offre una protezione extra, garantendo una lunga durata e una migliore incorporazione degli ingredienti",
       "Design Stabile e Facile da Usare: Il design con testa inclinabile consente una facile installazione e rimozione delle ciotole e degli accessori. Le forti ventose mantengono il mixer stabile durante il funzionamento, evitando spostamenti sul piano di lavoro"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GJD4MD4B",
@@ -628,14 +756,14 @@
     "price": {
       "value": 98.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 28426,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 28455,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Gancio impastatore migliorato per un risultato di impasto omogeneo】Il gancio impastatore migliorato della nostra impastatrice planetaria ha una superficie di contatto ampliata, e raccoglie senza sforzo la farina sul fondo della ciotola, per risultati soffici senza lavorazioni manuali aggiuntive.",
@@ -643,6 +771,12 @@
       "【6+P Velocità & motore stabile da 1300W】La potente planetaria impastatrice offre 6 velocità continue più la pratica funzione a impulsi, abbinata a un motore stabile da 1300W. La vostra impastatrice planetaria professionale si adatta a ogni ingrediente, dalla miscelazione delicata all'impasto energico.",
       "【Design di sicurezza e comfort studiato nei dettagli】Questa impastatrice convince per il massimo comfort di utilizzo: il coperchio anti-schizzi trasparente mantiene pulita la superficie di lavoro e permette l'aggiunta di ingredienti durante il funzionamento. I potenti piedini a ventosa garantiscono una stabilità ferma anche ad alta velocità.",
       "【Accessori versatili, perfetti anche per l'estate】La vostra impastatrice planetaria viene fornita con un set completo di accessori: gancio impastatore, frusta piatta e sbattitore, adatti per pane, preparazioni con la vostra impastatrice pizza alla griglia, torte estive e creme per dessert gelati – ideali per feste in giardino, picnic e le calde giornate estive. Niente lunghe pulizie nella calda cucina estiva, è l'impastatrice professionale ideale per ogni appassionato di pasticceria."
+    ],
+    "priceHistory": [
+      {
+        "value": 98.97,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -655,14 +789,14 @@
     "price": {
       "value": 89.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:44.694Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 20561,
-      "checkedAt": "2026-12-30T12:19:44.694Z"
+      "salesRank": 20572,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Eccellente Miscelatore In Piedi: Motore di rame puro 1000W con 8 velocità e modalità di impulso (basso rumore), nuovo sistema di agitazione planetaria. Questa impastatrice può garantire una miscelazione su misura senza sforzo e a fondo per una varietà di alimenti, dalla pasta al gelato, dagli albumi all'impasto del pane",
@@ -670,7 +804,17 @@
       "Set Di Accessori Multipli e Lavabile In Lavastoviglie: La cottura del mixer per alimenti Zuccie con una frusta, un gancio per impastare e una frusta per mescolare, offrendo versatilità di miscelazione per frullare, sbattere, montare, impastare, mescolare uova o panna. Facile da usare per fare torte, pane, biscotti, pasticcini, muffin e waffle. Gli accessori di miscelazione sono lavabili in lavastoviglie.",
       "5L Ciotola di Miscelazione in Acciaio Inossidabile: Forma interna speciale, maniglia comoda, protezione sul bordo della ciotola per garantire una lunga durata e un funzionamento sicuro",
       "Impastatrice Planetaria Professionale: Oltre al fatto che la impastatrice planetaria Zuccie ha un bell'aspetto e un design, la impastatrice planetaria è protetto dal surriscaldamento. Se il motore si surriscalda, si spegnerà automaticamente dopo alcuni minuti. Se riscontri problemi durante l'uso, non esitare a contattarci."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 89.89,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07HCHWK88",
@@ -680,7 +824,7 @@
     "price": {
       "value": 112.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -700,7 +844,7 @@
     "priceHistory": [
       {
         "value": 112.51,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -735,15 +879,15 @@
       "FACILE LAVORAZIONE: le 7 impostazioni di velocità e la funzione Pulse semplificano la preparazione dei tuoi piatti."
     ],
     "price": {
-      "value": 338.02,
+      "value": 344.86,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
-        "value": 338.02,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 344.86,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -755,7 +899,7 @@
     "price": {
       "value": 109.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -775,7 +919,7 @@
     "priceHistory": [
       {
         "value": 109.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -787,7 +931,7 @@
     "price": {
       "value": 199.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -821,7 +965,7 @@
     "priceHistory": [
       {
         "value": 199.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -833,7 +977,7 @@
     "price": {
       "value": 839.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -865,7 +1009,7 @@
     "priceHistory": [
       {
         "value": 839.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

@@ -8,17 +8,23 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:22.575Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 177516,
-      "checkedAt": "2026-12-30T12:35:22.575Z"
+      "salesRank": 177950,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Fitness Tracker-2"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -31,14 +37,14 @@
     "price": {
       "value": 79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:22.575Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 91932,
-      "checkedAt": "2026-12-30T12:35:22.575Z"
+      "salesRank": 92957,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Comodo da indossare tutto il giorno: ultra sottile da 8,99 mm, ultra leggero da 15 g, progettato con una vestibilità ventilata, con cinghie in fluoroelastomero delicato sulla pelle. Si può indossare ogni ora senza esaurirsi, sia che si stia riposando o facendo esercizio fisico",
@@ -46,6 +52,12 @@
       "Assistente per il benessere emotivo: L'app Benessere emotivo ti tiene connesso al tuo benessere mentale, con consigli tempestivi che ti aiutano a sfruttare il potere del pensiero positivo e divertenti quadranti a tema animale domestico che ti mostrano il tuo umore in ogni momento",
       "Monitoraggio sportivo con intelligenza artificiale: con 100 modalità di allenamento, soprattutto dati ultra precisi di nuoto. Grazie ad un avanzato sensore a nove assi e alla tecnologia di identificazione delle bracciate migliorata dall'intelligenza artificiale, oltre a una solida resistenza all'acqua di 5 ATM",
       "Batteria a lunga autonomia e ricarica rapida: ricarica per soli 5 minuti e usa per 2 giorni o carica per 45 minuti per avere la batteria completa. Goditi fino a 8 giorni di durata della batteria con un uso normale e fino a 14 giorni se ne hai più bisogno"
+    ],
+    "priceHistory": [
+      {
+        "value": 79,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -57,14 +69,14 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:22.575Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 14276,
-      "checkedAt": "2026-12-30T12:35:22.575Z"
+      "salesRank": 14274,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Monitoraggio sanitario 24 ore su 24, analisi del sonno e consigli utili-tutto con questo Smart Band. Funziona 24/7 per tracciare frequenza cardiaca, pressione sanguigna. Mentre dormi, analizza i cicli profondi/REM e dà un punteggio di qualità. L'app interpreta i tuoi valori, ti avvisa in caso di cambiamenti improvvisi e consiglia aggiustamenti quotidiani-come riposare di più o modificare l'orario di sonno-in base ai tuoi schemi.",
@@ -72,7 +84,17 @@
       "Assistenza quotidiana intelligente-avvisi, promemoria, tracciamento del ciclo-grazie a questo Smart Band. Senti le vibrazioni per chiamate e messaggi, così non perdi mai nulla. Ricevi lievi solleciti quando stai seduto troppo a lungo. Le donne possono registrare i cicli mestruali con previsioni. Usa l'app per scattare foto a distanza, impostare sveglie silenziose, attivare la modalità Non Disturbare e ricevere aggiornamenti OTA-tutto senza toccare il telefono.",
       "Senza schermo, leggerissimo-perfetto per ogni occasione, questo Smart Band. Pesa solo 11 g e misura 26 x 1,4 cm-praticamente senza peso. Nessuno schermo significa niente bagliore luminoso o eccesso di notifiche. Si adatta comodamente al polso-ideale per lavoro d'ufficio, sessioni intense in palestra, sonno notturno. Indossalo ovunque, dimentica di averlo.",
       "176 modalità sportive-uno Smart Band per ogni allenamento. Dalle corse mattutine all'HIIT in palestra, dal nuoto in piscina allo yoga a casa-questo Smart Band rileva automaticamente 176 attività. Registra tempo, calorie e zone di frequenza cardiaca. L'app riassume ogni sessione e suggerisce miglioramenti, così ti alleni in modo più intelligente, che tu sia un corridore, un ciclista o un frequentatore di corsi di fitness."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 37.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H9LC5S58",
@@ -84,14 +106,14 @@
     "price": {
       "value": 58.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:22.575Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 27365,
-      "checkedAt": "2026-12-30T12:35:22.575Z"
+      "salesRank": 27362,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Tracker Salute 24/7 senza Display】 Ideale per chi ama uno stile minimalista: questo tracker senza schermo monitora frequenza cardiaca, SpO2 e livello di stress e offre un’analisi approfondita del sonno (sonno leggero/profondo, REM, HRV), senza fastidiose luci durante la notte. Include il monitoraggio del ciclo tramite l’app QWatch Pro, gratuita e senza abbonamento. (Importante: progettato come dispositivo per il benessere e l’uso quotidiano, non sostituisce un dispositivo medico per la diagnosi.)",
@@ -99,7 +121,17 @@
       "【Fino a 60 Giorni di Autonomia】 Basta ricariche continue! Grazie al design a basso consumo senza display, il tracker offre un’autonomia reale di circa 45–60 giorni e fino a 100 giorni in standby. Bastano circa 1,5 ore per una ricarica completa. Perfetto per lunghi viaggi, attività outdoor e per chi vuole dimenticarsi dell’ansia da batteria",
       "【Analisi dei Dati con IA】 Trasforma i tuoi dati quotidiani in indicazioni semplici e utili. Grazie all’integrazione di ChatGPT nell’app, i dati relativi a passi, sonno e attività vengono analizzati per offrire suggerimenti personalizzati e facili da comprendere, aiutandoti a migliorare le tue abitudini quotidiane con un approccio basato sui dati",
       "【170+ Modalità Sportive & GPS Connesso】 Dall’allenamento di forza all’escursionismo: scegli tra oltre 170 attività sportive direttamente nell’app. Collega il tracker al GPS dello smartphone per registrare con precisione il percorso durante la corsa. (Nota: per una corretta registrazione, le modalità sportive devono essere avviate manualmente dall’app.) Resistenza all’acqua IP68/1 ATM contro pioggia e sudore. Importante: per proteggere le guarnizioni, evitare acqua calda (doccia/sauna) e immersioni prolungate"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 58.63,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GGHRJR23",
@@ -111,14 +143,14 @@
     "price": {
       "value": 59,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:22.575Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 1454,
-      "checkedAt": "2026-12-30T12:35:22.575Z"
+      "salesRank": 1456,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design metal clean e sottigliezza estrema: Un design minimalista che lascia il segno. Con uno spessore di soli 8,99 mm6, la cassa in lega di alluminio lavorata CNC è leggera e rifinita con lucidature per un look accattivante. Muoviti come se nessuno ti guardasse, anche quando tutti lo fanno.",
@@ -126,7 +158,17 @@
       "Precisione GNSS di un altro livello: Un grande passo avanti nella precisione GNSS indipendente. Monitora distanza, percorso e velocità per corsa, ciclismo e altro.",
       "Oltre 100 allenamenti: Dallo yoga al training di forza, fino al salto con la corda. Accedi ai corsi per scoprire nuovi movimenti e divertirti di più.",
       "Monitoraggio avanzato del sonno: Scopri meglio il tuo livello di recupero attraverso la variabilità della frequenza cardiaca (HRV) media durante il sonno.1 Monitorala insieme a frequenza cardiaca e SpO₂ e ricevi alert quando i valori escono dal tuo intervallo personale."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 74.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HMR6ZLGT",
@@ -137,14 +179,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:22.575Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 63102,
-      "checkedAt": "2026-12-30T12:35:22.575Z"
+      "salesRank": 63232,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Monitoraggio Salute 24/7 Completo] Questo fitness tracker senza schermo monitora in continuo frequenza cardiaca, SpO₂, pressione sanguigna e sonno. L'analisi AI genera report personalizzati per migliorare il benessere quotidiano. Include tracciamento ciclo femminile e promemoria sedentarietà. Perfetto come activity tracker per uomo e donna.",
@@ -152,7 +194,17 @@
       "[Batteria Lunga Durata e Ricarica Magnetica] Fino a 45 giorni di standby e 10-12 giorni di uso continuo. Ricarica magnetica in sole 2 ore. Questo smart band è sempre pronto per i tuoi allenamenti e viaggi, senza ansia da batteria. Leggero e resistente.",
       "[Interazione Coppia e Funzioni Smart] La funzione coppia invia vibrazioni e segnali luminosi al partner per un'interazione unica. Ricevi notifiche chiamate, controllo fotocamera, sveglia e promemoria al polso. Inclusa funzione trova bracciale e modalità non disturbare. Un orologio fitness intelligente per la vita quotidiana.",
       "[App Gratuita e Design Confortevole] Sincronizzazione con iOS e Android tramite Bluetooth 5.2. Tutti i dati disponibili nell'app gratuita Qwatchpro. Nessun abbonamento. Cinturino in nylon 18mm e design ultraleggero. Il regalo fitness ideale per uomo e donna."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HL7T7R34",
@@ -163,14 +215,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:22.575Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 119775,
-      "checkedAt": "2026-12-30T12:35:22.575Z"
+      "salesRank": 120797,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Fitness-Tracking & KI-Gesundheitsanalyse:Il fitness tracker senza display monitora continuamente dati come sonno, attività fisica e recupero. Grazie all’analisi della salute basata sull’IA, questi dati vengono elaborati in modo intelligente per fornire report dettagliati sul sonno, suggerimenti per il recupero e informazioni sanitarie personalizzate. In questo modo, gli utenti possono comprendere meglio la qualità del proprio sonno e il proprio stato quotidiano, ottimizzando il recupero e lo stile di vita",
@@ -178,6 +230,12 @@
       "Lunga durata della batteria e materiali：Il cardiofrequenzimetro da polso utilizza la ricarica rapida magnetica per fornire una migliore esperienza di durata della batteria, in grado di fornire fino a 45-60 giorni di standby o 20-30 giorni di uso continuo con una carica di 2 ore. Dotato di un cinturino in silicone e nylon di alta qualità, è comodo da indossare e adatto all'uso per tutto il giorno",
       "127 modalità sportive: lo fitness tracker dispone di oltre 127 modalità di allenamento (corsa, ciclismo, badminton, ecc.) per soddisfare le esigenze dei vari appassionati di sport. cattura i dati dell'allenamento in tempo reale, consentendo di tenere traccia dei progressi e di raggiungere gli obiettivi di fitness",
       "Tracciamento GPS e monitoraggio dell'attività in tempo reale: il GPS orologio smartwatch uomo per il fitness calcola con precisione l'andatura attuale grazie al posizionamento periodico durante l'allenamento. Il design senza schermo assicura un aspetto elegante, fornendo al contempo dati essenziali come il conteggio dei passi, la distanza percorsa, le calorie bruciate e l'analisi della qualità del sonno. Che stiate correndo, facendo escursioni o andando in bicicletta"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -190,14 +248,14 @@
     "price": {
       "value": 144.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:22.575Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 489741,
-      "checkedAt": "2026-12-30T12:35:22.575Z"
+      "salesRank": 490661,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "INTERFACCIA SEMPLICE: Un'interfaccia visivamente straordinaria, focalizzata su un'icona alla volta, con un display da 1,28\" chiaro, luminoso e a contrasto elevato. Accedi al menù utilizzando il pulsante in alto, quindi scorri a sinistra o a destra per navigare tra le varie icone e attività. Il quadrante e il display sono stati appositamente concepiti per essere più facili da leggere, con caratteri chiari e icone grandi.",
@@ -205,6 +263,12 @@
       "DORO COMPANION: Utilizza l'app Doro Companion sul tuo smartphone (compatibile con qualunque smartphone Android vers. 10 e oltre o iOS) per monitorare le tue attività e il tuo allenamento, i passi fatti e la distanza percorsa, e altri parametri come il sonno notturno e la frequenza cardiaca durante il giorno. L'app consente di avere uno schermo più grande per vedere ulteriori dettagli invece di visualizzare tutto sul quadrante dell'orologio.",
       "NOTIFICHE: Imposta il tuo orologio per ricevere notifiche di chiamate e messaggi in entrata, sveglie e promemoria sul calendario. Non perderti più nessuna chiamata! L'orologio può avvisarti anche quando sei inattivo da troppo tempo, così potrai arrivare all'obiettivo di 10.000 passi ogni giorno.",
       "RESISTENTE ALL'ACQUA: Doro Watch può essere indossato tutto il giorno, tutti i giorni! Ha un grado di protezione IP68, quindi è protetto dalla polvere e dall'acqua, fino a un'ora a 1,5 metri. Non dovrai più ricordarti di togliere l'orologio per lavarti o fare sport acquatici!"
+    ],
+    "priceHistory": [
+      {
+        "value": 144.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

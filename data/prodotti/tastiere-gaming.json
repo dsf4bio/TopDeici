@@ -9,14 +9,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 93,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 92,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Porta le tue abilità di gioco al livello successivo: Logitech G413 SE è una tastiera gaming di dimensioni standard che offre la durata e le prestazioni necessarie per vincere le tue competizioni",
@@ -24,7 +24,17 @@
       "Switch meccanici tattili: la tastiera da gioco cablata permette prestazioni elevate senza compromessi",
       "Colore, materiale e finiture di alta qualità: eleva il tuo set up di gioco con questa tastiera retroilluminata dotata di elegante telaio in alluminio spazzolato nero e illuminazione bianca a LED",
       "Rollover a 6 tasti e anti-ghosting: la tastiera da gaming con funzione anti-ghosting ti offre prestazoni ancora più affidabili rispetto alle tastiere meccaniche non appositamente pensate per il gioco"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DR2WF1C4",
@@ -36,14 +46,14 @@
     "price": {
       "value": 62.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 79,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 80,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【CALIBRAZIONE INIZIALE OBBLIGATORIA】Per ottenere i punti di attuazione più precisi, calibrare la tastiera una volta prima del primo utilizzo. Questo può essere fatto tramite Web Driver o il nostro software. Le istruzioni passo per passo sono riportate nella descrizione dettagliata del prodotto in fondo alla pagina.",
@@ -51,6 +61,12 @@
       "【Precisione Rapid Trigger di 0,01 mm, Frequenza di Scansione 128 KHz】Pronto per la tua prossima mossa prima che il primo colpo venga sferrato? Con una soglia di attivazione di soli 0,01 mm, il tuo fidato compagno esegue i comandi istantaneamente. In modalità Rapid Trigger, l’X68 HE gestisce manovre complesse senza sforzo, come un’estensione del tuo sistema nervoso.",
       "【Latenza di 0,125 ms, Frequenza di Polling 8000Hz】L’X68 HE è una tastiera magnetica con frequenza di polling a 8000 Hz e frequenza di scansione a 128 KHz. La sua latenza è notevolmente inferiore rispetto alla maggior parte delle tastiere magnetiche con frequenza di polling a 8000 Hz, offrendo una risposta 8 volte più veloce rispetto alle tastiere gaming convenzionali.",
       "【Layout ultra-compatto al 60%】Il layout al 60% offre un design compatto che massimizza lo spazio sulla scrivania e migliora l'efficienza di digitazione. Le dimensioni ridotte consentono movimenti più rapidi del mouse e una migliore ergonomia, ideale per giocatori e professionisti."
+    ],
+    "priceHistory": [
+      {
+        "value": 62.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -63,14 +79,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 1026,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 1023,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tastiera Meccanica Gaming dal Design Incantevole: La tastiera gaming YUNZII C98 unisce un design ispirato al mondo delle tastiere meccaniche a un layout compatto 98 tasti con tastierino numerico. I suoi keycaps PBT dye-sub garantiscono una digitazione fluida e precisa, ideale per il gaming e l’ufficio",
@@ -78,7 +94,17 @@
       "Struttura Gasket e Suono Avvolgente: Vivi un’esperienza acustica premium grazie al montaggio gasket e agli strati fonoassorbenti. Questa tastiera meccanica silenziosa, dotata di switch lineari pre-lubrificati, offre un tocco morbido e un suono “cremoso” per il massimo comfort",
       "RGB Personalizzabile e Software Dedicato: Personalizza l’illuminazione di questa tastiera RGB grazie alla sua barra laterale a 360°. Tramite un software per windows mac, puoi riprogrammare i tasti e creare effetti di luce dinamici per una tastiera da gaming su misura",
       "Piattaforma Hot-Swap per Personalizzazione Totale: Questa tastiera hot-swappable permette di cambiare switch meccanici (3/5 pin) senza saldatura. Ideale per gli appassionati che desiderano personalizzare la sensazione di digitazione e il suono della propria tastiera gaming meccanica"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 124.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B084GYSFDT",
@@ -86,9 +112,9 @@
     "title": "HyperX Alloy Origins Core, Tastiera Meccanica da Gaming Cablata",
     "brand": "HyperX",
     "price": {
-      "value": 110.17,
+      "value": 111.46,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -116,8 +142,8 @@
     ],
     "priceHistory": [
       {
-        "value": 110.17,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 111.46,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -143,13 +169,13 @@
     "price": {
       "value": 254.16,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 254.16,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -161,7 +187,7 @@
     "price": {
       "value": 105.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -192,7 +218,7 @@
     "priceHistory": [
       {
         "value": 105.49,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -202,9 +228,9 @@
     "title": "SteelSeries Apex 5 Hybrid Tastiera Gaming Meccanica",
     "brand": "SteelSeries",
     "price": {
-      "value": 113.06,
+      "value": 114.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -223,8 +249,8 @@
     ],
     "priceHistory": [
       {
-        "value": 113.06,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 114.39,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -236,7 +262,7 @@
     "price": {
       "value": 82.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -265,12 +291,12 @@
     "priceHistory": [
       {
         "value": 82.49,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 109.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -283,14 +309,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 475,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 476,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design Compatto 60%: Tastiera meccanica da gaming con layout ridotto a 61 tasti che ottimizza lo spazio sulla scrivania, una soluzione salvaspazio senza rinunciare alle funzionalità essenziali per il gaming e la produttività quotidiana",
@@ -298,6 +324,12 @@
       "Illuminazione RGB Monocromatica: Sistema di retroilluminazione RGB che crea un'atmosfera gaming coinvolgente, permettendo di personalizzare l'illuminazione della tastiera per adattarla al proprio setup e migliorare la visibilità dei tasti anche in condizioni di scarsa luminosità",
       "Tecnologia Anti-Ghosting: Ogni tasto viene riconosciuto individualmente anche durante la pressione simultanea di più tasti, garantendo che ogni comando venga registrato con precisione durante le sessioni di gaming più frenetiche e competitive",
       "Connessione Type-C Affidabile: Equipaggiata con cavo USB Type-C che assicura una connessione stabile e veloce al computer, con layout US QWERTY per gamers e professionisti che necessitano di una tastiera compatta e reattiva"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -308,7 +340,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -328,12 +360,12 @@
     "priceHistory": [
       {
         "value": 99.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 124.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -345,14 +377,14 @@
     "price": {
       "value": 131.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 10058,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 10106,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Design Compatto ed Ergonomico al 96%】 La tastiera meccanica Phantom98 Lite adotta un layout a 97 tasti, ereditando la filosofia di design della Phantom81 Lite. Raggiunge l'equilibrio ideale tra efficienza di spazio e funzionalità completa, integrando tutti i tasti essenziali senza ingombranti spazi vuoti: perfetta per scrivanie piccole o setup minimalisti. Questa tastiera garantisce prestazioni costanti e affidabili, ideali sia per chi scrive occasionalmente che per i gamer competitivi che cercano un dispositivo compatto e completo, senza scendere a compromessi su funzionalità o comfort.",
@@ -360,6 +392,12 @@
       "【Retroilluminazione RGB Vibrante e Switch Hot-Swap】 Arricchisci il tuo spazio di lavoro con una splendida gamma di 16,8 milioni di colori RGB e modalità di illuminazione personalizzabili che si sincronizzano con musica o giochi. La retroilluminazione RGB south-facing offre un'illuminazione dinamica e regolabile, migliorando l'estetica. Pre-lubrificata in fabbrica, la tastiera hot-swap Phantom98 Lite presenta switch lineari che producono un suono fluido e piacevole, simile a delle morbide biglie. Grazie a ciò, modificare la configurazione della tastiera è semplicissimo, permettendo di cambiare rapidamente gli switch senza necessità di saldature.",
       "【Gasket Creamy per un Suono Migliorato】 Grazie a una struttura gasket-mount con vari materiali smorzanti come schiuma sandwich in lattice, switch pad in IXPE, pellicola di smorzamento del suono in PET, schiuma inferiore e silicone inferiore, la tastiera gasket Phantom98 Lite garantisce rigidità e flessibilità, offrendo una base di digitazione \"cremosa\" per gli appassionati di switch meccanici. Il setup a piastra aiuta a ridurre i rumori metallici, e gli stabilizzatori pre-lubrificati eliminano i fastidiosi sferragliamenti, offrendo una qualità sonora raffinata. Questa versatilità è ideale per la community DIY, i creatori di contenuti e gli utenti che cercano un comfort ergonomico personalizzato.",
       "【Prestazioni Personalizzate con VIA】 La tastiera custom Phantom98 Lite offre un'impareggiabile libertà creativa grazie alla compatibilità con VIA, che permette agli utenti di personalizzare ogni tasto, macro ed effetto di illuminazione RGB. I gamer possono creare combinazioni complesse per un vantaggio competitivo, mentre i programmatori possono migliorare la propria efficienza assegnando scorciatoie per le applicazioni di coding. Questa tastiera KiiBOOM è progettata per gli appassionati di tecnologia, gli amanti del DIY e coloro che puntano alla produttività e necessitano di un dispositivo che risponda alle loro esigenze specifiche."
+    ],
+    "priceHistory": [
+      {
+        "value": 131.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -372,20 +410,26 @@
     "price": {
       "value": 28.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 610,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 609,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tastiera da gioco con LAYOUT ITALIANO altamente sensibile e reattivo paragonabile ad una tastiera meccanica I tasti di alta qualità hanno una corsa profonda e sono incisi al laser rivestiti con materiale antiscivolo e durano almeno 5 milioni di battute",
       "Tastiera retroilluminata a LED con effetto arcobaleno La retroilluminazione ha intensità regolabile fino al completo spegnimento ed è compatibile con tutti i dispositivi Piedini in gomma antiscivolo altezza regolabile alta qualità costruttiva",
       "Mouse da gioco ergonomico con rotella di scorrimento e tasti di navigazione La sensibilità del sensore ottico è regolabile 1200 1600 2400 3200 DPI per adattarsi a tutte le situazioni di gioco e alle dimensioni dei diversi monitor o schermi TV",
       "La retroilluminazione a LED del mouse crea un effetto luminoso che sfuma gradualmente i colori dell'arcobaleno"
+    ],
+    "priceHistory": [
+      {
+        "value": 28.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -398,14 +442,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 149,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 148,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Minimalismo:La T68se è una tastiera meccanica da gioco a 68 tasti con tutte le funzioni implementate attraverso la combinazione di tasti \"FN\". La struttura ultracompatta consente di massimizzare l'uso dello spazio sulla scrivania e sul mouse. È dotata di tasti freccia indipendenti, tasti di cancellazione e tasti funzione aggiuntivi, che la rendono più pratica delle tastiere con layout al 60%.",
@@ -413,7 +457,17 @@
       "Gli interruttori rossi:sono lineari e leggeri, ideali per i giochi dove la bassa forza di articolazione e il percorso lineare consentono una rapida pressione dei tasti. È la scelta migliore per i giocatori.",
       "Tastiera ergonomica:Il design di questa tastiera meccanica da gioco si basa sull'ergonomia. Il design scientifico dei tasti a scaletta offre il massimo comfort, mantenendo la mano in uno stato più naturale per ridurre al minimo l'affaticamento della mano dopo un uso prolungato. Perfetta per giocatori, impiegati, copywriter, insegnanti di dattilografia e redattori.",
       "Esperienza di gioco fluida:L'anti-ghosting completo dei tasti vi porterà a un'esperienza di gioco più fluida.Supporto della velocità di polling di 1000Hz, nessuna latenza, digitazione fluida del gioco."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GXVVWJTJ",
@@ -425,13 +479,13 @@
     "price": {
       "value": 98.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Reattività quasi istantanea: sperimenta prestazioni di gaming di alto livello con una velocità di aggiornamento di 8 kHz per una rapida trasmissione del segnale e tempi di risposta precisi, perfetti per il gioco",
@@ -439,7 +493,17 @@
       "Controlli intuitivi integrati: display LED a matrice di punti interattivo e manopola consentono di controllare facilmente la velocità di aggiornamento, il volume, la luminosità e i contenuti multimediali senza lasciare il gioco",
       "Suono e sensazione eccezionali: la struttura montata a guarnizione con strati fonoassorbenti di silicone e schiuma offre un'esperienza di digitazione ricercata e silenziosa e un feedback tattile soddisfacente",
       "Illuminazione RGB LIGHTSYNC dinamica: la barra luminosa interattiva reagisce al setup e alle regolazioni della manopola, personalizza 30 diverse zone di luce e l'illuminazione dei singoli tasti per un ambiente di gaming veramente avvolgente"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 98.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 119.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07S5M5L6X",
@@ -451,14 +515,14 @@
     "price": {
       "value": 40.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 44,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DIVERTITI IN GRANDE – Tutto ciò che serve, a portata di mano. Con questa tastiera integrale dotata di 12 tasti funzione multimediali, potrai giocare e divertirti in tutta semplicità",
@@ -466,6 +530,12 @@
       "PREMI SENZA PAURA – Addio fantasmi! La funzionalità di anti-ghosting di questa tastiera registra fino a 8 pressioni simultanee, assicurando che ogni tuo comando vada a segno",
       "FERMI TUTTI! – Con i piedini antiscivolo in gomma e l’altezza regolabile in 2 fasi, potrai trovare l’angolazione perfetta per te (e mantenerla!) anche nelle sessioni di gioco più intense",
       "BELLO E PRECISO – Stile e prestazioni in un unico mouse. Azor offre un’illuminazione super cool, 6 pulsanti reattivi e una velocità del cursore regolabile (800-2000 DPI) per una precisione senza pari"
+    ],
+    "priceHistory": [
+      {
+        "value": 40.05,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -478,14 +548,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 350,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 348,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Realizzata su misura per i professionisti – Progettata con e per gli atleti di eSport per prestazioni, velocità e precisione di livello competitivo",
@@ -493,7 +563,17 @@
       "Design compatto ultraportatile – Il design compatto senza tastierino numerico lascia spazio per il movimento del mouse. La tastiera è anche facile da trasportare, ideale per i tornei",
       "RGB LIGHTSYNC – Usa LIGHTSYNC per illuminare i tasti e programmare schemi di illuminazione statica nella memoria integrata per i sistemi in uso presso i tornei che non consentono l'installazione di G HUB*",
       "Cavo rimovibile – Il cavo micro-USB rimovibile presenta un design a tre punte per una connessione facile e sicura e un trasporto sicuro nella borsa da viaggio"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CYTB34XC",
@@ -505,14 +585,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 239,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 238,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PRECISIONE MECCANICA – Stile, prestazioni e comfort: a Torix non manca nulla. Con interruttori meccanici lineari Huano e copritasti a basso profilo, garantisce rapidità e fino a 50 milioni di battute",
@@ -520,7 +600,17 @@
       "UN CALEIDOSCOPIO DI COLORI – Largo allo stile! Dotata di illuminazione RGB completamente regolabile con 16,8 milioni di colori, Torix permette di creare infinite combinazioni",
       "ACCHIAPPA-TASTI – Non rinunciare alla strategia! Grazie all'anti-ghosting con N-key rollover, questa tastiera registra ogni singola pressione dei tasti, per garantire che nessun comando vada perso",
       "COME LA VUOI TU – È personalizzabile? Puoi scommetterci. Torix è dotata di un software che consente di programmare tasti e illuminazione proprio come vuoi tu"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01I05IEMC",
@@ -532,14 +622,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1542,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 1546,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tastiera Gaming cablata con LAYOUT ITALIANO altamente sensibile e reattiva, paragonabile ad una tastiera meccanica.",
@@ -547,6 +637,12 @@
       "SPECIFICHE DELLA TASTIERA: collegamento tramite cavo USB, ergonomica, retroilluminata a 7 colori, piedini antiscivolo in gomma, altezza regolabile.",
       "SPECIFICHE DEL MOUSE: collegamento tramite cavo USB, ergonomico, impugnatura antiscivolo, retroilluminato a 7 colori.",
       "N.B. La retroilluminazione della tastiera è compatibile solo su PC Windows. La tastiera e il mouse sono comunque compatibili con tutti gli altri sistemi operativi."
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -559,14 +655,14 @@
     "price": {
       "value": 52.18,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 536,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VINCENTE, CON O SENZA CAVO – Con la possibilità di scegliere tra connessione con ricevitore USB-A, Bluetooth x2 o cablata, questa tastiera meccanica è perfetta per giocare a modo tuo",
@@ -574,6 +670,12 @@
       "FLUIDA E INARRESTABILE – Gli interruttori lineari OUTEMU Red, testati fino a 50 milioni di battute, offrono pressioni scorrevoli e reattive, per prestazioni sempre al top partita dopo partita",
       "MENO RICARICHE, PIÙ DIVERTIMENTO – Gioca senza interruzioni con la batteria ricaricabile integrata di Revyn. Con fino a 50 ore di autonomia con una sola carica, resta nel vivo dell'azione più a lungo",
       "LA TUA TASTIERA, IL TUO STILE – Personalizza la tastiera RGB Revyn con il software incluso. Programma i tasti, l'illuminazione, le macro e molto altro per un'esperienza di gioco davvero su misura!"
+    ],
+    "priceHistory": [
+      {
+        "value": 52.18,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -586,14 +688,14 @@
     "price": {
       "value": 154.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 573,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ROG Strix Scope II 96 Wireless è una tastiera da gioco completa, racchiusa in un layout efficiente al 96% per liberare spazio sulla scrivania",
@@ -601,7 +703,17 @@
       "Connessione tri-mode con tecnologia wireless ROG SpeedNova e ricevitore ROG Omni",
       "Switch meccanici ROG NX Snow prelubrificati, design in schiuma siliconica con pad di smorzamento per un'ottima esperienza di digitazione",
       "Inclusi tasti di scelta rapida per la Game Bar di Xbox e per le funzioni di registrazione, oltre a un intuitivo pulsante multifunzione con rotellina"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 154.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 189.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08FH5YZ9B",
@@ -613,14 +725,14 @@
     "price": {
       "value": 47.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1689,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 1697,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Switch tattili TUF Gaming con rollover a 19 tasti per prestazioni reattive e affidabili in ogni gioco che affronterai",
@@ -628,7 +740,17 @@
       "La manopola per la regolazione del volume ti permette di aggiustare l'audio senza dover distrarti troppo dal tuo gameplay",
       "Robusto telaio in plastica rinforzata con una resistenza ai liquidi fino a 300 ml per una stabilità e affidabilità quotidiana, mentre il poggiapolsi ergonomico offre un comfort eccellente anche nelle sessioni di gioco più lunghe",
       "Tasti programmabili con registrazione veloce delle macro, modifica o crea le tue impostazioni e salvale nella memoria integrata attraverso il software Armory Crate"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 47.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GTVN384H",
@@ -637,17 +759,11 @@
     "brand": "GXTrust",
     "model": "26124",
     "image": "https://m.media-amazon.com/images/I/41w72NpriiL._SL500_.jpg",
-    "price": {
-      "value": 29.08,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:26.971Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 1209,
-      "checkedAt": "2026-12-30T12:27:26.971Z"
+      "salesRank": 1207,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "WIRELESS SENZA LAG – Dothix offre connessione a bassissima latenza grazie al ricevitore USB-A a 2,4 G riponibile. Collegalo e sei subito pronto a partire!",

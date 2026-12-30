@@ -9,14 +9,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 225,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "STIRATURA EFFICIENTE: Ottieni risultati rapidi con una potenza di 2600W, un flusso di vapore continuo da 40g/min e un colpo vapore da 200g/min",
@@ -24,7 +24,17 @@
       "EFFICIENZA ENERGETICA: Risparmia fino al 15% di energia in modalità eco, rispetto alla modalità Max, senza compromettere le prestazioni",
       "PROTEZIONE ANTIMACCHIA: Il raccoglitore anti-calcare amovibile trattiene le particelle di calcare, per capi senza macchie, vapore costante e prestazioni durature",
       "RIPARABILITÀ DI 15 ANNI AD UN PREZZO EQUO: consigliamo di riparare il tuo prodotto presso la nostra rete di 6200 centri di assistenza in tutto il mondo per prolungarne la durata nel tempo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 53.15,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HLL5P7XY",
@@ -36,14 +46,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 299,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "RISULTATI IMPECCABILI: Ottieni risultati rapidi con una potenza di 2400W, un flusso di vapore continuo da 40g/min e un colpo vapore da 140g/min",
@@ -51,7 +61,17 @@
       "EFFICIENZA ENERGETICA: Risparmia fino al 15% di energia in modalità eco, rispetto alla modalità Max, senza compromettere le prestazioni",
       "PRESTAZIONI A LUNGA DURATA: Il raccoglitore anti-calcare amovibile offre una protezione a prova di macchie, vapore costante e una durata prolungata nel tempo",
       "RIPARABILITÀ DI 15 ANNI AD UN PREZZO EQUO: consigliamo di riparare il tuo prodotto presso la nostra rete di 6200 centri di assistenza in tutto il mondo per prolungarne la durata nel tempo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 42.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GJTRLJPR",
@@ -63,14 +83,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 222,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ROWENTA FORCE PRO 300: Scopri il ferro da stiro con caldaia ad alta pressione Rowenta Force Pro 300, progettato per offrire prestazioni superiori e una grande praticità d'uso, garantendo risultati impeccabili su tutti i tuoi capi",
@@ -78,7 +98,17 @@
       "STIRATURA SEMPLICE: Le impostazioni personalizzate garantiscono risultati impeccabili su tutti i tessuti senza bruciature, grazie anche alla punta di precisione",
       "RISPARMIO ENERGETICO: Riduci il consumo energetico fino al 25% con la modalità Eco, per una cura efficiente dei tuoi capi",
       "VERSATILE E PRATICO: Stira facilmente anche capi voluminosi o appesi, come abiti e tende, grazie alla funzione di stiratura verticale"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FQL6M478",
@@ -88,15 +118,15 @@
     "model": "Wiz- Pro Iron Steamer",
     "image": "https://m.media-amazon.com/images/I/31xoEIQEGFL._SL500_.jpg",
     "price": {
-      "value": 290.3,
+      "value": 290.29,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potente vapore turbo: ottieni risultati di stiratura professionali a casa con il nostro ferro a vapore da 1550 W che si riscalda in soli 60 secondi. Progettato per fornire fino a 40 g/min di vapore continuo, rende facile e veloce rimuovere le pieghe mantenendo la morbidezza del tessuto.",
@@ -104,6 +134,12 @@
       "Grande libro d'acqua rimovibile: il serbatoio da 1,2 litri fornisce fino a 40 minuti di vapore continuo, riducendo la necessità di ricariche costanti. Il design a prova di perdite consente di vaporizzare in qualsiasi angolazione, perfetto per tende, tessuti delicati o per rinfrescare rapidamente l'armadio.",
       "Sicurezza avanzata e caratteristiche intelligenti: il ferro Gearwiz include 3 livelli di vapore, temperatura di asciugatura regolabile (239311) e un display a LED per un facile controllo. Funzionalità di sicurezza come spegnimento automatico dopo 10 minuti in modalità asciutta, base anti-scottatura, pausa intelligente con rilevamento della mano e blocco di sicurezza per garantire la massima tranquillità.",
       "Design compatto con opzioni di stoccaggio: tieni il tuo angolo di stiratura organizzato con il gancio retrattile integrato e il supporto a parete. Completo di imbuto in silicone e sistema autopulente, questa piastra multifunzione è progettata per le case moderne che apprezzano sia le prestazioni che lo stile."
+    ],
+    "priceHistory": [
+      {
+        "value": 290.29,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -116,14 +152,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 67,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ferro da stiro a vapore progettato per essere leggero e maneggevole, funzione Smart Energy Ottimizza l'erogazione del valore per un utilizzo più efficace",
@@ -131,7 +167,17 @@
       "Tecnologia 2X ZEROCALC con 2 livelli di protezione: filtro con resina a scambio ionico: agisce attivamente sulle molecole d’acqua riducendo la formazione del calcare + funzione Calc-Clean di autopulizia della piastra: riduce la formazione del calcare all’interno del ferro",
       "Piastra in acciaio Inox; 2200 Watt; serbatoio tonalità trasparente 250 ml",
       "Vapore in verticale, regolazione del vapore; Funzionamento vapore secco, funzione spray"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01LY2HC5J",
@@ -143,19 +189,29 @@
     "price": {
       "value": 249,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 167165,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "salesRank": 169324,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Battistella Vaporino Maxi Inox - Industriale - Generatore di Vapore - Ferro",
       "Tensione 230V - Capacità 2,1 L netti - peso 8,2 kg - dimensioni 36x26x28 cm"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 249,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 270,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BS3ZJWC9",
@@ -167,14 +223,14 @@
     "price": {
       "value": 63.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 500,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VELOCE E POTENTE: grazie ai suoi 2800 W, il ferro da stiro Philips si riscalda rapidamente per prestazioni potenti, consentendo di iniziare e terminare la stiratura più velocemente.",
@@ -182,7 +238,17 @@
       "ELIMINA LE PIEGHE PIÙ OSTINATE: il colpo di vapore fino a 250 g del ferro a vapore penetra in profondità nei tessuti per rimuovere facilmente anche le pieghe più ostinate.",
       "VAPORE VERTICALE: la funzione di vapore in verticale consente di stirare i vestiti direttamente sulla gruccia e anche le tende - Non è necessaria l'asse da stiro!",
       "SCORREVOLEZZA FLUIDA: la nostra piastra SteamGlide Elite scorre facilmente su qualsiasi tessuto, è antiaderente, antigraffio e facile da pulire"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 63.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B077D8594Q",
@@ -193,14 +259,14 @@
     "price": {
       "value": 34.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 793399,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "salesRank": 795484,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Finalmente nel set: il collaudato mini ferro da stiro a vapore Prym insieme al pratico vassoio in silicone abbinato di Simplix in colori alla moda, sul ripiano a forma di ferro da stiro con gommini il ferro da stiro ha una posizione sicura. Posizionare il supporto per ferro da stiro sull'asse da stiro, non su superfici sensibili al calore, poiché è resistente al calore, non resistente al calore",
@@ -208,6 +274,12 @@
       "Caratteristiche complete: temperatura regolabile in modo continuo, da 60 °C a 230 °C per cotone, lino, lana, seta e tessuti sintetici. Funzione di assorbimento del vapore e serbatoio dell'acqua da 40 ml integrato",
       "Ideale per viaggiare: tensione di rete commutabile - 110 o 220 Volt | Forma piccola e maneggevole adatta a qualsiasi valigia | 420 grammi",
       "Dettagli del prodotto: superficie di stiratura = 130 x 75 mm, spina Schuko secondo CEE 7/7, contenuto della confezione con misurino e borsa per il trasporto"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -220,20 +292,26 @@
     "price": {
       "value": 31.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 223625,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "salesRank": 225780,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Prym - Mini ferro da stiro a vapore da viaggio n.: 611 915.",
       "Ideale per faccende e viaggio; con misurino e borsa per il trasporto; tensione di rete commutabile, 110 o 220 Volt.",
       "Con tappo di sicurezza secondo CEE 7/7, può essere utilizzato con adattatore per ogni paese, ideale per faccende e viaggio; con dosatore e borsa per il trasporto.",
       "Dimensioni: superficie del ferro 130 x 75 mm; lunghezza della custodia: 190 mm, larghezza della custodia: 170 mm, altezza della custodia: 95 mm."
+    ],
+    "priceHistory": [
+      {
+        "value": 31.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -246,14 +324,14 @@
     "price": {
       "value": 41.25,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 165360,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "salesRank": 167526,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "*Leggero per una stiratura semplice Pieghevole per essere riposto facilmente Con un peso di soli 770 g*, l'utilizzo della vaporiera a vapore per lunghi periodi non risulterà faticoso. Adattabile alle tue esigenze di spazio, può essere riposta in posizione ripiegata o messa in una borsa piccola.",
@@ -261,6 +339,12 @@
       "*Più pressione, più vapore La tecnologia di pressurizzazione a 30 kPa per una potente espulsione del vapore offre grandi quantità di vapore fine per una stiratura efficiente senza bagnare i vestiti. Genera vapore in soli 26 secondi，Si ferma immediatamente rilasciando il pulsante del vapore，Si riscalda in soli 26 secondi, risparmiando tempo prezioso. Basta premere il pulsante per produrre vapore. Quando il pulsante viene rilasciato, la stiratura si interrompe immediatamente per evitare scottature accidentali.Tasso di rimozione di acari e batteri del 99,99% Rende i vestiti più rispettosi della pelle",
       "*Ampio serbatoio dell'acqua da 160 ml Stira fino a 6 capi* Il serbatoio dell'acqua trasparente ad alta capacità consente di monitorare facilmente la quantità d'acqua. È possibile stirare fino a 6 camicie senza che occorra rabboccare.",
       "*Il design 2 in 1 consente la stiratura in posizione sia orizzontale sia verticale Usala come preferisci L'applicazione del vapore in posizione appesa è perfetta per eliminare le pieghe in tessuti leggeri e sottili, mentre la stiratura a vapore in piano concentra il vapore in modo più efficace, rendendolo ideale per i capi più spessi."
+    ],
+    "priceHistory": [
+      {
+        "value": 41.25,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -272,7 +356,7 @@
     "price": {
       "value": 100.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -306,19 +390,19 @@
     "priceHistory": [
       {
         "value": 100.13,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 146,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "PLEU0188",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 553,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -331,14 +415,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 805,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "salesRank": 806,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Risultati di stiratura rapidi ed efficaci: la pressione della pompa fino a 6,5 bar e l'emissione di vapore fino a 120 g/min aiutano a distendere le pieghe su diversi tipi di tessuto.",
@@ -346,6 +430,12 @@
       "Stira più a lungo senza interruzioni: grazie all'autonomia illimitata e al serbatoio estraibile da 1,5 L, rabboccabile in qualsiasi momento, puoi affrontare anche le sessioni di stiratura più lunghe con praticità.",
       "Riduci i consumi di acqua ed energia: la funzione ECO permette di risparmiare fino al 27% di acqua e al 25% di energia rispetto alla modalità MAX. (*Riduzioni rilevate confrontando le modalità ECO e MAX dello stesso apparecchio mediante test di laboratorio interni secondo metodo Polti basato su EN 60311. La modalità ECO utilizza parametri che non garantiscono identiche prestazioni).",
       "Più praticità in ogni fase della stiratura: il vapore verticale permette di rinfrescare i tessuti, mentre la punta di precisione facilita la stiratura delle zone difficili. Il blocca ferro e il sistema di alloggio per cavo e tubo dell'acqua rendono più pratici il trasporto e la sistemazione dell'apparecchio."
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -358,14 +448,14 @@
     "price": {
       "value": 30.46,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 1750,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "salesRank": 1752,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VELOCE E POTENTE : grazie ai 2000 W, il ferro da stiro Philips si riscalda rapidamente per offrire prestazioni potenti e iniziare a stirare in poco tempo.",
@@ -373,7 +463,17 @@
       "SISTEMA ANTIGOCCIA : il sistema antigoccia del ferro a vapore consente di stirare anche a basse temperature, evitando gocce d’acqua e macchie sui tessuti.",
       "VAPORE POTENTE : fino a 30 g/min di vapore continuo e colpo di vapore fino a 140 g per penetrare in profondità nei tessuti e rimuovere anche le pieghe più ostinate.",
       "REGOLATORE DI CALCARE CLEANER: funzione di pulizia integrata che rimuove i depositi di calcio o calcare dall'acqua del rubinetto"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 30.46,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GS5JGZ22",
@@ -385,14 +485,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 2258,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "salesRank": 2261,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "ROWENTA FORCE PRO 350: Scopri un'esperienza di stiratura superiore con questo ferro da stiro a vapore, progettato per risultati rapidi e impeccabili",
@@ -400,7 +500,17 @@
       "STIRATURA SEMPLICE E INTUITIVA: Le impostazioni personalizzate assicurano risultati impeccabili su tutti i tessuti, senza il rischio di bruciature; la punta di precisione permette di raggiungere anche le zone più difficili, come colletti e polsini",
       "EFFICIENZA ENERGETICA: Riduci il consumo energetico fino al 25% grazie alla modalità Eco, rispetto alla modalità Boost, consentendo la cura efficiente dei tuoi capi senza compromettere in alcun modo la potenza del vapore e l'efficacia della stiratura",
       "VERSATILE: Stira senza sforzo sia capi delicati che tessuti voluminosi grazie alla pratica funzione di stiratura verticale, ideale per rinfrescare abiti appesi, tende e per eliminare le pieghe dai capi direttamente sull'appendiabiti"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00F9SUKE4",
@@ -412,14 +522,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 3043,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "salesRank": 3049,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Colpo di vapore a 210gmin, per polsini e pieghe difficili",
@@ -427,6 +537,12 @@
       "Piastra in Ceramica Autopulente, Funzione Getto d'Acqua e spia per il Controllo Della Temperatura",
       "300 ml di capienza della tanica dell'acqua e 2600 Watt di Potenza",
       "Funzione Antisgocciolamento e Vapore in Verticale per stirare tendi o tessuti appesi"
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -439,14 +555,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
       "salesRank": 102,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "FACILE RIMOZIONE DELLE PIEGHE : vapore continuo fino a 20 g/min per rimuovere facilmente le pieghe. Il ferro verticale può essere utilizzato anche in orizzontale per risultati ottimali nei punti difficili da stirare, come polsini e colletti.",
@@ -454,6 +570,12 @@
       "MAI PIÙ BRUCIATURE SUI TUOI CAPI: sicuro su tutti i tessuti stirabili - La piastra SmartFlow può essere premuta su qualsiasi indumento senza rischio di bruciature - Una soluzione per tessuti delicati, come la seta",
       "COMPATTO E PIEGHEVOLE: il ferro da stiro verticale Philips è leggero, compatto e pieghevole, facile da utilizzare e riporre; ideale per ritocchi facili e veloci, a casa o in viaggio.",
       "SERBATOIO DELL'ACQUA ESTRAIBILE DA 120 ML: la stiratrice è dotata di un serbatoio dell'acqua estraibile da 120 ml per stirare fino a un outfit completo senza bisogno di riempirlo nuovamente"
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -466,14 +588,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
       "salesRank": 225,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "FERRO DA STIRO: Il ferro da stiro a vapore Rowenta Focus Excel garantisce risultati di stiratura eccellenti in pochissimo tempo, grazie a 2700 W di potenza e a un getto di vapore di 180 g/minuto",
@@ -481,6 +603,12 @@
       "VAPORE POTENTE: L'erogazione continua di vapore fino a 45 g/min e il potente getto di 180 g/min permettono di stirare anche le pieghe più ostinate, in particolare sui tessuti asciutti e spessi; elimina fino al 99,99% di virus, germi e batteri",
       "PRATICITÀ ED EFFICACIA: Dotato di punta profilata che consente di raggiungere facilmente anche i punti più difficili, i bordi stretti, le cuciture ed i colletti; serbatoio trasparente per controllare il livello dell'acqua",
       "RISPARMIO ENERGETICO: La modalità eco consente di risparmiare fino al 20% di energia rispetto al livello massimo di fuoriuscita di vapore; erogazione adatta a tutti i tipi di tessuto"
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -493,14 +621,14 @@
     "price": {
       "value": 41.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 2930,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "salesRank": 2935,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "STIRO RAPIDO SENZA SFORZO – 2600 W e colpo vapore da 220 g eliminano pieghe ostinate su camicie, lenzuola e jeans in pochi passaggi, risparmiando tempo nella tua routine quotidiana.",
@@ -508,7 +636,17 @@
       "PRESTAZIONI CHE DURANO – Il doppio sistema anticalcare Zerocalc (filtro a resina + funzione Calc-Clean) mantiene il vapore potente nel tempo e protegge il ferro dalla formazione di calcare.",
       "LEGGERO E PRONTO ALL’USO – Con soli 1,2 kg e riscaldamento rapido, stirare diventa più comodo e veloce. Il serbatoio trasparente da 250 ml ti permette di stirare più capi senza interruzioni.",
       "VERSATILE PER OGNI ESIGENZA – Regola vapore e temperatura per i capi delicati e sfrutta la funzione spray per le pieghe più ostinate, adattando lo stiro a ogni tessuto."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 41.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 64.43,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GPR83DT9",
@@ -520,14 +658,14 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 2554,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "salesRank": 2557,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VAPORE POTENTE: Un intenso vapore continuo che elimina perfettamente anche le pieghe più ostinate dai tessuti più spessi.",
@@ -535,7 +673,17 @@
       "PIASTRA STEAMGLIDE PLUS: La tecnologia Philips Solgel 4.0 con rivestimento in nano-titanio assicura una scorrevolezza superiore su tutti i tessuti e un'esperienza di stiratura confortevole grazie alla piastra ultraleggera.",
       "OPTIMALTEMP: Risultati straordinari con una sola impostazione di temperatura ideale. Nessuna bruciatura garantita su qualsiasi tessuto stirabile, anche quando il ferro è lasciato a riposo sull'asse o sui vestiti.",
       "BLOCCO DI SICUREZZA PER IL TRASPORTO: Blocca il ferro da stiro in modo sicuro alla stazione per facilitarne il trasporto in casa e ridurre il rischio di toccare involontariamente la piastra calda."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 179.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 219.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07GH9ZB5V",
@@ -547,20 +695,26 @@
     "price": {
       "value": 33.08,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:24.934Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
       "salesRank": 678,
-      "checkedAt": "2026-12-30T12:18:24.934Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SCIVOLA SU BOTTONI E TASCHE: Piastra FreeGlide 3D dotata di bordi arrotondati e smussati che aiutano il ferro a scivolare senza sforzo e senza intoppo su bottoni e cerniere, in tutte le direzioni a 360°, anche all’indietro.",
       "RISCALDAMENTO RAPIDO IN SOLI 35 SECONDI: il ferro da stiro è pronto a stirare i tessuti più resistenti riscaldando la piastra in soli 35 secondi",
       "VAPORE: grazie alla combinazione ideale di 2300W di potenza e forte emissione di vapore di 45 g/min* (in modalità Turbo) e colpo di vapore di 140 g/min per un ottimo risultato finale. FUNZIONE TURBO. Serbatoio acqua da 270ml.",
       "EASY-CLEAN: sistema pratico e facile da usare per pulire la piastra dalle particelle di calcare"
+    ],
+    "priceHistory": [
+      {
+        "value": 33.08,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -572,7 +726,7 @@
     "price": {
       "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -605,7 +759,7 @@
     "priceHistory": [
       {
         "value": 299.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -618,7 +772,7 @@
     "price": {
       "value": 186,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -651,7 +805,7 @@
     "priceHistory": [
       {
         "value": 186,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -664,7 +818,7 @@
     "price": {
       "value": 263.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -697,7 +851,7 @@
     "priceHistory": [
       {
         "value": 263.51,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -710,7 +864,7 @@
     "price": {
       "value": 45.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -742,12 +896,12 @@
     "priceHistory": [
       {
         "value": 45.58,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 54.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -759,7 +913,7 @@
     "price": {
       "value": 189,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -789,7 +943,7 @@
     "priceHistory": [
       {
         "value": 189,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -802,7 +956,7 @@
     "price": {
       "value": 30.24,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -830,7 +984,7 @@
     "priceHistory": [
       {
         "value": 30.24,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -843,7 +997,7 @@
     "price": {
       "value": 63.38,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -876,7 +1030,7 @@
     "priceHistory": [
       {
         "value": 63.38,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -889,7 +1043,7 @@
     "price": {
       "value": 99.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -918,7 +1072,7 @@
     "priceHistory": [
       {
         "value": 99.97,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

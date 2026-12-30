@@ -9,13 +9,13 @@
     "price": {
       "value": 338.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il motore a velocità variabile costruito in Makita offre 0-2.600 colpi al minuto per un taglio più veloce ed efficiente",
@@ -23,6 +23,12 @@
       "La leva di cambio lama senza attrezzi consente un'installazione e una rimozione più rapide della lama per una maggiore produttività",
       "Grande grilletto a velocità variabile a 2 dita per una maggiore comodità",
       "Calibro pesante, base lavorata con precisione per un taglio liscio e una maggiore durata"
+    ],
+    "priceHistory": [
+      {
+        "value": 338.3,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -35,13 +41,13 @@
     "price": {
       "value": 276.28,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Makita - Il motore brushless a velocità variabile offre 0-3.000 colpi al minuto per un taglio più veloce ed efficiente",
@@ -49,6 +55,12 @@
       "La modalità soft no-load crea un taglio iniziale più accurato rallentando aumentando la velocità della lama quando si impegna il materiale",
       "LED integrato. la luce illumina l'area di lavoro",
       "Grande grilletto a velocità variabile a 2 dita per una maggiore comodità con pulsante di blocco"
+    ],
+    "priceHistory": [
+      {
+        "value": 276.28,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -59,18 +71,24 @@
     "model": "2737-21",
     "image": "https://m.media-amazon.com/images/I/31f3In3gZOL._SL500_.jpg",
     "price": {
-      "value": 865.12,
+      "value": 865.02,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Questo prodotto ricondizionato è testato e certificato per apparire e funzionare come nuovo. Il processo di ristrutturazione include test di funzionalità, pulizia di base, ispezione e riconfezionamento. Il prodotto viene spedito con tutti gli accessori pertinenti e può arrivare in una scatola generico"
+    ],
+    "priceHistory": [
+      {
+        "value": 865.02,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -81,16 +99,16 @@
     "model": "DCS331N-XJ",
     "image": "https://m.media-amazon.com/images/I/41Xk32vx58L._SL500_.jpg",
     "price": {
-      "value": 171.01,
+      "value": 171.21,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 34193,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "salesRank": 34225,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Batteria XR Litio, 18V, potenza resa 400W, corse al minuto 0-3000, lunghezza corsa 26mm, taglio inclinato 45°, max profondità di taglio [legno] 135mm, max profondità [Metallo] 10mm, peso 2.4Kg",
@@ -98,6 +116,12 @@
       "Scarpa con possibilità di inclinazione a 45° in entrambi i lati, attacco rapido della lama brevettato senza l'utilizzo della chiave",
       "Meccanismo bilanciato a basse vibrazioni 3 regolazioni del movimento pendolare",
       "In dotazione: accessorio per aspirazione, scarpa antigraffio"
+    ],
+    "priceHistory": [
+      {
+        "value": 171.21,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -110,21 +134,31 @@
     "price": {
       "value": 29.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 3133,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DESIGN COMPATTO ED ERGONOMIA: per un utilizzo confortevole e prolungato",
       "CARATTERE INTEGRALE DI SFIATO: per mantenere chiara la linea di taglio.",
       "CAMBIO LAME SENZA UTENSILE: per un facile cambio degli accessori",
       "FINO A 3000SPM: Per un taglio veloce e di alta qualità su più materiali"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 36.35,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09TB9NF8Y",
@@ -136,14 +170,14 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 29173,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "salesRank": 29207,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tecnologia del motore brushless: il motore della sega a batteria WORX ha il 50% di tempo di esercizio in più, il 25% di potenza in più e una durata 10 volte superiore rispetto agli utensili elettrici con motore brush tradizionale.",
@@ -151,6 +185,12 @@
       "Cambio della lama senza bisogno di utensili e scarpa per sega regolabile: l'attacco della lama della sega consente un cambio rapido e facile della lama senza strumenti aggiuntivi. Per tagli a mitreggia da 0-45° a destra e sinistra, la lama della sega può essere regolata con precisione senza utensili.",
       "Velocità variabile: devi solo premere il grilletto per avviare lo strumento e controllare la velocità di taglio, rendendo questa sega perfetta per lavori precisi. Con funzione di blocco per un funzionamento continuo.",
       "Contenuto della confezione: 1 x sega a pendolo senza filo WORX WX542.9 senza batteria e caricatore, 1 x adattatore di aspirazione, 1 x lama per legno"
+    ],
+    "priceHistory": [
+      {
+        "value": 84.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -160,17 +200,11 @@
     "brand": "Bosch",
     "model": "0.603.3A0.700",
     "image": "https://m.media-amazon.com/images/I/41JQb3lRCuL._SL500_.jpg",
-    "price": {
-      "value": 65.92,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 9450,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "salesRank": 9451,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Seghetto alternativo compact easy da 500 watt",
@@ -190,14 +224,14 @@
     "price": {
       "value": 39.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 5361,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "salesRank": 5362,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Basse vibrazioni in uso",
@@ -205,6 +239,12 @@
       "Sistema di soffiaggio della polvere per mantenere pulita la linea di taglio",
       "Sistema di inclinazione per tagli a 45°",
       "Piena visibilità della lama per consentire tagli accurati"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.89,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -217,14 +257,14 @@
     "price": {
       "value": 87.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 26938,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "salesRank": 26972,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MOTORE POTENTE: offre capacità di taglio pulite ed efficienti, ideali per tagli complessi, curvi e smussati",
@@ -232,6 +272,12 @@
       "SOSTITUZIONE DELLA LAMA SENZA ATTREZZI CON COMPATIBILITÀ UNIVERSALE DELLA LAMA: Sostituzione della lama rapida e senza sforzo, compatibile con lame sia con attacco a U che a T",
       "SISTEMA DI GESTIONE DELLA POLVERE: la ventola anteriore rimuove i detriti dalla linea di taglio, garantendo una maggiore precisione di taglio",
       "PATTINO REGOLABILE SENZA ATTREZZI: Profondità di taglio controllata e maggiore durata della lama"
+    ],
+    "priceHistory": [
+      {
+        "value": 87.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -244,14 +290,14 @@
     "price": {
       "value": 53.06,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 15941,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "salesRank": 15977,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "800W MOTORE UND 6 VELOCITÀ VARIABILI: Il potente motore in rame puro da 800 W. garantisce un'esperienza eccellente: la profondità di taglio massima del legno è di 110 mm e la profondità di taglio massima del metallo di 10 mm. Una corsa di taglio di 22 mm offre un taglio di alta qualità. 6 velocità regolabili per un facile taglio di materiali diversi",
@@ -259,6 +305,12 @@
       "GUIDA LASER UND GUIDA PARALLELA: La sega circolare guidata dal laser con il righello rende il taglio più dritto, preciso e professionale（La piastra inferiore deve essere vicina al taglio durante il taglio）. Guide parallele per guidare e controllare la larghezza di taglio. È necessario rimuovere il coperchio del raggio laser e inserire le 2 batterie per il funzionamento della guida laser",
       "SEGHETTO ELETTRICO PER LEGNO: Con 6 lame (2 per metallo e alluminio, 4 per legno e plastica), può essere facilmente sostituito senza attrezzi. Il seghetto alternativo è dotato di una scatola magnetica su entrambi i lati per riporre facilmente la lama della sega. Con interruttore di blocco automatico per prevenire errori operativi. Il cavo di alimentazione è lungo 3 metri ed è facile da spostare. Il sistema di raccolta della polvere mantiene pulito l'ambiente di lavoro",
       "CONTENUTO DELLA CONFEZIONE: 1 x HYCHIKA Seghetto Elettrico, 6x lama per sega, 1x Righello di guida, 1x Manuale di istruzioni"
+    ],
+    "priceHistory": [
+      {
+        "value": 53.06,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -269,16 +321,16 @@
     "model": "0.603.3A0.200",
     "image": "https://m.media-amazon.com/images/I/41FeOazOUjL._SL500_.jpg",
     "price": {
-      "value": 113.98,
+      "value": 117.26,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 9721,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "salesRank": 9723,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Seghetto alternativo PST 900 PEL precisione in tutti i materiali",
@@ -286,6 +338,12 @@
       "La funzione soffiatrucioli attivabile separatamente e il LED integrato PowerLight garantiscono una chiara visuale sulla linea di taglio",
       "Sistema SDS Bosch azionabile con una sola mano, per sostituire la lama in modo sicuro e in pochi secondi, senza l’uso di attrezzi",
       "Dotazione lama Speedline Wood T 144 D, sistema CutControl, dispositivo antistrappo, alloggiamento portalame, copertura di protezione trasparente e valigetta"
+    ],
+    "priceHistory": [
+      {
+        "value": 117.26,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -298,20 +356,30 @@
     "price": {
       "value": 83.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 59883,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "salesRank": 60622,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Impugnatura a staffa, 500-3200 corse/min, lunghezza corsa 20mm, capacità taglio legno, alluminio, acciaio; 85, 20, 10 mm, attacco lama rapido universale",
       "Pulsante Lock-On, pendolarismo 4 posizioni",
       "DOTAZIONE: protezione anti-graffio, adattatore per aspirazione"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 83.52,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 101.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DYDH7BG7",
@@ -323,14 +391,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:20.105Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 13554,
-      "checkedAt": "2026-12-30T12:37:20.105Z"
+      "salesRank": 13557,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potenza Senza Fili per Progetti Ovunque: Questo seghetto elettrico funziona con due batterie al litio da 21V, offrendo autonomia affidabile e libertà senza fili. Taglia legno o plastica ovunque la tua creatività ti porti—nessun cavo, nessun limite",
@@ -338,6 +406,12 @@
       "Taglio Personalizzato con Velocità Variabile: Con 4 posizioni orbitali e controllo di velocità variabile (0–2800 RPM), questo seghetto senza fili ti dà il controllo totale—linee rette lisce o curve strette, tutto dipende da te",
       "Luce LED per una Migliore Visibilità: Basta ipotesi con poca luce. Questo strumento di taglio ha una luce LED integrata che illumina la linea di taglio per tagli precisi, non importa quanto tardi lavori o se sei in un'area di lavoro buia",
       "Cambio Lama Rapido e Senza Sforzo: Dì addio ai tempi morti—il nostro sistema di cambio lama senza attrezzi ti permette di sostituire le lame in pochi secondi. Che tu sia a metà progetto o stia cambiando materiale, rimani concentrato ed efficiente"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

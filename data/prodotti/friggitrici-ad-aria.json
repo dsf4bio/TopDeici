@@ -9,14 +9,14 @@
     "price": {
       "value": 209.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 1324,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 1326,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Materiali di Alta Qualità】Rivestimento ceramico privo di PFAS combinato con un interno in metallo, per una cottura più pulita, sicura e una prestazioni affidabili",
@@ -24,7 +24,17 @@
       "【Flessibile】Inserire la separatore in modo che le due aree possano essere cucinate in modi diversi e infine completate allo stesso tempo, il cibo principale + i contorni possono essere completati contemporaneamente, per soddisfare le diverse esigenze",
       "【Multifunzione】Friggere ad aria, Cuocere al forno, Grigliare, Arrostire, Riscaldare, Sync e Match, per sostituire perfettamente forno, microonde e griglia",
       "【Doppio Resistenza】2800W aziona un totale di 4 elementi riscaldanti in entrambe le direzioni, riscaldamento a 360°, viene fornito con 2 piastre multipozzetto senza preriscaldamento o capovolgimento, per un risultato croccante all'esterno e tenera all'interno"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 209.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 229.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GBXY2YKK",
@@ -34,7 +44,7 @@
     "price": {
       "value": 142.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -65,19 +75,19 @@
     "priceHistory": [
       {
         "value": 142.49,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 189.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "CAF-TF801-AEU",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 647,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -90,14 +100,14 @@
     "price": {
       "value": 239.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 6445,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 6450,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Pasti completi ed equilibrati sono più facili che mai: Supporta una cucina bilanciata per soddisfare il fabbisogno di carboidrati, proteine e verdure.",
@@ -105,7 +115,17 @@
       "Gusto personalizzato per ogni piatto: Tecnologia innovativa con motore DC, 5 velocità della ventola e regolazione automatica della temperatura. 7 funzioni di cottura — Friggere ad Aria, Cuocere al Forno, Arrostire, Grigliare, Riscaldare, Disidratare, Lievitare — per una cottura precisa su misura per ogni tua ricetta",
       "Superfici a contatto con gli alimenti rivestite al 100% di ceramica Senza PFAS: Offre un'esperienza di cottura sicura e di alta qualità, mentre il design lavabile in lavastoviglie facilita le operazioni di pulizia",
       "Risparmia spazio in cucina: Design impilato con cestello superiore da 4,3 L e inferiore da 6,5 L, per una capacità totale di 10,8 L. Libera spazio prezioso sul bancone rispetto ai cestelli affiancati"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 239.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 259.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FGNLGWTF",
@@ -115,7 +135,7 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -146,7 +166,7 @@
     "priceHistory": [
       {
         "value": 139.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -158,7 +178,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -189,19 +209,19 @@
     "priceHistory": [
       {
         "value": 119.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 129.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "KAAPAFCSNIT0288A, KAAPAFCSNFR0252A",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 526,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -212,7 +232,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -243,7 +263,7 @@
     "priceHistory": [
       {
         "value": 109.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -255,7 +275,7 @@
     "price": {
       "value": 245.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -285,7 +305,7 @@
     "priceHistory": [
       {
         "value": 245.96,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -299,14 +319,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 580,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LA FRIGGITRICE AD ARIA PIU SILENZIOSA*: Frittura ad aria impeccabile all'insegna del silenzio grazie alla Silent Technology di Moulinex, una tecnologia esclusiva che isola il rumore attraverso un motore più potente e un sistema con flusso d’aria ottimizzato",
@@ -314,7 +334,17 @@
       "TOTALE VERSATILITÀ: Comandi facili su touch screen, temperature regolabili (40°C - 220°C) e 10 programmi preimpostati a portata di mano, per patatine fritte croccanti, salmone succulento, un pollo arrosto intero e molto altro",
       "COTTURA INTUITIVA E CONSUMO ENERGETICO RIDOTTO: La tecnologia di frittura ad aria consente di preparare cibi dorati con una gustosa croccantezza, per risultati del 55% più rapidi rispetto a un forno tradizionale e con un consumo energetico ridotto del 70%* [test condotti nel 2023 su patatine fritte surgelate]",
       "15 ANNI DI RIPARABILITÀ: Pezzi di ricambio a basso costo disponibili nei nostri 6200 centri di riparazione internazionali, per riparazioni rapide per molti anni, come parte del nostro impegno nel contribuire alla protezione dell'ambiente e alla riduzione degli sprechi"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 94.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F4KHWH9M",
@@ -324,16 +354,16 @@
     "model": "DZ400EU",
     "image": "https://m.media-amazon.com/images/I/31hbY0Y0ZQL._SL500_.jpg",
     "price": {
-      "value": 209.94,
+      "value": 223.46,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 43193,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 43248,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "NINJA E IL MARCHIO DI FRIGGITRICI AD ARIA N. 1 AL MONDO: Fonte: Euromonitor International Ltd, Elettrodomestici, edizione 2026, vendite al dettaglio in volume (unità), secondo la definizione della categoria friggitrici ad aria, dati 2025.",
@@ -341,6 +371,12 @@
       "2 ZONE DI COTTURA INDIPENDENTI: Cuoci 2 pietanze in 2 modi differenti. Imposta programmi, temperature e tempi diversi in ogni scomparto per preparare pasti completi o semplicemente soddisfare più palati.",
       "6 PROGRAMMI DI COTTURA: Max Crisp, Air Fry, Roast, Bake, Reheat, Dehydrate. Da surgelato a croccante. Fino a 75% di grassi in meno* (*Test con patate tagliate a mano e fritte in modo tradizionale).",
       "INCLUDE: due cestelli antiaderenti lavabili in lavastoviglie da 4,75 L (9,5 L in totale) e piastre per frittura antiaderenti. Ricettario creato appositamente da uno chef. Peso: 8,8 kg. Colore: grigio piombo. 32,5 x L: 41,5 x P: 27 cm."
+    ],
+    "priceHistory": [
+      {
+        "value": 223.46,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -349,9 +385,9 @@
     "title": "Philips Airfryer 2000 - Friggitrice ad aria 6.2L, Finestrella",
     "brand": "Philips",
     "price": {
-      "value": 109,
+      "value": 113.32,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -381,13 +417,13 @@
     ],
     "priceHistory": [
       {
-        "value": 109,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 113.32,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -400,14 +436,14 @@
     "price": {
       "value": 236.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 18390,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 18401,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Camera di cottura priva di PFAS: L’intera camera di cottura, comprese tutte le superfici a contatto con gli alimenti, è priva di PFAS, per una cucina più sana e una pulizia semplice e veloce.",
@@ -415,7 +451,17 @@
       "Affidabile, con una garanzia limitata di 5 anni: realizzato con cura, offre una qualità su cui puoi contare ogni giorno.",
       "Flusso d’aria preciso, qualità costante: Dotato di un potente motore alimentato in corrente continua, consente un controllo preciso della temperatura e offre cinque velocità di ventilazione distribuite su sei funzioni di cottura, garantendo una cottura rapida e uniforme, ogni volta.",
       "Ricettario: Dalle creazioni da ristorante ai classici di tutti i giorni reinterpretati, scopri un mondo di sapori con il nostro ricettario, ideato da chef e nutrizionisti."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 236.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 249,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FWKR2KGV",
@@ -427,14 +473,14 @@
     "price": {
       "value": 189,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 8730,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 8737,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "COTTURA AD ARIA E VAPORE : la friggitrice ad aria Philips combina vapore e frittura ad aria per risultati croccanti all’esterno e teneri e succosi all’interno, ideale per pollo, verdure, prodotti da forno e altro.",
@@ -442,7 +488,17 @@
       "TECNOLOGIA RAPIDAIR PLUS : il design a stella dell’air fryer ottimizza la circolazione dell’aria intorno al cibo, per risultati uniformemente croccanti con fino al 90% di grassi in meno rispetto alla frittura tradizionale.",
       "PULIZIA FACILE: Con la funzione automatica SteamClean, unica tra le friggitrici ad aria, il vapore scioglie l'accumulo di grasso nel cestello e attorno alla resistenza. Dedica più tempo al gusto e meno alla pulizia, senza sforzo.",
       "FINESTRA DI COTTURA E GUIDA INTELLIGENTE : Monitora il cibo senza aprire l'Airfryer o interrompere la cottura e ricevi promemoria per scuotere con l'app HomeID per garantire risultati perfetti."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 189,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 239.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HPVGC8S9",
@@ -454,14 +510,14 @@
     "price": {
       "value": 94.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 27989,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 28015,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Cotture croccanti e uniformi: questa friggitrice aria da 1200 W fa circolare aria calda a 360° e cuoce gli alimenti in modo rapido e uniforme, con poco o senza olio.",
@@ -469,6 +525,12 @@
       "Facile da usare: touch screen LED con 8 programmi, tra cui patatine, alette di pollo, bistecca e pesce, o modalità manuale per carne e verdure da 40 a 200 °C.",
       "Capiente ma compatta: 5,5 L in 35,5 x 30 x 28 cm. Questa air fryer ha spegnimento automatico, protezione da surriscaldamento e maniglia che resta fresca al tatto.",
       "Pronta all'uso: nella confezione trovi la friggitrice, la griglia in rete e il sottopentola. Se estrai la vaschetta per girare il cibo, la cottura si mette in pausa e poi riprende."
+    ],
+    "priceHistory": [
+      {
+        "value": 94.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -479,16 +541,16 @@
     "model": "FRH 1700",
     "image": "https://m.media-amazon.com/images/I/41a0-W2CddL._SL500_.jpg",
     "price": {
-      "value": 119.09,
+      "value": 124.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 915566,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 917634,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Forma rettangolare compatta per un riempimento ottimale, materiali di alta qualità, applicazione in acciaio inox, arrostire, grigliare, cuocere, friggere",
@@ -496,6 +558,12 @@
       "Funzionamento intuitivo tramite sensori Touch Control: basta toccare, display LED chiaro, timer da 60 minuti, 10 programmi, temperatura selezionabile da 60 °C a 200 °C, memorizzazione individuale possibile",
       "Grande cestello rimovibile con blocco, 8,0 litri, per fino a 1000 g di patatine fritte, con griglia rimovibile, promemoria di rotazione e agitazione per risultati perfetti",
       "Facile da pulire grazie al rivestimento antiaderente a 2 strati di alta qualità, maneggevolezza molto sicura grazie all'alloggiamento termoisolato, pulsante di sblocco, protezione da surriscaldamento, interruttore di sicurezza integrato, indicatore di calore residuo, 2 impugnature, piedini antiscivolo; incluso ricettario (lingua italiana non garantita)"
+    ],
+    "priceHistory": [
+      {
+        "value": 124.87,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -508,14 +576,14 @@
     "price": {
       "value": 109,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 355,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CUCINA PER TUTTA LA FAMIGLIA : la friggitrice ad aria Philips da 7,1 L con cestello Flexi, doppia resistenza e termostati separati permette di preparare più piatti contemporaneamente, risparmiando tempo e fatica.",
@@ -523,7 +591,17 @@
       "10 MODALITÀ DI COTTURA : friggi, griglia, cuoci o arrostisci con questa air fryer. Scegli tra 10 modalità preimpostate per preparare facilmente diversi piatti.",
       "CESTELLO FLEXI : Massima flessibilità grazie al cestello flexi con separatore, doppia resistenza e due termostati: cuoci due piatti in contemporanea, senza attese, mantenendo ogni portata calda e pronta da servire.",
       "DESIGN COMPATTO E APP HOMEID : nonostante la capacità di 7,1 L, la friggitrice ad aria presenta un design compatto per adattarsi facilmente al piano di lavoro; scopri tante ricette con l’app HomeID."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 109,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 159.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BFB3Q7SD",
@@ -535,20 +613,30 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1132,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 1133,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Healthy Oil-Free Cooking: Cecotec Cecofry Full InoxBlack Pro 5500 air fryer uses hot air circulation technology for crispy results without oil.",
       "Generous 5.5L Capacity: Large basket accommodates family-sized portions — perfect for frying, roasting, grilling, and baking.",
       "Digital Touch Controls: 1700W power with PerfectCook technology and adjustable thermostat for precise temperature management."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 53.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BPZPFNM4",
@@ -560,20 +648,30 @@
     "price": {
       "value": 50.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 571,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Friggitrice dietetica che consente di cucinare con un solo cucchiaio di olio, ottenendo risultati sani",
       "Contenitore da 6 L per cucinare ampie quantità di cibo",
       "1700 W di potenza per una cottura rapida di tutti i piatti"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 50.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0G49H564C",
@@ -585,14 +683,14 @@
     "price": {
       "value": 64.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1673,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 1674,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Cucina di tutto con il tuo Cecofry grazie al suo design che incorpora una friggitrice ad aria, una griglia per la carne e una piastra per preparare pizze con un impasto perfetto.",
@@ -600,7 +698,17 @@
       "Design con doppio elemento riscaldante, superiore e inferiore. Distribuisce il calore in modo uniforme, garantendo risultati sempre omogenei e deliziosi, senza dover girare continuamente il cibo.",
       "Rosola le tue carni con la piastra Grillin Style e ottieni la cottura perfetta per i tuoi tagli preferiti. Prepara pizze autentiche sulla sua piastra e ottieni croste dorate e croccanti in modo unico.",
       "Questa friggitrice perfetta ha una capacità di 8,5 litri. Prepara deliziosi piatti da condividere con il tuo partner o gusta piatti individuali con ampio spazio per tutte le tue esigenze di cottura. La sua potenza di 2200 W ti permette di cucinare ricette con un solo cucchiaio di olio, riducendo significativamente la quantità di grassi nei tuoi piatti."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 64.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 74.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07N8N6C85",
@@ -612,14 +720,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1441,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 1444,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【COSORI】Il marchio professionale di friggitrici ad aria, originato in California, i prodotti di alta qualità sono venduti in 43 paesi, favoriti da 9,58M+ consumatori, garanzia di 2 anni e supporto team professionale, sempre a guardia della tua vita sana",
@@ -627,6 +735,12 @@
       "【Capacità 5,7L】È possibile contenere 1kg di patatine fritte o 1,75 kg di pollo intero, soddisfacendo le diverse esigenze di cottura in una volta",
       "【Riduzione Deliziosa】La gamma flessibile di temperature (75℃-205℃) creano una circolazione ottimale dell'aria calda e una consistenza croccante e succosa",
       "【Meno Olio】97% meno olio e grasso rispetto al forno, per uno stile di vita più sano, lontano dai fumi della cucina"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -639,14 +753,14 @@
     "price": {
       "value": 61.92,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 2292,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 2295,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CUCINA SANA E CROCCANTE: Prepara piatti gustosi e perfettamente croccanti in pochi minuti con poco o nessun olio aggiunto, per una cucina più leggera senza rinunciare al gusto.",
@@ -654,7 +768,17 @@
       "PULIZIA SMART CON IL SISTEMA GENIUS: Il pannello frontale rimovibile permette di risparmiare fino al 40% di spazio in lavastoviglie, rendendo la pulizia ancora più semplice.",
       "RISPARMIO DI TEMPO ED ENERGIA: Cuoce fino al 55% più velocemente e consente di risparmiare fino al 70% di energia, per pasti pronti in meno tempo.",
       "10 PROGRAMMI AUTOMATICI: Patatine, Pollo, Carne, Pesce, Dolci, Pizza, Nuggets, Verdure, Gamberetti e Bacon: un programma dedicato per ogni ricetta."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 61.92,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 84.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GL8SFVCS",
@@ -666,14 +790,14 @@
     "price": {
       "value": 145.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 3346,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 3353,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CAPACITÀ XXL 23L E PORTE ALLA FRANCESE ANTISCOTTATURA: Questa friggitrice ad aria 23 litri offre uno spazio enorme per soddisfare le esigenze di 4-8 persone. L'esclusivo design con porte alla francese ad apertura centrale verso i lati previene il contatto con le braccia calde, garantendo una sicurezza superiore rispetto ai fornetti tradizionali.",
@@ -681,7 +805,17 @@
       "SISTEMA GIRARROSTO E MULTIFUNZIONE 12-IN-1: Un elettrodomestico 15-in-1 che sostituisce friggitrice, forno ventilato, grill, essiccatore e microonde. Il sistema girarrosto integrato con spiedo rotante permette di cuocere polli interi e grandi arrosti con una doratura uniforme.",
       "DOPPIA ZONA FLESSIBILE E MODALITÀ \"SYNC FINISH\": Grazie al divisore rimovibile, puoi trasformare il forno in due zone indipendenti. Usa la modalità Sync Finish per impostare tempi e temperature differenti per due pietanze diverse, facendo in modo che terminino la cottura nello stesso istante.",
       "CONTROLLO INTUITIVO TOUCH E 13 ACCESSORI: Schermo completamente touch e intuitivo con 15 programmi di cottura preimpostati. La comoda luce interna integrata ti consente di verificare lo stato dei cibi in tempo reale senza dover aprire la porta e disperdere calore. Include 13 accessori lavabili in lavastoviglie per ogni ricetta."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 145.39,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 175.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DGM8MKZB",
@@ -693,14 +827,14 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 1384,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 1387,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CAPACITÀ EXTRA-LARGE: Easy Fry XL Surface è la friggitrice ad aria Moulinex ideale per preparare ricette gustose per famiglia e amici! Il cestello spazioso a capacità XL consente di preparare fino a 1,5 kg di patatine fritte, 25 cosce di pollo, pizze fino a 27 cm, 6 filetti di pesce, 12 biscotti, 30 crocchette, 10 fette di pancetta e molto altro senza rinunciare a un design compatto che permette di ottimizzare lo spazio in cucina",
@@ -708,6 +842,12 @@
       "FACILE E SICURA: La finestra di osservazione consente di monitorare l'avanzamento della cottura degli alimenti senza necessità di aprire il cestello, mentre l'intuitivo pannello di controllo digitale consente di regolare facilmente il programma, la temperatura e il tempo di cottura",
       "RIDOTTO CONSUMO ENERGETICO: Easy Fry XL Surface consuma fino al 70% di energia in meno e cuoce fino al 37% più velocemente dei forni tradizionali",
       "APP MOULINEX: Scarica l'app My Moulinex per scoprire consigli di utilizzo e idee di ricette sane e deliziose in base al tuo tempo, gusti e ingredienti a disposizione"
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -720,20 +860,26 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 960,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 962,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Fritto con un solo cucchiaio d’olio: la frittura ad aria evita l’utilizzo di olio (ne basterà un solo cucchiaio!) ma senza rinunciare alla croccantezza tipica della frittura;",
       "Friggi senza odori: l’aria ad alta temperatura infatti circola all’interno della friggitrice ad aria, cuocendo velocemente e senza grassi, senza far uscire all’esterno fumo e odori;",
       "Multifunzione: friggi come piace a te e alla tua famiglia. Con la funzione Grill e gli 8 programmi preimpostati puoi impostare timer, cottura e temperatura;",
       "Per ogni palato: imposta la temperatura, il programma e il timer in base alla pietanza da cuocere grazie al grande pannello touch screen."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -746,14 +892,14 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 2755,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 2762,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design Salvaspazio: la friggitrice ad aria a due cestelli impilati con una capacità di 10,8 L (cestello superiore da 4,3 L, cestello inferiore da 6,5 L) consente di risparmiare spazio rispetto a una friggitrice ad aria affiancata, liberando più spazio sul bancone della cucina",
@@ -761,7 +907,17 @@
       "Cucina Più Piatti alla Volta: il cestello inferiore include una rastrelliera che consente di cuocere 3 piatti alla volta, risparmiando tempo rispetto a una friggitrice ad aria a cestello singolo",
       "Cottura Veloce e Regolabile: L'innovativa tecnologia del motore a corrente continua aumenta il flusso d'aria con 4 velocità regolabili della ventola e la sincronizzazione automatica della temperatura. Il flusso d'aria verso l'alto garantisce una cottura uniforme per piatti sempre croccanti e deliziosi",
       "Cucina Senza Fatica: Il cestello e il piatto crisper sono antiaderenti, facili da pulire e lavabili in lavastoviglie. DC motore continua si avvia silenziosamente e ha un'efficienza energetica superiore del 68% rispetto ai forni tradizionali* *Testato da un laboratorio interno che ha cucinato salsicce nel cestello superiore rispetto a un forno tradizionale. I risultati possono variare"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 139.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 169.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GLYRYKXJ",
@@ -770,17 +926,11 @@
     "brand": "Cecotec",
     "model": "A90_EU01_109328",
     "image": "https://m.media-amazon.com/images/I/41iFrf1AdML._SL500_.jpg",
-    "price": {
-      "value": 80.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:12.978Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 2579,
-      "checkedAt": "2026-12-30T12:19:12.978Z"
+      "salesRank": 2582,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Capacità di 10 litri. Prepara ricette per tutta la famiglia in un'unica volta, risparmiando tempo ed energia.",

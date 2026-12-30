@@ -9,13 +9,13 @@
     "price": {
       "value": 858,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Compatto ma potente: 700 watt di potenza e 0,7 cu. L'interno consente una cottura efficace ed efficiente senza occupare un prezioso spazio in cucina; il piatto girevole in vetro ruota per una cottura ottimale",
@@ -23,6 +23,12 @@
       "Pratici comandi: funzionamento semplice con un solo tocco con controlli di cottura espresso istantanei e molteplici modalità di cottura; timer da cucina, controlli di blocco per bambini e allarmi completi di cottura aggiungono comodità",
       "Facile sbrinamento automatico o manuale: i tempi di scongelamento e i livelli di potenza possono essere programmati o impostati manualmente per ottenere risultati ottimali",
       "Design solido ed elegante: linee pulite, tastiera elettronica e colore bianco con struttura in vetro nero che forniscono un design elevato"
+    ],
+    "priceHistory": [
+      {
+        "value": 858,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -35,14 +41,14 @@
     "price": {
       "value": 209,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 60118,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 60207,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Forno a microonde digitale con touchscreen, capacità di 25 litri, funzione grill, potenza di 900 W e 5 MWO + 1 Grill + 2 Combi.",
@@ -50,7 +56,17 @@
       "La convezione da 2200 W garantisce una cottura rapida e uniforme degli alimenti.",
       "Gli 8 programmi preimpostati e l'ampio piatto girevole da 315 mm consentono di preparare ogni tipo di alimento.",
       "Il timer da 60 minuti e il blocco di sicurezza per bambini ti permettono di mantenere il controllo in cucina."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 209,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 281.18,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0767D58GW",
@@ -61,7 +77,7 @@
     "price": {
       "value": 107.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -91,19 +107,19 @@
     "priceHistory": [
       {
         "value": 107.8,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 130,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "MH6336GIB",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 252,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -113,9 +129,9 @@
     "brand": "Cecotec",
     "image": "https://m.media-amazon.com/images/I/31wDbSzpLFL._SL500_.jpg",
     "price": {
-      "value": 49.9,
+      "value": 56.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -146,20 +162,20 @@
     ],
     "priceHistory": [
       {
-        "value": 49.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 56.9,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 64.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "01587",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 541,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -171,7 +187,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -201,7 +217,7 @@
     "priceHistory": [
       {
         "value": 99.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -215,14 +231,14 @@
     "price": {
       "value": 54.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1286,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 1288,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Design Elegante】Ampia finestra e finitura nera opaca offrono ottima visibilità. Il design raffinato valorizza ogni arredamento e permette di controllare il cibo senza interrompere il ciclo. Un forno microonde compatto dal look moderno.",
@@ -230,7 +246,17 @@
       "【5 Livelli di Potenza Versatili】5 livelli di potenza per ogni alimento: ammorbidisci gelato a Bassa, sobbollisci stufati a Media, porta a ebollizione a Alta. Questo microonde 700W offre controllo preciso per riscaldare, cuocere e scongelare.",
       "【Microonde 700W】Potenza 700W per riscaldare, cuocere e scongelare rapidamente carne, pane e verdure. Il piatto girevole garantisce calore uniforme, fine cottura segnalata da suoneria. Microonde 20L efficace, scongelamento veloce senza sorprese.",
       "【Controllo Intuitivo Preciso】 Con COMFEE Microonde Bianco, la manopola ti dà il controllo esatto al minuto. Niente tasti complicati: ruoti e sei pronto. Ogni cibo viene cotto uniformemente, senza bruciature o punti freddi. Risultati perfetti con meno sforzo. Cucinare diventa semplice e sicuro."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 54.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00FQ7M8KC",
@@ -241,7 +267,7 @@
     "price": {
       "value": 96.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -272,7 +298,7 @@
     "priceHistory": [
       {
         "value": 96.79,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -286,14 +312,14 @@
     "price": {
       "value": 69.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 816,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 818,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Forno Microonde Toshiba 20L】Microonde Toshiba dal design compatto e raffinato, ideale per cucine piccole. Offre 5 livelli di potenza (fino a 800W) per massima flessibilità: dallo scongelamento alla cottura rapida. Perfetto come microonde piccolo per ogni esigenza.",
@@ -301,7 +327,17 @@
       "【LED Energetico】Forno microonde con luce LED a lunga durata ed prestazioni elevate. Garantisce ottima visibilità durante la cottura e semplifica la preparazione. Un'offerta lampo in tecnologia e praticità.",
       "【Design Compatto】Microonde bianco ad alte prestazioni (800W) con dimensioni esterne ridotte (440x357x259 mm). Cavità spaziosa (306x304x206 mm) nonostante le dimensioni compatte. Microonde offerta ideale per spazi limitati.",
       "【di qualità e Sicuro】Forno microonde piccolo realizzato con cura. Pannello intuitivo, pulizia semplificata e garanzia Toshiba. Un'offerta lampo eccezionale per microonde di marca premium."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 69.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 94.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CYSYYWW8",
@@ -312,7 +348,7 @@
     "price": {
       "value": 67.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -342,19 +378,19 @@
     "priceHistory": [
       {
         "value": 67.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 82.03,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "CM-M202CC(BK)",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 3314,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 3319,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -364,9 +400,9 @@
     "brand": "LG",
     "image": "https://m.media-amazon.com/images/I/31XafFfVyGL._SL500_.jpg",
     "price": {
-      "value": 107.1,
+      "value": 124.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -397,8 +433,8 @@
     ],
     "priceHistory": [
       {
-        "value": 107.1,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 124.9,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "MH6535GIB",
@@ -406,7 +442,7 @@
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 453,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -418,7 +454,7 @@
     "price": {
       "value": 72.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -450,15 +486,15 @@
     "priceHistory": [
       {
         "value": 72.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "CM-E202CC(BK)",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 3583,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 3586,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -471,14 +507,14 @@
     "price": {
       "value": 79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 1554,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 1557,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "FUNZIONE MICROONDE E GRILL 2 IN 1 – Combina la velocità del microonde con la doratura del grill da 1000W per preparare piatti croccanti fuori e morbidi dentro.",
@@ -486,7 +522,17 @@
       "POTENZA DA 700W E 5 LIVELLI REGOLABILI – Personalizza la cottura scegliendo il livello di potenza più adatto per ogni ricetta e alimento.",
       "DISPLAY DIGITALE E COMANDI INTUITIVI – Gestisci facilmente tempi e funzioni grazie al pratico display elettronico e ai controlli semplici da utilizzare.",
       "APP hOn CON CONTENUTI EXTRA – Accedi a ricette, consigli e suggerimenti dedicati per sfruttare al massimo tutte le potenzialità del tuo microonde Candy."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09NWH749R",
@@ -498,21 +544,31 @@
     "price": {
       "value": 87.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1368,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 1370,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design con finitura in vetro: La porta del forno, interamente rivestita da un pannello in vetro, ha un aspetto semplice e minimalista, che si integrerà senza problemi con gli interni di qualunque cucina moderna",
       "La doppia manopola Dual Dial consente di selezionare la potenza ottima tra 5 diversi livelli e impostare il tempo di cottura fino a 35 minuti, permettendo di avere a disposizione numerose opzioni di cottura e preparare piatti diversi",
       "Triplo Sistema di Distribuzione: Diffonde le microonde in 3 direzioni, affinché raggiungano ogni punto e attraversino gli alimenti da più direzioni; Questa funzione garantisce una cottura molto accurata e uniforme",
       "Illuminazione LED: L’illuminazione LED rende l’interno del forno luminoso, per controllare velocemente la cottura dei cibi senza aprire la porta"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 87.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 97.01,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BPZQL2JZ",
@@ -524,14 +580,14 @@
     "price": {
       "value": 57.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 863,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 864,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tecnologia inverter: scongela, riscalda e cuoce uniformemente nello stesso microonde, in modo facile e veloce.",
@@ -539,6 +595,12 @@
       "5 livelli: scegli tra le modalità Basso, Medio Basso, Medio, Medio Alto e Alto, e ottieni il giusto punto di cottura e la temperatura desiderata per le tue preparazioni.",
       "Piatto girevole da 245 mm: l'ampio diametro del suo piatto girevole ti permette di scongelare, riscaldare e cuocere i tuoi piatti preferiti in pochissimo tempo. Timer fino a 30 minuti: scegli il tempo di cottura o di riscaldamento per le tue ricette e ottieni i risultati che stavi cercando.",
       "Avviso acustico: il microonde ti avvisa quando il tempo di funzionamento selezionato è terminato."
+    ],
+    "priceHistory": [
+      {
+        "value": 57.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -551,14 +613,14 @@
     "price": {
       "value": 112.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 2012,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 2015,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Samsung Forno a Microonde MG23DG4524AGE1, Grill, Quick Defrost, 23L, Nero",
@@ -566,6 +628,12 @@
       "Quick Defrost: Scongela rapidamente gli alimenti surgelati con la funzione Scongelamento rapido. Potrai scongelare in un attimo 5 tipi di alimenti tra i più diffusi: carne, pollo, pesce, verdure e pane",
       "Home Dessert: Prepara irresistibili dolci fatti in casa in poco tempo selezionando l'opzione Home Dessert",
       "Sistema di distribuzione triplo (TDS): Il Sistema di distribuzione triplo** distribuisce in 3 direzioni le microonde, consentendo loro di raggiungere ogni angolo e penetrare negli alimenti in diversi punti."
+    ],
+    "priceHistory": [
+      {
+        "value": 112.88,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -578,21 +646,31 @@
     "price": {
       "value": 62.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 863,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 864,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Grande potere. La sua enorme potenza di 700 W e i suoi 5 livelli garantiranno la massima efficacia in ogni utilizzo e l'ottenimento di risultati perfetti e deliziosi.",
       "Piatto girevole da 245 mm. L'ampio diametro della sua piastra rotante ti consente di scongelare, riscaldare e cuocere i tuoi piatti preferiti in breve tempo. Temporizzatore fino a 30 minuti. Scegli il tempo di cottura o di riscaldamento delle tue ricette e ottieni i risultati che cercavi.",
       "8 programmi preconfigurati. Il microonde ti offre un'ampia varietà di programmi preconfigurati che si adattano alle tue esigenze e a quelle dei tuoi cibi. Display a LED. Include un orologio che mostra il tempo e la durata della cottura, per un utilizzo pratico e intuitivo.",
       "Massima sicurezza. Dispone di un'assicurazione bambini per evitare che venga utilizzato dai più piccoli della casa ed evitare così qualsiasi problema o disgrazia. Cottura in due fasi. Puoi selezionare 2 tempi di cottura e 2 diversi livelli di potenza contemporaneamente per scongelare, riscaldare e cucinare le tue ricette."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 62.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DZD6RW7L",
@@ -604,14 +682,14 @@
     "price": {
       "value": 127.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1345,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 1347,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Forno a microonde Grill Cottura Croccante, grazie alla funzione grill combinata con il piatto doratore permette di gratinare e grigliare i cibi, Potenza Microonde 800 W, Potenza Grill 1100 W, Capacità di 23 litri",
@@ -619,6 +697,12 @@
       "Programmi automatici: impostano per te la modalità, il tempo e la temperatura ideale per cucinare, Funzione mantieni caldo: tieni al caldo gli alimenti fino al momento di servirli, senza cuocerli ulteriormente o seccarli",
       "Interno in smalto ceramico: antibatterico al 99,9%, antigraffio, facile da pulire e garantito 5 anni. Funzione Deodorizzazione: permette di eliminare rapidamente gli odori dalla cavità",
       "Contenuto: 1x Samsung Forno a Microonde Grill Cottura Croccante MG23K3515CSE1, Piatto Doratore, Capacità: 23L, Colore: Silver, LxAxP: 48,9 x 27,5 x 39,2 cm"
+    ],
+    "priceHistory": [
+      {
+        "value": 127.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -631,14 +715,14 @@
     "price": {
       "value": 65.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 2758,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 2761,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "-Nota:Se il cibo viene rimosso prima del tempo preimpostato, assicurarsi di premere Reset una volta per interrompere il funzionamento ed evitare che il microonde funzioni automaticamente e si svuoti quando è chiuso.",
@@ -646,7 +730,17 @@
       "-Tecnologia 3dwave con un sistema ad onde più efficiente che avvolge il 100% di cibo. Pannello di controllo digitale con display a LED molto facile da usare.",
       "-8 programmi preimpostati per diversi alimenti. 800 watt di potenza a microonde in 5 livelli.",
       "-modalità di sbrinamento che si adatta a tutti gli alimenti. tempo di cottura fino a 100 minuti con segnale acustico di fine cottura."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 65.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07JYY3KMV",
@@ -658,14 +752,14 @@
     "price": {
       "value": 54.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 8079,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 8084,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Forno a microonde con capacità di 20 litri. Interno con rivestimento Ready2Clean più facile da pulire in quanto respinge lo sporco.",
@@ -673,7 +767,17 @@
       "Tecnologia 3DWave con un sistema ondulato più efficiente che avvolge il 100% di cibo.",
       "700 W con 6 livelli di potenza. Modalità sbrinamento per tutti gli alimenti.",
       "Comandi rotanti manuali. Timer fino a 30 minuti. Avviso acustico di fine cottura."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 54.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BQ2MHMW8",
@@ -685,14 +789,14 @@
     "price": {
       "value": 59.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 840,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 841,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Forno a microonde meccanico da 20 litri di capacità con 700 W di potenza e 6 livelli di potenza.",
@@ -700,7 +804,17 @@
       "Il forno a microonde ti avviserà nel momento in cui le tue ricette sono state completate con il suo segnale di fine cottura e potrai visualizzare il processo in ogni momento grazie alla sua lampada con luce interna.",
       "Regola il tempo con il timer fino a 30 minuti e regola il tempo di preparazione dei tuoi alimenti nel modo più desiderato.",
       "Goditi il suo design retrò/vintage e dona un tocco classico alla tua casa."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 77.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09RMMHKXB",
@@ -712,21 +826,31 @@
     "price": {
       "value": 63.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:20:32.464Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 7337,
-      "checkedAt": "2026-12-30T12:20:32.464Z"
+      "salesRank": 7343,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "COMPATTO E PRATICO: Forno a microonde Beko con capacità di 20 litri, potrete posizionarlo facilmente dove desiderate grazie al suo design moderno e compatto",
       "LUCE INTERNA: La Luce Interna ti permette di tenere d'occhio la cottura ed evitare che il cibo trabocchi mentre cuoce",
       "FUNZIONE DEFROST: Scongelate facilmente grazie all'aiuto della nostra funzione di scongelamento automatico. Ciò significa che dovrai solo inserire i tuoi alimenti surgelati una volta, perché escano scongelati e pronti",
       "TIMER: Timer di 30 minuti con un avviso acustico di fine cottura; le manopole di temperatura e potenza sono rotanti e intuitive"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 63.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 81.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00NA3527A",
@@ -737,7 +861,7 @@
     "price": {
       "value": 94.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -766,7 +890,7 @@
     "priceHistory": [
       {
         "value": 94.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

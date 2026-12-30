@@ -9,14 +9,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:50.490Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 2019,
-      "checkedAt": "2026-12-30T12:18:50.490Z"
+      "salesRank": 2018,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Visione Live 2K Nitida: Quando si tratta di proteggere la tua casa, ogni dettaglio conta. Con un video chiaro in 2K, nulla passerà inosservato.",
@@ -24,7 +24,17 @@
       "Avvisi Accurati: Rilevamento AI senza costi: Ricevi notifiche intelligenti e in tempo reale quando le persone sono sulla tua porta – nessun abbonamento richiesto.",
       "Chiamate del campanello ed Audio bidirezionale: Ricevi una chiamata quando un visitatore preme il tuo campanello e parla con loro immediatamente. Avere una conversazione in tempo reale con i visitatori alla tua porta con video chiaro.",
       "Risposta rapida: Quando sei occupato, invia una risposta rapida preimpostata per rispondere al tuo visitatore."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DN6LZGBW",
@@ -36,14 +46,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:50.490Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 2019,
-      "checkedAt": "2026-12-30T12:18:50.490Z"
+      "salesRank": 2018,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "installazione facile e Batteria che dura 6 mesi: Goditi una sicurezza duratura riducendo i costi e garantendo protezione continua.",
@@ -51,6 +61,12 @@
       "Visuale completa: Grazie a un campo visivo ultra-largo (160°), la ripresa live di Tapo consente di visualizzare i visitatori da capo a piedi.",
       "Full Color Night Vision con Spotlight: riprese notturne vivide per riconoscere ogni dettaglio anche in situazioni di scarsa luminosità.",
       "Rilevamenti smart AI: Tapo D210 identifica le persone, per inviarti notifiche solo se necessario."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -62,7 +78,7 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -94,12 +110,12 @@
     "priceHistory": [
       {
         "value": 179.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -111,7 +127,7 @@
     "price": {
       "value": 156,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -141,12 +157,12 @@
     "priceHistory": [
       {
         "value": 156,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 163.41,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -159,14 +175,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:50.490Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 30,
-      "checkedAt": "2026-12-30T12:18:50.490Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CATTURA TUTTO CON VIDEO RETINAL 2K: dalle ampie visuali alla messa a fuoco più ravvicinata, con Retinal 2K è facile vedere la tua casa o la tua azienda con una nitidezza cristallina.",
@@ -174,6 +190,12 @@
       "CONNETTITI CON CHI È PRESENTE: vedi, senti e parla con chi è presente, grazie a Live View e all'audio bidirezionale.",
       "RICARICA FACILMENTE: utilizza lo strumento di rimozione incluso per staccare il videocitofono, quindi ricarica la batteria integrata (non rimovibile) con qualsiasi cavo USB-C standard (non incluso).",
       "RICEVI AVVISI IN TEMPO REALE: ricevi notifiche in tempo reale sul telefono quando viene rilevato un movimento."
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -186,14 +208,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:50.490Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 20098,
-      "checkedAt": "2026-12-30T12:18:50.490Z"
+      "salesRank": 20116,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Risoluzione 5MP, Visione a 162° & Visione Notturna a Colori】Cattura ogni scena con la nitidezza cristallina dei 5MP e non avrai più dubbi su chi si trova alla tua porta. Grazie all'ampio angolo di visione di 162°, il videocitofono CP8 ti permette una visuale completa da parete a parete, assicurando che nessun visitatore o pacco sfugga alla tua vista. Il sistema include un potente faretto per la visione notturna a colori, oltre alle tecnologie True WDR e correzione della distorsione, garantendo immagini chiare e naturali in qualsiasi condizione di luce.",
@@ -201,6 +223,12 @@
       "【Batteria da 9600 mAh, Chime & Installazione Semplice】Questo videocitofono senza fili da esterno è dotato di una batteria ricaricabile da 9600 mAh a lunga durata; il design rimovibile permette di ricaricarla e riposizionarla senza alcuno sforzo. Il kit include un Chime (campanello interno) che garantisce un avviso sonoro chiaro e udibile in tutta la casa. Si installa senza cavi in pochi minuti ed è progettato per resistere a qualsiasi condizione atmosferica.",
       "【Audio Bidirezionale & Compatibilità con Alexa/Google】Rispondi alla porta in tempo reale con un semplice tocco dal tuo cellulare. Se sei solo in casa o preferisci non rivelare la tua identità, attiva il modulatore vocale per una maggiore privacy e sicurezza. Inoltre, il campanello è compatibile con Alexa e Google Assistant, permettendoti di vedere chi suona comodamente tramite comandi vocali.",
       "【Archiviazione Flessibile e Wi-Fi Stabile】Salva le tue registrazioni video in modo sicuro su una scheda MicroSD fino a 512 GB (senza abbonamenti mensili) o sul cloud crittografato. Grazie alla tecnologia Wi-Fi (2.4 GHz), il video campanello CP8 offre una connessione più potente, stabile e veloce con il tuo router, garantendo uno streaming video fluido e senza interruzioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -212,7 +240,7 @@
     "price": {
       "value": 127.34,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -244,7 +272,7 @@
     "priceHistory": [
       {
         "value": 127.34,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -258,14 +286,14 @@
     "price": {
       "value": 199.18,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:50.490Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 71424,
-      "checkedAt": "2026-12-30T12:18:50.490Z"
+      "salesRank": 72166,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SICUREZZA INTEGRATA CON LE LAMPADE PHILIPS HUE - Perfetta integrazione del video citofono smart Hue Secure con luci Philips Hue esistenti; se viene rilevato un movimento, le luci possono accendersi automaticamente, migliorando visibilità e scoraggiando gli intrusi",
@@ -273,6 +301,12 @@
       "CONTROLLO TOTALE DA APP - Gestisci la suoneria, le lampade Philips Hue e il videocitofono con app Hue; ricevi notifiche istantanee, personalizza le impostazioni e rimani connesso ovunque al videocitofono monofamiliare, direttamente dal tuo smartphone o tablet",
       "VIDEO CITOFONO INTELLIGENTE - Ascolta il suono del campanello da qualsiasi punto della casa; posiziona più campanelli smart in casa per non perdere mai un visitatore, anche se sei lontano dalla porta d'ingresso",
       "SCEGLI LE FUNZIONALITÀ CHE VUOI - Personalizza la tua esperienza con volume regolabile, selezione di suoneria e orari di silenzio; imposta suoni diversi per diversi momenti della giornata e disattiva o riattiva facilmente l'audio con il pulsante integrato sul videocitofono da esterno"
+    ],
+    "priceHistory": [
+      {
+        "value": 199.18,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -281,12 +315,6 @@
     "title": "ieGeek 2K Videocitofono Wifi Senza Fili Esterno, 166° Camp",
     "brand": "ieGeek",
     "image": "https://m.media-amazon.com/images/I/41dyceVUboL._SL500_.jpg",
-    "price": {
-      "value": 56.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.4,
       "count": 724,
@@ -320,7 +348,7 @@
     "price": {
       "value": 160.06,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -354,12 +382,12 @@
     "priceHistory": [
       {
         "value": 160.06,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 184.89,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -372,14 +400,14 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:50.490Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 22381,
-      "checkedAt": "2026-12-30T12:18:50.490Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Precauzioni per l'installazione del Monitor】Tenere il monitor interno e il campanello esterno il più vicino possibile. Quando il campanello e il monitor interno si trovano entro un raggio di 5 metri, è garantita una connessione forte e immediata. Ciò assicura che il feed video in diretta sia fluido e che le notifiche siano istantanee.",
@@ -387,6 +415,12 @@
       "【Schermo portatile da 4,3''】 Questo monitor per videocitofono integra 6 funzioni. Con una sola pressione, è possibile rispondere o terminare rapidamente le chiamate, tramite i pulsanti di monitoraggio e riproduzione, visualizzare le riprese in diretta e registrate in qualsiasi momento. Un pulsante dedicato a risposta rapida consente di gestire le consegne e i visitatori senza bisogno di parlare. Supporta lo sblocco con un solo tocco (richiede SwitchBot Smart Lock).",
       "【5000 mAh Batterie & Notifiche di movimento e connessione Wi-Fi stabile】Ricevi notifiche istantanee quando qualcuno si avvicina. Il relè Wi-Fi del monitor garantisce una connettività stabile a 2,4 GHz 24 ore su 24. Funziona anche senza Internet, ideale per famiglie con bambini e persone anziane.",
       "【Nessun costo mensile e tutela della privacy】Citofono smart include una scheda SD da 4 GB per l'archiviazione locale sicura. Non è richiesto alcun abbonamento. Supporta schede SD fino a 512 GB e offre anche l'opzione di archiviazione cloud, con 30 giorni di prova gratuita per i nuovi utenti."
+    ],
+    "priceHistory": [
+      {
+        "value": 129.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -397,16 +431,16 @@
     "model": "J7",
     "image": "https://m.media-amazon.com/images/I/41tTP1cpx3L._SL500_.jpg",
     "price": {
-      "value": 61.99,
+      "value": 65.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:50.490Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 9432,
-      "checkedAt": "2026-12-30T12:18:50.490Z"
+      "salesRank": 9434,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Videocitofono 180° Visione Ultra-Largangolo]Cattura di più davanti alla tua porta con un ampio angolo di visione di 180°. Che si tratti di visitatori, pacchi o movimenti inaspettati, questo Videocitofono WiFi offre una visuale più ampia e aiuta a ridurre le zone d'ombra.",
@@ -414,6 +448,12 @@
       "[Rilevamento Umano Intelligente] Il Videocitofono Wifi utilizza la tecnologia AI per rilevare in modo intelligente le figure umane, aiutandoti a ricevere notifiche tempestive quando viene rilevata una persona. Tieni sotto controllo l’ingresso e resta informato sulla presenza di visitatori.",
       "[Nessuna Mensilità]Il Videocitofono WiFi BOIFUN offre notifiche di attività, audio bidirezionale, rilevamento umano e riproduzione video senza costi mensili. Salva su microSD (fino a 128 GB) o cloud con 7 giorni di prova gratuita.",
       "[Lunga Durata Della Batteria&solo Wi-Fi a 2,4 GHz] Dotato di una batteria ricaricabile integrata, questo videocitofono senza fili da esterno può durare fino a 120 giorni per carica in base all'uso tipico (circa 10 attivazioni/al giorno, 10 secondi ciascuna). Le prestazioni effettive possono variare in base alla frequenza di utilizzo e alla lunghezza del video, ma avrai sempre una protezione affidabile a lungo termine senza caricature quotidiane.Funziona esclusivamente con rete 2,4 GHz, più stabile e adatta a coprire distanze maggiori rispetto al 5 GHz."
+    ],
+    "priceHistory": [
+      {
+        "value": 65.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -426,14 +466,14 @@
     "price": {
       "value": 169.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:50.490Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 17720,
-      "checkedAt": "2026-12-30T12:18:50.490Z"
+      "salesRank": 17721,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【L'ultimo modello di Videocitofono, supporta il rilevamento del movimento umanoide】A differenza della vecchia versione del videocitofono, il video citofono può rilevare figure umane. Quando qualcuno attiva il rilevamento del movimento, la telecamera all'aperto scatterà foto o video e li memorizzerà nella scheda TF. Un rilevamento più accurato può ridurre i falsi allarmi e fornire una protezione più sicura della vostra casa.",
@@ -441,7 +481,17 @@
       "【Risoluzione Full HD 1080P e Visione a 140°】Con questo campanello esterno, puoi facilmente vedere il visitatore con dettagli nitidi. La telecamera offre anche visione notturna infrarossa, non perderai mai alcun dettaglio nella notte. E può collegare due serrature elettroniche (NO o NC), sblocco del badge di supporto e messaggistica vocale.",
       "【2 Sistema di collegamento del cavo dall'interno all'esterno】Con un'interfaccia speciale da tmezon, il campanello esterno può essere collegato al monitor interno da 2 fili e un cavo di prova di connessione 1M è incluso nella confezione. È possibile estendere la distanza di installazione in base alle proprie esigenze e si consiglia di non superare un massimo di 60m. Alimentazione indipendente 2 fili di monoitor, ma il campanello è alimentato dallo schermo.",
       "【Telecomando APP】Si prega di scaricare l'app gratuita Tuyasmart.Dopo aver aggiunto con successo il dispositivo all'app, è possibile chattare con i visitatori sul telefono, visualizzare gli aggiornamenti in tempo reale dell'ingresso, abilitare notifiche di rilevamento del movimento, visualizzare foto e video (memorizzati sulla scheda TF), e sbloccare le porte per i visitatori."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 169.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 189.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0G5LJDD4Q",
@@ -453,14 +503,14 @@
     "price": {
       "value": 147.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:50.490Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 25790,
-      "checkedAt": "2026-12-30T12:18:50.490Z"
+      "salesRank": 25789,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Doppia Lente da 6MP+2MP per una Visione Completa e Nitida】Grazie alla combinazione di una lente superiore da 6MP e una inferiore da 2MP, l'EP8 Ultra elimina ogni angolo cieco. Monitora contemporaneamente i volti dei visitatori e i pacchi a terra con estrema chiarezza. Non perderai mai un dettaglio, garantendo la massima sicurezza per il tuo ingresso e i tuoi acquisti.",
@@ -468,6 +518,12 @@
       "【Doppia Batteria da 9600mAh & Pre-Rolling 24/7 per Massima Sicurezza】Dotato di due batterie rimovibili da 9600mAh, questo kit assicura un'autonomia prolungata senza interruzioni. La funzione Pre-Rolling 24/7 cattura i secondi cruciali prima di ogni rilevamento, offrendoti il contesto completo di ogni evento. Ideale per chi cerca una protezione costante e affidabile senza la preoccupazione di ricariche frequenti.",
       "【Videochiamata Bidirezionale & Cambia Voce per una Privacy Totale】Rispondi alla porta tramite videochiamate a schermo intero e proteggi la tua identità con la funzione cambia voce. Perfetto per gestire le consegne in sicurezza o accogliere gli amici quando sei fuori casa. Comunica in modo flessibile e privato, mantenendo sempre il controllo totale del tuo spazio personale e della tua sicurezza.",
       "【Riconoscimento Volti Noti tramite AI & Campanello Chime Incluso】L'intelligenza artificiale riconosce i volti familiari, inviandoti notifiche personalizzate quando arrivano i tuoi cari. Il kit include un Chime per sentire il campanello in ogni stanza della casa. Goditi la comodità di sapere sempre chi c'è alla porta, migliorando l'esperienza di sicurezza quotidiana per tutta la tua famiglia."
+    ],
+    "priceHistory": [
+      {
+        "value": 147.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -479,7 +535,7 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -498,7 +554,7 @@
     "priceHistory": [
       {
         "value": 179.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -511,7 +567,7 @@
     "price": {
       "value": 314.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -542,12 +598,12 @@
     "priceHistory": [
       {
         "value": 314.8,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 349,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -559,7 +615,7 @@
     "price": {
       "value": 189.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -578,7 +634,7 @@
     "priceHistory": [
       {
         "value": 189.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

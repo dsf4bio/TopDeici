@@ -9,14 +9,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 31,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Video ad alta definizione: Tapo C210 offre video ad alta definizione 2K 3mp, offrendo agli utenti riprese nitide e dettagliate",
@@ -24,7 +24,17 @@
       "Visione notturna: con una visione notturna avanzata fino a 30 piedi, Tapo C210 consente agli utenti di monitorare le proprie case 24 ore su 24",
       "Rilevamento del movimento e avvisi: il dispositivo utilizza la tecnologia di rilevamento intelligente del movimento per inviare notifiche istantanee al telefono ogni volta che viene rilevato un movimento",
       "Audio bidirezionale: Tapo C210 è dotato di microfono e altoparlante integrati, consentendo agli utenti di comunicare con la famiglia, gli animali domestici o di avvisare gli intrusi"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09HWQCP26",
@@ -35,13 +45,13 @@
     "price": {
       "value": 200.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CONTROLLA UN'AREA MAGGIORE IN CASA: installa una videocamera esterna a batteria nel giardino posteriore e un'altra nel vialetto o nel garage per avere una visione completa di ciò che accade intorno a casa.",
@@ -49,6 +59,12 @@
       "NOTIFICHE IN TEMPO REALE: con la rilevazione di movimento regolabile, riceverai una notifica direttamente sullo smartphone ogni volta che viene rilevato un movimento.",
       "RESISTENTE ALLE INTEMPERIE: la telecamera di sicurezza esterna Ring può essere posizionata su una superficie piana o montata su una parete fuori casa.",
       "ZONE DI MOVIMENTO PERSONALIZZABILI: scegli dove la telecamera deve rilevare i movimenti all'esterno, in modo da ricevere solo gli avvisi che ti interessano."
+    ],
+    "priceHistory": [
+      {
+        "value": 200.97,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -61,14 +77,14 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 31,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Registrazione video di alta qualità: cattura ogni dettaglio con una nitidezza eccezionale con risoluzione 3K da 5 MP.",
@@ -76,7 +92,17 @@
       "Visione notturna avanzata: Guarda chiaramente anche in condizioni di scarsa illuminazione con la visione notturna avanzata che offre visibilità fino a 40 piedi.",
       "Rilevamento e notifiche intelligenti dell'intelligenza artificiale: approfitta della tecnologia intelligente dell'intelligenza artificiale che rileva gli eventi rilevanti e ti invia notifiche istantanee.",
       "Allarme sonoro e luminoso: spaventa i visitatori indesiderati utilizzando un allarme sonoro e luminoso che attiva effetti che attirano l'attenzione."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 31.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CDHJNMZZ",
@@ -86,7 +112,7 @@
     "price": {
       "value": 80.67,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -119,7 +145,7 @@
     "priceHistory": [
       {
         "value": 80.67,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -133,14 +159,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 2632,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "salesRank": 2638,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Doppio controllo con monitor e app — A casa e fuori】Il baby monitor video e audio YESIMOM consente di controllare il bambino dal display dedicato o dallo smartphone. In casa funziona anche come baby monitor senza WiFi: il collegamento diretto tra telecamera e monitor non dipende dalla rete domestica e raggiunge circa 300 m in spazi aperti. Fuori casa, l’app YesiHome permette la visione remota tramite Internet. Per la prima configurazione è richiesta una rete WiFi a 2,4 GHz. Telecamera, monitor e smartphone possono restare collegati contemporaneamente, mentre il display funziona in modo indipendente senza lasciare il telefono sempre acceso.",
@@ -148,6 +174,12 @@
       "【Rotazione a 355° e tracciamento automatico — Meno punti ciechi】La telecamera per neonato ruota di 355° in orizzontale e 65° in verticale, così puoi regolare facilmente l’inquadratura e coprire la culla e l’area di gioco. Il tracciamento automatico intelligente segue il bambino mentre gattona, gioca o cammina e lo mantiene al centro dell’immagine, riducendo le regolazioni manuali. Anche quando il piccolo si sposta, resta nel campo visivo per un monitoraggio continuo e più sereno.",
       "【Rilevamento intelligente — Avvisi immediati e cura a distanza】Questo baby monitor WiFi con app rileva movimenti, suoni e pianto, monitora in tempo reale la temperatura e l’umidità della stanza e invia notifiche allo smartphone. Puoi impostare una zona di sicurezza personalizzata e ricevere un avviso quando il bambino entra o esce dall’area selezionata. Con audio bidirezionale, ninne nanne per bambini e rumore bianco, puoi rispondere e tranquillizzarlo a distanza anche quando non sei nella stanza.",
       "【Luce soffusa per la nanna — Comfort per tutta la notte】La luce notturna intelligente offre 16,7 milioni di colori, luminosità dinamica e tre modalità — luce fissa, dinamica e respiro — per l’allattamento notturno, la nanna e i momenti di gioco e apprendimento. Puoi entrare nella cameretta senza accendere una luce intensa, riducendo il rischio di disturbare il sonno del bambino. Il monitor portatile integra una batteria da 3000 mAh e offre fino a 22 ore di autonomia in modalità VOX, ideale per il monitoraggio durante tutta la notte. Nota: la telecamera deve rimanere sempre collegata alla corrente."
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -158,7 +190,7 @@
     "price": {
       "value": 48.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -191,7 +223,7 @@
     "priceHistory": [
       {
         "value": 48.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -203,7 +235,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -234,15 +266,15 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "Tapo C220",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 706,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "salesRank": 705,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -253,7 +285,7 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -286,7 +318,7 @@
     "priceHistory": [
       {
         "value": 36.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "Tapo C500",
@@ -294,7 +326,7 @@
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 375,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -305,7 +337,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -338,15 +370,15 @@
     "priceHistory": [
       {
         "value": 69.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "Tapo C530WS",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 1704,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "salesRank": 1722,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -357,7 +389,7 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -392,7 +424,7 @@
     "priceHistory": [
       {
         "value": 39.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "Tapo C510W",
@@ -400,7 +432,7 @@
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 378,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -413,14 +445,14 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 34294,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "salesRank": 34289,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Nessun Wi-Fi e nessun cavo | SIM preinstallata, 7 giorni di traffico illimitato】Questa telecamera con sim è una telecamera da esterno con SIM fisica preinstallata e sostituibile: si accende e si collega subito in 4G. È una telecamera senza wifi, senza cablaggio, con connessione stabile e ampia copertura. Ideale per fattorie remote, cantieri, case vacanza, magazzini e stalle. Include 7 giorni di traffico illimitato in prova; poi con UBox App.Abbonamento per la prima volta:€10,9 /30 giorni, €32,9 £/90 giorni, €56,9 £/180 giorni, €93,9 £/360 giorni. Annuale più conveniente.",
@@ -428,6 +460,12 @@
       "【Visione notturna 2K + 360° PTZ | Chiara anche di notte】Obiettivo HD 3 MP: al buio vede persone e oggetti fino a 20 m. Con l’App controlli manualmente il pan-tilt:quasi 360°, meno punti ciechi. Vedi in tempo reale da qualsiasi luogo. Ideale per aziende agricole, ranch e case vacanze in zone remote.",
       "【Rilevamento AI | A distanza, meno falsi allarmi】AI integrata: riconosce movimenti fino a 30 m, si attiva subito e registra/invia notifiche. Distingue animali notturni da persone sospette, riducendo falsi allarmi. Ideale per magazzini, campeggi, cortili rurali e pascoli. (Non supporta tracciamento automatico/inseguimento; pan-tilt manuale via App.)",
       "【Installazione semplice | 4G + solare 9W, anche in zone remote】Nessun cablaggio o setup complicato: installi e usi. 4G stabile + pannello solare 9W funzionano anche senza corrente di rete o internet. Questa telecamera con sim 4g da esterno con pannello solare protegge 24/7 fattorie, cantieri, magazzini, campeggi e zone rurali."
+    ],
+    "priceHistory": [
+      {
+        "value": 109.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -438,7 +476,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -471,7 +509,7 @@
     "priceHistory": [
       {
         "value": 49.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "1770500114",
@@ -479,7 +517,7 @@
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 332,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -492,14 +530,14 @@
     "price": {
       "value": 28.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 346,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Video 2K e Visione Notturna Nitida】Goditi immagini cristalline con questa telecamera wifi interno 2K, superiore al 1080P per dettagli incredibili sia di giorno che di notte. Grazie alla visione notturna in bianco e nero fino a 8 metri, garantisce una sicurezza h24 costante e affidabile anche in completa oscurità, offrendo un equilibrio perfetto tra qualità e risparmio di banda.",
@@ -507,7 +545,17 @@
       "【Vista 360° e Rilevamento Intelligente】Assicura una copertura completa della stanza grazie alla rotazione panoramica e al tracciamento fluido. Questa telecamera wifi interno invia notifiche istantanee sul tuo smartphone in caso di movimento; la sensibilità è facilmente regolabile tramite l'App Osaio per evitare falsi allarmi e monitorare solo ciò che conta.",
       "【Setup Facile e Alimentazione 24/7 No-Stop】Configura la tua telecamera wifi interno in soli 3 passaggi tramite l'App Osaio. Grazie all'alimentazione continua via cavo, garantisce una sorveglianza affidabile senza il rischio di spegnimenti improvvisi o la fastidiosa necessità di ricaricare le batterie, pronta all'uso in pochi minuti.",
       "【Controllo Vocale e Baby Monitor】Ideale come baby monitor, la nostra telecamera wifi interno è compatibile con assistenti intelligenti diffusi, rendendo semplice tenere d'occhio i bambini o gli animali domestici.Abbiamo anche la possibilità di condividere video con familiari e amici, condividendo con loro i momenti importanti catturati sullo schermo di sorveglianza"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 28.1,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GCFG2NRC",
@@ -519,14 +567,14 @@
     "price": {
       "value": 73.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 830,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【100% Senza Fili & Batteria Solare】GNCC telecamera wi-fi esterno con pannello solare integrato non richiede alcun cablaggio per una facile installazione.Dotata di una batteria ricaricabile ad alta capacità da 5200 mAh, offre circa 85 giorni di utilizzo continuo in condizioni normali, eliminando il fastidio di ricariche frequenti.Il cavo di prolunga da 3 metri incluso permette di installare pannello solare e telecamera separatamente, per la massima flessibilità di posizionamento",
@@ -534,7 +582,17 @@
       "【Rilevamento Intelligente & Avvisi Immediati】GNCC telecamera wi-fi esterno combina Sensore di movimento PIR per evitare falsi allarmi causati da veicoli, animali e altri oggetti. Quando viene rilevata una minaccia di intrusione, riceverai immediatamente una notifica push sull'app e attiverai automaticamente una registrazione di eventi di 8-16 secondi per aiutarti a conservare prove cruciali e proteggere la sicurezza della tua casa giorno e notte",
       "【Chiamata vocale bidirezionale & Smart Assistant】GNCC telecamera di sicurezza per esterni è dotata di un microfono ad alta sensibilità e di un altoparlante ad alta fedeltà, che consentono di parlare da remoto con familiari, visitatori o personale di consegna tramite un'app, o di spaventare intrusi sospetti. Consente inoltre l'accesso condiviso alla telecamera, supportando la visione simultanea di un massimo di tre persone. Inoltre, supporta il controllo vocale intelligente, rendendo il monitoraggio della sicurezza più pratico e intelligente",
       "【Archiviazione flessibile e sicura】 Supporta l’archiviazione su scheda TF (non inclusa) e offre una prova di 14 giorni dello spazio di archiviazione in cloud (dopo 14 giorni è richiesto un abbonamento), consentendo di riprodurre le registrazioni in modo semplice e rapido. Supporta inoltre l’abbinamento Bluetooth con un solo clic o la connessione rapida tramite scansione di un codice QR, rendendo la configurazione estremamente facile, anche per i principianti"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 73.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DQ5NTHB8",
@@ -546,14 +604,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 535,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "salesRank": 534,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Protezione a 360°: fornisce un campo di visione orizzontale di 360° e verticale di 130°, eliminando i punti ciechi.",
@@ -561,7 +619,17 @@
       "Risoluzione 2K: immagini più nitide con risoluzione 2K superano lo standard 1080p.",
       "Visione notturna a colori: cattura la visione notturna a colori vivaci fino a 30 metri di distanza.",
       "IP65 resistente alle intemperie: la telecamera è protetta contro getti d'acqua e polvere, ideale per l'esterno."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 36.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FPQX5ZXY",
@@ -573,14 +641,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 2550,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "salesRank": 2553,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "2K QHD con Visione a 360° - Offre video nitido in 2K 3MP e copertura orizzontale totale a 360° per vedere ogni angolo e ogni dettaglio.",
@@ -588,6 +656,12 @@
       "Visione notturna a colori - Fornisce immagini vivide e dettagliate anche di notte per una protezione 24 ore su 24, 7 giorni su 7.",
       "Concentrati su ciò che conta - Una persona intelligente e il rilevamento del movimento, combinati con zone di attività personalizzabili, aiutano a filtrare eventi irrilevanti e inviano avvisi solo quando necessario.",
       "Memoria locale e cloud - supporta schede microSD fino a 512 GB e archiviazione cloud per un backup video sicuro e flessibile."
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -600,14 +674,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
       "salesRank": 796,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Copertura visiva a 360° e tracciamento automatico】EZVIZ telecamera di sorveglianza C8c può coprire tutti gli angoli della vostra casa senza lasciare alcun punto cieco, grazie alla funzione di rotazione orizzontale di 350° e verticale di 80°. La telecamera esterna ruota automaticamente per seguire il movimento quando rileva una persona.",
@@ -615,7 +689,17 @@
       "【Difesa attiva con Sirena e Faretti & Audio bidirezionale】Rilevando intrusi, EZVIZ telecamera Wi-Fi C8c attiverà una sirena forte e accenderà i faretti per scoraggiare il luogo, proteggendo attivamente la tua casa. Puoi vedere, ascoltare e parlare con gli ospiti semplicemente con il tuo cellulare da qualsiasi luogo e in qualsiasi momento.",
       "【Visione notturna a colori di 20 m e design impermeabile】EZVIZ telecamera di sorveglianza esterna C8c ha una lente di grande apertura F1,6 che offre più luce, così troverete immagini incise con colori vivaci, anche di notte. C8c 2MP garantisce che nessuno possa facilmente infiltrarsi nella copertura del buio. La fotocamera è resistente alle intemperie per offrire prestazioni durature anche in condizioni climatiche avverse.",
       "【Indirizzi predefiniti e compatibile con Alexa/Google Assistant】Puoi puntare fino a 12 punti preimpostati tramite l'app EZVIZ e far tornare automaticamente la telecamera IP esterna al tuo angolo di visione preferito semplicemente facendo clic su questi indirizzi preimpostati, non importa quanto sia complicato il monitoraggio. Con l'integrazione con il tuo assistente vocale, puoi accedere al video dicendo \"Alexa\" o \"Hey Google\", godendo il controllo a mani libere."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FXWVYT6H",
@@ -627,14 +711,14 @@
     "price": {
       "value": 40.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
       "salesRank": 830,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【100% Senza Fili & Batteria Solare】GNCC telecamera wi-fi esterno con pannello solare integrato non richiede alcun cablaggio per una facile installazione.Dotata di una batteria ricaricabile ad alta capacità da 5200 mAh, offre circa 85 giorni di utilizzo continuo in condizioni normali, eliminando il fastidio di ricariche frequenti.Il cavo di prolunga da 3 metri incluso permette di installare pannello solare e telecamera separatamente, per la massima flessibilità di posizionamento",
@@ -642,7 +726,17 @@
       "【Rilevamento Intelligente & Avvisi Immediati】GNCC telecamera wi-fi esterno combina Sensore di movimento PIR per evitare falsi allarmi causati da veicoli, animali e altri oggetti. Quando viene rilevata una minaccia di intrusione, riceverai immediatamente una notifica push sull'app e attiverai automaticamente una registrazione di eventi di 8-16 secondi per aiutarti a conservare prove cruciali e proteggere la sicurezza della tua casa giorno e notte",
       "【Chiamata vocale bidirezionale & Smart Assistant】GNCC telecamera di sicurezza per esterni è dotata di un microfono ad alta sensibilità e di un altoparlante ad alta fedeltà, che consentono di parlare da remoto con familiari, visitatori o personale di consegna tramite un'app, o di spaventare intrusi sospetti. Consente inoltre l'accesso condiviso alla telecamera, supportando la visione simultanea di un massimo di tre persone. Inoltre, supporta il controllo vocale intelligente, rendendo il monitoraggio della sicurezza più pratico e intelligente",
       "【Archiviazione flessibile e sicura】 Supporta l’archiviazione su scheda TF (non inclusa) e offre una prova di 14 giorni dello spazio di archiviazione in cloud (dopo 14 giorni è richiesto un abbonamento), consentendo di riprodurre le registrazioni in modo semplice e rapido. Supporta inoltre l’abbinamento Bluetooth con un solo clic o la connessione rapida tramite scansione di un codice QR, rendendo la configurazione estremamente facile, anche per i principianti"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 40.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 45.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FCY5R37G",
@@ -654,14 +748,14 @@
     "price": {
       "value": 53.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
       "salesRank": 258,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Risoluzione 4K e Visuale Panoramica 360°】EZVIZ La telecamera WiFi C6N G1 4K cattura ogni dettaglio in alta risoluzione 4K, riduce efficacemente la sovraesposizione e fornisce immagini a colori anche in condizioni di scarsa illuminazione. La C6N G1 riprogettata è concepita per vedere molto di più rispetto alla maggior parte delle telecamere sul mercato, con un'angolazione di 350° Pan e 85° Tilt.",
@@ -669,7 +763,17 @@
       "【Chiamata con un Tocco e Modalità Pattuglia】Basta un semplice tocco sulla telecamera per avviare una videochiamata istantanea con i tuoi anziani genitori, rendendo la comunicazione incredibilmente intuitiva. Imposta routine di sicurezza personalizzate: la telecamera pattuglierà automaticamente le aree da te selezionate (come ingressi o stanze sensibili) e ti avviserà in tempo reale di qualsiasi attività sospetta.",
       "【Visione Notturna a Colori e Modalità Privacy】Dimentica i video granulosi con la nitidezza 4K della telecamera anche al buio completo. Quando necessario, attiva la modalità privacy per ritrarre fisicamente l'obiettivo e bloccare ogni registrazione, garantendoti la massima tranquillità negli spazi privati.",
       "【Tecnologia WDR Reale】Bilanciamento perfetto tra luci e ombre in ogni inquadratura, grazie all'elaborazione avanzata che previene la perdita di dettagli nelle zone scure e l'abbagliamento da luce solare intensa. Ideale per ambienti con forti contrasti luminosi (es. ingressi con finestre)."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 53.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08BXZY1D2",
@@ -681,14 +785,14 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:17:57.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
       "salesRank": 418,
-      "checkedAt": "2026-12-30T12:17:57.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Visione Notturna a Colori con Faretto Intelligente】Per la telecamera wifi esterno ci sono 4 modalità sull’app IMOU LIFE: Visione Notturna Intelligente: si attivano i faretti automaticamente quando viene rilevato un movimento umano; Visione Notturna a Colori: immagini e video colorati con faretti accesi; Visione Notturna a Infrarossi: immagini e video in bianco e nero; Spenti: nessun inquinamento luminoso. # Quando la modalità di visione notturna è attivata, il controllo manuale della FARETTO non è disponibile.",
@@ -696,6 +800,12 @@
       "【Rilevazione Umana/Veicoli & Tracciamento Intelligente】Quando la telecamera wifi esterno usa un algoritmo avanzato per rilevare persone e veicoli, riducendo notifiche inutili. Quando rileva una persona, si concentra su di essa e traccia ogni movimento, garantendo un'eccellente sorveglianza.",
       "【Difesa Attiva & Audio Bidirezionale】 Non appena vengono rilevate attività sospette, la telecamera wifi esterno invia immediatamente una notifica allo smartphone e attiva una luce brillante a tutto tondo e una sirena forte (fino a 110 dB). Grazie al microfono e all'altoparlante integrati, ascolti e parli con la tua famiglia in modo interattivo e tieni lontano l'intruso, anche se sei lontano.",
       "【Archiviazione Flessibile su Cloud & Scheda SD Sicura 】: Le immagini e i video nella telecamera di sorveglianza possono essere archiviati su Cloud o scheda SD(Supporta fino a 512GB）, non ci preoccupiamo della scoperta dei dati e privacy, i quali sono salvaguardati in modo sicuro."
+    ],
+    "priceHistory": [
+      {
+        "value": 36.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -706,7 +816,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -737,12 +847,12 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 33.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -753,7 +863,7 @@
     "price": {
       "value": 60.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -786,12 +896,12 @@
     "priceHistory": [
       {
         "value": 60.54,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {

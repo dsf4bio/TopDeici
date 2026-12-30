@@ -9,14 +9,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 7904,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "salesRank": 7908,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Aerosol Tre dispositivi di spruzzo regolabili dotati di schermo digitale a LED nero con cronometro separato: Gear 1 produce uno spruzzo continuo intenso con un conto alla rovescia automatico di 10 minuti sullo schermo, su misura per l'uso quotidiano degli adulti; Il Gear 2 offre un morbido e stabile spray continuo con un conto alla rovescia di 20 minuti ed è ideale per i bambini; Con la modalità spray intermittente e il conto alla rovescia di 5 minuti, Gear 3 è adatto agli utenti di tutte le età per ridurre efficacemente il consumo di liquidi.",
@@ -24,7 +24,17 @@
       "Aerosol Suono ultrabasso inferiore a 30 dB, facile da pulire, manutenzione quotidiana senza carico: il rumore dell'intera macchina è basso fino a 30 dB, il suono di funzionamento è dolce e silenzioso, l'uso durante l'ufficio di casa e il sonno notturno dei bambini non interferisce, in qualsiasi momento e in qualsiasi luogo. Premere 3 secondi per attivare la modalità di pulizia automatica del chip atomizzato, tutti i componenti possono essere rimossi e il risciacquo è facile e comodo.",
       "Aerosol Portatile Silenzioso Supporto del lavoro continuo durante la ricarica: dotato di 2 batterie al litio ricaricabili, 800 mA ciascuna, grande capacità; Due batterie di grande capacità con un'interfaccia di ricarica Type-C estremamente versatile per ricaricare i ricaricatori, i computer e gli adattatori a parete. Ma il computer può alimentare l'atomizzatore solo per un breve periodo e richiede anche 3-4 ore di ricarica con la testa di ricarica adatta per ottenere l'effetto di ricarica ottimale.",
       "Aerosol L'imballaggio include il pacchetto completo di accessori: 1 maschera grande, 1 maschera piccola, 1 aspiratore universale, 800 mA*2 batterie al litio ricaricabili, un cavo di ricarica originale Type-C, 1 scatola a colori e un manuale utente dettagliato. I diversi accessori soddisfano le diverse preferenze di tutti i membri della famiglia e sono adatti per adulti e bambini, senza l'acquisto di pezzi di ricambio aggiuntivi, risparmiando spese e tempi di acquisto aggiuntivi."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 29.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B008KWOABK",
@@ -33,9 +43,9 @@
     "brand": "medisana",
     "image": "https://m.media-amazon.com/images/I/416UXgvVukL._SL500_.jpg",
     "price": {
-      "value": 55.57,
+      "value": 55.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -66,8 +76,8 @@
     ],
     "priceHistory": [
       {
-        "value": 55.57,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 55.58,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -79,16 +89,16 @@
     "model": "58038220000100",
     "image": "https://m.media-amazon.com/images/I/31+aSaR5dPL._SL500_.jpg",
     "price": {
-      "value": 43.72,
+      "value": 38.2,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 102,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dispositivo per aerosol terapia",
@@ -96,7 +106,17 @@
       "Dotato di ampolla che garantisce la rapidità e l’efficacia della terapia",
       "Accessori inclusi: ampolla nebulizzatrice, maschera adulti, maschera pediatrica, tubo di raccordo, boccaglio, forcella nasale, filtri aria",
       "Con porta ampolla integrato e maniglia"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 38.2,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.82,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B009USP3Q4",
@@ -105,9 +125,9 @@
     "brand": "Air Liquide Healthcare",
     "image": "https://m.media-amazon.com/images/I/41uqiXj8KXL._SL500_.jpg",
     "price": {
-      "value": 103.5,
+      "value": 115.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -136,16 +156,16 @@
     ],
     "priceHistory": [
       {
-        "value": 103.5,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 115.62,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "401123",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 2823,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "salesRank": 2824,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -158,14 +178,14 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 45,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Funzionamento Silenzioso: Una delle caratteristiche eccezionali del nostro aerosol è il suo funzionamento silenzioso. A differenza di altre macchine, il nostro aerosol portatile silenzioso per adulti e bambini funziona in modo silenzioso, permettendoti di continuare con le tue attività quotidiane o addirittura di usarlo mentre stai lavorando, guardando la TV, dormendo e così via senza alcun disturbo, il che consente un'esperienza più confortevole e priva di stress durante i atomizzazione.",
@@ -173,6 +193,12 @@
       "Ricarica USB-C: Un'altra caratteristica fantastica del nostro nebulizzatore è il suo design con ricarica USB-C. Dispone di una batteria ricaricabile integrata che può essere comodamente ricaricata in qualsiasi momento utilizzando il cavo USB fornito. Niente più preoccupazioni di dover sostituire batterie usa e getta o di cercare una presa di corrente durante i viaggi. In movimento, puoi persino ricaricarlo in auto e averlo sempre pronto all'uso quando necessario.",
       "Facile da Pulire: Anche la pulizia e la manutenzione sono semplicissime con il apparecchio aerosol AU YAT. Il nostro aerosol ultrasouni non ha fastidiose tubature che ti consentono di pulirlo facilmente. I componenti smontabili (maschera, boccaglio e tazza) rendono facile smontare e pulire accuratamente dopo ogni uso, garantendo prestazioni ottimali e igiene.",
       "Suggerimenti utili: Dopo ogni uso del macchina aerosol, ti consigliamo di pulirlo e pulire i suoi accessori in modo tempestivo."
+    ],
+    "priceHistory": [
+      {
+        "value": 31.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -184,7 +210,7 @@
     "price": {
       "value": 65,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -216,7 +242,7 @@
     "priceHistory": [
       {
         "value": 65,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -229,7 +255,7 @@
     "price": {
       "value": 41.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -262,15 +288,15 @@
     "priceHistory": [
       {
         "value": 41.93,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "NE2014",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1141,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "salesRank": 1142,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -282,7 +308,7 @@
     "price": {
       "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -315,7 +341,7 @@
     "priceHistory": [
       {
         "value": 44.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -328,7 +354,7 @@
     "price": {
       "value": 92.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -358,15 +384,15 @@
     "priceHistory": [
       {
         "value": 92.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "NE-C105-EO",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 12573,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "salesRank": 12579,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -378,7 +404,7 @@
     "price": {
       "value": 35.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -407,7 +433,7 @@
     "priceHistory": [
       {
         "value": 35.49,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "601.04",
@@ -415,7 +441,7 @@
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 2653,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -427,7 +453,7 @@
     "price": {
       "value": 89.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -459,15 +485,15 @@
     "priceHistory": [
       {
         "value": 89.66,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "400150",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 12789,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "salesRank": 12797,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -480,17 +506,23 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 39048,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "salesRank": 39106,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【LEGGERO (85 G) CON SPEGNIMENTO AUTOMATICO】Dimensioni 43×61×121 mm, peso 85 g, entra in qualsiasi borsa. Il chip intelligente interrompe il funzionamento dopo l’uso, previene il surriscaldamento e garantisce massima sicurezza per grandi e piccini."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -503,14 +535,14 @@
     "price": {
       "value": 60,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 17255,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "salesRank": 17272,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "AEROSOL SILENZIOSO: Questa macchina aerosol dal design classico è ideale per terapie frequenti. È compatibile con doccia nasale accessorio Rhino Clear",
@@ -518,6 +550,12 @@
       "COMODO E IGIENICO: Delphinus è munito di maniglia per gli spostamenti e di vano con coperchio per gli accessori, igienicamente separato dal vano del cavo che si trova sul retro",
       "LA CONFEZIONE INCLUDE: 1 ampolla RF7 Dual Speed Plus e 2 mascherine Soft-Touch adulto e pediatriche, prive di ftalati e BPA, caratterizzate da un bordo morbido, per un maggiore comfort.",
       "MADE IN ITALY: I sistemi di nebulizzazione Flaem sono progettati e realizzati in Italia, attraverso un processo integrato interno e verticale che garantisce un alto livello di integrità e prestazioni di ogni prodotto Flaem"
+    ],
+    "priceHistory": [
+      {
+        "value": 60,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -528,16 +566,16 @@
     "model": "IH 18",
     "image": "https://m.media-amazon.com/images/I/41nVfTv+gzL._SL500_.jpg",
     "price": {
-      "value": 33.49,
+      "value": 30.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 501,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "TORNA A RESPIRARE LIBERAMENTE: l'aerosol Beurer IH 18 è adatto per il trattamento delle vie respiratorie superiori e inferiori e per l'uso in caso di raffreddore, asma o altri disturbi respiratori",
@@ -545,7 +583,17 @@
       "EFFICACE: i sintomi più comuni del raffreddore sono naso chiuso e che cola. L'inalazione con aerosol previene i sintomi da raffreddore, purifica le vie respiratorie e può favorire la guarigione",
       "TECNOLOGIA AD ARIA COMPRESSA: l'aerosol disinfettabile e riutilizzabile funziona nebulizzando i farmaci liquidi, consentendo alle particelle più piccole di penetrare in profondità nelle vie respiratorie",
       "COMPLETO: il dispositivo per l'inalazione IH 18 di Beurer è completato da un'ampia gamma di accessori: nebulizzatore, boccaglio, maschera per adulti, maschera per bambini, tubo per aria compressa e filtro"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 30.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BVFX88CZ",
@@ -557,14 +605,14 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 158,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Ricarica USB-C comoda]: Il dispositivo aerosol è dotato di una batteria ricaricabile integrata (non sostituibile) e può essere utilizzato o ricaricato tramite il cavo USB in dotazione con alimentazione 5V/2A. Una volta caricato, l’aerosol può essere utilizzato comodamente ovunque: a letto, davanti al computer o durante i viaggi, senza bisogno di essere sempre collegato a una presa di corrente.",
@@ -572,6 +620,12 @@
       "[Aerosol portatile e facile da usare]: Compatto e leggero, questo aerosol è ideale da portare sempre con sé. Può essere facilmente inserito in tasca o in borsa, permettendo un utilizzo pratico in qualsiasi momento. Il funzionamento con un solo pulsante rende l’aerosol semplice e intuitivo, adatto anche ai bambini sotto supervisione.",
       "[Aerosol silenzioso]: Questo aerosol a ultrasuoni offre un funzionamento silenzioso e confortevole, riducendo al minimo il rumore durante l’utilizzo. Perfetto per l’uso quotidiano senza disturbare il lavoro, il riposo o il sonno dei bambini.",
       "[Aerosol per tutta la famiglia]: L’aerosol è adatto per adulti e bambini ed è fornito con accessori diversi per adattarsi alle varie esigenze: una mascherina per adulti, una per bambini e un boccaglio, per un utilizzo pratico e versatile."
+    ],
+    "priceHistory": [
+      {
+        "value": 36.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -584,14 +638,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 189,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【3,5 μm Nebbia Ultra Fina per un Sollievo Profondo】Questo aerosol per adulti e bambini utilizza una tecnologia avanzata a maglia per produrre particelle di nebbia fini fino a 3,5 μm che raggiungono in profondità le vie respiratorie. Tre modalità intelligenti — Delicata, Potente e Autopulente — soddisfano le esigenze quotidiane di cura di tutta la famiglia.",
@@ -599,6 +653,12 @@
       "【Funzionamento Silenzioso e Pulizia Semplice】Il rumore di funzionamento è inferiore a 25dB, più silenzioso di un sussurro, ideale per l'uso notturno o durante il lavoro. La funzione di autopulizia con un solo tocco mantiene igienico questo aerosol portatile e ne prolunga facilmente la durata.",
       "【Lunga Durata della Batteria e Ricarica Rapida】Questo aerosol portatile silenzioso pesa solo 100 grammi, leggero e facile da trasportare. Una ricarica completa richiede solo 2 ore e offre 120 minuti di utilizzo continuo, con un'autonomia in standby fino a 30 giorni. Perfetto per la cura quotidiana o da portare in viaggio.",
       "【Kit Completo, Pronto all'Uso】Il kit include mascherina per adulti, mascherina per bambini, boccaglio, borsa da viaggio, cavo di ricarica USB-C e manuale di istruzioni. Sia per aerosol adulti che per aerosol bambini, basta aprire la confezione e iniziare a usarlo, senza bisogno di acquisti aggiuntivi."
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -611,14 +671,14 @@
     "price": {
       "value": 49.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 860,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "salesRank": 861,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "AEROSOL PER ADULTI E BAMBINI – Terapia respiratoria olistica efficace per il trattamento e la prevenzione di raffreddore, bronchite, asma e altri disturbi delle vie aeree.",
@@ -626,7 +686,17 @@
       "NEBULIZZAZIONE RAPIDA E POTENTE – Con una velocità di nebulizzazione di circa 0,35 ml/min, assicura tempi di inalazione brevi, ideali anche per bambini e persone fragili.",
       "MASCHERE IN SILICONE IGIENICHE E RIUTILIZZABILI – Le maschere morbide in silicone si adattano perfettamente al viso, sono resistenti al calore e bollibili per una pulizia profonda.",
       "SET COMPLETO E PRATICO – Include maschere adulto e bambino, boccaglio, doccia nasale, tubo aria, filtri e vano porta accessori integrato per una gestione ordinata e igienica."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01KWTC5YW",
@@ -638,14 +708,14 @@
     "price": {
       "value": 49.29,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:40.731Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 860,
-      "checkedAt": "2026-12-30T12:29:40.731Z"
+      "salesRank": 861,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "NEBULIZZAZIONE RAPIDA ED EFFICACE: Tecnologia ad aria compressa con elevata percentuale di particelle respirabili per arrivare in profondità nelle vie respiratorie",
@@ -653,7 +723,17 @@
       "COMPLETO DI ACCESSORI: Mascherina adulto e bambino, boccaglio, erogatore nasale, doccia nasale, tubo extra lungo, 10 filtri e custodia per la conservazione",
       "UTILIZZO FACILE E IGIENICO: Controllo monotasto, LED di stato e componenti rimovibili che possono essere lavati e disinfettati",
       "ADATTO A TUTTA LA FAMIGLIA: Indicato per raffreddore, asma e disturbi delle vie respiratorie superiori e inferiori, compatibile con tutti i farmaci idonei per aerosol"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.29,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 70.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00THNHNE2",
@@ -664,7 +744,7 @@
     "price": {
       "value": 86.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -696,7 +776,7 @@
     "priceHistory": [
       {
         "value": 86.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

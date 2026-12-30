@@ -8,14 +8,14 @@
     "price": {
       "value": 199.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:46.943Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 4100,
-      "checkedAt": "2026-12-30T12:15:46.943Z"
+      "salesRank": 989,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【NUOVO E MIGLIORATO 2027 – TELECOMANDO CON SCHERMO LCD PIÙ LUMINOSO E NITIDO E TRASMISSIONE FPV A LUNGA DISTANZA DI 1 KM】Dotato di uno schermo LCD recentemente aggiornato con luminosità e nitidezza migliorate del 50% rispetto alla versione 2026, offre immagini più nitide, visioni più vivide e un’esperienza visiva più chiara. Il telecomando con schermo garantisce una trasmissione stabile e senza ritardi delle immagini UHD fino a 1 km/3280 piedi, realizzando l’esperienza FPV immersiva “Shoot What You See” (riprendi ciò che vedi) , si tratta di un drone FPV con fotocamera perfettamente adatto a piloti principianti, vlogger di viaggio e creatori di contenuti all’aperto.",
@@ -23,6 +23,12 @@
       "【DOPPIO POSIZIONAMENTO GPS E FLUSSO OTTICO CON MULTIPLE MODALITÀ DI VOLO INTELLIGENTI】 Il doppio sistema di posizionamento GPS + flusso ottico consente al drone di librarsi in modo stabile sia in ambienti interni che all’aperto. Tre funzioni di ritorno automatico (batteria scarica, perdita di segnale, ritorno con un solo tasto) prevengono efficacemente la perdita del drone. Supporta inoltre le principali modalità di volo intelligenti: Follow Me, Point of Interest Circle Fly e Waypoint Flight, offrendo ai principianti un controllo di volo sicuro, divertente e senza l’uso delle mani.",
       "【MOTORI BRUSHLESS AD ALTA EFFICIENZA E BATTERIA DI VOLO MODULARE】 I motori brushless di alta qualità riducono il rumore di funzionamento e aumentano la resistenza al vento, garantendo riprese ultra-stabili in ambienti esterni ventosi. La batteria ricaricabile modulare, sostituibile in tutta sicurezza, offre fino a 30 minuti di autonomia di volo, consentendoti di immortalare paesaggi ancora più meravigliosi senza frequenti interruzioni di alimentazione.",
       "【TELAIO PIEGHEVOLE ULTRALEGGERO SOTTO I 250 G, SENZA REGISTRAZIONE FAA】 Con un peso di soli 205 g, ben al di sotto della soglia di 250 g stabilita dalla FAA, questo mini drone pieghevole non richiede la complicata registrazione ufficiale nella maggior parte delle regioni. I bracci pieghevoli del drone consentono di risparmiare spazio e di riporlo facilmente negli zaini per il campeggio, le escursioni e i viaggi. Il corpo leggero riduce inoltre il rischio di danni da urto durante i voli quotidiani. Dotato di una borsa da trasporto, questo drone con fotocamera 4K per adulti è perfetto come drone per principianti."
+    ],
+    "priceHistory": [
+      {
+        "value": 199.89,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -34,14 +40,14 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:46.943Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 7003,
-      "checkedAt": "2026-12-30T12:15:46.943Z"
+      "salesRank": 7035,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Radiocomando con schermo, senza bisogno di smartphone: Questo drone è fornito con un radiocomando da 4,5 pollici con schermo integrato, per una connessione semplice e comoda. Non serve collegare lo smartphone né scaricare app: puoi pilotare e vedere le riprese in tempo reale direttamente dal radiocomando. Senza disturbi da chiamate, messaggi o notifiche, vivi un’esperienza di volo immersiva. Il design all-in-one riduce anche la dipendenza dai dispositivi mobili.",
@@ -49,7 +55,17 @@
       "Ritorno automatico GPS per voli sicuri: Utilizzabile sia in interno che in esterno, si adatta a diversi scenari di volo. All’aperto, in modalità GPS, offre tre modalità di ritorno a casa: ritorno con un solo tasto, ritorno per batteria scarica, ritorno automatico in caso di perdita di segnale. Riduce il rischio di perdita e ti permette di volare in tranquillità. In interno passa alla modalità flusso ottico per un volo stabile e un posizionamento preciso.",
       "Drone all-in-one per principianti: Dotato di motori senza spazzole, più efficienti, silenziosi e longevi. Include molte funzioni: decollo/atterraggio con un tasto, modalità senza testa, ritorno automatico, volo con tocco, punto di interesse, volo a waypoint, 3 velocità e scatto con gesti. Perfetto per principianti che vogliono imparare funzioni avanzate, è anche un bel regalo per famiglia, amici e appassionati di droni.",
       "Drone pieghevole ultra leggero da 220 g: Pesa solo 220 g, questo mini drone da viaggio è ben sotto la soglia dei 249 g, senza registrazione complicata. Il quadricottero RC pieghevole ha una batteria modulare rimovibile ricaricabile, garantendo fino a 25 minuti di volo singoli. Puoi registrare tanti bellissimi momenti aerei durante i tuoi viaggi."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 129.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 259.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01DKR2Z5C",
@@ -61,19 +77,25 @@
     "price": {
       "value": 707,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:46.943Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:15:46.943Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Drone Phantom 4 Quadcopter",
       "Con fotocamera",
       "Per catturare immagini da iPhone e iPad",
       "Risoluzione 12 megapixel"
+    ],
+    "priceHistory": [
+      {
+        "value": 707,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -83,9 +105,9 @@
     "brand": "DJI",
     "image": "https://m.media-amazon.com/images/I/31cfpX7ZzNL._SL500_.jpg",
     "price": {
-      "value": 940.52,
+      "value": 931.78,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -116,8 +138,8 @@
     ],
     "priceHistory": [
       {
-        "value": 940.52,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 931.78,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -130,7 +152,7 @@
     "price": {
       "value": 221.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -162,12 +184,12 @@
     "priceHistory": [
       {
         "value": 221.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 239,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -176,12 +198,6 @@
     "title": "Drone DJI Mini 3 con video 4K HDR e autonomia di 38 min",
     "brand": "Generico",
     "image": "https://m.media-amazon.com/images/I/31vQU6r5pvL._SL500_.jpg",
-    "price": {
-      "value": 339,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 2920,
@@ -224,7 +240,7 @@
     "price": {
       "value": 530,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -254,7 +270,7 @@
     "priceHistory": [
       {
         "value": 530,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -267,7 +283,7 @@
     "price": {
       "value": 1599,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -297,7 +313,7 @@
     "priceHistory": [
       {
         "value": 1599,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -311,14 +327,14 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:46.943Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 803,
-      "checkedAt": "2026-12-30T12:15:46.943Z"
+      "salesRank": 806,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Alta Velocità Scheda Micro SD: L'interfaccia microsdxc supportate dalla scheda UHS-I, velocità classe U1. Trasferimento velocità di lettura fino a 85MB/s, scrittura 30 MB/s velocità, il formato exFAT.",
@@ -326,6 +342,12 @@
       "Scheda di memoria Micro SDXC da 3 Confezioni, in grado di registrare diverse ore di video, foto e musica ad alta definizione.Confezione da 3 tf card ideali da utilizzare in diversi dispositivi per catturare il tuo momento eccellente.",
       "Costruito per Durare Affidabilità: Shock scheda di memoria la prova è anche prova dell'acqua, prova di temperatura, a prova di X-Ray e prova magnetica.",
       "3 schede Micro SD + 1 adattatore. Tutte le schede micro SD sono in fase di test prima della spedizione. Se hai qualche problema con la nostra scheda micro SD, non esitare a inviarci prima un'e-mail."
+    ],
+    "priceHistory": [
+      {
+        "value": 37.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -337,13 +359,13 @@
     "price": {
       "value": 248,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:46.943Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:15:46.943Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "V666 FPV con MONITOR TEMPO REALE telecamera HD (1280 x 720) e fotocamera Top della gamma WLTOYS, il drone che tutti vorrebbero avere.",
@@ -351,6 +373,12 @@
       "In confezione riceverete: Drone Radiocomando Monitor 4,3 per sistema FPV Supporto antivibrazione per telecamera 1 Batteria LIPO Caricabatteria telecamera HD micro SD 4 GB 4 eliche di scorta Manuale istruzioni",
       "Sistema FPV (visione in tempo reale) attraverso un monitor da 4,3 LCD a colori che si installa direttamente sul telecomando. la frequenza video a 5,8 GHz consente senza nessun disturbo di segnale e di Immagine una portata di 150 metri. Grazie al supporto antivibrazioneposta sulla telecamera in alta risoluzione e al nuovissimo sistema di stabilità di volo di 6 assi (FSS) i vostri video e le foto aeree saranno perfette. Una micro SD da 4 GB è in dotazione. Esclusiva la funzionalità del telecomando del V666 che permette tramite un tasto di passare a MODE2 (acceleratore sulla sinistra) in MODE1 (acceleratore sulla destra).",
       "Le protezioni del V666 proteggono tutto il corpo del drone e grazie alle sue dimensioni e le luci di navigazioni sarà sempre ben visibile da qualunque distanza. Capace di effettuare, oltre alle normali funzioni di volo standard (avanti, indietro, su, girare a destra, a sinistra) anche: – loop e tonneau sul posto a 360 sia in avanti/indietro che laterale. – rotazione – volo in sospensione statica e voli traslati. Tramite il telecomando poi si possono impostare ben 4 velocità per personalizzare al meglio la propria esperienza di volo."
+    ],
+    "priceHistory": [
+      {
+        "value": 248,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -363,20 +391,26 @@
     "price": {
       "value": 37.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:46.943Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 3558,
-      "checkedAt": "2026-12-30T12:15:46.943Z"
+      "salesRank": 3560,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[4K Ultra HD] Velocità di lettura/scrittura fino a 95/40 MB/s, ideale per la visualizzazione e la registrazione video in 4K Ultra HD.",
       "[Compatibilità] Compatibile con fotocamere, telecamere di sicurezza, action camera, videocamere, computer portatili, tablet, PC e smartphone.",
       "[Resistenza] Impermeabile, antiurto, resistente alle temperature estreme e ai raggi X.",
       "[Supporto] Garanzia limitata Gigastone di 5 anni."
+    ],
+    "priceHistory": [
+      {
+        "value": 37.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -389,13 +423,13 @@
     "price": {
       "value": 58.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:46.943Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "checkedAt": "2026-12-30T12:15:46.943Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Contenuto della confezione: include 1 scheda Micro SD, 1 adattatore SD e 1 mini custodia per una pratica soluzione all-in-one.",
@@ -403,6 +437,12 @@
       "Ampia compatibilità: compatibile con telecamere di sorveglianza, telecamere di sicurezza, dash cam, drone, insta360, smartphone Android, tablet e altri dispositivi che supportano schede microSDXC.",
       "Protezione durevole: impermeabile, antiurto, resistente alle temperature e ai raggi X per prestazioni affidabili in ambienti esigenti.",
       "【 3 ANNI DI GARANZIA 】 Costruito per una conservazione quotidiana affidabile e coperto dalla garanzia limitata di 3 anni di EDYAN per una maggiore tranquillità."
+    ],
+    "priceHistory": [
+      {
+        "value": 58.13,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -415,14 +455,14 @@
     "price": {
       "value": 192.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:46.943Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 153323,
-      "checkedAt": "2026-12-30T12:15:46.943Z"
+      "salesRank": 154328,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dimensioni esterne: 34,75 x 29,49 x 14,61 cm, Dimensioni interne: 30,15 x 22,78 x 13,08 cm, Profondità coperchio: 3 cm, Profondità fondo: 10,16 cm, Volume interno: 9L, Peso (vuoto): 1,80 kg",
@@ -430,6 +470,12 @@
       "Chiusure a due vie di facile apertura, Guarnizione o-ring, Valvola di compensazione automatica della pressione",
       "Nucleo a celle aperte con un solido design a parete per realizzare una custodia da trasporto robusta ma leggera. Ferramenta in acciaio inossidabile. Stackable design.",
       "Temperatura di esercizio tra -40 ⁰C e 99 ⁰C, Flottabilità: 9,10 kg"
+    ],
+    "priceHistory": [
+      {
+        "value": 192.4,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -442,14 +488,14 @@
     "price": {
       "value": 49.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:46.943Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 29429,
-      "checkedAt": "2026-12-30T12:15:46.943Z"
+      "salesRank": 29698,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Conveniente] 1 scheda Micro SD, 1 adattatore da Micro SD a SD, 1 mini custodia",
@@ -457,6 +503,12 @@
       "[Compatibilità] Archiviazione per laptop, PC, fotocamera, e-reader. File, video, drone, action cam",
       "[Ambiente] Impermeabile, antiurto, resistente alle temperature e ai raggi X",
       "[Supporto] Garanzia limitata Gigastone di 5 anni"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -592,6 +644,18 @@
       "Tracciamento del soggetto e QuickShot - Registra facilmente vlog straordinari mentre DJI Neo ti segue con intelligenza. Filmare immagini professionali non è mai stato così facile, grazie alle otto modalità creative QuickShot!",
       "Diverse modalità di controllo, divertimento versatile - Fai volare Neo senza radiocomando, con i comandi vocali (inglese/cinese), usando l'app mobile oppure il radiocomando. Tante opzioni per far volare chiunque!",
       "Video ultra stabilizzati in 4K [8] - Nelle escursioni, in kayak, la tecnologia di stabilizzazione DJI, insieme alla resistenza al vento di livello e all'UHD 4K, ti garantiranno filmati fluidi e di alta qualità."
+    ],
+    "price": {
+      "value": 169,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 169,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

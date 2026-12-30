@@ -9,14 +9,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:47.841Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 178,
-      "checkedAt": "2026-12-30T12:27:47.841Z"
+      "salesRank": 177,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VOLANTE GAMING PER PS4, SWITCH E XBOX : compatibile PS4, Switch 2, Switch, Xbox Series X/S, Xbox One e PC, per GTA 5, Forza Horizon, Gran Turismo, Mario Kart, Farming Simulator, F1, Need for Speed, Dirt Rally e molti altri",
@@ -24,6 +24,12 @@
       "PADDLE DEL CAMBIO E PULSANTI PROGRAMMABILI : paddle sul volante per cambi marcia rapidi e intuitivi, pulsanti completamente programmabili, tre modalità di sensibilità regolabili in base al gioco e alla console",
       "PEDALI ANALOGICI INCLUSI : pedali analogici del freno e dell acceleratore per una guida precisa e progressiva, volante da corsa completo pronto per giocare dal primo momento",
       "FISSAGGIO STABILE A VENTOSA : fissaggio a ventosa per un montaggio sicuro su qualsiasi superficie liscia, volante da corsa accessibile ideale per iniziare a giocare ai racing game senza spendere una fortuna"
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -36,14 +42,14 @@
     "price": {
       "value": 62.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:47.841Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 334,
-      "checkedAt": "2026-12-30T12:27:47.841Z"
+      "salesRank": 332,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "COMPATIBILITÀ MULTIPIATTAFORMA: Gioca ai titoli di guida e di corse compatibili su PC, PS4, Xbox Series X|S, Xbox One, Switch e Switch 2 con un set completo composto da volante e pedaliera",
@@ -51,6 +57,12 @@
       "LEVA DEL CAMBIO INTEGRATA E PADDLE: Cambia marcia utilizzando la leva sequenziale integrata nella base del volante oppure i due paddle digitali posizionati dietro il volante per passare rapidamente alla marcia superiore o inferiore",
       "MODALITÀ DI INPUT SELEZIONABILI SU PC: Passa dalla modalità D-Input alla modalità X-Input su PC per adattare il volante ai requisiti di controllo dei diversi giochi di guida e di corse compatibili",
       "PEDALIERA ANALOGICA CON RITORNO A MOLLA: Controlla accelerazione e frenata con due pedali analogici dotati di ritorno a molla. La risposta non lineare offre un controllo più fluido e progressivo nei giochi compatibili"
+    ],
+    "priceHistory": [
+      {
+        "value": 62.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -61,7 +73,7 @@
     "price": {
       "value": 200.08,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -94,7 +106,7 @@
     "priceHistory": [
       {
         "value": 200.08,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -104,9 +116,9 @@
     "title": "Thrustmaster T300RS GT Volante Force Feedback e 3 Pedali - PS5 e PC",
     "brand": "Thrustmaster",
     "price": {
-      "value": 315,
+      "value": 349.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -137,14 +149,10 @@
     ],
     "priceHistory": [
       {
-        "value": 315,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 349.99,
+        "at": "2026-12-30T22:05:06.686Z"
       }
-    ],
-    "listPrice": {
-      "value": 349.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
+    ]
   },
   {
     "asin": "B07W6JB7N7",
@@ -154,7 +162,7 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -186,7 +194,7 @@
     "priceHistory": [
       {
         "value": 299,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -198,7 +206,7 @@
     "price": {
       "value": 228,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -231,7 +239,7 @@
     "priceHistory": [
       {
         "value": 228,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -245,14 +253,14 @@
     "price": {
       "value": 125.07,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:47.841Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 1168,
-      "checkedAt": "2026-12-30T12:27:47.841Z"
+      "salesRank": 1166,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "COMPATIBILE CON XBOX SERIES X/S, PS4 E XBOX ONE - NON COMPATIBILE CON PS5, PC E NINTENDO SWITCH: Il volante GS650-X funziona su Xbox Series X, Xbox Series S, PS4 e Xbox One — collegare un controller ufficiale cablato tra il volante e la console. Attenzione: non compatibile con PS5, PC o Nintendo Switch.",
@@ -260,7 +268,17 @@
       "3 PEDALI CON FRIZIONE - SIMULAZIONE SIM RACING AUTENTICA: Grande pedaliera con poggiapiede e tappetini antiscivolo include acceleratore, freno e frizione per una simulazione di guida completa e autentica. La doppia vibrazione — attiva in modalità sequenziale tramite le palette — restituisce il feedback stradale in tempo reale.",
       "ROTAZIONE 270° E 3 LIVELLI DI SENSIBILITÀ - CONTROLLO TOTALE: Il volante da 26 cm con rotazione fluida a 270° garantisce un controllo preciso e realistico in ogni curva. Tre livelli di sensibilità regolabili per adattarsi a qualsiasi stile di guida. Pulsanti completamente riprogrammabili per tutti i giochi di guida.",
       "FISSAGGIO CON VENTOSE O VITI - COMPATIBILE CON CUFFIE GAMING: Il sistema di fissaggio con ventose blocca il volante su qualsiasi superficie piana in secondi. Le viti di fissaggio aggiuntive garantiscono una stabilità ancora maggiore — ideale per cockpit e setup fissi. Il GS650-X è compatibile con le cuffie gaming per un'esperienza immersiva completa."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 125.07,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 139.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0B3MSFMWN",
@@ -270,7 +288,7 @@
     "price": {
       "value": 129,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -303,12 +321,12 @@
     "priceHistory": [
       {
         "value": 129,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -319,7 +337,7 @@
     "price": {
       "value": 179.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -350,12 +368,12 @@
     "priceHistory": [
       {
         "value": 179.97,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -367,7 +385,7 @@
     "price": {
       "value": 99.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -395,7 +413,7 @@
     "priceHistory": [
       {
         "value": 99.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -409,14 +427,14 @@
     "price": {
       "value": 89.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:47.841Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 2355,
-      "checkedAt": "2026-12-30T12:27:47.841Z"
+      "salesRank": 2383,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DALL’AUTO ALLA CONSOLE – Compatibile con PC, Movi offre un’esperienza di guida realistica direttamente dal comfort della tua postazione gaming",
@@ -424,7 +442,17 @@
       "VIVI LA SIMULAZIONE – Con l’angolo di rotazione regolabile in 3 fasi di Movi, puoi raggiungere un’escursione virtuale di ben 900°, ideale per simulatori di rally, auto, camion, autobus o trattori",
       "PARTI IN QUARTA – Preparati a una gara emozionante grazie al cambio al volante e la leva sequenziale per cambiare manualmente marcia. Puoi perfino mettere la retro!",
       "TOP DEL TOP – Di dimensioni professionali, questo volante rivestito in gomma e testurizzato resta saldo in posizione grazie ai morsetti, alle ventose e alla base antiscivolo per i pedali. Si parte!"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 89.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BJVHNPXK",
@@ -436,14 +464,14 @@
     "price": {
       "value": 98.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:47.841Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 2071,
-      "checkedAt": "2026-12-30T12:27:47.841Z"
+      "salesRank": 2082,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VOLANTE GAMING PER PS4, XBOX, SWITCH E PC : compatibile con Xbox Series X/S, Xbox One, PS4, Switch 2, Switch e PC ; nessun driver richiesto su PC, plug & play immediato",
@@ -451,6 +479,12 @@
       "PADDLE SEQUENZIALI E PEDALI ANALOGICI : paddle del cambio +/- sequenziali sulla colonna del volante per cambi rapidi e istintivi ; pedali analogici acceleratore e freno con poggiapiedi antiscivolo",
       "COMPLETAMENTE PROGRAMMABILE : 3 livelli di sensibilità configurabili direttamente dal volante ; tutti i pulsanti, i pedali e i paddle sono completamente rimappabili per ogni stile di guida",
       "FISSAGGIO A VENTOSA E DESIGN SPORTIVO : sistema a ventosa che si blocca in pochi secondi su qualsiasi superficie piana ; design sportivo con fondo piatto, indicatore di centro e peso di soli 2,1 kg"
+    ],
+    "priceHistory": [
+      {
+        "value": 98.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -461,7 +495,7 @@
     "price": {
       "value": 267.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -481,7 +515,7 @@
     "priceHistory": [
       {
         "value": 267.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

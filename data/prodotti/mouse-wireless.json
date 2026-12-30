@@ -9,14 +9,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 26,
-      "checkedAt": "2026-12-30T12:16:20.027Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sensore per gaming: il sensore HERO di questo mouse gaming per PC fornisce una precisione e una reattività eccezionali, con un tracciamento a oltre 400 IPS e una sensibilità fino a 12000 DPI",
@@ -24,7 +24,17 @@
       "Estrema durata della batteria: 250 ore di gioco continuativo con una sola batteria AA; un indicatore LED ti avvisa quando rimane il 15% di batteria, per poter continuare a giocare al massimo delle prestazioni",
       "Design classico: con un peso di 99 grammi, il leggero mouse simmetrico G305 presenta un profilo basso e un dorso arrotondato per una presa confortevole e un controllo agile per vari stili di gioco",
       "Prestazioni portatili: grazie al design durevole e compatto con alloggiamento per ricevitore USB integrato, G305 è un ottimo mouse da scrivania, ma anche un accessorio da gaming portatile facile da portare ovunque tu voglia giocare"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07W4DJ16Z",
@@ -34,7 +44,7 @@
     "price": {
       "value": 34.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -67,7 +77,7 @@
     "priceHistory": [
       {
         "value": 34.4,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -81,14 +91,14 @@
     "price": {
       "value": 26.2,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 210,
-      "checkedAt": "2026-12-30T12:16:20.027Z"
+      "salesRank": 209,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Scorrimento intelligente: Signature M650 ti offre precisione riga per riga per i documenti e uno scorrimento iperveloce per pagine web lunghe; cambia modalità con il solo tocco della SmartWheel",
@@ -96,7 +106,17 @@
       "Migliora il comfort: il mouse offre lunghe ore di comfort grazie alla forma sagomata, all'area morbida per il pollice e a impugnature laterali in gomma che mantengono la mano aderente e in posizione",
       "Collegati nella modalità che preferisci: collega questo mouse per computer senza fili in un istante tramite Bluetooth Low Energy o ricevitore USB Logi Bolt",
       "Meno rumore, più concentrazione: sia per chi lavora in ufficio o a casa, Signature M650 è un mouse silenzioso che consente di ridurre del 90% il rumore dei clic grazie alla tecnologia SilentTouch*"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 26.2,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07FNHV4MW",
@@ -106,7 +126,7 @@
     "price": {
       "value": 64.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -138,12 +158,12 @@
     "priceHistory": [
       {
         "value": 64.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -156,14 +176,14 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 174,
-      "checkedAt": "2026-12-30T12:16:20.027Z"
+      "salesRank": 173,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Forma ergonomica e iconica con 9 comandi personalizzabili per una maneggevolezza e un controllo mai visti Scelta da milioni di giocatori, la forma distintiva del mouse sostiene perfettamente la tua mano in varie prese, con tasti facili da raggiungere per una combinazione infinita di comandi e macro",
@@ -171,7 +191,17 @@
       "Fino a 285 ore di autonomia per prestazioni prolungate Con fino a 535* ore in Bluetooth e 285 ore con Razer HyperSpeed Wireless, questo mouse è progettato per durare più a lungo, così puoi continuare a combattere *Può variare in base all'uso",
       "Sensore ottico avanzato 5G Razer da 18K per una precisione perfetta Personalizza il mouse in base al tuo stile di gioco, con un nuovo e ampio set di impostazioni per la sensibilità Sfrutta una mira responsiva e precisa al pixel, con un sensore ultra affidabile che tiene perfettamente traccia dei tuoi movimenti senza perderne neanche uno",
       "Switch meccanici per mouse Razer di 2a generazione per una maggiore precisione e più clic di durata Con i nuovi punti di contatto placcati in oro, gli switch si usurano meno e hanno una maggiore durata, fino a 60 milioni di clic: goditi un'esecuzione precisa e omogenea"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07W5JHLCB",
@@ -181,7 +211,7 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -215,7 +245,7 @@
     "priceHistory": [
       {
         "value": 59.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -227,7 +257,7 @@
     "price": {
       "value": 79.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -255,12 +285,12 @@
     "priceHistory": [
       {
         "value": 79.62,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 88.17,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -295,18 +325,18 @@
     "price": {
       "value": 108.71,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 108.71,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 115.02,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -317,7 +347,7 @@
     "price": {
       "value": 54.28,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -348,12 +378,12 @@
     "priceHistory": [
       {
         "value": 54.28,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 64.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -366,14 +396,14 @@
     "price": {
       "value": 152,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 107510,
-      "checkedAt": "2026-12-30T12:16:20.027Z"
+      "salesRank": 107746,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Scorrimento ad alta efficienza: Velocità impressionante, precisione e scorrevolezza grazie alla nuova ruota MagSpeed di Reduce, fino al 90% più veloce, 87% più preciso e ultra silenzioso",
@@ -381,6 +411,12 @@
       "App personalizzata: Lavora in modo più rapido ed efficiente con profili predefiniti e numerose opzioni di personalizzazione con l'app Logitech Options",
       "Controllo completo su più computer: Consente di lavorare in modalità wireless su un massimo di tre computer e trasferire cursore, testo e file tra Windows e MacOS, desktop PC e laptop",
       "Funziona su qualsiasi superficie, anche sul vetro: Il sensore di precisione Darkfield 4000 DPI è stato progettato per funzionare su quasi tutte le superfici. Ricarica rapida con USB-C: Una ricarica completa del mouse Bluetooth MX dura fino a 70 giorni e la carica dopo un minuto consente 3 ore di utilizzo"
+    ],
+    "priceHistory": [
+      {
+        "value": 152,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -393,14 +429,14 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 210,
-      "checkedAt": "2026-12-30T12:16:20.027Z"
+      "salesRank": 209,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Scorrimento intelligente: Signature M650 ti offre una precisione riga per riga per i documenti e uno scorrimento iperveloce per pagine web lunghe; cambia modalità con il solo tocco della SmartWheel",
@@ -408,7 +444,17 @@
       "Scegli il metodo di connessione che preferisci: Collega all'istante questo mouse per computer cordless tramite Bluetooth Low Energy o il ricevitore USB Logi Bolt",
       "Meno rumore, più concentrazione: Che tu stia lavorando in ufficio o da casa, Logitech Signature M650 ti consente di ottenere un rumore dei clic ridotto del 90% grazie alla tecnologia Logitech SilentTouch*.",
       "Tasti laterali personalizzabili: Personalizza facilmente i pulsanti laterali con Logitech Options+, disponibile per Windows e macOS, in base alle tue scelte rapide preferite, ad esempio indietro/avanti o copia/incolla"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 31.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B003STDR1E",
@@ -420,14 +466,14 @@
     "price": {
       "value": 29.61,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 1191,
-      "checkedAt": "2026-12-30T12:16:20.027Z"
+      "salesRank": 1193,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Durata delle Batterie di 3 Anni: il mouse ottico wireless è dotato di modalità automatica di risparmio energetico e di interruttore on/off per godere fino a 3 anni (1) di carica con 2 batterie AA",
@@ -435,7 +481,17 @@
       "Scorrimento Ultraveloce: con la doppia modalità di scorrimento puoi passare dalla velocità alla precisione con un clic e scorrere velocemente lunghi documenti e pagine Web o scorrerli riga per riga",
       "Libertà Senza Fili: il piccolo ricevitore USB Unifying associa fino a 6 dispositivi compatibili offrendo uno spazio di lavoro senza ingombro e una connessione affidabile fino a 10 m (3)",
       "Extra Produttività: mouse con 5 tasti personalizzabili, inclusi i tasti avanti-indietro azionabili dal pollice; crea scorciatoie, vai alla modalità a schermo intero, apri applicazioni e altro ancora"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.61,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GLFQ561N",
@@ -447,14 +503,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1887,
-      "checkedAt": "2026-12-30T12:16:20.027Z"
+      "salesRank": 1891,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Scorrimento Ultraveloce】Il TECKNET Mouse Bluetooth è dotato di una precisa rotella in metallo che scorre fino a 1.000 righe al secondo e si arresta con precisione a livello di pixel. Ideale per navigare rapidamente in documenti lunghi e pagine web, riduce i movimenti ripetitivi della rotella e l'affaticamento di dita e polso durante l'uso prolungato.",
@@ -462,6 +518,12 @@
       "【4 Modalità di Connessione – Controllo Multi-Dispositivo】Questo mouse Bluetooth ricaricabile supporta Bluetooth 5.3/5.0, wireless 2,4 GHz e connessione cablata. Può collegare fino a 3 dispositivi e passare con un clic tra PC, smartphone e tablet. Inserisci il ricevitore USB per utilizzare la modalità 2,4 GHz senza driver. Disattiva il Bluetooth e collega il cavo per passare alla modalità cablata e utilizzare il mouse durante la ricarica.",
       "【Design Ergonomico】Questo mause semza filo presenta un design ergonomico con dorso arcuato che si adatta naturalmente al palmo e un profilo inclinato che favorisce una posizione naturale del polso. Il supporto laterale per il pollice distribuisce la pressione e riduce l'affaticamento, offrendo una presa confortevole durante lunghe ore di lavoro, gaming o studio.",
       "【6 Livelli DPI per un Tracciamento Preciso】Questo mouse ergonomico offre 6 livelli DPI (4800/3200/2400/1600/1200/800) per un tracciamento fluido, preciso e stabile. L’indicatore LED mostra chiaramente il livello DPI selezionato."
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -472,7 +534,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -502,12 +564,12 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -515,12 +577,6 @@
     "category": "mouse-wireless",
     "title": "Logitech Signature M650 - Mouse wireless per mani di piccole e medie",
     "brand": "Logitech",
-    "price": {
-      "value": 59.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 4868,
@@ -551,7 +607,7 @@
     "price": {
       "value": 106.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -585,7 +641,7 @@
     "priceHistory": [
       {
         "value": 106.97,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -597,7 +653,7 @@
     "price": {
       "value": 36.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -630,12 +686,12 @@
     "priceHistory": [
       {
         "value": 36.09,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 55.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   }
 ]

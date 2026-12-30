@@ -7,15 +7,15 @@
     "model": "KSM150PSER",
     "image": "https://m.media-amazon.com/images/I/41Xn6nOHmzL._SL500_.jpg",
     "price": {
-      "value": 783.71,
+      "value": 919.27,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Artisan Frullatore da 5 quarti, ciotola in acciaio inox lucido con impugnatura",
@@ -23,6 +23,12 @@
       "Coperchio acrilico anti schizzi, testa inclinabile",
       "Frusta per impasto a \"C\", 67 punti di contatto con la ciotola",
       "Frusta a palette rivestita, frusta a palloncino"
+    ],
+    "priceHistory": [
+      {
+        "value": 919.27,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -35,13 +41,13 @@
     "price": {
       "value": 879.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Grazie all'alloggiamento in metallo pieno e ben bilanciato, il robot da cucina GRAEF MYestro raggiunge una stabilità unica, anche quando si lavorano impasti pesanti, grazie al peso solido del prodotto di 18 kg.",
@@ -49,6 +55,12 @@
       "L'agitatore MYestro ha un funzionamento regolare, stabile e stabile con l'agitatore planetario",
       "L'impastatrice GRAEF è silenziosa, potente e durevole, con un motore professionale silenzioso e molto potente.",
       "Professionale e durevole con funzionamento facile e intuitivo"
+    ],
+    "priceHistory": [
+      {
+        "value": 879.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -61,14 +73,14 @@
     "price": {
       "value": 58.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 2000,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MULTIPRO GO: il MultiPro Go è il Robot Tritatutto di Kenwood, alto solo 30 cm quando montato; Le grandi idee iniziano in piccolo, ecco perché con il MultiPro Go Tagliaverdure Elettrico potrete preparare qualsiasi ricetta senza rinunciare a spazio e funzionalità, occupa uno spazio sufficientemente piccolo da poter essere riposto sul piano di lavoro della cucina o in un cassetto",
@@ -76,7 +88,17 @@
       "DOTAZIONE: Contenitore da 1,3L, Lama da taglio, Disco reversibile per affettare/grattugiare da 4 mm, Accessorio Express Serve 360°",
       "AFFETTA E GRATTUGIA DIRETTAMENTE NEL PIATTO: Con il sistema Express Serve 360° puoi grattugiare e tritare gli ingredienti direttamente nel piatto o in una ciotola esterna, riducendo le esigenze di lavaggi",
       "Parti lavabili in lavastoviglie; Avvolgicavo; Base antiscivolo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 58.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BJQQ78BY",
@@ -85,17 +107,11 @@
     "brand": "Cecotec",
     "model": "4341",
     "image": "https://m.media-amazon.com/images/I/41StauH2KTL._SL500_.jpg",
-    "price": {
-      "value": 168.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 439,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Crea innumerevoli ricette con le sue 37 funzioni, tra cui la funzione in umido, impastare e Smoothie-maker. Scopri il nuovo design più compatto che si adatta meglio alla tua cucina senza perdere la sua grande capacità di 3,3 litri.",
@@ -115,14 +131,14 @@
     "price": {
       "value": 64.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 770,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 771,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VERSATILITÀ: grazie a questo robot da cucina elettrico potrai preparare qualsiasi piatto desideri con un solo elettrodomestico; trita, affetta, grattugia, trita, purea, impasta e persino frulla e spremi con facilità",
@@ -130,6 +146,12 @@
       "POTENTE: grazie a questo robot da cucina multifunzione potrai preparare qualsiasi piatto con il potente motore da 800W e 3 impostazioni di velocità per un controllo preciso",
       "INTERFACCIA UTENTE ARRICCHITA: le icone chiare rendono semplice la scelta della velocità giusta per preparare i piatti con la consistenza desiderata",
       "METTI IN ORDINE FACILMENTE: mantieni la tua cucina ordinata con il tuo robot da cucina elettrico impilabile direttamente nella ciotola"
+    ],
+    "priceHistory": [
+      {
+        "value": 64.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -139,16 +161,10 @@
     "brand": "KitchenAid",
     "model": "KFC3516BM",
     "image": "https://m.media-amazon.com/images/I/41XwO6vT1TL._SL500_.jpg",
-    "price": {
-      "value": 139.93,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -173,13 +189,13 @@
     "price": {
       "value": 72.73,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 72.73,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -193,14 +209,14 @@
     "price": {
       "value": 327,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 438697,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 440778,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Utilizzi:impastare, mescolare, sbattere.",
@@ -208,6 +224,12 @@
       "Peso:10,6 kg.",
       "Potenza:300 Watt.",
       "Materiale:Acciaio inox, metallo."
+    ],
+    "priceHistory": [
+      {
+        "value": 327,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -217,17 +239,11 @@
     "brand": "Kenwood",
     "model": "FDP65590SI",
     "image": "https://m.media-amazon.com/images/I/41RCRUtUFBL._SL500_.jpg",
-    "price": {
-      "value": 105.24,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 770,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 771,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MULTIPRO EXPRESS Prepara piatti freschi e gustosi in pochi secondi. MultiPro Express rende il cibo fatto in casa facile e veloce",
@@ -247,14 +263,14 @@
     "price": {
       "value": 349,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 13477,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 13481,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "✅Potenza Totale: 1700 W (700 W motore + 1000 W elemento riscaldante)",
@@ -262,6 +278,12 @@
       "✅Giri al minuto (RPM): velocità 1 – 60 giri, velocità 2 – 120 giri, velocità 3 – 250 giri, velocità 4 – 500 giri, velocità 5 – 1000 giri, velocità 6 – 2200 giri, velocità 7 – 3500 giri, velocità 8 – 4800 giri, velocità 9 – 6000 giri, velocità 10 – 7000 giri",
       "✅Controllo della temperatura: da 37°C a 180°C",
       "✅Capacità della caraffa: 3 litri (riscaldamento e miscelazione), 4,7 litri (massimo)"
+    ],
+    "priceHistory": [
+      {
+        "value": 349,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -272,7 +294,7 @@
     "price": {
       "value": 70.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -305,15 +327,15 @@
     "priceHistory": [
       {
         "value": 70.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "MCM3100W",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 3022,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 3026,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -326,14 +348,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 6644,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 6649,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "EASY FORCE è un robot da cucina con 6 accessori indispensabili che offre 25 diverse funzioni tra cui affettare, sminuzzare, grattugiare, tritare, impastare, frullare, emulsionare e altro ancora",
@@ -341,7 +363,17 @@
       "FRULLATORE PER INFINITE OPZIONI un pacchetto culinario completo che offre infinite possibilità con un accessorio frullatore da 1,8 L per frullati, smoothie, cocktail analcolici, zuppe. Il robot da cucina è facile da usare, con impostazioni di velocità su ciascun accessorio",
       "DESIGN COMPATTO il design affusolato offre un elettrodomestico compatto facile da riporre in cucine di tutte le dimensioni, senza compromettere le prestazioni",
       "PULIZIA progettato per un uso frequente e una pulizia senza problemi, scopri un robot da cucina lavabile in lavastoviglie (esclusa la base dell'apparecchio) per un'eccezionale comodità quotidiana"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 74.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08WWP2ZH6",
@@ -353,14 +385,14 @@
     "price": {
       "value": 120,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 8219,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 8225,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Materiali: Struttura in plastica con lama PowelixLife per il taglio di vari tipi di ingredienti e tre dischi reversibili in acciaio inossidabile per grattugiare",
@@ -368,7 +400,17 @@
       "Funzionalità: Esegue 31 funzioni tra cui affettare, sminuzzare, impastare, mescolare, grattugiare, tritare ed emulsionare grazie a 10 accessori inclusi nella confezione",
       "Specifiche Tecniche: Motore da 1000W, recipiente principale da 3L, recipiente frullatore da 2L, dimensioni 28x23x40 cm, peso 6,53 kg, 6 velocità con funzione impulsi",
       "Manutenzione: Lavaggio a mano consigliato per gli accessori; il prodotto non è compatibile con il lavaggio in lavastoviglie secondo le istruzioni del produttore"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 120,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 209.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07HPRQJL1",
@@ -378,7 +420,7 @@
     "price": {
       "value": 248.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -411,15 +453,15 @@
     "priceHistory": [
       {
         "value": 248.97,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "MC812M844",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 10741,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 10744,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -432,14 +474,14 @@
     "price": {
       "value": 111.04,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 8247,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 8252,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SOLUZIONE UNICA: crea gustosi piatti con questo robot da cucina con una struttura compatta in metallo e finitura in colore silver; facile da utilizzare",
@@ -447,7 +489,17 @@
       "VERSATILE: il potente motore da 800W con due diverse velocità 2 di lavorazione piu' la funzione Pulse, vi offriranno il controllo totale, per raggiungere i risultati desiderati in ogni occasione",
       "COMPATTO: il Multipro Compact FDM301SS include una ciotola in plastica da 2.1 litri ottimale per le piccole quantità. Sia la ciotola che il frullatore si collegano alla stessa base, risparmiando spazio sul piano di lavoro",
       "ACCESSORI INCLUSI: gruppo lame in acciaio inox, lama impastatrice, spatola, 3 dischi in acciaio inox per tritare le erbe, noci e formaggio, sbattitore a doppia frusta a filo in metallo, spremiagrumi con cono staccabile e frullatore in plastica da 1.2 L"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 111.04,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 141.68,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F4X1HRJH",
@@ -459,14 +511,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 24633,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 24647,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Robot da Cucina Multifunzione: Domina quasi ogni preparazione senza sforzo con questo gioiello versatile. Affetta, taglia, grattugia (fino e grosso), mescola, impasta alla perfezione e estrae succhi da frutta fresca – tutto in un unico elettrodomestico. Basta affollare il piano cottura: prepara il succo della colazione in un attimo, impasta il pane della domenica o trita montagne di verdure per il pranzo in famiglia. Risultati perfetti senza complicazioni, per semplificarti la vita in cucina. Più creatività, meno fatica!",
@@ -474,6 +526,12 @@
       "Sicurezza e Pulizia Lampo: Il doppio blocco di sicurezza si attiva solo con ciotola e coperchio correttamente inseriti, mentre i piedini antiscivolo garantiscono stabilità assoluta – niente cadute o fuoriuscite. Tutti i componenti removibili sono in materiali atossici e BPA-free. Pulire è un gioco da ragazzi: basta mettere gli accessori lavabili in lavastoviglie o usare una spazzola. Meno tempo a strofinare, più tempo per cucinare!",
       "Capacità Familiare e Tramoggia Intelligente: Perfetto per famiglie dinamiche, offre una ciotola capiente da 3.2L senza BPA e un frullatore da 1.5L – ideale per gestire il pranzo domenicale o sessioni di pasticceria. La tramoggia 2-in-1 ingegnosa accetta interi blocchi di formaggio ed erbe fini come il prezzemolo, riducendo i tempi di preparazione. Le tacche di misurazione assicurano dosi precise, mentre tutti i componenti BPA-free garantiscono sicurezza alimentare.",
       "Design Ricercato e Kit Completo: Rinnova la tua cucina con la finitura nera elegante di TopStrong – si adatta a qualsiasi stile. Questo concentrato di potenza include tutto il necessario: ciotola 3.2L, frullatore 1.5L, 2 dischi affettatutto, tagliapatate, frusta, gancio impasta, lama trita, spatola, coperchio per granaglie e guida multilingue. Che tu prepari succhi freschi, impasti la pizza o triti verdure in quantità, semplifica ogni operazione senza sforzo. L’upgrade intelligente per una cucina efficiente e raffinata."
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -486,14 +544,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 41653,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 41714,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Robot da cucina 6 in 1: La grande potenza del robot da cucina 6 in 1 da 900 W è perfetta per la maggior parte delle vostre esigenze di preparazione dei cibi, progettato per tritare, affettare, sminuzzare, mescolare e impastare, il robot da cucina multifunzione offre una gamma di funzioni versatili per soddisfare le vostre esigenze quotidiane in cucina, adatto anche per la preparazione di alimenti nutrienti per bambini, la ciotola e gli accessori sono facili da pulire con la spazzola bonus, lavabile in lavastoviglie libera le mani da compiti impegnativi",
@@ -501,7 +559,17 @@
       "Impostazione a 3 velocità e impulso: Il design del TopStrong robot da cucina è dotato di 3 velocità più l'impulso per consentire di lavorare diversi ingredienti, di tritare gli ingredienti in pezzi più grandi con l'impostazione della velocità più bassa o di frullare zuppe o salse lisce e cremose con l'alta velocità, il semplice interruttore rotante è facile da controllare, i pannelli in acciaio inossidabile e il corpo principale del food processor nero aggiungono eleganza alla vostra cucina",
       "Vasca da 2L & Large Feed Ports: Ciotola di miscelazione da 2 litri, dimensione ideale per la maggior parte delle famiglie, realizzata in plastica di alta qualità e priva di BPA, garantisce un uso sicuro e salutare per le attività quotidiane in cucina, ampio scivolo di alimentazione che consente di lavorare ingredienti come verdure, frutta, carne e peperoni per ridurre il pre-taglio, facile stoccaggio degli accessori nella ciotola di miscelazione per mantenere l'armadio in ordine",
       "Protezione a doppio blocco: Il robot da cucina full-size con design a doppio blocco garantisce la sicurezza durante l'uso, situato nel coperchio della ciotola e nella base, Assicurarsi che la ciotola di miscelazione e il coperchio siano bloccati in posizione prima di iniziare, Con 4 piedini di aspirazione antiscivolo e un forte peso alla base per mantenere il robot da cucina multiPro stabile durante il funzionamento, per la massima sicurezza"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FLF5LQVQ",
@@ -513,14 +581,14 @@
     "price": {
       "value": 43.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 12359,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 12362,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "STRUMENTI DI PREPARAZIONE TUTTO-IN-UNO: Include una lama in acciaio inox per tritare, un disco reversibile per grattugiare e una lama per montare - ti offre la flessibilità di tritare, grattugiare, frullare e montare con un unico apparecchio compatto.",
@@ -528,7 +596,17 @@
       "UNO STRUMENTO POTENTE PER UNA PREPARAZIONE SENZA SFORZO E RISULTATI DELIZIOSI : Dal tritare e grattugiare al montare, frullare ed emulsionare, è il tuo compagno tutto-in-uno in cucina. Che tu stia preparando hummus cremoso, salsa piccante o panna montata soffice, rende tutto più semplice, fresco e gustoso rispetto ai prodotti confezionati.",
       "PREPARAZIONE CON UN SOLO TOCCO : Il funzionamento semplice one-touch e il controllo preciso a impulsi ti danno il pieno comando su consistenza e texture. Nessuna impostazione complicata, solo risultati rapidi e affidabili ogni volta.\"",
       "SISTEMA BLADELOCK PER UNA GESTIONE PIÙ SICURA: Mantiene la lama bloccata durante la lavorazione e il versamento - aiutando a prevenire fuoriuscite, scivolamenti e incidenti.\""
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 43.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HF8NT4DM",
@@ -540,14 +618,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:37.506Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 4007,
-      "checkedAt": "2026-12-30T12:19:37.506Z"
+      "salesRank": 4012,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "POTENTE MOTORE DA 800 WATT: per lavorare con semplicità gli ingredienti difficicili.",
@@ -555,7 +633,17 @@
       "DESIGN SALVASPAZIO: grazie alla capiente ciotola da 2,3 L puoi risparmare spazio riponendo gli accessori al suo interno.",
       "PULIZIA SEMPLICE: parti e accessori lavabili in lavastoviglie per risparmiare tempo prezioso.",
       "MADE IN EUROPE: prodotto progettato e prodotto negli stabilimenti europei secondo standard di altissima qualità."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0859ZJVDH",
@@ -565,7 +653,7 @@
     "price": {
       "value": 329.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -594,7 +682,7 @@
     "priceHistory": [
       {
         "value": 329.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -604,9 +692,9 @@
     "title": "BLACK+DECKER FP4200BC - Robot da cucina 3 in 1, per 8 tazze",
     "brand": "Black+Decker",
     "price": {
-      "value": 193.49,
+      "value": 206.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -625,8 +713,8 @@
     ],
     "priceHistory": [
       {
-        "value": 193.49,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 206.43,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -665,13 +753,13 @@
     "price": {
       "value": 89.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 89.87,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -683,7 +771,7 @@
     "price": {
       "value": 183.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -703,7 +791,7 @@
     "priceHistory": [
       {
         "value": 183.7,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -776,6 +864,18 @@
       "Robot da cucina con POTENTE MOTORE DA 850 WATT: il potente motore aziona le lame per tritare, affettare, grattugiare e sminuzzare gli ingredienti in pochi secondi",
       "TECNOLOGIA AUTO-IQ: la tecnologia Auto-iQ si occupai di tutto: il robot da cucina lavora gli ingredienti in pochi secondi con sequenze di miscelazione, pause e impulsi mirati",
       "INCLUDE: unità principale, ciotola, coperchio e pressino dello scivolo di alimentazione, lama da taglio, lama da impasto, disco per affettare/grattugiare reversibile, mandrino e ricettario. Dimensioni: H: xx cm L: xx cm P: xx cm. Peso: xx kg. Colore: Verde Salvia"
+    ],
+    "price": {
+      "value": 119.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

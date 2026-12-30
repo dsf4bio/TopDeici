@@ -9,14 +9,14 @@
     "price": {
       "value": 30.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 61,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Misurazioni affidabili: Con la macchina pressione da braccio OMRON, ottieni misurazioni affidabili con un solo tocco, è ideale per un monitoraggio e uso quotidiano",
@@ -24,6 +24,12 @@
       "Rilevamento movimento corporeo: Con il rilevamento del movimento corporeo, la macchinetta pressione clinicamente testata assicura delle ,avvisa se l’utente si muove durante la rilevazione",
       "Rilevamento irregolarità battito: La misura pressione da braccio rileva le irregolarità nel battito e la pressione alta se il valore supera il livello raccomandata, avvisandoti in caso di anomalie",
       "Indicatore di pressione alta: Misura pressione con indicatore pressione alta, capacità di memoria per 30 misurazioni e compatibilità con bracciali da 17-22 cm e 22-42 cm, guida al posizionamento"
+    ],
+    "priceHistory": [
+      {
+        "value": 30.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -36,13 +42,13 @@
     "price": {
       "value": 49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il misuratore automatico della pressione arteriosa con bracciale Medium (22-32 cm) può memorizzare fino a 30 letture",
@@ -50,6 +56,12 @@
       "Tre indicatori: OMRON M2 consente di visualizzare una guida all’avvolgimento del bracciale per un posizionamento corretto dello stesso durante la misurazione. Inoltre, presenta un indicatore di pressione alta e di battito cardiaco irregolare",
       "Compatibile con i bracciali OMRON Small (17-22 cm) e Easy Cuff (22-42 cm)",
       "Contenuto della confezione: 1 misuratore di pressione arteriosa da braccio OMRON M2, bracciale Medium (22-32 cm), 4 batterie AA, custodia e manuale di istruzioni"
+    ],
+    "priceHistory": [
+      {
+        "value": 49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -61,7 +73,7 @@
     "price": {
       "value": 48.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -91,7 +103,7 @@
     "priceHistory": [
       {
         "value": 48.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -105,14 +117,14 @@
     "price": {
       "value": 32.73,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1107,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "salesRank": 1108,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Convalidato clinicamente secondo il protocollo internazionale ESH 2010",
@@ -120,6 +132,12 @@
       "Indicatore del livello di pressione sanguigna",
       "Rilevatore del battito cardiaco irregolare",
       "Polsino largo (M-L) 22-42 cm"
+    ],
+    "priceHistory": [
+      {
+        "value": 32.73,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -129,16 +147,16 @@
     "brand": "A&D Medical",
     "image": "https://m.media-amazon.com/images/I/31s+FvjK+sL._SL500_.jpg",
     "price": {
-      "value": 58.45,
+      "value": 63.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 186762,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "salesRank": 187096,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Memoria fino a 30 misurazioni, custodia protettiva",
@@ -146,6 +164,12 @@
       "Validato clinicamente: il prodotto ha passato rigorosi test condotti da importanti organizzazioni sanitarie",
       "Il pulsossimetro è un dispositivo non invasivo destinato a controllare la saturazione di ossigeno dell'emoglobina arteriosa (SpO2) e la frequenza cardiaca",
       "SPO2 e visualizzazione della frequenza cardiaca, visualizzazione del grafico a barre"
+    ],
+    "priceHistory": [
+      {
+        "value": 63.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -157,7 +181,7 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -189,7 +213,7 @@
     "priceHistory": [
       {
         "value": 84.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "HEM-7196T1-FLEO",
@@ -197,7 +221,7 @@
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 61,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -209,7 +233,7 @@
     "price": {
       "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -241,7 +265,7 @@
     "priceHistory": [
       {
         "value": 44.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "HEM-7188T1-LEO",
@@ -249,7 +273,7 @@
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 61,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -261,7 +285,7 @@
     "price": {
       "value": 40.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -293,7 +317,7 @@
     "priceHistory": [
       {
         "value": 40.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "02022525000000",
@@ -301,7 +325,7 @@
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 2195,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -314,14 +338,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 1843,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Alta precisione e affidabilità] Runstar ha raccolto dati clinici da decine di migliaia di pazienti ipertesi e ha condotto decenni di attente ricerche. Utilizzando sensori avanzati e algoritmi esclusivi, il Misuratore di Pressione Sanguigna Runstar può adattarsi meglio a molte persone e fornire risultati di misurazione ad altissima precisione entro 30 secondi",
@@ -329,7 +353,17 @@
       "[Dati chiari, per gli anziani] Il Misuratore di Pressione Sanguigna da Braccio Runstar è facile da usare per gli anziani, dotato di un ampio display LCD da 4,2\" dal design ergonomico, inclinato di 30° per una facile visualizzazione, con retroilluminazione soffusa e caratteri grandi per una chiara leggibilità",
       "[Comfort universale con gonfiaggio intelligente] Il bracciale è progettato per essere morbido e confortevole, misura 8,6 x 16,5 pollici per adattarsi a diverse dimensioni del braccio. Può essere indossato facilmente con una mano e rimane saldamente in posizione senza scivolare. Il Misuratore di Pressione Runstar include un sensore di rilevamento del bracciale che avvisa sul display se il bracciale non è indossato correttamente o è troppo largo",
       "[Un monitor, due cuori] Il Misuratore di Pressione Sanguigna Runstar è perfetto per l'uso domestico. Supporta 2 utenti e salva 99 misurazioni con data e ora per ogni utente nella sua memoria interna. Questo ti permette di monitorare facilmente la tua pressione sanguigna e il tuo stato di salute. Diamo priorità alla nostra SALUTE e a quella dei nostri cari!"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 53.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B008KWO3Q2",
@@ -340,7 +374,7 @@
     "price": {
       "value": 38.04,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -370,7 +404,7 @@
     "priceHistory": [
       {
         "value": 38.04,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -384,14 +418,14 @@
     "price": {
       "value": 135.91,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 192465,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "salesRank": 192799,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Lo sfigmomanometro boso medicus family offre due memorie separate per 30 misurazioni l’una e consente così un monitoraggio ottimale della pressione per una famiglia di due persone.",
@@ -399,6 +433,12 @@
       "Sfigmomanometro per braccio con grande display con 3 valori visualizzati, profilo 14 giorni e scala di valutazione secondo l’OMS / elevata precisione e rilevazione aritmia.",
       "Il dispositivo viene fornito con un manicotto universale (22-42 cm), è tuttavia combinabile anche con altri manicotti / con possibilità di collegare un alimentatore.",
       "Contenuto della confezione: 1 x sfigmomanometro da braccio boso / con 2 slot di archiviazione, con manicotto universale per braccio, diario della pressione sanguigna, batterie, custodia e istruzioni (lingua italiana non garantita)."
+    ],
+    "priceHistory": [
+      {
+        "value": 135.91,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -410,7 +450,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -442,15 +482,15 @@
     "priceHistory": [
       {
         "value": 69.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "HEM-7196-FLEO",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 2238,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "salesRank": 2239,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -462,7 +502,7 @@
     "price": {
       "value": 112.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -494,14 +534,14 @@
     "priceHistory": [
       {
         "value": 112.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "HEM-7600T-E",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -514,14 +554,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 1510,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MONITORAGGIO SEMPLICE DELLA PRESSIONE ARTERIA: progettato per un uso domestico intuitivo; basta avvolgere il bracciale, premere il pulsante e visualizzare i risultati",
@@ -529,6 +569,12 @@
       "BRACCIALE CON VESTIBILITÀ CONFORTEVOLE 22-42 CM: bracciale progettato per un'applicazione confortevole e il monitoraggio quotidiano della pressione arteriosa. Adatto a un vasta gamma di circonferenze del braccio degli adulti",
       "RILEVAMENTO DEL BATTITO CARDIACO IRREGOLARE: ti avvisa quando viene rilevato un battito cardiaco irregolare durante la misura pressione, aiutandoti a rimanere informato sulla salute del cuore",
       "IDEALE PER L'USO QUOTIDIANO: il funzionamento semplice e la facile lettura dei risultati lo rendono adatto per il monitoraggio regolare della pressione arteriosa a casa. Con una garanzia di 5 anni, l'X1 EasyFit è progettato per un monitoraggio affidabile della pressione arteriosa a casa e per un uso a lungo termine"
+    ],
+    "priceHistory": [
+      {
+        "value": 26.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -540,14 +586,14 @@
     "price": {
       "value": 42.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 2697,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MONITORAGGIO ACCURATO DELLA SALUTE: Questo misuratore di pressione da braccio ti offre un controllo preciso della pressione arteriosa e della frequenza cardiaca, aiutandoti a monitorare costantemente la tua salute con comodità. Basta posizionare il dispositivo, avviare la misurazione e ricevere risultati di precisione clinica immediatamente. E’ dotato inoltre di un sistema automatico per la rilevazione dei battiti irregolari (IHB) durante la misurazione.",
@@ -555,7 +601,17 @@
       "CONDIVISIONE DATI CON IL TUO MEDICO: La possibilità di salvare e analizzare facilmente le tue misurazioni ti aiuta a condividere dati accurati con il tuo medico, facilitando comunicazioni più efficaci. Questa caratteristica diventa essenziale per il management a lungo termine della tua salute cardiovascolare e ti dà la tranquillità di sapere che stai ricevendo cure basate su dati reali.",
       "DESIGN INTUITIVO: Il nostro design elegante e il display di facile lettura rendono l'utilizzo del misuratore di pressione semplice per tutte le età, anche per chi non è abituato ai dispositivi tecnologici. I contorni ergonomici e le istruzioni chiare ti permettono di effettuare misurazioni in pochi secondi, garantendo comfort e precisione, così puoi concentrarti su ciò che conta di più: la tua salute.",
       "DISPOSITIVO CERTIFICATO E DETRAIBILE al 19%: Il misuratore di pressione da braccio ByDoc è un dispositivo medico conforme al Regolamento (UE) 2017/745 (MDR) e corredato di Dichiarazione di Conformità rilasciata dal produttore. È idoneo per la richiesta della detrazione fiscale del 19% come spesa sanitaria, se accompagnato da fattura richiedibile. L’effettiva possibilità di detrarre la spesa dipende dal regime fiscale del singolo cliente. La qualità superiore del dispositivo garantisce lunga durata e ridotta necessità di calibrazioni o sostituzioni nel tempo."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 42.6,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0B4VS7P24",
@@ -567,17 +623,23 @@
     "price": {
       "value": 63.55,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 1889,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Omron M3 Comfort Upper arm Automatic 2 user(s)"
+    ],
+    "priceHistory": [
+      {
+        "value": 63.55,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -590,14 +652,14 @@
     "price": {
       "value": 32.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1988,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "salesRank": 1989,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PRODOTTI DI ALTA QUALITÀ SU CUI SI PUÒ FARE AFFIDAMENTO macchinetta pressione",
@@ -605,7 +667,17 @@
       "DAL MARCHIO PIÙ RACCOMANDATO DAI CARDIOLOGI: RS1 è un misuratore di pressione da polso clinicamente validato, un'alternativa ai misuratori di pressione da braccio",
       "FACILE CONTROLLO DELLA SALUTE CARDIACA: compatto e discreto, il misura pressione RS1 facilita il monitoraggio della pressione sanguigna ovunque si vada, offrendo risultati affidabili e precisi",
       "MISURAZIONE PRATICA DOMESTICA DELLA PRESSIONE: basta indossare la macchina pressione portatile Intelli IT di OMRON e alzare il polso al livello del cuore per una lettura accurata in pochi secondi"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 32.81,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 34.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H1PNH5R9",
@@ -617,14 +689,14 @@
     "price": {
       "value": 29.29,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 6945,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "salesRank": 6951,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Risultati di misurazione precisi: Il misuratore di pressione da braccio utilizza sensori e algoritmi all'avanguardia per garantire valori affidabili con uno scarto di soli ±3 mmHg. Il controllo posizionamento bracciale segnala sul display se il bracciale è indossato correttamente, riducendo gli errori di misurazione. Le aritmie vengono rilevate e visualizzate automaticamente.",
@@ -632,7 +704,17 @@
       "Comodo bracciale XL & guida vocale: Il morbido bracciale (22–42 cm) è adatto a quasi tutti gli utenti. La guida vocale è disponibile in cinque lingue (tedesco, inglese, italiano, francese, spagnolo).",
       "Memoria per 2 utenti per tutta la famiglia: Due profili con 99 memorie ciascuno. Al richiamo, il numero di misurazione, la data e l'ora lampeggiano in sequenza nello stesso punto. Così tu e i tuoi cari monitorate la pressione sanguigna nel tempo.",
       "Alimentazione flessibile per ogni situazione: Con 4 batterie AAA o tramite porta USB-C – questa macchina pressione da braccio è sempre pronta all'uso. Perfetta per l'uso quotidiano a casa, in ufficio o in viaggio."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.29,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 42.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07PBBPZ29",
@@ -642,16 +724,16 @@
     "model": "02021402000000",
     "image": "https://m.media-amazon.com/images/I/41trhkzHdYL._SL500_.jpg",
     "price": {
-      "value": 25.02,
+      "value": 25.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
       "salesRank": 106,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dispositivo completo che offre una pratica esperienza di misurazione della pressione",
@@ -659,6 +741,12 @@
       "Grazie alla comoda borsa di trasporto è pratico da portare sempre con sé",
       "Unisce il misuratore aneroide manuale allo stetoscopio in un’unica soluzione",
       "Include pratica borsa di trasporto, misuratore aneroide manuale e stetoscopio piatto"
+    ],
+    "priceHistory": [
+      {
+        "value": 25.94,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -671,18 +759,28 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 18642,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "salesRank": 18660,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "❤️Alta precisione & Monitoraggio della Frequenza Cardiaca - Lo misuratore di pressione utilizza un nuovo chip e dispone di un algoritmo di media più scientifico integrato. Calcola i dati medi misurando più serie di dati e infine ottiene il valore della pressione sanguigna per evitare deviazioni. Il misuratore pressione da braccio può anche riflettere la salute del corpo in modo più scientifico combinando i valori della frequenza cardiaca e della pressione sanguigna."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 37.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H7SRDQM8",
@@ -694,14 +792,14 @@
     "price": {
       "value": 159.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 5415,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "salesRank": 5418,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PRESSIONE ARTERIOSA ED ECG IN UN UNICO DISPOSITIVO: misura la pressione arteriosa e registra contemporaneamente un ECG a derivazione singola, per una visione più completa della salute cardiovascolare",
@@ -709,6 +807,12 @@
       "RILEVA ALTERAZIONI DEL RITMO CARDIACO: analizza la presenza di fibrillazione atriale (AFib), tachicardia, bradicardia e ritmo sinusale normale",
       "MONITORA E CONDIVIDI I RISULTATI: sincronizza automaticamente le misurazioni con l'app OMRON Connect tramite Bluetooth e consente di condividere facilmente i report con il medico",
       "PROGETTATO PER L'USO QUOTIDIANO: il bracciale Intelli Wrap (22-42 cm) garantisce un'applicazione semplice e misurazioni accurate in qualsiasi posizione attorno alla parte superiore del braccio"
+    ],
+    "priceHistory": [
+      {
+        "value": 159.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -721,14 +825,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:35.160Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 8091,
-      "checkedAt": "2026-12-30T12:29:35.160Z"
+      "salesRank": 8094,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "RILEVAMENTO DOMICILIARE DELLA FIBRILLAZIONE ATRIALE (AFib): La macchina pressione misura l' AFib che si associa a un rischio di ictus e insufficienza cardiaca",
@@ -736,6 +840,12 @@
       "RISULTATI ECG ISTANTANEI E COMPRENSIBILI: Misuratore di pressione da braccio, nessun bisogno di interpretare l’ecg monitor, grazie a un messaggio chiaro che indica l’eventuale rilevamento dell’Afib",
       "MEMORIZZA IN MODO SEMPLICE: Grazie ai valori della pressione arteriosa e degli ECG del sfigmomanometro digitale, puoi condividere i valori con il tuo medico e tenere traccia della tua salute nel tempo",
       "Nota: L’elenco degli smartphone compatibili con l'elettrocardiografo è disponibile sul sito ufficiale del produttore, i dispositivi e i sistemi operativi non elencati nel sito web non sono supportati"
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -747,7 +857,7 @@
     "price": {
       "value": 46.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -775,7 +885,7 @@
     "priceHistory": [
       {
         "value": 46.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -819,7 +929,7 @@
     "price": {
       "value": 21.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -845,12 +955,12 @@
     "priceHistory": [
       {
         "value": 21.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
-      "value": 28.97,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "value": 32.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   }
 ]

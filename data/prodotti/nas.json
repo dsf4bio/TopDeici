@@ -9,19 +9,25 @@
     "price": {
       "value": 184,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 10914,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 10894,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CPU Realtek RTD1619B",
       "Quantità CPU 1",
       "Vani unità: 1"
+    ],
+    "priceHistory": [
+      {
+        "value": 184,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -34,20 +40,30 @@
     "price": {
       "value": 213.83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 5438,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 5435,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Cpu Realtek RTD1619B",
       "Quantità CPU 1",
       "Vani unità: 2"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 213.83,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 231.15,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0B2RN4SJT",
@@ -56,17 +72,11 @@
     "brand": "Synology",
     "model": "DS1522+",
     "image": "https://m.media-amazon.com/images/I/31xM0j-bTfL._SL500_.jpg",
-    "price": {
-      "value": 977.29,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 75064,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 75300,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Data hub versatile per la casa e l'ufficio",
@@ -84,19 +94,25 @@
     "price": {
       "value": 459,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 13970,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 13959,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Cpu Intel Celeron J4125",
       "Quantità CPU 1",
       "Vani unità: 2"
+    ],
+    "priceHistory": [
+      {
+        "value": 459,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -107,16 +123,16 @@
     "model": "DS225+",
     "image": "https://m.media-amazon.com/images/I/21KH+uw1QfL._SL500_.jpg",
     "price": {
-      "value": 419.89,
+      "value": 419.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 2306,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 2311,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DS225+ richiede unità compatibili. Si prega di fare riferimento alla lista di compatibilità Synology",
@@ -124,6 +140,12 @@
       "DDR4 SODIMM non ECC da 2 GB per impostazione predefinita, aggiornabile a 6 GB (2 GB + 4 GB)",
       "Supporta il nuovo modulo di memoria: D4NS01-4G",
       "1 porta LAN RJ-45 integrata da 2,5 GbE e 1 x 1 GbE"
+    ],
+    "priceHistory": [
+      {
+        "value": 419.79,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -136,20 +158,26 @@
     "price": {
       "value": 356.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 24658,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 24672,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Archiviazione dati centralizzata: consolida i tuoi dati con la proprietà dei dati al 100% e l'accesso multi-piattaforma",
       "Condivisione e sincronizzazione facili: condividi file e contenuti multimediali in un attimo e mantieni clienti e collaboratori sulla stessa pagina",
       "Semplice protezione dei dati: backup della libreria multimediale o del repository di documenti aziendali in una varietà di destinazioni",
       "Sorveglianza intelligente: proteggi ciò che conta tenendo d'occhio la tua casa con strumenti di monitoraggio flessibili"
+    ],
+    "priceHistory": [
+      {
+        "value": 356.77,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -162,14 +190,14 @@
     "price": {
       "value": 319.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 10140,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 10131,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Prestazioni potenti: Dotato di un processore quad-core Intel x86 e di 4 GB di RAM, lo storage collegato alla rete F2-425 gestisce senza problemi la transcodifica 4K e il multitasking. La porta da 2,5 GbE garantisce trasferimenti di file ultraveloci e supporta l'accesso simultaneo di più utenti.",
@@ -177,6 +205,12 @@
       "Controllo completo TNAS Mobile: Inizializzazione della configurazione del sistema di archiviazione F2-425 NAS tramite l'app TNAS Mobile senza l'ausilio di un PC. L'app mobile supporta backup automatici di foto e video, oltre alla sincronizzazione locale/remota in tempo reale, il tutto gestito da un unico client.",
       "Ultra-silenzioso e facile da usare: il server NAS F2-425 funziona a soli 19 dB(A), ideale per ambienti silenziosi come le camere da letto. I suoi vassoi per HDD con design Push-Lock senza attrezzi consentono di installare gli HDD in 10 secondi.",
       "Archiviazione e sicurezza massicce: Il NAS a 2 alloggiamenti F2-425 supporta fino a 60 TB di spazio di archiviazione (2 x 30 TB per ciascun alloggiamento), oltre 50 account utente indipendenti e array TRAID flessibili, che consentono di risparmiare il 30% di spazio di archiviazione in più rispetto ai RAID tradizionali, garantendo al contempo la ridondanza dei dati. Il modulo di sicurezza SPC e CloudSync (che supporta Google Drive, OneDrive e Dropbox) garantiscono una protezione dei dati senza preoccupazioni. Inoltre, TerraSync consente la sincronizzazione bidirezionale tra l'F2-425 e i PC/Mac."
+    ],
+    "priceHistory": [
+      {
+        "value": 319.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -189,14 +223,14 @@
     "price": {
       "value": 192,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 13057,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 13035,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dotato di processore quad-core Realtek RTD1619B da 1,7 GHz. Ethernet superveloce da 2,5 Gigabit",
@@ -204,6 +238,12 @@
       "Potente display interno aggiornato, transcodifica fluida dei video in 4K",
       "Supporta Wake on LAN e Wake on WAN",
       "Installazione senza attrezzi"
+    ],
+    "priceHistory": [
+      {
+        "value": 192,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -216,14 +256,14 @@
     "price": {
       "value": 559,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 24845,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 24859,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Processore AMD Ryzen 5 7640HS: il NAS da desktop MINISFORUM N5 Air è alimentato da un processore AMD Ryzen 5 7640HS (6 core, 12 thread, velocità boost fino a 5,0 GHz) e un'unità grafica AMD Radeon 760M (8 core, 2600 MHz). en. en. Supporta l'accesso da più utenti, la riproduzione simultanea dei file e la decodifica audio/video ultraveloce. Dite addio ai flussi di lavoro inefficienti dei metodi di archiviazione tradizionali e optate per una soluzione di gestione dei dati centralizzata che combina memoria centrale, backup automatici, accesso remoto e varie modalità RAID.",
@@ -231,6 +271,12 @@
       "【Opzioni di espansione estese】Il NAS MINISFORUM N5 Air dispone di due slot DDR5-SO-DIMM che offrono un'espansione fino a 96 GB (max.) 48 GB per slot). Offre due porte USB4 che supportano velocità di trasferimento dati fino a 20 Gbit/s. Utilizzate lo slot PCIe x16 per altre espansioni - come le schede di rete ad alta velocità (NIC) o GPU - per realizzare soluzioni di storage con latenza estremamente bassa. Aumenta la velocità di lettura e scrittura senza modifiche al sistema grazie alla funzionalità Plug and Play.",
       "【Tre uscite video 8K】: il MINISFORUM NAS N5 Air estende il tuo spazio di lavoro consentendo di collegare fino a tre monitor contemporaneamente - tramite una porta HDMI (fino a 8K@60Hz/4K@144Hz) e due porte USB4 (fino a 8K@60Hz/4K@144Hz). Aumenta la produttività gestendo più attività e applicazioni su un'area di schermo più ampia.",
       "【Velocità di rete ultra-rapida】: dotato di due porte LAN – 10GbE e 5GbE – l'N5 supporta l'aggregazione Air Link e offre velocità di trasferimento impressionanti fino a 15 Gbit/s. Ideale per la collaborazione in team e l'editing simultaneo di file di grandi dimensioni da parte di più utenti."
+    ],
+    "priceHistory": [
+      {
+        "value": 559,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -242,18 +288,28 @@
     "price": {
       "value": 200.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 30170,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 30438,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "1"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 200.62,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 214.38,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FMJXMVS8",
@@ -265,14 +321,14 @@
     "price": {
       "value": 413.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:35:46.058Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 10140,
-      "checkedAt": "2026-12-30T12:35:46.058Z"
+      "salesRank": 10131,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potente: dotato di un processore quad-core Intel x86 e 4 GB di RAM, lo storage di rete F4-425 gestisce senza sforzo la transcodifica 4K e il multitasking. La porta 2.5GbE garantisce trasferimenti di file ultraveloci e supporta l'accesso simultaneo di più utenti.",
@@ -280,6 +336,16 @@
       "Controllo completo TNAS Mobile: inizializzare la configurazione del vostro storage NAS F4-425 tramite l'App TNAS Mobile senza un PC. L'app mobile supporta backup automatici di foto e video, nonché la sincronizzazione locale/remota in tempo reale, il tutto gestito da un unico client.",
       "Ultra silenzioso e facile da usare: il server NAS F4-425 funziona a soli 22 dB(A), rendendolo ideale per ambienti silenziosi come le camere da letto. Grazie al suo design push-lock senza attrezzi, gli alloggiamenti del disco rigido possono essere installati in soli 10 secondi.",
       "Enorme capacità di archiviazione e sicurezza: il NAS a 4 alloggiamenti F4-425 supporta fino a 120 TB di spazio di archiviazione (4 x 30 TB per alloggiamento), oltre 50 account utente indipendenti e array TRAID flessibili, risparmiando il 30% di spazio di archiviazione in più rispetto ai sistemi RAID tradizionali, garantendo al contempo la ridondanza dei dati. Il modulo di sicurezza SPC e CloudSync (supporta Google Drive, OneDrive, Dropbox) garantiscono una protezione dei dati senza preoccupazioni. Inoltre, TerraSync consente la sincronizzazione bidirezionale tra F4-425 e PC/Mac."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 413.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 459.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   }
 ]

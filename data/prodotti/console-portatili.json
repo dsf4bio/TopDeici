@@ -7,7 +7,7 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -39,7 +39,7 @@
     "priceHistory": [
       {
         "value": 299,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -48,12 +48,6 @@
     "category": "console-portatili",
     "title": "Nintendo - Console Nintendo Switch Lite Blu - schermo LCD 5,5\" - 32GB",
     "brand": "Nintendo",
-    "price": {
-      "value": 219.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.7,
       "count": 9394,
@@ -95,9 +89,9 @@
     "title": "Nintendo Console Switch 2",
     "brand": "Nintendo",
     "price": {
-      "value": 478.5,
+      "value": 481,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -127,8 +121,8 @@
     ],
     "priceHistory": [
       {
-        "value": 478.5,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 481,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -141,14 +135,14 @@
     "price": {
       "value": 442.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:03.905Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 141860,
-      "checkedAt": "2026-12-30T12:27:03.905Z"
+      "salesRank": 142253,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LA POTENZA DEL SNAPDRAGON 8 GEN 2 DI NUOVA GENERAZIONE – Scopri prestazioni da console grazie al potentissimo processore Qualcomm Snapdragon 8 Gen 2 e alla GPU Adreno 740. Potrai scalare senza sforzo titoli impegnativi per PlayStation 2, GameCube e giochi moderni per dispositivi mobili, portandoli a una risoluzione molte volte superiore a quella nativa senza alcuna difficoltà.",
@@ -156,6 +150,12 @@
       "BATTERIA POTENZIATA DA 6.000 mAh E RICARICA RAPIDA – Gioca più a lungo che mai grazie alla potente batteria potenziata da 6.000 mAh, regolata con precisione da un avanzato sistema di gestione dell’alimentazione a livello di sistema. Abbinala alla ricarica rapida per ridurre al minimo i tempi di inattività e prolungare le tue maratone di gioco in mobilità.",
       "WI-FI 7, BLUETOOTH 5.3 E USCITA DISPLAYPORT 4K – Rendi la tua configurazione portatile a prova di futuro con il Wi-Fi 7 a bassissima latenza e il Bluetooth 5.3, per uno streaming dal cloud senza interruzioni e l’accoppiamento wireless delle periferiche. Vuoi un’esperienza su grande schermo? Collega la console alla docking station tramite la porta USB-C per trasmettere immagini nitide in 4K a 60 Hz direttamente al tuo televisore.",
       "JOYSTICK 3D A EFFETTO HALL DI LIVELLO PROFESSIONALE ED ERGONOMIA POTENZIATA – Domina ogni frame grazie ai joystick 3D a effetto Hall progettati con precisione, che garantiscono un'esperienza di gioco senza drift per tutta la vita. Il tutto completato da grilletti L2/R2 completamente analogici, racchiusi in un guscio più ampio ed estremamente ergonomico, con rilievi posteriori sagomati per un comfort duraturo della mano."
+    ],
+    "priceHistory": [
+      {
+        "value": 442.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -167,14 +167,14 @@
     "price": {
       "value": 242.36,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:03.905Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 28274,
-      "checkedAt": "2026-12-30T12:27:03.905Z"
+      "salesRank": 28382,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Schermo da 5,48 pollici: viene fornito con schermo HD, schermo AM OLED da 5,4 pollici, a pixel di 1080 x 1920 per creare uno schermo delicato e confortevole. Utilizzando la tecnologia touch integrata completamente adatta, tocco più sensibile.",
@@ -182,6 +182,12 @@
       "Batteria a lunga durata: dotata di una batteria ai polimeri di litio da 5500 mAh che fornisce fino a 8 ore di utilizzo continuo. Supporta la ricarica da 5 V/2 A, assicurando che il dispositivo sia rapidamente pronto per la prossima sessione di gioco.",
       "Capacità di archiviazione: per riporre la massa, tutto ciò che vuoi. Supporta l'espansione della scheda TF. Da allora, giochi, film, musica, album e altro possono essere facilmente accomodati, portando un'esperienza più ricca.",
       "Multifunzione: bilanciere Hall integrato, sensore giroscopio a sei assi, trigger Hall, ventola ad alta velocità e dissipazione del calore attiva del calore, supporta l'aggiornamento wireless FOTA, accesso a Internet, streaming, schermo di proiezione wireless, supporto USB Type-C 1080p, uscita DisplayPort, motore a vibrazione, cuffie stereo da 3,5 mm, impostazioni di risparmio energetico, controllo della luce del joystick, luminosità del display, ecc."
+    ],
+    "priceHistory": [
+      {
+        "value": 242.36,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -192,21 +198,27 @@
     "model": "RG35XX",
     "image": "https://m.media-amazon.com/images/I/51s4Ou8JlyL._SL500_.jpg",
     "price": {
-      "value": 89.47,
+      "value": 89.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:03.905Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:27:03.905Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "**SCHERMO IPS da 3,5 pollici** Il dispositivo è dotato di uno schermo IPS da 3,5 pollici con un angolo di visione completo e laminazione OCA completa, offrendo una risoluzione nitida di 640 × 480 per un display molto chiaro. Il vetro temperato aggiunge una doppia protezione, rendendolo antigraffio e resistente alle cadute. Ciò migliora l'esperienza di gioco offrendo una migliore protezione degli occhi.",
       "**BATTERIA AD ALTA CAPACITÀ DA 2100 MAH** Dotata di una batteria al litio ad alta capacità integrata da 2100 mAh, la console offre un tempo di standby prolungato e supporta fino a 6 ore di gioco. Supporta anche la ricarica rapida tramite un cavo USB di tipo C, garantendo la possibilità di ricaricare rapidamente e continuare a giocare. Perfetto per fornire intrattenimento e divertimento durante viaggi o lunghi viaggi.",
       "**Chip di aggiornamento** Questa console per videogiochi è alimentata da una CPU quad-core ARM Cortex-A9, una GPU Quad-core PowerVR SGX544MP e 256MB di RAM DDR3. Questi componenti lavorano insieme per eliminare le cadute di fotogrammi, garantendo un funzionamento fluido e fluido dei giochi con immagini migliorate.",
       "**Console di gioco portatile retrò RG35XX** RG35XX è una console di gioco portatile retrò versatile che supporta entrambi gli stili Linux e Garlic. È dotato di uno schermo da 3,5 pollici e viene fornito con una scheda SD da 64 GB precaricata con 6.900 giochi. Inoltre, supporta l'uscita HDMI, consentendo di collegarlo a una TV per un'esperienza di gioco avanzata."
+    ],
+    "priceHistory": [
+      {
+        "value": 89.63,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -218,13 +230,13 @@
     "price": {
       "value": 54.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:03.905Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:27:03.905Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Un regalo di Natale per i giocatori: la console per videogiochi retrò R36S originale presentava numerosi problemi sia a livello software che hardware, tra cui l'impossibilità di salvare i giochi con conseguente perdita dei progressi e pulsanti dorsali ergonomicamente inadatti. Drqzwp ha contattato numerosi fornitori e ha ottimizzato questi aspetti. Testiamo personalmente ogni console portatile che spediamo per assicurarci che sia perfettamente funzionante prima della spedizione. Vogliamo che tuo figlio abbia un compleanno felice e non possiamo permettere che la qualità del prodotto ti lasci con dei rimpianti.",
@@ -232,6 +244,12 @@
       "Pulsanti dorsali ergonomici migliorati: le console portatili drqzwp hanno ottimizzato la forma dei pulsanti dorsali, consentendo di posizionare le dita in una posizione più comoda durante il gioco, con meno oscillazioni e più clic! Ciò ridurrà notevolmente l'affaticamento delle dita durante le lunghe sessioni di gioco.",
       "Oltre 15.000 giochi e supporto per aggiungerne altri: questo console portatili multifunzionale presenta colori vivaci per un appeal estetico, insieme a una vasta libreria di oltre 15.000 giochi e una forte compatibilità. Aggiungi altri giochi preferiti in base alle tue preferenze di gioco per personalizzare davvero la tua console retrò.",
       "Eccellente esperienza di assistenza clienti: il proprietario di Drqzwp si alzerà nel cuore della notte per rispondere ai messaggi, riducendo l'ansia dell'attesa. Se avete domande sulle console di gioco portatili retrò, anche solo per una consulenza, siamo sempre disponibili. Risponderemo onestamente a tutte le vostre domande sul prodotto, anche su alcuni difetti esistenti."
+    ],
+    "priceHistory": [
+      {
+        "value": 54.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -244,21 +262,27 @@
     "price": {
       "value": 75.86,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:27:03.905Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 81116,
-      "checkedAt": "2026-12-30T12:27:03.905Z"
+      "salesRank": 81528,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
-      "Schermo IPS ad alta risoluzione da 4 pollici: questa console retrò è dotata di uno schermo IPS HD da 4 pollici. Grazie alla tecnologia di laminazione OCA, goditi colori vivaci e ampi angoli di visione per un'esperienza di gioco retrò immersiva e un doppio piacere di gioco. Il design che riduce la luce blu protegge i tuoi occhi dall'affaticamento anche durante lunghe ore di gioco. Con una risoluzione di 720 × 720 pixel, lo schermo offre colori vivaci e rappresentazioni dettagliate e dà la",
-      "Chip migliorato: la console portatile XF40H è dotata di un processore RK3326 1,5 GHz 64 bit e di un sistema Linux con un processore ARM Quad-Core Cortex-A35 a 64 bit. Offre un'esperienza di gioco fluida e reattiva con diversi emulatori, gestisce facilmente tutti i tipi di giochi classici e funziona in modo stabile e senza indugio.",
-      "Oltre 18.000 giochi retrò: la console per videogiochi è preinstallata con oltre 18.000 giochi classici e 30 emulatori ed è fornita con una scheda TF da 64 GB. Gioca comodamente senza download o installazioni – nessuna connessione Internet è necessaria. Basta collegarlo al televisore e immergersi nel mondo di oltre 18.000 giochi classici.",
-      "Design portatile e batteria potente: la console di gioco portatile XF40H è sottile e compatta. Con uno spessore di soli 2,2 cm, si adatta perfettamente alla mano. Grazie al suo peso leggero, è ideale per gli spostamenti. La batteria da 4000 mAh offre fino a 10 ore di autonomia, perfetta per i viaggi. Gli altoparlanti integrati offrono un suono di qualità e il jack per cuffie da 3,5 mm consente un'esperienza sonora coinvolgente.",
-      "Regalo ideale: questa console di gioco è splendidamente confezionata ed è perfetta come regalo per i tuoi cari. Risveglia bei ricordi d'infanzia negli adulti delle generazioni 80 e 90 e li aiuta ad alleviare lo stress quotidiano. Questo bastone da gioco è un regalo ideale per un compleanno o qualsiasi altra occasione per bambini e adulti."
+      "Schermo IPS ad alta risoluzione da 4 pollici: questa console retro è dotata di uno schermo IPS HD da 4 pollici. Grazie alla tecnologia di laminazione OCA, goditi colori vivaci e ampi angoli di visione per un'esperienza di gioco retro immersiva e un doppio piacere di gioco. Il design a luce blu ridotta protegge gli occhi dall'affaticamento anche durante lunghe ore di gioco. Con una risoluzione di 720 × 720 pixel, lo schermo offre colori brillanti e rappresentazioni dettagliate.",
+      "Chip migliorato: la console portatile XF40H è dotata di un processore RK3326 a 1,5 GHz a 64 bit e di un sistema Linux con processore ARM a 64 bit Quad-Core Cortex-A35. Offre un'esperienza di gioco fluida e reattiva con diversi emulatori, gestisce facilmente tutti i tipi di giochi classici e funziona in modo stabile e senza ritardi.",
+      "Oltre 18.000 giochi retro: la console per videogiochi è preinstallata con oltre 18.000 giochi classici e 30 emulatori ed è fornita con una scheda TF da 64 GB. Gioca comodamente senza download né installazioni: non è necessaria alcuna connessione Internet. Basta collegarla al televisore e immergersi nel mondo di oltre 18.000 giochi classici.",
+      "Design portatile e batteria potente: la console per giochi portatile XF40H è sottile e compatta. Con uno spessore di soli 2,2 cm, sta perfettamente in mano. Grazie al suo peso leggero, è ideale per gli spostamenti. La batteria da 4000 mAh offre fino a 10 ore di autonomia - Perfetta per i viaggi. Gli altoparlanti integrati offrono un suono di qualità e la presa per le cuffie da 3,5 mm permette un'esperienza sonora immersiva.",
+      "Regalo ideale: questa console per giochi è confezionata magnificamente ed è perfetta come regalo per i tuoi cari. Risveglia bei ricordi d'infanzia negli adulti delle generazioni degli anni '80 e '90 e li aiuta ad alleviare lo stress quotidiano. Questa console è un regalo ideale per un compleanno o qualsiasi altra occasione, sia per bambini che per adulti."
+    ],
+    "priceHistory": [
+      {
+        "value": 75.86,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -276,6 +300,18 @@
     "features": [
       "Nintendo Switch Gioca a casa sulla TV o in viaggio con un vivace schermo OLED da 7 pollici con il sistema Nintendo Switch",
       "Oltre a un nuovo schermo con colori vivaci e contrasto nitido, il modello Nintendo Switch - OLED include un ampio supporto regolabile per angoli di visione più confortevoli"
+    ],
+    "price": {
+      "value": 269,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 269,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {

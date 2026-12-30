@@ -7,7 +7,7 @@
     "price": {
       "value": 88.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -38,19 +38,19 @@
     "priceHistory": [
       {
         "value": 88.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 94,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "IMVS040000DP53DX13",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 2306,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 2313,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -61,7 +61,7 @@
     "price": {
       "value": 74.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -94,19 +94,19 @@
     "priceHistory": [
       {
         "value": 74.69,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 84.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "LO-HUGO I-SIZE BLACK CARBON",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 312,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -117,7 +117,7 @@
     "price": {
       "value": 45.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -148,12 +148,12 @@
     "priceHistory": [
       {
         "value": 45.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 54,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -166,14 +166,14 @@
     "price": {
       "value": 250.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 1501,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 1507,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Seggiolino 2 in 1 stabile e di alta qualità con rivestimento in tessuto mesh altamente traspirante – Lunga durata di utilizzo per bambini di età compresa tra circa 15 mesi e circa 12 anni (9-50 kg)",
@@ -181,7 +181,17 @@
       "Cintura di sicurezza regolabile con una sola mano per un fissaggio senza stress, Schienale regolabile con una sola mano, Circolazione dell'aria altamente traspirante su tutto il perimetro per il massimo comfort anche nei viaggi più lunghi",
       "Certificazione UN R129/04 e i-Size, facile da fissare in auto con ISOFIX e Top Tether, rivestimento sfoderabile - lavabile in lavatrice (30 °C)",
       "Contenuto della fornitura: 1x seggiolino auto CYBEX Gold Pallas G3 i-Size Plus, Dimensioni (LxPxA): 40,5 x 59,5 x 59-81 cm, Peso: 8,9 kg, Colore: Stone Grey"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 250.81,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 289.95,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CKF48WY5",
@@ -191,7 +201,7 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -224,7 +234,7 @@
     "priceHistory": [
       {
         "value": 129.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -236,7 +246,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -269,7 +279,7 @@
     "priceHistory": [
       {
         "value": 99.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -279,9 +289,9 @@
     "title": "Chicco Unico Evo I-Size, Seggiolino Auto 0-36 Kg, omologato ECE R129/03, Isofix Girevole A 360° E Reclinabile, Gruppo 0+/1/2/3 Da 0 A 12 Anni",
     "brand": "Chicco",
     "price": {
-      "value": 192,
+      "value": 190,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -313,20 +323,20 @@
     ],
     "priceHistory": [
       {
-        "value": 192,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 190,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 269,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "06087030950000",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 403,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 406,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -337,7 +347,7 @@
     "price": {
       "value": 157.02,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -357,7 +367,7 @@
     "priceHistory": [
       {
         "value": 157.02,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -369,7 +379,7 @@
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -400,7 +410,7 @@
     "priceHistory": [
       {
         "value": 74.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -414,14 +424,14 @@
     "price": {
       "value": 129.56,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 511,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 515,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "EVOLUTIVO 4-IN-1: Il seggiolino Lionelo Bastiaan i-Size si adatta alle esigenze del tuo bambino, offrendo 4 modalità d'uso, accompagnandolo dalla nascita fino a 12 anni (40-150 cm).",
@@ -429,7 +439,17 @@
       "OPZIONE RIVOLTO ALL'INDIETRO: Per garantire una maggiore protezione nei primi anni di vita del tuo bambino, il seggiolino offre l'opzione di essere rivolto all'indietro.",
       "14 REGOLAZIONI PER COMFORT OTTIMALE: Con 14 diverse opzioni di regolazione, puoi essere certo che il tuo bambino avrà sempre la posizione più comoda e sicura, adattandosi alle sue esigenze man mano che cresce.",
       "GIREVOLE 360° E PROTEZIONE LATERALE: Facilita l'accesso e l'uscita del tuo bambino con la funzione di rotazione completa, mentre la protezione laterale avanzata offre una sicurezza aggiuntiva in caso di collisione."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 129.56,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 139.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C657HYRX",
@@ -439,7 +459,7 @@
     "price": {
       "value": 173,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -470,15 +490,15 @@
     "priceHistory": [
       {
         "value": 173,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "9700414302",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 1047,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 1049,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -491,14 +511,14 @@
     "price": {
       "value": 31.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 4065,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 4072,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il parapioggia ovetto è un pratico accessorio che può essere fissato alla maggior parte dei seggiolini auto del gruppo 0+: il montaggio è rapido e semplice grazie alla fascia elastica che lo fissa facilmente",
@@ -506,7 +526,17 @@
       "Griglie di ventilazione con tessuto a rete integrato su entrambi i lati che assicurano una buona circolazione dell'aria",
       "Nella zona del maniglione è presente una scanalatura sigillata su entrambi i lati con un'ampia fascia elastica per evitare che l'acqua penetri all'interno",
       "Compatibile con tutti i seggiolini auto Gruppo 0+ di Maxi-Cosi ( Cabriofix i-Size, Pebble 360, Pebble S)"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 31.84,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 34.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H715Q46G",
@@ -518,14 +548,14 @@
     "price": {
       "value": 79.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 6323,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 6330,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SEGGIOLINO AUTO 100–150 CM – Conforme alla norma R129 i-Size, per bambini da 3,5 a 12 anni. Il poggiatesta regolabile in 10 posizioni si adatta all’altezza del bambino.",
@@ -533,6 +563,12 @@
       "INSTALLAZIONE FACILE E SICURA – Connettori ISOFIX regolabili con indicatori verdi di corretta installazione; possibilità di montaggio anche con la cintura di sicurezza dell’auto.",
       "VIAGGI COMODI – Seduta ampia e morbida, materiali di alta qualità, rivestimento sfoderabile e lavabile; peso del seggiolino: 6,4 kg.",
       "REGOLAZIONE PRECISA – Dimensioni: 41 × 44 × 61–80 cm, lunghezza seduta 33 cm, larghezza utile 34–35,5 cm"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -545,14 +581,14 @@
     "price": {
       "value": 154.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 592,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 597,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SEGGIOLINO AUTO 0-36 KG: seggiolino auto evolutivo gruppo 0123 per bambini 0-12 anni (40-150 cm) - si utilizza dalla nascita, con il riduttore neonati incluso, in senso contrario di marcia fino a 4 anni oppure in senso di marcia a partire dai 15 mesi",
@@ -560,6 +596,12 @@
       "SEGGIOLINO AUTO GIREVOLE 360: questo seggiolino auto rotante rende semplicissimo passare dalla modalità in senso contrario di marcia a quella in senso di marcia - inoltre, basterà ruotarlo verso la portiera aperta per far salire/scendere il bambino",
       "DOPPIA PROTEZIONE DAGLI IMPATTI LATERALI: le doppie protezioni laterali integrate in combinazione alla possibilità di viaggiare in senso contrario di marcia fino ai 4 anni riducono le lesioni a testa, collo e spalle in caso di impatti laterali",
       "SEGGIOLINO RECLINABILE: questo seggiolino auto isofix 360 offre 6 posizioni di reclinazione, 1 in senso contrario di marcia e 5 in senso di marcia, per garantire il massimo comfort al bambino a qualunque età ed in qualunque senso di marcia"
+    ],
+    "priceHistory": [
+      {
+        "value": 154.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -570,16 +612,16 @@
     "model": "KCCOUP02PNK0000",
     "image": "https://m.media-amazon.com/images/I/41VLbdT-dBL._SL500_.jpg",
     "price": {
-      "value": 55.7,
+      "value": 79.75,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 177,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "FUNZIONALE: seggiolino auto per i bambini di altezza da 76-150 cm (circa 15 mesi fino a 12 anni oppure 9-36 kg). È conforme alla più recente normativa R129 i-Size. Ha superato con esiti positivi tutti i test d’impatto",
@@ -587,6 +629,12 @@
       "CONFORTEVOLE: Il poggiatesta dispone di 11 livelli di regolazione, mentre EASY GROW SYSTEM offre una regolazione integrata del poggiatesta e delle cinture interne. Dotato di un morbido e ampio sedile rivestito con una fodera traspirabile",
       "PRATICO: Il seggiolino dispone di appositi elastici per tenere bloccate le cinture mentre si accomoda il bambino nel seggiolino. E quando arriva il momento per poter utilizzare le cinture di sicurezza dell’auto, puoi ritrarre le cinture interne senza doverle sganciare dal seggiolino",
       "INSERTO MODULARE: il seggiolino è dotato di un morbido e confortevole inserto modulare, lo adatterai facilmente al tuo pargoletto. Puoi usare l’inserto (la parte sotto il sederino) fino a 87 cm di altezza del bambino, oppure fino a 105 (il poggiatesta)."
+    ],
+    "priceHistory": [
+      {
+        "value": 79.75,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -599,14 +647,14 @@
     "price": {
       "value": 147.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 732,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 738,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "➤ Conforme allo standard di sicurezza UE ECE R129 (E4-040413). Adatto a bambini dalla nascita fino a 150 cm (da neonato a 12 anni). Rivolto indietro (40-105 cm); Rivolto in avanti (75-150 cm).",
@@ -614,6 +662,12 @@
       "➤ Adotta il doppio sistema di installazione ISOFIX + Top Tether, facile da collegare all'auto. Rivestimento del sedile sfoderabile e lavabile, facile da pulire.",
       "➤ Poggiatesta regolabile in altezza in 9 posizioni (fino a 20 cm); reclinazione azionabile con una sola mano (1 posizione indietro, 4 posizioni avanti); angolo di reclinazione massimo di 140 gradi.",
       "➤ Il seggiolino è stato sottoposto a test di impatto laterale più approfonditi, riducendo le lesioni a testa, collo e spalle e offrendo la massima protezione al bambino."
+    ],
+    "priceHistory": [
+      {
+        "value": 147.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -626,14 +680,14 @@
     "price": {
       "value": 114.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 744,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 749,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Conforme alla più recente normativa europea sulla sicurezza ECE R129 (I-Size). Oltre ai requisiti normativi obbligatori, il nostro sedile è stato sottoposto a rigorosi crash test interni con criteri di valutazione ancora più severi durante la fase di progettazione del prodotto.",
@@ -641,7 +695,17 @@
       "Dotato di gamba di supporto regolabile, che, in combinazione con il sistema ISOFIX, stabilizza ulteriormente il seggiolino auto, crea una doppia barriera di sicurezza e offre maggiore tranquillità durante ogni viaggio.",
       "Rotazione a 360° senza interruzioni, permette di passare dalla posizione rivolto indietro a quella rivolto in avanti in pochi secondi. Design più ampio e spazioso rispetto ad altri prodotti sul mercato, per un'esperienza d'uso ottimale per il bambino.",
       "Tessuto traspirante, atossico e delicato sulla pelle; poggiatesta regolabile con una sola mano per adattarsi alle diverse fasi di crescita del bambino; ​​8 posizioni di reclinazione (4 all'indietro, 4 in avanti), con un angolo di reclinazione massimo di 140 gradi."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 114.37,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 159.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HDQ1FNWW",
@@ -652,14 +716,14 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 1610,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 1618,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SEGGIOLINO AUTO EVOLUTIVO 40-150 CM - GRUPPO 0+, 1, 2, 3: seggiolino auto per neonati fin dalla nascita in posizione dosso alla marcia con cuscino riduttore e cuscino per neonato (0 - 4 anni) e seggiolino auto per bambini in posizione fronte alla marcia (15 mesi - 12 anni)",
@@ -667,6 +731,12 @@
       "UNA POSIZIONE PROLUNGATA CONTRO IL SENSO DI MARCIA: Ti permette di mantenere il tuo bambino con la schiena alla strada più a lungo, come raccomandato dagli esperti di sicurezza infantile - fino a 105 cm.",
       "SEGGIOLINO AUTO GIREVOLE A 360° : il seggiolino auto Nania girevole a 360° semplifica il passaggio dalla modalità dos alla strada alla modalità fronte strada - ruotate verso lo sportello dell'auto per accedere facilmente al bambino e passate dolcemente alla modalità dos alla strada",
       "Installazione rapida: questo seggiolino auto è dotato di un sistema ISOFIX e TOP TETHER, con degli indicatori per garantire una corretta installazione, migliorando la sicurezza e la stabilità e riducendo al contempo i rischi di errore di fissaggio. SICUREZZA ELETTRONICA: Dotato di un sistema elettronico con indicatore visivo e sonoro di corretta installazione sul Top Tether per un viaggio in tutta tranquillità."
+    ],
+    "priceHistory": [
+      {
+        "value": 119.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -679,14 +749,14 @@
     "price": {
       "value": 77.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1211,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 1215,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Seggiolino auto per bambini da 76 a 150 cm di altezza, da 15 mesi a 12 anni circa.",
@@ -694,6 +764,12 @@
       "Poggiatesta regolabile a più altezze. Utilizzabile nel senso di marcia. Attenzione l'uso nel senso di marcia è consentito a bambini di età superiore ai 15 mesi con altezza superiore a 76 cm.",
       "Da 76 a 105 cm di altezza: imbragatura a 5 punti con protezioni pettorali regolabili, poggiatesta e cinture regolabili simultaneamente con meccanismo ad una mano. Ulteriore protezione Confort Kid Pad per utilizzo da 100 a 150 cm di altezza.",
       "Dotato di riduttore per bambini fino a 87 cm di altezza. Testato a Normativa Europea ECE R129/03"
+    ],
+    "priceHistory": [
+      {
+        "value": 77.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -705,14 +781,14 @@
     "price": {
       "value": 51.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1378,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 1381,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PER BAMBINI DA 4 A 12 ANNI: Un seggiolino auto per bambini da 100 a 150 cm (15 - 36 kg). È installato di fronte alla strada con una cintura per auto. . È possibile rimuovere facilmente lo schienale del seggiolino auto per trasformare il Belem in un alzasedia da macchina senza schienale (Raccomandiamo di mantenere lo schienale il più a lungo possibile per garantire la protezione laterale in caso di urto) Seggiolino auto Non Isofix e non reclinabile",
@@ -720,6 +796,12 @@
       "SICUREZZA: Il seggiolino auto Nania è dotato di sistemi di sicurezza dedicati (SPS) che proteggono il bambino in modo completo. Le SPS o protezioni laterali rinforzate proteggono le spalle e le anche del bambino. Il poggiatesta è regolabile in 9 posizioni, è possibile regolarlo con una sola mano",
       "UNIVERSALE: l'installazione della cintura di sicurezza a 3 punti è rapida e senza problemi. È possibile installare il seggiolino auto in qualsiasi auto",
       "Comodo: il seggiolino per bambini Belem è dotato di una seduta profonda e ampia rivestita in schiuma EPE, che assorbe gli urti e garantisce il comfort di seduta del bambino. Il comfort è assicurato anche da comodi braccioli che mantengono la cintura nella giusta posizione. È inoltre dotato di uno schienale profilato e il rivestimento è rimovibile e lavabile. Seggiolino auto molto leggero 3,4 kg"
+    ],
+    "priceHistory": [
+      {
+        "value": 51.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -731,14 +813,14 @@
     "price": {
       "value": 119,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 1615,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 1623,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "👶 UTILIZZO 40–150 CM (0–12 ANNI) – Seggiolino evolutivo i-Size adatto dalla nascita fino a circa 12 anni, un’unica soluzione per tutte le fasi di crescita",
@@ -746,6 +828,12 @@
       "🛏️ RECLINAZIONE FINO A 140° – 5 posizioni regolabili per massimo comfort durante viaggio e riposo",
       "🔒 MASSIMA SICUREZZA – Sistema ISOFIX + Top Tether con indicatori visivi, cintura a 5 punti per una protezione stabile e sicura",
       "🛡️ PROTEZIONE AVANZATA – Sistema di protezione laterale e poggiatesta con materiali antiurto per testa e collo"
+    ],
+    "priceHistory": [
+      {
+        "value": 119,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -758,14 +846,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 1111,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 1114,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SEGGIOLINO AUTO GRUPPO 2/3: Ride 2-in-1 i-Size è un seggiolino auto per bambini di 100–150 cm (circa 3,5–12 anni) dotato di installazione ISOFIX e schienale rimovibile - si converte in rialzo auto per bambini più grandi(135–150 cm)",
@@ -773,6 +861,12 @@
       "SEGGIOLINO AUTO ISOFIX: questo seggiolino auto 15 36 Kg offre un'installazione sicura grazie ai connettori ISOFIX che garantiscono un ancoraggio stabile e sicuro in auto - l'uso dei connettori ISOFIX è opzionale (si può installare anche con cintura)",
       "FACILE DA USARE: il design leggero (3,7 kg) con schienale rimovibile rende facile convertirlo da seggiolino gruppo 2/3 in rialzo auto isofix, permettendoti di passare da un'auto all'altra e riporlo in modo semplice e rapido",
       "COMODO: Ride 2-in-1 i-Size è progettato con una seduta imbottita, tessuti traspiranti in mesh 3D e braccioli per il comfort di ogni giorno e include un portabibite che può essere fissato a entrambi i lati del seggiolino"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -782,17 +876,11 @@
     "brand": "Reecle",
     "model": "C014",
     "image": "https://m.media-amazon.com/images/I/31FQ6-Y4jBL._SL500_.jpg",
-    "price": {
-      "value": 120.83,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 2094,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 2098,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Certificato secondo lo standard ECE R129 (i-Size), adatto a bambini dalla nascita fino a 12 anni (da 40 a 150 cm) per un utilizzo a lungo termine.",
@@ -812,14 +900,14 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:23:23.297Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 3452,
-      "checkedAt": "2026-12-30T12:23:23.297Z"
+      "salesRank": 3456,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Mokita I-Size è il seggiolino Chicco omologato secondo l'ultima normativa ECE R129/03 per il trasporto di bambini di altezza compresa tra 76 e 150 cm utilizzabile a partire dai 15 mesi",
@@ -827,7 +915,17 @@
       "Omologato secondo la normativa ECE R129/03, Makita i-Size rappresenta l'ultima frontiera nel campo della sicurezza in auto. È omologato da 76 cm (15 mesi) fino a 150 cm in senso di marcia con due diverse configurazioni",
       "Schienale reclinabile in 4 differenti posizioni e poggiatesta regolabile in altezza",
       "RIDUTTORE MORBIDO INCLUSO: Il morbido cuscino riduttore accoglie i bambini più piccoli e offre un comfort extra per tutti i viaggi. È omologato per l'uso da 76 cm/15 mesi a 87 cm."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 149,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CWRZDY72",
@@ -837,7 +935,7 @@
     "price": {
       "value": 429,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -870,7 +968,7 @@
     "priceHistory": [
       {
         "value": 429,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   }

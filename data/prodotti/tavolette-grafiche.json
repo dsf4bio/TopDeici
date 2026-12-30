@@ -9,14 +9,14 @@
     "price": {
       "value": 284.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 5796,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 5792,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dimensioni Display Ottimali: Il display da 15,4 pollici bilancia perfettamente portabilità e un ampio spazio di lavoro. Puoi visualizzare l’immagine completa o regolare i dettagli senza dover ingrandire continuamente il canvas.",
@@ -24,7 +24,17 @@
       "Display Simile alla Carta: Lo schermo è anti-riflesso e resistente alle impronte, con risoluzione FHD e copertura gamut colore del 99% sRGB. Grazie al dimming DC, è privo di sfarfallio e protegge i tuoi occhi.",
       "X4 Smart Chip Stylus: La nuova penna magnetica rende il prelievo e la conservazione senza sforzo. Con 16K livelli di pressione, chip intelligente X4 aggiornato e punta a forma di proiettile, porta fluidità, sensibilità e stabilità a un livello superiore.",
       "Connessione Semplice, Creazione Confortevole: Il supporto pieghevole offre un angolo confortevole per creare. Supporta il collegamento diretto ai dispositivi esterni, gestendo facilmente alimentazione, video e trasmissione dati."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 284.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 299.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07R77SNX9",
@@ -36,14 +46,14 @@
     "price": {
       "value": 25.25,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 1157,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 1159,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "(PENNA PASSIVA E AMBIENTE) - È uno stilo senza batteria che adotta la tecnologia passiva più avanzata, senza batteria e senza ricarica. Questa penna ecologica, consente di disegnare e giocare ininterrottamente e costantemente, evitando la bassa potenza che interrompe l'operazione. E viene fornito con 2 tasti rapidi programmabili, l'attivazione con un solo clic ti consente di cambiare costantemente la funzione tra pennello e gomma",
@@ -51,7 +61,17 @@
       "(266 PPS REPORT RATE / 5080LPI RESOLUTION / 10MM PEN HEING READING / 6.5 * 4 POLLICE AREA ATTIVA) - Questa dimensione, è più portatile e leggera, facile da trasportare nella borsa del laptop sul posto di lavoro, a scuola e in viaggio. Ma è anche abbastanza grande per la pittura digitale, la scrittura a mano, i giochi e il design dell'animazione, ecc",
       "(COMPATIBILITÀ con Win 7/8/10 e macOS 10.12 o LATER / MOST di SOFTWARE DI DISEGNO) - Più come Adobe Photoshop, Illustrator, Clip Studio, Lightroom, Sketchbook Pro, Manga Studio, CorelPainter, FireAlpaca, OpenCanvas, Paint Tool Sai2, Krita e così via. Sincronizzazione con l'applicazione per firma DC di Adobe Acrobat Reader, soddisfatta della necessità della firma aziendale digitale",
       "(DISEGNO ANTI-SLIP HUMANIZZATO)- Vengono creati 4 gommini antiscivolo per garantire la stabilità del tablet. Una porta micro USB è disponibile per la connessione al desktop o PC. Con 4 tasti rapidi nella parte superiore della scheda, non è necessario ruotare la tavoletta della penna di 180 ° per l'utilizzo della modalità mano sinistra."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.25,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 29.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07QZJWW3H",
@@ -63,14 +83,14 @@
     "price": {
       "value": 257.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 6521,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 6518,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Acquista una wacom intuos pro (s, m, l e paper edition) entro il 31.01.2020 e wacom ti regala 2 mesi di licenza per adobe premiere rush o per adobe creative cloud photography, che include lightroom e photoshop",
@@ -78,6 +98,12 @@
       "I 6 tasti expresskey regolabili individualmente, abbinati al touch ring personalizzabile e alla superficie multi-touch, offrono un modo particolarmente intuitivo di lavorare e di aumentare la produttività del flusso di lavoro",
       "Requisiti di sistema: porta usb / windows 7 oppure mac os x 10.10 o successivo / bluetooth classic per il collegamento wireless a pc o mac / connessione internet per il download di driver e software",
       "La confezione include: wacom intuos pro s per uso con mano destra e sinistra / penna wacom pro pen 2 senza batteria / portapenna comprensivo di 6 punte standard, 4 punte in feltro / cavo usb / guida rapida"
+    ],
+    "priceHistory": [
+      {
+        "value": 257.69,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -88,16 +114,16 @@
     "model": "4.94927E+12",
     "image": "https://m.media-amazon.com/images/I/517SzgF6LCL._SL500_.jpg",
     "price": {
-      "value": 411.89,
+      "value": 394.28,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 5402,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 5399,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "La creatività è illimitata con Cintiq 16, il display grafico con penna progettato per disegnare e dipingere in modo naturale come su carta: uno strumento creativo per immagini brillanti e nitide",
@@ -105,7 +131,17 @@
       "I piccoli dettagli fanno la differenza, grazie ad una risoluzione grafica Full HD da 1920 x 1080 e ai 16,7 milioni di colori visibili / Angolo di visualizzazione a 176° e spazio di colore 72 Percentuale NTSC",
       "Con il metodo di risonanza magnetica, gli 8192 livelli di pressione e il riconoscimento dell'inclinazione, la Wacom Pro Pen 2 assicura il massimo controllo per un tratto naturale, preciso e veloce",
       "Consegna: Wacom Cintiq 16 e Wacom Pro Pen 2, Portapenna rimovibile, 3 punte di ricambio (standard), Accessorio estrazione punta, Cavo 3 in 1 (1,8 m), Adattatore AC, Cavo di alimentazione, Guida rapida"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 394.28,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 459.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B092VM5CVF",
@@ -117,14 +153,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 2533,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 2539,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ampia compatibilità e connessione stabile: Compatibile con Photoshop, SAI, Painter, Illustrator, Clip Studio, oltre a Word, PowerPoint, OneNote e Jamboard. Supporta Windows, MAC OS X 10.10+, Linux, Chromebook e Android. Connessione USB-C plug-and-play, stabile e senza interruzioni. Ideale per creazione digitale, didattica a distanza, lavoro da remoto e videoconferenze.",
@@ -132,7 +168,17 @@
       "10 tasti di scelta rapida e design compatto: Area di lavoro compatta di 6,3 × 4 pollici con 10 tasti di scelta rapida personalizzabili. L’USB-C rende la connessione semplice e veloce. I cuscinetti antiscivolo sul retro impediscono alla tavoletta di scivolare mentre disegni. Sottile e leggera, si porta ovunque.",
       "Compatibile Android e creazione flessibile: Collega la tavoletta a un tablet o smartphone Android per un’esperienza di disegno flessibile, senza limiti di spazio. Trasforma il tuo dispositivo in una tela digitale con ugee S640—crea ovunque, in qualsiasi momento.",
       "Ideale per la didattica online: Gli insegnanti possono scrivere e annotare direttamente sui documenti e condividere lo schermo in tempo reale per spiegazioni chiare e visive. Gli studenti prendono appunti rapidamente e collaborano con insegnanti e compagni. Plug-and-play, senza configurazione complessa—pronta per tutti."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 33.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B079QBDTDF",
@@ -142,22 +188,32 @@
     "model": "CTL-4100K-N",
     "image": "https://m.media-amazon.com/images/I/312QplXhxpL._SL500_.jpg",
     "price": {
-      "value": 56.99,
+      "value": 57.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 1565,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 1566,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "4.expresskey per accedere a breve comandi",
       "Luci led",
       "I connettori includono usb tipo a (per pc) e micro usb (per il vassoio) tramite il cavo usb in dotazione"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 57.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 60.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09DSVJWH6",
@@ -166,17 +222,11 @@
     "brand": "Wacom",
     "model": "CTL-6100K-A",
     "image": "https://m.media-amazon.com/images/I/31thbfugXIL._SL500_.jpg",
-    "price": {
-      "value": 85.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1565,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 1566,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Scopri nuove possibilità creative con il versatile tablet grafico Intuos dal design piatto e compatto, Smartpad compatto per disegnare, dipingere e elaborare immagini precise",
@@ -196,14 +246,14 @@
     "price": {
       "value": 167.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 8569,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 8560,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Display IPS HD da 11,6 pollici a 1080p: Il tablet grafico con display GAOMON PD1161 è dotato di uno schermo IPS HD 1920×1080, con una gamma di colori del 72% NTSC (100% sRGB) e un’area di lavoro effettiva di 256,32×144,18 mm. Il display di alta qualità garantisce colori vivaci e una resa visiva realistica.",
@@ -211,7 +261,17 @@
       "Riconoscimento dell' inclinazione fino a ±60°: Il GAOMON PD1161 supporta il rilevamento dell' inclinazione della penna fino a ±60 gradi, permettendoti di tracciare linee più naturali e dettagliate a seconda dell' angolo: ogni variazione di pressione viene catturata con precisione.",
       "Penna a pressione passiva AP50 con 8192 livelli: Addio alle batterie, senza necessità di ricarica. La penna del PD1161 offre 8192 livelli di pressione: lo spessore del tratto cambia in modo fluido e naturale in base alla forza applicata. La penna include due tasti personalizzabili, preimpostati come gomma e tasto destro del mouse.",
       "Ampia compatibilità: Ideale per illustrazione, pittura digitale, fotoritocco, schizzi, modellazione 3D, design di giochi e fumetti, ma anche per apporre firme digitali, riconoscimento della scrittura e giochi ritmici. Compatibile con Windows 7/8/8.1/10 e macOS 10.12 o superiore. Supporta la maggior parte dei software di grafica e pittura, tra cui Photoshop, SAI2, Corel Painter, Illustrator, SketchBook Pro, Manga Studio, Krita, Medibang Paint Pro e Paintstorm Studio."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 167.37,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07VKB37HZ",
@@ -223,14 +283,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 5162,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 5159,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "16K livelli di pressione - La penna offre 16384 livelli di pressione e supporta un'inclinazione fino a 60°, garantendo tratti più fluidi e un'esperienza di disegno naturale.",
@@ -238,7 +298,17 @@
       "8 tasti scorciatoia personalizzabili - Ottimizza il tuo flusso di lavoro grazie a 8 pulsanti personalizzabili, migliorando l'efficienza e la produttività.",
       "Ampia compatibilità - Funziona con Windows, macOS, Android 10.0+ (con app dedicata), Chrome OS e Linux, garantendo massima flessibilità.",
       "Connettività Versatile - Connessione plug-and-play tramite interfaccia USB e supporto per dispositivi Android 10.0+ (con l’app \"XPPen tools\") per una mappatura precisa e una connessione stabile."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B078Y9QT8P",
@@ -250,14 +320,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 3441,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 3442,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "8192 livelli di pressione, per permetterti di disegnare in tutta naturalezza. La penna Stylus P01 utilizza la tecnologia free-battery, quindi non dovrai ne' aggiungere batterie, ne' ricaricarla: sara' sempre pronta all'uso e leggera nell'utilizzo",
@@ -265,6 +335,12 @@
       "La velocita' di lettura e' di 266RPS, cio' assicura traduzione instantanea in digitale del movimento della mano sulla tavoletta, esattamente come una tradizionale penna su un foglio cartaceo",
       "Utilissima in ufficio per la firma digitale: le dimensioni consentono uno spazio d'ingombro minimo, il design minimale ed elegante rende una sensazione di alta professionalita'",
       "Compatibile con ambienti Windows e Apple, e con Photoshop, Painter, Illustrator, Clip Studio ecc."
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -277,14 +353,14 @@
     "price": {
       "value": 299.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 7247,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 7238,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "📱 IL PIÙ GRANDE TABLET PREMIUM PORTATILE – CREA OVUNQUE: Goditi la libertà di disegnare, progettare e imparare con il più grande PicassoTab portatile di sempre. L’X14 offre un’ampia superficie di lavoro di alta qualità, rimanendo leggero e facile da trasportare – senza bisogno di computer.",
@@ -292,6 +368,12 @@
       "📚 TUTORIAL ARTIXO – ACCESSO VIP A VITA INCLUSO: Padroneggia l’arte digitale con i tutorial passo dopo passo di Artixo (usa i codici inclusi per attivare l’accesso VIP). Ideale per principianti che desiderano lezioni guidate di disegno, colorazione e animazione.",
       "📱 DISPLAY LAMINATO TIPO CARTA PER UN DISEGNO NATURALE: Lo schermo da 14\" completamente laminato riduce il parallasse e i riflessi, offrendo un’esperienza di disegno fluida, realistica e simile alla carta, con elevata precisione dei tratti.",
       "🚀 HARDWARE POTENTE + KIT COMPLETO DI ACCESSORI + PRONTO PER L’INTRATTENIMENTO: Progettato per alte prestazioni con elaborazione veloce, ampia memoria e un set completo di accessori. Ideale per disegno, giochi, streaming, navigazione e creatività durante tutta la giornata."
+    ],
+    "priceHistory": [
+      {
+        "value": 299.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -304,14 +386,14 @@
     "price": {
       "value": 199.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 11992,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 11969,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "X-Dial & Tasti Scorciatoia: Controlla la tela e lo spessore del tratto scorrendo le due manopole. Premi i tasti scorciatoia personalizzabili per eliminare, annullare e copiare. La tua creazione diventa più produttiva e coinvolgente.",
@@ -319,7 +401,17 @@
       "Display come la carta: Il display offre immagini raffinate e un’eccellente resa cromatica con chiarezza FHD e copertura del gamut cromatico al 99% sRGB. Il vetro AG nano-inciso e il rivestimento AF resistono a riflessi e impronte proteggendo al contempo i tuoi occhi.",
       "Design portatile: Con un peso di soli 719 g e uno schermo da 11,9 pollici, si adatta perfettamente alla tua borsa. È incluso un supporto pieghevole per un utilizzo confortevole durante la creazione e la connessione con un solo cavo rende pratica la creazione all’aperto.",
       "Ampia compatibilità: Collegati senza problemi al tuo computer, tablet Android e smartphone. Compatibile con i principali sistemi e software di arte digitale."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 199.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 209.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F8BC1GN9",
@@ -331,14 +423,14 @@
     "price": {
       "value": 249.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 7690,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 7679,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🎨 TABLET DA DISEGNO INDIPENDENTE DA 12” – SENZA BISOGNO DI COMPUTER: L’A12 offre uno spazio di lavoro più ampio e immersivo per schizzi, pittura, animazione e progetti scolastici, senza bisogno di laptop, cavi o configurazioni.",
@@ -346,6 +438,12 @@
       "📚 TUTORIAL VIP A VITA – MIGLIORA LE TUE ABILITÀ ARTISTICHE: L’upgrade VIP a vita di Artixo offre lezioni strutturate per artisti in crescita. Impara ombreggiatura, proporzioni, colorazione e animazione con esercizi guidati e progressivi.",
       "✨ AMPIO DISPLAY LAMINATO DA 12” + PICASSO PEN 3 PER UN CONTROLLO PRECISO: Il grande schermo laminato riduce il parallasse e migliora la precisione. In combinazione con la Picasso Pen 3 (4096 livelli di pressione + palm rejection), i tuoi tratti risultano fluidi, controllati e naturali.",
       "🚀 PRESTAZIONI POTENTI PER ARTE, STUDIO E MULTITASKING: Con CPU octa-core, 6GB di RAM e 128GB di memoria (espandibile fino a 1TB), l’A12 gestisce senza sforzo app di disegno, studio, streaming e multitasking. Include custodia, guanto, protezione per lo schermo, stilo e caricatore."
+    ],
+    "priceHistory": [
+      {
+        "value": 249.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -358,14 +456,14 @@
     "price": {
       "value": 269.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 29376,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 29646,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Portabilità da 13,3 pollici: Questo dispositivo da 13,3 pollici vanta un elegante Red Dial Quick Keys e 8 tasti di scelta rapida personalizzabili per una portabilità senza pari. Ti consente di creare sulla tua scrivania o ovunque tu voglia.",
@@ -373,6 +471,12 @@
       "Pieno laminato e pellicola antiriflesso: La laminazione completa e il rivestimento antiriflesso riducono lo spazio tra la punta della penna e il display, minimizzando i riflessi per un'espressione creativa ininterrotta.",
       "Chip Smart X3 Pro aggiornato: Alimentato dal Chip Smart X3 Pro, lo stilo X3 Pro Smart presenta una prima mondiale con 16K livelli di pressione, offrendo linee fluide e precise con praticamente nessun ritardo o interruzione.",
       "Incredibilmente versatile: L'Artist 13.3 Pro V2 è compatibile con Windows 7 (o successivi), macOS 10.13 (o successivi), Android (USB3.1 DP1.2), Chrome OS 88 (o successivi) e Linux. Supporta software di arte digitale popolari come Adobe Photoshop, Illustrator, SAI, CDR, GIMP, Krita, MediBang, FireAlpaca, Toonboom, Maya, Blender3D, ecc."
+    ],
+    "priceHistory": [
+      {
+        "value": 269.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -385,14 +489,14 @@
     "price": {
       "value": 144.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 9768,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 9753,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Schermo HD】Non c'è spazio tra il tratto e il cursore e lo schermo utilizza un sensore di pressione ad altissima precisione per garantire precisione del disegno e qualità chiara. La parte posteriore presenta un supporto pieghevole interamente in metallo che inclina il tablet di 19° per una posizione comoda per disegnare facilmente",
@@ -400,6 +504,12 @@
       "【Risposta ad alta velocità】 La tavoletta da disegno utilizza un sensore di livello di pressione 8192, una velocità di risposta rapida di 25 ms e una velocità di lettura della tavoletta da 300 PPS, che rende le linee di disegno più delicate e dettagliate, dandoti una sensazione fluida e naturale durante il disegno ed è facile per operare con il tocco delle dita",
       "【Forte compatibilità】 il tablet viene fornito con un cavo USB 2 in 1, una penna senza batteria, 8 punte per penna, dispositivo per rimuovere la punta della penna, panno per la pulizia, guanti, custodia per tablet e altri pratici accessori. Applicabile ai sistemi Windows e Mac, compatibile con Windows 7 e versioni successive, Mac OS 10.11 e versioni successive. 【Nota】la tavoletta grafica non ha un alimentatore indipendente e non può funzionare in modo indipendente quando non è collegata",
       "【Ampia applicazione】Funziona perfettamente con software artistici come Photoshop, SAI, Clipstudio, Sketchbook, Artrage, CAD, Adobe Illustrator, Painter, Flash, C4D e altri software artistici. Ideale per illustrazioni disegnate a mano, design, giochi di animazione, firme scritte a mano, formazione online, ecc. Ideale per artisti professionisti, designer alle prime armi, insegnanti e hobbisti di tutte le età"
+    ],
+    "priceHistory": [
+      {
+        "value": 144.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -410,16 +520,16 @@
     "model": "CD121FH-BK",
     "image": "https://m.media-amazon.com/images/I/41z+I8zdL8L._SL500_.jpg",
     "price": {
-      "value": 188.99,
+      "value": 209.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 8122,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 8114,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Display 11,9\" FHD con sensazione carta naturale】Risoluzione 1920x1080, full-laminated + vetro AG nano-inciso anti-riflesso e anti-impronta, 99% sRGB, 97% Adobe RGB, colori vividi e Delta E <1.2 per dettagli nitidi.",
@@ -427,6 +537,12 @@
       "【Ghiere X-Dial innovative + tasti scorciatoia】2 ghiere personalizzabili e 8 tasti per undo, zoom, rotazione e comandi rapidi: workflow più efficiente in un solo gesto.",
       "【Connessione con un solo cavo USB-C multifunzione】Portatile e leggero (719 g), supporto pieghevole incluso: ideale per viaggio, studio, scuola o creazione in mobilità.",
       "【Compatibilità totale e accessori completi】Funziona con Windows, macOS, Android, ChromeOS, Linux; include 10 punte ricambio, guanto, panno e software gratuito."
+    ],
+    "priceHistory": [
+      {
+        "value": 209.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -439,14 +555,14 @@
     "price": {
       "value": 34.2,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 2724,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 2729,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Pennino senza batteria PW100: non richiede ricarica o batteria. Non preoccuparti mai di spegnere durante il funzionamento e il disegno. Viene fornito con un portapenne che permette di mettere la penna in verticale o in orizzontale.",
@@ -454,7 +570,17 @@
       "6 tasti di pressione personalizzati: possono essere impostati come strumento di pennello, zoom avanti/indietro, cancellazione, strumento manuale, gomma da cancellare, ecc. A seconda delle preferenze. Contribuiscono a migliorare l'efficacia della creazione.",
       "Area attiva di 6 per 4 pollici: disegna sul tablet e ruotala come una tela, le creazioni che hai fatto appariranno sul tuo PC. È un tablet che può mostrare al grande giorno la tua creatività e i tuoi talenti. Ideale per principianti e studenti di disegno digitale. Supporto per Windows 7/8/8.1/10 e Mac OS X 10.11/10.12 o versioni successive. Compatibile con la maggior parte dei software di pittura come PhotoShop, Illustrator, Sketchbook, Max 3D, Maya, AutoCad, Core",
       "Supporto per Windows/macOS / Android: oltre ai computer che funzionano su Windows e macOS, i dispositivi Android, inclusi telefoni e tablet, sono ora anche compatibili con l'uso di H640P, che faciliterà il lavoro sul disegno tradizionale e la progettazione di software di ogni tipo. ★ Devi solo aggiornare il firmware e quindi acquistare un cavo OTG per connetterti al telefono."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 34.2,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07NY457J4",
@@ -466,14 +592,14 @@
     "price": {
       "value": 26.83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 2724,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 2729,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sistema operativo Android 6.0 supportato: che consente agli utenti di collegare il telefono al tablet con OTG e pertanto offre una portabilità migliore.",
@@ -481,7 +607,17 @@
       "Penna senza batteria PW100 con 8192 livelli di sensibilità alla pressione della penna: consente di eliminare i problemi di carica e offrire un'esperienza più accurata e fluida della penna.",
       "Area di lavoro: l'area di lavoro PC / laptop è di 160 x 102 mm e l'area di lavoro del telefono cellulare / tablet è 102 x 63,8 mm.",
       "Compatibilità con il sistema operativo: Windows 7 o successivo, macOS 10.12 o successivo e Android 6.0 o successivo (supportato OTG)."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 26.83,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 29.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FVLYFFT8",
@@ -493,14 +629,14 @@
     "price": {
       "value": 279.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 11555,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 11536,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Ampio display 14″ Full HD – Goditi più spazio creativo con risoluzione 1920×1080, vetro antiriflesso, parallasse ridotta e copertura del 98 % sRGB. Perfetto per schizzi, disegni, fotoritocco e appunti digitali.",
@@ -508,7 +644,17 @@
       "Sensazione penna-su-carta naturale – La Wacom One Standard Pen offre 4.096 livelli di pressione, ±60° d’inclinazione e tracciamento senza latenza, unita ad un vetro inciso antiriflesso per un’esperienza realistica. Personalizza la penna con cover intercambiabili.",
       "Plug & Play + Software incluso – Collega via USB-C e inizia a creare subito su Windows, macOS o ChromeOS. Include software come CLIP STUDIO PAINT PRO, Foxit PDF Editor, Magma e altri.",
       "Contenuto della confezione – Wacom One 14, Penna Standard, 3 punte di ricambio + estrattore, cavo USB-C, guida rapida & foglio informativo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 279.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 339.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CGHVNJQ9",
@@ -520,14 +666,14 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 30345,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 30613,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "✨16K ultra-sensibile alla pressione✨ La nuova penna digitale con X3 Pro Smart Chip è stata lanciata, dotata di tecnologia di pressione a 16K livelli che aumenta del 100% la potenza di calcolo della pressione. La scrittura risulta più fluida, consentendo una creazione più veloce e una cattura più precisa e delicata delle linee, per una resa di mille dettagli nel mondo dell'arte.",
@@ -535,6 +681,12 @@
       "✨Postura rilassata e naturale✨ Il poggiapolsi X-Edge si integra perfettamente con la tua area di lavoro e ti permette di mantenere una postura naturale e rilassata del polso. Con questo piccolo design, potrai continuare a lavorare per molte ore senza affaticarti.",
       "✨Comoda mini tasteria per la produttività✨ La sua praticità e portabilità ti consentono di accedere facilmente alle funzioni per apportare rapidi cambiamenti. Inoltre, può essere collegata in modo flessibile a Deco Pro (Gen 2) tramite cavo o Bluetooth.Ti informiamo che alcuni modelli di prodotto sono venduti separatamente come \"telecomando wireless di scelta rapida\" e non sono inclusi nella confezione. Ti preghiamo di consultare attentamente le istruzioni per gli accessori prima di acquistare.",
       "✨Connessione wireless e batteria a lunga durata✨ Con Bluetooth 5.0, il dispositivo offre una connessione wireless veloce e stabile, consentendo agli utenti di abbinare contemporaneamente due dispositivi e passare da uno all'altro senza sforzo. La lunga durata della batteria (oltre 10 ore) garantisce che gli utenti possano lavorare continuamente senza preoccuparsi di frequenti ricariche, fornendo così ispirazione senza interruzioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 179.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -547,14 +699,14 @@
     "price": {
       "value": 51.57,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 2724,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 2729,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "💕Collegamento con un Telefono Cellulare Android: Huion HS610 è appositamente progettato per disegnare all'aperto. La tavoletta grafica HS610 supporta la connessione a un telefono cellulare tramite un adattatore. L'adattatore con tecnologia OTG e il funzionamento intuitivo del tablet ti permettono di disegnare sempre e ovunque. （Solo il sistema operativo Android 6.0 o successivo è supportato.）",
@@ -562,7 +714,17 @@
       "💕12 + 16 Tasti di Scelta Rapida Programmabili e un Anello Tattile: il modo di disegnare può essere ottimizzato. Huion HS610 con un anello tattile e 12 (hard) + 16 (soft) tasti di scelta rapida, che possono essere definiti dall'utente come desiderato. È facile semplificare il flusso di lavoro e guadagnare più efficienza.",
       "💕Facile da Trasportare e Area di Lavoro Flessibile - Tutto Dostruito per Soddisfare le Vostre Esigenze. La tavoletta della penna HS610 è fatta di materiali leggeri e durevoli, solo 8mm di spessore e 600g di peso. L'area di lavoro progettata in rapporto aureo assicura una piacevole esperienza di disegno. Inoltre, il design senza cornice non è solo elegante, ma dà anche agli utenti una maggiore flessibilità mentre disegnano.",
       "💕Connessione con Diversi Dispositivi e Compatibilità: Esprimi te stesso liberamente su HS610 che supporta connessioni con diversi dispositivi, tra cui desktop, laptop, tablet Android e telefoni cellulari. Compatibile con Windows 7 o successivo, macOS 10.12 o successivo e Android 6.0 o successivo. usalo con app popolari come Photoshop, Paint Tool Sai, Illustrator, Sketchbook Pro, Medibang Paint Pro e altro!"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 51.57,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BKSZ62FC",
@@ -574,14 +736,14 @@
     "price": {
       "value": 98.41,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:36:00.372Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 4902,
-      "checkedAt": "2026-12-30T12:36:00.372Z"
+      "salesRank": 4900,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Tasti di Gruppo e Scroller】 L'innovativo design dei tasti gruppo e dello scroller della tavoletta grafica Inspiroy 2 L è una novità assoluta nel settore. I tasti di gruppo possono espandere i tasti da otto a ventiquattro, arricchendo in modo significativo le funzioni e semplificando il flusso di lavoro degli utenti. Premendo uno qualsiasi dei tasti di gruppo, si attiva il gruppo di scorciatoie corrispondente.",
@@ -589,6 +751,12 @@
       "【Configurazione dell'area di Lavoro】 La tavoletta artistica H1061P è dotata di un'area di lavoro di 10,5 x 6,56 pollici, che offre all'utente le dimensioni più comode per lavorare, disegnare, fare schizzi e modellare. Inoltre, Inspiroy 2 migliora l'attrito del pannello del 20%. Pertanto, la superficie più ruvida può offrire agli utenti un'esperienza di disegno fantastica e realistica.",
       "【±60° Funzione di Inclinazione】 La tavoletta H1061P è dotata di una funzione di inclinazione di ±60° per fornire linee più fluide e naturali quando si scelgono pennelli diversi, rendendo la creazione più realistica. La sensibilità alla pressione standard di 8192 e la risoluzione della penna di 5080LPI offrono un'esperienza di disegno accurata, stabile e fluida, offrendo un dispositivo professionale e affidabile.",
       "【Ampia Compatibilità】La tavola grafica HUION Inspiroy 2 L è una versione aggiornata di HUION H1060P, che non solo è compatibile con Linux (Ubuntu), Chrome, Mac e Windows, ma supporta anche i sistemi operativi Android e Harmony con l'adattatore OTG incluso, e supporta la maggior parte dei programmi per corsi online e pittura digitale, tra cui Adobe Photoshop, SAI, illustrator, corel draw, corel painter e altri ancora."
+    ],
+    "priceHistory": [
+      {
+        "value": 98.41,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   }
 ]

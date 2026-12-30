@@ -9,14 +9,14 @@
     "price": {
       "value": 30.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 211,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Linee laser verdi luminose e distanza di lavoro di 30 metri】: Il laser a croce verde CMG02 con luce verde è 4 volte più luminoso del rosso. L'intervallo di lavoro di questo laser a linee è fino a 30 metri con un'alta precisione di ±0.3mm/m. Livello di sicurezza - Classe II, potenza in uscita <1mW.",
@@ -24,6 +24,12 @@
       "【Autolivellamento e modalità manuale】: Sbloccare il pendolo, il livellatore a linee si autolivellerà entro 4° (altrimenti il laser continuerà a lampeggiare). Bloccare il pendolo per passare alla modalità manuale e soddisfare le vostre esigenze di allineamento da diverse angolazioni. (Ideale per la costruzione di decorazioni festivaliere)",
       "【Compatto E Pratico, L'Ideale Scelta Per I Cantieri E I Progetti Fai Da Te】Il livellatore laser CM-G02 è compatto, leggero e facile da impugnare. Si tratta di un pratico e leggero strumento laser. Il dispositivo è facile da utilizzare, con un'alta precisione, rendendo la vostra vita e il vostro lavoro più efficienti e rilassati.",
       "【Contenuto della confezione】: 1x Strumento livellatore laser CM-G02, 1x Borsa portatile, 1x Supporto magnetico a forma di L, 1x Cavo Type-C, 1x Manuale dell'utente. In combinazione con l'eccellente servizio di consegna di Amazon, offriamo un servizio clienti di 36 mesi e supporto tecnico a vita. Non esitate a contattarci per eventuali preoccupazioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 30.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -36,16 +42,22 @@
     "price": {
       "value": 1435.28,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Aumenta la produttività con configurazioni veloci, meno parti meccaniche e autolivellante automatico"
+    ],
+    "priceHistory": [
+      {
+        "value": 1435.28,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -56,7 +68,7 @@
     "price": {
       "value": 135.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -89,7 +101,7 @@
     "priceHistory": [
       {
         "value": 135.85,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -103,14 +115,14 @@
     "price": {
       "value": 75.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 1153,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "📏 Misurazione ad Alta Precisione – Sistema Professionale di Allineamento Completo Questa livella laser dispone di 4 piani laser orizzontali con copertura completa a 4×360°, permettendo un allineamento preciso dal pavimento al soffitto e da parete a parete con una sola installazione. La tecnologia laser di classe II garantisce una precisione fino a ±1 mm a 5 m per risultati professionali. Le linee laser verdi ad alta luminosità sono facilmente visibili in ambienti interni e con luce moderata, riducendo errori di misurazione e lavori ripetuti. Ideale per posa di piastrelle, installazione cucine, falegnameria, controsoffitti, pavimenti e ristrutturazioni.",
@@ -118,7 +130,17 @@
       "🔋 Doppia Batteria da 4000mAh – Lunga Autonomia per Lavori Prolungati Dotata di due batterie al litio ricaricabili ad alta capacità da 4000mAh, questa livella laser offre fino a 12 ore di funzionamento continuo. Il sistema a doppia batteria permette una sostituzione rapida, garantendo un lavoro senza interruzioni. Perfetta per ristrutturazioni del bagno, posa di pavimenti, allineamento di più ambienti e lavori professionali di edilizia che richiedono misurazioni precise per tutta la giornata.",
       "🧱 Sistema Treppiede e Supporto Magnetico – Posizionamento Flessibile in Ogni Cantiere Incluso un treppiede in alluminio regolabile da 1 m che garantisce una regolazione stabile dell’altezza per lavori su pareti, soffitti e pavimenti. La potente base magnetica permette un fissaggio sicuro su superfici metalliche, strutture in acciaio o supporti da lavoro. Che si tratti di installare mobili da cucina, posare piastrelle, montare mensole, installare telai delle porte o tracciare linee strutturali, questo sistema offre un utilizzo stabile e senza mani in qualsiasi ambiente.",
       "⚙️ Modalità Autolivellante e Manuale – Controllo Completo per Applicazioni Complesse Passa facilmente dalla modalità autolivellante automatica alla modalità manuale in base alle esigenze del lavoro. In modalità autolivellante, il dispositivo regola automaticamente il fascio laser entro ±3°, garantendo una configurazione rapida e precisa. Se la superficie supera questo intervallo, il laser lampeggia per segnalare un errore. La modalità manuale blocca il fascio laser a qualsiasi angolazione, ideale per scale, soffitti inclinati, lavori sul tetto e installazioni personalizzate che richiedono linee di riferimento fisse."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 75.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0768PD5DR",
@@ -128,7 +150,7 @@
     "price": {
       "value": 336.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -148,15 +170,15 @@
     "priceHistory": [
       {
         "value": 336.5,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "0601063S00",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 15305,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 15306,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -168,13 +190,13 @@
     "price": {
       "value": 165.29,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LIVELLAMENTO IN ORIZZONTALE E VERTICALE: impiego versatile su pavimenti, soffitti e pareti con una linea laser orizzontale e una verticale",
@@ -182,7 +204,17 @@
       "FACILE DA USARE: impiego semplice grazie all'interfaccia e all'interruttore intuitivi a due pulsanti",
       "ELEVATA STABILITÀ: posizionamento assolutamente sicuro su qualsiasi pavimento grazie al robusto design in alluminio.",
       "AMPOLLA CIRCOLARE: funzionalità e precisione grazie all'ampolla circolare"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 165.29,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 166.02,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0D9CYGY7J",
@@ -194,14 +226,14 @@
     "price": {
       "value": 35.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 1082,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "✦ Modalità autolivellante e modalità manuale: il laser a linee incrociate con interruttore a scorrimento che consente di impostare la modalità 2 tipi. Quando funziona in modalità autolivellante, intervallo di livellamento e compensazione: 4 ° ± 1 °, consente l'autolivellamento se inclinato a meno di 4 gradi. In modalità manuale la funzione autolivellante è disattivata e la croce è bloccata per utilizzare il dispositivo da qualsiasi angolazione.",
@@ -209,6 +241,12 @@
       "✦ Livello laser a prova di incidente 1M e funzionamento a mani libere - Classe di protezione IP54 (protezione da schizzi e polvere), custodia antiurto a prova di crash 1M, ideale per lavori in cantiere. È anche possibile collegare il dispositivo con una staffa orientabile magnetica (non inclusa) o utilizzando la filettatura per attacco da treppiede da 1/4 \". Fornire un funzionamento a mani libere.",
       "✦ Laser a linea verde ad alta visibilità e precisione - Potente laser a linee incrociate, le linee laser sono chiare e distinte, proiettano facilmente una linea rossa rossa luminosa su grandangolo per facilitare i lavori di livellamento. Precisione della linea orizzontale: ± 2.5 mm (direzione singola). Precisione delle linee verticali: ± 2.5mm (direzione singola)",
       "✦ Cosa ottieni - 1 * Strumento di livella laser, 1 * Treppiede, 1 * Custodia per il trasporto in tela; 2 batterie AA, 1 * manuale utente."
+    ],
+    "priceHistory": [
+      {
+        "value": 35.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -221,14 +259,14 @@
     "price": {
       "value": 32.29,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 573,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 572,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Livello laser verde a linea incrociata】 Il livello laser autolivellante Nikotek proietterà una linea orizzontale di 110° e una linea verticale di 110° durante il lavoro e dotato di impugnatura morbida, peso leggero e design delle dimensioni di un palmo, facile da trasportare e rettifica resistente alle cadute , resistente alla polvere e all'acqua IP54. Classe laser II, potenza di uscita <1 mW, sicuro da usare.",
@@ -236,7 +274,17 @@
       "【Alto grado di protezione】 Il laser lineare raggiunge il grado di protezione IP54 (impermeabile, antipolvere, antiurto, resistente all'usura, resistente agli urti). L'involucro antiurto durevole e di alta qualità fornisce circa 1 m. protezione anticollisione. È compatto e leggero per una facile presa, ideale per lavori di decorazione domestica fai-da-te.",
       "【Pratico design di montaggio】 Il livello laser può essere montato su un treppiede da 1/4 \"-20 ( incluso) o fissato alla maggior parte delle superfici metalliche utilizzando la staffa magnetica (non inclusa), consente di ruotare il livello laser a 360° grado, proiettare linee in qualsiasi posizione o angolo o regolare l'altezza dal treppiede per soddisfare le vostre esigenze.",
       "【La confezione include】 La confezione include 1* livello laser NK01GT, 1*Treppiede,2 *batterie AA, 1* borsa in tessuto, 1* manuale utente. Ogni livello laser copre 12 mesi di garanzia. Per qualsiasi domanda sul prodotto, non esitate a contattarci."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 32.29,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08T87R8YS",
@@ -248,14 +296,14 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 16188,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Alta visibilità】 La linea laser verde ha 4 volte la luminosità del raggio rosso, che può fornire una distanza di lavoro fino a 30m / 100 piedi, disponibile all'aperto. Livello di sicurezza-Classe II, potenza di uscita <1 mW.",
@@ -263,6 +311,12 @@
       "【Controllo remoto e ricaricabile】Con il telecomando, il tuo lavoro di allineamento diventa semplice e veloce. La ricarica di tipo C ti evita di dover cambiare le batterie.",
       "【Modalità autolivellante e manuale】Premere il pulsante di blocco per sbloccare la posizione per aprire la modalità autolivellante Il pendolo sulla parte superiore sarebbe sbloccato, il livello laser si livella automaticamente a 4° (altrimenti il laser continua a lampeggiare). Premere a lungo il pulsante di accensione per aprire l'interruttore della modalità manuale in modalità manuale, soddisfare le vostre esigenze di allineamento ad angoli diversi.",
       "【Cosa si ottiene 】1x livella laser CM-701, 1x borsa portatile, 1x base magnetica \"L\", 1x mini treppiede, 1x telecomando, 1x piastra bersaglio laser, 1x cavo tipo C, 1x manuale utente con italiano."
+    ],
+    "priceHistory": [
+      {
+        "value": 109.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -273,7 +327,7 @@
     "price": {
       "value": 208.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -304,7 +358,7 @@
     "priceHistory": [
       {
         "value": 208.85,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -318,14 +372,14 @@
     "price": {
       "value": 294.07,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 691415,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 692246,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Feedback LED di allineamento a lunga distanza",
@@ -333,6 +387,12 @@
       "Resistenza agli urti di 1 metro",
       "Audio regolabile: alto, basso, spento",
       "Compatibile con i laser a linea incrociata e a piano Milwaukee"
+    ],
+    "priceHistory": [
+      {
+        "value": 294.07,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -341,9 +401,9 @@
     "title": "Bosch Professional Livella Laser GCL 2-50 G",
     "brand": "Bosch",
     "price": {
-      "value": 264.97,
+      "value": 266.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -362,16 +422,16 @@
     ],
     "priceHistory": [
       {
-        "value": 268.1,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 266.58,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "0601066M01",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 64924,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 65661,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -384,14 +444,14 @@
     "price": {
       "value": 76.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 3071,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 3072,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🏆【Alta Visibilità E Alta Precisione】: La livella laser verde adotta la più recente tecnologia a diodi, 4 volte più luminosa del raggio rosso. Precisione professionale di ±1,5 mm a 7 m e fino a 30 m di raggio di lavoro – per applicazioni su larga scala. Classe II, potenza <1 mW, luminosità regolabile in continuo, per interni ed esterni.",
@@ -399,6 +459,12 @@
       "🔀【Modalità Impulsi Esterna E 3 Metodi Di Controllo】: Sotto il sole intenso attiva la modalità a impulsi – con un ricevitore laser lavori con precisione anche all'aperto. Tripla gestione: Direttamente dallo strumento, con il telecomando in dotazione o tramite APP Bluetooth (Android e iOS), per regolare linee e luminosità a distanza.",
       "💡【Display LED E 2 Batterie 4800 mAh】: Due batterie Li-ion estraibili da 4800 mAh con ricarica universale Type-C: ≥ 30 h con 1 linea, ≥ 17 h con 2, ≥ 12 h con 3 e ≥ 9 h con 4 linee. Il touch screen LED mostra la carica residua in ogni momento.",
       "🎯【Montaggio Versatile & Ampia Applicazione】: Ogni piano laser si attiva singolarmente tramite un pulsante o il telecomando. Grazie al supporto magnetico, al mini treppiede, alla base di sollevamento, alla base rotante 360° e all'adattatore da 3/8'', la livella si fissa su treppiedi, montanti metallici, piastrelle, pareti o soffitti – sostituisce la bolla. Ideale per piastrelle, controsoffitti, cucine, ringhiere e quadri"
+    ],
+    "priceHistory": [
+      {
+        "value": 76.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -411,14 +477,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 3556,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 3557,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🟢 LASER VERDE PER ALLINEAMENTI PRECISI – La livella laser proietta linee verdi ben visibili, offrendo un riferimento chiaro durante le operazioni di allineamento, montaggio e misurazione. Ideale per appendere quadri, installare mensole, posizionare mobili, posare piastrelle e realizzare lavori di ristrutturazione con maggiore precisione e praticità.",
@@ -426,6 +492,12 @@
       "➕ 3 MODALITÀ DI PROIEZIONE E FUNZIONE MANUALE – Seleziona la linea orizzontale, verticale oppure entrambe contemporaneamente per ottenere una proiezione a croce. La modalità manuale permette inoltre di bloccare il pendolo e proiettare linee inclinate, particolarmente utili per scale, corrimano, decorazioni e installazioni personalizzate.",
       "🧲 SUPPORTO MAGNETICO ORIENTABILE A 360° – La staffa magnetica snodabile inclusa consente di posizionare la livella su superfici metalliche ferromagnetiche oppure fissarla a parete mediante gli appositi fori. L'attacco filettato da 1/4\"-20 e l'adattatore incluso offrono ulteriori possibilità di montaggio su treppiedi e supporti compatibili.",
       "🛠️ STRUTTURA ROBUSTA, COMPATTA E MANEGGEVOLE – Il corpo con rivestimento protettivo e angoli rinforzati è progettato per affrontare le esigenze dei lavori quotidiani. Le dimensioni compatte permettono di trasportare facilmente la livella e utilizzarla anche in spazi ridotti, mentre la bolla integrata offre un ulteriore riferimento visivo durante il posizionamento."
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -438,14 +510,14 @@
     "price": {
       "value": 43.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 211,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Linee laser verdi luminose e distanza di lavoro di 30 metri】: Il laser a croce verde CM-G01 con luce verde è 4 volte più luminoso del rosso. L'intervallo di lavoro di questo laser a linee è fino a 30 metri con un'alta precisione di ±0.3mm/m. Livello di sicurezza - Classe II, potenza in uscita <1mW",
@@ -453,6 +525,12 @@
       "【Treppiede da 93 cm per uso domestico】 Il treppiede a livello laser in alluminio è dotato di un attacco filettato da 1/4-20 e una robusta testa girevole a 3 vie che offre un'altezza estensibile da 38 cm a 93 cm per applicazioni a diverse altezze. Dispone di una funzione di rotazione a 90, 180 e 360 ​​gradi che consente movimenti di inclinazione e panoramica in modalità verticale o orizzontale per ottenere qualsiasi angolazione desiderata dall'utente.",
       "【Flessibile Supporto Magnetico】Può essere collegato a più superfici metalliche utilizzando il supporto magnetico e può ruotare liberamente il livello del laser di 360 ° e proiettare una linea trasversale laser verde in qualsiasi posizione o angolo. Lo strumento laser offre anche filettature da 1/4\", 20 per adattarsi a treppiedi standard o supporti per aste laser",
       "【Contenuto della confezione】: 1x Strumento livella laser CM-G01, 1x Treppiede, , 1x Manuale dell'utente, 2* Batteria AA. In combinazione con l'eccellente servizio di consegna di Amazon, offriamo un servizio clienti di 36 mesi e supporto tecnico a vita. Non esitate a contattarci per eventuali preoccupazioni"
+    ],
+    "priceHistory": [
+      {
+        "value": 43.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -465,13 +543,13 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【16 Linee e 4×360° Copertura Totale】 Quattro piani laser (2 orizzontali, 2 verticali) per un allineamento completo a 360°. Il raggio verde è nettamente più luminoso del rosso, garantendo visibilità anche in piena luce: perfetto per pareti, soffitti e posa piastrelle",
@@ -479,6 +557,12 @@
       "【Compatto e Portatile】 Design leggero e maneggevole, facile da trasportare e pronto all'uso. Progettato per spazi ristretti e frequenti cambi di postazione in cantiere",
       "【Robusto e Resistente】 Scocca in ABS anti-urto con rivestimento in gomma TPE antiscivolo. Protegge da urti e usura quotidiana, assicurando massima affidabilità nel tempo",
       "【Contenuto della confezione】 1 × Livella laser a croce, 2 × Batterie, 1 × Telecomando, 1 × Custodia per il trasporto, 1 × Supporto magnetico, 1 × Supporto regolabile in altezza, 1 × Mini treppiede rotante, 1 × Clip di montaggio, 1 × Adattatore, 1 × Piastra in acciaio, 1 × Piastra bersaglio verde, 1 × Caricabatterie, 1 × Manuale d'uso"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -491,14 +575,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 7020,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 7019,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "📏 PRECISIONE PROFESSIONALE ±1mm – Livella laser ad alta precisione con accuratezza di ±1 mm a 10 metri per allineamenti perfetti in lavori di edilizia e montaggio.",
@@ -506,6 +590,12 @@
       "⚖️ SISTEMA AUTOLIVELLANTE INTELLIGENTE – Compensazione automatica fino a 3° per linee orizzontali e verticali sempre perfettamente dritte.",
       "🔋 KIT COMPLETO CON ACCESSORI – Include 2 batterie ricaricabili, treppiede regolabile fino a 1,2 m, supporto rotante, telecomando e valigetta per trasporto sicuro.",
       "🛠️ ROBUSTA E FACILE DA USARE – Design compatto (135 × 105 × 126 mm), modalità manuale e controllo remoto per lavorare comodamente anche in spazi ristretti."
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -518,14 +608,14 @@
     "price": {
       "value": 70.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 9078,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 9081,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Alta Visibilità e Alta Precisione】Il nostro livello laser autolivellante a 360 gradi con 16 linee offre l'ultima tecnologia a diodi, che è 4 volte più luminoso del raggio rosso e una maggiore precisione. Il livello laser autolivellante 4D fornisce una copertura di livellamento completa con una precisione di ±0,8 cm a 2,4 metri e un raggio di lavoro massimo di 30 metri. La luminosità può essere regolata dall'1% al 100%. Livello di sicurezza: classe II, <1 mW di potenza in uscita, adatto per interni ed esterni.",
@@ -533,7 +623,17 @@
       "【Livellamento automatico e modalità manuale】Se l'angolo di inclinazione ≤4°, il livello laser autolivellante a parete si livella automaticamente, altrimenti emetterà un segnale acustico continuo con allarme sonoro. Una volta bloccato il pendolo, tenere premuto il pulsante \"OUTDOOR\" per 3 secondi per attivare la modalità manuale, è possibile proiettare linee laser a qualsiasi angolo. Soddisfa le tue esigenze di allineamento da diverse angolazioni.",
       "【Ampia applicazione】Il livello laser autolivellante a 360 gradi può essere commutato individualmente tramite un pulsante o un telecomando. Il livello laser autolivellante 360 dotato di supporto magnetico, mini treppiede, base di sollevamento e adattatore da 3/8'', che estende l'uso dello strumento. Può essere fissato a treppiedi, piastrelle, adesivi da parete e soffitti.",
       "【Design durevole/lista di imballaggio】IP54 impermeabile/antipolvere per garantire che possiate lavorare normalmente e stabilmente in condizioni di lavoro complesse. 1x Livello Laser 4D 16 Linee, 1x Borsa da Trasporto, 1x Caricatore di Corrente, 1x Attacco a 1/4 \"Tread Mount, 1x Attacco a 5/8-20\" Tread Mount, 1x Piastra da Parete, 1x Manuale Utente, 1x Telecomando, 1x Piastra di Puntamento Verde, 1x Supporto da Parete, 1x Piattaforma Elevatrice, 2x Batterie 4800mAh."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 70.54,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 82.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DCG737T3",
@@ -545,14 +645,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
       "salesRank": 2654,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Livello laser 30M】Livello laser autolivellante Huepar B011G 30M livello laser fai-da-te. Grazie all'avanzata tecnologia tedesca a diodi verdi, sono più luminosi, più precisi e durano più a lungo rispetto ad altri laser di linea. La livella a bolla d'aria proietta una linea orizzontale di 110° e una linea verticale di 110° con una precisione di ±3mm/10m di pollice durante il lavoro. La livella laser a linea incrociata Huepar è un ottimo strumento per il lavoro fai-da-te.",
@@ -560,6 +660,12 @@
       "【Treppiede da 100 cm per uso domestico】 Il treppiede a livello laser in alluminio è dotato di un attacco filettato da 1/4-20 e una robusta testa girevole a 3 vie che offre un'altezza estensibile da 30 cm a 100 cm per applicazioni a diverse altezze. Dispone di una funzione di rotazione a 90, 180 e 360 ​​gradi che consente movimenti di inclinazione e panoramica in modalità verticale o orizzontale per ottenere qualsiasi angolazione desiderata dall'utente.",
       "【Compatto e maneggevole】 Con la sua impugnatura morbida, il peso leggero, il design grande come un palmo e la protezione contro le cadute da un'altezza di 1,2 me un tempo di lavoro di 6 ore, questo è un vero strumento da sogno per gli appassionati del fai da te.",
       "【Facile da usare】 Facile da usare, funzionamento con un solo interruttore. Basta far scorrere il pendolo nella posizione sbloccata e lo strumento proietterà immediatamente una croce laser perfettamente diritta sulla parete. Questo interruttore a scorrimento rende il B011G uno strumento adatto a chiunque, anche a chi non ha molta esperienza nel fai da te."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -572,14 +678,14 @@
     "price": {
       "value": 29.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
       "salesRank": 490,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "INCLINOMETRO DIGITALE 4 LATI CON LASER INTEGRATO: Goniometro Digitale XUNTOP con Laser Elettronico Bidirezionale, Realizzato in Lega di Alluminio Aeronautico. Precisione ±0.1° a 0°/90° e ±0.2° su Altri Angoli, con Funzione di Azzeramento Istantaneo per Confronti Rapidi. Inclinometro Magnetico a 4 Lati Aderisce a Superfici Metalliche Piane o Curve (Tubi, Travi) Senza Scivolamenti",
@@ -587,7 +693,17 @@
       "DESIGN COMPATTO E MULTIFUNZIONALE: Livella a bolla Laser con Inclinometro Digitale Tascabile (6x6x3 cm) con Custodia Antiurto Inclusa. Display Retroilluminato HD Leggibile Sotto il Sole Diretto, Batteria Ricaricabile 340mAh (8h Autonomia) e Ricarica USB-C. Impermeabilità IP54 Resiste a Polvere e Schizzi in Cantieri e Garage",
       "STRUMENTO ESSENZIALE PER PROFESSIONISTI: Angle Finder Laser con Microprocessore ±0.05° di Risoluzione e Inversione Automatica del Display. Misura Inclinazioni di Travi, Scale e Pendenze Idrauliche. Livella Digitale con Inclinometro Perfetta per Natale, Compleanni o la Festa del Papà. Con 12 Mesi di Garanzia e Manuale Italiano. Ideale per Montaggio Mobili, Allestimento Negozi e Progetti Di Ristrutturazione",
       "CAUSE DI ERRORE: Errori di Calibrazione, Quando il Misuratore di Angoli non è Correttamente Calibrato o si Disallinea, Possono Causare Inesattezze. Temperature Estreme, Alta Umidità o Campi Magnetici Vicini Possono Influenzare le Prestazioni del Misuratore di Angoli. Sensori Inesatti o Scarsa Calibrazione dei Sensori Possono Introdurre Errori. Errori di posizionamento, Possono anche Causare Inesattezze. Inoltre, una Batteria Scarica può Portare a Misurazioni Inesatte"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.13,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 30.67,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HH8C4STX",
@@ -599,14 +715,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 8435,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 8436,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Alta Visibilità e Alta Precisione】Grazie alla più recente tecnologia a diodo verde, il fascio è fino a 4 volte più luminoso rispetto al raggio rosso, con una visibilità notevolmente migliorata sia in ambienti interni che esterni. La livella laser autolivellante 4D offre una copertura di livellamento completa con una precisione di ±2,5 mm a 2,5 m e una portata di lavoro fino a 30 m. La luminosità può essere regolata dall'1 % al 100 % in base alle condizioni di luce. Classe di sicurezza II, potenza di uscita inferiore a 1 mW.",
@@ -614,6 +730,12 @@
       "【Autolivellamento e Modalità Manuale】Se l'angolo di inclinazione è pari o inferiore a 3°, la livella laser si autolivella automaticamente. Se l'angolo supera i 3°, il dispositivo emette un segnale acustico continuo per evitare errori di misurazione. Una volta bloccato il pendolo, tenere premuto il pulsante \"OUTDOOR\" per 3 secondi per attivare la modalità manuale, consentendo di proiettare linee laser a qualsiasi angolo e soddisfare ogni esigenza di allineamento.",
       "【Ampia Applicazione】Ogni linea della livella laser 360° autolivellante può essere attivata o disattivata individualmente tramite un pulsante o il telecomando in dotazione, semplificando notevolmente il lavoro nelle diverse fasi del cantiere. Il kit include un supporto magnetico, un mini treppiede, una piattaforma di sollevamento e un adattatore da 3/8\", e può essere fissata a treppiedi, superfici metalliche, supporti da parete e soffitti, moltiplicando gli scenari di utilizzo.",
       "【Design Robusto e Contenuto della Confezione】Con la protezione IP54, la livella laser è resistente all'acqua e alla polvere, garantendo un funzionamento stabile anche in condizioni di lavoro difficili. Contenuto della confezione: 1 × Livella Laser 4D 16 Linee · 1 × Borsa di trasporto · 1 × Caricabatterie · 1 × Adattatore filettato 1/4\" · 1 × Adattatore filettato 5/8\"-20 · 1 × Piastra da parete · 1 × Manuale d'uso · 1 × Telecomando · 1 × Supporto da parete · 1 × Piattaforma di sollevamento · 2 × Batterie 2400 mAh · 1 × Treppiede · 1 × Occhiali protettivi."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -626,14 +748,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 4909,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 4908,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Alta visibilità e alta precisione】 livella laser autolivellante 360 offre la più recente tecnologia a diodi, con una luminosità 4 volte superiore al raggio rosso e una maggiore precisione. La livella laser 4D offre una copertura di livellamento circolare con una precisione di ±1/10 in a 8 piedi e una portata massima di lavoro di 100 piedi. La luminosità può essere regolata dall'1% al 100%. Livello di sicurezza II, potenza di uscita <1mW, adatta per uso interno ed esterno.",
@@ -641,7 +763,17 @@
       "【Autocalibrazione e modalità manuale】Quando l'angolo di inclinazione è≤3°, il livella laser si livella automaticamente, altrimenti emette continuamente un segnale acustico. Una volta bloccato il pendolo, tenere premuto il pulsante ''OUTDOOR'' per 3 secondi per attivare la modalità manuale, è possibile proiettare linee laser a qualsiasi angolo. Soddisfa le vostre esigenze di allineamento da diverse angolazioni.",
       "【Ampia applicazione】La livella laser Blu a 16 linee può essere attivata singolarmente tramite pulsante o telecomando. La livella laser autolivellante 360 è dotata di un supporto magnetico, di un mini treppiede, di una base di sollevamento e di un adattatore da 3/8”, che estende l'uso dello strumento. Può essere fissata a treppiedi, piastrelle del pavimento, adesivi da parete e soffitti.",
       "【Durable Design/Liste d'emballage】IP54 étanche/protégé contre les intempéries pour vous assurer de travailler normalement et de manière stable dans des conditions de travail complexes. 1x livella laser 4D 16 lignes, 1x sac de transport, 1x chargeur, 1x support de bande de roulement 1/4« , 1x support de bande de roulement 5/8-20 », 1x fer mural, 1x manuel d'utilisation, 1x télécommande, 1x plaque cible verte, 1x support mural, 1x plateforme de levage, 2x batteries 2400mAh."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 43.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F215BDYQ",
@@ -653,14 +785,14 @@
     "price": {
       "value": 45.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 5690,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 5691,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Livella Laser Verde ad Alta Precisione】 : HYCHIKA livella laser autolivellante proietta linee laser verdi a croce ultra luminose, con una visibilità fino a 4 volte superiore rispetto ai laser rossi tradizionali. Ideale per un allineamento preciso durante i lavori di fai da te, allestimento pareti, posa di piastrelle, scaffali e quadri.",
@@ -668,6 +800,12 @@
       "【Treppiede Stabile da 65 cm & Rotazione 360°】 : Livella laser con treppiede in alluminio resistente alla corrosione, regolabile in altezza da 30 cm a 65 cm. La testa orientabile (90°, 180°, 360°) consente di regolare perfettamente la posizione del raggio laser all'altezza e angolazione desiderate.",
       "【Attacco Standard 1/4\" & Lunga Autonomia】 : Dotato di filettatura standard da 1/4\" compatibile con il treppiede incluso e con la maggior parte dei supporti magnetici. Alimentato da 2 batterie AA incluse che offrono fino a 8 ore di funzionamento continuo nei tuoi cantieri domestici.",
       "【Design Compatto & Kit Completo Bricolage】 : Strumento di misurazione laser leggero, ergonomico e resistente, perfetto per artigiani e appassionati di bricolage. Contenuto della confezione: 1x Livella Laser a Croce, 1x Treppiede 65cm, 2x Batterie AA, 2x Borse in Tessuto, 1x Manuale d'Uso."
+    ],
+    "priceHistory": [
+      {
+        "value": 45.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -680,14 +818,14 @@
     "price": {
       "value": 34.06,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 2441,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "salesRank": 2440,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "UTENSILE 3-IN-1: combina la funzionalità di una livella a bolla, una livella a linee laser e una livella laser a punti. Proietta linee laser a qualsiasi angolazione (fino a 5 m) o un punto laser (fino a 20 m) con una precisione di ± 0,5 mm/m",
@@ -695,6 +833,12 @@
       "CONFIGURAZIONE VERSATILE DEL PRODOTTO: fissa agevolmente il supporto da parete con pin sulla maggior parte delle pareti.",
       "SOSTENIBILITÀ: questo prodotto è realizzato in maniera sostenibile, maggiori dettagli nelle immagini.",
       "DOTAZIONE: UniversalWallLevel, supporto da parete, pin, batterie, manuale, confezione E-commerce"
+    ],
+    "priceHistory": [
+      {
+        "value": 34.06,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -707,14 +851,14 @@
     "price": {
       "value": 28.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:26.907Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 23,
       "salesRank": 4276,
-      "checkedAt": "2026-12-30T12:24:26.907Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LINEA INCROCIATA VERDE AUTOLIVELLANTE: Il livello laser crea un ausilio visivo per una precisione ottimale durante il posizionamento di piastrelle, l'installazione di quadri, l'installazione di finestre e altro ancora. La funzione di autolivellamento funziona entro ±4 gradi. Se l'unità si trova al di fuori dell'intervallo di autolivellamento, la linea laser continuerà a lampeggiare per ricordare di regolare l'angolazione del dispositivo.",
@@ -722,6 +866,12 @@
       "DOPPIA MODALITÀ – AUTOLIVELLAMENTO E BLOCCO MANUALE: Sblocchi il pendolo per la modalità automatica; passi alla modalità manuale per scegliere l'angolazione desiderata in base alle esigenze specifiche. Per la modalità autolivellante, faccia scorrere il pendolo fino alla posizione di sblocco. Per la modalità manuale/inclinazione, tenga il pendolo bloccato e tenga premuto il pulsante di accensione/inclinazione per 4 secondi per attivarlo.",
       "STAFFA MAGNETICA – MONTAGGIO E CONFIGURAZIONE: Include una staffa di montaggio a forma di L con attacco magnetico e opzioni di montaggio a parete. Il dispositivo è inoltre dotato di filettatura di montaggio da 1/4\" (6 mm) compatibile con la maggior parte dei treppiedi fotografici. Rotazione a 360 gradi per un posizionamento preciso delle linee. Dimensioni: 7,1 x 6,5 x 8,0 cm, peso: 276 g",
       "CONTENUTO DELLA CONFEZIONE: Include livella laser, staffa di montaggio, custodia con cerniera e manuale d'uso. Funziona con 2 batterie AA da 1,5 V (non incluse). Ideale per appendere quadri, posare piastrelle, installare mensole e bastoni per tende"
+    ],
+    "priceHistory": [
+      {
+        "value": 28.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -732,7 +882,7 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -763,7 +913,7 @@
     "priceHistory": [
       {
         "value": 179.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -775,7 +925,7 @@
     "price": {
       "value": 221.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -795,7 +945,7 @@
     "priceHistory": [
       {
         "value": 221.94,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -805,9 +955,9 @@
     "title": "Bosch Professional Livella Laser GLL 2-15 G,laser verde, da interno",
     "brand": "Bosch",
     "price": {
-      "value": 208.99,
+      "value": 189.08,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -826,8 +976,8 @@
     ],
     "priceHistory": [
       {
-        "value": 208.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 189.08,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -839,7 +989,7 @@
     "price": {
       "value": 255,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -859,7 +1009,7 @@
     "priceHistory": [
       {
         "value": 255,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -871,7 +1021,7 @@
     "price": {
       "value": 1022.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -891,7 +1041,7 @@
     "priceHistory": [
       {
         "value": 1022.98,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

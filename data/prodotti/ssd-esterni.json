@@ -7,7 +7,7 @@
     "price": {
       "value": 241.56,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -38,19 +38,19 @@
     "priceHistory": [
       {
         "value": 241.56,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 299.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "MU-PC1T0T/WW",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 137,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -63,14 +63,14 @@
     "price": {
       "value": 160,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 137,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LA TUA MEMORIA, RINATA: Scopri l'SSD Portatile T7 Resurrected, un veloce SSD esterno da 1 TB con un robusto involucro in alluminio riciclato al 100% e protezione con password. Memoria portatile per PC, Mac, Android, iPhone 15, gaming e altro ancora",
@@ -78,6 +78,12 @@
       "CONNETTITI E INIZIA A UTILIZZARLO: Collega semplicemente l'SSD T7 Resurrected al tuo PC, Mac, iPhone 15, dispositivo Android o console tramite il cavo USB-C in dotazione. Non è necessaria alcuna installazione complicata",
       "ROBUSTO, SICURO, SOSTENIBILE: Approfitta di molto più che la semplice velocità. L'alloggiamento in alluminio riutilizzato al 100% è resistente alle cadute fino a 2 m. Proteggi ulteriormente i tuoi dati con una password",
       "CONTENUTO DELLA CONFEZIONE: 1x Samsung SSD T7 Resurrected 1 TB, cavo USB da tipo C a tipo C, manuale di istruzioni. Dimensioni (LxAxP): 121 mm x 41,6 mm x 99 mm"
+    ],
+    "priceHistory": [
+      {
+        "value": 160,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -88,7 +94,7 @@
     "price": {
       "value": 178.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -118,7 +124,7 @@
     "priceHistory": [
       {
         "value": 178.95,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -130,7 +136,7 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -162,7 +168,7 @@
     "priceHistory": [
       {
         "value": 179.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -174,7 +180,7 @@
     "price": {
       "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -207,12 +213,12 @@
     "priceHistory": [
       {
         "value": 299.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 599.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -220,12 +226,6 @@
     "category": "ssd-esterni",
     "title": "Samsung Memorie T9 MU-PG1T0B SSD Esterno Portatile da 1TB",
     "brand": "Samsung",
-    "price": {
-      "value": 175.57,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.7,
       "count": 2317,
@@ -268,14 +268,14 @@
     "price": {
       "value": 65.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 283,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Alta velocità: l'unità SSD esterna dotata di interfaccia USB 3.2 Gen 1, fino a 500 MB/s in lettura e 450 MB/s in scrittura ultra veloce",
@@ -283,7 +283,17 @@
       "Design robusto: più resistente agli urti e più durevole grazie all'alloggiamento in alluminio resistente agli urti con telaio interno rinforzato.",
       "Compatibilità: include cavo USB 3.1 tipo C a A e USB 3.1 tipo C a C (adattatore), adattatore per latop, desktop, tablet, smartphone e altri dispositivi. L'unità a stato solido portatile compatibile per Windows/Mac/Android.",
       "Velocità di trasmissione veloce: ideale per il trasferimento di dati di grandi dimensioni, tra cui video 4K, foto ad alta risoluzione, giochi e altro ancora."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 65.87,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 72.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09SBJJ4JW",
@@ -295,14 +305,14 @@
     "price": {
       "value": 269,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 4506,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 4504,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SSD Portatile T7 Shield offre una velocità di lettura/scrittura sequenziali ultra-elevate fino a 1.050/1.000 MB/s per operazioni di editing istantaneo direttamente dal drive.",
@@ -310,7 +320,17 @@
       "Fino a 4 TB di spazio, il T7 Shield è datto ad ogni occasione, conservando i tuoi dati e contenuti al sicuro da acqua, polvere e cadute da un'altezza fino a 3 metri con la certificazione IP65.",
       "La scocca in gomma high-tech con Dynamic Thermal Guard tiene sotto controllo il calore per mantenere prestazioni costanti anche durante la gestione dei progetti più complessi.",
       "Contenuto: 1x Samsung PSSD T7 Shield (MU-PE1T0S/EU) 1TB USB 3.2 Gen 2 (fino a 10 Gbps), retrocompatibile. Cavi inclusi nella confezione: USB tipo C-C, USB Tipo C-A."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 269,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 319.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09S9N4T6K",
@@ -322,14 +342,14 @@
     "price": {
       "value": 509.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 4506,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 4504,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SSD Portatile T7 Shield offre una velocità di lettura/scrittura sequenziali ultra-elevate fino a 1.050/1.000 MB/s per operazioni di editing istantaneo direttamente dal drive.",
@@ -337,7 +357,17 @@
       "Fino a 4 TB di spazio, il T7 Shield è datto ad ogni occasione, conservando i tuoi dati e contenuti al sicuro da acqua, polvere e cadute da un'altezza fino a 3 metri con la certificazione IP65.",
       "La scocca in gomma high-tech con Dynamic Thermal Guard tiene sotto controllo il calore per mantenere prestazioni costanti anche durante la gestione dei progetti più complessi.",
       "Contenuto: 1x Samsung PSSD T7 Shield (MU-PE2T0S/EU) 2TB USB 3.2 Gen 2 (fino a 10 Gbps), retrocompatibile. Cavi inclusi nella confezione: USB tipo C-C, USB Tipo C-A."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 509.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 619.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08BJ1S5CP",
@@ -349,14 +379,14 @@
     "price": {
       "value": 107.44,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 283,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Alta velocità: l'unità SSD esterna dotata di interfaccia USB 3.2 Gen 1, fino a 500 MB/s in lettura e 450 MB/s in scrittura ultra veloce.",
@@ -364,7 +394,17 @@
       "Design Portatile e Compatto: le dimensioni sono solo 100 x 29,4 x 9 mm (lunghezza x larghezza x spessore) e il peso è di soli 30 grammi, Puoi metterlo in tasca e godertelo sempre e ovunque.",
       "Design Robusto: più resistente agli urti e più durevole grazie all'alloggiamento in alluminio resistente agli urti con telaio interno rinforzato.",
       "Compatibilità: include cavo USB 3.1 tipo C a A e USB 3.1 tipo C a C (adattatore), adattatore per latop, desktop, tablet, smartphone e altri dispositivi."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 107.44,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 119.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BKPV953L",
@@ -376,20 +416,26 @@
     "price": {
       "value": 944.32,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 4506,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 4504,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SSD portatile ad ottima velocità con un design durevole e una protezione aggiuntiva contro l'ingresso di acqua e polvere grazie alla certificazione IP65",
       "SSD portatile fino a 9.5 volte veloce dei dischi rigidi esterni con USB 3.2 Gen.2, con velocità di lettura e scrittura fino a 1.050 MB s e 1.000 MB per s rispettivamente",
       "Grazie alla scocca in gomma resistente agli urti, l’SSD portatile T7 Shield può resistere a cadute da un'altezza fino a tre metri, rendendolo un compagno sicuro anche durante gli spostamenti",
       "I due cavi USB in dotazione, da Tipo C a C e da Tipo C ad A, consentono la connessione a PC, Mac, dispositivi Android, Smart TV e console di gioco, oltre a tanti altri dispositivi"
+    ],
+    "priceHistory": [
+      {
+        "value": 944.32,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -400,16 +446,16 @@
     "model": "MU-PE1T0K/EU",
     "image": "https://m.media-amazon.com/images/I/31TCqGIo6GL._SL500_.jpg",
     "price": {
-      "value": 296.7,
+      "value": 292.16,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 4506,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 4504,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SSD Portatile T7 Shield offre una velocità di lettura/scrittura sequenziali ultra-elevate fino a 1.050/1.000 MB/s per operazioni di editing istantaneo direttamente dal drive.",
@@ -417,7 +463,17 @@
       "Fino a 4 TB di spazio, il T7 Shield è datto ad ogni occasione, conservando i tuoi dati e contenuti al sicuro da acqua, polvere e cadute da un'altezza fino a 3 metri con la certificazione IP65.",
       "La scocca in gomma high-tech con Dynamic Thermal Guard tiene sotto controllo il calore per mantenere prestazioni costanti anche durante la gestione dei progetti più complessi.",
       "Contenuto: 1x Samsung PSSD T7 Shield (MU-PE1T0K/EU) 1TB USB 3.2 Gen 2 (fino a 10 Gbps), retrocompatibile. Cavi inclusi nella confezione: USB tipo C-C, USB Tipo C-A."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 292.16,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 319.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B09SB35ZTW",
@@ -429,14 +485,14 @@
     "price": {
       "value": 620.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 4506,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 4504,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SSD Portatile T7 Shield offre una velocità di lettura/scrittura sequenziali ultra-elevate fino a 1.050/1.000 MB/s per operazioni di editing istantaneo direttamente dal drive.",
@@ -444,6 +500,12 @@
       "Fino a 4 TB di spazio, il T7 Shield è datto ad ogni occasione, conservando i tuoi dati e contenuti al sicuro da acqua, polvere e cadute da un'altezza fino a 3 metri con la certificazione IP65.",
       "La scocca in gomma high-tech con Dynamic Thermal Guard tiene sotto controllo il calore per mantenere prestazioni costanti anche durante la gestione dei progetti più complessi.",
       "Contenuto: 1x Samsung PSSD T7 Shield (MU-PE2T0R/EU) 2TB USB 3.2 Gen 2 (fino a 10 Gbps), retrocompatibile. Cavi inclusi nella confezione: USB tipo C-C, USB Tipo C-A."
+    ],
+    "priceHistory": [
+      {
+        "value": 620.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -456,14 +518,14 @@
     "price": {
       "value": 199.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 591,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 593,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "FINO A 5 VOLTE PIÙ VELOCE RISPETTO AGLI HARD DISK PORTATILI DI VECCHIA GENERAZIONE. Trasferisci rapidamente file di grandi dimensioni con velocità di lettura fino a 1.000 MB/s, così avrai più tempo per creare i tuoi contenuti, senza inutili attese.",
@@ -471,6 +533,12 @@
       "PORTABILITÀ TASCABILE. Così sottile e leggera da poter essere riposta in tasca o in borsa, senza ulteriore ingombro.",
       "PIÙ SPAZIO PER I FILE MODERNI. Salva foto, video e modifiche generate dall'IA, con prestazioni rapide e affidabili.",
       "COMPATIBILE CON USB-C. Collega l’unità e inizia a trasferire all'istante, senza bisogno di driver o configurazioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 199.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -483,14 +551,14 @@
     "price": {
       "value": 41.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 283,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Alta Velocità: L'SSD Esterno dotato di interfaccia USB 3.2 Gen 1, velocità ultra fino a 500 MB/s di lettura e 450 MB/s di scrittura",
@@ -498,7 +566,17 @@
       "Design Robusto: Maggiore resistenza agli urti e maggiore durabilità grazie all'alloggiamento in alluminio resistente agli urti con telaio interno rinforzato.",
       "Velocità di Trasmissione Veloce: ideale per il trasferimento di dati di grandi dimensioni, tra cui video 4K, foto ad alta risoluzione, giochi e altro ancora.",
       "Compatibilità: include cavo USB 3.1 tipo C a A e USB 3.1 tipo C a C (adattatore), adattatore per latop, desktop, tablet, smartphone e altri dispositivi."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 41.51,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 45.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H4HKMBB4",
@@ -510,14 +588,14 @@
     "price": {
       "value": 123.64,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 591,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 593,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "FINO A 5 VOLTE PIÙ VELOCE RISPETTO AGLI HARD DISK PORTATILI DI VECCHIA GENERAZIONE. Trasferisci rapidamente file di grandi dimensioni con velocità di lettura fino a 1.000 MB/s, così avrai più tempo per creare i tuoi contenuti, senza inutili attese.",
@@ -525,6 +603,12 @@
       "PORTABILITÀ TASCABILE. Così sottile e leggera da poter essere riposta in tasca o in borsa, senza ulteriore ingombro.",
       "PIÙ SPAZIO PER I FILE MODERNI. Salva foto, video e modifiche generate dall'IA, con prestazioni rapide e affidabili.",
       "COMPATIBILE CON USB-C. Collega l’unità e inizia a trasferire all'istante, senza bisogno di driver o configurazioni."
+    ],
+    "priceHistory": [
+      {
+        "value": 123.64,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -537,14 +621,14 @@
     "price": {
       "value": 100,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 2319,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 2324,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VELOCITÀ DI TRASFERIMENTO FINO A 4 VOLTE SUPERIORI RISPETTO AGLI HARD DISK PORTATILI DI VECCHIA GENERAZIONE. Evita inutili attese durante il trasferimento di file di grandi dimensioni, grazie a velocità di lettura fino a 600 MB/s.",
@@ -552,6 +636,12 @@
       "TASCABILE. Si trasporta facilmente in tasche e borse di piccole dimensioni.",
       "PIÙ SPAZIO PER GESTIRE I TUOI CONTENUTI IA. Storage veloce per scaricare rapidamente contenuti modificati con l’IA, clip e file.",
       "COMPATIBILE CON USB-C. Collegala e mettiti subito al lavoro."
+    ],
+    "priceHistory": [
+      {
+        "value": 100,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -564,14 +654,14 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 2834,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 2838,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design ispirato al calcio argentino d'élite: progettato per rispecchiare gli standard di eccellenza della Federazione calcistica argentina, offre una soluzione di archiviazione performante e affidabile per immortalare i momenti più importanti. Caratterizzato dalle iconiche strisce blu e bianche dell'Argentina e dal leggendario numero 10.",
@@ -579,7 +669,17 @@
       "Struttura in metallo portatile e resistente: grazie al design sottile, leggero e robusto in metallo, questo dispositivo di archiviazione si adatta facilmente alla tasca, diventando il compagno ideale per le giornate di partita, le trasferte e qualsiasi flusso di lavoro in movimento.",
       "Backup e archiviazione senza sforzo: esegui automaticamente il backup di foto, video e Live Photos dell'iPhone con l'app Lexar per salvare facilmente tutti i tuoi momenti migliori e i ricordi più belli dal tuo dispositivo mobile.",
       "Supporta la registrazione video di alta qualità: supporta la registrazione video Apple ProRes e Samsung, per catturare ogni momento emozionante e decisivo della partita direttamente sull'unità. Registra fino a 4K a 60 fps con iPhone 15 Pro (o superiore), in 4K a 120 fps con iPhone 16/17 Pro (o superiore) e fino a 8K a 30 fps con Samsung Galaxy S25 (o superiore)."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 149,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 219.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H75KVPT8",
@@ -591,14 +691,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1809,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 1812,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Trasferimento ad alta velocità: dotato di una porta USB 3.2 Gen 1, supporta velocità di trasferimento dati fino a 560 MB/s in lettura e 430 MB/s in scrittura. Consente di salvare e trasferire facilmente i dati di uso quotidiano come foto, video e documenti",
@@ -606,6 +706,12 @@
       "Grande capacità e design resistente alle cadute: disponibile nelle capacità da 500 GB, 1 TB e 2 TB. Adatto all'archiviazione dei dati, al backup di foto e video e al trasporto di grandi quantità di dati. Il design resistente alle cadute sopporta cadute fino a un metro, per le esigenze dell'uso quotidiano",
       "Ampia compatibilità USB-C/USB-A: include un cavo dati 2 in 1 compatibile sia con USB-C che con USB-A. Funziona con diversi dispositivi, tra cui PC Windows, Mac, smartphone Android, iPhone dotati di USB-C e PS5, rendendo la condivisione dei dati più comoda",
       "Garanzia di 3 anni: l'unità a stato solido portatile Acer serie PA100 viene fornita con una garanzia di 3 anni. Si prega di notare che i danni esterni non sono coperti dalla garanzia"
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -618,14 +724,14 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 2463,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 2469,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Velocità sostenuta: USB 3.2 Gen 2 offre fino a 1050 MB/s in lettura e 1000 MB/s in scrittura, per girato 4K e file RAW in pochi minuti. Richiede host e cavo USB 3.2 Gen 2; su porte più datate, come alcuni Mac, la velocità cala.",
@@ -633,6 +739,12 @@
       "Formato tascabile: solo 42 g e 10,5 mm di spessore, entra in tasca o nella borsa fotografica. Cavo USB-C incluso, plug and play senza configurazione.",
       "Sicurezza dei dati: il software Lexar DataShield con crittografia AES a 256 bit protegge con password i file sensibili e i dati personali direttamente sull'unità.",
       "Nota di compatibilità: questa versione non supporta il montaggio magnetico MagSafe."
+    ],
+    "priceHistory": [
+      {
+        "value": 109.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -645,14 +757,14 @@
     "price": {
       "value": 249,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 3674,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 3676,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SSD PORTATILE PER UTENTI PROFESSIONISTI E IA: L'SSD esterno Samsung P7 da 1 TB con USB4 Gen 3x2 offre trasferimenti dati veloci per i creatori di contenuti, i flussi di lavoro basati sull'intelligenza artificiale e il gaming, oltre a un consumo energetico eccezionalmente basso.",
@@ -660,6 +772,12 @@
       "SUBITO PRONTO ALL'USO: Collega l'SSD portatile come una chiavetta USB tramite cavo USB-C a Mac, PC, console, smartphone Android o iPhone 15 o modelli più recenti. Grazie alla compatibilità con USB4 e Thunderbolt 4/5, non sono necessari driver.",
       "ROBUSTO E SICURO: Questo SSD esterno Samsung resiste a cadute da 2 metri e, se lo desideri, protegge i tuoi preziosi dati con una password: è quindi affidabile per l'uso in mobilità.",
       "CONTENUTO DELLA CONFEZIONE: 1x SSD portatile Samsung P7, 1 TB, SSD esterno, USB4 Gen 3x2, MU-PF1T0G/WW. Include il manuale d'uso."
+    ],
+    "priceHistory": [
+      {
+        "value": 249,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -672,14 +790,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 4657,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 4653,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Trasferimenti dati ad alta velocità fino a 2100 MB/s: con USB 3.2 Gen 2x2, otterrai trasferimenti di dati estremamente rapidi per grandi progetti, media ad alta risoluzione e flussi di lavoro professionali – più lunga attesa",
@@ -687,6 +805,12 @@
       "Prestazioni di fascia alta in formato ultra compatto: con soli 72 x 40 x 9 mm, TX800 combina le massime prestazioni con una vera mobilità, leggero, salvaspazio e sempre pronto all'uso per i viaggi",
       "Progettato per applicazioni professionali: ideale per progetti esigenti come la registrazione video ad alta risoluzione e l'elaborazione rapida dei dati. Archivia e modifica contenuti 4K fino a 120 fps direttamente sull'SSD",
       "5 anni di garanzia per una sicurezza a lungo termine: affidatevi a una qualità duratura e prestazioni affidabili anche in caso di uso intensivo"
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -699,14 +823,14 @@
     "price": {
       "value": 176.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
       "salesRank": 283,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Alta velocità: l'unità SSD esterna dotata di interfaccia USB 3.2 Gen 1, fino a 500 MB/s in lettura e 450 MB/s in scrittura ultra veloce.",
@@ -714,7 +838,17 @@
       "Design Portatile e Compatto: le dimensioni sono solo 100 x 29,4 x 9 mm (lunghezza x larghezza x spessore) e il peso è di soli 30 grammi, Puoi metterlo in tasca e godertelo sempre e ovunque.",
       "Design Robusto: più resistente agli urti e più durevole grazie all'alloggiamento in alluminio resistente agli urti con telaio interno rinforzato.",
       "Compatibilità: include cavo USB 3.1 tipo C a A e USB 3.1 tipo C a C (adattatore), adattatore per latop, desktop, tablet, smartphone e altri dispositivi."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 176.88,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 195.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FD9T1BMN",
@@ -726,14 +860,14 @@
     "price": {
       "value": 82.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 6376,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 6367,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il Biwin PD450 offre prestazioni elevate costanti con velocità di lettura fino a 430 MB/s e velocità di scrittura fino a 400 MB/s, supportate da un'interfaccia USB 3.2 Gen1 a 5 Gbit/s.",
@@ -741,7 +875,17 @@
       "Funziona con Windows, macOS, Android, HarmonyOS, HyperOS e iOS (modelli di tipo C, inclusa la serie iPhone 15 e successive). Supporta anche i dispositivi USB OTG di tipo C. Il disco permette un accesso trasparente ai file su smartphone, tablet, PC, laptop, console di gioco PS5 e altro ancora.",
       "Il Biwin PD450 è disponibile nelle capacità di 500 GB, 1 TB e 2 TB, offrendo agli utenti la possibilità di scegliere la giusta dimensione di archiviazione in base alle loro esigenze. Scegli la capacità adatta al tuo flusso di lavoro, che si tratti di file quotidiani, archiviazioni a lungo termine o media ad alta risoluzione.",
       "Per decenni, Biwin ha creato lo storage e la memoria essenziali che si trovano in molti dispositivi digitali di primo piano che hanno definito il nostro mondo digitale. Il marchio consumer Biwin offre il meglio dell’esperienza Biwin, una gamma di SSD, DRAM, schede di memoria, USB e accessori correlati che ti aiuteranno a ottenere il massimo dai tuoi dispositivi."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 82.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DQWY417S",
@@ -753,19 +897,25 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:16:25.272Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 4796,
-      "checkedAt": "2026-12-30T12:16:25.272Z"
+      "salesRank": 4794,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SSD ad alte prestazioni con velocità straordinaria: l'unità SSD esterna TX800 di Intenso offre velocità di trasferimento dati ultra veloci fino a 2100 MB/s, grazie all'interfaccia USB 3.2 Gen 2x2 Super Speed (20 Gbps), ideale per applicazioni ad uso intensivo di dati, backup e condivisione rapida di file di grandi dimensioni.",
       "- Compatto, robusto e durevole: l'elegante chassis in alluminio color antracite offre resistenza agli urti (1500 G/0,5 ms), funzionamento silenzioso (0 dB) e basso consumo energetico, perfetto per i viaggi o per un uso continuo.",
       "Versatile soluzione di archiviazione per qualsiasi esigenza: scegli tra 500GB, 1 TB o 2 TB di spazio di archiviazione, completo di un cavo USB-C per una connessione perfetta a Windows 10+, MacOS 10.x+ e altro ancora. Compatto (72 x 40 x 9 mm) e pronto all'uso grazie al file system exFAT."
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -776,7 +926,7 @@
     "price": {
       "value": 248.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -806,7 +956,7 @@
     "priceHistory": [
       {
         "value": 248.8,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -818,7 +968,7 @@
     "price": {
       "value": 329,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -838,7 +988,7 @@
     "priceHistory": [
       {
         "value": 329,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -871,7 +1021,23 @@
       "Fino a 4 TB di spazio, il T7 Shield è datto ad ogni occasione, conservando i tuoi dati e contenuti al sicuro da acqua, polvere e cadute da un'altezza fino a 3 metri con la certificazione IP65.",
       "La scocca in gomma high-tech con Dynamic Thermal Guard tiene sotto controllo il calore per mantenere prestazioni costanti anche durante la gestione dei progetti più complessi.",
       "Contenuto: 1x Samsung PSSD T7 Shield (MU-PE2T0K/EU) 2TB USB 3.2 Gen 2 (fino a 10 Gbps), retrocompatibile. Cavi inclusi nella confezione: USB tipo C-C, USB Tipo C-A."
-    ]
+    ],
+    "price": {
+      "value": 467.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 467.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 619.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08HN37XC1",

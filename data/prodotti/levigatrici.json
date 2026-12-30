@@ -9,14 +9,14 @@
     "price": {
       "value": 99.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 1279,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "QUALITÀ ED EFFICIENZA PROFESSIONALI: La levigatrice ad orbita casuale DEWALT 126 mm, DWE6423-QS, offre un potente motore da 280 W con controllo della velocità variabile, che garantisce una finitura superiore e l'adattabilità a diversi materiali. Il design a basse vibrazioni e l'interruttore sigillato dalla polvere migliorano il comfort dell'utente e la durata dell'utensile, rendendolo la scelta ideale per i professionisti che cercano soluzioni di levigatura affidabili ed efficienti.",
@@ -24,6 +24,12 @@
       "SELEZIONE VELOCITÀ VARIABILE: Consente di adattare la velocità al materiale per prestazioni ottimali.",
       "CONTROBILANCIAMENTO A DOPPIO PIANO: Il design a basse vibrazioni riduce l'affaticamento dell'utente, migliorando il comfort durante l'uso prolungato.",
       "INTERRUTTORE ON/OFF SIGILLATO ALLA POLVERE: Aumenta la durata proteggendo i componenti interni dalla polvere."
+    ],
+    "priceHistory": [
+      {
+        "value": 99.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -34,15 +40,15 @@
     "model": "FX3411-Z",
     "image": "https://m.media-amazon.com/images/I/41ory06dl4L._SL500_.jpg",
     "price": {
-      "value": 174.87,
+      "value": 176.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il vantaggio di Flex: 20% di potenza in più con litio 24 V, 25% in più di tempo di funzionamento con gestione del calore THERMA-TECH, ricarica fino al 50% più veloce con caricabatterie a doppia ventola ad alta potenza",
@@ -50,6 +56,12 @@
       "Tempo di funzionamento eccezionale: fino a 30 minuti di tempo di funzionamento in Speed 3, basato su una batteria al litio impilata da 3,5 Ah (venduta separatamente)",
       "Costruzione durevole: include un interruttore resistente alla polvere e all'acqua per una maggiore durata dell'utensile",
       "Design a basso profilo: per una facile manovrabilità e un controllo definitivo, con un freno a pastiglie che fornisce 5 volte più resistenza e alta produttività"
+    ],
+    "priceHistory": [
+      {
+        "value": 176.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -62,14 +74,14 @@
     "price": {
       "value": 29.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 810,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "KIT PER LEVIGATRICE MANUALE VERSATILE E 15 ACCESSORI: Ultra-compatto ed ergonomico, il BLACK+DECKER è la levigatrice perfetta per legno, metallo o anche vetro; ora aggiornata con 15 accessori per affrontare diverse superfici e forme. Dotato di pannelli per la levigatura a gancio e anello di grana variabile, punte speciali intercambiabili e una borsa di conservazione, così puoi affrontare facilmente una varietà di lavori di levigatura dettagliati.",
@@ -77,7 +89,17 @@
       "CAPACITÀ DI LEVIGATURA VERSATILI: Non è solo una levigatrice elettrica per legno! Dalla scappatezza della vernice alla pulizia del vetro, questa levigatrice a palma con raccoglipolvere può gestire una vasta gamma di compiti.",
       "LAURIERE ABRASIVE A GANCIO E CONSIGLI DI DETTAGLIO: Cambia facilmente i tuoi lauri, grazie alla funzionalità quick-fit hook & loop. Inoltre, le punte intercambiabili ti permettono di cambiare la forma senza cambiare l'intero foglio, per un dettaglio ancora migliore.",
       "INTERRUTTORE A BILANCIERE A USO CONTINUO: A differenza di altre levigatrici manuali per il legno, non è necessario tenere premuto il grilletto per tutto il tempo in che si carteggia. L'interruttore a bilanciere ti permette di tenere la levigatrice accesa con meno sforzo, riducendo la fatica delle mani e rendendo questa una mini levigatrice ideale per principianti."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.95,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B086GXN33K",
@@ -87,15 +109,15 @@
     "model": "576054",
     "image": "https://m.media-amazon.com/images/I/31w0jyIKkLL._SL500_.jpg",
     "price": {
-      "value": 614.56,
+      "value": 641.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Motore più potente – ora con MMC Electronics e 250 watt – un aumento del 25%",
@@ -103,6 +125,12 @@
       "Ergonomia migliorata: superfici strutturate con impugnatura gommata",
       "Interruttore di alimentazione robusto – ciclo di vita più lungo con maggiore facilità d'uso",
       "Porta antipolvere ad incastro: funziona con connettore CT di ultima generazione per una migliore ritenzione"
+    ],
+    "priceHistory": [
+      {
+        "value": 641.62,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -115,14 +143,14 @@
     "price": {
       "value": 40.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 2607,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "salesRank": 2606,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Levigatura Roto orbitale - ideale per levigare/ lucidare su legno, metallo, PVC e vernice su superfici piane e curve",
@@ -130,7 +158,17 @@
       "Molteplici impugnature per un maggiore comfort e controllo durante l levigatura",
       "Rimozione rapida del materiale - il lavoro viene eseguito più rapidamente grazie a un motore potente e a una velocità di levigatura molto elevata",
       "Sacchetto raccoglipolvere incluso per un'area di lavoro più pulita"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 40.22,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.95,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00M9CXMNY",
@@ -142,20 +180,26 @@
     "price": {
       "value": 253.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 712274,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "salesRank": 713125,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tre impostazioni di velocità (7.000/9.500/11.000 OPM) progettate per una rimozione più rapida del materiale",
       "Grande azione orbitale casuale da 1/8\" progettata per una levigatura rapida e una finitura senza vortici",
       "L'interruttore elettronico di controllo della velocità one-touch fornisce impostazioni veloci, medie e basse",
       "Makita XOB01Z 18V LXT - Levigatrice orbitale senza fili agli ioni di litio, 12,7 cm, solo strumento"
+    ],
+    "priceHistory": [
+      {
+        "value": 253.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -168,19 +212,25 @@
     "price": {
       "value": 275,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 167688,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "salesRank": 168411,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "1010 W",
       "7 Kg",
       "39,2 x 29,4 x 21,4 cm"
+    ],
+    "priceHistory": [
+      {
+        "value": 275,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -193,21 +243,31 @@
     "price": {
       "value": 81.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 6127,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Peso 1.10 Kg",
       "200 W",
       "Fissaggio a velcro",
       "Potenza: 200.0"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 81.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 153.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F5Q7GHVF",
@@ -219,14 +279,14 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 5466,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "POTENZA E EFFICIENZA: La levigatrice DEKOPRO dispone di un robusto motore da 180W che offre una prestazione ad alta velocità di 13000 RPM, rendendola ideale per una levigatura efficiente e uniforme su varie superfici di legno. Che si tratti di mobili, armadi o altri progetti di falegnameria, questo potente strumento garantisce risultati rapidi e precisi",
@@ -234,6 +294,12 @@
       "DESIGN ERGONOMICO: La levigatrice mouse DEKOPRO, con il suo design compatto e leggero, è facile da maneggiare e manovrare, anche in spazi stretti e zone difficili da raggiungere. La maniglia ergonomica offre una presa comoda, riducendo la fatica delle mani durante l'uso prolungato, rendendola perfetta per lavorazioni di levigatura dettagliate",
       "PAD A GANCIO E LOOP: Il sistema a gancio e loop rende il cambio della carta vetrata rapido e facile. La levigatrice viene fornita con un generoso set di 15 fogli di carta vetrata, offrendovi la versatile possibilità di affrontare una vasta gamma di lavorazioni di levigatura. Che si tratti di superfici di legno grezzo o di dettagli delicati, il sistema a gancio e loop garantisce un adattamento sicuro e un facile rimpiazzo, rendendo la vostra esperienza di levigatura più efficiente e piacevole",
       "COSA OTTENETE: 1 x levigatrice DEKOPRO；15 x carte vetrata；1 x aspirapolvere；1 x manuale"
+    ],
+    "priceHistory": [
+      {
+        "value": 31.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -246,14 +312,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 11276,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SISTEMA DI FUNZIONAMENTO POTENTE: Questa levigatrice rotorbitale dispone di sei livelli di velocità regolabili; tramite la manopola di regolazione è possibile variare la velocità compresa tra 7000 e 14000 giri al minuto, adattandola a diversi materiali e tipologie di lavorazione.",
@@ -261,6 +327,12 @@
       "DESIGN PROFESSIONALE: Realizzata appositamente per artigiani professionisti, questa levigatrice rotorbitale professionale integra un sistema anti-vibrazione che minimizza le oscillazioni e migliora notevolmente il comfort di utilizzo. È equipaggiata con sistema di freno che limita la velocità del disco levigante: quando sollevi l’orbitale per legno dal pezzo in lavorazione con motore acceso, il freno riduce la velocità massima del disco a meno di 500 giri al minuto.",
       "SACCHETTO RACCOGLIPOLVERI TRASPARENTE E SMONTABILE: Il contenitore raccoglipolvere adotta una pratica struttura trasparente facile da montare e smontare, ti permette di controllare in qualsiasi momento il livello di accumulo polveri durante la levigatura e di svuotarlo tempestivamente evitando intasamenti. Dotato di filtro micro e 8 fori di aspirazione, oltre ad attacco integrato per tubo aspiratore, ottimizza l’efficienza di raccolta polveri durante l’utilizzo della levigatrice legno.",
       "CONTENUTO DELLA CONFEZIONE: 1 unità di rotorbitale levigante; 20 carte abrasive (4 pezzi grana 80, 4 pezzi grana 100, 4 pezzi grana 120, 4 pezzi grana 240, 4 pezzi grana 320); 1 contenitore raccoglipolveri; 1 manuale di istruzioni utente."
+    ],
+    "priceHistory": [
+      {
+        "value": 35.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -273,14 +345,14 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 8466,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "salesRank": 8468,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "POTENTE FUNZIONE: Potenza: 200W, Velocità: 14000RPM, offre un potente motore di Levigatrice Mouse, ideale per levigare su molti tipi di materiale e vari piccoli angoli per soddisfare le diverse esigenze di lavoro",
@@ -288,6 +360,12 @@
       "12PCS CARTE ABRASIVE: Levigatrice elettrica viene fornita con 12 Carte Abrasive da 80, 120, 240 grane per lucidare materiali in legno e metallo, Grana 80 per levigatura e sverniciatura di superfici verniciate e ossidate (Fase Iniziale). Grana 120 per eliminare piccole imperfezioni superficiali. Grana 240 per la levigatura prima di macchiare, primerizzare o sigillare. Aspirazione efficiente e facile da sostituire e trovare carta vetrata, può essere acquistata presso negozi di ferramenta o Amazon",
       "DESIGN ERGONOMICO: Levigatrice per legno è ricoperta di gomma e ha varie forme di impugnatura. È molto facile utilizzare la levigatrice per mouse con una mano e migliora il comfort e il controllo dell'operatore. Design di ventilazione, rapida dissipazione del calore, Levigatrice orbitale non è facile da bruciare",
       "IL PACCHETTO: 1x Levigatrice Mouse, 12PCS Carta Abrasive (Grane 240/120/80, la dimensione è 90x140x140 mm), Manuale Italiano Utente"
+    ],
+    "priceHistory": [
+      {
+        "value": 31.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -300,14 +378,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 3894,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "salesRank": 3895,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Potente Sistema Operativo e 6 Velocità Diverse】Il nostro sander a orbita casuale dispone di 6 velocità diverse, il regolatore di velocità consente di aumentare o diminuire la velocità da 7.000 a 14.000 orbite al minuto per differenti applicazioni e materiali. La progettazione della maniglia in gomma più comoda riduce la fatica della mano. Bassa vibrazione e rumore possono aiutarti a concentrarti sul tuo lavoro.",
@@ -315,6 +393,12 @@
       "【Sistema di Raccolta Polvere Doppia Modalità】Questa levigatrice orbitale per legno e muro è equipaggiata con un sistema di raccolta polvere a doppia modalità. Puoi utilizzare la scatola di raccolta integrata per catturare la polvere fine durante i lavori di bricolage, oppure collegare l'adattatore per aspirapolvere per un'estrazione pesante. Mantieni la tua area di lavoro pulita e riduci l'esposizione alla polvere, per un'esperienza di utilizzo più sicura e confortevole.",
       "【Freno per il Cuscinetto & Trasparenza】I nostri sander sono equipaggiati con un freno per il cuscinetto che evita la sopravvenza del cuscinetto. Se lo strumento viene sollevato dall'opera mentre il motore è in funzione, il freno limiterà la rotazione del cuscinetto a non più di 500 OPM, utilizzando un freno in plastica per fornire l'azione di frenata",
       "【Cosa ottieni】1* DEKOPRO Random Orbit Sander; 16* Pelli di levigatura (3 pezzi da 60 mesh, 1 pezzo da 80 mesh, 3 pezzi da 120 mesh, 3 pezzi da 240 mesh, 3 pezzi da 400 mesh e 3 pezzi da 1000 mesh); 1* Collettore di Polvere; 1 * Manuale Utente."
+    ],
+    "priceHistory": [
+      {
+        "value": 35.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -327,14 +411,14 @@
     "price": {
       "value": 167.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 3225,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "salesRank": 3228,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MURO PERFETTO SENZA SFORZO: Leviga il cartongesso con risultati professionali—ideale per ristrutturazioni, riparazioni o nuove costruzioni, risparmiando tempo e fatica.",
@@ -342,6 +426,12 @@
       "DESIGN COMPATTO E PORTATILE: Il manico pieghevole rende lo stoccaggio e il trasporto semplici—perfetto per artigiani e amanti del fai-da-te sempre in movimento.",
       "POTENTE MOTORE DA 750W PER RISULTATI RAPIDI: Il motore ad alte prestazioni offre fino a 1.700 giri/min, garantendo una levigatura rapida ed efficiente anche sulle superfici più difficili.",
       "VEDI OGNI IMPERFEZIONE: La luce LED integrata a 360° rivela i difetti nascosti e le irregolarità, aiutandoti a ottenere una finitura perfettamente liscia e professionale."
+    ],
+    "priceHistory": [
+      {
+        "value": 167.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -354,14 +444,14 @@
     "price": {
       "value": 51.02,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 8147,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "salesRank": 8148,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Levigatrice multifunzione PSM 100 A - il pratico multitalento di Bosch",
@@ -369,7 +459,17 @@
       "Leggera e compatta, quindi ideale per levigare in punti difficili da raggiungere",
       "Lavorare senza polvere grazie al collegamento per aspirapolvere e al sistema di microfiltraggio",
       "3 pezzi di carta abrasiva (P80, P120, P180)"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 51.02,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 64.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B089W29CWZ",
@@ -379,16 +479,16 @@
     "model": "06033B6002",
     "image": "https://m.media-amazon.com/images/I/51315mUcczL._SL500_.jpg",
     "price": {
-      "value": 126.64,
+      "value": 123.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:37:13.847Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 15513,
-      "checkedAt": "2026-12-30T12:37:13.847Z"
+      "salesRank": 15514,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Levigatrice PSM 200 AES: una tuttofare versatile e leggera",
@@ -396,6 +496,16 @@
       "Efficiente levigatura di ampie superfici, con la piastra di levigatura rettangolare",
       "Lavoro senza fatica e in base al materiale, grazie alla preselezione continua del numero di giri e al motore da 200 Watt dalle vibrazioni ridotte",
       "In dotazione: PSM 200 AES, piastra di levigatura rettangolare, estensore per pad, piastra lunga, carta abrasiva K80 (a ferro a stiro), carta abrasiva K80 (lunga), SystemBox M, box AC medio"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 123.6,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 129.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   }
 ]

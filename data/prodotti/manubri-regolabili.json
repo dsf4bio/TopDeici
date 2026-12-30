@@ -9,14 +9,14 @@
     "price": {
       "value": 42.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 85,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Peso Regolabile per Progressi Graduali: Questo set di manubri regolabili include 16 piastre: 4 × 2,5 kg, 4 × 2 kg, 4 × 1,5 kg e 4 × 1,25 kg. Puoi combinare facilmente i carichi in base al tuo livello, dagli esercizi leggeri fino al rafforzamento muscolare progressivo",
@@ -24,6 +24,12 @@
       "Design Affidabile e Sicuro: I collari a stella mantengono salde le piastre durante curl, press, squat e altri esercizi, riducendo le interferenze. Le impugnature testurizzate antiscivolo offrono una presa stabile, rendendo ogni allenamento con manubri più fluido e controllato",
       "Materiali Robusti e Resistenti: Questo set di pesi per palestra in casa è realizzato con solide barre in metallo e piastre riempite in cemento. Il rivestimento in plastica aiuta a ridurre il rumore e a limitare i graffi sul pavimento, rendendo l'uso domestico più pratico e tranquillo",
       "Design Compatto per Spazi Ridotti: Un solo set compatto di manubri regolabili può soddisfare diverse esigenze di peso, riducendo l'ingombro rispetto a più manubri a peso fisso. La struttura smontabile facilita la conservazione dopo l'uso ed è adatta a casa, ufficio e camera dello studente"
+    ],
+    "priceHistory": [
+      {
+        "value": 42.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -34,7 +40,7 @@
     "price": {
       "value": 139.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -54,14 +60,14 @@
     "priceHistory": [
       {
         "value": 139.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 62637,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 63049,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -72,7 +78,7 @@
     "price": {
       "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -92,14 +98,14 @@
     "priceHistory": [
       {
         "value": 44.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 26638,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 27052,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -110,7 +116,7 @@
     "price": {
       "value": 57.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -130,7 +136,7 @@
     "priceHistory": [
       {
         "value": 57.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -156,13 +162,13 @@
     "price": {
       "value": 129.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 129.98,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -174,7 +180,7 @@
     "price": {
       "value": 419,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -194,7 +200,7 @@
     "priceHistory": [
       {
         "value": 419,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -208,14 +214,14 @@
     "price": {
       "value": 46.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 3197,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 3203,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【5 pesi in 1 set】Pesi regolabili per ogni obiettivo di fitness! Personalizza il tuo allenamento senza sforzo. Che tu voglia tonificare (0,9-1,8 kg), bruciare grassi (1,8-2,7 kg) o aumentare la forza (2,7-4,5 kg), questo set regolabile si adatta alle tue esigenze. Raggiungi facilmente i tuoi obiettivi di fitness con un solo set di manubri FEIERDUN",
@@ -223,7 +229,17 @@
       "【Impugnatura confortevole】L'impugnatura lunga 11,4 cm è adatta alla maggior parte delle mani ed è realizzata in morbido materiale TPU. L'impugnatura testurizzata garantisce una presa sicura durante ogni movimento, anche durante gli allenamenti più intensi. Non importa quanto sia intenso il tuo allenamento, manterrai sempre il controllo e la sicurezza",
       "【Design salvaspazio: solo 0,2 m²】Ideale per allenarti ovunque! I nostri manubri occupano solo 0,2 m² e si adattano facilmente alla tua borsa da palestra. Che tu sia a casa, in ufficio o in riabilitazione, possono essere facilmente integrati nella tua routine quotidiana. Mantieniti in forma e in salute, anche in viaggio, con questi pesi versatili",
       "【Mai più rotolamenti】Il design quadrato garantisce stabilità e impedisce lo scivolamento. Questo rende la tua palestra domestica più sicura e il passaggio alla modalità flessioni un gioco da ragazzi. Goditi il ​​comfort e la funzionalità migliorata per un allenamento più efficace!"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 46.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B000A6T9I8",
@@ -234,7 +250,7 @@
     "price": {
       "value": 189,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -253,7 +269,7 @@
     "priceHistory": [
       {
         "value": 189,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -266,7 +282,7 @@
     "price": {
       "value": 86.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -298,7 +314,7 @@
     "priceHistory": [
       {
         "value": 86.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -310,7 +326,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -330,7 +346,7 @@
     "priceHistory": [
       {
         "value": 79.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -343,7 +359,7 @@
     "price": {
       "value": 249,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -362,14 +378,14 @@
     "priceHistory": [
       {
         "value": 249,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 803,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -382,14 +398,14 @@
     "price": {
       "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 1940,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Selezione Peso Veloce: Passa rapidamente da 5 kg a 25 kg in pochi secondi ruotando l’impugnatura. Questo manubrio 5-in-1 regolabile elimina l'attrito dei cambi manuali, mantenendo alta l'intensità dell'allenamento e il flusso senza interruzioni",
@@ -397,6 +413,12 @@
       "Sicurezza con Doppio Blocco: Il meccanismo rinforzato a due fasi verifica che ogni piastra rimanga saldamente. Gli aggiustamenti avvengono solo quando il manubrio è ancorato alla base, offrendo totale sicurezza durante esercizi di rematore pesante o pressioni sopra la testa",
       "Impugnatura Sicura, Maneggevolezza Tattili: L'impugnatura texturizzata in TPR offre una presa sicura che rimane salda anche durante le sessioni intense. Questo manubrio ergonomico riduce la fatica nelle mani e supporta un'esperienza di sollevamento più controllata",
       "Ingombro Poco, Potenza Ideale: Sostituisci cinque pesi fissi con un'unità elegante. Questo manubrio per fitness a casa si adatta facilmente in un angolo dell'armadio—una soluzione intelligente per appartamenti e piccole palestre domestiche, mantenendo l'ordine"
+    ],
+    "priceHistory": [
+      {
+        "value": 219.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -408,14 +430,14 @@
     "price": {
       "value": 174.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 2304,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 2305,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PERSONALIZZA IL TUO ALLENAMENTO IN UN ISTANTE: Passa facilmente da 2,5 kg a 12 kg con un semplice gesto! I nostri manubri regolabili offrono 10 livelli di peso, permettendoti di adattare l’intensità dell’allenamento in pochi secondi. Ideale sia per principianti che per utenti esperti. Puoi regolare il peso in qualsiasi momento durante l’allenamento, adattandolo facilmente ai diversi esercizi.",
@@ -423,6 +445,12 @@
       "SALVASPAZIO E FACILE DA RIPORRE: Design compatto con baricentro vicino all’impugnatura, ideale per un allenamento ergonomico a casa. Il set di manubri è facile da pulire, salvaspazio e delicato sul pavimento. Il vassoio di stoccaggio impedisce che i dischi di peso rotolino o si ribaltino, mantenendo ordine e praticità nella tua palestra di casa.",
       "COMFORT SUPERIORE PER SESSIONI PIÙ LUNGHE: l’impugnatura ergonomica di questo set manubri palestra protegge le tue mani, permettendoti di allenarti più a lungo senza fastidi. Le piastre di peso in ghisa sono rivestite in modo impermeabile e protette contro il sudore e l'umidità.",
       "DESIGN TEDESCO E SERVIZIO CLIENTI AD AMBURGO: DH FitLife è un marchio tedesco con sede ad Amburgo. I nostri prodotti sono sviluppati insieme a team esperti e trainer professionisti per garantire funzionalità e qualità. Per qualsiasi domanda o esigenza, il nostro servizio clienti è sempre a tua disposizione."
+    ],
+    "priceHistory": [
+      {
+        "value": 174.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -435,14 +463,14 @@
     "price": {
       "value": 249,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 12628,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 12659,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MANUBRIO REGOLABILE 2–24 KG (15 PESI IN 1): sostituisce 15 manubri tradizionali con un unico sistema compatto per allenamento full body a casa Prodotto venduto come singolo manubrio (per la coppia ordinare 2 pezzi)",
@@ -450,7 +478,17 @@
       "MAGGIORE ROBUSTEZZA: Rinforzati con robuste piastre in metallo e un sistema di bloccaggio ottimizzato per offrire maggiore durata, stabilità e sicurezza durante ogni allenamento.",
       "PRESA COMODA E ANTISCIVOLO: impugnatura stabile per curl, spinte, remate, squat e affondi; controllo sicuro anche in superserie e circuiti/HIIT",
       "DESIGN SALVASPAZIO CON VASSOI INCLUSI: più allenamento in meno spazio I vassoi mantengono l’area ordinata e aiutano a proteggere il pavimento durante il set-up"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 249,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 299,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GX93Z2PB",
@@ -461,14 +499,14 @@
     "price": {
       "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 7147,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 7151,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "12 pesi in 1 manubrio, da 3 a 24 kg: Una coppia di manubri regolabili sostituisce diversi set di manubri fissi e si adatta a tutti i livelli. Ideale per la muscolazione a casa, per allenare tutto il corpo senza ingombrare lo spazio",
@@ -476,6 +514,12 @@
       "Sicuro e stabile: La base è dotata di un sistema di auto-bloccaggio, il manubrio si libera solo quando tutti i dischi sono correttamente agganciati. Il meccanismo brevettato in lega di alluminio assicura un’eccellente stabilità, senza giochi né rumori",
       "Materiali durevoli e presa confortevole: Dischi in acciaio di qualità con rivestimento resistente al sudore e facili da pulire. L’impugnatura ergonomica in gomma e ABS offre un’ottima aderenza antiscivolo, per una presa sicura",
       "Compatto: Dimensioni compatte (40 x 20 x 21 cm) con base individuale per ciascun manubrio, facile da spostare e riporre in un angolo. La base profonda mantiene i manubri in posizione ed evita che rotolino"
+    ],
+    "priceHistory": [
+      {
+        "value": 219.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -487,14 +531,14 @@
     "price": {
       "value": 294,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 4072,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 4077,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "REGOLAZIONE DEL PESO IN SECONDI: Il set di manubri DH FitLife 2026 Nuovo dispone di 18 livelli di peso da 2,5 kg a 25 kg. Puoi regolare il peso individuale con una sola mano in pochi secondi. Il prodotto è adatto sia per principianti che per professionisti.È possibile cambiare il peso in qualsiasi momento durante l'allenamento per adattarlo a diversi esercizi.",
@@ -502,6 +546,12 @@
       "MASSIMIZZA SPAZIO E RISPARMIO: Design compatto per una palestra in casa completa. Il set di manubri 2026 Nuovo si distingue per il suo design compatto con un centro di gravità vicino al corpo – per un allenamento ergonomico. È salvaspazio, delicato sul pavimento e la base di appoggio previene il rotolamento o il ribaltamento accidentale.",
       "LAVORAZIONE PROFESSIONALE: Il set manubri palestra 2026 Nuovo ti promette la migliore esperienza di allenamento, grazie al manico ergonomico antiscivolo che è delicato per mani e dita, offrendo il massimo comfort. I dischi di peso in ghisa sono rivestiti in modo impermeabile e protetti contro il sudore e l'umidità.",
       "DESIGN TEDESCO E ASSISTENZA CLIENTI A HAMBURGO: DH FitLife è un marchio tedesco con sede ad Amburgo. I nostri prodotti sono sviluppati insieme a team esperti e istruttori qualificati, per garantire funzionalità e qualità. Per qualsiasi domanda o esigenza, il nostro servizio clienti è sempre a tua disposizione."
+    ],
+    "priceHistory": [
+      {
+        "value": 294,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -513,14 +563,14 @@
     "price": {
       "value": 69.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 568,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Set di manubri versatili regolabili: il nostro set di manubri è regolabile e ideale per l'allenamento a casa. I 2 manubri sono adatti per bicipiti, tricipiti, spalle, schiena, petto e gambe – perfetti per una costruzione muscolare efficace. Perfetto per fitness, allenamento di forza e allenamento funzionale in palestra a casa.",
@@ -528,6 +578,12 @@
       "Manici corti ergonomici con pesi: i 2 manubri sono dotati di impugnatura antiscivolo per una presa salda durante l'allenamento. I manubri sono comodi da tenere in mano, sia per uomini che per donne. Ideale per sessioni più lunghe senza mani o vesciche doloranti.",
       "Set di manubri con molti accessori: include 4 dischi da 1,5 kg, 4 dischi da 2 kg, 2 manubri, 4 chiusure a stella e 4 anelli di sicurezza. Perfetto per regolare l'intensità dell'allenamento: un set di manubri flessibile per principianti e esperti. Aumenta il tuo peso in base al tuo livello di allenamento.",
       "Delicato sul pavimento e robusto: i dischi sono realizzati in cemento compattato con rivestimento protettivo in plastica. Dopo l'allenamento, tutte le parti possono essere riposte rapidamente, perfette per una vita quotidiana attiva senza ingombranti attrezzature. Inoltre, il rivestimento protegge i pavimenti in modo affidabile da graffi e rumore."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.79,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -540,14 +596,14 @@
     "price": {
       "value": 295,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 2793,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 2799,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Regolazione del peso in pochi secondi: Passa facilmente da 3 kg a 24 kg con un semplice gesto! Questo manubrio regolabile offre 12 livelli di peso, permettendoti di adattare l’intensità dell’allenamento in pochi secondi, anche con una sola mano. Certificato EUIPO e ROHS, è ideale sia per principianti che per atleti esperti. Cambia peso rapidamente durante l’allenamento per adattarti a ogni esercizio.",
@@ -555,6 +611,12 @@
       "Sicurezza massima: Il supporto del manubrio è bloccabile. Grazie al sistema di bloccaggio automatico dei nostri pesi regolabili, il manubrio può essere rimosso dal supporto solo quando tutti i dischi di peso necessari sono fissati correttamente. Ogni disco di peso è dotato di una solida base di fissaggio che garantisce stabilità durante l’uso e previene qualsiasi oscillazione.",
       "Conservazione salvaspazio: Design compatto per una palestra in casa completa. Il manubrio è facile da pulire e può essere riposto in modo salvaspazio senza danneggiare il pavimento. Il vassoio di stoccaggio impedisce che i dischi di peso rotolino o si ribaltino accidentalmente. Il manubrio può essere posizionato separatamente oppure insieme al supporto e ai dischi aggiuntivi.",
       "DESIGN TEDESCO E ASSISTENZA CLIENTI AD AMBURGO: DH FitLife è un marchio tedesco con sede ad Amburgo. I nostri prodotti sono sviluppati insieme a team esperti e allenatori per garantire funzionalità e qualità. Per domande o esigenze, il nostro servizio clienti è sempre a disposizione per supportarti."
+    ],
+    "priceHistory": [
+      {
+        "value": 295,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -567,14 +629,14 @@
     "price": {
       "value": 150.07,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 40497,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 40914,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PESO REGOLABILE: i pesi regolabili con tecnologia GlideTech forniscono impostazioni di peso a cambio rapido",
@@ -582,6 +644,12 @@
       "PESI MULTIPLI: Il manubrio regolabile ATHLYT ha diverse gamme di peso - da 2,5 kg a 25 kg (2,5; 5; 7,5; 10; 12,5; 15; 17,5; 20; 22,5 e 25 kg",
       "DESIGN DELLA MANIGLIA SOFT-GRIP - I nostri manubri ATHLYT sono dotati di un design della maniglia sagomato, strutturato e con impugnatura morbida",
       "MATERIALE DUREVOLE - I nostri pesi a mano in cromo nero lucido hanno un bell'aspetto con un design semplice ed elegante. Si prega di notare che i manubri sono venduti singolarmente"
+    ],
+    "priceHistory": [
+      {
+        "value": 150.07,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -593,14 +661,14 @@
     "price": {
       "value": 64.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 867,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "FUNZIONE 2 in 1: Con il nostro set di manubri si rafforzano le braccia, le spalle, il petto, l'addome, la schiena e le gambe. Grazie al raccordo da 300mm, è possibile trasformare il manubrio corto in pochi secondi in un manubrio lungo.",
@@ -608,6 +676,12 @@
       "ALTA QUALITÀ E COMFORT: Grazie all'imbottitura in espanso spessa 1,5 cm del raccordo, è garantita la presa ottimale anche negli esercizi più duri, per il massimo comfort durante l'allenamento.",
       "IL SET COMPRENDE TUTTO: Manubri, 2 aste per manubri (in metallo), 4 chiusure doppie, 1 tubo di raccordo (300mm)",
       "TANTO PER I PRINCIPIANTI QUANTO PER GLI SPORTIVI: I nostri dischi di pesi sono riempiti di cemento e sabbia e rivestiti con plastica che non rovina il pavimento. Sollevamento pesi sulla panca, flessioni sulle ginocchia, per chi pratica sport intensivo, per chi si allena in casa o per gli appassionati di fitness - il set di manubri RE:SPORT consente di svolgere esercizi in modo ottimale."
+    ],
+    "priceHistory": [
+      {
+        "value": 64.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -620,14 +694,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
       "salesRank": 603,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Set di Pesi Regolabili 2-in-1: Si trasforma in pochi secondi tra due manubri e un bilanciere completo. Con 12 dischi — 4×2 kg, 4×1,5 kg, 4×1,25 kg — carica fino a 10 kg per manubrio o 20 kg sul bilanciere per un allenamento completo del corpo a casa",
@@ -635,6 +709,12 @@
       "Impugnatura Antiscivolo per Sollevamenti Sicuri: Le maniglie del set di manubri regolabili, in TPR morbido con texture zigrinata, proteggono i palmi durante sessioni lunghe, mantenendo una presa salda e sicura",
       "Tutta la Famiglia Coperta: Regolabile da leggero a pesante, questo set di pesi per palestra domestica si adatta a tutti i membri della famiglia, da chi inizia a chi spinge i propri limiti. Non serve dotarsi di set separati per diversi livelli di forma fisica",
       "Pesi Compatti, Facilità di Stoccaggio: Può essere riposto ordinatamente in un angolo, sotto una panca o in un armadio quando non in uso. Un completo set bilanciere 2 in 1 per allenamento di forza domestico che si adatta allo spazio senza occupare tutta la casa"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -647,14 +727,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 557,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 558,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Versatile: Può essere utilizzato come manubrio o bilanciere, grazie alla forma esagonale non rotola via e può essere utilizzato anche per flessioni. Ideale per l'allenamento di braccia, spalle, petto, addome, schiena e gambe",
@@ -662,6 +742,12 @@
       "Design antiscivolo: La barra del manubrio corto con texture antiscivolo evita che i manubri scivolino dalle mani; la barra del bilanciere è avvolta in schiuma, è antiscivolo e consente un allenamento più confortevole",
       "Sicuro: Le doppie chiusure assicurano che i pesi siano saldamente fissati e non si allentino facilmente (assicurati di serrarle prima dell'uso). La forma esagonale non rotola via, è facile da riporre e non danneggia il pavimento",
       "Materiali di alta qualità: Rivestimento protettivo in plastica a basso odore, riempimento in cemento e sabbia - non ci sono rumori estranei quando si scuote durante l'uso e ti godrai questi manubri per molti anni!"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -674,21 +760,23 @@
     "price": {
       "value": 144.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
       "salesRank": 1940,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
-      "Selezione Peso Veloce: Passa rapidamente da 2 kg a 12 kg in pochi secondi ruotando l’impugnatura. Questo manubrio 5-in-1 regolabile elimina l'attrito dei cambi manuali, mantenendo alta l'intensità dell'allenamento e il flusso senza interruzioni",
-      "Sviluppo Progressivo della Forza: Con cinque impostazioni di peso da 2 a 12 kg, questo manubrio regolabile è ideale per principianti e per chi desidera tonificare o fare allenamenti leggeri a casa, ti aiuta a padroneggiare la forma e a costruire una forza di base",
-      "Sicurezza con Doppio Blocco: Il meccanismo rinforzato a due fasi verifica che ogni piastra rimanga saldamente. Gli aggiustamenti avvengono solo quando il manubrio è ancorato alla base, offrendo totale sicurezza durante esercizi di rematore pesante o pressioni sopra la testa",
-      "Impugnatura Sicura, Maneggevolezza Tattili: L'impugnatura texturizzata in TPR offre una presa sicura che rimane salda anche durante le sessioni intense. Questo manubrio ergonomico riduce la fatica nelle mani e supporta un'esperienza di sollevamento più controllata",
-      "Ingombro Poco, Potenza Ideale: Sostituisci cinque pesi fissi con un'unità elegante. Questo manubrio per fitness a casa si adatta facilmente in un angolo dell'armadio—una soluzione intelligente per appartamenti e piccole palestre domestiche, mantenendo l'ordine"
+      "peso2/4,5/7/9,5/12 kg manubri pesi addominali allenamento esercizio braccia mani uomo atrezzi muscolare fitness sollevatore sollevamento bodybuilding donna peso manubrio regolabile in polipropilene regolazione rapida"
+    ],
+    "priceHistory": [
+      {
+        "value": 144.7,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -701,14 +789,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
       "salesRank": 875,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Piastra di peso resistente]: NOTA: Il peso del manubrio = il peso della piastra del manubrio + il peso dell'accessorio. Ad esempio 10 kg di manubri = 9 kg di piastra pesi + 1 kg di accessori。questi manubri sono realizzati con una miscela di elementi interni e sono ben imballati in una robusta custodia realizzata in plastica PE inodore. La copertura in silicone protegge la piastra del peso da graffi e previene danni al pavimento.",
@@ -716,6 +804,12 @@
       "[Impugnatura per manubrio]: se si suda durante l'allenamento, può prevenire efficacemente e garantire la sicurezza durante l'uso. Il manico è anche particolarmente resistente all'usura e può essere utilizzato a lungo.",
       "[Sudore e resistente all'uso]: l'impugnatura curva è antiscivolo e confortevole. Ha tubi in acciaio spessi, antiscivolo e a prova di sudore. L'impugnatura in gomma resistente all'usura può prevenire lesioni sportive. Inoltre, ha un filo più profondo che è più sicuro.",
       "[Fitness per diversi gruppi]: i manubri BIBIG possono essere utilizzati come set per uomini, manubri da fitness da donna anche manubri da fitness per bambini e anziani, poiché il peso dei manubri può essere cambiato in qualsiasi momento"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -727,14 +821,14 @@
     "price": {
       "value": 399.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:21:37.984Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 13431,
-      "checkedAt": "2026-12-30T12:21:37.984Z"
+      "salesRank": 13448,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MANUBRI REGOLABILI 2–24 KG: Questi manubri regolabili si impostano facilmente da 2 kg fino a 24 kg con incrementi da 2 kg, permettendoti di adattare l’allenamento al tuo livello e progredire in modo graduale.",
@@ -742,6 +836,12 @@
       "SISTEMA DI REGOLAZIONE RAPIDO E SICURO: Il peso si regola ruotando la maniglia mentre il manubrio è sulla base. Una volta sollevato, il sistema di blocco automatico mantiene il carico selezionato in totale sicurezza.",
       "IMPUGNATURA ANTISCIVOLO ERGONOMICA: La presa è progettata per offrire comfort e stabilità durante ogni esercizio, migliorando il controllo e riducendo il rischio di scivolamento.",
       "DESIGN SALVASPAZIO COMPATTO: Un’unica soluzione sostituisce più coppie di manubri, occupando poco spazio. Perfetti per home gym, personal studio o ambienti ridotti."
+    ],
+    "priceHistory": [
+      {
+        "value": 399.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {

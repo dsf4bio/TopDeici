@@ -8,13 +8,13 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "✅ 【Registrazione frontale 4K UHD cristallina】 Cattura ogni dettaglio in una risoluzione nitida 4K (3840*2160) con questa telecamera anteriore per auto. Dalle targhe ai viaggi notturni — non ti sfuggirà più nulla.",
@@ -22,6 +22,12 @@
       "✅ 【Controllo vocale, guida più sicura!】 Dillo e fatto! Questa dash cam supporta comandi vocali intelligenti come \"scatta foto\" o \"blocca il video\", mantenendo le mani sul volante e gli occhi sulla strada. Niente pulsanti, niente distrazioni — solo una guida più intelligente e sicura.",
       "✅ 【Doppia modalità notturna】 – Evita la sovraesposizione della targa causata dal riflesso dei fari. Bilancia intelligentemente luminosità e contrasto. Tramite l'App KAWA AUTO puoi selezionare \"Plate Clarity\" (privilegia targhe e dettagli) o \"Brighter View\" (aumenta la luminosità complessiva della scena). La visione notturna, a modo tuo.",
       "✅ 【Wi-Fi 6 e scheda TF da 64 GB gratuita】 – Goditi anteprima, download e condivisione dei video ultra-rapidi tramite Wi-Fi 6 (più veloce del Wi-Fi standard). Nessun consumo di dati del telefono. Include una scheda TF da 64 GB: basta inserirla e registrare subito, senza acquisti aggiuntivi."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -34,14 +40,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 109518,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 110548,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Adattamento universale] Progettato per l'adattabilità a più tensioni, questo kit di cablaggio rigido ACC supporta ingressi da 12 a 24 V ed eroga una potenza costante di 5 V/3 A MAX a qualsiasi dashcam tramite connettori Type-C per garantire un adattamento perfetto alla maggior parte dei veicoli",
@@ -49,6 +55,12 @@
       "[Facile installazione] la confezione include un set completo di strumenti di installazione, che rende il processo di installazione del kit hardwire rapido e senza sforzo.",
       "[Protezione da bassa tensione] Grazie alla protezione da bassa tensione, il kit cablato REDTIGER spegne automaticamente l'alimentazione dopo 60 secondi se la tensione è inferiore a 11,8 V (+-0,2). Non adatto ad autocarri con tensione superiore a 24 V. Maggiori protezioni di sicurezza come sovracorrente, cortocircuito, connessione inversa e surriscaldamento",
       "[Servizi] 18 mesi di garanzia di sostituzione per problemi di qualità"
+    ],
+    "priceHistory": [
+      {
+        "value": 27.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -61,14 +73,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 1123,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Installazione Mini e Flessibile】La 70mai Dash Cam M310 Plus 4K (singolo canale) presenta un design senza schermo e un corpo ultra compatto da 92,6 × 43,1 × 46,5 mm. Si integra discretamente nell’abitacolo senza compromettere l’estetica degli interni né distrarre durante la guida. Supporta una rotazione manuale a 360°, consentendo l’installazione sia sul parabrezza anteriore che posteriore. L'app permette attivare flip e mirror video, utile anche se installata capovolta.",
@@ -76,7 +88,17 @@
       "【Visione Notturna Avanzata e WDR】La dash cam è dotata di un’ampia apertura F1.55 che consente un maggiore ingresso della luce e immagini più luminose anche in condizioni di scarsa illuminazione. L’obiettivo 2G4P a sei strati riduce efficacemente distorsioni e differenze cromatiche. La tecnologia WDR bilancia automaticamente l’esposizione, evitando aree sovraesposte o sottoesposte, mentre la riduzione del rumore 3D migliora la nitidezza delle immagini. I video rimangono chiari e dettagliati anche in tunnel o su strade poco illuminate.",
       "【Registrazione di Emergenza fino a 210s】La M310 Plus 4K introduce un sistema avanzato di pre-registrazione d’emergenza. In condizioni normali, registra in loop con segmenti da 1 a 3 minuti. In caso di collisione, aggiunge automaticamente 30 secondi dopo l’impatto. Se l’incidente avviene entro i primi 10 secondi del segmento corrente, il sistema combina il clip precedente con i 30 secondi successivi all’impatto. Se invece l’impatto avviene dopo i primi 10 secondi, viene salvata la registrazione dal segmento corrente fino a 30 secondi dopo la collisione. La durata totale del video di emergenza può arrivare fino a 210 secondi, fornendo prove video più complete.",
       "【Monitoraggio Parcheggio 24H e Time-Lapse】Questa dash cam per auto supporta sia la registrazione time-lapse sia il rilevamento automatico delle collisioni. In modalità time-lapse registra a 1 fotogramma al secondo con basso consumo energetico, comprimendo 30 minuti di registrazione in 1 minuto per risparmiare spazio di archiviazione e batteria. Se viene rilevata una collisione mentre il veicolo è parcheggiato, la dash cam si riattiva automaticamente e registra un video di emergenza di 30 secondi.La modalità Time-Lapse richiede un Kit di Cablaggio, venduto separatamente: UP03 (ASIN: B0C36J71VG) oppure UP06 (ASIN: B0FF52F6ZB)."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FC68MRZC",
@@ -88,14 +110,14 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 450,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 449,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Registrazione Duale 4K + 1080P con Rotazione a 360°】Questa dash cam per auto offre una vera risoluzione 4K grazie alla telecamera anteriore (FOV 140°), che registra video Ultra HD 4K (3840 × 2160). La telecamera posteriore da 1080P con rotazione a 360° può riprendere l’interno dell’auto oppure la strada dietro il veicolo, fornendo prove affidabili in caso di collisioni o controversie e garantendo una guida più sicura e tranquilla.",
@@ -103,7 +125,17 @@
       "【Registrazione di Emergenza Estesa fino a 210s】La 70mai A800SE offre una soluzione di pre-registrazione video di emergenza più lunga. Registra automaticamente da 10 secondi fino a 3 minuti prima dell’impatto e 30 secondi dopo la collisione. Con una durata totale fino a 210 secondi, consente di salvare l’intera dinamica dell’incidente. I video di emergenza vengono archiviati automaticamente in una cartella dedicata.",
       "【Monitoraggio del Parcheggio 24H & Sensore G】Con il Kit di Cablaggio 70mai UP03 Type-C, il G-sensor rileva automaticamente urti o collisioni improvvise quando il veicolo è parcheggiato. La dash cam supporta inoltre la modalità time-lapse, che consente la registrazione continua 24 ore su 24 occupando solo 1/30 dello spazio di archiviazione normale.Kit di Cablaggio UP03 venduto separatamente (ASIN: B0C36J71VG). 【Questo modello non è compatibile con i kit di cablaggio 4G.】",
       "【Registrazione in Loop & Memoria Estesa】Grazie alla funzione di registrazione in loop, la dash cam sovrascrive automaticamente i file più vecchi quando la memoria è piena, garantendo una registrazione continua senza dover eliminare manualmente i video. L’A800SE include una scheda microSD da 128 GB già pronta all’uso, così non dovrai acquistarne una separatamente. Con una scheda microSD da 128 GB, può registrare fino a circa 8 ore utilizzando solo la telecamera anteriore.Supporta schede microSD da 32 GB a 512 GB (classe U3 o superiore)."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 139.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 159.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HDTZFMBX",
@@ -115,14 +147,14 @@
     "price": {
       "value": 153.86,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 74010,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 74129,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Dashcam 3 Canali 4K】UHD 4K Anteriore + 1080P Posteriore + 1080P Interna offrono insieme una copertura panoramica quasi a 360° — camera frontale grandangolare da 170°, posteriore (160°) e interna (160°) — catturando contemporaneamente un'ampia visione della strada e i dettagli dell'abitacolo. Display IPS da 3,16\" integrato — ideale per gite in famiglia, autisti professionisti e servizi di ride-sharing. Questa dashcam anteriore e posteriore garantisce una protezione completa in ogni viaggio.",
@@ -130,7 +162,17 @@
       "【Registrazione in Loop e Timelapse】 È già inclusa una scheda di memoria da 128 GB. La registrazione in loop mantiene questa camara coche grabadora in funzione senza interruzioni — quando la memoria è piena, i file più vecchi vengono sovrascritti automaticamente e la registrazione non si ferma mai. La funzione timelapse comprime le lunghe sessioni di parcheggio in brevi clip a riproduzione rapida, risparmiando così spazio di archiviazione. Con 128 GB, la durata di registrazione è nettamente superiore a quella di una scheda da 32 GB o 64 GB — più sequenze, più prove, disponibili più a lungo. 【Si consiglia un kit di cablaggio per una sorveglianza continua — venduto separatamente】",
       "【GPS Integrato】 Questa dash cam 4K registra il percorso, la velocità in tempo reale, la posizione, la bussola e il timestamp, con i dati GPS integrati direttamente nei video. Consulta le sequenze geolocalizzate tramite il lettore GPS per Windows e Mac o l'app — prove solide in caso di incidente.",
       "【WiFi 5,8 GHz e Controllo tramite App】 Collega questa camara para coche al tuo dispositivo iOS/Android tramite WLAN dual band a 5,8 GHz e 2,4 GHz. Utilizza l'app TERUNSOUL per un funzionamento fluido, anteprima istantanea, download a 20 MB/s, condivisione con amici, familiari o assicurazione, nonché aggiornamenti firmware wireless."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 153.86,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 161.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0D632989Y",
@@ -140,16 +182,16 @@
     "model": "WD03",
     "image": "https://m.media-amazon.com/images/I/41V0JK2kF9L._SL500_.jpg",
     "price": {
-      "value": 36.09,
+      "value": 35.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 3561,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 3562,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🚗【Funzioni avanzate】 Questa dash cam è dotata di registrazione in loop, sensore G, monitoraggio del parcheggio, rilevamento del movimento e funzione WDR, offrendoti soluzioni per diverse situazioni e un'esperienza di guida sicura.",
@@ -157,7 +199,17 @@
       "🚗【Wi-Fi integrato/Controllo tramite app intelligente】La WD03 si connette all'app per smartphone tramite Wi-Fi integrato. Utilizza l'app mobile per visualizzare, riprodurre e gestire i dati di guida sul tuo dispositivo iOS o Android. Inoltre, puoi scaricare e modificare i video direttamente dall'app e, grazie alla funzione di condivisione con un solo clic, puoi condividere i tuoi viaggi e i momenti più emozionanti con amici e familiari. Nota: il Wi-Fi ha una portata effettiva di 3-5 metri e non supporta la connessione remota.",
       "🚗【Visione notturna migliorata】 La WD03 è dotata di una telecamera anteriore e posteriore con 6 lenti in vetro di alta qualità, che garantiscono un'eccellente nitidezza delle immagini. L'ampia apertura F1.8 e l'esposizione automatica assicurano prestazioni ottimali in condizioni di scarsa illuminazione, grazie anche alla tecnologia di visione notturna a infrarossi e all'ampia gamma dinamica. Con queste funzionalità avanzate, la dash cam è in grado di catturare targhe e segnali stradali in modo nitido, anche nelle notti di pioggia.",
       "🚗【Visione notturna migliorata】 La WD03 è dotata di una telecamera anteriore e posteriore con 6 lenti in vetro di alta qualità, che garantiscono un'eccellente nitidezza delle immagini. L'ampia apertura F1.8 e l'esposizione automatica assicurano prestazioni ottimali in condizioni di scarsa illuminazione, grazie anche alla tecnologia di visione notturna a infrarossi e all'ampia gamma dinamica. Con queste funzionalità avanzate, la dash cam è in grado di catturare targhe e segnali stradali in modo nitido, anche nelle notti di pioggia."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 35.72,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DT5XVH6C",
@@ -169,14 +221,14 @@
     "price": {
       "value": 91.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 361086,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 361945,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dash Cam 4K con copertura a 170°: la dash cam CIEVIE D100 anteriore e posteriore dispone di una fotocamera frontale ultra HD 4K e di una fotocamera posteriore 1080p, dotata di un'ampia apertura F2.0. L'obiettivo grandangolare a 170° cattura filmati cristallini, riducendo significativamente i punti ciechi e coprendo fino a sei corsie. Ciò garantisce una registrazione dettagliata di segnali stradali, targhe e condizioni stradali, fornendo prove complete in caso di incidenti o incidenti.",
@@ -184,6 +236,12 @@
       "Fotocamera girevole a 360° e schermo IPS da 1,5 pollici: la fotocamera frontale regolabile a 290° e la fotocamera posteriore girevole a 360° funzionano in tandem per adattarsi a qualsiasi modello di auto o posizione di montaggio. E con uno schermo IPS HD da 1,5\", monitora lo stato in tempo reale e avvia la registrazione istantaneamente, senza necessità di configurazioni complesse o regolazioni manuali.",
       "Registrazione in loop e scheda SD da 64 GB: la telecamera dispone di registrazione in loop, sovrascrivendo automaticamente i file più vecchi quando la scheda SD da 64 GB inclusa è piena (espandibile fino a 256 GB per viaggi più lunghi o driver di rideshare). Resiste a temperature estreme (da -20 ℃ a 70 ℃), rendendolo ideale per estati desertiche o inverni nevosi.",
       "Monitor parcheggio 24/7 e protezione G-Sensor: con monitoraggio del parcheggio 24 ore su 24 (richiede un kit hardwire, venduto separatamente), la dash cam passa automaticamente alla modalità parcheggio quando l'auto è parcheggiata, registrando collisioni o movimenti intorno al veicolo. Il sensore G integrato rileva impatti improvvisi, blocca il filmato e lo salva in una cartella protetta per evitare la sovrascrittura, garantendo la conservazione delle prove critiche."
+    ],
+    "priceHistory": [
+      {
+        "value": 91.6,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -196,14 +254,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 95021,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 96046,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Dash Cam Auto 4K Ultra HD – Doppia Telecamera Anteriore e Posteriore ad Alta Definizione】Goditi una protezione completa con questadash cam autoa doppia lente: la fotocamera anteriore registra in vero 4K Ultra HD con grandangolo da 170°, mentre la retrocamera cattura video nitidi in 1080P con angolo di 150°. Ogni dettaglio, come targhe e segnali stradali, viene registrato con precisione per offrirti prove affidabili in caso di incidente. Grazie al sensore Sony STARVIS 2 e alle lenti multistrato, questadashcam autogarantisce immagini realistiche e colori fedeli anche in condizioni di luce difficili.",
@@ -211,7 +269,17 @@
       "【Visione Notturna Avanzata con Sony STARVIS 2】La tecnologia Sony STARVIS 2 combinata e lenti a 6 strati assicura registrazioni chiare anche di notte, contro luce o nei tunnel. Questadash cam auto 360 gradioffre immagini dettagliate e colori nitidi per una guida più sicura in qualsiasi situazione. Il design compatto non ostacola mai la visuale durante la guida.",
       "【Sorveglianza Parcheggio 24/7 & Sensore G Intelligente】Con il kit hardwire opzionale (venduto separatamente), ladash cam autoentra automaticamente in modalità parcheggio. In caso di urti o collisioni, il sensore G a 3 assi attiva immediatamente una registrazione d’emergenza che viene salvata in una cartella protetta senza rischio di sovrascrittura. Scegli tra registrazione Time-Lapse a basso consumo o modalità Pre-Recording che salva da 30 a 60 secondi prima e dopo l’evento. Protezione continua giorno e notte.",
       "【Registrazione Loop Intelligente & Controllo Vocale Hands-Free】La registrazione in loop sovrascrive automaticamente i file più vecchi quando la scheda è piena, mantenendo al sicuro i video bloccati manualmente. Grazie al controllo vocale intelligente (9 comandi vocali supportati in inglese, come attivare/disattivare audio o scattare foto), puoi gestire la tuadashcam autosenza togliere le mani dal volante, aumentando sicurezza e comodità durante la guida."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CYT5VRCD",
@@ -223,14 +291,14 @@
     "price": {
       "value": 39.34,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 4618,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 4622,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🏆【Ultra HD 4K Dash Cam Frontale】La Dash Cam Auto D200 cattura il tuo viaggio con una straordinaria risoluzione 4K (3840x2160) tramite la sua fotocamera frontale. Dotata di una lente a 6 vetri, apertura F1.8 e un angolo ampio di 170°, questa dashcam massimizza la copertura, riduce i punti ciechi e cattura dettagli essenziali come segnali stradali e targhe con una chiarezza eccezionale.",
@@ -238,7 +306,17 @@
       "🚕【Visione Notturna Avanzata con Tecnologia WDR】La dashcam auto utilizza la tecnologia WDR, combinata con un sistema a lente a 6 vetri e un'apertura ultra-grande F1.8, per migliorare la sicurezza durante la guida notturna. La configurazione avanzata di questa dash cam migliora la sensibilità alla luce, riduce il rumore e bilancia l'esposizione, garantendo riprese chiare e dettagliate anche in condizioni di scarsa illuminazione. Perfetta per catturare dettagli critici su strade buie o di notte.",
       "🕒【Sorveglianza Parcheggio 24 Ore e Time Lapse】Quando parcheggiata, la dashcam passa automaticamente alla modalità parcheggio, offrendo sorveglianza 24 ore su 24. La funzione Time Lapse registra a un basso frame rate per conservare energia, monitorando continuamente il tuo veicolo. È necessario un kit di collegamento diretto per questa funzione (NON INCLUSO).",
       "🔁【Registrazione in loop e protezione G-Sensor】La funzione di registrazione in loop automatica della dashcam garantisce che i vecchi video vengano sovrascritti quando la scheda SD raggiunge la capacità massima. Il G-Sensor integrato rileva urti o vibrazioni improvvise, bloccando i video importanti per evitare che vengano sovrascritti. Compatibile con schede Micro SD fino a 256 GB. Per altre schede di memoria, consigliamo di utilizzare schede MicroSD di Classe 10 o superiore di marchi affidabili come Samsung o SanDisk.(Scheda SD non inclusa)"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.34,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CKXMKRCS",
@@ -248,7 +326,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -279,15 +357,15 @@
     "priceHistory": [
       {
         "value": 49.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "A1",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 7013,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 7018,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -298,7 +376,7 @@
     "price": {
       "value": 304.45,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -318,15 +396,15 @@
     "priceHistory": [
       {
         "value": 304.45,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "A229 Pro 2CH",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 137694,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 138705,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -337,7 +415,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -370,19 +448,19 @@
     "priceHistory": [
       {
         "value": 79.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "D600PRO",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 1660,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 1661,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -395,14 +473,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 1123,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【1620P QHD & 139° FOV】Dotata di una fotocamera da 3 megapixel, la dash cam per auto 70mai M310 Plus 3K registra in alta risoluzione 1620P. Fornisce immagini quasi 1,5 volte più nitide rispetto alle dash cam standard 1080P. La dash cam frontale può catturare facilmente targhe, segnali stradali e altri dettagli critici sulla strada. Il campo visivo grandangolare di 139° consente di monitorare più corsie e riduce gli angoli ciechi.",
@@ -410,7 +488,17 @@
       "【Monitoraggio di Parcheggio 24H】Dotata di G-sensor integrato, questa telecamera per auto atti vandalici rileva collisioni o attività anomale intorno al veicolo durante il parcheggio, all'avvio verrà riprodotto un messaggio vocale che indica che il video del monitoraggio del parcheggio è stato registrato. [Richiede il kit di cablaggio 70mai (ASIN: B0C36J71VG) o il kit di cablaggio regolabile UP06 (ASIN: B0FF52F6ZB), entrambi venduti separatamente]",
       "【Registrazione Ciclica & Archiviazione Intelligente】La videocamera per auto M310 Plus sovrascrive automaticamente i file più vecchi, permettendoti di registrare continuamente senza mai preoccuparti di esaurire lo spazio di archiviazione. Allo stesso tempo, i video di emergenza e le clip del monitoraggio parcheggio vengono salvati in una cartella separata. Supporta microSD 16-256GB (Classe 10). 【MicroSD non inclusa, venduta a parte】",
       "【Registrazione Time-Lapse】La mini dashcam M310 comprime 30 minuti di riprese in 1 minuto, consentendo un monitoraggio continuo del parcheggio a 1 fps. Questa funzione ottimizza lo spazio sulla scheda e ti permette di rivedere ore di sorveglianza in pochi minuti, individuando rapidamente qualsiasi evento chiave. 【Nota: Funzione attiva solo con il Kit Cablato 70mai UP03/UP06, venduto separatamente, UP03 ASIN: B0C36J71VG / UP06 ASIN: B0FF52F6ZB)】"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CL49DMKG",
@@ -422,14 +510,14 @@
     "price": {
       "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 10024,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 10027,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Scheda SD Non Inclusa — Nota: la confezione attuale non include una scheda Micro SD. Se hai bisogno di una scheda SD compatibile, contatta il nostro servizio clienti; saremo lieti di assisterti. Una versione precedente del manuale potrebbe menzionare una scheda SD preinstallata. Ci scusiamo per la confusione.",
@@ -437,7 +525,17 @@
       "【Wi-Fi Integrato e Controllo Tramite App Viidure】Connettiti all'app Viidure per l'anteprima in diretta, riprodurre o scaricare le registrazioni e gestire le impostazioni della telecamera dallo smartphone. La connessione Wi-Fi è locale e non fornisce l'accesso a Internet.",
       "Suggerimenti per la connessione Wi-Fi: tieni il telefono vicino alla dash cam accesa e connettiti al suo Wi-Fi prima di aprire l'app. Rimani connesso durante l'anteprima o il download dei video e disabilita l'unione automatica dopo l'uso. Il Wi-Fi non è richiesto durante la guida.",
       "【Registrazione in Loop Intelligente】Quando la cartella è piena, il dispositivo attiva la registrazione in loop. I video bloccati e quelli normali vengono salvati in due cartelle separate, così puoi trovare rapidamente i file importanti. In teoria, non è mai necessario formattare la scheda SD. Per evitare di perdere momenti di registrazione importanti, salvali immediatamente."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 44.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HF87RXJX",
@@ -449,14 +547,14 @@
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 9599,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 9603,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【4K UHD Canale Singolo】Questa dashcam a canale singolo 70mai A800Nano offre una registrazione autentica in 4K a una risoluzione di 3840×2160 e 25fps per filmati fluidi e dettagliati. Abbinata a una lente grandangolare da 140° con bassa distorsione, copre più corsie e offre immagini naturali e realistiche per catturare chiaramente targhe, segnali stradali e veicoli circostanti. Ideale per tragitti urbani e incidenti imprevisti, fornendo prove visive affidabili per i sinistri.",
@@ -464,7 +562,17 @@
       "【Display IPS da 1,9\" | Design Compatto e Discreto】Questa 4K dash cam presenta un design compatto, discreto e nascosto che si integra naturalmente con gli interni dell'auto senza ostacolare la visuale di guida. Nonostante le dimensioni ridotte, è dotata di uno schermo IPS HD da 1,9 pollici e pulsanti fisici, che ti permettono di riprodurre le registrazioni e regolare le impostazioni direttamente sul dispositivo – senza bisogno di app mobile. Questo elimina problemi come ritardi di connessione wireless o perdita di segnale, consentendo la revisione immediata dei filmati sul posto e la verifica delle prove.",
       "【Video di Emergenza con Pre-Registrazione Estesa】Cattura fino a 180 secondi prima e 30 secondi dopo un incidente, preservando l'intera sequenza degli eventi e fornendo agli utenti delle 70mai dash cam prove più solide in caso di incidente. La durata effettiva della pre-registrazione dipende dalla posizione della clip in loop e dall'impostazione del loop da 1/2/3 minuti. Ti consigliamo di eseguire il backup tempestivo dei video importanti, poiché la sovrascrittura in loop si applica comunque quando la scheda è piena.",
       "【Monitoraggio Parcheggio 24 Ore | Registrazione in Loop】Questa dash cam per auto fornisce un monitoraggio del parcheggio 24 ore su 24 per il tuo veicolo. Presenta 5 livelli regolabili di sensibilità del G-sensor e attiva automaticamente una registrazione di 30 secondi al rilevamento di una collisione. La modalità time-lapse comprime 15 minuti di filmati di parcheggio in 1 minuto per risparmiare spazio di archiviazione ed estendere il tempo di monitoraggio. La registrazione in loop sovrascrive automaticamente le clip più vecchie per un utilizzo continuo. 【Il monitoraggio del parcheggio richiede il kit di cablaggio 70mai UP03/UP06, venduto separatamente.】"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 74.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HTJZQWQF",
@@ -476,14 +584,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 10393,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 10398,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dashcam auto doppia con fronte 4K (170°) e retro 2K QHD (150°). Grazie all'apertura F1.5 e alla visione notturna WDR, cattura immagini nitide anche di notte. In caso di tamponamento o fuga, garantisce prove video chiare con targhe leggibili per una dichiarazione assicurativa senza contestazioni. Ideale per conducenti NCC, Taxi e Uber",
@@ -491,7 +599,17 @@
       "Il G-Sensor (sensore di gravità) integrato rileva oscillazioni improvvise e collisioni. Sia che il veicolo sia in movimento o in sosta (modalità parcheggio), avvia automaticamente una registrazione di emergenza e blocca il video. Questi file protetti non verranno mai sovrascritti dalla registrazione in loop, garantendo la conservazione delle tue prove video più critiche in caso di collisione o controversia",
       "La funzione registrazione in loop sovrascrive automaticamente i video più vecchi (non bloccati) quando la memoria è piena, garantendo una registrazione continua e senza interruzioni. Una scheda SD da 64GB è inclusa nella confezione: non è necessario acquistare schede aggiuntive, la dashcam è operativa appena estratta dalla scatola (si consiglia la formattazione nell'apparecchio prima del primo utilizzo)",
       "Collega semplicemente questa caméra embarquée all'accendisigari della tua auto per un'installazione facile e rapida: si avvia e registra automaticamente all'accensione del motore. L'interfaccia USB Type-C offre una compatibilità universale (cavo C-C venduto separatamente). Nota importante: Questo enregistreur de conduite non ha batteria interna. Al primo utilizzo, collegarlo al caricatore per auto per 5 minuti per il pre-riscaldamento prima dell'accensione"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 62.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F2MX4FJQ",
@@ -503,14 +621,14 @@
     "price": {
       "value": 44.41,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 26065,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 26063,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🚗【Dash Cam 2.5K UHD】Questa dash cam cattura la strada nei minimi dettagli grazie alla sua risoluzione frontale 2.5K (1440p/30fps). L'obiettivo grandangolare da 170°, l'ampia apertura F1.8 e la visione notturna WDR consentono di catturare immagini nitide anche in condizioni di scarsa illuminazione, garantendo una copertura completa. Il lettore di schede incluso semplifica il trasferimento dei file al computer.",
@@ -518,6 +636,12 @@
       "🚗【Wi-Fi integrato / Controllo tramite app mobile】La WD04 si connette al tuo smartphone tramite Wi-Fi integrato. Utilizza l'app mobile per visualizzare, riprodurre e gestire il tuo CarLog sul tuo dispositivo iOS o Android. Puoi anche scaricare e modificare i video direttamente dall'app e condividere i paesaggi e i momenti salienti del tuo viaggio con i tuoi cari con un solo tocco. Nota: la portata del Wi-Fi è di 3-5 metri e la connessione remota non è supportata.",
       "🚗【Registrazione in loop e protezione delle prove】La dashcam sovrascrive automaticamente i video più vecchi con i più recenti. I video possono essere registrati e archiviati localmente su una scheda di memoria microSD durante la guida, garantendo che le prove video vengano acquisite e protette dalla sovrascrittura. È compatibile con schede di memoria microSD ad alta resistenza di Classe 10 (e superiori) da 16 GB a 128 GB.",
       "🚗【Dashcam ad alta risoluzione con visione notturna migliorata】Progettata per gli automobilisti, questa dashcam è dotata di 6 lenti in vetro di alta qualità sulla parte anteriore, che offrono un'eccellente nitidezza delle immagini. L'ampia apertura F1.8 e l'esposizione automatica (con possibilità di regolazione manuale) garantiscono prestazioni ottimali in condizioni di scarsa illuminazione, grazie alla visione notturna a infrarossi e a un'ampia gamma dinamica. Grazie a queste funzionalità avanzate, questa dash cam cattura targhe e segnali stradali con grande nitidezza, anche in caso di pioggia."
+    ],
+    "priceHistory": [
+      {
+        "value": 44.41,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -530,14 +654,14 @@
     "price": {
       "value": 65.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:22:36.504Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 17134,
-      "checkedAt": "2026-12-30T12:22:36.504Z"
+      "salesRank": 17133,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "4K+2K Dashcam Doppia: 4K anteriore, 2K posteriore – riprese nitide di ogni dettaglio. Targhe, corsie stradali, segnali stradali: la doppia registrazione fornisce prove e maggiore sicurezza in ogni viaggio.**",
@@ -545,7 +669,17 @@
       "Wi-Fi 5GHz, Controllo tramite App & Schermo 3,2\": Visualizza e scarica video o modifica le impostazioni direttamente dall’app. Il display da 3,2 pollici consente il controllo diretto sul dispositivo.",
       "Sorveglianza Parcheggio 24H & Sensore G: Con kit hardwire opzionale, la dashcam supporta la sorveglianza parcheggio 24 ore su 24. Il sensore G integrato rileva urti o collisioni e protegge automaticamente le registrazioni importanti dalla sovrascrittura.",
       "Grandangolo 170° con Visione Notturna WDR: Ampio campo di ripresa che copre più corsie stradali, la tecnologia WDR garantisce riprese chiare anche in condizioni di illuminazione difficili e di notte."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 65.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C5J4FXXH",
@@ -555,7 +689,7 @@
     "price": {
       "value": 162.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -584,7 +718,7 @@
     "priceHistory": [
       {
         "value": 162.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -596,7 +730,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -627,7 +761,7 @@
     "priceHistory": [
       {
         "value": 119.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -639,7 +773,7 @@
     "price": {
       "value": 182.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -669,12 +803,12 @@
     "priceHistory": [
       {
         "value": 182.39,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -685,7 +819,7 @@
     "price": {
       "value": 239.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -714,7 +848,7 @@
     "priceHistory": [
       {
         "value": 239.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -726,7 +860,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -742,12 +876,12 @@
     "priceHistory": [
       {
         "value": 109.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {

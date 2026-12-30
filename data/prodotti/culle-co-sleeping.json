@@ -9,14 +9,14 @@
     "price": {
       "value": 89.61,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 587,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 592,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "VICINA DI NOTTE: La culla co sleeping Lionelo Pari si mette fianco letto in modalità culla next to me. Abbassi un lato per un accesso rapido. La rete traspirante migliora visibilità e aria. L’inclinazione regolabile aiuta il comfort",
@@ -24,7 +24,17 @@
       "DOLOCE FUNZIONE DONDOLO: La culla 3 in 1 passa da culla per neonato standalone a dondolo in pochi secondi ruotando i pattini su entrambi i lati. Utile per i momenti di calma a casa, in pochi gesti, mentre tu resti vicino e puoi controllare",
       "MATERASSO INCLUSO T25: Culla con materasso in schiuma T25 da 2 cm che offre un supporto adeguato. Il rivestimento Peach Skin è piacevole al tatto, si sfila facilmente e si può lavare. Il materasso si pulisce anche con panno umido ogni giorno",
       "MOBILE E COMPATTA: La culla per neonato ha 4 ruote con blocco per spostarla tra le stanze con stabilità. In dotazione borsa da trasporto per viaggi e dimensioni compatte per piccoli spazi. Non adatta a bimbi che si siedono o si tirano su"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 89.61,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 94.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08F7VSSH7",
@@ -35,7 +45,7 @@
     "price": {
       "value": 219.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -67,7 +77,7 @@
     "priceHistory": [
       {
         "value": 219.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -78,9 +88,9 @@
     "brand": "Kinderkraft",
     "image": "https://m.media-amazon.com/images/I/31zC38v+M6L._SL500_.jpg",
     "price": {
-      "value": 48.14,
+      "value": 48.31,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -109,13 +119,13 @@
     ],
     "priceHistory": [
       {
-        "value": 48.14,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 48.31,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 74.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -127,7 +137,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -157,7 +167,7 @@
     "priceHistory": [
       {
         "value": 69.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -168,9 +178,9 @@
     "brand": "Foppapedretti",
     "image": "https://m.media-amazon.com/images/I/31ftjf9UZkL._SL500_.jpg",
     "price": {
-      "value": 57.03,
+      "value": 56.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -199,8 +209,8 @@
     ],
     "priceHistory": [
       {
-        "value": 57.03,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 56.99,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -212,16 +222,16 @@
     "model": "1",
     "image": "https://m.media-amazon.com/images/I/31vb54OXC0L._SL500_.jpg",
     "price": {
-      "value": 128,
+      "value": 142.31,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 996,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 999,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "NEXT2ME ESSENTIAL: La culla fianco letto di Chicco che offre ai genitori un'ottima praticità grazie a un sistema di piegatura istantanea che consente di chiuderla e di aprirla in soli 3 secondi, senza rimuovere il materasso",
@@ -229,7 +239,17 @@
       "COMPATIBILE CON DIVERSI LETTI: L'altezza è regolabile (esistono 6 differenti livelli di altezza) e i piedini si piegano per allineare la barriera della culla al materasso dei genitori",
       "BUONA CIRCOLAZIONE DELL'ARIA: Due lati della culla sono realizzati con una maglia a rete per garantire una circolazione dell'aria ottimale e per consentire ai genitori di vedere il bambino",
       "ACCESSORI INCLUSI: La confezione include una borsa da viaggio per trasportare facilmente la culla, un materasso traspirante e un kit per fissare la culla al letto"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 142.31,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 159,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HKZL9WTP",
@@ -241,14 +261,14 @@
     "price": {
       "value": 679,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 16658,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 16725,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Letto multifunzione 7 in 1: il lettino si trasforma in 7 funzioni diverse e cresce con il vostro bambino.",
@@ -256,6 +276,12 @@
       "Uso versatile: dalla culla al lettino, questo letto 7 in 1 accompagnerà il bambino attraverso diverse fasi di sviluppo.",
       "TWEETO Qualità: il letto per bambini del marchio tweeto convince grazie alla sua finitura solida e ai materiali durevoli per un sonno sicuro.",
       "Salvaspazio e pratico: il design convertibile consente di risparmiare spazio e offre una soluzione di sonno a lungo termine per il tuo bambino in crescita."
+    ],
+    "priceHistory": [
+      {
+        "value": 679,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -267,7 +293,7 @@
     "price": {
       "value": 119.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -297,7 +323,7 @@
     "priceHistory": [
       {
         "value": 119.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -311,14 +337,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 9342,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 9346,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LETTINO NEONATO FIANCO LETTO: culla 2 in 1 da usare fianco letto per avere il tuo bambino accanto a te o in modo indipendente quando la sponda è sollevata (dalla nascita a 6 mesi)",
@@ -326,6 +352,12 @@
       "SCORRIMENTO FACILE: grazie ai piedini regolabili pui far scorrere facilmente il lettino per avvicinarlo al letto dei genitori - il fissaggio avviene tramite lunghe cinghie di sicurezza",
       "4 INCLINAZIONI E 5 ALTEZZE: il materasso è regolabile in 5 altezze diverse per adattarsi all'altezza del letto dei genitori e si può inclinare per raggiungere una posizione sollevata ideale per i bambini che soffrono di reflusso",
       "CAPIENTE CESTELLO PORTAOGGETTI: usalo per conservare e avere a portata di mano tutto l'occorrente per il tuo bambino, pappe, pannolini e anche lenzuolini puliti"
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -337,7 +369,7 @@
     "price": {
       "value": 94.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -369,7 +401,7 @@
     "priceHistory": [
       {
         "value": 94.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -383,20 +415,26 @@
     "price": {
       "value": 94.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 49789,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 49857,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "👨‍👩‍👦 CULLA PER BAMBINI: Può essere utilizzata come lettino indipendente per il bambini e anche come lettino co-sleeping. Quest'ultimo offre al bambino un senso di sicurezza essendo vicino ai genitori.",
       "🦟 ZANZARIERA STANDARD: Include zanzariera per salvaguardare il bambino dagli attacchi delle zanzare. Molto facile da incorporare e rimuovere grazie alle sue impugnature a pressione.",
       "⬆️⬇️ REGOLABILE E SICURO: Grazie ai suoi 6 livelli di altezza, il lettino può essere facilmente regolato all'altezza del letto dei genitori. Inoltre, include le cinghie di fissaggio per fornire una maggiore sicurezza al lettino co-sleeping.",
       "✔️ APERTURA LATERALE - Uno dei lati della culla è pieghevole e si apre facilmente con una cerniera per offrire l'opzione co-sleeping."
+    ],
+    "priceHistory": [
+      {
+        "value": 94.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -409,14 +447,14 @@
     "price": {
       "value": 109,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 22215,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 22283,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Lettino da viaggio 2-in-1: Kubbie Sleep può essere utilizzato come lettino co-sleeping accanto al letto dei genitori oppure come pratico lettino da viaggio, adatto dalla nascita fino a un massimo di 15 kg",
@@ -424,6 +462,12 @@
       "Funzione co-sleeping con lato abbassabile: Il lato abbassabile permette di posizionare Kubbie Sleep accanto al letto dei genitori per tenere il bambino vicino durante i primi mesi",
       "Lettino pieghevole e portatile: Si richiude in un formato compatto di circa 22 × 20,5 × 76 cm e pesa circa 8,7 kg, facilitando lo spostamento, il trasporto e lo stoccaggio",
       "Lati in rete traspirante: Le pareti in rete favoriscono la circolazione dell’aria e permettono di vedere facilmente il bambino mentre riposa"
+    ],
+    "priceHistory": [
+      {
+        "value": 109,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -436,14 +480,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 1427,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 1430,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LETTINO 3 IN 1: il modello Aurora è una soluzione comoda e funzionale per i bambini. Grazie alla sua struttura, può svolgere 3 diverse funzioni: come lettino, culla o lettino indipendente. Il letto è adatto per bambini dalla nascita fino a 9 kg e può anche essere utilizzato in modo sicuro fino a quando il bambino comincia a stare seduto da solo",
@@ -451,6 +495,12 @@
       "SICUREZZA: il modello Aurora è caratterizzato da una robusta struttura in acciaio. L'angolo di inclinazione a due livelli aumenta notevolmente il comfort e la sicurezza del tuo bambino, soprattutto quando il bambino sputerà il cibo o ha un naso chiuso. Grazie alla dotazione con 4 ruote con freno, il lettino può essere facilmente spostato in qualsiasi luogo",
       "FUNZIONALITÀ: la regolazione fluida dell’altezza del lettino e della lunghezza delle gambe consente di adattare facilmente il modello a diversi tipi di letti. Il pannello laterale retrattile e le cinghie di fissaggio incluse consentono di affiancare facilmente la culla al letto dei genitori",
       "SOLUZIONI PRATICHE: la rete traspirante garantisce una buona circolazione dell'aria e facilita l'osservazione del bambino. Il copripiumino e il materasso possono essere rimossi e lavati a mano. Una volta piegato, il lettino può essere riposto in una pratica borsa con manici. Dimensioni del prodotto piegato: 48 x 14,5 x 81,5 cm"
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -463,14 +513,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 4467,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 4470,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Design multifunzionale della culla】Può essere collegata alla culla accanto al letto degli adulti, dormendo nello stesso letto o in modalità sonno indipendente. Questo baby shaker può essere commutato in modalità culla con un clic, il che è comodo e flessibile. Il design del tavolo per pannolini integrato rende più comodo per le mamme prendersi cura dei propri bambini, proteggendo al contempo la salute della loro vita.",
@@ -478,6 +528,12 @@
       "【Ruota universale silenziosa e facile da montare】La nostra culla pieghevole da comodino utilizza ruote universali con design frenante, silenziose e scorrevoli, facili da cambiare stanza; struttura a T + mozzo ruota bloccabile, che garantisce stabilità e sicurezza. Grazie alle immagini, al testo e alle istruzioni video, è possibile smontare e montare rapidamente la culla senza attrezzi, risparmiando tempo e fatica.",
       "【Materiali selezionati, comfort e sicurezza】 La culla multifunzionale utilizza un telaio ad alta resistenza, uno scheletro in lega di alluminio abbinato a un'imbottitura in spugna, che coniuga leggerezza e durata. Il design triangolare è più stabile. Il letto è realizzato in morbido tessuto di cotone, delicato al tatto; il materasso composito multistrato offre un supporto sano.",
       "【Dettagli e prospettive di sicurezza】 La rete traspirante di questa culla da comodino migliora la circolazione dell'aria, consentendo ai genitori di monitorare le condizioni del bambino in qualsiasi momento e di regolarne l'altezza su un lato per evitare che soffochi. Tutti i tessuti sono accuratamente selezionati per garantire comfort e sicurezza, offrendo al bambino un ambiente morbido e confortevole."
+    ],
+    "priceHistory": [
+      {
+        "value": 99.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -490,14 +546,14 @@
     "price": {
       "value": 179.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 23149,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 23216,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CODODO CULLA 5 in 1 Culla per allattamento trasformabile. 2 configurazioni: co-sleeping o culla sola",
@@ -505,6 +561,12 @@
       "INFORMAZIONI PRATICHE. Materasso incluso 40x80x4cm. Cinghie in dotazione: larghezza letto 180 cm max. 4 ruote piroettanti con freno",
       "MATERIALI e ORIGINE. Prodotto in Europa. Struttura in legno massello di faggio. Boxspring in pannelli di fibra HDF ad alta densità. Pannelli di qualità E1: bassissime emissioni di formaldeide.",
       "INFORMAZIONI SULLA CONSEGNA. Consegna ai piedi del palazzo, non ai piani superiori. I pacchi possono essere pesanti e ingombranti, assicurati di avere aiuto per ricevere la merce. Consegna su appuntamento. Completa correttamente il tuo numero di cellulare."
+    ],
+    "priceHistory": [
+      {
+        "value": 179.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -515,16 +577,16 @@
     "model": "1",
     "image": "https://m.media-amazon.com/images/I/51tvrqvTu3L._SL500_.jpg",
     "price": {
-      "value": 75.09,
+      "value": 83.71,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 13019,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 13092,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Mini lettino per letto Ibaby. La mini culla per letto più adattabile sul mercato. Altezza regolabile multiple posizioni. Compatibile con tutti i letti.",
@@ -532,7 +594,17 @@
       "Materasso ultra confortevole incluso. Sfoderabile per una facile pulizia. Sistema di ancoraggio al letto semplice e sicuro.",
       "Finestra laterale in rete per una migliore visibilità e traspirabilità.",
       "Due ruote con freno e antiscivolo. Borsa per il trasporto inclusa."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 83.71,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 88.88,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DSKJF9D8",
@@ -544,14 +616,14 @@
     "price": {
       "value": 64.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 5324,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 5329,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "✅ SEMPRE VICINI: La culla co-sleeper Snoozy Teddy ti permette di tenere il bambino vicino a te tutta la notte. Mantieni il contatto visivo senza doverti alzare. La soluzione perfetta per dormire e rassicurare il neonato in totale comfort.",
@@ -559,6 +631,12 @@
       "✅ LEGGERA E ROBUSTA: Realizzata con un telaio in alluminio di alta qualità, pesa solo 7,75 kg ma offre la massima stabilità per l'uso quotidiano e notturno. Le dimensioni pratiche del lettino montato sono di 69 x 94 x 81 cm.",
       "✅ DALLA NASCITA (0-6 MESI): Progettata appositamente per i neonati e i bambini fino a circa 6 mesi di età. Il morbido colore crema crea un'atmosfera rilassante e si adatta con eleganza all'arredamento di qualsiasi camera da letto.",
       "✅ FACILE DA PULIRE: Mantenere la culla igienizzata è semplicissimo. Basta passare un panno umido per la pulizia quotidiana, oppure lavare il rivestimento in tessuto a 30 °C. Contenuto della confezione: 1x Culla Deryan Snoozy Teddy."
+    ],
+    "priceHistory": [
+      {
+        "value": 64.95,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -571,14 +649,14 @@
     "price": {
       "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:29:18.154Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 6654,
-      "checkedAt": "2026-12-30T12:29:18.154Z"
+      "salesRank": 6660,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CULLA NEONATI FIANCO LETTO: dal primo giorno a 6 mesi, la culla neonati fianco letto Iora Select passa facilmente da co-sleeper a culla con un semplice movimento - apri/chiudi il pannello laterale per cambiare modalità e tenere il bambino accanto",
@@ -586,6 +664,12 @@
       "MODALITÀ DONDOLO: la culla co-sleeping neonato è dotata di una comoda funzione dondolo che ti permette di calmare facilmente il bambino - avvia la modalità dondolo alla base per attivare un movimento calmante che aiuta il bambino a rilassarsi",
       "5 ALTEZZE REGOLABILI E INCLINAZIONE ANTI-REFLUSSO: il lettino neonato regolabile offre 5 altezze regolabili e un'inclinazione anti-reflusso per promuovere il comfort e la digestione del bambino, per notti più serene per tutti",
       "RAPIDA DA PIEGARE, FACILE DA SPOSTARE: la culla neonato fianco letto pieghevole si chiude in modo compatto (L68 x P30 x H63 cm) in pochi secondi e le 4 ruote e il telaio leggero (8,6 kg) permettono di spostarla per la casa - borsa da viaggio inclusa"
+    ],
+    "priceHistory": [
+      {
+        "value": 219.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -597,7 +681,7 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -616,12 +700,12 @@
     "priceHistory": [
       {
         "value": 139.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 199,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {

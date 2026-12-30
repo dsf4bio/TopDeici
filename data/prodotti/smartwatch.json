@@ -9,14 +9,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 2421,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 1826,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Qualità militare, Costruito per Resistere】 Progettato per affrontare condizioni estreme, questo smartwatch uomo militare ha superato rigorosi test MIL-STD-810H di resistenza a urti, temperature da -40°C a 85°C, polvere e altre condizioni ambientali. La struttura robusta con protezione IP68 è ideale per trekking, campeggio, trail running, lavoro e attività outdoor. Torcia LED, bussola e 3 pulsanti fisici completano un orologio sportivo uomo pronto per ogni avventura.",
@@ -24,6 +24,12 @@
       "【220+ Quadranti Personalizzabili & Display da 1,45\" 】 Questo orologio smartwatch uomo è dotato di un display TFT da 1,45\" con risoluzione 360×360, per una visualizzazione chiara delle informazioni. Scegli tra oltre 220 quadranti per personalizzare il tuo smartwatch in base al tuo stile e alle diverse occasioni. Approfitta inoltre di pratiche funzioni quotidiane come meteo, controllo musica e fotocamera, sveglia, cronometro, timer, calcolatrice, Trova Telefono e promemoria.",
       "【120+ Modalità Sportive & Monitoraggio della Salute】 Corsa, ciclismo, escursionismo, calcio, basket, fitness e molto altro: questo orologio sportivo uomo offre oltre 120 modalità sportive per accompagnarti negli allenamenti e nelle attività outdoor. Monitora passi, distanza, calorie e durata dell'attività, mentre il cardiofrequenzimetro 24/7, il monitoraggio SpO2, stress e sonno ti aiutano a conoscere meglio la tua attività quotidiana e il tuo benessere. Consulta facilmente tutti i dati tramite l'App dedicata.",
       "【Compatibilità Android/iOS & Assistenza 24/7】 Compatibile con smartphone Android e iOS per un utilizzo semplice e quotidiano. Acquista il tuo W50Pro smartwatch in tutta tranquillità: offriamo 30 giorni per resi e sostituzioni e assistenza clienti 24/7 per supportarti con configurazione, connessione e utilizzo del prodotto."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -35,14 +41,14 @@
     "price": {
       "value": 56.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 5501,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 5504,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🌹Chiamate HD： Inserisca una SIM 4G e chiami o riceva facilmente con questo smartwatch bambini 4G. Supporta videochiamate HD, chat vocale e fino a 15 contatti; Lei può gestire i contatti dall’APP e rifiutare le chiamate sconosciute per una comunicazione più sicura e fluida.",
@@ -50,7 +56,17 @@
       "🌹SOS con un tocco： In caso di pericolo, smarrimento o altra emergenza, il bambino deve tenere premuto il pulsante SOS per 2 secondi. Questo orologio intelligente per bambini chiama automaticamente 3 contatti di emergenza preimpostati, uno dopo l’altro, fino a quando qualcuno risponde. Chiedere aiuto è più semplice e rapido nei momenti importanti.",
       "🌹Modalità scuola： Lei può impostare fino a 3 fasce orarie. Quando è attiva, questo smartwatch bambini 4G mostra solo l’ora e blocca messaggi e chiamate per evitare distrazioni in classe. Aiuta il bambino a concentrarsi e a sviluppare abitudini di studio efficienti.",
       "🌹Podometro e ricompense： Questo orologio GPS per bambini registra l’attività quotidiana e incoraggia abitudini sane. Lei può anche inviare “ricompense affettive” tramite l’APP per interagire con il bambino e conservare bei momenti mentre cresce felice."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 56.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 97.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07QLVHBLF",
@@ -58,9 +74,9 @@
     "title": "Garmin 010-02120-20 Forerunner 245 Music",
     "brand": "Garmin",
     "price": {
-      "value": 432.6,
+      "value": 433.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -90,8 +106,8 @@
     ],
     "priceHistory": [
       {
-        "value": 432.6,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 433.62,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -103,7 +119,7 @@
     "price": {
       "value": 309.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -132,12 +148,12 @@
     "priceHistory": [
       {
         "value": 309.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 419.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -150,14 +166,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 2160,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 2164,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🟢 Chiamate Bluetooth e Notifiche Messaggi SMS/WhatsApp Smartwatch uomo donna dotato di microfono e altoparlante integrati per effettuare e rispondere alle chiamate direttamente dall'orologio. Ricezione in tempo reale di notifiche push per SMS e social media come WhatsApp, Facebook, Instagram. Notifiche con vibrazione per non perdere nessun messaggio importante.",
@@ -165,7 +181,17 @@
       "🟢 140+ Modalità Sportive & Tracker Attività con Contapassi Smart watch sportivo che supporta oltre 140 modalità di allenamento (corsa, yoga, ciclismo, fitness). Fitness tracker completo per registrare con precisione i passi quotidiani, la distanza percorsa, le calorie bruciate e i minuti attivi, ottimizzando ogni sessione di esercizio.",
       "🟢 Monitoraggio del Sonno & Analisi della Respirazione Rilevamento automatico e analisi dettagliata della qualità del sonno attraverso 3 fasi fondamentali: sonno leggero, sonno profondo e fase di sveglia. Monitora i pattern del sonno e della respirazione notturna per aiutarti a migliorare il riposo e il recupero quotidiano.",
       "🟢 Impermeabile IP68 & Schermo Touch HD da 1,85 Pollici Dotato di un ampio display a colori da 1,85\" ad alta definizione per una visibilità ottimale. Orologio impermeabile con certificazione IP68, resistente a pioggia, sudore e lavaggio delle mani (Nota: evitare l'uso in acqua calda o docce calde). Batteria a lunga durata per un utilizzo prolungato."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DWFMS3W1",
@@ -175,7 +201,7 @@
     "price": {
       "value": 79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -195,7 +221,7 @@
     "priceHistory": [
       {
         "value": 79,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -208,14 +234,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 14639,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 14638,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Torcia LED, Bussola e 2 Cinturini】Questo smartwatch uomo integra una torcia LED con un raggio d'azione da 6 a 10 metri e una bussola antimagnetica, utili durante le escursioni, il trekking e il campeggio. L'orologio militare uomo è un compagno affidabile per le avventure all'aria aperta, sia di giorno che di notte. Include inoltre 2 cinturini intercambiabili, uno in silicone e uno in nylon, entrambi morbidi e regolabili. Il cinturino in nylon è una valida alternativa per chi preferisce un contatto più delicato sulla pelle.",
@@ -223,7 +249,17 @@
       "【Batteria 960mAh e Resistenza Militare】Questo smartwatch uomo militare è realizzato con una robusta cassa in lega speciale di alluminio e ha superato 12 test secondo standard militari, offrendo resistenza in diverse condizioni ambientali. Progettato come smartwatch resistente per le attività outdoor, è dotato di una potente batteria da 960mAh, che garantisce fino a 30 giorni di utilizzo normale e fino a 100 giorni in standby. Questo smartwatch lunga autonomia riduce la necessità di ricariche frequenti ed è ideale per viaggi, escursioni e avventure all'aperto.",
       "【120+ Modalità Sportive e Monitoraggio Attività】Questo smartwatch sportivo uomo supporta oltre 120 modalità sportive, tra cui corsa, ciclismo, baseball, yoga, trekking, alpinismo, danza e ginnastica. L'orologio sportivo uomo registra i principali dati dell'attività quotidiana, come passi, calorie bruciate, distanza percorsa e tempo di attività. Puoi consultare tutti i dati e le statistiche direttamente tramite l'app DaFit, per seguire più facilmente i tuoi progressi durante gli allenamenti.",
       "【Monitoraggio Salute e Sonno】 L'orologio uomo smartwatch offre funzioni di monitoraggio della salute, con rilevazione della frequenza cardiaca, monitoraggio dello stress, registrazione delle calorie bruciate e dell'attività fisica quotidiana. Il sistema di monitoraggio sonno analizza inoltre le diverse fasi del riposo, tra cui sonno leggero, sonno profondo e periodi di veglia, fornendo report dettagliati tramite l'app DaFit. Un pratico smartwatch monitoraggio salute per conoscere meglio le proprie abitudini e organizzare un programma di attività fisica più consapevole."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 149.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F38FCHD2",
@@ -233,7 +269,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -267,12 +303,12 @@
     "priceHistory": [
       {
         "value": 229.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 299.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -283,7 +319,7 @@
     "price": {
       "value": 642.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -303,7 +339,7 @@
     "priceHistory": [
       {
         "value": 642.14,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -317,13 +353,13 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Batteria ad alta capacità da 1400 mAh】 Questo smartwatch uomo è dotato di una batteria ad alta capacità da 1400 mAh, che elimina la necessità di ricariche frequenti e offre fino a 30 giorni di autonomia e fino a 100 giorni in standby, impermeabile IP68 e funzione bussolarendendolo ideale per attività come il campeggio,l'escursionismo e l'esplorazione della natura selvaggia. Fornito con cinturino in acciaio nero e cinturino in silicone, adatto a tutti gli stili e le occasioni.",
@@ -331,6 +367,12 @@
       "【Chiamate Bluetooth e notifiche dei messaggi】 Questo smartwatch rugged è dotato di una funzione di chiamata Bluetooth; questo orologio connesso offre una connessione stabile e un basso consumo energetico. È inoltre dotato di microfono e altoparlante, consentendoti di rispondere ed effettuare chiamate direttamente dal polso. Puoi salvare i tuoi contatti più frequenti e chiamarli con un semplice gesto. L'orologio ti avvisa anche delle chiamate e degli SMS in arrivo, oltre che delle notifiche di numerose app come WhatsApp, Facebook e Instagram. Basta alzare il polso per leggere i messaggi senza tirare fuori il telefono.\"",
       "【Monitoraggio completo della salute 24 ore su 24】 Questo smartwatch per la salute consente di monitorare costantemente la frequenza cardiaca,sonno e SpO2. Offre inoltre funzionalità di monitoraggio della salute femminile (ciclo mestruale, periodo di ovulazione, gravidanza). Tutti i dati relativi alla salute sono consultabili tramite l'app dedicata, consentendoti di comprendere meglio il tuo stato di salute",
       "【100＋ modalità sportive】 Questo orologio fitness supporta oltre 100 sport: camminata, corsa, escursionismo e altro ancora. Durante gli allenamenti, registra automaticamente il tempo, il numero di passi, la distanza e le calorie bruciate, e salva le tue ultime sessioni per un facile monitoraggio. Che tu stia facendo la tua passeggiata quotidiana, andando in bicicletta all'aperto o giocando sul campo, segue con precisione ogni tuo movimento."
+    ],
+    "priceHistory": [
+      {
+        "value": 129.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -342,14 +384,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 16101,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 16102,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Chiamate Bluetooth e notifiche intelligenti: Grazie al microfono integrato e all'altoparlante, puoi effettuare e ricevere chiamate direttamente dal polso. Lo smartwatch ti avvisa anche delle chiamate in arrivo, dei messaggi e delle notifiche di app come WhatsApp, Facebook e altre applicazioni. Rimani sempre raggiungibile senza dover controllare continuamente lo smartphone.",
@@ -357,6 +399,12 @@
       "Assistente vocale e design elegante con 2 cinturini: Utilizza l'assistente vocale integrato per accedere comodamente a funzioni pratiche come il controllo della musica e l'impostazione delle sveglie. Il raffinato cinturino milanese dona allo smartwatch un look elegante, mentre il cinturino aggiuntivo in silicone offre comfort e uno stile sportivo. Scegli il cinturino più adatto al tuo outfit e alle diverse occasioni.",
       "Display touchscreen HD da 1,85'' e quadranti personalizzabili: L'ampio display HD garantisce immagini nitide e un utilizzo confortevole. Regola la luminosità dello schermo secondo le tue preferenze e scegli il tuo design preferito tra oltre 200 quadranti. Puoi anche caricare una tua foto per personalizzare il quadrante e rendere lo smartwatch unico.",
       "Oltre 100 modalità sportive e batteria da 3 a 7 giorni: Corsa, ciclismo, yoga o danza: con oltre 100 modalità sportive, questo fitness tracker ti accompagna in numerose attività. Registra passi, distanza percorsa e calorie bruciate per aiutarti a monitorare i tuoi obiettivi quotidiani. A seconda dell'utilizzo, la batteria offre un'autonomia di circa 3–7 giorni. Compatibile con smartphone Apple, Huawei, Xiaomi e Samsung, oltre ad altri dispositivi Android."
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -369,14 +417,14 @@
     "price": {
       "value": 46.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 1926,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 1928,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "💝Chiamata Bluetooth e Notifiche Intelligenti: Dotato di microfono integrato e altoparlante Hi-Fi, lo smartwatch può effettuare/rispondere alle chiamate direttamente. Inoltre, puoi ricevere SMS e messaggi SNS, inclusi Facebook, Twitter, WhatsApp, Linkedin, Messenger e altri, quando lo smartwatch è sincronizzato con lo smartphone. Lo smart watch riceve notifiche di messaggi, chiamate e app attraverso un avviso di vibrazione sul dispositivo.no floreale con motivi floreali",
@@ -384,7 +432,17 @@
       "💝140+ Modalità di fitness multiple: Lo smart watch supporta 140+ modalità di allenamento professionale ed esteso, tra cui yoga, HIIT, corsa, salto, ciclismo, badminton, calcio, ecc., rendendo il tuo esercizio più scientifico e vario. Questo orologio con pedometro può tracciare i tuoi dati di attività, come passi, minuti attivi, distanza e consumo calorico, consentendoti di tenere traccia del tuo stato di esercizio in tempo reale.",
       "💝Monitoraggio del sonno: Il fitness tracker AcclaFit monitora la qualità del sonno attraverso le 3 fasi: Sveglio, Sonno leggero e Sonno profondo. Traccia i tuoi pattern di sonno e respirazione in modo da poter lavorare per migliorare la durata del sonno, la qualità del sonno e rilevare segni precoci di apnea notturna.",
       "💝Impermeabile IP68: Lo smartwatch donna AcclaFit ha un rating di resistenza all'acqua IP68 ed ha resistito a sorprendenti 200 cicli di pressione dell'acqua, quindi puoi indossarlo per lavarti le mani o fare la doccia (Consigli: per favore non indossarlo in acqua calda, incluso la doccia calda)."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 46.09,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 172.87,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HDZ42SXN",
@@ -396,14 +454,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1459,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 1460,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Chiamate Bluetooth 5.4 e Assistente Vocale AI】Questo smartwatch è dotato di microfono e altoparlante integrati, che ti consentono di effettuare e ricevere chiamate direttamente quando è collegato al tuo cellulare. Inoltre, l'assistente vocale AI integrato permette di utilizzare il dispositivo in modalità vivavoce: basta richiamare Siri o Google Assistant per controllare il meteo, impostare sveglie, gestire la riproduzione musicale e molto altro ancora. Tutti i messaggi di testo e le notifiche dalle app social (come Facebook, WhatsApp, Instagram, Twitter, ecc.) vengono inviati all'smartwatch donna in tempo reale, garantendo avvisi tempestivi in modo da non perdersi mai nulla.",
@@ -411,6 +469,12 @@
       "【Monitoraggio della Salute 24/7】Dotato del più recente chip touchscreen, di un sensore G ad alta sensibilità e di un sensore di frequenza cardiaca PPG, questo smart watch monitora con precisione la frequenza cardiaca, i livelli di ossigeno nel sangue e il sonno. Il monitoraggio del sonno si attiva automaticamente durante la notte e fornisce un'analisi completa della qualità del sonno (sonno profondo, sonno leggero e veglia). Dispone inoltre di monitoraggio dello stress e tracciamento del ciclo mestruale, a tutela della tua salute. Questo smart watch donna è ideale per chiunque dia priorità alla propria salute e può fungere da personal trainer per la tua salute.",
       "【Fitness Tracker e oltre 120 Modalità Sportive】Questo rologio fitness donna offre oltre 120 modalità sportive specializzate (come camminata, corsa, ciclismo, nuoto, yoga, pallacanestro e altro ancora), consentendoti di personalizzare il tuo programma di allenamento in base all'attività svolta. L'orologio è dotato di un accelerometro a tre assi ad alta precisione che monitora accuratamente i tuoi passi, le calorie bruciate e la distanza percorsa. Sincronizza i dati di allenamento dall'orologio al tuo telefono tramite l'app Da Fit per un'analisi più completa dei tuoi risultati di fitness.",
       "【Batteria a Lunga Durata e Impermeabilità IP68】 Questo orologio contapassi donna è dotato di una batteria da 450 mAh, che garantisce fino a 7 giorni di utilizzo quotidiano e fino a 30 giorni in standby. Grazie al suo sistema a basso consumo energetico e alla tecnologia di ricarica rapida magnetica, non dovrai mai preoccuparti di rimanere senza batteria, che tu sia in viaggio, al lavoro o impegnato nelle tue attività quotidiane. Ha superato rigorosi test di resistenza all'acqua IP68, proteggendo da schizzi, sudore e persino da una breve immersione in acqua, quindi non è necessario toglierlo quando piove o quando ti lavi le mani. (Non adatto per il nuoto, le docce calde o attività simili.)"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -423,14 +487,14 @@
     "price": {
       "value": 47.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 10754,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 10757,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【🛰️ Massima Sicurezza per il Tuo Bambino | GPS + WiFi + LBS, SOS e Controllo Parentale】 Che tuo figlio stia andando a scuola, tornando a casa o giocando all'aperto, saprai sempre dove si trova. Lo orologio gps bambini utilizza un sistema di localizzazione GPS, WiFi e LBS per offrire posizione in tempo reale, cronologia dei percorsi, geofence e chiamata SOS con composizione automatica fino a 3 contatti di emergenza. Tramite l'APP SeTracker2, puoi monitorare la posizione, bloccare le chiamate da numeri sconosciuti e impostare aree di sicurezza. I dati di posizione e della rubrica sono protetti con crittografia AES-256 e conformi al GDPR, per offrirti la massima tranquillità ogni giorno.",
@@ -438,7 +502,17 @@
       "【📞 Sempre Vicini, Anche a Distanza | Videochiamata HD 4G e Copertura Multibanda】 Basta una videochiamata per vedere il sorriso di tuo figlio in qualsiasi momento. Grazie alle videochiamate HD 4G, alle chiamate vocali e ai messaggi vocali, la comunicazione è semplice e immediata senza bisogno di uno smartphone. Compatibile con Nano SIM (non inclusa) e con copertura 2G/4G multibanda, garantisce una connessione stabile in Italia, Europa, Nord Africa e in altre aree compatibili, risultando ideale per famiglie internazionali, viaggi e spostamenti all'estero. (4G:B1/B2/B3/B5/B7/B8/B20) + (2G: GSM/B2/B3/B5/B8)",
       "【📚 Imparare Divertendosi | Modalità Scuola, 25 Lingue e Amici】 Durante le lezioni, la Modalità Scuola disattiva chiamate, notifiche e giochi per aiutare il bambino a concentrarsi. Dopo la scuola può divertirsi con contapassi, giochi educativi, fotocamera e tante altre funzioni utili. Lo orologio smartwatch bambini supporta 25 lingue (16 europee e 9 del Medio Oriente e dell'Europa orientale), ideale per famiglie multilingue. I bambini possono aggiungere amici tramite \"collisione\" tra gli smartwatch, consentendo ai bambini di interagire socialmente in un ambiente sicuro.",
       "【💙 Progettato per i Bambini | Display 1,85\", IP68 e Doppia Luce di Sicurezza】 L'ampio display touch HD da 1,85\" (280 × 320) offre immagini nitide e un utilizzo intuitivo anche per i più piccoli. La certificazione IP68 protegge lo localizzatore gps bambini da pioggia, schizzi e lavaggio delle mani. Il sistema con luce LED bianca e luce rossa lampeggiante aumenta la sicurezza durante le uscite serali o in caso di emergenza. Il cinturino in silicone delicato sulla pelle, con un morbido cordino, permette di indossarlo al polso o al collo, è comodo e ipoallergenico,consentendo ai bambini di portarlo facilmente a scuola, in viaggio o durante le attività all'aperto."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 47.98,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HRYSVZ46",
@@ -450,18 +524,28 @@
     "price": {
       "value": 56.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 60367,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 60502,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "1"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 56.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H5KDLK7M",
@@ -473,14 +557,14 @@
     "price": {
       "value": 59,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 716,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Display】AMOLED da 1,96\" con cornici ultrasottili e 1500 nit di luminosità massima per un'immagine vivida in ogni condizione. L'Always-On Display mostra l'ora con un semplice movimento del polso. Il corpo piatto da 9,9 mm con vetro 2.5D è leggero e confortevole.",
@@ -488,6 +572,12 @@
       "【GPS Integrato】Supporta cinque grandi sistemi satellitari globali (GPS, Galileo, BeiDou, Glonass, QZSS). Permette di tracciare percorsi all'aperto con precisione senza telefono.",
       "【Monitoraggio Salute】Monitora la qualità del sonno, misura l'ossigeno nel sangue con avvisi di bassa saturazione e controlla la frequenza cardiaca con avvisi di anomalie. Include monitoraggio dello stress, esercizi di respirazione e salute femminile per il benessere quotidiano.",
       "【Lunga Autonomia】Fino a 18 giorni con uso leggero e 12 giorni con uso normale. Una batteria affidabile che si adatta alla tua routine, senza ricariche frequenti durante sport, lavoro o viag"
+    ],
+    "priceHistory": [
+      {
+        "value": 59,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -500,14 +590,14 @@
     "price": {
       "value": 45.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 782,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Display】AMOLED da 1,85\" con 1200 nit di luminosità massima e 322 PPI offre un'immagine vivida e nitida anche alla luce del sole. L'Always-On Display mostra ora e notifiche importanti con un semplice sguardo.",
@@ -515,6 +605,12 @@
       "【Lunga Autonomia】Fino a 18 giorni con uso leggero e 12 giorni con uso normale, grazie a hardware a basso consumo e algoritmi intelligenti di risparmio energetico. Accompagna la tua routine di lavoro, allenamento e viaggi senza ricariche frequenti.",
       "【Chiamate Bluetooth】Gestisci le chiamate direttamente dal polso senza toccare il telefono, rimanendo connesso durante l'allenamento o in movimento. Un'interfaccia rinnovata con transizioni più fluidi facilità l'accesso quotidiano alle funzioni principali.",
       "【Monitoraggio Salute】Misura frequenza cardiaca, ossigeno nel sangue e livelli di stress durante tutta la giornata con avvisi di anomalie. Include monitoraggio del sonno, esercizi di respirazione, punteggio di vitalità e salute femminile per il benessere quotidiano."
+    ],
+    "priceHistory": [
+      {
+        "value": 45.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -527,14 +623,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 489,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 486,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Notifiche di chiamate e messaggi Bluetooth: lo smartwatch si collega al telefono tramite Bluetooth, consentendo di effettuare, rispondere o rifiutare le chiamate direttamente dal polso. Quando il telefono riceve una chiamata o un messaggio (come SMS, e-mail, WhatsApp, Facebook, Instagram, ecc. ), lo smartwatch ti darà una notifica in tempo reale e non perderai mai più nulla. L'orologio intelligente è compatibile con dispositivi iOS 10.0 e smartphone Android 9.0 o superiori.",
@@ -542,7 +638,17 @@
       "Schermo HD da 1,85 pollici, quadranti personalizzati: il nostro orologio smartwatch da donna presenta uno schermo a colori ad alta definizione full touch da 1,85 pollici, per una migliore esperienza di visualizzazione e utilizzo. La luminosità regolabile offre una buona esperienza visiva in diversi ambienti. Dispone di oltre 200 diversi tipi di quadranti nell'app \"GloryFit\", oppure puoi scegliere la tua foto per personalizzare un quadrante unico che esprima il tuo stile.",
       "Monitoraggio della salute 24/7: l'orologio fitness da uomo e donna è dotato di sensori ottici ad alte prestazioni per monitorare automaticamente la frequenza cardiaca, SpO2 e dormire tutto il giorno. Smart Watch misura automaticamente il tempo di sonno (sonno profondo, sonno leggero o veglia) per analizzare la qualità del sonno. I dati dello smart watch da donna sono sincronizzati con l'app \"GloryFit\", aiutandoti a capire meglio il tuo stato di salute.",
       "Multifunzione e lunga durata della batteria: con tecnologia di ricarica rapida magnetica, il dispositivo si ricarica completamente in sole 2 ore. Con una singola carica, può durare per 7 giorni, tempo di standby fino a 30 giorni. Questo smartwatch sportivo offre molte funzioni pratiche per l'uso quotidiano, come promemoria di chiamata, previsioni del tempo, controllo della musica, controllo della fotocamera, promemoria del sedile, sveglia, monitoraggio dell'ora femminile."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 26.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BL27BC6G",
@@ -554,14 +660,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 136,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🎁[Chiamate Bluetooth 5.4 HD & Connessione Ultra-Stabile] Resta connesso con il chip Bluetooth 5.4 di ultima generazione che garantisce una stabilità di segnale superiore, riducendo i problemi di disconnessione. Questo orologio smartwatch uomo e donna integra un doppio microfono con riduzione del rumore e un altoparlante Hi-Fi per chiamate cristalline. Gestisci le tue conversazioni direttamente dal polso con fedeltà sonora HD, ideale durante la guida o l'attività lavorativa. Una soluzione di comunicazione fluida pensata per chi esige prestazioni audio premium e un'integrazione perfetta con il proprio smartphone ogni giorno.",
@@ -569,7 +675,17 @@
       "🎁[Musica al Polso & Oltre 300 Quadranti Personalizzabili] Questo orologio fitness non è solo tecnologia, ma anche stile: ogni confezione include un secondo cinturino in omaggio per variare il tuo look. Gestisci la musica dello smartphone direttamente dallo schermo o usa il lettore integrato per i tuoi brani preferiti. Personalizza il display con oltre 300 quadranti disponibili o carica le tue foto per un design unico. Il touchscreen reattivo e fluido rende l'accesso a funzioni e giochi educativi un'esperienza gratificante. Un rapporto qualità-prezzo imbattibile per chi vuole un dispositivo che rifletta la propria personalità.",
       "🎁[110+ Modalità Sportive & Sincronizzazione Apple Health / Google Fit] Raggiungi i tuoi obiettivi con questo orologio contapassi avanzato che offre 110+ modalità sportive (corsa, ciclismo, yoga, fitness). Utilizzando il GPS dello smartphone, potrai mappare i tuoi percorsi outdoor con precisione. Monitora in tempo reale passi, distanza e calorie bruciate. Sincronizza facilmente i tuoi progressi con Apple Health, Google Fit per una visione analitica delle tue performance. Che tu sia un atleta o un principiante, questo smartwatch trasforma ogni allenamento in dati chiari tramite l'app dedicata, motivandoti a migliorare costantemente.",
       "🎁[Salute 24/7: Cardiofrequenzimetro & Saturimetro ] Metti il tuo benessere al primo posto con questo fitness tracker dotato di un sensore ottico avanzato. Assicura un monitoraggio continuo h24 della frequenza cardiaca e dei livelli di ossigeno nel sangue (SpO2). Per una sicurezza maggiore, lo smartwatch è programmato per inviare un'allerta istantanea solo in caso di anomalie del ritmo cardiaco, agendo come un guardiano per il tuo cuore. Le misurazioni dell'ossigeno vengono registrate per fornirti un quadro completo della tua forma fisica quotidiana. Nota: non è un dispositivo medico; i dati sono indicativi per il fitness e non sostituiscono il parere di un professionista."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HHN51WL3",
@@ -581,14 +697,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 677,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "salesRank": 676,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "1,96\" HD AMOLED e oltre 110 quadranti: Questo smartwatch offre colori vividi e neri profondi per leggere ora, messaggi e dati di attività con chiarezza; il touchscreen rende semplice accedere alle funzioni e passare da una schermata all'altra; scegli tra oltre 110 quadranti e personalizza lo stile del tuo smart watch per il lavoro, il tempo libero o l'allenamento, con un look diverso per ogni occasione",
@@ -596,7 +712,17 @@
       "Monitoraggio della salute e del sonno: Questo smartwatch per uomo e donna fitness utilizza un sensore ottico integrato per monitorare la frequenza cardiaca e il livello di ossigeno nel sangue (SpO2), aiutandoti a conoscere meglio i tuoi dati quotidiani; durante la notte registra la durata e le fasi del sonno per offrirti una panoramica delle tue abitudini di riposo e aiutarti a organizzare una routine più regolare.",
       "Chiamate bluetooth 5.4 e notifiche smart: Questo smartwatch con chiamate Bluetooth 5.4 consente di effettuare e ricevere chiamate direttamente dal polso grazie al microfono e all'altoparlante integrati. Ricevi notifiche di SMS, WhatsApp e altre app compatibili sul display, per restare aggiornato senza dover prendere continuamente il telefono. Per utilizzare queste funzioni, collega lo smart watch allo smartphone tramite Bluetooth e attiva le autorizzazioni necessarie nell'app",
       "Autonomia di 5-7 giorni e protezione IP68: Lo smartwatch accompagna le tue giornate al lavoro, durante gli allenamenti e in viaggio, con 5-7 giorni di autonomia per carica, riducendo la necessità di ricariche frequenti; consulta l'ora, le notifiche e i dati di attività direttamente dal polso, per seguire la tua routine con praticità; la protezione IP68 offre resistenza ad acqua e polvere nell'uso quotidiano."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CSS5W3JP",
@@ -608,14 +734,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
       "salesRank": 342,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "✔[Chiamate Bluetooth 5.4 & Qualità Audio HD] Resta sempre connesso con il nostro smartwatch di ultima generazione, dotato di tecnologia Bluetooth 5.4 per una stabilità di connessione superiore e una portata estesa. Grazie al sistema a doppio microfono con riduzione del rumore e all'altoparlante Hi-Fi integrato, goditi chiamate in alta definizione cristalline, sia in entrata che in uscita. Questo smart watch ti permette di gestire le conversazioni direttamente dal polso senza mai estrarre il telefono, ideale durante la guida o l'attività fisica. La tecnologia avanzata assicura che la voce sia chiara e priva di interferenze, offrendo un'esperienza d'uso fluida e professionale.",
@@ -623,7 +749,17 @@
       "✔[100+ Modalità Sportive & Sincronizzazione Dati Health] Ottimizza i tuoi allenamenti con 103 modalità sportive tra cui corsa, ciclismo, yoga e fitness. Questo orologio sportivo monitora costantemente passi, distanza e calorie. Usando il GPS dello smartphone, il fitness tracker traccia con precisione percorsi e rotte all'aperto. La vera forza risiede nella compatibilità: puoi condividere e sincronizzare tutti i tuoi progressi con Apple Health e Google Fit. Che tu sia un atleta professionista o un principiante, questo dispositivo è il compagno ideale per monitorare ogni movimento con la massima accuratezza tecnologica.",
       "✔[Salute 24/7: Cardiofrequenzimetro & Saturimetro] Questo orologio fitness utilizza un sensore ottico ad alte prestazioni di nuova generazione, progettato per un monitoraggio continuo e preciso 24 ore su 24 della frequenza cardiaca e dei livelli di ossigeno nel sangue (SpO2). Il sistema rileva anomalie del ritmo cardiaco inviando avvisi automatici per una sicurezza proattiva. Grazie alla tecnologia avanzata dei sensori, le misurazioni sono estremamente stabili anche durante l'attività fisica intensa, fornendoti dati indicativi affidabili per una gestione ottimale del tuo capitale salute e del tuo benessere generale quotidiano.",
       "✔[Monitoraggio Sonno & Ciclo Mestruale] Migliora la qualità del tuo riposo con un'analisi dettagliata delle fasi del sonno: profondo, leggero, REM e momenti di veglia. Questo smartwatch donna include una funzione avanzata di monitoraggio del ciclo mestruale, fornendo previsioni accurate e promemoria per la fertilità e l'ovulazione, offrendo una visione olistica del benessere fisico ed emotivo. La sveglia integrata ti aiuterà a svegliarti dolcemente. Grazie a questo orologio contapassi intelligente, avrai a disposizione uno strumento discreto e professionale per prenderti cura di te stessa, bilanciando perfettamente le esigenze biologiche con la tua routine frenetica."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 139.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0G1ZGK7MV",
@@ -635,14 +771,14 @@
     "price": {
       "value": 128,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
       "salesRank": 334,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "𝐒𝐜𝐡𝐞𝐫𝐦𝐨 𝐩𝐢ù 𝐠𝐫𝐚𝐧𝐝𝐞. 𝐌𝐚𝐬𝐬𝐢𝐦𝐚 𝐧𝐢𝐭𝐢𝐝𝐞𝐳𝐳𝐚: Active Max offre un display da 3.000 nit che rimane leggibile anche sotto la luce solare più intensa. Il grande schermo AMOLED da 1,5″ garantisce chiarezza e visibilità in ogni situazione — dalla palestra ai sentieri di montagna.",
@@ -650,7 +786,17 @@
       "𝐏𝐢ù 𝐦𝐞𝐦𝐨𝐫𝐢𝐚. 𝐍𝐚𝐯𝐢𝐠𝐚𝐳𝐢𝐨𝐧𝐞 𝐩𝐢ù 𝐢𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐭𝐞: I 4GB di memoria integrata ti permettono di salvare musica e mappe con navigazione turn-by-turn, tutto accessibile direttamente dal polso.",
       "𝐀𝐥𝐥𝐞𝐧𝐚𝐦𝐞𝐧𝐭𝐨 𝐩𝐨𝐭𝐞𝐧𝐳𝐢𝐚𝐭𝐨. 𝐀𝐧𝐚𝐥𝐢𝐬𝐢 𝐩𝐢ù 𝐢𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐭𝐢: Oltre 170 modalità sportive e i piani personalizzati di Zepp Coach ti aiutano a migliorare in modo efficace, che tu stia correndo, facendo pesi o provando nuovi sport.",
       "𝐌𝐨𝐧𝐢𝐭𝐨𝐫𝐚𝐠𝐠𝐢𝐨 𝐇𝐲𝐛𝐫𝐢𝐝𝐂𝐡𝐚𝐫𝐠𝐞: Il tuo punteggio HybridCharge si adatta automaticamente in base a livello di stress, attività fisica e recupero, aiutandoti a capire quando spingere di più e quando riposare."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 128,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 169.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DYP9R6YT",
@@ -662,14 +808,14 @@
     "price": {
       "value": 69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:14:48.664Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
       "salesRank": 436,
-      "checkedAt": "2026-12-30T12:14:48.664Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DESIGN ELEGANTE, DISPLAY VIBRANTE: La struttura leggera in alluminio unisce stile raffinato e resistenza ideale per l'allenamento, mentre l'ampio e luminoso display AMOLED da 1,97\" rende i dati chiaramente leggibili, anche sotto la luce diretta del sole",
@@ -677,7 +823,17 @@
       "FINO A 14 GIORNI DI AUTONOMIA: Affronta la tua giornata con una durata della batteria fino a due settimane, senza bisogno di ricaricarlo ogni notte",
       "TRACCIAMENTO GPS PRECISO E NAVIGAZIONE: Rimani sulla strada giusta con mappe scaricabili gratuitamente e indicazioni passo-passo. Supporta 5 sistemi satellitari integrati per una precisione massima nel monitoraggio dei tuoi movimenti",
       "MONITORAGGIO DELLA SALUTE 24/7: Lo smartwatch Amazfit Bip 6 offre un monitoraggio accurato e continuo di frequenza cardiaca, sonno, ossigeno nel sangue e stress, fornendo dati utili per ottimizzare salute e benessere"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 69,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0HJB44KZS",
@@ -687,7 +843,7 @@
     "price": {
       "value": 261,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -719,12 +875,12 @@
     "priceHistory": [
       {
         "value": 261,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 279,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -735,7 +891,7 @@
     "price": {
       "value": 199,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -755,7 +911,7 @@
     "priceHistory": [
       {
         "value": 199,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -820,7 +976,23 @@
       "🆒 SMARTWATCH 🆒 Resta in contatto grazie al sistema di notifiche smart per le chiamate in arrivo, notifiche, SMS, promemoria del calendario e molto altro. Effettua pagamenti contactless con Garmin Pay.",
       "🥇 OLTRE 90 APP PRECARICATE 🥇 Puoi praticare ogni tipo di sport e sfruttare i piani gratutiti per la corsa Garmin Coach e le metriche avanzate di allenamento come dinamiche di corsa, VO2 max calcolato in base alla temperatura e alla quota, tempi di recupero, Training Load, Training Status, Training Readiness e molti altri ancora.",
       "❤️ MONITORA LA TUA SALUTE ❤️ Monitora la tua salute 24 ore su 24, 7 giorni su 7. Ascolta e conosci il tuo corpo grazie ai dati sul sonno, il monitoraggio della respirazione, dell'energia con Body Battery, del ciclo mestruale e della gravidanza, dell'idratazione, dello stress e della frequenza cardiaca."
-    ]
+    ],
+    "price": {
+      "value": 279.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 279.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 349.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0953X73TP",

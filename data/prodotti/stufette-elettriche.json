@@ -9,14 +9,14 @@
     "price": {
       "value": 29,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:04.663Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 204,
-      "checkedAt": "2026-12-30T12:18:04.663Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potenza 2000W per un riscaldamento rapido e immediato",
@@ -24,7 +24,17 @@
       "Pratico da utilizzare e da riporre grazie alla maniglia integrata",
       "Temperatura regolabile secondo le esigenze grazie al termostato facile da usare",
       "Funzione antigelo: la temperatura ambiente non scenda mai al di sotto dei 5 °C"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 29,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 44.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0C9D4KL9D",
@@ -35,7 +45,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -65,7 +75,7 @@
     "priceHistory": [
       {
         "value": 49.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -79,14 +89,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:04.663Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 46540,
-      "checkedAt": "2026-12-30T12:18:04.663Z"
+      "salesRank": 46601,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Riscaldamento rapido in ceramica PTC】La ventola Termoventilatore in ceramica è riscaldata utilizzando ceramica 1500W PTC e combinata con una ventola ad alta efficienza per massimizzare l'efficienza. Può riscaldarsi rapidamente in 3 secondi e il calore viene distribuito uniformemente, regalandoti una sensazione di comfort e calore in breve tempo, rendendolo perfetto per uffici e camere da letto.",
@@ -94,6 +104,12 @@
       "【Timer e display LED】La Stufetta Elettrica offre quattro impostazioni del timer: 1/2/4/8 ore, con una precisione al minuto per l'ultima ora. Il display LED mostra chiaramente l'impostazione e l'ora. L'illuminazione ambientale statica e dinamica crea una calda atmosfera invernale.",
       "【Protezione di sicurezza multipla】Il rivestimento della Stufetta Elettrica ceramica è realizzato in materiale ignifugo, che può sopprimere la fiamma e agire come ritardante di fiamma. Il sistema di protezione dal surriscaldamento integrato spegne il dispositivo quando una qualsiasi parte della stufa si surriscalda. Se la stufa si ribalta accidentalmente, il sistema di protezione da surriscaldamento spegne anche la stufa per prevenire incidenti.",
       "【Design silenzioso】Questo Termoventilatore elettrico compatto e compatto è progettato con un sistema silenzioso, che dissipa il calore più velocemente e produce meno rumore, a soli 40 decibel. Questo permette al calore di coprire più aree in modo silenzioso e uniforme, senza disturbare il sonno o il lavoro. Termoventilatore Adatto a spazi interni come uffici, appartamenti, camere da letto, soggiorni, ecc."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -105,7 +121,7 @@
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -135,7 +151,7 @@
     "priceHistory": [
       {
         "value": 74.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -148,7 +164,7 @@
     "price": {
       "value": 68.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -178,12 +194,12 @@
     "priceHistory": [
       {
         "value": 68.63,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 84.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -195,7 +211,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -225,7 +241,7 @@
     "priceHistory": [
       {
         "value": 49.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -238,7 +254,7 @@
     "price": {
       "value": 72.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -271,12 +287,12 @@
     "priceHistory": [
       {
         "value": 72.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 110,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -288,7 +304,7 @@
     "price": {
       "value": 110,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -318,7 +334,7 @@
     "priceHistory": [
       {
         "value": 110,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -331,7 +347,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -361,7 +377,7 @@
     "priceHistory": [
       {
         "value": 69.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -374,7 +390,7 @@
     "price": {
       "value": 72.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -404,7 +420,7 @@
     "priceHistory": [
       {
         "value": 72.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -418,14 +434,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:04.663Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 5345,
-      "checkedAt": "2026-12-30T12:18:04.663Z"
+      "salesRank": 5350,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Riscaldamento rapido, calore istantaneo: Il termoventilatore da 1500 W utilizza un sistema di stufa elettrica PTC che migliora l'efficienza termica del 50% e accelera la circolazione dell'aria, riscaldando rapidamente gli ambienti ed eliminando i lunghi tempi di attesa del preriscaldamento. Ideale per le mattine fredde, i bagni gelidi o quando tornate a casa in una serata glaciale.",
@@ -433,7 +449,17 @@
       "Sempre sicuro: Realizzato con materiali ignifughi classe V0, il stufetta elettricaè dotato di protezione contro il ribaltamento, protezione contro il surriscaldamento, protezione contro le bruciature, spegnimento automatico dopo 24 ore, spina di sicurezza potenziata, base girevole anti-avvolgimento e spegnimento ritardato della ventola di 15 secondi per evitare il surriscaldamento interno. È certificato CE, garantendo che si tratti di un elettrodomestico conforme che offre una sicurezza completa per la vostra famiglia.",
       "Copertura di riscaldamento più ampia: Il termoventilatore diffonde il calore in ogni angolo della stanza grazie a un motore a coppia elevata migliorato, alla tecnologia della girante e a una funzione di oscillazione a 80°. Personalizza il comfort sia per l'uso individuale che per contesti di gruppo, rendendolo una soluzione di riscaldamento versatile per tutte le vostre esigenze indoor.",
       "Funzionamento ultra-silenzioso, compagno discreto delle notti: Il rumore del termoventilatore portatile durante il funzionamento è di soli 39 dB, grazie ai condotti dell'aria e al motore ottimizzati, garantendo un sonno confortevole e ristoratore."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B003WJR6DK",
@@ -445,19 +471,25 @@
     "price": {
       "value": 53.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:04.663Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 5224,
-      "checkedAt": "2026-12-30T12:18:04.663Z"
+      "salesRank": 5227,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Termoventilatore verticale",
       "Potenza 2000 W",
       "Termostato ambiente per impostare e mantenere automaticamente la temperatura desiderata"
+    ],
+    "priceHistory": [
+      {
+        "value": 53.94,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -470,14 +502,14 @@
     "price": {
       "value": 41.26,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:04.663Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1997,
-      "checkedAt": "2026-12-30T12:18:04.663Z"
+      "salesRank": 2001,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CALORE ISTANTANEO E MIRATO: Termoventilatore compatto da 2000 W per riscaldare rapidamente ambienti fino a 35 m²",
@@ -485,7 +517,17 @@
       "RISCALDAMENTO PERSONALIZZATO: Termostato meccanico regolabile e due modalità di potenza: ECO (1000 W) e TURBO (2000 W) RISCALDAMENTO PERSONALIZZATO: Termostato meccanico regolabile e due modalità di potenza: ECO (1000 W) e TURBO (2000 W)",
       "DESIGN COMPATTO E PORTATILE: Stufetta elettrica ideale per piccoli spazi, con impugnatura ergonomica per un facile trasporto",
       "SICUREZZA AVANZATA: Doppia protezione, spegnimento automatico in caso di surriscaldamento e fusibile termico integrato"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 41.26,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DJ9F782L",
@@ -519,18 +561,18 @@
     "price": {
       "value": 39.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 39.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 47.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {

@@ -9,14 +9,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 119,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 122,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tritura fino a 6 fogli alla volta, con funzione distruggi carte di credito (una alla volta)",
@@ -24,6 +24,12 @@
       "Tempo di funzionamento continuo di 2 minuti con un tempo di raffreddamento di 30 minuti; Funzione auto start e inversione di direzione per rimuovere la carta inceppata",
       "Cestino da 14,4 litri; Protezione termica contro il surriscaldamento e funzione di stop automatico",
       "Dimensioni distruggi documenti: 30,7 x 19,6 x 38,1 cm (LxWxH)"
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -36,14 +42,14 @@
     "price": {
       "value": 43.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 119,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 122,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Il distruggi documenti con taglio incrociato per carta e carte di credito taglia il materiale in pezzi di circa 0,5 x 1,8 cm; soddisfa gli standard del livello di sicurezza P-4",
@@ -51,6 +57,12 @@
       "Ciclo di lavoro di 3 minuti, tempo di raffreddamento di 30 minuti; se viene utilizzato oltre il tempo massimo, si spegne automaticamente per evitare il surriscaldamento",
       "Interruttore di controllo a 4 modalità (auto/accensione, spegnimento, indietro, avanti) e indicatori di stato a LED per accensione, surriscaldamento e sovraccarico; cestino da 14 L facile da svuotare",
       "Qualità testata: Come parte delle ispezioni sulla qualità di Amazon Basics, testiamo ogni distruggidocumenti prima della spedizione. Ciò significa che potresti trovare alcuni residui di carta del test"
+    ],
+    "priceHistory": [
+      {
+        "value": 43.17,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -60,18 +72,24 @@
     "brand": "LMG Germany",
     "image": "https://m.media-amazon.com/images/I/31dRbFzvljL._SL500_.jpg",
     "price": {
-      "value": 204.19,
+      "value": 204.31,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Parent"
+    ],
+    "priceHistory": [
+      {
+        "value": 204.31,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -84,14 +102,14 @@
     "price": {
       "value": 36.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 15823,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 15941,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Olio per Distruggidocumenti facile da usare per mantenere e prolungare la durata del Distruggidocumenti, Ideale per applicazioni rapide e semplici a grandi Distruggidocumenti",
@@ -99,6 +117,12 @@
       "Istruzioni per l'uso: usare approssimativamente una volta per mese, Applicare l'olio in maniera omogenea direttamente nell'apertura della macchina",
       "Raccomandato per grandi uffici, per Distruggidocumenti Rexel ad ampia imboccatura, non infiammabile",
       "Contenuto: 1x Rexel Rullo Retraibile ad Inchiostro per Protezione Dati, 473 ml, Dimensioni ( h x larg x prof): 22 x 6.5 x 6.5 cm, Peso: 484 kg, 1760049"
+    ],
+    "priceHistory": [
+      {
+        "value": 36.52,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -109,15 +133,15 @@
     "model": "AU870MA",
     "image": "https://m.media-amazon.com/images/I/31n4NzdBnwL._SL500_.jpg",
     "price": {
-      "value": 211.82,
+      "value": 212.74,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Micro taglio ad alta sicurezza con capacità di 8 fogli; distrugge le carte di credito",
@@ -125,6 +149,12 @@
       "Tempo di funzionamento continuo di 5 minuti; avvio automatico e inversione manuale per eliminare gli inceppamenti della carta",
       "Cestino della spazzatura da 3,9 galloni; protezione termica con spegnimento automatico e indicatore LED di surriscaldamento",
       "Coperto da una garanzia limitata Aurora di 1 anno"
+    ],
+    "priceHistory": [
+      {
+        "value": 212.74,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -135,16 +165,16 @@
     "model": "4015501",
     "image": "https://m.media-amazon.com/images/I/31OTyfHqXGL._SL500_.jpg",
     "price": {
-      "value": 32.24,
+      "value": 32.57,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 213111,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 213382,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Manutenzione senza sforzo: basta inserire un foglio di lubrificante nel trituratore come si farebbe con un pezzo di carta",
@@ -152,6 +182,12 @@
       "Previene inceppamenti: evita inceppamenti della carta riducendo la polvere statica e l'accumulo",
       "Applicazione uniforme: assicura che la giusta quantità di olio venga applicata alle lame del trituratore",
       "Confezione conveniente: ogni confezione contiene 10 fogli di lubrificante"
+    ],
+    "priceHistory": [
+      {
+        "value": 32.57,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -162,7 +198,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -193,15 +229,15 @@
     "priceHistory": [
       {
         "value": 99.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "266B-NEW-EU",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 1292,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 1311,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -214,13 +250,13 @@
     "price": {
       "value": 162.34,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Distrugge carte di credito e CD/DVD",
@@ -228,6 +264,12 @@
       "Rimozione inceppamento (avanti) e manuale per la pulizia degli inceppamenti della carta",
       "Braccio estensibile per adattarsi alla maggior parte dei cestini della spazzatura (lunghezza massima 38,1 cm o 38,1 cm)",
       "Capacità della carta: 8 fogli da 20 libbre. carta adesiva"
+    ],
+    "priceHistory": [
+      {
+        "value": 162.34,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -240,14 +282,14 @@
     "price": {
       "value": 120.02,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1920,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 1947,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Alimentazione automatica fino a 100 fogli] Il vassoio automatico può contenere fino a 100 fogli, mentre la fessura di alimentazione manuale consente di distruggere fino a 8 fogli per volta. Per ottenere prestazioni di alimentazione ottimali, inserire nel vassoio automatico carta asciutta, liscia, ben separata e correttamente allineata",
@@ -255,7 +297,17 @@
       "[Micro-taglio P-4 per documenti riservati] Distrugge la carta in particelle di 4 × 12 mm conformi al livello di sicurezza P-4, rendendo i documenti difficili da ricostruire. Ideale per lo smaltimento di fatture, estratti conto, documenti aziendali e altri materiali contenenti informazioni riservate",
       "[Sistema anti-inceppamento e protezione del motore] La funzione di inversione automatica e le protezioni da sovraccarico e surriscaldamento aiutano a ridurre gli inceppamenti e a proteggere il motore. In caso di blocco, utilizzare la funzione di inversione per estrarre la carta prima di ricaricare una quantità inferiore di fogli. Non inserire carta piegata, arricciata, umida o con nastro adesivo, pellicole di plastica, tessuti o carta carbone",
       "[Cestino estraibile da 16 litri e facile mobilità] Il modello C231-D misura 35,7 × 22,3 × 47,2 cm ed è dotato di ruote piroettanti a 360° per facilitarne lo spostamento. Il cestino estraibile da 16 litri semplifica lo svuotamento. Per evitare che i residui raggiungano il gruppo di taglio, svuotare il cestino regolarmente e leggere il manuale e la guida alla risoluzione dei problemi prima dell’uso"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 120.02,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 139.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B000WB397I",
@@ -263,9 +315,9 @@
     "title": "Fellowes Intellishred PS-79Ci Shredder distruggi documenti Triturazione",
     "brand": "Fellowes",
     "price": {
-      "value": 1239.26,
+      "value": 1239.24,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -284,8 +336,8 @@
     ],
     "priceHistory": [
       {
-        "value": 1239.26,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 1239.24,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -297,7 +349,7 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -331,15 +383,15 @@
     "priceHistory": [
       {
         "value": 32.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "C237-B",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 158,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 161,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -352,14 +404,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1484,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 1508,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DISTRUZIONE SICURA: il distruggidocumenti a frammento FS-12C può distruggere 12 fogli per volta in frammenti di 4 x 34 mm (DIN P-4), così puoi essere certo che i tuoi documenti riservati siano stati distrutti in modo sicuro",
@@ -367,6 +419,12 @@
       "LUNGA DURATA: i distruggidocumenti Fellowes sono costruiti per durare, le potenti lame del distruggidocumenti non solo distruggono i tuoi documenti in pezzi illeggibili, ma possono anche distruggere punti metallici e carte di credito",
       "FACILE DA SVUOTARE: per lo smaltimento dei frammenti di carta, il distruggidocumenti FS-12C è dotato di un comodo e spazioso cestino da 19 litri con una pratica finestra di visualizzazione",
       "MAGGIORE PROTEZIONE: Il blocco di sicurezza evita accensioni incidentali del distruggi documenti, rendendolo sicuro ed ideale anche in ambienti domestici"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -378,14 +436,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 3368,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 3409,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[SICUREZZA P-4 & CONFORMITÀ GDPR] Temete che fatture o contratti riservati finiscano nelle mani sbagliate? Il Bonsen S9201 trasforma i vostri documenti privati in microparticelle illeggibili da 4 × 12 mm. Conforme all'elevato livello di sicurezza P-4, garantisce la distruzione dei documenti nel pieno rispetto del GDPR (RGPD) sia a casa che in ufficio",
@@ -393,6 +451,12 @@
       "[30 MINUTI DI CICLO CONTINUO E ANTI-INCEPPAMENTO]Gestite grandi volumi di pratiche in un unico e semplice passaggio. In modalità automatica, l'apparecchio funziona in continuo fino a 30 minuti prima che sia necessario un breve tempo di raffreddamento inferiore a 40 minuti. Grazie alla tecnologia anti-inceppamento con retromarcia automatica, il processo scorre sempre liscio e senza blocchi",
       "[FUNZIONAMENTO SILENZIOSO ≤60 dB & CAPACITÀ 16L]Rimanete pienamente concentrati sul vostro lavoro, anche durante le sessioni di distruzione più intense. Il dispositivo è progettato per essere particolarmente discreto, con un livello sonoro ottimizzato di ≤60 dB. L'ampio cestino estraibile da 16 litri offre una generosa capacità per ridurre al minimo la frequenza di svuotamento",
       "[UTILIZZO INTUITIVO & PROTEZIONE TERMICA]Semplificatevi la vita evitando complicate impostazioni quotidiane. L'interruttore a scorrimento a 4 posizioni (FWD/AUTO/OFF/REV) consente un controllo sicuro con un solo gesto. Inoltre, una protezione automatica contro il surriscaldamento arresta l'apparecchio se la temperatura è troppo elevata, garantendo la massima sicurezza"
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -403,7 +467,7 @@
     "price": {
       "value": 40.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -438,19 +502,19 @@
     "priceHistory": [
       {
         "value": 40.85,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
-      "value": 42.84,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "value": 42.83,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "S120-D EU",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 119,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 122,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -463,14 +527,14 @@
     "price": {
       "value": 54.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1783,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 1809,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "DISTRUGGIDOCUMENTI ALTA SICUREZZA - Il distruggidocumenti Fellowes FS-9C a frammento è in grado di distruggere 9 fogli alla volta in minuscoli frammenti di 4 x 37 mm (alta sicurezza DIN P-4), garantendo la distruzione sicura dei documenti riservati.",
@@ -478,6 +542,12 @@
       "DISTRUGGIDOCUMENTI DURATURO - I distruggidocumenti Fellowes sono costruiti per durare, le potenti lame non solo distruggono i documenti rendendoli illeggibili, ma possono anche distruggere graffette, fermagli e carte di credito.",
       "DISTRUGGI IN SICUREZZA - Quando è in posizione di blocco, il sistema di sicurezza brevettato impedisce l'attivazione accidentale del distruggidocumenti a taglio incrociato Fellowes FS-9C, rendendolo ideale per distruggere in modo sicuro i tuoi documenti in ambiente domestico.",
       "FACILE SMALTIMENTO DEI RIFIUTI DI CARTA - Per lo smaltimento dei rifiuti di carta dei distruggidocumenti a taglio incrociato, il distruggidocumenti FS-9C è dotato di un ampio cestino da 17 litri con una pratica finestra di ispezione. È sufficiente sollevare la testa del distruggidocumenti e rimuovere i rifiuti."
+    ],
+    "priceHistory": [
+      {
+        "value": 54.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -489,14 +559,14 @@
     "price": {
       "value": 41.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1208,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 1224,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Capacità di 8 Fogli] Distrugge fino a 8 fogli A4 (80 g/m²) alla volta. Elimina senza sforzo punti metallici, graffette e carte di credito. Ideale per l'uso in casa e in ufficio",
@@ -504,7 +574,17 @@
       "[Alta Sicurezza P-4] Riduce il documento in microframmenti di 5 x 14 mm. Soddisfa il livello di sicurezza P-4 per proteggere efficacemente i tuoi dati personali dal furto d'identità",
       "[4 Minuti di Lavoro] Funziona in continuo fino a 4 minuti (max 170 fogli) con 40 min di raffreddamento. Dotato di avvio/arresto automatico, inversione manuale e protezione dal surriscaldamento",
       "[Ampio Cestino da 16L] Il contenitore da 16 litri può contenere oltre 250 fogli A4, riducendo la frequenza di svuotamento. La pratica finestra trasparente mostra quando il cestino è pieno"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 41.79,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 43.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08T1QK944",
@@ -516,14 +596,14 @@
     "price": {
       "value": 283.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 5625,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 5691,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Proteggi i dati riservati con questo distruggidocumenti in grado di distruggere automaticamente fino a 90-99 fg A4 (80-70 gr/mq) e fino a 8 fg (80 gr/mq) manualmente, Ciclo continuo per 20 min",
@@ -531,7 +611,17 @@
       "Sistema anti-inceppamento, raffreddamento della ventola, sensore del livello di riempimento a infrarossi e pannello touch per un uso facile e intuitivo",
       "Consente di dedicare il 98% in meno di tempo alla distruzione dei documenti rispetto a un distruggidocumenti manuale",
       "Contiene 1 Distruggidocumenti Automatico con Taglio a Frammento Rexel Optimum Auto Feed+ 90X, capacità 90-99 Fogli (80-70 gr/mq), cestino da 34 litri, dimensioni 365 (l) x 530 (a) x 430 (p)"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 283.62,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 415.2,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GVDLVL93",
@@ -542,14 +632,14 @@
     "price": {
       "value": 67.68,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 2110,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 2134,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "FUNZIONAMENTO EXTRA SILENZIOSO: Questo distruggidocumenti funziona con un livello di rumorosità di soli 60 decibel, creando un ambiente di lavoro confortevole. Non vi disturberà durante le telefonate, le videoconferenze o i momenti trascorsi in famiglia",
@@ -557,7 +647,17 @@
       "POTENTE E MULTIFUNZIONALE: Distrugge fino a 12 fogli A4 (80 g/m²) alla volta. Lavora senza sforzo anche carte di credito, punti metallici e graffette – eliminando del tutto la seccatura di rimuovere le graffette prima dell'uso",
       "AMPIO CESTINO DA 21 LITRI: Il capiente cestino da 21 litri contiene centinaia di fogli triturati, riducendo notevolmente la frequenza di svuotamento. Il cestino rimovibile facilita lo svuotamento dei rifiuti",
       "FUNZIONAMENTO SICURO: La protezione automatica dal surriscaldamento (6 min di lavoro continuo / 30 min di raffreddamento) protegge il motore. La funzione di inversione manuale (REV) risolve immediatamente e in modo sicuro eventuali inceppamenti da sovraccarico di carta"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 67.68,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 74.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0H2TLTB38",
@@ -569,14 +669,14 @@
     "price": {
       "value": 249.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 4159,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 4215,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Distruzione automatica senza ricariche continue] Il distruggidocumenti bianco con alimentazione automatica gestisce fino a 240 fogli in un unico ciclo e funziona fino a 60 minuti consecutivi. Ideale per uffici con grandi volumi di carta, consente di inserire i documenti, avviare e continuare a lavorare",
@@ -584,6 +684,12 @@
       "[Microtaglio P-4 per dati riservati] Il distruggidocumenti taglia la carta in particelle da 4 x 12 mm. Il livello di sicurezza P-4 protegge in modo affidabile le informazioni sensibili ed è adatto a fatture, contratti, documenti del personale e altri documenti riservati",
       "[Silenzioso, a risparmio energetico e adatto all’ufficio] Con una rumorosità di soli ≤58 dB, il distruggidocumenti lavora in modo piacevolmente silenzioso. Dopo 10 minuti di inattività passa automaticamente alla modalità risparmio energetico. Il design bianco e moderno si integra perfettamente in uffici luminosi e ambienti home office",
       "[Più sicurezza e meno interruzioni] Le protezioni contro surriscaldamento, sovraccarico e sportello aperto arrestano automaticamente il funzionamento in caso di problemi. Il cestino da 31 litri con finestra trasparente riduce gli svuotamenti frequenti, mentre le quattro ruote rendono facile lo spostamento"
+    ],
+    "priceHistory": [
+      {
+        "value": 249.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -596,14 +702,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 158,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 161,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design Efficiente e Salvaspazio: Il distruggidocumenti Bonsaii può elaborare sia carta A5 (fino a 6 fogli) che carta A4 piegata (fino a 3 fogli). Il suo design compatto (23,7 × 13,3 × 29,7 cm) è ideale per l'uso in uffici domestici o piccoli uffici, e il contenitore dei rifiuti da 6 litri è molto più grande della maggior parte dei prodotti simili, riducendo la frequenza di svuotamento",
@@ -611,6 +717,12 @@
       "Protezione Intelligente dal Surriscaldamento: Il tempo di funzionamento del distruggi documenti è di 2 minuti. Dotato di una protezione dal surriscaldamento, il distruggidocumenti Bonsaii si spegne automaticamente in caso di uso prolungato. Un indicatore LED rosso avvisa del surriscaldamento e raccomanda una pausa di 30 minuti per prolungare la durata del dispositivo",
       "Versatilità: Questo affidabile distruggidocumenti Bonsaii gestisce senza sforzo carta, carte di credito, graffette e punti metallici. È la scelta perfetta per chiunque necessiti di una soluzione sicura ed efficiente per lo smaltimento di informazioni sensibili",
       "Facilità d'Uso: Le funzioni di avanzamento automatico e manuale, nonché una funzione di inversione manuale, consentono di risolvere facilmente gli inceppamenti della carta. Un indicatore di alimentazione intuitivo fornisce informazioni sullo stato del dispositivo"
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -623,14 +735,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 4742,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 4802,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "[Potente e Versatile] il distruggidocumenti professionale Bonsaii può distruggere fino a 12 fogli A4 in una sola volta, insieme a graffette, carte di credito e punti metallici",
@@ -638,6 +750,12 @@
       "[Sistema Intelligente Antigrippaggio] Avvio/arresto automatico + inversione manuale risolvono immediatamente gli ingorghi. Protezione termica salvamotore prolunga la durata. Ideale per ufficio intensivo o lavoro da remoto",
       "[Silenzioso ed Efficiente] il funzionamento continuo fino a 5 minuti consente di risparmiare tempo. Il distruggidocumenti Bonsaii combina bassa rumorosità e alta affidabilità, riducendo al minimo il disturbo per colleghi o vicini",
       "[Finestra visiva e Contenitore 21L] Cestino capiente da 21 litri con finestra trasparente, controlli facilmente il livello di riempimento e riduci gli svuotamenti"
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -650,14 +768,14 @@
     "price": {
       "value": 169.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 3544,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 3590,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Distruggidocumenti automatico: modalità automatica fino a 120 fogli in un unico passaggio (30 minuti di funzionamento continuo) e modalità manuale per 12 fogli (10 minuti di funzionamento continuo). Lasciare raffreddare il dispositivo per 60 minuti dopo l'uso. Triturazione efficiente, risparmia tempo",
@@ -665,6 +783,12 @@
       "Distruggidocumenti multiuso: nel funzionamento manuale è possibile distruggere facilmente carte di credito, graffette e graffette. In modalità automatica, vengono triturati esclusivamente i fogli di carta",
       "Alta capacità e visualizzazione completa del cestino: il cestino estraibile con una capacità di 23 litri offre spazio per circa 500 fogli di carta. La spia blu segnala quando il contenitore è pieno",
       "Protezione da surriscaldamento e sovraccarico sono integrate per prolungare la durata della macchina e garantire un funzionamento affidabile. Queste caratteristiche offrono sicurezza e protezione contro i danni"
+    ],
+    "priceHistory": [
+      {
+        "value": 169.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -676,14 +800,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:26:23.253Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 2110,
-      "checkedAt": "2026-12-30T12:26:23.253Z"
+      "salesRank": 2134,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "MASSIMA SICUREZZA P-4: Riduce i documenti riservati in micro-particelle da 5x12 mm (livello di sicurezza P-4) per la massima protezione della privacy",
@@ -691,6 +815,12 @@
       "SEMPLICE E SICURA: questa distruggitrice è in grado di eliminare senza problemi anche punti metallici, carte di credito e graffette. Il motore potente riduce al minimo gli inceppamenti, facendovi risparmiare tempo prezioso",
       "5 MINUTI DI FUNZIONAMENTO CONTINUO E ANTI-INCEPPAMENTO: Funziona in continuo per 5 minuti. Dotato di funzione di inversione manuale (REV) per risolvere rapidamente gli inceppamenti della carta",
       "PROTEZIONE INTELLIGENTE CONTRO IL SURRISCALDAMENTO: Si spegne automaticamente in caso di sovraccarico per proteggere il motore e prolungare la durata dell'apparecchio"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -701,7 +831,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -734,7 +864,7 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -774,13 +904,13 @@
     "price": {
       "value": 84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 84,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -792,7 +922,7 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -825,7 +955,7 @@
     "priceHistory": [
       {
         "value": 34.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -835,9 +965,9 @@
     "title": "Fellowes distruggi documenti a frammento 60Cs, 10 fogli",
     "brand": "Fellowes",
     "price": {
-      "value": 123.62,
+      "value": 124.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -870,8 +1000,8 @@
     ],
     "priceHistory": [
       {
-        "value": 123.62,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 124.87,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -883,7 +1013,7 @@
     "price": {
       "value": 72.76,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -916,7 +1046,7 @@
     "priceHistory": [
       {
         "value": 72.76,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

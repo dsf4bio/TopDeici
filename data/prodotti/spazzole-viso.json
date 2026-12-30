@@ -6,16 +6,22 @@
     "brand": "Nuogo",
     "image": "https://m.media-amazon.com/images/I/51rn-6tCEkL._SL500_.jpg",
     "price": {
-      "value": 44.35,
+      "value": 44.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
-    }
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    },
+    "priceHistory": [
+      {
+        "value": 44.94,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ]
   },
   {
     "asin": "B0FC334YW7",
@@ -26,13 +32,13 @@
     "price": {
       "value": 27.18,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Pennello esfoliante per labbra: questo pennello esfoliante in silicone è perfetto per esfoliare labbra o naso. Applicare la crema detergente per il viso con un pennello esfoliante per labbra per pulire le cellule morte della pelle, pulire i pori e lasciare la pelle fresca e liscia.",
@@ -40,6 +46,12 @@
       "Spazzola per la pulizia dei pori: la soluzione 2 in 1 mira a sebo in eccesso, punti neri e punti bianchi. L'innovativa testina in silicone migliora la pulizia per una pelle del viso più liscia e uniforme.",
       "Spazzole per la pulizia del viso: lo scrubber per labbra è buono per esfoliare viso o naso. Delicato ed efficace: adatto per tutti i tipi di pelle. Scrubber viso in silicone: per un aspetto più liscio e pieno per un viso morbido e liscio",
       "Materiale in silicone di alta qualità: esfoliazione delicata ma efficace. Adatto a tutti i tipi di pelle. Raggiunge facilmente aree difficili da pulire come naso e mento, garantendo una pulizia accurata senza la necessità di un lavaggio aggressivo."
+    ],
+    "priceHistory": [
+      {
+        "value": 27.18,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -52,14 +64,20 @@
     "price": {
       "value": 30.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
-    }
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    },
+    "priceHistory": [
+      {
+        "value": 30.3,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ]
   },
   {
     "asin": "B0GTTG72SW",
@@ -70,13 +88,13 @@
     "price": {
       "value": 29,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Materiale sicuro di alta qualità: le spugne esfolianti per il viso GEENOA sono realizzate in silicone alimentare monopezzo. È solido, durevole, atossico, senza stampaggio, senza BPA e inodore, rispetto a quelli realizzati in fibre di cotone o poliestere.",
@@ -84,6 +102,12 @@
       "Impugnatura facile da impugnare: la piccola spazzola per il viso ha una base a cuscino d'aria e un manico facile da impugnare. È antiscivolo, resistente e facile da manovrare. Con lo scrubber otterrai sicuramente un viso pulito e fresco in pochissimo tempo!",
       "Esfoliante delicato e pulizia profonda: le setole morbide e sottili portano una delicata esfoliazione e una pulizia profonda in ogni poro; setole morbide e sottili, base a cuscino d'aria e design con setole laterali sono combinati per rendere questa spazzola per il viso uno strumento di pulizia del viso senza precedenti.",
       "Facile da pulire e di lunga durata: lo scrub esfoliante per il viso è facile da pulire, ad asciugatura rapida e non si modella. Hai solo bisogno di risciacquare e asciugare all'aria. È super resistente per durare a lungo. Le dimensioni compatte lo rendono facile da trasportare. La confezione include: 2 spugne in silicone."
+    ],
+    "priceHistory": [
+      {
+        "value": 29,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -94,7 +118,7 @@
     "price": {
       "value": 46.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -127,19 +151,19 @@
     "priceHistory": [
       {
         "value": 46.09,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 51.85,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "F5487",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 20936,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 20945,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -152,14 +176,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 6168,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 6169,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PELLE LUMINOSA: la spazzola viso elettrica deterge delicatamente e fino a 6 volte più a fondo rispetto alla pulizia manuale, per una pelle visibilmente più fresca e curata",
@@ -167,6 +191,12 @@
       "PER TUTTI I TIPI DI PELLE: grazie alle 4 testine, la spazzola detergente viso è adatta a pelle normale, sensibile, mista e altro ancora",
       "TIMER INTELLIGENTE PER LE ZONE DEL VISO: il timer integrato si ferma ogni 20 secondi per ricordarti di cambiare area del viso e ottenere una pulizia uniforme",
       "IMPERMEABILE IPX7: ideale per doccia e vasca, questa spazzola per la pulizia del viso rende la skincare quotidiana ancora più pratica"
+    ],
+    "priceHistory": [
+      {
+        "value": 49.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -174,12 +204,6 @@
     "category": "spazzole-viso",
     "title": "Foreo Luna 3 Pelle Mista, Spazzola Pulizia Viso",
     "brand": "Foreo",
-    "price": {
-      "value": 123.5,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 2930,
@@ -224,14 +248,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 28946,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 28974,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PELLE LUMINOSA: La spazzola viso elettrica è particolarmente delicata e fino a 6 volte più accurata di una pulizia del viso manuale – perfetta per la tua routine quotidiana di cura della pelle",
@@ -239,6 +263,12 @@
       "PER TUTTI I TIPI DI PELLE: Grazie a 4 diversi accessori per spazzole, la spazzola viso è perfettamente adatta a tutti i tipi di pelle",
       "SEMPRE A PORTATA DI MANO: La stazione di ricarica garantisce una conservazione igienica e ricarica allo stesso tempo la spazzola viso – così è sempre pronta all’uso",
       "IMPERMEABILE: Grazie alla protezione IPX7, la spazzola detergente è ideale per doccia e vasca da bagno e rende la cura quotidiana della pelle particolarmente confortevole"
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -251,14 +281,14 @@
     "price": {
       "value": 41.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 13976,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 13986,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PULIZIA INTENSA: le testine contro-rotanti offrono una pulizia intensa e profonda della pelle e rimuovono particelle e impurità, per una pelle visibilmente pura e rinfrescata",
@@ -266,7 +296,17 @@
       "IMPERMEABILE: la spazzola detergente Beurer FC 59 Dual è impermeabile (IPX7) e può essere utilizzata sotto la doccia o nella vasca, inoltre le testine spazzola rimovibili garantiscono una pulizia particolarmente semplice e igienica",
       "COMODITÀ D'USO: la spazzola viso FC 59 è molto comoda da tenere in mano, perfetta per un utilizzo confortevole nella tua routine di skincare quotidiana",
       "TRE ACCESSORI: testina in silicone delicato sulla pelle per un utilizzo igienico , testina Sensitive per pelli sensibili, testina Esfoliante per uno scrub profondo"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 41.69,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DJ2XLZ5B",
@@ -278,14 +318,14 @@
     "price": {
       "value": 45.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 18676,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "3 passaggi per una pelle perfetta: detergente viso, maschera anti-occhiaie e massaggiatore fototerapico",
@@ -293,7 +333,17 @@
       "PASSO 2 Anti-occhiaie – DECONGESTIONAMENTO 1. Funzione calore 2. Favorisce l'assorbimento della crema anti-occhiaie 3. Decongestiona le borse",
       "PASSO 3 Massaggiatore per fototerapia – RIGENERA 1. Aumenta l'elasticità della pelle 2. Promuove l'assorbimento del siero viso 3. Rimuovere lo sporco",
       "Include un set di fascia e braccialetti per evitare che le braccia e i vestiti si bagnino durante la routine di cura della pelle"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 45.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.9,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DD711CM5",
@@ -304,7 +354,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -332,15 +382,15 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "FB101",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 15121,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 15120,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -353,14 +403,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 22711,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 22719,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Rotazione a 360° In Senso Antiorario: la potente rotazione della spazzola per la pulizia del viso può rimuovere sporco, olio, trucco, sudore, cuticole, cellule morte e altre tossine, rivelando una pelle sana e aumentando l'elasticità della pelle. Non è necessario esercitare pressione sulla pelle per pulire. Questo risultato con set pulizia viso è 6 volte più efficace del lavaggio a mano.",
@@ -368,6 +418,12 @@
       "Ricaricabile USB di tipo C: la batteria da 600 mAh può durare 30 giorni di normale utilizzo quotidiano con solo 1 ora necessaria per la ricarica completa. Questa spazzola elettrica viso è portatile e quindi utile per il trasporto; la ricarica può essere fatta tramite cavetto senza dover cambiare le batterie.",
       "Spazzola Per La Pulizia Profonda - Fatta con materiale in nylon super morbido. La spazzola detergente viso morbida e fine è la migliore per raggiungere le aree difficili da pulire, come i lati del naso e la zona T. Senza danneggiare la pelle, kit pulizia viso professionale migliora le prestazioni dello struccante e del detergente e aiuta a restringere i pori e rinfrescare la pelle.",
       "IPX7 Impermeabile - Puoi usare questo esfoliante viso elettrico nella vasca da bagno o nella doccia per esfoliare viso, corpo e piedi in modo sicuro e conveniente. Il set spazzole pulizia viso è impermeabile e può essere immerso in acqua; assicurarsi solo che la porta di ricarica sia asciutta prima di caricarla."
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -380,14 +436,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 95785,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 96169,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "❤️Microcircolazione Bidirezionale❤️ - A differenza di altri attrezzi attuali per la pulizia del viso, la nostra spazzola pulizia viso è dotata di una nuova tecnologia: microcircolazione bidirezionale, la quale può aiutare a pulire più profondamente e delicatamente contro acne, brufoli, pelle morta, punti neri, residui di trucco e impurità. Un uso costante della spazzola consente un buon risultato visibile con pelle più compatta, luminosa e levigata",
@@ -395,7 +451,17 @@
       "❤️Impermeabile IPX7❤️ - La nostra spazzola per la pulizia del viso è tutta impermeabile resistente all’acqua, grazie alla Sua impermeabilità si può usare la spazzola sotto la doccia, molto comodo e conveniente",
       "❤️Grande Capacità❤️ - La batteria dentro la spazzola viso è di 2500mAh. Quando è scarica, si può utilizzare il cavetto Type-C per caricarla. Occorrono circa 5 ore per una carica completa. Se si utilizza per 3 minuti al giorno, una carica completa può supportare 60 giorni di uso, utile per evitare il fastidio di caricare frequentemente",
       "❤️Disegno Ergonomico❤️ - La figura della spazzola viso è semplicemente bella, comoda da tenerla a mano. Dopo l’uso del prodotto, si può pulirla sotto acqua e farla asciugare naturalmente lasciandola in piedi sul lavandino"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 35.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0DYJKD2H3",
@@ -407,14 +473,14 @@
     "price": {
       "value": 28.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 3327,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 3328,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "PULIZIA PROFONDA : la vibrazione ad alta frequenza viene utilizzata per convertire l'acqua nebulizzata in una nebbia che penetra nei pori e rimuove i punti neri e l'olio dalla superficie della pelle. Pertanto, prima dell'uso è necessario mantenere il viso umido. Utilizzare 1-2 volte alla settimana per aiutare la pelle ad assorbire le sostanze nutritive e a rassodare le linee sottili.",
@@ -422,6 +488,12 @@
       "LUCE ROSSA E BLU : l'energia della luce blu penetra nei pori e nei follicoli piliferi, allevia la sensibilità della pelle, restringe i pori e favorisce il rassodamento della pelle. La luce rossa aumenta la vitalità delle cellule, favorisce la crescita dei fibroblasti e del collagene, migliora le rughe e rende la pelle più elastica. È come acquistare un dispositivo di bellezza che offre il doppio dei risultati al prezzo di uno.",
       "FACILE DA USARE E PORTARE : il rimuovi punti neri viene fornito con una base e una custodia protettiva. Dopo l'uso, il prodotto rimane in piedi sulla base e non influisce sulla bellezza della scrivania. Progettato con un coperchio protettivo, può proteggere meglio la testina di bellezza in acciaio inossidabile, evitare che i batteri si riproducano, è più pulito e igienico e allo stesso tempo facile da trasportare.",
       "ASSISTENZA SENZA PENSIERI: Garanzia Yeerain di 12 mesi. In caso di difetti di fabbricazione, il nostro team clienti fornisce soluzioni su misura fino al vostro completo gradimento. Strumento essenziale per trattamenti viso professionali post-ufficio o pre-evento."
+    ],
+    "priceHistory": [
+      {
+        "value": 28.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -434,14 +506,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 27460,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 27470,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Dispositivo per la cura della pelle 3 in 1: combina una spazzola in silicone per la pulizia profonda, un massaggiatore facciale a micro-vibrazioni e uno strumento per il contorno del rullo V in un unico dispositivo di bellezza compatto.",
@@ -449,7 +521,17 @@
       "5 modalità soniche: dispone di 5 livelli di intensità di vibrazione per una routine di pulizia e massaggio personalizzabile adatta a diverse esigenze della pelle.",
       "MASSAGGIO CONTOUR V-ROLLER – I doppi rulli in acciaio inossidabile aiutano a massaggiare e contornare la mascella, le guance e il collo per un aspetto più solido.",
       "Impermeabile e ricaricabile: design impermeabile IPX6 per un comodo uso in bagno e batteria ricaricabile USB per la cura della pelle quotidiana portatile."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 27.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 29.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CP7FVR9Y",
@@ -460,14 +542,14 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 56200,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 56590,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Spazzola pulizia viso】: per un'esperienza rilassante e di pulizia profonda, non cercare oltre la spazzola per la pulizia del viso. Le setole in silicone puliscono in profondità la pelle, esfoliando lo sporco, la pelle morta e liberando i pori per rivelare una carnagione pulita e fresca.",
@@ -475,6 +557,12 @@
       "【Diverse soluzioni di pulizia】: sono disponibili diverse modalità tra cui scegliere, che vanno da vibrazioni morbide e delicate a impostazioni più intense, puoi davvero personalizzare l'intensità in base alle tue esigenze di cura della pelle. Delicato, pulsante, massaggio e pulizia profonda.",
       "【Multifunzione】: una volta pronto per applicare la crema idratante o il siero, capovolgi il pennello e l'impostazione del massaggio a increspature parallele aiuterà i tuoi prodotti per la cura della pelle ad assorbirsi. Aiuta anche nella prevenzione delle rughe, leviga le linee visibili e rende la pelle compatta, carnosa e brillante.",
       "【AVVISO】: valuta la sensibilità della tua pelle prima di incorporare una spazzola detergente nella tua routine quotidiana o settimanale. Adatto a tutti i tipi di pelle, la pelle grassa o congestionata può trarre beneficio da un uso più frequente, la pelle secca o sensibile deve essere detersa solo con una spazzola non più di poche volte a settimana."
+    ],
+    "priceHistory": [
+      {
+        "value": 31.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -487,14 +575,14 @@
     "price": {
       "value": 30.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 67421,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 67814,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Spazzola detergente viso 2 in 1】Questa spazzola elettrica per il viso rimuove efficacemente le impurità più profonde, come sebo e punti neri, grazie alla sua rotazione a 360°, donando alla pelle un effetto schiarente. In combinazione con la funzione di massaggio termico EMS+, offre la cura della pelle di cui hai bisogno. Che tu abbia una pelle sensibile, secca, mista, normale o grassa, questa spazzola rotante per il viso offre risultati di pulizia eccellenti ed è ideale per una pulizia profonda come parte della tua routine mattutina e serale.",
@@ -502,6 +590,12 @@
       "【4 Testine Intercambiabili】Dotata di una testina ultra morbida per una pulizia profonda delle impurità dei pori, una testina in silicone per la pulizia quotidiana e una testina in schiuma adatta all'uso con struccanti, questa spazzola detergente per il viso è adatta a tutti i tipi di pelle e a tutte le esigenze di pulizia.",
       "【Spazzola Viso Impermeabile IPX7】Il design completamente impermeabile di questa spazzola detergente per il viso senza fili consente l'utilizzo sotto la doccia e nel lavandino, garantendo sicurezza e protezione durante la pulizia del viso o il bagno, senza preoccuparsi di eventuali danni. Per prolungare la durata della spazzola detergente, mantenere asciutta la porta di ricarica.",
       "【Ricaricabile tramite USB】La spazzola elettrica per il viso è dotata di una batteria ad alta efficienza da 500 mAh e può essere ricaricata tramite USB. Questa spazzola elettrica per la pulizia del viso richiede solo 2,5 ore di ricarica, il che la rende ideale sia per studenti che per consumatori. A casa o in viaggio, puoi ricaricare facilmente e rapidamente questa spazzola portatile in silicone per uso quotidiano utilizzando un power bank, un computer o altri dispositivi, evitando il fastidio di ricariche frequenti."
+    ],
+    "priceHistory": [
+      {
+        "value": 30.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -512,16 +606,16 @@
     "model": "GK000010",
     "image": "https://m.media-amazon.com/images/I/41MfYafJE7L._SL500_.jpg",
     "price": {
-      "value": 25.73,
+      "value": 25.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 15052,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 15051,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "CONTENUTO: Scopri l’innovazione beauty di GESKE con la spazzola viso GESKE SmartAppGuided Sonic Facial Brush dotata di un pratico cavetto di ricarica magnetico realizzato in morbido silicone.",
@@ -529,7 +623,17 @@
       "App SMART: La sensazione di bellezza non è solo nei nostri dispositivi, ma anche nell'app GESKE. Scansiona la tua pelle e l'app creerà una routine di cura della pelle completamente personalizzata.",
       "QUALITÀ: Il silicone delicato sulla pelle si adatta alla struttura del viso e pulisce delicatamente. Questo dispositivo per la pulizia della pelle ridefinisce la cura della pelle e la lotta contro le rughe.",
       "PRATICO: Raggiunge facilmente ogni parte del viso, compresa l'area intorno agli occhi e al naso, assicurando una pulizia delicata e intensa, perfetta per la tua routine quotidiana di cura della pelle."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.77,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 33.95,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B088LPX44V",
@@ -541,14 +645,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 69017,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 69408,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tecnologia di purificazione profonda - con una rotazione rapida e potente a 360 ° e setole morbide, la spazzola per la pulizia del viso VOYOR offre una pulizia completa e profonda, che può rimuovere efficacemente grasso, sporco e residui di trucco.",
@@ -556,6 +660,12 @@
       "CURA DEL VISO ALL-IN-ONE - Con 5 testine funzionali intercambiabili, è adatto a tutti i tipi di pelle, anche quella sensibile. Con loro hai una spazzola per il corpo unica, che ti permette di pulire la tua pelle dal tuo viso e da tutto il tuo corpo.",
       "Impermeabile IPX7 - la spazzola elettrica per la pulizia del viso è completamente impermeabile, rendendola sicura e adatta per l'uso in bagno, anche sotto la doccia.",
       "3 modalità di velocità regolabili - la spazzola per la pulizia del viso VOYOR ha 3 livelli di velocità tra cui bassa, media e alta, consentendo di scegliere liberamente una pulizia delicata o un'esfoliazione profonda per soddisfare le diverse esigenze."
+    ],
+    "priceHistory": [
+      {
+        "value": 34.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -568,14 +678,14 @@
     "price": {
       "value": 31.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 74930,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 75318,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Pulizia Bidirezionale 360°】La nostra tecnologia esclusiva: L'anello interno ed esterno della spazzola ruotano in direzioni opposte per una pulizia profonda e personalizzata. Rimuove efficacemente punti neri, sebo in eccesso e residui di trucco - più a fondo di un semplice lavaggio manuale.",
@@ -583,7 +693,17 @@
       "【Lunga Autonomia & Ricarica Type-C】Con solo 2 ore di carica, usa il dispositivo fino a un mese (a seconda dell'uso)! La batteria affidabile ti libera dalla presa. Cavo Type-C moderno incluso - ricarica rapida e conveniente.",
       "【Impermeabile IPX7】Conforme allo standard IPX7, questa spazzola è progettata per un uso sicuro in ambienti umidi. Perfetta per la tua routine: integra una pulizia accurata nel tuo rituale di doccia - pratico ed efficiente.",
       "【Versatile & Regalo Perfetto】Funzione 3-in-1: Pulizia profonda, esfoliazione e massaggio in un unico dispositivo. Promuove la circolazione sanguigna per una pelle più chiara e radiosa. Graziosamente confezionato in una scatola regalo - l'idea regalo ideale per ogni occasione, per Lui e per Lei."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 31.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 34.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0FBRTC75Z",
@@ -594,14 +714,14 @@
     "price": {
       "value": 30.04,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 124860,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "salesRank": 125240,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Silicone antibatterico ad asciugatura rapida: silicone ultra morbido e sicuro per la pelle, previene efficacemente la crescita batterica, ideale per pelli sensibili e cura quotidiana del viso. Con la sua tecnologia antibatterica, è 35 volte più igienico rispetto alle tradizionali spazzole per la pulizia del viso in nylon.",
@@ -609,6 +729,12 @@
       "Tecnologia Sonic Cleansing: previene la comparsa di rughe, rimuove sporco, olio e residui in pochi secondi, migliorando l'assorbimento dei tuoi prodotti cosmetici preferiti per una pelle visibilmente più sana e luminosa. Inoltre, con un uso costante, aiuta a ridurre e levigare la dimensione dei pori, favorisce un effetto anti-invecchiamento, restituendo compattezza ed elasticità. Include una routine grafica per la cura del viso suggerita, per facilitare la cura della nostra pelle =)",
       "12 modalità di massaggio regolabili: personalizza la tua routine di cura del viso con 12 diversi livelli di intensità, offrendo un'esperienza rilassante su misura per ogni tipo di pelle ed esigenza.",
       "Design ricaricabile e impermeabile: ricarica rapida e batteria USB di lunga durata, con livello di impermeabilità IPX6, il che significa che è completamente impermeabile. Presentato in una bella scatola e con una routine di bellezza suggerita, ideale per regalare benessere e cura della persona a chi più ami."
+    ],
+    "priceHistory": [
+      {
+        "value": 30.04,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -620,13 +746,13 @@
     "price": {
       "value": 39.06,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:25:50.394Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "checkedAt": "2026-12-30T12:25:50.394Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sistema professionale per la cura della pelle 4 in 1: include 4 inserti speciali intercambiabili per diverse esigenze: la testina esfoliante rimuove delicatamente le cellule morte della pelle per una carnagione luminosa. La testina con setole morbide pulisce in profondità i pori, riduce i punti neri e l'olio in eccesso. L'inserto in silicone morbido rimuove efficacemente i residui di trucco. L'esclusiva testa di perle massaggianti stimola la microcircolazione e rilassa i muscoli del viso. Un dispositivo per una routine completa di cura del viso, dalla pulizia profonda al massaggio.",
@@ -634,6 +760,12 @@
       "Sicuro contro gli spruzzi d'acqua: ideale per l'uso quotidiano in zone bagnate: la protezione dagli spruzzi d'acqua IPX4 significa che la nostra spazzola è resistente agli schizzi occasionali durante il lavaggio delle mani o la doccia. Dopo l'uso, è possibile sciacquare facilmente le testine sotto l'acqua. Perfetto per la routine di cura flessibile in bagno. (Nota importante: a prova di spruzzi d'acqua non significa impermeabilità). Si prega di evitare di immergere il dispositivo in lavandini, vasche da bagno o di tenerlo direttamente sotto un forte getto d'acqua)",
       "Comoda ricarica dock e lunga durata: con una potente batteria da 800 mAh e una pratica base di ricarica, la spazzola si ricarica facilmente dopo l'uso appoggiandola – niente più fastidiosi cavi inceppati. In soli circa 2-3 ore completamente carica, dura fino a 20 giorni. Un indicatore LED integrato (rosso/verde) informa lo stato. Basta cambiare le batterie, benvenuto a una pratica routine di cura della pelle.",
       "Un regalo pratico con senso: regalate non solo qualcosa, ma un vero miglioramento della routine di cura quotidiana. Questa spazzola combina una pulizia efficiente con una comoda portabilità, la soluzione ideale per la casa e in viaggio. Per tutti coloro che danno valore all'efficacia dell'autocura e alla qualità della vita, questo è un regalo premuroso e utile."
+    ],
+    "priceHistory": [
+      {
+        "value": 39.06,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -644,7 +776,7 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -657,7 +789,7 @@
     "priceHistory": [
       {
         "value": 32.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -669,7 +801,7 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -689,7 +821,7 @@
     "priceHistory": [
       {
         "value": 32.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -699,9 +831,9 @@
     "title": "Michael Todd Beauty Soniclear Petite",
     "brand": "Michael Todd Beauty",
     "price": {
-      "value": 97.1,
+      "value": 101.11,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -720,8 +852,8 @@
     ],
     "priceHistory": [
       {
-        "value": 97.1,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 101.11,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -731,9 +863,9 @@
     "title": "PMD Clean - Dispositivo intelligente per la pulizia del viso",
     "brand": "PMD",
     "price": {
-      "value": 96.56,
+      "value": 96.74,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -752,8 +884,8 @@
     ],
     "priceHistory": [
       {
-        "value": 96.56,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 96.74,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -765,7 +897,7 @@
     "price": {
       "value": 130.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -785,7 +917,7 @@
     "priceHistory": [
       {
         "value": 130.98,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

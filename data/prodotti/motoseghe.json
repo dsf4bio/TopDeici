@@ -9,14 +9,14 @@
     "price": {
       "value": 104.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 27,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "LinkAce X12 Tech e di alta qualità: dotata di una catena appositamente realizzata da 6,35 mm (60 maglie) e di una guida per catena 9T, la motosega RINOXAR con batteria raggiunge una velocità di 15 m/s La motosega elettrica taglia senza sforzo un tronco di 15 cm di spessore in soli 3 secondi, rendendola ideale per giardinaggio rapido ed efficiente o per uso professionale.",
@@ -24,7 +24,17 @@
       "Design ergonomico per utenti mancini e destrorsi: con un peso di soli 1,65 kg, la sega a batteria è leggera e comoda da maneggiare con entrambe le mani, simile a una mini motosega a batteria.",
       "Manutenzione facile: la sega elettrica da potatura ha una pompa ad olio con una capacità di 60 ml, che garantisce una lubrificazione uniforme della catena. Ciò riduce l'usura, prolunga la durata della mini motosega e riduce i costi di manutenzione.",
       "Funzioni di sicurezza: la nostra sega elettrica per potatura ha diverse funzioni di sicurezza. Il pulsante di attivazione a due stadi impedisce avviamenti accidentali, mentre il parascintille regolabile ti protegge dai detriti volanti."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 104.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 169.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BM5L4DKK",
@@ -36,14 +46,14 @@
     "price": {
       "value": 56.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 11,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Motore in rame puro da 900W potenziato 2026: a differenza delle mini motosega a batteria brushless con motori sottodimensionati, la nostra motosega è dotata di un motore in rame puro di alta qualità. Grazie a una velocità della catena fino a 10m/s, taglia legna da 15cm di diametro in soli 8 secondi. Gestisce senza sforzo anche tronchi più spessi, che altre motoseghe faticano a gestire, rendendo la potatura degli alberi, il campeggio e il giardinaggio un gioco da ragazzi.",
@@ -51,7 +61,17 @@
       "Sempre pronta all'azione: dotata di due batterie rimovibili da 4000 mAh, questa sega a batteria per potatura offre fino a 100-120 minuti di funzionamento continuo. Questo ti permette di completare facilmente tutti i tuoi lavori di taglio all'aperto senza preoccuparti di una batteria scarica. La protezione da sovraccarico e surriscaldamento prolunga ulteriormente la durata della batteria. L'interfaccia della batteria è compatibile anche con le batterie Makita.",
       "Lubrificazione automatica della catena: niente più perdite d'olio! L'innovativo sistema di lubrificazione automatica della catena SEESII motosega elettrica garantisce un funzionamento fluido e stabile della catena in ogni momento. Una semplice pressione sulla pompa regola il flusso dell'olio, prevenendo fastidiose perdite e tagli irregolari causati da livelli di olio incontrollati!",
       "Realizzata in ABS di alta qualità, tre volte più resistente! A differenza di altre motoseghe fragili che richiedono frequenti sostituzioni, SEESII motosega utilizza un materiale ABS di qualità superiore, che ne prolunga la durata dell'80% rispetto alle motoseghe convenzionali! È più resistente e durevole dei materiali convenzionali, senza il peso del metallo. La manopola sul coperchio rende il tensionamento della catena più semplice e comodo."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 56.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08WBH6WD7",
@@ -62,14 +82,14 @@
     "price": {
       "value": 256.46,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 12012,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "salesRank": 12033,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Prodotto 1: La motosega a batteria è alimentata mediante un motore Brushless Einhell: Questo garantisce più potenza e ha una durata di funzionamento maggiore rispetto a un comune motore a spazzole a carboncino, poiché non si verifica l'usura dovuta all'attrito meccanico.",
@@ -77,6 +97,12 @@
       "Prodotto 1: La tensione, così come il cambio della catena avvengono completamente senza attrezzi. Grazie alla grande apertura di immissione dell'olio, è possibile rabboccarla comodamente di lubrificante (115 ml): la lubrificazione avviene automaticamente.",
       "Prodotto 1: La motosega a batteria è dotata di un'impugnatura ergonomica con superficie antiscivolo per una presa salda e sicura durante l'impiego.",
       "Prodotto 2: Starter Set — Das Einhell Il kit 2x 4,0 Ah e Twincharger è il set ideale per i principianti della serie Power X-Change. Il set include due batterie da 4,0 Ah e un doppio caricabatterie."
+    ],
+    "priceHistory": [
+      {
+        "value": 256.46,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -88,7 +114,7 @@
     "price": {
       "value": 159.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -118,7 +144,7 @@
     "priceHistory": [
       {
         "value": 159.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -131,7 +157,7 @@
     "price": {
       "value": 75.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -161,19 +187,19 @@
     "priceHistory": [
       {
         "value": 75.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 79.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "Seesii-6in-cordless",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 30,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -185,7 +211,7 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -215,19 +241,19 @@
     "priceHistory": [
       {
         "value": 89.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "‎M8 Ace",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 30,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -239,7 +265,7 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -269,7 +295,7 @@
     "priceHistory": [
       {
         "value": 149.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -282,7 +308,7 @@
     "price": {
       "value": 283.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -308,7 +334,7 @@
     "priceHistory": [
       {
         "value": 283.09,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -322,13 +348,13 @@
     "price": {
       "value": 921.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Molto comodo: SDL Smart Dynamic Lubrication per una lubrificazione confortevole della catena a seconda delle necessità. Basta premere il pulsante del primer e la catena è alimentata con olio",
@@ -336,6 +362,12 @@
       "Funziona senza emissioni: la sega è alimentata da uno Li-ion da 18 V. A scelta 2,5/4,0/5,0/6,0 Ah. Nessun effetto memoria. Niente gas di scarico o cavi fastidiosi. Batteria e caricatore non inclusi",
       "Forte nel taglio: con la sua spada lunga 15 cm, con uno spessore di taglio di 13 cm non ha bisogno di nascondersi da rami più grandi. Il fastidioso taglio manuale è stato ieri",
       "Ottima maneggevolezza: un equilibrio equilibrato e una presa comoda in combinazione con l'eccezionale lubrificazione della catena rendono la segatura un piacere"
+    ],
+    "priceHistory": [
+      {
+        "value": 921.66,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -347,7 +379,7 @@
     "price": {
       "value": 98.38,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -377,7 +409,7 @@
     "priceHistory": [
       {
         "value": 98.38,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -391,18 +423,24 @@
     "price": {
       "value": 260,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 132372,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "salesRank": 132580,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "- DUC254Z Motosega senza fili 18 V",
       "- Senza batteria/caricatore/valigia"
+    ],
+    "priceHistory": [
+      {
+        "value": 260,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -413,21 +451,27 @@
     "model": "DUC307ZX2",
     "image": "https://m.media-amazon.com/images/I/41DCv1DFpcL._SL500_.jpg",
     "price": {
-      "value": 314.52,
+      "value": 291.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 120663,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "salesRank": 120868,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "La motosega a batteria funziona con una batteria da 18 V e raggiunge una potenza max in uscita di 610 W",
       "La velocità della catena è di 7,7 m/s, mantenuta costante grazie a un meccanismo di riduzione",
       "La motosega è comoda grazie all'ampia apertura del serbatoio dell'olio per un facile rifornimento e al cambio e tensionamento della catena senza attrezzi"
+    ],
+    "priceHistory": [
+      {
+        "value": 291.43,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -440,19 +484,25 @@
     "price": {
       "value": 567.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Basso rinculo - affronta una vasta gamma di applicazioni di taglio all\"aria ultimo intervento e tagli di costruzione con a 12 pollici. Barra e catena a basso rinculo.",
       "Lunga durata di funzionamento: lavora per lunghe giornate con un motore brushless ad alta efficienza che offre fino a 100 tagli per carico.",
       "Design leggero: esegue tagli precisi con un design leggero che aiuta a massimizzare il controllo dell'utente.",
       "Funzionamento senza gas: elimina gli avviamenti a freddo, i vapori e i problemi del carburatore rispetto alle motoseghe alimentate a gas, offrendo un tempo di funzionamento efficiente e una batteria confortevole."
+    ],
+    "priceHistory": [
+      {
+        "value": 567.81,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -465,14 +515,14 @@
     "price": {
       "value": 47.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 23,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🔥 【Aggiornamento 2026】365 giorni di Garanzia, SINPY Motosega a batteria con certificati CE, FCC, ETL,UN38.3, qualsiasi problema contattaci, lo Risolveremo Entro 24 ore! Fumo motore e il problema della batteria è stato risolto in questa mini motosega a batteria, segando alberi come tagliare il burro, offrendoti la migliore esperienza di utilizzo.",
@@ -480,7 +530,17 @@
       "🔋 【2x4000 mah Batteria di Grande Capacità】 Con display di alimentazione e CE caricabatterie rapido, tempo di utilizzo prolungato! Motosega a batteria per potatura con 2 batterie da 4000 mAh portatile senza fili è perfetta per il taglio del legno, il taglio di alberi, la potatura del giardinaggio, ampiamente utilizzata in giardini, parchi, fattorie, foreste, ranch, frutteti, serre, un regalo ideale per nuovi proprietari di case, anziani, campeggiatori.",
       "✅ 【Auto Oiler System】 Il sistema di lubrificazione della sega a batteria per potatura con un sistema di lubrificazione automatica fornisce un taglio regolare ed efficace, nessuna fatica anche dopo un uso prolungato, non solo adatto per uomini, ma anche amichevole per anziani e donne",
       "📦 【Set Mini Motosega】 1 mini motosega a batteria, 2 batterie di grande capacità, 2 catene + barra guidacatena (una coppia è installata sulla motosega), 1 CE caricatore rapido, 1 cacciavite, 1 spazzola per la pulizia, 1 x guanti, 1 x occhiali, 1 x manuale di istruzioni, 1 x scatola di immagazzinaggio."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 47.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BR9JZ3HL",
@@ -492,14 +552,14 @@
     "price": {
       "value": 47.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 11,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "🍂 Regalo Perfetto Per Amanti Del Giardino: SEESII mini motosega è il regalo ideale per mamme, papà, appassionati di giardinaggio e anche anziani con problemi di artrite. Perfetta per Natale, Festa della Mamma, Festa del Papà o compleanni, combina potenza, comfort e versatilità. Questo strumento pratico e maneggevole renderà più semplice qualsiasi lavoro di potatura o taglio del legno, permettendo a chiunque di prendersi cura del proprio giardino con facilità e soddisfazione",
@@ -507,7 +567,17 @@
       "🍂 60 Minuti Di Autonomia: Affronta più lavori senza interruzioni. SEESII motosega a batteria viene fornita con due batterie ad alta capacità da 21V 2.0Ah, che offrono fino a 60 minuti di autonomia totale. Che tu stia potando alberi, tagliando legna da ardere o rimuovendo detriti dopo una tempesta, questa motosega a batteria continua a funzionare permettendoti di completare il lavoro con meno interruzioni e maggiore efficienza",
       "🍂 Leggera Ed Ergonomica: Con un peso di soli 3,2 libbre (1,45 kg), SEESII sega elettrica per potatura è progettata per un facile utilizzo con una sola mano. Pensata per comfort e controllo, è la soluzione perfetta per donne, anziani o chiunque necessiti di uno strumento potente che non affatichi. Leggera non significa meno potente—solo un design più intelligente che ti permette di lavorare più a lungo senza stancarti",
       "🍂 Sicurezza Integrata: La sicurezza prima di tutto. La motosega elettrica presenta molteplici protezioni: un interruttore di sicurezza per prevenire avvii accidentali, una protezione ribaltabile per ridurre gli schizzi di legno e occhiali e guanti di sicurezza inclusi per una protezione avanzata. Che tu sia alle prime armi con le motoseghe o un appassionato di fai-da-te esperto, SEESII rende la sicurezza semplice e affidabile"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 47.49,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 49.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0CL9ZJ665",
@@ -519,14 +589,14 @@
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 27,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Motosega Senza Spazzole】La mini motosega senza spazzole della nostra sega elettrica a batteria offre prestazioni ottimali, tempi di utilizzo prolungati e una durata massima. Le motosega elettrica brushless aumenteranno immediatamente le vostre aspettative.",
@@ -534,6 +604,12 @@
       "【Lunga Durata Della Batteria】La nostra mini motosega a batteria è dotata di due batterie al litio da 21V e 4.0/4000mAh ad alta energia, offrendo circa 70 minuti di utilizzo continuo. Addio alle frequenti ricariche con questa sega a batteria per potatura!",
       "【Lubrificazione Automatica Della Catena】Le nostre mini motoseghe a batteria sono dotate di un sistema di lubrificazione automatica e una guida per la catena, rendendo più semplice che mai lubrificare la catena e ridurre l'usura.",
       "【Pronta All'Uso, Facile da Istallare】Il nostro seghetto a batteria o elettrosega a batteria è quasi pronto all'uso appena estratto dalla confezione. Nessuna complicata installazione richiesta: basta caricare le batterie prima dell'uso. La manutenzione è semplice, basta ungere e pulire con un panno, senza bisogno di lavaggi ad acqua, perfetto per la potatura e altri utilizzi!"
+    ],
+    "priceHistory": [
+      {
+        "value": 74.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -546,14 +622,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 90,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Mini motosega Supstable, un potente mostro: questa motosega senza fili dispone di un motore brushless da 900 W. Il motore senza spazzole garantisce prestazioni massime, una durata di funzionamento prolungata e una durata massima. A differenza dei motori a spazzole di carbone, non è soggetto ad usura e quindi non richiede manutenzione Inoltre, non c'è odore di bruciatura durante il taglio, quindi non devi preoccuparti del fuoco.",
@@ -561,7 +637,17 @@
       "Lubrificazione automatica della catena: grazie al sistema di lubrificazione migliorato, il problema della perdita di olio è completamente evitato La mini motosega senza fili è dotata di un sistema di lubrificazione automatica della catena. Basta riempire l'olio motore tradizionale nel serbatoio e la catena verrà lubrificata automaticamente, riducendo l'usura e garantendo tagli più lisci. Il serbatoio dell'olio semitrasparente consente un controllo facile e veloce del livello dell'olio.",
       "Grande capacità della batteria e indicatore visivo del livello della batteria: con due batterie da 4 Ah, questa mini motosega è ideale per lavori di taglio di piccole e medie dimensioni, nonché per segare rami e legna da ardere. Il tempo di ricarica è di sole 2-3 ore e consente un'autonomia continua di 50-60 minuti Grazie all'indicatore digitale del livello della batteria, è possibile monitorare il livello di carica in tempo reale in qualsiasi momento.",
       "Motosega leggera ed efficiente: con una barra guida da 20,3 cm per un maggiore raggio di taglio, la mini motosega senza spazzole pesa solo 1,5 kg È stata appositamente progettata per garantire una facile manipolazione, anche in caso di uso prolungato, il lavoro non sarà faticoso La motosega da 20,32 cm è versatile e adatta a numerosi progetti in casa. La tensione della catena può anche essere regolata facilmente ruotando la manopola."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0GR52SQK9",
@@ -573,14 +659,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:24:50.051Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 67,
-      "checkedAt": "2026-12-30T12:24:50.051Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "👍【 880W Motore in rame puro super potente 】 Il motore è potente come un mostro. La motosega a batteria senza fili è dotata di un motore ad alta potenza da 880W con protezione contro il sovraccarico e il surriscaldamento per garantire la sicurezza della batteria e prolungare la durata. Ci vogliono solo 8 secondi per tagliare un tronco di 8 pollici di diametro, rendendo il taglio di rami o tronchi facile e veloce. Risparmia molto tempo e fatica",
@@ -588,7 +674,17 @@
       "【Concetto sicuro】 Per proteggere te e la tua famiglia, la nostra motosega a batteria adotta le misure di sicurezza più rigorose su tre livelli: 1. Il blocco di sicurezza impedisce l'attivazione accidentale (il blocco di sicurezza e il pulsante di avvio devono essere premuti contemporaneamente per avviare la motosega elettrica); 2. Il deflettore di sicurezza impedisce la perdita di legno; 3. Dotato di una maniglia testurizzata antiscivolo, che consente di tenere saldamente la mini motosega",
       "✅ 【Sistema di Lubrificazione Automatica】 La nostra motosega elettrica è dotata di un sistema di lubrificazione automatica della catena. Basta versare l'olio (olio motore ordinario) nel serbatoio, quindi è possibile lubrificare liberamente la catena premendo, riducendo l'usura, permettendo un taglio più fluido, più tagli e un consumo energetico ridotto. Una ricarica dura tutto il giorno, non dovrai più portare con te una pesante bottiglia di lubrificante",
       "📦【Lista della confezione】Motosega a batteria x 1 batteria ricaricabile agli ioni di litio x 2 (1 montata sul guidacatena); guida x 2 (1 montata sul guidacatena); protezione della catena x 1 caricabatterie rapido x 1 guanti di sicurezza x 1 cacciavite x 1 scatola degli attrezzi x 1; bottiglia d'olio x 1; spazzola di pulizia x 1; adatto per la pulizia x 1; adatto per lavori in campo e campeggio"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 59.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 66.49,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B077TFT1P4",
@@ -599,7 +695,7 @@
     "price": {
       "value": 122.15,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -631,12 +727,12 @@
     "priceHistory": [
       {
         "value": 122.15,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 134.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -646,9 +742,9 @@
     "brand": "Einhell",
     "image": "https://m.media-amazon.com/images/I/31UpGrf6tkL._SL500_.jpg",
     "price": {
-      "value": 127.39,
+      "value": 127.42,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -666,13 +762,13 @@
     ],
     "priceHistory": [
       {
-        "value": 127.39,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 127.42,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 144.95,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -684,7 +780,7 @@
     "price": {
       "value": 234.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -713,7 +809,7 @@
     "priceHistory": [
       {
         "value": 234.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

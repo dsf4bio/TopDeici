@@ -9,13 +9,13 @@
     "price": {
       "value": 1006,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:27.190Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T12:15:27.190Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Sonos One Sl Smart Speaker 2 Room Set Bianco Suono potente Streaming Wlan con multiroom e controllo app e Airplay2 Due altoparlanti per streaming musicale illimitato",
@@ -23,6 +23,12 @@
       "Tipo di prodotto: altoparlanti",
       "Colore bianco",
       "Dimensioni: 2 set"
+    ],
+    "priceHistory": [
+      {
+        "value": 1006,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -34,7 +40,7 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -63,7 +69,7 @@
     "priceHistory": [
       {
         "value": 89.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -76,7 +82,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -108,7 +114,7 @@
     "priceHistory": [
       {
         "value": 119.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -122,14 +128,14 @@
     "price": {
       "value": 189,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:27.190Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 1594,
-      "checkedAt": "2026-12-30T12:15:27.190Z"
+      "salesRank": 1595,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potenza sonora completa: grazie a un processore più veloce del 47%, l'innovativa architettura acustica dei due tweeter produce una separazione stereo sfumata, mentre il midrange più grande del 25% offre bassi più profondi.",
@@ -137,7 +143,17 @@
       "Musica da qualsiasi servizio o dispositivo: trasmetti i tuoi brani preferiti dai tuoi servizi via Wi-Fi. Collega un dispositivo Bluetooth con un semplice tocco. Collega un giradischi o altri dispositivi audio con un cavo aggiuntivo e un adattatore Sonos line-in.",
       "Facile da configurare: un suono spettacolare in pochi minuti. Collega il cavo di alimentazione, connetti il tuo smartphone o tablet al Wi-Fi e apri l'app Sonos.",
       "Si adatta automaticamente: usa l'app Sonos per consentire alla tecnologia di sintonizzazione Trueplay di analizzare l'acustica della stanza e ottimizzare l'equalizzazione del diffusore. In questo modo, tutti i tuoi contenuti suoneranno esattamente come dovrebbero."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 189,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 229,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0BXLJ936Z",
@@ -148,7 +164,7 @@
     "price": {
       "value": 439,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:27.190Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -177,19 +193,19 @@
     "priceHistory": [
       {
         "value": 439,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 549,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "E30G1EU1BLK",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 9046,
-      "checkedAt": "2026-12-30T12:15:27.190Z"
+      "salesRank": 9049,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -199,9 +215,9 @@
     "brand": "Sonos",
     "image": "https://m.media-amazon.com/images/I/114rRQl0AtL._SL500_.jpg",
     "price": {
-      "value": 374.25,
+      "value": 374.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -229,13 +245,13 @@
     ],
     "priceHistory": [
       {
-        "value": 374.25,
-        "at": "2026-12-30T11:36:36.357Z"
+        "value": 374.49,
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 499,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -247,7 +263,7 @@
     "price": {
       "value": 379.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -280,7 +296,7 @@
     "priceHistory": [
       {
         "value": 379.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -293,7 +309,7 @@
     "price": {
       "value": 549.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -326,7 +342,7 @@
     "priceHistory": [
       {
         "value": 549.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -339,7 +355,7 @@
     "price": {
       "value": 269,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -358,7 +374,7 @@
     "priceHistory": [
       {
         "value": 269,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -371,7 +387,7 @@
     "price": {
       "value": 349,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:27.190Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -390,15 +406,15 @@
     "priceHistory": [
       {
         "value": 349,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "WiiM Sound",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 28005,
-      "checkedAt": "2026-12-30T12:15:27.190Z"
+      "salesRank": 28001,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -411,14 +427,14 @@
     "price": {
       "value": 269,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:27.190Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 65238,
-      "checkedAt": "2026-12-30T12:15:27.190Z"
+      "salesRank": 65367,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Audio Hi-Res, Messo a Ppunto da Esperti – Goditi lo streaming Hi-Res fino a 24-bit/192 kHz, alimentato da un amplificatore da 100W di picco, un woofer da 4\" con cono in carta e due tweeter a cupola in seta da 1\", per medi naturali, alti morbidi e una chiarezza che riempie la stanza.",
@@ -426,6 +442,12 @@
       "Aperto per Natura – Riproduci tramite l’app WiiM Home o trasmetti direttamente con Google Cast, Spotify/TIDAL/Qobuz Connect, Alexa Cast, DLNA, Roon/LMS; unisciti ai gruppi multi-room WiiM, Google Cast e Alexa.",
       "Pronto per Stereo e Cinema – Abbina due unità per un vero stereo L/R; aggiungi WiiM Sub Pro per bassi più profondi e controllati oppure combinalo con componenti WiiM compatibili come canale centrale o surround per un’esperienza home-theater immersiva.",
       "Controllo Semplificato – Gestisci facilmente la riproduzione e le impostazioni tramite l’app WiiM Home, i comandi vocali con Alexa o Google Assistant (con dispositivi compatibili) e i pulsanti fisici sullo speaker—design essenziale, senza schermo né telecomando."
+    ],
+    "priceHistory": [
+      {
+        "value": 269,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -437,7 +459,7 @@
     "price": {
       "value": 104.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -456,7 +478,7 @@
     "priceHistory": [
       {
         "value": 104.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

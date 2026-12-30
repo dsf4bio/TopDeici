@@ -9,14 +9,14 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:11.544Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 132,
-      "checkedAt": "2026-12-30T12:18:11.544Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tecnologia brevettata Adapto: raggiunge il livello di calore desiderato e lo mantiene stabile tutta la notte autoregolandosi sulla base della temperatura corporea e dellâ€ambiente",
@@ -24,7 +24,17 @@
       "100 percent pregiata lana e merino; certificazione Oeko-Tex, tessuto privo di sostanze nocive",
       "Comando che permette di scegliere tra 6 livelli di temperatura dotato di timer di autospegnimento programmabile dopo 1, 3 o 9 ore",
       "Consumo energetico ridotto, 150x80 cm; lavabile"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 84.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 109.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B08HR23S41",
@@ -35,7 +45,7 @@
     "price": {
       "value": 170,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:11.544Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -65,19 +75,19 @@
     "priceHistory": [
       {
         "value": 170,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 239.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "16729",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 704,
-      "checkedAt": "2026-12-30T12:18:11.544Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -89,7 +99,7 @@
     "price": {
       "value": 71.92,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -121,12 +131,12 @@
     "priceHistory": [
       {
         "value": 71.92,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 109.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -138,7 +148,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -170,7 +180,7 @@
     "priceHistory": [
       {
         "value": 109.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -183,7 +193,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -213,12 +223,12 @@
     "priceHistory": [
       {
         "value": 79.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -230,7 +240,7 @@
     "price": {
       "value": 99.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -263,7 +273,7 @@
     "priceHistory": [
       {
         "value": 99.39,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -277,14 +287,14 @@
     "price": {
       "value": 69.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:11.544Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 675,
-      "checkedAt": "2026-12-30T12:18:11.544Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Modello singolo 150x80 cm, comando a 2 temperature",
@@ -292,7 +302,17 @@
       "Dispositivo di sicurezza Electro Block che in caso di guasto, spegne automaticamente il prodotto",
       "Basso consumo energetico: 50/55 Watt, diffusione uniforme del calore",
       "Adatto a tutti i tipi di materasso, compresi quelli in memory foam"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 69.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 79.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07ZH7HYDX",
@@ -329,13 +349,13 @@
     "price": {
       "value": 45.53,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 45.53,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -348,7 +368,7 @@
     "price": {
       "value": 128,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -381,7 +401,7 @@
     "priceHistory": [
       {
         "value": 128,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -395,14 +415,14 @@
     "price": {
       "value": 44.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:11.544Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 691,
-      "checkedAt": "2026-12-30T12:18:11.544Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "SCALDASONNO MATRIMONIALE CON DOPPIO TELECOMANDO – Due telecomandi separati regolano il calore in modo indipendente sul tuo lato e su quello di chi dorme accanto: lo scaldasonno matrimoniale Comfy+ mette d'accordo chi ha sempre freddo e chi preferisce un tepore leggero, nello stesso letto.",
@@ -410,6 +430,12 @@
       "4 LIVELLI DI CALORE E TIMER 8 ORE – Scegli tra 4 livelli di temperatura per scaldare il letto in modo più delicato o più intenso e cambia impostazione con la stagione. Il timer spegne la coperta riscaldante dopo 8 ore, così non devi pensarci quando ti addormenti.",
       "LAVABILE IN LAVATRICE – I telecomandi si staccano e la coperta termica va in lavatrice come un normale tessuto. Il morbido poliestere 100% resta piacevole al tatto lavaggio dopo lavaggio e lo scaldaletto matrimoniale è sempre fresco e pronto per la notte.",
       "160 X 140 CM PER IL LETTO MATRIMONIALE – Il formato 160 x 140 cm è pensato per il letto matrimoniale: la coperta elettrica matrimoniale Comfy+ di Wintem è un'idea regalo pratica per chi è freddoloso, per la camera da letto di tutti i giorni o per la casa delle vacanze invernali."
+    ],
+    "priceHistory": [
+      {
+        "value": 44.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -422,14 +448,14 @@
     "price": {
       "value": 131.86,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:11.544Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1730,
-      "checkedAt": "2026-12-30T12:18:11.544Z"
+      "salesRank": 1732,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Morbido tessuto italiano anallergico in fibra riciclata; tecnologia brevettata Adapto: garantisce performance elevate in termini di rapidità, personalizzazione, comfort, sicurezza grazie ad un software certificato",
@@ -437,6 +463,12 @@
       "Rapido riscaldamento; 6 temperature, timer autospegnimento dopo 1-3-9 h, comando digitale a led; regolazione automatica dell’intensità luminosa dei led",
       "Comando removibile per lavare il prodotto; basso consumo energetico; compatibile con i materassi in memory foam",
       "Lavabile a mano e in lavatrice a 30°C"
+    ],
+    "priceHistory": [
+      {
+        "value": 131.86,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -449,22 +481,32 @@
     "price": {
       "value": 39.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:11.544Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 5156,
-      "checkedAt": "2026-12-30T12:18:11.544Z"
+      "salesRank": 5160,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Scaldasonno Singolo 150x80 cm: sottoletto termico e materassino riscaldante studiato per il letto singolo. Si inserisce tra lenzuolo e materasso e riscalda il letto in modo uniforme senza aggiungere spessore. La misura 150x80 cm è pensata per un posto letto singolo.",
-      "9 Livelli di Calore: scaldaletto elettrico con dieci impostazioni termiche regolabili, dal calore leggero a quello intenso. Scegli il livello ideale in base alla stagione e alle tue preferenze per un comfort personalizzato.",
+      "10 Livelli di Calore: scaldaletto elettrico con dieci impostazioni termiche regolabili, dal calore leggero a quello intenso. Scegli il livello ideale in base alla stagione e alle tue preferenze per un comfort personalizzato.",
       "Spegnimento Automatico e Protezione dal Surriscaldamento: lo scaldasonno si spegne da solo allo scadere del tempo impostato, mentre il sistema anti-surriscaldamento interrompe l'alimentazione se la temperatura sale troppo.",
       "Lavabile in Lavatrice: il materassino riscaldante si lava in lavatrice a bassa temperatura dopo aver rimosso l'unità di comando. Facile da mantenere pulito e igienico, resta morbido e confortevole lavaggio dopo lavaggio.",
       "Calore Confortevole per il Sonno: lo scalda letto e lo scalda sonno diventano realtà con questo materassino riscaldante, silenzioso e piacevole. Perfetto per la camera da letto nelle serate invernali, senza dover riscaldare tutta la casa."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 39.89,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 41.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B07Y8FDGDQ",
@@ -476,14 +518,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:18:11.544Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 827,
-      "checkedAt": "2026-12-30T12:18:11.544Z"
+      "salesRank": 829,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tecnologia brevettata Adapto: raggiunge il livello di calore desiderato e lo mantiene stabile tutta la notte autoregolandosi sulla base della temperatura corporea e dell’ambiente",
@@ -491,6 +533,12 @@
       "100% caldo cotone italiano di alta qualità; certificazione Oeko-Tex, tessuto privo di sostanze nocive; tessuto inferiore antiscivolo",
       "Comando che permette di scegliere tra 6 livelli di temperatura dotato di timer di autospegnimento programmabile dopo 1, 3 o 9 ore",
       "Risparmio energetico, basso consumo. Dimensioni 150x120 cm. Lavabile"
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {

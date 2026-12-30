@@ -9,14 +9,14 @@
     "price": {
       "value": 162,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 7225,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 7232,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "TOSTAPANE 2X2: Con 2 scomparti da 36 mm per tostare fino a 2 fette di pane a tuo piacimento",
@@ -24,6 +24,12 @@
       "AMPI SCOMPARTI: La centratura automatica delle fette di pane all’interno degli ampi scomparti permette una doratura perfettamente omogenea",
       "ESPULSIONE AUTOMATICA: Terminato il tempo selezionato per la tostatura, le fette vengono espulse in modo automatico per poterle estrarre in tutta sicurezza",
       "PERFORMANCE E STILE: Con il suo mix di tecnologia e di stile un po’ retro, il tostapane Smeg rende ogni momento in cucina più speciale"
+    ],
+    "priceHistory": [
+      {
+        "value": 162,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -61,13 +67,13 @@
     "price": {
       "value": 169,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 169,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -79,15 +85,15 @@
     "model": "DSB10003",
     "image": "https://m.media-amazon.com/images/I/419rD2ztOzL._SL500_.jpg",
     "price": {
-      "value": 81.09,
+      "value": 82.03,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Onde con il cibo: questo tostapane a forma di libro delle fate fa panini caldi e caldi con Disney Arielle di The Little Mermaid per i pasti che tutta la famiglia adoreranno",
@@ -95,6 +101,12 @@
       "Panini su un piatto: collegalo e la spia di controllo ti indicherà quando iniziare a cucinare. Le doppie superfici si riscaldano uniformemente, i panini si tostano in pochi minuti e i panni antiaderenti in ceramica CleanCoating sono veloci da pulire",
       "Divertimento per le mani piccole: con configurazione in un solo passaggio e blocco sicuro, è un modo divertente e accessibile per cucinare insieme; perfetto per i bambini che imparano la loro strada verso la cucina, sotto la supervisione di un adulto",
       "Un regalo che vale la pena: un incantevole regalo da cucina Disney per i fan delle sirene, compleanni e vacanze. Stampa ricette dolci e salate, dal formaggio alla griglia e ai toast francesi, con guida di ricette (lingua italiana non garantita)"
+    ],
+    "priceHistory": [
+      {
+        "value": 82.03,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -107,14 +119,14 @@
     "price": {
       "value": 33.64,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 631,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "OTTIMO PER OGNI UTILIZZO: Il tostapane 2 fette con pinze De’Longhi preparerà in pochi minuti sandwich e toast farciti con diversi tipi di pane; Godetevi a casa una deliziosa colazione con toast, pane tagliato, fette di sandwich, waffle e molto altro ancora; Ottimo anche come scalda panini e scalda brioches",
@@ -122,7 +134,17 @@
       "3 FUNZIONI: il tostapane possiede tre funzioni diverse dotate di indicatore luminoso; Cancella: il processo di tostatura di arresta e interrompe la cottura in ogni istante; Riscalda: per scaldare toast già fatti; Scongela: per tostare il pane congelato senza bruciarlo; Dotato di leva di espulsione manuale, spia pronto all’uso e spia di accensione",
       "6 GRADAZIONI DI TOSTATURA: il tostapane è dotato di controllo elettronico progressivo del grado di tostatura; Potete scegliere fra 6 diverse gradazioni di tostatura, che si adattano a tutte le vostre necessità e tipi di pane; Selezionate la gradazione di tostatura in ogni momento; Una doratura ottimale su entrambi i lati",
       "SISTEMA DI PINZE ESTRAIBILI: il tostapane possiede 2 pratiche pinze estraibili, per semplificare la manipolazione e l’estrazione del pane una volta terminata la tostatura o per tostare omogeneamente il pancarrè"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 33.64,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01MYLF6DR",
@@ -158,21 +180,21 @@
     "price": {
       "value": 205.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 205.6,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "TSF02WHEU",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 50567,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 50661,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -185,14 +207,14 @@
     "price": {
       "value": 52.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1118,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 1119,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "TOAST EXTRA FARCITI SENZA SFORZI: Le fessure extra-large e le pinze apribili ti permettono di preparare toast extra-farciti senza schiacciarli, per un risultato sempre croccante e gustoso.",
@@ -200,7 +222,17 @@
       "RISCALDA TUTTO CIÒ CHE VUOI: Non solo toast! Scalda brioches, focacce e pizzette in pochi istanti, senza accendere il forno.",
       "PULIZIA RAPIDA E SENZA FATICA: Le pinze in acciaio inox con fondo chiuso raccolgono il formaggio e insieme al cassetto raccoglibriciole, rendono la pulizia un gioco da ragazzi.",
       "DESIGN MODERNO E FUNZIONALE: Un tostapane che unisce estetica e praticità, perfetto per ogni cucina."
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 52.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B00J2IS9U4",
@@ -212,14 +244,14 @@
     "price": {
       "value": 35.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 186328,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 188479,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Scalda panini senza forno: si applica al tostapane KitchenAid per riscaldare panini, fette di baguette e altri prodotti da forno con il calore del tostapane",
@@ -227,6 +259,12 @@
       "Mantieni i panini caldi fino al servizio: conserva la temperatura dei panini già riscaldati, pronti da servire in tavola al momento giusto",
       "Manico termoisolato per sicurezza: il manico isolato permette di afferrare e rimuovere l'accessorio in sicurezza anche quando è completamente riscaldato",
       "Struttura in acciaio inossidabile: materiale resistente alle alte temperature, durevole e facile da pulire con un semplice panno dopo l'uso"
+    ],
+    "priceHistory": [
+      {
+        "value": 35.88,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -237,7 +275,7 @@
     "price": {
       "value": 44.36,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -268,12 +306,12 @@
     "priceHistory": [
       {
         "value": 44.36,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 49.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -284,7 +322,7 @@
     "price": {
       "value": 45.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -304,7 +342,7 @@
     "priceHistory": [
       {
         "value": 45.14,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -318,14 +356,14 @@
     "price": {
       "value": 56.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 153667,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 155817,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Product 1: Finiture in plastica nera di alta qualità, dettagli lucidi e in acciaio inox",
@@ -333,6 +371,12 @@
       "Product 1: Porta ad ebollizione 1 tazza di acqua in 50 secondi",
       "Product 1: Risparmia fino al 70% di energia",
       "Product 2: Funzioni per scongelare, riscaldare e annullare la tostatura con indicatori luminosi"
+    ],
+    "priceHistory": [
+      {
+        "value": 56.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -343,7 +387,7 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -363,15 +407,15 @@
     "priceHistory": [
       {
         "value": 49.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "2080",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 250563,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 252703,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -382,16 +426,16 @@
     "model": "AT 2509",
     "image": "https://m.media-amazon.com/images/I/41BJnDHBSHL._SL500_.jpg",
     "price": {
-      "value": 41.62,
+      "value": 41.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 6192,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 6197,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "TOSTATURA UNIFORME: i 2 ampi vani di tostatura a fessura lunga permettono di tostare contemporaneamente fino a 4 fette di pane; il dispositivo di centratura automatico posiziona il pane per una doratura uniforme su entrambi i lati",
@@ -399,7 +443,17 @@
       "FUNZIONI SCONGELAMENTO E RISCALDAMENTO: dotato di tasti funzione separati (con spia luminosa) per diverse esigenze; la funzione scongelamento tosta il pane congelato, mentre la funzione riscaldamento scalda il pane già tostato senza dorarlo ulteriormente",
       "CORPO TERMOISOLANTE E SICUREZZA: il corpo a doppia parete in acciaio inossidabile è termoisolante e riduce il calore sulla superficie esterna; il tasto di arresto separato (con spia) permette di interrompere la cottura in qualsiasi momento",
       "PULIZIA FACILE E VASSOIO RACCOGLIBRICIOLE: la manutenzione è semplice grazie al pratico vassoio raccoglibriciole estraibile, che raccoglie i residui della tostatura; il corpo in acciaio inox si pulisce facilmente con un panno umido"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 41.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01N9XBDTI",
@@ -411,14 +465,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1568,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 1571,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "TOAST CROCCANTI E DORATI: Tostapane Philips Daily Collection per pane perfettamente tostato ogni giorno - 2 fessure per fette spesse o sottili per risultati perfetti con qualsiasi formato di pane",
@@ -426,6 +480,12 @@
       "TOAST CALDI IN POCHI SECONDI: Con la funzione di riscaldamento il pane è pronto in un attimo - La funzione di scongelamento consente di tostare il pane congelato in un'unica operazione",
       "UTILIZZO SICURO: il pulsante di arresto interrompe la tostatura in qualsiasi momento e lo spegnimento automatico protegge dai cortocircuiti",
       "FACILE DA PULIRE: il vassoio raccoglibriciole rimovibile si svuota e si pulisce facilmente - Il coperchio antipolvere mantiene le fessure pulite tra un utilizzo e l'altro"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -438,14 +498,14 @@
     "price": {
       "value": 38.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 2592,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 2596,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Stile mediterraneo: ispirati ai colori di Capri e Positano con finiture curate e raffinate;",
@@ -453,6 +513,12 @@
       "2 fette contemporaneamente: il Tostapane Capri ha 2 slot per il pane per dorare in modo indipendente le fette di pane nei 6 livelli di tostatura;",
       "Vassoio raccogli briciole: il vassoio rimovibile assicura una facile pulizia e il vano raccoglicavo inferiore permette di riporlo in spazi ridotti;",
       "Espulsione automatica: una volta raggiunto il grado di tostatura impostato, la fetta di pane viene automaticamente espulsa dal tostapane e sarà pronta per preparare il tuo toast preferito;"
+    ],
+    "priceHistory": [
+      {
+        "value": 38.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -465,14 +531,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 13591,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 13595,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Design senza tempo: aggiungi un tocco di design alla tua cucina e assicurati un utilizzo duraturo con il tostapane compatto MyMoment di Bosch, dal design satinato e con finiture lucide",
@@ -480,6 +546,12 @@
       "Evita di scottarti: grazie al sistema di sollevamento High Lift, il pane viene sollevato talmente in alto che sarà impossibile scottarti",
       "La pulizia non è mai stata così facile: grazie alla sua posizione frontale, il vassoio raccoglibriciole può essere estratto facilmente e la pulizia diventa semplice e veloce",
       "Include: 1 x Bosch TAT3M123 Tostapane Compatto MyMoment, 7 Gradi di Tostatura, Funzione Defrost, Griglia Scaldapane, Sistema High Lift, Vassoio Raccoglibriciole e Spegnimento Automatico"
+    ],
+    "priceHistory": [
+      {
+        "value": 29.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -492,14 +564,14 @@
     "price": {
       "value": 55.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1893,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 1894,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "6 GRADI DI TOSTATURA: potrai scegliere il livello di tostatura del pane che più ti piace, semplicemente regolando l’apposita manopola; in pochi attimi avrai fette di pane tostate e dorate al punto giusto",
@@ -507,7 +579,17 @@
       "VASSOIO RACCOGLI BRICIOLE: il vassoio rimovibile assicura una facile pulizia e il vano raccoglicavo inferiore permette di riporlo in spazi ridotti",
       "ESPULSIONE AUTOMATICA: una volta raggiunto il grado di tostatura impostato, la fetta di pane viene automaticamente espulsa dal tostapane e sarà pronta per preparare il tuo toast preferito",
       "LINEA VINTAGE ARIETE: con questo tosta pane Ariete Vintage porta nella tua cucina un tocco di stile retrò, grazie alle linee morbide, ai colori delicati e alle finiture preziose"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 55.43,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 65,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01J5FFW9Y",
@@ -519,14 +601,14 @@
     "price": {
       "value": 53,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1568,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 1571,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "TOAST CROCCANTI E DORATI: il Tostapane Philips Viva Collection offre risultati perfetti con fette sottili, spesse o tagliate a mano - Alloggiamenti più ampi del 10%*",
@@ -534,6 +616,12 @@
       "TOAST CALDI IN POCHI SECONDI: Con la funzione di riscaldamento il pane è pronto in un attimo - La funzione di scongelamento consente di tostare il pane congelato in un'unica operazione",
       "EXTRA SICURO: la funzione di spegnimento automatico protegge il dispositivo da eventuali cortocircuiti",
       "FACILE DA PULIRE: il vassoio raccoglibriciole rimovibile si svuota e si pulisce facilmente - Il coperchio antipolvere mantiene le fessure pulite tra un utilizzo e l'altro"
+    ],
+    "priceHistory": [
+      {
+        "value": 53,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -546,14 +634,14 @@
     "price": {
       "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 5009,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 5013,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Materiale in acciaio inox: Realizzato in acciaio inox di alta qualità, questo tostapane è resistente all'usura quotidiana e garantisce una lunga durata, la struttura metallica è stabile e sicura, donando alla cucina un tocco moderno ed elegante",
@@ -561,7 +649,17 @@
       "7 livelli di tostatura regolabili: Questo tostapane con 7 livelli di tostatura consente un controllo preciso della doratura, puoi scegliere liberamente in base alle tue preferenze, dalla leggera croccantezza alla tostatura più intensa e aromatica, soddisfacendo facilmente ogni esigenza di gusto",
       "800W di potenza: Il tostapane da 800W si riscalda rapidamente e tosta in modo efficiente, per una colazione veloce,il funzionamento è semplice: inserisci il pane, seleziona il livello, premi il leva e il tostapane completa automaticamente la tostatura",
       "Pulizia facile e veloce: Vassoio raccoglibriciole rimovibile sul retro: basta estrarlo e svuotarlo per rimuovere i residui in un attimo,superficie liscia che non trattiene lo sporco: si pulisce con un semplice colpo di panno, rendendo la manutenzione quotidiana semplice e senza fatica"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 33.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 39.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01B0YRRLY",
@@ -573,21 +671,31 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 9156,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 9163,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Finiture nere in plastica con dettagli in acciaio inox; ampie fessure, adatte per la cottura di tutti i tipi di pane;",
       "Funzioni per scongelare, riscaldare e annullare la tostatura con indicatori luminosi; controlli per regolare la tostatura",
       "Vassoio raccogli-briciole estraibile; griglia per scaldare panini e brioche; include pinza per rimuovere il pane",
       "Potenza: 850 Watt"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 32.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 40,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B0F19DK7W8",
@@ -599,14 +707,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 8461,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 8468,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "TOSTAPANE A FESSURA LUNGA: il tostapane automatico Severin a 2 fessure permette di tostare fino a 4 fette contemporaneamente; con una potenza di 1.400 W e un elegante design nero opaco, è ideale per fette di toast classiche o grandi fette di pane casereccio",
@@ -614,6 +722,12 @@
       "SCALDAPANINI INTEGRATO: dotato di un pratico supporto integrato che permette di riscaldare e tostare comodamente panini, brioche e croissant, mantenendoli sempre fragranti e caldi in pochi istanti",
       "FUNZIONI PERSONALIZZABILI: offre diversi livelli di doratura regolabili, funzione di riscaldamento per pane già tostato, funzione scongelamento per prodotti surgelati e tasto di arresto immediato con spia luminosa",
       "DESIGN SICURO E PRATICO: l'alloggiamento termoisolante di alta qualità protegge dalle scottature durante l'uso, mentre il vassoio raccoglibriciole estraibile facilita la pulizia e mantiene ordinato il piano della cucina"
+    ],
+    "priceHistory": [
+      {
+        "value": 39.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -626,14 +740,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 4535,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 4540,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "3 FUNZIONI: il tostapane ha tre diverse funzioni: Annullare, il processo di tostatura si interrompe e il toast sale in superficie; Riscaldare, per riscaldare toast già pronti; e Scongelare, per tostare il pane congelato senza bruciarlo",
@@ -641,7 +755,17 @@
       "AMPIE FESSURE E SISTEMA AUTOCENTRANTE: ha due ampie fessure adatte a tutti i tipi di pane e fette. Con il sistema autocentrante, il tostapane posizionerà automaticamente la fetta di pane al centro, garantendo una tostatura totale e uniforme",
       "VASSOIO RACCOGLI BRICIOLE: il tostapane ha un vassoio raccogli briciole integrato che può essere rimosso dal dispositivo per la pulizia.",
       "DESIGN PRATICO: design pratico e compatto. Le sue finiture bianche si abbineranno perfettamente alla tua cucina. La base del tostapane include uno scompartimento per il cavo dei piedini antiscivolo per garantire una maggiore stabilità durante la tostatura"
-    ]
+    ],
+    "priceHistory": [
+      {
+        "value": 25.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
+    ],
+    "listPrice": {
+      "value": 30.99,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
+    }
   },
   {
     "asin": "B01N13VBFH",
@@ -653,14 +777,14 @@
     "price": {
       "value": 42,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 5127,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 5132,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Tostapane in acciaio inox lucido a 2 fette",
@@ -668,6 +792,12 @@
       "Funzione lift&look per controllare il livello di cottura senza interrompere il ciclo",
       "Funzione per scongelare e annullare la tostatura",
       "Controlli per regolare la tostatura"
+    ],
+    "priceHistory": [
+      {
+        "value": 42,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -680,14 +810,14 @@
     "price": {
       "value": 37.76,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 12797,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 12803,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Corpo in materiale plastico cool-touch",
@@ -695,6 +825,12 @@
       "4 funzioni: cottura, scongelamento, riscaldamento e spegnimento automatico",
       "Vassoio raccoglibriciole",
       "Pinze in acciaio inox"
+    ],
+    "priceHistory": [
+      {
+        "value": 37.76,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -707,14 +843,14 @@
     "price": {
       "value": 27.92,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:19:55.587Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 32440,
-      "checkedAt": "2026-12-30T12:19:55.587Z"
+      "salesRank": 32473,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【7 LIVELLI DI TOSTATURA】Scegli tra 7 gradi di doratura per un gusto personalizzato. Che sia leggermente dorato o extra croccante, la centratura automatica del pane assicura una tostatura perfettamente uniforme su entrambi i lati.",
@@ -722,6 +858,12 @@
       "【ESPULSIONE AUTOMATICA & HIGH-LIFT】A fine tostatura, l'apparecchio si spegne e il toast sale automaticamente. La pratica funzione High-Lift solleva anche le fette più piccole extra in alto, per un'estrazione facile e senza rischio di scottarsi.",
       "【VASSOIO RACCOGLIBRICIOLE ESTRAIBILE】Basta briciole sul piano da cucina: la pratica vaschetta raccoglie tutti i residui di pane. Si estrae, si svuota e si pulisce con un semplice gesto, garantendo la massima igiene.",
       "【PRATICO AVVOLGICAVO】Realizzato in materiali privi di BPA e sicuri per la salute. L'avvolgicavo integrato sul fondo consente di riporre il cavo in modo salvaspazio, mantenendo il piano da cucina sempre pulito e ordinata."
+    ],
+    "priceHistory": [
+      {
+        "value": 27.92,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -746,18 +888,18 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 49.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 57.22,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -780,13 +922,13 @@
     "price": {
       "value": 62.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 62.89,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -798,7 +940,7 @@
     "price": {
       "value": 225.83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -817,7 +959,7 @@
     "priceHistory": [
       {
         "value": 225.83,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -829,7 +971,7 @@
     "price": {
       "value": 41.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -849,7 +991,7 @@
     "priceHistory": [
       {
         "value": 41.54,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },

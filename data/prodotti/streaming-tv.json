@@ -9,14 +9,14 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:32.608Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 7,
-      "checkedAt": "2026-12-30T12:15:32.608Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Streaming 4K all'avanguardia: arricchisci il tuo intrattenimento e goditi migliori prestazioni di streaming con l'ultima generazione del nostro dispositivo Fire TV 4K più venduto.",
@@ -24,6 +24,12 @@
       "Supporto Wi-Fi 6: goditi una riproduzione in streaming 4K fluida, anche quando ci sono più dispositivi connessi al router.",
       "Consigli più intelligenti con Alexa+: Trovare quello che ti piace ora è facilissimo. Premi il pulsante del telecomando vocale e parla in modo naturale per trovare cosa guardare tra le tue app, gestire la tua Casa Intelligente o approfondire praticamente qualsiasi argomento.",
       "Vivi il cinema a casa tua: immagini brillanti in qualità 4K Ultra HD, con supporto per il formato Dolby Vision, HDR10+ e l’avvolgente audio Dolby Atmos."
+    ],
+    "priceHistory": [
+      {
+        "value": 84.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -33,17 +39,11 @@
     "brand": "Amazon",
     "model": "PA38CA",
     "image": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
-    "price": {
-      "value": 64.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:32.608Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 3,
-      "checkedAt": "2026-12-30T12:15:32.608Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Potenzia la tua TV in un batter d’occhio: Fire TV Stick HD è il nostro dispositivo per lo streaming in HD più veloce di sempre, con una navigazione semplificata che ti porta direttamente ai tuoi film, serie TV e TV in diretta. Porta il tuo intrattenimento sempre con te grazie al nuovo design ultra-portatile. E guarda i contenuti prendere vita con immagini nitide in Full HD e supporto Wi-Fi 6.",
@@ -63,14 +63,14 @@
     "price": {
       "value": 54.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:32.608Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 61984,
-      "checkedAt": "2026-12-30T12:15:32.608Z"
+      "salesRank": 62117,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Streaming HD semplificato: con la piattaforma di streaming TV numero 1 in America, esplorare app popolari, oltre a tonnellate di film, spettacoli e TV in diretta gratuiti è tanto semplice quanto divertente. *In base alle ore di streaming — Hypothesis Group",
@@ -78,6 +78,12 @@
       "Niente più telecomandi da giocoleria: accendi la TV, regola il volume e controlla il tuo dispositivo Roku con un solo telecomando. Usa la tua voce per cercare rapidamente, riprodurre intrattenimento e altro ancora.",
       "Porta con te la tua TV preferita: grazie al design portatile di questo lettore, puoi portare la tua TV ovunque tu sia, senza collegarti al dispositivo di qualcun altro.",
       "Tutte le migliori app: Non chiedere mai \"Dov'è questo streaming?\" di nuovo. Ora tutte le migliori app sono in un unico posto, quindi puoi sempre riprodurre in streaming i tuoi programmi preferiti, film e altro ancora."
+    ],
+    "priceHistory": [
+      {
+        "value": 54.63,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -89,7 +95,7 @@
     "price": {
       "value": 97.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:32.608Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -122,15 +128,15 @@
     "priceHistory": [
       {
         "value": 97.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "LEAP-NOVA X",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 2114,
-      "checkedAt": "2026-12-30T12:15:32.608Z"
+      "salesRank": 2117,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -141,22 +147,28 @@
     "model": "3810R",
     "image": "https://m.media-amazon.com/images/I/31VvhUJtmhL._SL500_.jpg",
     "price": {
-      "value": 157.68,
+      "value": 159.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:32.608Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 851747,
-      "checkedAt": "2026-12-30T12:15:32.608Z"
+      "salesRank": 852769,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Non compatibile con bbc iplayer, voce telecomando modello",
       "Portatile e forte",
       "Hd, 4k, hdr",
       "Nota: La scelta dell'editore - 2019/2020 è lo stesso articolo"
+    ],
+    "priceHistory": [
+      {
+        "value": 159.77,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -168,7 +180,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -200,7 +212,7 @@
     "priceHistory": [
       {
         "value": 229.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -213,7 +225,7 @@
     "price": {
       "value": 109.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:32.608Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -243,15 +255,15 @@
     "priceHistory": [
       {
         "value": 109.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "model": "1aae86d4-2188-4780-a9b8-4ec5bc1bca35",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 9994,
-      "checkedAt": "2026-12-30T12:15:32.608Z"
+      "salesRank": 9999,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -263,7 +275,7 @@
     "price": {
       "value": 109.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -297,7 +309,7 @@
     "priceHistory": [
       {
         "value": 109.9,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -310,7 +322,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -325,7 +337,7 @@
     "priceHistory": [
       {
         "value": 99.99,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
@@ -339,14 +351,14 @@
     "price": {
       "value": 69.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:32.608Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1385,
-      "checkedAt": "2026-12-30T12:15:32.608Z"
+      "salesRank": 1387,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "Czterordzeniowy chip 12nm ze skokiem wydajności.",
@@ -354,6 +366,12 @@
       "Dodaj obsługę dekodowania AVI z 38% skokiem wydajności",
       "Ożyw swój telewizor zawsze i wszędzie!",
       "Ultra przenośna konstrukcja, przenośna i lekka."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.9,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -365,7 +383,7 @@
     "price": {
       "value": 73.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:32.608Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -384,19 +402,19 @@
     "priceHistory": [
       {
         "value": 73.94,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ],
     "listPrice": {
       "value": 79.9,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "model": "152 Go Cast",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 5115,
-      "checkedAt": "2026-12-30T12:15:32.608Z"
+      "salesRank": 5118,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     }
   },
   {
@@ -409,14 +427,14 @@
     "price": {
       "value": 53.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T12:15:32.608Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 16763,
-      "checkedAt": "2026-12-30T12:15:32.608Z"
+      "salesRank": 16762,
+      "checkedAt": "2026-12-30T22:05:06.686Z"
     },
     "features": [
       "【Android 14 e 64-bit Quad-Core】I giocatori occasionali possono utilizzare questo stick TV per giochi Android compatibili su uno schermo HDMI. Combina Android 14 a un processore RK3518 Quad-Core 64-bit Cortex-A53 e a una GPU Mali-450 MP2. Gli aggiornamenti OTA vengono effettuati online quando disponibili.",
@@ -424,6 +442,12 @@
       "【4K HDMI & H.265 Decoding】 Questo stick TV Android offre un'uscita HDMI che supporta 4K UHD fino a 60fps e decodifica H.265. Per gli appassionati di cinema che proiettano un film a casa, questa chiave TV si collega a un televisore o proiettore compatibile. Le capacità dello schermo, il file sorgente e l'applicazione determinano la risoluzione e la cadenza disponibili.",
       "WiFi 6 Dual Band e BT 5.0: i viaggiatori che cercano dispositivi per lo streaming per TV possono collegare questo lettore a una rete disponibile in WiFi 6 Dual-Band 2.4GHz/5GHz. Il Bluetooth 5.0 consente di associare accessori wireless compatibili, ad esempio un auricolare, per un ascolto personale su un televisore HDMI adatto durante il loro soggiorno.",
       "【HDMI Extender & Type-C 5V/2A】Per gli occupanti di un piccolo soggiorno, la prolunga HDMI aiuta a posizionare questa chiavetta Android dietro lo schermo; il suo formato libera spazio di fronte a un case classico. La confezione contiene la chiavetta TV, un telecomando bimodale Bluetooth/IR, una prolunga HDMI, un cavo USB e un foglietto illustrativo. Ingresso Type-C: 5V/2A."
+    ],
+    "priceHistory": [
+      {
+        "value": 53.99,
+        "at": "2026-12-30T22:05:06.686Z"
+      }
     ]
   },
   {
@@ -435,7 +459,7 @@
     "price": {
       "value": 219,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T22:05:06.686Z",
       "source": "api"
     },
     "rating": {
@@ -454,7 +478,7 @@
     "priceHistory": [
       {
         "value": 219,
-        "at": "2026-12-30T11:36:36.357Z"
+        "at": "2026-12-30T22:05:06.686Z"
       }
     ]
   },
