@@ -7,7 +7,7 @@
     "price": {
       "value": 189.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -40,7 +40,7 @@
     "priceHistory": [
       {
         "value": 189.9,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -66,13 +66,13 @@
     "price": {
       "value": 796.48,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 796.48,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -84,7 +84,7 @@
     "price": {
       "value": 233.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -117,12 +117,12 @@
     "priceHistory": [
       {
         "value": 233.49,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 249.49,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -133,7 +133,7 @@
     "price": {
       "value": 184.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -166,12 +166,12 @@
     "priceHistory": [
       {
         "value": 184.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 204.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -182,7 +182,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -215,12 +215,12 @@
     "priceHistory": [
       {
         "value": 99.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -231,7 +231,7 @@
     "price": {
       "value": 228,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -261,7 +261,7 @@
     "priceHistory": [
       {
         "value": 228,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -273,7 +273,7 @@
     "price": {
       "value": 147,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -307,7 +307,7 @@
     "priceHistory": [
       {
         "value": 147,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -319,7 +319,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -339,7 +339,7 @@
     "priceHistory": [
       {
         "value": 229.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -348,12 +348,6 @@
     "category": "deumidificatori",
     "title": "KNKA Deumidificatore 16L/giorno Deumidificatore Casa Domestico",
     "brand": "KNKA",
-    "price": {
-      "value": 108.02,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 2337,
@@ -381,7 +375,7 @@
     "price": {
       "value": 247,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -401,7 +395,7 @@
     "priceHistory": [
       {
         "value": 247,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   }

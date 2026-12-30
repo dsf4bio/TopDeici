@@ -7,7 +7,7 @@
     "price": {
       "value": 142.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -38,12 +38,12 @@
     "priceHistory": [
       {
         "value": 142.49,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 189.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -51,12 +51,6 @@
     "category": "friggitrici-ad-aria",
     "title": "Cosori Friggitrice ad Aria 5,7 L, 13 Funzioni, 97% Meno Olio",
     "brand": "Cosori",
-    "price": {
-      "value": 84.98,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 67053,
@@ -84,7 +78,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -115,12 +109,12 @@
     "priceHistory": [
       {
         "value": 119.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 129.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -131,7 +125,7 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -162,7 +156,7 @@
     "priceHistory": [
       {
         "value": 139.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -171,12 +165,6 @@
     "category": "friggitrici-ad-aria",
     "title": "Cosori Friggitrice ad Aria Dual Blaze 6,4 Litri, Wifi, 11 Funzioni",
     "brand": "Cosori",
-    "price": {
-      "value": 139.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 9759,
@@ -204,7 +192,7 @@
     "price": {
       "value": 245.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -234,7 +222,7 @@
     "priceHistory": [
       {
         "value": 245.96,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -244,9 +232,9 @@
     "title": "Philips Airfryer 2000 - Friggitrice ad aria 6.2L, Finestrella",
     "brand": "Philips",
     "price": {
-      "value": 113.32,
+      "value": 109,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -276,13 +264,13 @@
     ],
     "priceHistory": [
       {
-        "value": 113.32,
-        "at": "2026-12-30T10:54:18.824Z"
+        "value": 109,
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -357,7 +345,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -388,7 +376,7 @@
     "priceHistory": [
       {
         "value": 109.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   }

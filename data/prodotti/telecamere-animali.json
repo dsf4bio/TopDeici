@@ -8,7 +8,7 @@
     "price": {
       "value": 69.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -36,7 +36,7 @@
     "priceHistory": [
       {
         "value": 69.95,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -49,7 +49,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -81,7 +81,7 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -94,7 +94,7 @@
     "price": {
       "value": 47.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -124,12 +124,12 @@
     "priceHistory": [
       {
         "value": 47.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 59.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -141,7 +141,7 @@
     "price": {
       "value": 94.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -171,7 +171,7 @@
     "priceHistory": [
       {
         "value": 94.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -226,7 +226,23 @@
       "Audio bidirezionale e zoom digitale: ascolta, parla al tuo animale e ingrandisci i dettagli attraverso l’app, grazie al microfono e all’altoparlante integrati.",
       "Visione notturna e rilevamento del movimento: controlla l’area anche al buio e ricevi le notifiche configurate nell’app quando viene rilevato un movimento.",
       "Per interni ed esterni: il corpo resistente alle intemperie con protezione IP65 permette di controllare casa e giardino. Salva i video su una scheda microSD fino a 128 GB, non inclusa."
-    ]
+    ],
+    "price": {
+      "value": 78.06,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 78.06,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 83.85,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
   },
   {
     "asin": "B0H4M672NY",
@@ -237,7 +253,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -256,7 +272,7 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -269,7 +285,7 @@
     "price": {
       "value": 102.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -297,12 +313,12 @@
     "priceHistory": [
       {
         "value": 102.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -311,12 +327,6 @@
     "title": "2K Telecamera WiFi Interno 2.4/5 GHz, Telecamera Baby Moni",
     "brand": "Generico",
     "image": "https://m.media-amazon.com/images/I/61zcsQ0cFBL._AC_SL500_.jpg",
-    "price": {
-      "value": 26.85,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 152,

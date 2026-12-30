@@ -8,7 +8,7 @@
     "price": {
       "value": 162.33,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -27,7 +27,7 @@
     "priceHistory": [
       {
         "value": 162.33,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -60,13 +60,13 @@
     "price": {
       "value": 168,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 168,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -79,7 +79,7 @@
     "price": {
       "value": 152.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -111,7 +111,7 @@
     "priceHistory": [
       {
         "value": 152.43,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -124,7 +124,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -156,7 +156,7 @@
     "priceHistory": [
       {
         "value": 229.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -169,7 +169,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -201,12 +201,12 @@
     "priceHistory": [
       {
         "value": 119.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 133.5,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -218,7 +218,7 @@
     "price": {
       "value": 195.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -248,7 +248,7 @@
     "priceHistory": [
       {
         "value": 195.4,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -270,13 +270,13 @@
     "price": {
       "value": 178.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 178.39,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -289,7 +289,7 @@
     "price": {
       "value": 205.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -319,7 +319,7 @@
     "priceHistory": [
       {
         "value": 205.13,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -332,7 +332,7 @@
     "price": {
       "value": 205.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -365,7 +365,7 @@
     "priceHistory": [
       {
         "value": 205.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -375,12 +375,6 @@
     "title": "UnionSine Hard Disk Esterno 2,5\" 500GB Ultra Slim Portatil",
     "brand": "UnionSine",
     "image": "https://m.media-amazon.com/images/I/61XbnUE8ipL._AC_SL500_.jpg",
-    "price": {
-      "value": 33.95,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 53918,

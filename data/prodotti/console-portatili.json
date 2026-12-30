@@ -24,7 +24,7 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -56,7 +56,7 @@
     "priceHistory": [
       {
         "value": 299,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -68,7 +68,7 @@
     "price": {
       "value": 219.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -98,12 +98,12 @@
     "priceHistory": [
       {
         "value": 219.9,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 246.32,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -114,7 +114,7 @@
     "price": {
       "value": 478.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -145,7 +145,7 @@
     "priceHistory": [
       {
         "value": 478.5,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -175,12 +175,6 @@
     "title": "Playstation Portal Remote Player – Midnight Black",
     "brand": "Sony",
     "image": "https://m.media-amazon.com/images/I/61FQfrGWodL._AC_SL500_.jpg",
-    "price": {
-      "value": 248,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.4,
       "count": 10618,

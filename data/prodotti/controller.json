@@ -28,6 +28,18 @@
       "Mario, Luigi e Toad sono tutti qui, e se non bastasse, anche Ruboniglio e Toadette si uniscono al divertimento",
       "Per giocare basta un solo Joy-Con per ogni giocatore Scopri 164 livelli insieme a un massimo di tre amici, quando e dove vuoi",
       "Per giocare basta un solo Joy-Con per ogni giocatore Scopri 164 livelli insieme a un massimo di tre amici, quando e dove vuoi"
+    ],
+    "price": {
+      "value": 53.75,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 53.75,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
     ]
   },
   {
@@ -38,7 +50,7 @@
     "price": {
       "value": 74.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -68,12 +80,12 @@
     "priceHistory": [
       {
         "value": 74.9,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -140,13 +152,13 @@
     "price": {
       "value": 165.73,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 165.73,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -155,12 +167,6 @@
     "category": "controller",
     "title": "Sony Official PlayStation 5 - DualSense Wireless Controller - White",
     "brand": "Sony",
-    "price": {
-      "value": 90.98,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 69785,
@@ -225,7 +231,7 @@
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -256,12 +262,12 @@
     "priceHistory": [
       {
         "value": 74.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {

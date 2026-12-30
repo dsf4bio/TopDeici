@@ -7,7 +7,7 @@
     "price": {
       "value": 336.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -27,7 +27,7 @@
     "priceHistory": [
       {
         "value": 336.5,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -39,7 +39,7 @@
     "price": {
       "value": 135.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -72,7 +72,7 @@
     "priceHistory": [
       {
         "value": 135.85,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -104,7 +104,7 @@
     "price": {
       "value": 208.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -135,7 +135,7 @@
     "priceHistory": [
       {
         "value": 208.85,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -147,7 +147,7 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -178,7 +178,7 @@
     "priceHistory": [
       {
         "value": 179.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -188,9 +188,9 @@
     "title": "Bosch Professional Livella Laser GCL 2-50 G",
     "brand": "Bosch",
     "price": {
-      "value": 268.09,
+      "value": 268.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -209,8 +209,8 @@
     ],
     "priceHistory": [
       {
-        "value": 268.09,
-        "at": "2026-12-30T10:54:18.824Z"
+        "value": 268.1,
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -222,7 +222,7 @@
     "price": {
       "value": 221.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -242,7 +242,7 @@
     "priceHistory": [
       {
         "value": 221.94,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -252,9 +252,9 @@
     "title": "Bosch Professional Livella Laser GLL 2-15 G,laser verde, da interno",
     "brand": "Bosch",
     "price": {
-      "value": 189.99,
+      "value": 208.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -273,14 +273,10 @@
     ],
     "priceHistory": [
       {
-        "value": 189.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "value": 208.99,
+        "at": "2026-12-30T11:36:36.357Z"
       }
-    ],
-    "listPrice": {
-      "value": 202.23,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
-    }
+    ]
   },
   {
     "asin": "B087XPRPCD",
@@ -290,7 +286,7 @@
     "price": {
       "value": 255,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -310,7 +306,7 @@
     "priceHistory": [
       {
         "value": 255,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -322,7 +318,7 @@
     "price": {
       "value": 1022.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -342,7 +338,7 @@
     "priceHistory": [
       {
         "value": 1022.98,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   }

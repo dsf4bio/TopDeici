@@ -8,7 +8,7 @@
     "price": {
       "value": 190,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -40,12 +40,12 @@
     "priceHistory": [
       {
         "value": 190,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 259,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -57,7 +57,7 @@
     "price": {
       "value": 105.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -87,7 +87,7 @@
     "priceHistory": [
       {
         "value": 105.96,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -97,12 +97,6 @@
     "title": "Chicco Polly Easy Seggiolone Pappa Evolutivo per Bambini d",
     "brand": "Chicco",
     "image": "https://m.media-amazon.com/images/I/51CmRfcoFBL._AC_SL500_.jpg",
-    "price": {
-      "value": 103.92,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 1214,
@@ -130,7 +124,7 @@
     "price": {
       "value": 79.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -162,12 +156,12 @@
     "priceHistory": [
       {
         "value": 79.9,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 84.9,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -179,7 +173,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -209,7 +203,7 @@
     "priceHistory": [
       {
         "value": 109.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -222,7 +216,7 @@
     "price": {
       "value": 169,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -252,7 +246,7 @@
     "priceHistory": [
       {
         "value": 169,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -265,7 +259,7 @@
     "price": {
       "value": 45,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -284,7 +278,7 @@
     "priceHistory": [
       {
         "value": 45,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -295,9 +289,9 @@
     "brand": "PEG",
     "image": "https://m.media-amazon.com/images/I/31U2+QyLafL._SL500_.jpg",
     "price": {
-      "value": 134.9,
+      "value": 132,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -330,13 +324,13 @@
     ],
     "priceHistory": [
       {
-        "value": 134.9,
-        "at": "2026-12-30T10:54:18.824Z"
+        "value": 132,
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 160,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -348,7 +342,7 @@
     "price": {
       "value": 122.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -378,7 +372,7 @@
     "priceHistory": [
       {
         "value": 122.8,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },

@@ -7,7 +7,7 @@
     "price": {
       "value": 1138.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -27,7 +27,7 @@
     "priceHistory": [
       {
         "value": 1138.95,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -59,7 +59,7 @@
     "price": {
       "value": 469.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -90,12 +90,12 @@
     "priceHistory": [
       {
         "value": 469.81,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 739.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -106,7 +106,7 @@
     "price": {
       "value": 1149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -139,7 +139,7 @@
     "priceHistory": [
       {
         "value": 1149,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -148,12 +148,6 @@
     "category": "fotocamere-mirrorless",
     "title": "Sony Alpha 7 III – 24,2 MP Fotocamera mirrorless full frame , video 4K",
     "brand": "Sony",
-    "price": {
-      "value": 999,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 1273,
@@ -191,18 +185,18 @@
     "price": {
       "value": 1749,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 1749,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 1868.88,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -213,7 +207,7 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -244,7 +238,7 @@
     "priceHistory": [
       {
         "value": 699,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -253,12 +247,6 @@
     "category": "fotocamere-mirrorless",
     "title": "Canon EOS R10 Fotocamera Mirrorless APS-C 24,2MP + Obiettivo RF-S",
     "brand": "Canon",
-    "price": {
-      "value": 1299,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 250,
@@ -275,7 +263,7 @@
     "price": {
       "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -310,7 +298,7 @@
     "priceHistory": [
       {
         "value": 1299,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   }

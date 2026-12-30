@@ -7,7 +7,7 @@
     "price": {
       "value": 82.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -38,12 +38,12 @@
     "priceHistory": [
       {
         "value": 82.52,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 99.9,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -54,7 +54,7 @@
     "price": {
       "value": 68.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -85,7 +85,7 @@
     "priceHistory": [
       {
         "value": 68.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -97,7 +97,7 @@
     "price": {
       "value": 59,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -128,12 +128,12 @@
     "priceHistory": [
       {
         "value": 59,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 61.9,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -175,7 +175,7 @@
     "price": {
       "value": 55.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -195,7 +195,7 @@
     "priceHistory": [
       {
         "value": 55.89,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -207,7 +207,7 @@
     "price": {
       "value": 126.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -238,7 +238,7 @@
     "priceHistory": [
       {
         "value": 126.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -250,7 +250,7 @@
     "price": {
       "value": 76.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -283,7 +283,7 @@
     "priceHistory": [
       {
         "value": 76.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -295,7 +295,7 @@
     "price": {
       "value": 30.01,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -315,12 +315,12 @@
     "priceHistory": [
       {
         "value": 30.01,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 34.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -331,7 +331,7 @@
     "price": {
       "value": 114.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -365,7 +365,7 @@
     "priceHistory": [
       {
         "value": 114.17,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -374,12 +374,6 @@
     "category": "mantenitori-carica",
     "title": "NOCO GENIUS2 Caricabatterie Intelligente 2A 6/12V e Mantenitore di",
     "brand": "NOCO",
-    "price": {
-      "value": 49.49,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 2795,

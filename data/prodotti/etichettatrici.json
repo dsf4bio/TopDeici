@@ -38,7 +38,7 @@
     "price": {
       "value": 40.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -73,7 +73,7 @@
     "priceHistory": [
       {
         "value": 40.6,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -85,7 +85,7 @@
     "price": {
       "value": 38.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -118,7 +118,7 @@
     "priceHistory": [
       {
         "value": 38.49,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -160,7 +160,7 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -191,12 +191,12 @@
     "priceHistory": [
       {
         "value": 26.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 29.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -207,7 +207,7 @@
     "price": {
       "value": 69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -227,7 +227,7 @@
     "priceHistory": [
       {
         "value": 69,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -256,12 +256,6 @@
     "category": "etichettatrici",
     "title": "Brother PTP300BT Cube, Etichettatrice Portatile, Bluetooth e compat. MFI",
     "brand": "Brother",
-    "price": {
-      "value": 46.45,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.6,
       "count": 1146,
@@ -290,9 +284,9 @@
     "title": "DYMO LabelManager 160 Etichettatrice portatile",
     "brand": "DYMO",
     "price": {
-      "value": 58.73,
+      "value": 50.78,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -324,10 +318,14 @@
     ],
     "priceHistory": [
       {
-        "value": 58.73,
-        "at": "2026-12-30T10:54:18.824Z"
+        "value": 50.78,
+        "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 53.9,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
   },
   {
     "asin": "B0B7NV87X7",
@@ -335,12 +333,6 @@
     "title": "DYMO LetraTag 200B etichettatrice Bluetooth Stampante per etichette co",
     "brand": "DYMO",
     "image": "https://m.media-amazon.com/images/I/81BrwCTXjoL._AC_SL500_.jpg",
-    "price": {
-      "value": 30.19,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.5,
       "count": 2392,

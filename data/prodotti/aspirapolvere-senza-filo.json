@@ -7,7 +7,7 @@
     "price": {
       "value": 154.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -38,7 +38,7 @@
     "priceHistory": [
       {
         "value": 154.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -50,7 +50,7 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -81,12 +81,12 @@
     "priceHistory": [
       {
         "value": 139.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 149.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -117,7 +117,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -137,7 +137,7 @@
     "priceHistory": [
       {
         "value": 229.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -147,9 +147,9 @@
     "title": "Proscenic P20 Aspirapolvere Senza Fili Potente 680W/70 Min/70000Pa",
     "brand": "Proscenic",
     "price": {
-      "value": 149.99,
+      "value": 128.71,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -179,14 +179,10 @@
     ],
     "priceHistory": [
       {
-        "value": 149.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "value": 128.71,
+        "at": "2026-12-30T11:36:36.357Z"
       }
-    ],
-    "listPrice": {
-      "value": 189.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
-    }
+    ]
   },
   {
     "asin": "B0GWCQB4LN",
@@ -213,12 +209,6 @@
     "category": "aspirapolvere-senza-filo",
     "title": "FAMIVAC FV5 Aspirapolvere Senza Fili 70 kPa, 80 Min, Peli di Animali",
     "brand": "FAMIVAC",
-    "price": {
-      "value": 128.59,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
     "rating": {
       "average": 4.7,
       "count": 185,
@@ -246,7 +236,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -277,7 +267,7 @@
     "priceHistory": [
       {
         "value": 99.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -289,7 +279,7 @@
     "price": {
       "value": 469,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -323,7 +313,7 @@
     "priceHistory": [
       {
         "value": 469,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },

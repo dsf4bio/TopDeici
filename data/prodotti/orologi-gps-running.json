@@ -55,7 +55,23 @@
       "🦾 BODY BATTERY 🦾 Visualizza i tuoi livelli di energia durante tutto il giorno, in modo da sapere quando è carico e pronto per l'attività fisica o quando è scarico e ha bisogno di ricaricarsi con un sonno ristoratore. Puoi anche ottenere ulteriori dettagli e informazioni approfondite sugli effetti del riposo notturno, dei pisolini, delle attività quotidiane e delle situazioni di forte stress sui tuoi livelli di energia.",
       "🏃‍➡️ DINAMICHE DI CORSA AL POLSO 🏃‍➡️ Questo smartwatch misura metriche di corsa essenziali tra cui cadenza, lunghezza del passo, tempo di contatto con il suolo e altro ancora.",
       "⌚ PAGAMENTI CONTACTLESS ⌚ Velocizza al massimo i pagamenti con i fornitori abilitati."
-    ]
+    ],
+    "price": {
+      "value": 310.07,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 310.07,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 419.99,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
   },
   {
     "asin": "B0CT3SGHXL",
@@ -130,7 +146,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -164,12 +180,12 @@
     "priceHistory": [
       {
         "value": 229.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 299.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -264,9 +280,9 @@
     "title": "Garmin Instinct 3 - Tactical Edition, 50mm Smartwatch GPS, Black",
     "brand": "Garmin",
     "price": {
-      "value": 424.09,
+      "value": 424.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -285,13 +301,13 @@
     ],
     "priceHistory": [
       {
-        "value": 424.09,
-        "at": "2026-12-30T10:54:18.824Z"
+        "value": 424.13,
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 549.99,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -302,7 +318,7 @@
     "price": {
       "value": 255.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -332,7 +348,7 @@
     "priceHistory": [
       {
         "value": 255.85,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   }

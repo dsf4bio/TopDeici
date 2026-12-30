@@ -28,6 +28,18 @@
       "Serbatoio amovibile da 0,8 l: ti permette di ridurre la frequenza di ricarica e assicura una pulizia semplice e rapida",
       "Hot&Cold: con un solo gesto puoi scegliere se erogare bevande calde o fredde, dal cappuccino al caffè freddo",
       "Sistema Thermoblock integrato per avere la giusta temperatura in pochi secondi e spegnimento automatico dopo 5 minuti di inattività"
+    ],
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 79.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
     ]
   },
   {
@@ -37,9 +49,9 @@
     "brand": "Nespresso",
     "image": "https://m.media-amazon.com/images/I/31opC+SR-OL._SL500_.jpg",
     "price": {
-      "value": 69.34,
+      "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -68,8 +80,8 @@
     ],
     "priceHistory": [
       {
-        "value": 69.34,
-        "at": "2026-12-30T10:54:18.824Z"
+        "value": 79.99,
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -82,7 +94,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -112,7 +124,7 @@
     "priceHistory": [
       {
         "value": 79.99,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -125,7 +137,7 @@
     "price": {
       "value": 83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -155,7 +167,7 @@
     "priceHistory": [
       {
         "value": 83,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -168,7 +180,7 @@
     "price": {
       "value": 102.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -198,7 +210,7 @@
     "priceHistory": [
       {
         "value": 102.96,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -211,7 +223,7 @@
     "price": {
       "value": 54.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -237,7 +249,7 @@
     "priceHistory": [
       {
         "value": 54.22,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -281,7 +293,7 @@
     "price": {
       "value": 53.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -300,7 +312,7 @@
     "priceHistory": [
       {
         "value": 53.51,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   }

@@ -7,7 +7,7 @@
     "price": {
       "value": 21.92,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -40,12 +40,12 @@
     "priceHistory": [
       {
         "value": 21.92,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 35,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -56,7 +56,7 @@
     "price": {
       "value": 111.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -76,7 +76,7 @@
     "priceHistory": [
       {
         "value": 111.77,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -108,7 +108,7 @@
     "price": {
       "value": 43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -139,7 +139,7 @@
     "priceHistory": [
       {
         "value": 43,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -149,9 +149,9 @@
     "title": "Victorinox Set di Coltelli Bistecca e Pizza Professionali Swiss",
     "brand": "Victorinox",
     "price": {
-      "value": 31.85,
+      "value": 30.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -181,8 +181,8 @@
     ],
     "priceHistory": [
       {
-        "value": 31.85,
-        "at": "2026-12-30T10:54:18.824Z"
+        "value": 30.9,
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -194,7 +194,7 @@
     "price": {
       "value": 22.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -213,12 +213,12 @@
     "priceHistory": [
       {
         "value": 22.39,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
       "value": 32.5,
-      "checkedAt": "2026-12-30T10:54:18.824Z"
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -243,13 +243,13 @@
     "price": {
       "value": 183.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 183.97,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -261,7 +261,7 @@
     "price": {
       "value": 28.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -292,7 +292,7 @@
     "priceHistory": [
       {
         "value": 28.62,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -323,7 +323,7 @@
     "price": {
       "value": 48.11,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
@@ -343,7 +343,7 @@
     "priceHistory": [
       {
         "value": 48.11,
-        "at": "2026-12-30T10:54:18.824Z"
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   }
