@@ -94,7 +94,7 @@ export const EXTRA_SEARCH: Record<string, SearchSpec> = {
   "misuratori-pressione": { query: "misuratore di pressione" },
   elettrostimolatori: { query: "elettrostimolatore tens" },
   termofori: { query: "termoforo elettrico" },
-  "condizionatori-portatili": { query: "condizionatore portatile", searchIndex: "Appliances", match: ["condizionatore portatile", "climatizzatore portatile"], exclude: ["kit finestra", "tubo"] },
+  "condizionatori-portatili": { query: "condizionatore portatile", searchIndex: "Appliances", match: ["condizionatore portatile", "climatizzatore portatile"], exclude: ["kit finestra", "tubo", "raffreddatore", "mini", "camper"] },
   "stufette-elettriche": { query: "stufetta elettrica" },
   scaldasonno: { query: "scaldasonno" },
   lavapavimenti: { query: "lavapavimenti senza fili" },
@@ -126,7 +126,7 @@ export const EXTRA_SEARCH: Record<string, SearchSpec> = {
   decespugliatori: { query: "decespugliatore", searchIndex: "GardenAndOutdoor" },
   motoseghe: { query: "motosega batteria", searchIndex: "GardenAndOutdoor" },
   // Proposte di dicembre 2026 (vedi PROPOSTE_DICEMBRE_2026)
-  "fitness-tracker": { query: "smartband fitness tracker", match: ["fitness tracker", "smartband", "smart band", "activity tracker"], exclude: ["effettua", "chiamate bluetooth", "rispondi chiamate"] },
+  "fitness-tracker": { query: "smartband fitness tracker", match: ["fitness tracker", "smartband", "smart band", "activity tracker"], exclude: ["effettua", "chiamate", "smartwatch uomo", "smartwatch donna"] },
   "radio-dab": { query: "radio dab", match: ["radio dab"] },
   "cornici-digitali": { query: "cornice digitale wifi" },
   "stampanti-3d": { query: "stampante 3d", exclude: ["1kg", "500g", "filamento", "lavaggio", "ugell"] },
