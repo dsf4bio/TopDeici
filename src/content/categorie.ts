@@ -1,5 +1,5 @@
 import type { Category, SpecField } from "@/lib/types";
-import { AREA_IN_ATTESA, EXTRA, EXTRA_SEARCH, IN_ATTESA } from "./categorie-nuove";
+import { AREA_IN_ATTESA, EXTRA, EXTRA_SEARCH, IN_ATTESA, type SearchSpec } from "./categorie-nuove";
 
 // Elenco delle categorie. Per aggiungerne una basta una riga in più:
 // slug (diventa l'URL), nome, descrizione breve e caratteristiche da confrontare
@@ -139,7 +139,7 @@ const TABLE: Record<string, Row[]> = {
 
 // Ricerca su Amazon: parole chiave e reparto quando il nome della categoria non basta.
 // Il reparto (SearchIndex) predefinito è quello dell'area, in src/content/macro.ts.
-const SEARCH: Record<string, { query?: string; searchIndex?: string }> = {
+const SEARCH: Record<string, SearchSpec> = {
   "cuffie-wireless": { query: "cuffie wireless over ear" },
   "auricolari-bluetooth": { query: "auricolari bluetooth true wireless" },
   "smart-tv": { query: "smart tv 4k" },

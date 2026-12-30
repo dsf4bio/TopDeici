@@ -7,8 +7,9 @@
 //
 // Per ogni categoria:
 //  1. cerca su Amazon.it con i filtri di Amazon stessa: prezzo da 25 €, almeno 4 stelle, disponibile, nuovo;
-//  2. prende i primi 20 risultati ordinati per media delle recensioni e i primi 10 per rilevanza
-//     (i più venduti e cercati), così un prodotto con 3 recensioni a 5 stelle non basta per vincere;
+//  2. prende i primi 20 risultati per rilevanza (i più venduti e cercati) e i primi 10 per media delle recensioni,
+//     tiene solo i titoli pertinenti alla categoria (src/lib/pertinenza.ts: niente accessori, ricambi o prodotti
+//     di altre categorie) e una sola variante per modello;
 //  3. salva i candidati in data/prodotti/<categoria>.json; la classifica (src/lib/ranking.ts) sceglie i 10 migliori.
 // I contenuti della redazione già presenti (stelle e recensioni inserite a mano, testi, esclusioni) vengono conservati.
 
@@ -17,6 +18,7 @@ import path from "node:path";
 import { searchItems, type ApiItem } from "../src/lib/amazon/creators-api";
 import { DATA_DIR, getCategories, getMacro, getPendingCategories } from "../src/lib/catalog";
 import { RANKING } from "../src/lib/config";
+import { modelKey, pertinent } from "../src/lib/pertinenza";
 import { rankCategory } from "../src/lib/ranking";
 import type { Category, Product } from "../src/lib/types";
 
@@ -48,19 +50,35 @@ async function search(c: Category, sortBy: "AvgCustomerReviews" | "Relevance", p
   return [];
 }
 
-const usable = (i: ApiItem) =>
-  Boolean(i.title && i.image && i.price !== undefined && i.price >= RANKING.minPrice && i.available !== false);
+const usable = (c: Category) => (i: ApiItem) =>
+  Boolean(i.title && i.image && i.price !== undefined && i.price >= RANKING.minPrice && i.available !== false && pertinent(i.title, c));
+
+/** Una sola variante per modello (colore, taglia, memoria): resta la prima, cioè la più pertinente. */
+function onePerModel(items: ApiItem[]): ApiItem[] {
+  const seen = new Set<string>();
+  return items.filter((i) => {
+    const key = modelKey(i.title!, i.brand ?? "");
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
 
 async function populate(c: Category) {
-  const byReviews = (await search(c, "AvgCustomerReviews", 2)).filter(usable);
-  const byRelevance = (await search(c, "Relevance", 1)).filter(usable);
+  const byRelevance = onePerModel((await search(c, "Relevance", 2)).filter(usable(c)));
+  const byReviews = onePerModel((await search(c, "AvgCustomerReviews", 1)).filter(usable(c)));
 
   const now = new Date().toISOString();
   const candidates = new Map<string, { item: ApiItem; reviewSortRank: number }>();
-  byReviews.forEach((item, i) => candidates.set(item.asin, { item, reviewSortRank: i + 1 }));
-  // I prodotti trovati solo per rilevanza entrano dopo quelli ordinati per recensioni.
+  // reviewSortRank: posizione nella ricerca per recensioni; chi c'è solo per rilevanza viene dopo.
+  const keys = new Set<string>();
+  byReviews.forEach((item, i) => {
+    candidates.set(item.asin, { item, reviewSortRank: i + 1 });
+    keys.add(modelKey(item.title!, item.brand ?? ""));
+  });
   byRelevance.forEach((item, i) => {
-    if (!candidates.has(item.asin)) candidates.set(item.asin, { item, reviewSortRank: byReviews.length + i + 1 });
+    if (!candidates.has(item.asin) && !keys.has(modelKey(item.title!, item.brand ?? "")))
+      candidates.set(item.asin, { item, reviewSortRank: byReviews.length + i + 1 });
   });
 
   const file = path.join(DATA_DIR, `${c.slug}.json`);

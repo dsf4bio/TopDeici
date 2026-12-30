@@ -32,6 +32,10 @@ export type Category = {
   query?: string;
   /** Reparto Amazon in cui cercare (SearchIndex); se assente si usa quello dell'area. */
   searchIndex?: string;
+  /** Parole che il titolo deve contenere per essere pertinente (basta una alternativa). Se assente si usa la query. */
+  match?: string[];
+  /** Parole che rendono un titolo non pertinente (es. "copripiumino" per i piumoni). */
+  exclude?: string[];
 };
 
 /** Contenuto editoriale completo di una categoria (guida all'acquisto). */
