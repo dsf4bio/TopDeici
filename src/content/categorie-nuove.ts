@@ -215,6 +215,15 @@ export const PROPOSTE_DICEMBRE_2026: Record<string, Row[]> = {
   ],
 };
 
+/** Area di ogni categoria in attesa (per le proposte di dicembre la dà già PROPOSTE_DICEMBRE_2026). */
+export const AREA_IN_ATTESA: Record<string, string> = {
+  "lettiere-autopulenti": "animali",
+  "gps-cani": "animali",
+  "condizionatori-portatili": "casa",
+  "robot-lavavetri": "casa",
+  ...Object.fromEntries(Object.entries(PROPOSTE_DICEMBRE_2026).flatMap(([macro, rows]) => rows.map((r) => [r[0], macro]))),
+};
+
 export const IN_ATTESA: Row[] = [
   ["lettiere-autopulenti", "Lettiere autopulenti", "Lettiere automatiche che separano e raccolgono i rifiuti da sole, per meno pulizie e meno odori.", "capacita:Capacità cassetto|peso-gatto:Peso gatto:kg|sensori:Sensori|app:App"],
   ["gps-cani", "Localizzatori GPS per cani", "Tracker GPS da collare per sapere sempre dove si trova il cane, con zone sicure e storico delle passeggiate.", "copertura:Copertura|autonomia:Autonomia:giorni|abbonamento:Abbonamento|impermeabile:Impermeabile"],

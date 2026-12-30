@@ -5,9 +5,9 @@
 //
 // Esce con errore se un file non è valido: usalo anche prima del deploy.
 
-import { getCategories, getRanking } from "../src/lib/catalog";
+import { getCategories, getPendingCategories, getProducts, getRanking } from "../src/lib/catalog";
 import { RANKING } from "../src/lib/config";
-import { EXCLUSION_LABELS } from "../src/lib/ranking";
+import { EXCLUSION_LABELS, rankCategory } from "../src/lib/ranking";
 
 let ready = 0;
 let failed = false;
@@ -35,4 +35,22 @@ for (const c of getCategories()) {
 
 console.log(rows.length ? rows.join("\n") : "Nessun prodotto ancora caricato.");
 console.log(`\n${ready} categorie su ${getCategories().length} pronte per l'indicizzazione (almeno ${RANKING.minProductsToIndex} prodotti).`);
+// Categorie in attesa: pronte da pubblicare quando hanno 10 prodotti in classifica con stelle e recensioni verificate.
+const pendingRows: string[] = [];
+for (const c of getPendingCategories()) {
+  try {
+    const products = getProducts(c.slug);
+    if (products.length === 0) continue;
+    const ranked = rankCategory(products, c).ranked;
+    const verified = ranked.filter((p) => p.rating).length;
+    pendingRows.push(
+      `${c.slug.padEnd(34)} ${String(verified).padStart(2)} con stelle e recensioni verificate su ${ranked.length} in classifica` +
+        (verified >= RANKING.size ? "  → PRONTA DA PUBBLICARE (spostare la riga in EXTRA)" : ""),
+    );
+  } catch (e) {
+    failed = true;
+    console.error(`✗ ${c.slug} (in attesa): ${(e as Error).message}`);
+  }
+}
+if (pendingRows.length) console.log(`\nCategorie in attesa:\n${pendingRows.join("\n")}`);
 if (failed) process.exit(1);

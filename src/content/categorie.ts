@@ -1,5 +1,5 @@
 import type { Category, SpecField } from "@/lib/types";
-import { EXTRA, EXTRA_SEARCH } from "./categorie-nuove";
+import { AREA_IN_ATTESA, EXTRA, EXTRA_SEARCH, IN_ATTESA } from "./categorie-nuove";
 
 // Elenco delle categorie. Per aggiungerne una basta una riga in più:
 // slug (diventa l'URL), nome, descrizione breve e caratteristiche da confrontare
@@ -214,4 +214,12 @@ const ALL_SEARCH = { ...SEARCH, ...EXTRA_SEARCH };
 
 export const CATEGORIES: Category[] = Object.entries(ALL).flatMap(([macro, rows]) =>
   rows.map(([slug, name, summary, spec]) => ({ slug, macro, name, summary, specs: specs(spec), ...ALL_SEARCH[slug] })),
+);
+
+/**
+ * Categorie pronte ma non pubblicate (IN_ATTESA): non compaiono sul sito, ma gli script possono
+ * cercarne i prodotti e verificare se sono pronte. Per pubblicarne una, spostare la riga in EXTRA.
+ */
+export const PENDING_CATEGORIES: Category[] = IN_ATTESA.filter(([slug]) => !CATEGORIES.some((c) => c.slug === slug)).map(
+  ([slug, name, summary, spec]) => ({ slug, macro: AREA_IN_ATTESA[slug] ?? "casa", name, summary, specs: specs(spec), ...ALL_SEARCH[slug] }),
 );

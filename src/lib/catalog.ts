@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { CATEGORIES } from "@/content/categorie";
+import { CATEGORIES, PENDING_CATEGORIES } from "@/content/categorie";
 import { MACRO_CATEGORIES } from "@/content/macro";
 import { GUIDES } from "@/content/guide";
 import { FEATURED } from "@/content/evidenza";
@@ -20,6 +20,8 @@ export const getMacros = () => MACRO_CATEGORIES;
 export const getMacro = (slug: string) => MACRO_CATEGORIES.find((m) => m.slug === slug);
 export const getCategories = () => CATEGORIES;
 export const getCategory = (slug: string) => bySlug.get(slug);
+/** Categorie in attesa: solo per gli script, mai per le pagine. */
+export const getPendingCategories = () => PENDING_CATEGORIES;
 export const getCategoriesOf = (macro: string) => CATEGORIES.filter((c) => c.macro === macro);
 export const getGuide = (slug: string) => GUIDES[slug];
 

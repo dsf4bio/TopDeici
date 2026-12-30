@@ -2,7 +2,8 @@
 // tramite Creators API. Nessun dato viene inventato: tutto ciò che si salva arriva dalla risposta di Amazon.
 //
 //   npm run dati:popola                     tutte le categorie (circa 10 minuti)
-//   npm run dati:popola -- friggitrici-ad-aria monitor   solo alcune categorie
+//   npm run dati:popola -- friggitrici-ad-aria monitor   solo alcune categorie (anche in attesa)
+//   npm run dati:popola -- in-attesa                     tutte le categorie in attesa di pubblicazione
 //
 // Per ogni categoria:
 //  1. cerca su Amazon.it con i filtri di Amazon stessa: prezzo da 25 €, almeno 4 stelle, disponibile, nuovo;
@@ -14,7 +15,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { searchItems, type ApiItem } from "../src/lib/amazon/creators-api";
-import { DATA_DIR, getCategories, getMacro } from "../src/lib/catalog";
+import { DATA_DIR, getCategories, getMacro, getPendingCategories } from "../src/lib/catalog";
 import { RANKING } from "../src/lib/config";
 import { rankCategory } from "../src/lib/ranking";
 import type { Category, Product } from "../src/lib/types";
@@ -23,7 +24,10 @@ const MAX_STORED = 25;
 const MIN_STARS = 4; // il filtro più severo che Amazon consente (minReviewsRating deve essere < 5)
 
 const only = process.argv.slice(2).filter((a) => !a.startsWith("--"));
-const categories = getCategories().filter((c) => only.length === 0 || only.includes(c.slug));
+const pending = getPendingCategories();
+const categories = only.includes("in-attesa")
+  ? pending
+  : [...getCategories(), ...pending].filter((c) => (only.length === 0 ? !pending.includes(c) : only.includes(c.slug)));
 
 async function search(c: Category, sortBy: "AvgCustomerReviews" | "Relevance", pages: number): Promise<ApiItem[]> {
   const keywords = c.query ?? c.name.toLowerCase();
