@@ -7,7 +7,7 @@ export const SITE = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://topdieci.click").replace(/\/$/, ""),
   locale: "it_IT",
   description:
-    "I 10 migliori prodotti su Amazon.it per ogni categoria: quasi 150 classifiche in italiano, aggiornate con regolarità.",
+    "I 10 migliori prodotti su Amazon.it per ogni categoria: oltre 180 classifiche in italiano, aggiornate con regolarità.",
   contactEmail: "info@dsfabio.com",
   /** Titolare del sito (persona fisica, senza partita IVA). */
   owner: "Fabio Dos Santos",

@@ -35,15 +35,15 @@ for (const c of getCategories()) {
 
 console.log(rows.length ? rows.join("\n") : "Nessun prodotto ancora caricato.");
 console.log(`\n${ready} categorie su ${getCategories().length} pronte per l'indicizzazione (almeno ${RANKING.minProductsToIndex} prodotti).`);
-// Categorie in attesa: pronte da pubblicare quando hanno 10 prodotti in classifica con stelle e recensioni verificate.
+// Categorie in attesa: pronte da pubblicare quando hanno 10 prodotti idonei.
 const pendingRows: string[] = [];
 for (const c of getPendingCategories()) {
   try {
     const products = getProducts(c.slug);
     if (products.length === 0) continue;
-    const verified = rankCategory(products, c).ranked.length; // di default servono stelle e recensioni verificate
+    const verified = rankCategory(products, c).ranked.length;
     pendingRows.push(
-      `${c.slug.padEnd(34)} ${String(verified).padStart(2)} idonei con stelle e recensioni verificate, ${products.length} candidati da verificare` +
+      `${c.slug.padEnd(34)} ${String(verified).padStart(2)} prodotti idonei su ${products.length} candidati` +
         (verified >= RANKING.size ? "  → PRONTA DA PUBBLICARE (spostare la riga in EXTRA)" : ""),
     );
   } catch (e) {

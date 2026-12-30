@@ -9,7 +9,7 @@ export const revalidate = 3600; // 1 ora: i prezzi più vecchi di 24 ore sparisc
 export const metadata = pageMetadata({
   title: "TopDieci — I 10 migliori prodotti su Amazon.it per ogni categoria",
   description:
-    "Le classifiche dei 10 migliori prodotti su Amazon.it per quasi 150 categorie, senza annunci sponsorizzati né doppioni: solo articoli con almeno 4 stelle su 5, con guida all'acquisto e confronto.",
+    "Le classifiche dei 10 migliori prodotti su Amazon.it per oltre 180 categorie, senza annunci sponsorizzati né doppioni: solo articoli con almeno 4 stelle su 5, con guida all'acquisto e confronto.",
   path: "/",
   absoluteTitle: true,
 });

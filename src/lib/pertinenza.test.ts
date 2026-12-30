@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { getPendingCategories } from "./catalog";
+import { getCategories, getPendingCategories } from "./catalog";
 import { modelKey, pertinent } from "./pertinenza";
 
-const cat = (slug: string) => getPendingCategories().find((c) => c.slug === slug)!;
+const cat = (slug: string) => [...getCategories(), ...getPendingCategories()].find((c) => c.slug === slug)!;
 
 // Titoli reali restituiti da Amazon.it per le categorie in attesa (dicembre 2026).
 const casi: [string, string, boolean][] = [
@@ -52,4 +52,16 @@ test("varianti dello stesso modello hanno la stessa chiave", () => {
     modelKey("Apple iPad con chip A16: display Liquid Retina da 11'', 256 GB, Wi Fi, Argento", "Apple"),
   );
   assert.notEqual(modelKey("Xiaomi Redmi Watch 6 Active", "Xiaomi"), modelKey("Xiaomi Redmi Watch 6 Lite", "Xiaomi"));
+});
+
+test("accessori dei monopattini esclusi", () => {
+  const c = { name: "Monopattini elettrici", query: "monopattino elettrico" };
+  assert.equal(pertinent("CHICLEW Borsa Monopattino Elettrico Universale, Borsa Scooter Rimovibile", c), false);
+  assert.equal(pertinent("Amitor 8 1/2x2 Gomme Monopattino Elettrico,8,5 Pollici Copertone e Camera d'aria", c), false);
+  assert.equal(pertinent("HITWAY H10 Monopattino Elettrico Adulto, Motor 500W, 90KM/110 KM Autonomia", c), true);
+});
+
+test("dotazioni incluse e sinonimi non sono accessori", () => {
+  assert.equal(pertinent("【Con borsa inclusa】Proiettore 4K 900ANSI 1080P Full HD Auto Focus", { name: "Videoproiettori", query: "videoproiettore", match: ["proiettore"] }), true);
+  assert.equal(pertinent("JACO Aura SX2 Pompa d'aria portatile per pneumatici senza fili Compressore", { name: "Compressori portatili", query: "compressore portatile" }), true);
 });

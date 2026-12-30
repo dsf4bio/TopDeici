@@ -14,7 +14,7 @@ export function GET() {
   const lines: string[] = [
     `# ${SITE.name}`,
     "",
-    `> ${SITE.name} pubblica classifiche dei 10 migliori prodotti su Amazon.it per quasi 150 categorie, in italiano. ` +
+    `> ${SITE.name} pubblica classifiche dei 10 migliori prodotti su Amazon.it per oltre 180 categorie, in italiano. ` +
       `Ogni classifica segue criteri pubblici: niente prodotti sponsorizzati, valutazione media di almeno ${String(RANKING.minRating).replace(".", ",")} stelle, ` +
       `prezzo da ${RANKING.minPrice} euro in su, un solo modello per prodotto.`,
     "",

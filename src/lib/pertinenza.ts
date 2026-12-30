@@ -26,7 +26,8 @@ const ACCESSORY = [
   "pellicol", "protezion", "cavo", "cavi", "cavett", "tapp", "guarnizion", "prolung", "alimentator", "staff", "coperch",
   "contenitor", "vas", "cuscinett", "distanzial", "ventol", "tappetin", "lam", "punt", "disch", "disco", "cart",
   "abrasiv", "puleggi", "leash", "organizer", "copertur", "supporto", "adattator", "kit pulizi", "set copertur",
-  "bombol", "cilindr", "ricarich", "cinghi", "strap", "correa",
+  "bombol", "cilindr", "ricarich", "cinghi", "strap", "correa", "bors", "gomm", "copertone", "camera aria", "parafang",
+  "lucchett", "telo", "manubri",
 ];
 
 /**
@@ -57,6 +58,8 @@ export function pertinent(title: string, category: Pick<Category, "name" | "quer
   return !ACCESSORY.some((a) => {
     const t = a.split(" ").map(stem);
     const p = position(words, t[0]!);
+    // "con borsa inclusa", "con custodia": è una dotazione, non un accessorio venduto da solo.
+    if (p > 0 && words[p - 1] === "con") return false;
     return p >= 0 && p < first && t.every((x) => position(words, x) >= 0);
   });
 }

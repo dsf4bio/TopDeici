@@ -1,6 +1,6 @@
 # TopDieci.click
 
-Portale di classifiche dei 10 migliori prodotti Amazon.it per categoria: 13 aree, quasi 150 categorie, criteri pubblici e
+Portale di classifiche dei 10 migliori prodotti Amazon.it per categoria: 13 aree, oltre 180 categorie, criteri pubblici e
 nessun dato inventato.
 
 Stack: **Next.js 15 (App Router) + React 19 + TypeScript**, CSS con design system proprio (nessuna libreria UI),

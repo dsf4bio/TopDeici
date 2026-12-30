@@ -137,7 +137,7 @@ export const EXTRA_SEARCH: Record<string, SearchSpec> = {
   "macchine-cucire": { query: "macchina da cucire", match: ["macchina da cucire", "macchina cucire"] },
   "aspirapolvere-traino": { query: "aspirapolvere a traino", match: ["aspirapolvere traino", "aspirapolvere sacco", "aspirapolvere senza sacco", "aspirapolvere filo", "aspirapolvere ciclonico"], exclude: ["scopa", "senza fili", "robot", "batteria", "portatile", "auto", "liquidi"] },
   piumoni: { query: "piumino letto matrimoniale", match: ["piumino", "piumone"], exclude: ["copripiumino", "biancheria", "lenzuola", "set copripiumino", "giacca", "gilet", "smanicato"] },
-  casseforti: { query: "cassaforte elettronica", match: ["cassaforte"], exclude: ["salvadanaio", "portachiavi", "bambini", "bambina", "giocattolo", "coltell"] },
+  casseforti: { query: "cassaforte elettronica", match: ["cassaforte"], exclude: ["salvadanaio", "portachiavi", "per chiavi", "a libro", "deposito", "bambini", "bambina", "giocattolo", "coltell"] },
   "cantinette-vino": { query: "cantinetta vino", match: ["cantinetta", "cantina vino", "frigo vino", "frigorifero vino", "wine"] },
   "gasatori-acqua": { query: "gasatore acqua", match: ["gasatore"] },
   multicooker: { query: "multicooker pentola a pressione elettrica", match: ["multicooker", "pentola a pressione elettrica", "slow cooker", "pentola elettrica"], exclude: ["pentola interna", "vaso interno", "guarnizione"] },
@@ -158,8 +158,8 @@ export const EXTRA_SEARCH: Record<string, SearchSpec> = {
   tiragraffi: { query: "tiragraffi gatto albero", match: ["tiragraffi", "albero gatti", "albero per gatti"], exclude: ["scala", "gradini"] },
 };
 
-// Categorie pronte ma non ancora pubblicate: oggi su Amazon.it ci sono troppo pochi prodotti
-// con almeno 4,4 stelle e più di 100 recensioni. Per pubblicarne una, spostare la riga in EXTRA.
+// Categorie pronte con descrizione, ricerca e guida. Quelle elencate in PUBBLICATE_DA_ATTESA sono online;
+// le altre restano nascoste finché la ricerca Amazon non trova abbastanza prodotti pertinenti.
 // Categorie proposte a dicembre 2026, divise per area. Pronte (descrizione, caratteristiche,
 // query di ricerca e guida all'acquisto) ma senza prodotti: restano fuori dal sito finché
 // non ci sono prodotti verificati che rispettano i criteri. Per pubblicarne una, caricare i prodotti
@@ -230,7 +230,41 @@ export const AREA_IN_ATTESA: Record<string, string> = {
  * Categorie di IN_ATTESA già pubblicate: compaiono sul sito nell'area indicata da AREA_IN_ATTESA.
  * Per pubblicarne un'altra basta aggiungere qui il suo slug.
  */
-export const PUBBLICATE_DA_ATTESA: string[] = [];
+export const PUBBLICATE_DA_ATTESA: string[] = [
+  "lettiere-autopulenti",
+  "gps-cani",
+  "condizionatori-portatili",
+  "robot-lavavetri",
+  "fitness-tracker",
+  "radio-dab",
+  "cornici-digitali",
+  "stampanti-3d",
+  "nas",
+  "ssd-interni",
+  "mini-pc",
+  "tavolette-grafiche",
+  "macchine-cucire",
+  "aspirapolvere-traino",
+  "piumoni",
+  "casseforti",
+  "cantinette-vino",
+  "gasatori-acqua",
+  "multicooker",
+  "gelatiere",
+  "montalatte",
+  "panche-allenamento",
+  "tavole-sup",
+  "binocoli",
+  "frigoriferi-portatili",
+  "levigatrici",
+  "seghetti-alternativi",
+  "bidoni-aspiratutto",
+  "spazzole-asciugacapelli",
+  "sveglie-luce",
+  "microfoni-usb",
+  "giochi-da-tavolo",
+  "tiragraffi",
+];
 
 export const IN_ATTESA: Row[] = [
   ["lettiere-autopulenti", "Lettiere autopulenti", "Lettiere automatiche che separano e raccolgono i rifiuti da sole, per meno pulizie e meno odori.", "capacita:Capacità cassetto|peso-gatto:Peso gatto:kg|sensori:Sensori|app:App"],

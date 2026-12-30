@@ -10,7 +10,7 @@ import type { Category, ExclusionReason, Product, RankedProduct, RankingResult }
 // Se ci sono i dati A si usano quelli, altrimenti B.
 //
 // 1. Requisiti minimi: prodotto attivo, prezzo >= 25 €, dati recenti e
-//    A) valutazione di almeno 4,4 stelle e più di 100 recensioni, oppure
+//    A) valutazione di almeno 4 stelle (soglia di recensioni facoltativa per categoria), oppure
 //    B) almeno 4 stelle garantite dal filtro Amazon, oppure
 //    C) prodotto scelto dalla redazione con una posizione (editorialRank), quando non ci sono API né stelle.
 // 2. Punteggio: opinioni degli acquirenti + popolarità + giudizio della redazione.
@@ -102,7 +102,7 @@ export function rankCategory(
     } else if (p.rating) {
       const { average: r, count: n } = p.rating;
       adjustedRating = (n * r + m * prior) / (n + m);
-      // 4,4 stelle = 0, 5 stelle = 1.
+      // minRating (4 stelle) = 0, 5 stelle = 1.
       ratingPart = clamp01((adjustedRating - RANKING.minRating) / (5 - RANKING.minRating));
       volumePart = maxCount > 1 ? clamp01(Math.log10(n) / Math.log10(maxCount)) : 1;
     } else {
@@ -140,7 +140,7 @@ export const EXCLUSION_LABELS: Record<ExclusionReason, string> = {
   "prezzo-mancante": "Prezzo non disponibile",
   "prezzo-basso": `Prezzo inferiore a ${RANKING.minPrice} €`,
   "valutazione-mancante": "Nessun dato sulle valutazioni",
-  "valutazione-bassa": "Valutazione sotto 4,4 stelle",
+  "valutazione-bassa": "Valutazione sotto 4 stelle",
   "poche-recensioni": "Recensioni insufficienti per la categoria",
   "dati-scaduti": "Dati da riverificare",
   "fuori-classifica": "Idoneo ma oltre la decima posizione",
