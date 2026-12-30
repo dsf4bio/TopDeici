@@ -9,14 +9,14 @@
     "price": {
       "value": 238.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
+      "checkedAt": "2026-12-30T11:07:30.965Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 201,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
+      "checkedAt": "2026-12-30T11:07:30.965Z"
     },
     "features": [
       "SSD 990 PRO offre una velocità di lettura fino a 7.450 MB/s, e fino a 6.900 MB/s in scrittura.",
@@ -36,14 +36,14 @@
     "price": {
       "value": 789,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
+      "checkedAt": "2026-12-30T11:07:30.965Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 201,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
+      "checkedAt": "2026-12-30T11:07:30.965Z"
     },
     "features": [
       "Capacità di archiviazione da 4TB, adatto per PC potenti e Sony Playstation 5",
@@ -51,60 +51,6 @@
       "Ultra veloce: velocità di lettura/scrittura fino a 7.450/6.900 MB/s",
       "Software Samsung Magician: imposta il colore del LED e monitora lo stato di salute del tuo SSD",
       "Contenuto: 1x Samsung Memorie MZ-V9P4T0BW 990 PRO SSD Interno da 4TB, Dimensioni (LxAxP): 8 x 2,2 x 0,23 cm"
-    ]
-  },
-  {
-    "asin": "B08PC3PGZM",
-    "category": "ssd-interni",
-    "title": "Samsung SSD 870 EVO, 250 GB, Form Factor 2.5”, Intelligent Turbo Write, Magician 6 Software, Black",
-    "brand": "Samsung",
-    "model": "MZ-77E250B/EU",
-    "image": "https://m.media-amazon.com/images/I/21L8-0XGPvL._SL500_.jpg",
-    "price": {
-      "value": 121.51,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 3,
-      "salesRank": 1091,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
-    },
-    "features": [
-      "SSD 870 EVO offre una velocità di lettura sequenziale fino a 560 mb/s e velocità di scrittura sequenziale fino a 530 mb/s per migliorare le prestazioni del tuo PC.",
-      "Compatibile con PC. Progettata per le esigenze di tutti gli utenti, dai creatori di contenuti ai professionisti informatici.",
-      "Fino a 4 TB di spazio per garantire prestazioni elevate a lungo termine, navigazione in Internet e tempi di rendering accelerati. Progettata per rispondere alle esigenze di tutti gli utenti.",
-      "Intelligent Turbo Write: accelera la velocità di scrittura. Software Samsung Magician 6: gestisce la tua unità con una serie di strumenti utili per aiutarti a stare al passo con gli ultimi aggiornamenti, monitorare la salute e lo stato dell'unità",
-      "Contenuto: 1x Samsung 870 EVO (MZ-77E250B/EU) 250GB Form Factor 2.5\""
-    ]
-  },
-  {
-    "asin": "B08PC5ZYB1",
-    "category": "ssd-interni",
-    "title": "Samsung SSD 870 EVO, 2 TB, Form Factor 2.5”, Intelligent Turbo Write, Magician 6 Software, Black",
-    "brand": "Samsung",
-    "model": "MZ-77E2T0B/EU",
-    "image": "https://m.media-amazon.com/images/I/31UWu1wwNNL._SL500_.jpg",
-    "price": {
-      "value": 629.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "salesRank": 1091,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
-    },
-    "features": [
-      "SSD 870 EVO offre una velocità di lettura sequenziale fino a 560 mb/s e velocità di scrittura sequenziale fino a 530 mb/s per migliorare le prestazioni del tuo PC.",
-      "Compatibile con PC. Progettata per le esigenze di tutti gli utenti, dai creatori di contenuti ai professionisti informatici.",
-      "Fino a 4 TB di spazio per garantire prestazioni elevate a lungo termine, navigazione in Internet e tempi di rendering accelerati. Progettata per rispondere alle esigenze di tutti gli utenti.",
-      "Intelligent Turbo Write: accelera la velocità di scrittura. Software Samsung Magician 6: gestisce la tua unità con una serie di strumenti utili per aiutarti a stare al passo con gli ultimi aggiornamenti, monitorare la salute e lo stato dell'unità",
-      "Contenuto: 1x Samsung 870 EVO (MZ-77E2T0B/EU) 2 TB Form Factor 2.5”"
     ]
   },
   {
@@ -117,14 +63,14 @@
     "price": {
       "value": 157.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
+      "checkedAt": "2026-12-30T11:07:30.965Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 7,
+      "reviewSortRank": 5,
       "salesRank": 224,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
+      "checkedAt": "2026-12-30T11:07:30.965Z"
     },
     "features": [
       "Prestazioni di livello Gen 4x4 NVMe PCIe, upgrade del sistema con velocità in lettura/scrittura fino a 6.000/5.000MB/s¹",
@@ -143,14 +89,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
+      "checkedAt": "2026-12-30T11:07:30.965Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 8,
+      "reviewSortRank": 6,
       "salesRank": 165,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
+      "checkedAt": "2026-12-30T11:07:30.965Z"
     },
     "features": [
       "Flusso dati fluido: Alte prestazioni, con velocità di lettura/scrittura sequenziale fino a 6.400/2.900 MB/s, che garantiscono velocità di trasferimento fulminee che eliminano il ritardo e migliorano la reattività",
@@ -170,14 +116,14 @@
     "price": {
       "value": 347.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
+      "checkedAt": "2026-12-30T11:07:30.965Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 4,
+      "reviewSortRank": 3,
       "salesRank": 7548,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
+      "checkedAt": "2026-12-30T11:07:30.965Z"
     },
     "features": [
       "Tecnologia 1.NVMe PCIe 3.0",
@@ -197,14 +143,14 @@
     "price": {
       "value": 309.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
+      "checkedAt": "2026-12-30T11:07:30.965Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 6,
+      "reviewSortRank": 4,
       "salesRank": 6147,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
+      "checkedAt": "2026-12-30T11:07:30.965Z"
     },
     "features": [
       "Scopri la soluzione definitiva per il gaming. Velocità fino a 7.300 MB/s e prestazioni top di gamma con tempi di caricamento estremamente brevi: porta la tua esperienza di gioco su un altro livello.",
@@ -224,14 +170,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
+      "checkedAt": "2026-12-30T11:07:30.965Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 10,
+      "reviewSortRank": 7,
       "salesRank": 328,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
+      "checkedAt": "2026-12-30T11:07:30.965Z"
     },
     "features": [
       "Velocità di lettura incredibili: Con l'SSD FA100 M.2, goditi velocità di lettura fino a 3500 Mo/s, grazie alla NAND 3D di alta qualità, alla lettura e scrittura HMB e alla cache SLC a simulazione dinamica. Ideale per aumentare l'efficienza del lavoro e ottenere prestazioni di gioco eccezionali.",
@@ -251,14 +197,14 @@
     "price": {
       "value": 239.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
+      "checkedAt": "2026-12-30T11:07:30.965Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 11,
+      "reviewSortRank": 9,
       "salesRank": 473,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
+      "checkedAt": "2026-12-30T11:07:30.965Z"
     },
     "features": [
       "SSD interno progettato per appassionati di gaming e professionisti, Perfetto per montare video in 4K, generare contenuti con l’AI, creare elaborazioni grafiche in 3D e per il gaming più estremo",
@@ -278,14 +224,14 @@
     "price": {
       "value": 92.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
+      "checkedAt": "2026-12-30T11:07:30.965Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 12,
+      "reviewSortRank": 10,
       "salesRank": 313,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
+      "checkedAt": "2026-12-30T11:07:30.965Z"
     },
     "features": [
       "PCIe Gen 4×4 per prestazioni eccezionali: NV7400 supporta PCIe Gen 4x4 e utilizza la memoria flash NAND di ultima generazione, che offre una velocità di trasferimento fino a 7400 MB/s e una velocità di lettura/scrittura casuale fino a 1000K IOPS, soddisfacendo le esigenze della maggior parte dei professionisti creativi e degli appassionati di gaming",
@@ -305,14 +251,14 @@
     "price": {
       "value": 94.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:09.463Z",
+      "checkedAt": "2026-12-30T11:07:30.965Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 13,
+      "reviewSortRank": 11,
       "salesRank": 2115,
-      "checkedAt": "2026-12-30T11:00:09.463Z"
+      "checkedAt": "2026-12-30T11:07:30.965Z"
     },
     "features": [
       "VELOCITÀ PCIe GEN4 FINO A 7200 MB/s – Interfaccia PCIe Gen4x4 e protocollo NVMe 2.0 per avvii di gioco quasi istantanei e trasferimenti di file pesanti senza attese. La tecnologia HMB + SLC Cache intelligente ottimizza i tempi di caricamento anche nelle sessioni di gaming più intense.",

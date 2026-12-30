@@ -1,59 +1,5 @@
 [
   {
-    "asin": "B0B5SPF58M",
-    "category": "mini-pc",
-    "title": "Beelink SER3 Mini PC Windows 11 Pro, AMD Ryzen 3 3200U(2C/4T,up to 3.5 GHz), Mini Computer 8GB DDR4 480GB M.2 2280 PCIe3.0 SSD, 4K Dual Display/WiFi 5/BT5.0, SER3/3200U/8G/480G",
-    "brand": "Beelink",
-    "model": "SER",
-    "image": "https://m.media-amazon.com/images/I/31jysRvG98L._SL500_.jpg",
-    "price": {
-      "value": 249,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 8,
-      "salesRank": 1718,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "✅【 AMD Ryzen 3 3200U】 Il Mini PC Beelink SER3 è dotato di processore Ryzen 3 3200U (2C/4T, fino a 3,5GHz). Le prestazioni eccezionali consentono a questo PC di eseguire un'ampia gamma di applicazioni di editing, riproduzione multimediale e giochi leggeri con facilità, offrendo un'esperienza di utilizzo fluida.",
-      "✅【8GB DDR4 + 480G M.2 PCIe3.0 SSD】Il Beelink SER3 Mini PC è equipaggiato con 8GB DDR4 in doppio canale e SSD M.2 2280 PCIe3.0 da 480GB. Dispone di due slot SO-DIMM DDR4, supporta l’aggiornamento della memoria RAM. Sono presenti uno slot M.2 2280 PCIe3.0 (fino a 2TB) e uno slot SATA per HDD/SSD da 2,5 pollici 7mm (disco non incluso), per ampliare facilmente lo spazio di archiviazione.",
-      "✅【Doppio Schermo 4K tramite Doppia Uscita HDMI】Il Beelink SER3 mini pc monta la grafica integrata AMD Radeon Vega 3 a 1200MHz, garantendo riproduzione fluida di video 4K. Questo Beelink SER3 supporta due monitor contemporaneamente grazie alle due porte HDMI, per incrementare l’efficienza del lavoro multitasking.",
-      "✅【WiFi 5 e Bluetooth 5.0 per Connettività Affidabile】Questo mini computer Beelink è equipaggiato con WiFi 5 (802.11ac) per una navigazione fluida e stabile. Il Bluetooth 5.0 consente di collegare facilmente cuffie, mouse, tastiera e altri dispositivi wireless, mantenendo la scrivania ordinata e priva di cavi.",
-      "✅【Servizio di Assistenza Affidabile】Tutti i nostri prodotti hanno ottenuto le certificazioni FCC, CE e RoHS. Se avete domande sul nostro mini pc, non esitate a contattarci. Offriamo supporto tecnico a vita, garanzia di 1 anno senza preoccupazioni e servizio clienti 24 ore."
-    ]
-  },
-  {
-    "asin": "B0FNM2KG6R",
-    "category": "mini-pc",
-    "title": "GMKtec AMD Ryzen 7 Mini PC W-11 Pro 7730U(Aggiornato 7430U/ 5825U) (8 C/16 T 4,50 GHz), M5 Ultra Dual LAN 2.5G Mini Computer, 16GB DDR4 RAM+1TB PCIe-SSD, WiFi 6, USB 3.2, USB-C, BT 5.2, DP, HDMI",
-    "brand": "GMKtec",
-    "model": "GMKtec NucBox M5 Ultra",
-    "image": "https://m.media-amazon.com/images/I/419S4W04HzL._SL500_.jpg",
-    "price": {
-      "value": 679.96,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 6,
-      "salesRank": 4657,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "MINI PC GAMING E PER UFFICIO – La serie GMKtec Nucbox M5 Ultra è dotata del potente processore AMD Ryzen 7 7730U con 8 core e 16 thread. La frequenza base è di 2,00 GHz in modalità silenziosa a basso consumo, con Turbo Boost fino a 4,50 GHz in modalità prestazioni secondo le impostazioni del BIOS. Basato sull’architettura ZEN 3+, questo mini PC compatto ma potente offre ottime prestazioni per produttività, lavoro d’ufficio e gaming. Fino al 35% di prestazioni superiori rispetto ad AMD Ryzen 5 7430U e Ryzen 7 5700U, 5600U, 5560U e 5500U.",
-      "16 GB RAM DDR4 E SSD PCIe DA 1 TB – Dotato di 16 GB di RAM DDR4 dual-channel, il mini PC Nucbox M5 Ultra supporta un’espansione della memoria fino a 64 GB. È equipaggiato con un SSD M.2 2280 PCIe 3.0 da 1 TB e supporta l’espansione dello spazio di archiviazione tramite doppio slot fino a 16 TB SSD. (Gli aggiornamenti non sono inclusi.)",
-      "DOPPIA LAN RJ45 DA 2,5 G – RETE AD ALTA VELOCITÀ: Goditi velocità di trasferimento fino a 2500 Mbps per una connessione rapida e senza ritardi. Ideale per lavoro, gaming e navigazione Internet. Perfetto per Untangle, pfSense o come PC server da ufficio.",
-      "MINI COMPUTER DESKTOP CON SUPPORTO TRIPLE DISPLAY 4K: Il Nucbox M5 Ultra integra una GPU AMD Radeon con 8 core a 2000 MHz, offrendo elevate prestazioni grafiche per software di progettazione complessi, editing e riproduzione video UHD 4K@60Hz. È possibile collegare fino a 3 monitor contemporaneamente.",
-      "CONNESSIONE INTERNET VELOCE WIFI 6E + BT 5.2: Il mini PC GMKtec dispone di WiFi 6E wireless con supporto tri-banda 2,4 GHz/5 GHz/6 GHz, offrendo maggiore velocità e minore latenza. Il Bluetooth 5.2 consente di collegare rapidamente dispositivi wireless come cuffie, mouse e tastiere. Interfacce: 2 porte USB 3.2, 2 porte USB 2.0, 1 porta HDMI 2.0 (4K@60Hz), 1 porta USB-C (PD/DP/DATA), 1 porta DP, 1 jack audio da 3,5 mm (cuffie e microfono), 1 ingresso alimentazione DC."
-    ]
-  },
-  {
     "asin": "B0HNSSTZQ5",
     "category": "mini-pc",
     "title": "Huidun H80 2026 Mini PC Ryzen 5 3500U, 16GB DDR4 RAM 512GB SSD, Win-11 Pro, Micro Desktop Computer con Grafica Radeon Vega 8, 4K@60Hz Dual Display, WiFi/BT/USB 3.2, Ideale per Ufficio, Casa e Studio",
@@ -63,14 +9,14 @@
     "price": {
       "value": 369.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 44817,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
+      "checkedAt": "2026-12-30T11:07:35.466Z"
     },
     "features": [
       "[🚀 POTENZA ECCEZIONALE E MULTITASKING SENZA LIMITI] Equipaggiato con il processore AMD Ryzen 5 3500U (fino a 3,7 GHz) e Win 11 Pro, questo Mini PC offre prestazioni fino al 35% superiori rispetto alle CPU serie N della stessa fascia. Dotato di 16 GB di RAM DDR4 e un SSD M.2 da 512 GB (espandibile fino a 2 TB con SATA da 2,5\"), è la soluzione perfetta per gestire agevolmente l'editing video, decine di schede web aperte e l'elaborazione di database complessi.",
@@ -90,14 +36,14 @@
     "price": {
       "value": 369.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 44817,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
+      "checkedAt": "2026-12-30T11:07:35.466Z"
     },
     "features": [
       "[💻Prestazioni potenti con grafica Radeon Vega 8] Huidun H80 Mini PC Win 11 Pro è equipaggiato con un processore AMD Ryzen 5 (4 core / 8 thread, frequenza massima di 3,7 GHz). Offre il doppio dei thread rispetto al Ryzen 3 4300U e, rispetto ai modelli Intel N150 nella stessa fascia di prezzo, garantisce prestazioni superiori fino al 35%, superando di gran lunga le serie N95 o N100. Gestisce senza sforzo applicazioni d'ufficio impegnative, editing video in alta definizione, giochi occasionali e multitasking, trovando un equilibrio ideale tra prestazioni ed efficienza energetica.",
@@ -105,33 +51,6 @@
       "[🚀Elevata capacità di archiviazione e facile espandibilità] Questo Mini PC desktop è dotato di 16 GB di RAM DDR4 e di un SSD M.2 2280 da 512 GB. Con il sistema operativo W-11 Pro, il modello H80 dimostra un’eccezionale capacità di multitasking! È in grado di gestire fluentemente oltre 20 schede del browser aperte contemporaneamente, l’editing video e il gioco occasionale. Lo slot di espansione, con pratico design a scatto, consente di ampliare lo spazio di archiviazione fino a 2 TB tramite interfaccia SATA da 2,5 pollici in pochi secondi, soddisfacendo le future esigenze legate a database di lavoro.",
       "[ 📊 Doppia uscita video 4K@60Hz ad alta definizione] Dotato di due interfacce video indipendenti, supporta HDMI 2.0 + DP 1.4 con risoluzione 4K@60Hz. Potrete lavorare con un flusso “monitor sinistro per la ricerca e consultazione, monitor destro per stesura documenti e creazione di PPT”, aumentando la produttività di oltre il 50%. Che si tratti di un’esperienza home-cinema, di progettazione professionale o analisi finanziaria, il doppio schermo garantisce un ambiente di lavoro e intrattenimento più coinvolgente.",
       "[ 🔀Connettività completa, adattabile a ogni contesto] L'H80 Minipc Dotato di USB 3.2 (fino a 10 Gbit/s), Type-C, HDMI, DP, RJ45, WiFi e Bluetooth 4.2. Il layout delle interfacce è studiato per supportare contemporaneamente stampanti, proiettori, tastiere meccaniche e altre periferiche professionali. Che si tratti di un ufficio dallo stile minimalista, di un’aula multimediale scolastica o di un centro di intrattenimento domestico, l’H80 si adatta perfettamente a ogni tipo di dispositivo esterno, integrandosi senza sforzo in qualsiasi contesto d’uso."
-    ]
-  },
-  {
-    "asin": "B0H2VPLBKF",
-    "category": "mini-pc",
-    "title": "ACEMAGIC Retro X3 Mini PC Gaming, AMD Ryzen 7 H 255 (fino a 4.9GHz, 8C/16T) | 16B LPDDR5 1TB SSD, AMD Radeon 780M, 4K Triplo Display, USB4, WiFi 6E, BT 5.2, 2.5G LAN, Mini Computer per ufficio, gaming",
-    "brand": "ACEMAGIC",
-    "model": "Retro",
-    "image": "https://m.media-amazon.com/images/I/41T6DfJDZ3L._SL500_.jpg",
-    "price": {
-      "value": 683,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "salesRank": 12456,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "【Processore AMD Ryzen 7 H 255】Questo mini PC monta il processore AMD Ryzen 7 H 255: 8 core, 16 thread, cache L3 da 16 MB, frequenza base 3,8 GHz, frequenza boost massima 4,9 GHz. Realizzato con l’architettura avanzata Zen4 e tecnologia FinFET a 4 nanometri. Le prestazioni sono nettamente superiori agli Intel Core i9-13900H, Ryzen 7 8745HS e Ryzen 7 6800H. Ideale per studi audiovisivi domestici, piccoli uffici, workstation mobili, fotoritocco, montaggio video, modellazione 3D e analisi big data.",
-      "【GPU integrata AMD Radeon 780M, prestazioni grafiche potenti】Questo mini PC dal design retrò monta la GPU integrata AMD Radeon 780M, basata sulla nuova architettura RDNA 3,5 con 16 unità di calcolo e frequenza massima di 2900 MHz. Le sue prestazioni superano diverse schede video dedicate entry-level. Garantisce un gameplay fluido a tutti i giochi con impostazioni grafiche elevate e gestisce senza difficoltà il montaggio video 4K professionale e il rendering 3D. Non è necessario installare una scheda video separata per giocare ai titoli più recenti e goderti una qualità visiva straordinaria.",
-      "【Memoria e archiviazione ad ampia capacità, espandibile e aggiornabile liberamente】Dotato di serie con 16 GB di memoria veloce LPDDR5 6400 MT/s e SSD NVMe PCIe 4.0 da 1 TB, l’unità di archiviazione può essere ampliata fino a un massimo di 4 TB. La velocità di trasferimento è 10 volte superiore rispetto ai tradizionali SSD SATA, riducendo drasticamente i tempi di avvio del sistema e di caricamento dei programmi. Il coperchio superiore del dispositivo si rimuove senza attrezzi per accedere rapidamente allo slot PCIe. L’hardware si aggiorna in pochi secondi senza strumenti, con un’elevata espandibilità che garantisce prestazioni al passo con i tempi per lungo tempo.",
-      "【Uscita video triplo schermo, ricca dotazione di porte complete】Supporta l’output simultaneo su tre monitor: HDMI 2.1 (8K 60 Hz), DP 2.0 (8K 60 Hz), USB4 Type-C (compatibile DP 1.4, 8K 60 Hz / 4K 120 Hz). Ideale per analisti finanziari, creatori di contenuti e tutti gli utenti che lavorano con più schermi contemporaneamente. Dotazione porte completa:1 porta USB4 Type-C (trasferimento 40 Gbps, uscita video DP, ricarica PD), 2 porte USB 3.2 Gen2 frontali (10 Gbps), 4 porte USB 3.2 Gen1 posteriori (5 Gbps), Porta rete 2,5 G, jack audio, ingresso alimentazione DC.",
-      "【Wi-Fi 6E + porta Ethernet 2,5G, rete ad alta velocità all’avanguardia】Dotato di una soluzione di rete nuova generazione: scheda wireless Wi-Fi 6E con Bluetooth 5.2 (formato M.2 2230). Garantisce velocità di trasferimento elevate, bassa latenza e connessione stabile senza disconnessioni anche sotto carichi di rete intensi. Grazie alla porta cablata 2,5G raggiungi velocità di trasferimento elevate, perfetta per archiviazione NAS, creazione contenuti e streaming in alta definizione. Sia connessione cablata che wireless offrono un’esperienza di rete di fascia top per professionisti e appassionati di tecnologia."
     ]
   },
   {
@@ -144,14 +63,14 @@
     "price": {
       "value": 369.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 44817,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
+      "checkedAt": "2026-12-30T11:07:35.466Z"
     },
     "features": [
       "[🚀 PRESTAZIONI SUPERIORI & MULTITASKING FLUIDO] Questo Mini PC Win 11 Pro è alimentato dal potente processore AMD Ryzen 5 (Fino a 3,7 GHz). Rispetto ai processori N-Series entry-level della stessa fascia di prezzo, garantisce prestazioni superiori fino al 35%. Abbinato a 16 GB di RAM DDR4 e un SSD M.2 da 512 GB (espandibile fino a 2 TB via SATA da 2,5\"), gestisce senza sforzi l'editing video, oltre 20 schede browser aperte e complessi database di lavoro.",
@@ -159,6 +78,87 @@
       "[📊 DOPPIO DISPLAY 4K UHD & CONNETTIVITÀ TOTALE] Aumenta la tua produttività di oltre il 50% grazie alla doppia uscita video indipendente (HDMI 2.0 + DP 1.4) con risoluzione 4K@60Hz. Ideale per lavorare su due schermi contemporaneamente (es. ricerca a sinistra, stesura documenti a destra). L'hub di interfacce include USB 3.2 (fino a 10 Gbps), Type-C, LAN RJ45, oltre a connessioni wireless veloci WiFi e Bluetooth 4.2 per tutte le tue periferiche.",
       "[✅ DESIGN ULTRA-COMPATTO CON RAFFREDDAMENTO SILENZIOSO] Con dimensioni di soli 10x10x3,3 cm e un'elegante scocca argentata, questo micro computer sta nel palmo di una mano. Include un supporto VESA per l'installazione nascosta dietro al monitor, liberando spazio prezioso sulla scrivania. L'avanzata architettura termica e la ventola silenziosa mantengono il rumore sotto i 26 dB, offrendo un ambiente di lavoro sempre fresco e concentrato.",
       "\" [📍 3 ANNI DI GARANZIA & AFFIDABILITÀ CERTIFICATA] Perché scegliere Huidun? Ogni unità supera rigorosi test di qualità prima della spedizione tramite Amazon Logistics. Huidun Mini pc A differenza della maggior parte dei desktop PC sul mercato, offriamo ben 3 anni di garanzia estesa e supporto tecnico a vita. Che si tratti di aggiornamenti software o assistenza tecnica, il nostro team dedicato è sempre pronto a garantirti la massima tranquillità.\""
+    ]
+  },
+  {
+    "asin": "B0FNM2KG6R",
+    "category": "mini-pc",
+    "title": "GMKtec AMD Ryzen 7 Mini PC W-11 Pro 7730U(Aggiornato 7430U/ 5825U) (8 C/16 T 4,50 GHz), M5 Ultra Dual LAN 2.5G Mini Computer, 16GB DDR4 RAM+1TB PCIe-SSD, WiFi 6, USB 3.2, USB-C, BT 5.2, DP, HDMI",
+    "brand": "GMKtec",
+    "model": "GMKtec NucBox M5 Ultra",
+    "image": "https://m.media-amazon.com/images/I/419S4W04HzL._SL500_.jpg",
+    "price": {
+      "value": 679.96,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 4657,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
+    },
+    "features": [
+      "MINI PC GAMING E PER UFFICIO – La serie GMKtec Nucbox M5 Ultra è dotata del potente processore AMD Ryzen 7 7730U con 8 core e 16 thread. La frequenza base è di 2,00 GHz in modalità silenziosa a basso consumo, con Turbo Boost fino a 4,50 GHz in modalità prestazioni secondo le impostazioni del BIOS. Basato sull’architettura ZEN 3+, questo mini PC compatto ma potente offre ottime prestazioni per produttività, lavoro d’ufficio e gaming. Fino al 35% di prestazioni superiori rispetto ad AMD Ryzen 5 7430U e Ryzen 7 5700U, 5600U, 5560U e 5500U.",
+      "16 GB RAM DDR4 E SSD PCIe DA 1 TB – Dotato di 16 GB di RAM DDR4 dual-channel, il mini PC Nucbox M5 Ultra supporta un’espansione della memoria fino a 64 GB. È equipaggiato con un SSD M.2 2280 PCIe 3.0 da 1 TB e supporta l’espansione dello spazio di archiviazione tramite doppio slot fino a 16 TB SSD. (Gli aggiornamenti non sono inclusi.)",
+      "DOPPIA LAN RJ45 DA 2,5 G – RETE AD ALTA VELOCITÀ: Goditi velocità di trasferimento fino a 2500 Mbps per una connessione rapida e senza ritardi. Ideale per lavoro, gaming e navigazione Internet. Perfetto per Untangle, pfSense o come PC server da ufficio.",
+      "MINI COMPUTER DESKTOP CON SUPPORTO TRIPLE DISPLAY 4K: Il Nucbox M5 Ultra integra una GPU AMD Radeon con 8 core a 2000 MHz, offrendo elevate prestazioni grafiche per software di progettazione complessi, editing e riproduzione video UHD 4K@60Hz. È possibile collegare fino a 3 monitor contemporaneamente.",
+      "CONNESSIONE INTERNET VELOCE WIFI 6E + BT 5.2: Il mini PC GMKtec dispone di WiFi 6E wireless con supporto tri-banda 2,4 GHz/5 GHz/6 GHz, offrendo maggiore velocità e minore latenza. Il Bluetooth 5.2 consente di collegare rapidamente dispositivi wireless come cuffie, mouse e tastiere. Interfacce: 2 porte USB 3.2, 2 porte USB 2.0, 1 porta HDMI 2.0 (4K@60Hz), 1 porta USB-C (PD/DP/DATA), 1 porta DP, 1 jack audio da 3,5 mm (cuffie e microfono), 1 ingresso alimentazione DC."
+    ]
+  },
+  {
+    "asin": "B0H2VPLBKF",
+    "category": "mini-pc",
+    "title": "ACEMAGIC Retro X3 Mini PC Gaming, AMD Ryzen 7 H 255 (fino a 4.9GHz, 8C/16T) | 16B LPDDR5 1TB SSD, AMD Radeon 780M, 4K Triplo Display, USB4, WiFi 6E, BT 5.2, 2.5G LAN, Mini Computer per ufficio, gaming",
+    "brand": "ACEMAGIC",
+    "model": "Retro",
+    "image": "https://m.media-amazon.com/images/I/41T6DfJDZ3L._SL500_.jpg",
+    "price": {
+      "value": 683,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 12456,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
+    },
+    "features": [
+      "【Processore AMD Ryzen 7 H 255】Questo mini PC monta il processore AMD Ryzen 7 H 255: 8 core, 16 thread, cache L3 da 16 MB, frequenza base 3,8 GHz, frequenza boost massima 4,9 GHz. Realizzato con l’architettura avanzata Zen4 e tecnologia FinFET a 4 nanometri. Le prestazioni sono nettamente superiori agli Intel Core i9-13900H, Ryzen 7 8745HS e Ryzen 7 6800H. Ideale per studi audiovisivi domestici, piccoli uffici, workstation mobili, fotoritocco, montaggio video, modellazione 3D e analisi big data.",
+      "【GPU integrata AMD Radeon 780M, prestazioni grafiche potenti】Questo mini PC dal design retrò monta la GPU integrata AMD Radeon 780M, basata sulla nuova architettura RDNA 3,5 con 16 unità di calcolo e frequenza massima di 2900 MHz. Le sue prestazioni superano diverse schede video dedicate entry-level. Garantisce un gameplay fluido a tutti i giochi con impostazioni grafiche elevate e gestisce senza difficoltà il montaggio video 4K professionale e il rendering 3D. Non è necessario installare una scheda video separata per giocare ai titoli più recenti e goderti una qualità visiva straordinaria.",
+      "【Memoria e archiviazione ad ampia capacità, espandibile e aggiornabile liberamente】Dotato di serie con 16 GB di memoria veloce LPDDR5 6400 MT/s e SSD NVMe PCIe 4.0 da 1 TB, l’unità di archiviazione può essere ampliata fino a un massimo di 4 TB. La velocità di trasferimento è 10 volte superiore rispetto ai tradizionali SSD SATA, riducendo drasticamente i tempi di avvio del sistema e di caricamento dei programmi. Il coperchio superiore del dispositivo si rimuove senza attrezzi per accedere rapidamente allo slot PCIe. L’hardware si aggiorna in pochi secondi senza strumenti, con un’elevata espandibilità che garantisce prestazioni al passo con i tempi per lungo tempo.",
+      "【Uscita video triplo schermo, ricca dotazione di porte complete】Supporta l’output simultaneo su tre monitor: HDMI 2.1 (8K 60 Hz), DP 2.0 (8K 60 Hz), USB4 Type-C (compatibile DP 1.4, 8K 60 Hz / 4K 120 Hz). Ideale per analisti finanziari, creatori di contenuti e tutti gli utenti che lavorano con più schermi contemporaneamente. Dotazione porte completa:1 porta USB4 Type-C (trasferimento 40 Gbps, uscita video DP, ricarica PD), 2 porte USB 3.2 Gen2 frontali (10 Gbps), 4 porte USB 3.2 Gen1 posteriori (5 Gbps), Porta rete 2,5 G, jack audio, ingresso alimentazione DC.",
+      "【Wi-Fi 6E + porta Ethernet 2,5G, rete ad alta velocità all’avanguardia】Dotato di una soluzione di rete nuova generazione: scheda wireless Wi-Fi 6E con Bluetooth 5.2 (formato M.2 2230). Garantisce velocità di trasferimento elevate, bassa latenza e connessione stabile senza disconnessioni anche sotto carichi di rete intensi. Grazie alla porta cablata 2,5G raggiungi velocità di trasferimento elevate, perfetta per archiviazione NAS, creazione contenuti e streaming in alta definizione. Sia connessione cablata che wireless offrono un’esperienza di rete di fascia top per professionisti e appassionati di tecnologia."
+    ]
+  },
+  {
+    "asin": "B0B5SPF58M",
+    "category": "mini-pc",
+    "title": "Beelink SER3 Mini PC Windows 11 Pro, AMD Ryzen 3 3200U(2C/4T,up to 3.5 GHz), Mini Computer 8GB DDR4 480GB M.2 2280 PCIe3.0 SSD, 4K Dual Display/WiFi 5/BT5.0, SER3/3200U/8G/480G",
+    "brand": "Beelink",
+    "model": "SER",
+    "image": "https://m.media-amazon.com/images/I/31jysRvG98L._SL500_.jpg",
+    "price": {
+      "value": 249,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 1720,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
+    },
+    "features": [
+      "✅【 AMD Ryzen 3 3200U】 Il Mini PC Beelink SER3 è dotato di processore Ryzen 3 3200U (2C/4T, fino a 3,5GHz). Le prestazioni eccezionali consentono a questo PC di eseguire un'ampia gamma di applicazioni di editing, riproduzione multimediale e giochi leggeri con facilità, offrendo un'esperienza di utilizzo fluida.",
+      "✅【8GB DDR4 + 480G M.2 PCIe3.0 SSD】Il Beelink SER3 Mini PC è equipaggiato con 8GB DDR4 in doppio canale e SSD M.2 2280 PCIe3.0 da 480GB. Dispone di due slot SO-DIMM DDR4, supporta l’aggiornamento della memoria RAM. Sono presenti uno slot M.2 2280 PCIe3.0 (fino a 2TB) e uno slot SATA per HDD/SSD da 2,5 pollici 7mm (disco non incluso), per ampliare facilmente lo spazio di archiviazione.",
+      "✅【Doppio Schermo 4K tramite Doppia Uscita HDMI】Il Beelink SER3 mini pc monta la grafica integrata AMD Radeon Vega 3 a 1200MHz, garantendo riproduzione fluida di video 4K. Questo Beelink SER3 supporta due monitor contemporaneamente grazie alle due porte HDMI, per incrementare l’efficienza del lavoro multitasking.",
+      "✅【WiFi 5 e Bluetooth 5.0 per Connettività Affidabile】Questo mini computer Beelink è equipaggiato con WiFi 5 (802.11ac) per una navigazione fluida e stabile. Il Bluetooth 5.0 consente di collegare facilmente cuffie, mouse, tastiera e altri dispositivi wireless, mantenendo la scrivania ordinata e priva di cavi.",
+      "✅【Servizio di Assistenza Affidabile】Tutti i nostri prodotti hanno ottenuto le certificazioni FCC, CE e RoHS. Se avete domande sul nostro mini pc, non esitate a contattarci. Offriamo supporto tecnico a vita, garanzia di 1 anno senza preoccupazioni e servizio clienti 24 ore."
     ]
   },
   {
@@ -171,14 +171,14 @@
     "price": {
       "value": 839,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 77279,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
+      "salesRank": 77331,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
     },
     "features": [
       "Enorme espansione di memoria e funzionalità NAS professionale: il AOOSTAR WTR MAX mini PC NAS desktop a 11 bay è dotato di 6*slot SATA da 3,5\" e 5*slot M.2 2280 NVMe(4*PCIe3.0, 1*PCIe4.0), supporta espansioni di memoria fino a 88TB. È dotato di memoria DDR5 a doppio canale da 5600MHz(compatibile con ECC), che supporta fino a 128GB. Questo PC NAS, con il suo sistema NAS professionale integrato e il supporto per le modalità RAID 0/1/5/6/10, garantisce la sicurezza dei dati e operazioni di lettura/scrittura efficienti, rendendolo ideale per un cloud privato a casa o per l'archiviazione dati in piccole aziende. *Il sistema Barebone non include memoria, dischi rigidi o sistema operativo.*",
@@ -186,407 +186,6 @@
       "Monitoraggio dello schermo in tempo reale: il nuovo display specifico per NAS fornisce dati in tempo reale a colpo d\"occhio. Il nuovo software di controllo NAS AOOSTAR, compatibile con sistemi Windows e Linux, consente il monitoraggio in tempo reale dei dati CPU, GPU e RAM e offre impostazioni personalizzabili per creare il proprio pannello di visualizzazione personalizzato.",
       "Rete veloce e connettività ad alta velocità: il NAS desktop WTR MAX è dotato di USB4 (velocità di trasferimento dati fino a 40 Gbps, 8 volte più veloce di USB3.2 Gen2), 2*porte Ethernet 2,5G e 2*porte ottiche X710 10G SFP+, per un'esperienza di rete ad alta velocità impeccabile. USB4+HD2.1+PD1.4 supporta la visualizzazione a 3 schermi 4K a 240 Hz, offrendo un'esperienza visiva senza pari. Assicurati che il trasferimento dati, i giochi online, le videoconferenze HD e altre esigenze siano pienamente soddisfatte.",
       "Sistema di raffreddamento ad alta efficienza: questo server NAS è dotato dell'architettura di raffreddamento \"Glacier Pro 1.0\", dotata di quattro ventole completamente configurate e di un'ampia camera a vuoto, che offre un'efficienza dal 15 al 35% superiore rispetto al raffreddamento convenzionale con tubi in rame. Due ventole posteriori assicurano il flusso d'aria, un motore turbo CPU dedicato regola con precisione le temperature del core e una ventola inferiore fornisce un raffreddamento a 360°, garantendo un funzionamento stabile anche sotto carico elevato."
-    ]
-  },
-  {
-    "asin": "B0DT8T1WY2",
-    "category": "mini-pc",
-    "title": "ACEMAGIC K1 Mini PC con AMD Ryzen 5 7430U(Fino a 4.3GHz)16GB DDR4 512GB SSD | (bis zu 4TB) Mini Computer per Ufficio,Studio,Business,AMD Radeon Graphics 1800MHz, W-11 Pro/BT 5.2/WIFI 6",
-    "brand": "ACEMAGIC",
-    "model": "ACEMAGIC AMD Ryzen 5",
-    "image": "https://m.media-amazon.com/images/I/310SSzgWg+L._SL500_.jpg",
-    "price": {
-      "value": 449,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 9,
-      "salesRank": 11947,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "【Supera RYZEN 7】 il processore AMD Ryzen 5 7430U integrato nel K1 Mini PC si basa sull'architettura Zen 3 e offre prestazioni single e multi-core superiori (paragonabile al Ryzen 7 5850U). Gestisce le applicazioni multitasking e complesse con 6 core, 12 thread e 16 MB di cache L3. Con una frequenza di clock di base di 2,3 GHz, il processore raggiunge un turbo clock massimo di 4,3 GHz, consentendo un aumento immediato delle prestazioni per attività improvvise e scenari di carichi elevati.",
-      "【Eccellente grafica integrata】dotata dell'unità grafica AMD Radeon RX Vega 7, offre una frequenza di clock base di 400 MHz, che può raggiungere fino a 1800 MHz in modalità turbo. Supporta video HD a 1080p, giochi leggeri e requisiti di elaborazione grafica essenziali, per soddisfare le esigenze quotidiane di intrattenimento e creative. Le prestazioni non sono eccezionali, ma sicuramente sufficienti.",
-      "【Controllo del consumo energetico】 basato sul processo di produzione FET da 7 nm, consente una maggiore efficienza energetica e una minore generazione di calore. Il TDP standard è di 15 W, il che mostra un eccellente controllo del consumo di energia. Inoltre, il mini computer K1 ha un sistema di raffreddamento intelligente che offre una soluzione di raffreddamento efficiente. Ciò consente al mini PC K1 Ryzen dotato di questo processore di controllare bene lo sviluppo di calore anche durante il funzionamento a lungo termine e di mantenere la stabilità delle prestazioni.",
-      "【Tecnologia intelligente AMD】funzioni di accelerazione AI integrate (come la tecnologia AMD Pro), che ottimizzano la reattività del sistema e l'efficienza energetica; protezione di sicurezza basata su hardware (come il processore Secure Processor), che offre protezione di sicurezza basata su hardware e garantisce la privacy e la sicurezza dei dati; Supporto per la tecnologia AMD SmartShift, che assegna dinamicamente il consumo di potenza di CPU e GPU per un perfetto equilibrio tra Potenza e durata della batteria a Tecnologia AMD SenseMI che monitora e regola lo stato operativo del processore in tempo reale per garantire che il Mini PC sia sempre in condizioni ottimali durante l'uso.",
-      "【Specifiche della memoria】 Il PC desktop K1 Mini dispone di 16 GB di memoria DDR4 integrata (Espandibile fino a 64 GB), che aumenta efficacemente la larghezza di banda della memoria e accelera il trasferimento dei dati per garantire un'esperienza fluida senza strappi. L'unità SSD M.2 2280 integrata (supporta SATA/NVMe) gestisce facilmente il multitasking e supporta un'espansione di almeno 2 TB SSD, offrendo ampio spazio per grandi quantità di dati e contenuti video di grandi dimensioni."
-    ]
-  },
-  {
-    "asin": "B0DDKZW186",
-    "category": "mini-pc",
-    "title": "MINIX NEO Z300-0dB Fanless Mini PC Intel i3-N300, 16GB DDR4 512GB PCIe SSD | Doppio display 4K a 60 Hz, LAN 2,5 G, montaggio VESA, HDMI, USB C, micro computer desktop per lavoro, casa, ufficio",
-    "brand": "MINIX",
-    "model": "NEO Z300-0dB (512GB)",
-    "image": "https://m.media-amazon.com/images/I/41cGmwMYBsL._SL500_.jpg",
-    "price": {
-      "value": 549,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 7,
-      "salesRank": 38097,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "Affidabile 24/7 Operazione: Engineered for continue 24/7 operation, this mini PC Windows 11 Pro device maintains top performance under heavy loads, ensuring consistent and reliable computing without any performance drops",
-      "Protezione antistatica durevole: il design antistatico di questo piccolo PC protegge il sistema dalle interferenze elettromagnetiche, prolungando la vita dell'hardware e garantendo prestazioni stabili e di lunga durata nei tuoi mini computer",
-      "Multitasking efficace: l'architettura multi-core di questo mini computer desktop supporta un multitasking efficiente, consentendo un funzionamento regolare di varie applicazioni, sia per lavoro d'ufficio, navigazione web o attività multimediali",
-      "Prestazioni efficienti: NEO Z300-0dB Alimentato dal processore octa-core Intel Alder Lake-N N300 e dalla scheda grafica Intel UHD, questo mini PC N300 garantisce una gestione rapida e fluida delle attività quotidiane in ufficio e della navigazione web, come un mini computer desktop compatto",
-      "Design ad alta efficienza energetica: costruito pensando all'efficienza energetica, questo mini PC N300 riduce il consumo energetico, riducendo i costi operativi pur offrendo elaborazioni ad alte prestazioni in un mini computer desktop compatto per l'uso quotidiano"
-    ]
-  },
-  {
-    "asin": "B0H3V1Y6VL",
-    "category": "mini-pc",
-    "title": "ACEMAGIC K1 Mini PC con AMD Ryzen 5 7530U (Fino a 4.5 GHz), 16GB RAM 512GB | Mini Computer,AMD Radeon Graphics 2000MHz, BT 5.2/WIFI 6/6C/12T per Ufficio,Studio,Business",
-    "brand": "ACEMAGIC",
-    "model": "ACE-K1",
-    "image": "https://m.media-amazon.com/images/I/31nZ6odxMaL._SL500_.jpg",
-    "price": {
-      "value": 469.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 10,
-      "salesRank": 11947,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "【Supera RYZEN 7】 il processore AMD Ryzen 5 7530U integrato nel K1 Mini PC si basa sull'architettura Zen 3 e offre prestazioni single e multi-core superiori (paragonabile al Ryzen 7 5850U). Gestisce le applicazioni multitasking e complesse con 6 core, 12 thread e 16 MB di cache L3. Con una frequenza di clock di base di 2,0 GHz, il processore raggiunge un turbo clock massimo di 4,5 GHz, consentendo un aumento immediato delle prestazioni per attività improvvise e scenari di carichi elevati.",
-      "【Eccellente grafica integrata】dotata dell'unità grafica AMD Radeon Graphics, offre una frequenza di clock base di 400 MHz, che può raggiungere fino a 2000 MHz in modalità turbo. Supporta video HD a 1080p, giochi leggeri e requisiti di elaborazione grafica essenziali, per soddisfare le esigenze quotidiane di intrattenimento e creative. Le prestazioni non sono eccezionali, ma sicuramente sufficienti.",
-      "【Controllo del consumo energetico】 basato sul processo di produzione FET da 7 nm, consente una maggiore efficienza energetica e una minore generazione di calore. Il TDP standard è di 15 W, il che mostra un eccellente controllo del consumo di energia. Inoltre, il mini computer K1 ha un sistema di raffreddamento intelligente che offre una soluzione di raffreddamento efficiente. Ciò consente al mini PC K1 Ryzen dotato di questo processore di controllare bene lo sviluppo di calore anche durante il funzionamento a lungo termine e di mantenere la stabilità delle prestazioni.",
-      "【Tecnologia intelligente AMD】funzioni di accelerazione AI integrate (come la tecnologia AMD Pro), che ottimizzano la reattività del sistema e l'efficienza energetica; protezione di sicurezza basata su hardware (come il processore Secure Processor), che offre protezione di sicurezza basata su hardware e garantisce la privacy e la sicurezza dei dati; Supporto per la tecnologia AMD SmartShift, che assegna dinamicamente il consumo di potenza di CPU e GPU per un perfetto equilibrio tra Potenza e durata della batteria a Tecnologia AMD SenseMI che monitora e regola lo stato operativo del processore in tempo reale per garantire che il Mini PC sia sempre in condizioni ottimali durante l'uso.",
-      "【Specifiche della memoria】 Il PC desktop K1 Mini dispone di 16 GB di memoria LPDDR4 integrata (non espandibile), che aumenta efficacemente la larghezza di banda della memoria e accelera il trasferimento dei dati per garantire un'esperienza fluida senza strappi. L'unità SSD M.2 2280 integrata (supporta SATA/NVMe) gestisce facilmente il multitasking e supporta un'espansione di almeno 2 TB SSD, offrendo ampio spazio per grandi quantità di dati e contenuti video di grandi dimensioni."
-    ]
-  },
-  {
-    "asin": "B0HBQ8YLXN",
-    "category": "mini-pc",
-    "title": "ACEMAGIC V1 Mini PC con AMD Ryzen 5 3500U(Migliore di 3200U/3150U) | 16GB DDR4 512GB Mini Desktop Computer W-11 Pro,Wifi 5/BT4.2/4K UHD, per Ufficio,Studio,Business",
-    "brand": "ACEMAGIC",
-    "model": "ACE-V1",
-    "image": "https://m.media-amazon.com/images/I/31bXpp56OUL._SL500_.jpg",
-    "price": {
-      "value": 349,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 11,
-      "salesRank": 11947,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "【NUOVO MINI PC AGGIORNATO】 Il Mini PC ACEMAGIC V1 è dotato di AMD Ryzen 5 3500U di 12a generazione (2.1-3.7 GHz, 4 core, 8 thread, 4 MB di cache L3). Se siete alla ricerca di un PC silenzioso e compatto, il K1 è la soluzione perfetta per le vostre esigenze aziendali, l'intrattenimento audio/video domestico, la navigazione sul Web e il lavoro d'ufficio.",
-      "【Grande capacità di stoccaggio】Il mini computer è dotato di 8GB di RAM DDR4 e di un disco rigido SSD ad alta capacità da 512GB, stabile e veloce nella gestione di file di grandi dimensioni e nell'esecuzione di più programmi contemporaneamente senza rallentamenti.",
-      "【Potente PC di raffreddamento】Questo mini PC desktop è dotato di 1 porta RJ45 Gigabit Ethernet, 2 porte USB 3.2 Gen2 Tipo-A,2 porta USB 2.0 Tipo-A, 1 ingresso CC, 1 HDMI 2.0, 1 DP 1.4b, 1 jack audio da 3,5 mm un'ampia gamma di porte in grado di soddisfare le vostre scelte quotidiane in ufficio. La potente ventola di raffreddamento silenziosa con due prese d'aria impedisce al PC di surriscaldarsi e di ridurre le prestazioni.",
-      "【Risoluzione 4K e monitor a doppio schermo】Il mini PC è dotato di una scheda grafica 4K UHD integrata (4K@60Hz) che supporta la riproduzione di video 4K HD, in modo da poter godere di una festa visiva più chiara con la propria famiglia. 1 porta HDMI, Type-C*1 e 1 porta DP supportano l'uscita a 3 schermo 4K, in modo da poter collegare due monitor e risparmiare tempo e migliorare l'efficienza del lavoro. È ideale per l'intrattenimento visivo domestico, l'home office, ecc.",
-      "【Creare l'estetica della scrivania】Il computer compatto ACEMAGIC consuma solo 15w rispetto al computer desktop, le dimensioni sono solo 10cm*10cm*3.3cm, un ventesimo di un computer desktop, mini e compatto, non occupa spazio, si può usare la staffa VESA per metterlo dietro il monitor, diventa ALL IN ONE, è molto bello. Riduce notevolmente lo spazio sulla scrivania, allontanando i cavi rumorosi e offrendo un ambiente desktop pulito e ordinato."
-    ]
-  },
-  {
-    "asin": "B0HF7LSQ4V",
-    "category": "mini-pc",
-    "title": "ACEMAGIC K1 Mini PC, AMD Ryzen 7330U(4.3GHz,Migliore di N5095/R2544/5300U) | Win 11 Pro Mini Computer 16GB DDR4 RAM 256GB SSD,AMD Radeon Graphics, 4C/8T/BT4.2/WIFI 5/per Ufficio, Studio,Business",
-    "brand": "ACEMAGIC",
-    "model": "ACE-K1",
-    "image": "https://m.media-amazon.com/images/I/31ECXC31K7L._SL500_.jpg",
-    "price": {
-      "value": 359,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 12,
-      "salesRank": 11947,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "Prestazioni potenti,Esperienza Fluida: il processore AMD Ryzen 3 PRO 7330U integrato nel K1 Mini PC si basa sull'architettura Zen 2 e offre prestazioni single e multi-core superiori. Le prestazioni sono migliori di N5095/R2544/5300U.Gestisce le applicazioni multitasking e complesse con 4 core, 8 thread e 8MB di cache L3. Con una frequenza di clock di base di 2.3 GHz, il processore raggiunge un turbo clock massimo di 4.3 GHz, consentendo un aumento immediato delle prestazioni per attività improvvise.",
-      "Specifiche Della Memoria: Il PC desktop K1 Mini supporta un design di memoria a doppio canale con DDR4 fino a 64 GB, che aumenta efficacemente la larghezza di banda della memoria e accelera il trasferimento dei dati per garantire un'esperienza fluida senza strappi. L'unità SSD M.2 2280 integrata (supporta SATA/NVMe) gestisce facilmente il multitasking e supporta un'espansione 4 TB SSD, offrendo ampio spazio per grandi quantità di dati e contenuti video di grandi dimensioni.",
-      "Controllo Del Consumo Energetico: basato sul processo di produzione FET da 7 nm, consente una maggiore efficienza energetica e una minore generazione di calore.Inoltre, il mini computer K1 ha un sistema di raffreddamento intelligente che offre una soluzione di raffreddamento efficiente. Ciò consente al mini PC K1 Ryzen dotato di questo processore di controllare bene lo sviluppo di calore anche durante il funzionamento a lungo termine e di mantenere la stabilità delle prestazioni.",
-      "Eccellente Grafica Integrata: Dotata dell'unità grafica AMD Radeon Graphics,che può raggiungere fino a 1800 MHz in modalità turbo. Supporta video HD a 1080p, giochi leggeri e requisiti di elaborazione grafica essenziali, per soddisfare le esigenze quotidiane di intrattenimento e creative. Le prestazioni non sono eccezionali, ma sicuramente sufficienti.",
-      "Supporta Display 4K a 3 Schermi: Il mini PC ACEMAGIC K1 è dotato di un'interfaccia multifunzionale USB-C, DP 1.4 e HDMI 2.0, che gestisce facilmente tre display 4K a 60 Hz. Che si tratti di analisi dei dati, creazione di contenuti o multitasking intensivo, l'ampio spazio visivo migliora significativamente l'efficienza, offrendo al contempo un'esperienza di intrattenimento domestico coinvolgente e cinematografica."
-    ]
-  },
-  {
-    "asin": "B0GJC1K9HD",
-    "category": "mini-pc",
-    "title": "ACEMAGIC Kron Mini K1 Mini PC, AMD Ryzen 5 7430U (6C/12T, Fino a 4.3 GHz), Mini Computer 16GB RAM 1TB M.2 2280 SSD,AMD Radeon Graphics, BT 5.2/WIFI 6 per Ufficio,Studio,Business",
-    "brand": "ACEMAGIC",
-    "model": "ACEMAGIC-K1 Mini pc",
-    "image": "https://m.media-amazon.com/images/I/414X16r86ML._SL500_.jpg",
-    "price": {
-      "value": 489,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 13,
-      "salesRank": 11947,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "【Supera RYZEN 7】 il processore AMD Ryzen 5 7430U integrato nel K1 Mini PC si basa sull'architettura Zen 3 e offre prestazioni single e multi-core superiori (paragonabile al Ryzen 7 5850U). Con 6 core, 12 thread e 16 MB di cache L3, gestisce multitasking e applicazioni complesse senza sforzo. Con una frequenza base di 2,3 GHz, il processore raggiunge una frequenza Turbo massima di 4,3 GHz, consentendo un aumento immediato delle prestazioni per attività spontanee e scenari ad alto carico.",
-      "【Tecnologie Intellettuali AMD】➊Funzioni integrate di accelerazione dell'IA, che ottimizzano la reattività del sistema e l'efficienza energetica; ➋Protezione di sicurezza basata sull'hardware (come il Secure Processor), che offre protezione di sicurezza basata sull'hardware e garantisce la privacy e la sicurezza dei tuoi dati; ➌Supporto per la tecnologia AMD SmartShift, che assegna dinamicamente il consumo di energia di CPU e GPU per raggiungere un perfetto equilibrio tra prestazioni e durata della batteria; ➍Tecnologia AMD SenseMI, che monitora e adatta in tempo reale lo stato operativo del processore per garantire che il Mini PC sia sempre in condizioni ottimali durante l'utilizzo.",
-      "【Eccellente grafica integrata】 dotata dell'unità grafica AMD Radeon RX Vega 7, offre una frequenza di clock base di 400 MHz, che può raggiungere fino a 1800 MHz in modalità turbo. Supporta video HD 1080p, giochi leggeri e requisiti di elaborazione grafica di base, soddisfando così le esigenze quotidiane di intrattenimento e creatività. Le prestazioni non sono eccezionali, ma sicuramente sufficienti.",
-      "【Specifiche della memoria】Il desktop PC K1 Mini è dotato di 16 GB di memoria LPDDR4., che aumenta efficacemente la larghezza di banda della memoria e accelera il trasferimento dei dati per garantire un'esperienza fluida senza balbuzie.' L'unità SSD M.2 2280 integrata (supporta SATA/NVMe) gestisce facilmente il multitasking e supporta un'espansione di almeno 4 TB SSD, offrendo ampio spazio per grandi quantità di dati e contenuti video di grandi dimensioni.",
-      "【Eccellente grafica integrata】dotata dell'unità grafica AMD Radeon RX Vega 7, offre una frequenza di clock base di 400 MHz, che può raggiungere fino a 1800 MHz in modalità turbo. Supporta video HD 1080p, giochi leggeri e requisiti di elaborazione grafica di base, soddisfando così le esigenze quotidiane di intrattenimento e creatività. Le prestazioni non sono eccezionali, ma sicuramente sufficienti."
-    ]
-  },
-  {
-    "asin": "B0HCYXRMXS",
-    "category": "mini-pc",
-    "title": "ACEMAGIC K1 Mini PC con AMD Ryzen 5 7530U (Fino a 4.5 GHz), 16GB RAM 1 TB | Mini Computer,AMD Radeon Graphics 2000MHz, BT 5.2/WIFI 6/6C/12T per Ufficio,Studio,Business",
-    "brand": "ACEMAGIC",
-    "model": "ACEMAGIC K1 Mini PC AMD Ryzen 5",
-    "image": "https://m.media-amazon.com/images/I/31nI0qvNR1L._SL500_.jpg",
-    "price": {
-      "value": 539,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 14,
-      "salesRank": 11947,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "【Supera RYZEN 7】 il processore AMD Ryzen 5 7530U integrato nel K1 Mini PC si basa sull'architettura Zen 3 e offre prestazioni single e multi-core superiori (paragonabile al Ryzen 7 5850U). Gestisce le applicazioni multitasking e complesse con 6 core, 12 thread e 16 MB di cache L3. Con una frequenza di clock di base di 2,0 GHz, il processore raggiunge un turbo clock massimo di 4,5 GHz, consentendo un aumento immediato delle prestazioni per attività improvvise e scenari di carichi elevati.",
-      "【Eccellente grafica integrata】dotata dell'unità grafica AMD Radeon Graphics, offre una frequenza di clock base di 400 MHz, che può raggiungere fino a 2000 MHz in modalità turbo. Supporta video HD a 1080p, giochi leggeri e requisiti di elaborazione grafica essenziali, per soddisfare le esigenze quotidiane di intrattenimento e creative. Le prestazioni non sono eccezionali, ma sicuramente sufficienti.",
-      "【Controllo del consumo energetico】 basato sul processo di produzione FET da 7 nm, consente una maggiore efficienza energetica e una minore generazione di calore. Il TDP standard è di 15 W, il che mostra un eccellente controllo del consumo di energia. Inoltre, il mini computer K1 ha un sistema di raffreddamento intelligente che offre una soluzione di raffreddamento efficiente. Ciò consente al mini PC K1 Ryzen dotato di questo processore di controllare bene lo sviluppo di calore anche durante il funzionamento a lungo termine e di mantenere la stabilità delle prestazioni.",
-      "【Tecnologia intelligente AMD】funzioni di accelerazione AI integrate (come la tecnologia AMD Pro), che ottimizzano la reattività del sistema e l'efficienza energetica; protezione di sicurezza basata su hardware (come il processore Secure Processor), che offre protezione di sicurezza basata su hardware e garantisce la privacy e la sicurezza dei dati; Supporto per la tecnologia AMD SmartShift, che assegna dinamicamente il consumo di potenza di CPU e GPU per un perfetto equilibrio tra Potenza e durata della batteria a Tecnologia AMD SenseMI che monitora e regola lo stato operativo del processore in tempo reale per garantire che il Mini PC sia sempre in condizioni ottimali durante l'uso.",
-      "【Specifiche della memoria】 Il PC desktop K1 Mini dispone di 16 GB di memoria LPDDR4 integrata (non espandibile), che aumenta efficacemente la larghezza di banda della memoria e accelera il trasferimento dei dati per garantire un'esperienza fluida senza strappi. L'unità SSD M.2 2280 integrata (supporta SATA/NVMe) gestisce facilmente il multitasking e supporta un'espansione di almeno 2 TB SSD, offrendo ampio spazio per grandi quantità di dati e contenuti video di grandi dimensioni."
-    ]
-  },
-  {
-    "asin": "B0DMCRSBNT",
-    "category": "mini-pc",
-    "title": "ACEMAGIC K1 Mini PC Mini Computer per Ufficio,Studio,Business,W-11 Pro/BT 5.2/WIFI 6",
-    "brand": "ACEMAGIC",
-    "model": "K1",
-    "image": "https://m.media-amazon.com/images/I/41MMoEytwmL._SL500_.jpg",
-    "price": {
-      "value": 1099,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 15,
-      "salesRank": 11947,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "il processore AMD Ryzen integrato nel K1 Mini PC si basa sull'architettura Zen 3 e offre prestazioni single e multi-core superiori. Gestisce le applicazioni multitasking e complesse con 6 core, 12 thread e 16 MB di cache L3. Con una frequenza di clock di base di 2,3 GHz, il processore raggiunge un turbo clock massimo di 4,3 GHz, consentendo un aumento immediato delle prestazioni per attività improvvise e scenari di carichi elevati."
-    ]
-  },
-  {
-    "asin": "B0HJQ6Z9XF",
-    "category": "mini-pc",
-    "title": "Getorli GT100 Mini PC AMD Ryzen 5 3501U, 8 GB DDR4, SSD 256 GB, 2 HDMI 4K | Più spazio sulla scrivania per ufficio, smart working e studio; USB-C DisplayPort, LAN Gigabit, Wi-Fi 5 e Bluetooth 4.2",
-    "brand": "Getorli",
-    "model": "GT100",
-    "image": "https://m.media-amazon.com/images/I/41-ew3e4KWL._SL500_.jpg",
-    "price": {
-      "value": 299,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 16,
-      "salesRank": 27546,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "Il tuo ufficio, in formato mini: AMD Ryzen 5 3501U con 4 core, 8 thread e frequenza fino a 3,7 GHz; una base per documenti, email e applicazioni web, dalle attività in ufficio allo smart working",
-      "Due monitor per organizzare il lavoro: due uscite HDMI, ciascuna fino a 4K a 60 Hz con schermi compatibili; tieni aperto un foglio di calcolo su un monitor e consulta i documenti sull’altro",
-      "Applicazioni e file sempre a portata di mano: 8 GB di RAM DDR4 a 2400 MHz e SSD M.2 2280 PCIe da 256 GB; spazio locale per documenti, materiale di studio e foto, con una configurazione dedicata alle attività quotidiane",
-      "La connessione adatta alla tua postazione: Wi-Fi 5 per la rete wireless o Ethernet Gigabit per il collegamento via cavo; Bluetooth 4.2 per abbinare tastiera, mouse o cuffie compatibili",
-      "Porte comode per i tuoi accessori: due USB-A 3.2 Gen 1 frontali per le periferiche; USB-C con trasferimento dati e uscita video DisplayPort, lettore microSD e presa audio da 3,5 mm per completare la postazione"
-    ]
-  },
-  {
-    "asin": "B0HKMVBTF3",
-    "category": "mini-pc",
-    "title": "Getorli GT101 Mini PC Wi-Fi 6, AMD Ryzen 5 3500U, 16 GB RAM SSD NVMe 512 GB | Schermi, accessori e file in una postazione compatta; due HDMI 4K/60 Hz, USB-A a 10 Gbps, due slot M.2 NVMe e Bluetooth 5.3",
-    "brand": "Getorli",
-    "model": "GT101",
-    "image": "https://m.media-amazon.com/images/I/41FOLoG9DZL._SL500_.jpg",
-    "price": {
-      "value": 399,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 17,
-      "salesRank": 27546,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "Tieni il lavoro sotto controllo: due uscite HDMI, ciascuna fino a 4K a 60 Hz con monitor compatibili; affianca documenti, fogli di calcolo e ricerche su due schermi per ridurre i passaggi da una finestra all’altra",
-      "Crea la postazione che preferisci: Wi-Fi 6 per collegarti alla rete e Bluetooth 5.3 per abbinare tastiera, mouse o cuffie compatibili; la porta Ethernet Gigabit offre un’alternativa quando preferisci il collegamento via cavo",
-      "Una configurazione per le attività quotidiane: Ryzen 5 3500U con 4 core, 8 thread e frequenza fino a 3,7 GHz, insieme a 16 GB di RAM DDR4 per programmi da ufficio e applicazioni web; due slot supportano fino a 32 GB di RAM totali",
-      "Organizza oggi, amplia quando serve: SSD NVMe da 512 GB incluso per programmi e documenti; uno slot M.2 2280 e uno M.2 2242 consentono di aggiungere un secondo SSD NVMe compatibile, acquistabile separatamente",
-      "Le unità che usi spesso, subito a portata di mano: due porte USB-A 3.2 Gen 2 frontali per collegare SSD esterni e chiavette USB; velocità fino a 10 Gbps per porta, in base all’unità e al cavo utilizzati"
-    ]
-  },
-  {
-    "asin": "B0HKMSVD58",
-    "category": "mini-pc",
-    "title": "Getorli GT101 Mini PC Wi-Fi 6, AMD Ryzen 5 3500U, 8 GB RAM, SSD NVMe 256 GB | Schermi, accessori e file in una postazione compatta; due HDMI 4K/60 Hz, USB-A a 10 Gbps, due slot M.2 NVMe e Bluetooth 5.3",
-    "brand": "Getorli",
-    "model": "GT101",
-    "image": "https://m.media-amazon.com/images/I/41FOLoG9DZL._SL500_.jpg",
-    "price": {
-      "value": 299,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 18,
-      "salesRank": 27546,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "Tieni il lavoro sotto controllo: due uscite HDMI, ciascuna fino a 4K a 60 Hz con monitor compatibili; affianca documenti, fogli di calcolo e ricerche su due schermi per ridurre i passaggi da una finestra all’altra",
-      "Crea la postazione che preferisci: Wi-Fi 6 per collegarti alla rete e Bluetooth 5.3 per abbinare tastiera, mouse o cuffie compatibili; la porta Ethernet Gigabit offre un’alternativa quando preferisci il collegamento via cavo",
-      "Una configurazione per le attività quotidiane: Ryzen 5 3500U con 4 core, 8 thread e frequenza fino a 3,7 GHz, insieme a 8 GB di RAM DDR4 per programmi da ufficio e applicazioni web; due slot supportano fino a 32 GB di RAM totali",
-      "Organizza oggi, amplia quando serve: SSD NVMe da 256 GB incluso per programmi e documenti; uno slot M.2 2280 e uno M.2 2242 consentono di aggiungere un secondo SSD NVMe compatibile, acquistabile separatamente",
-      "Le unità che usi spesso, subito a portata di mano: due porte USB-A 3.2 Gen 2 frontali per collegare SSD esterni e chiavette USB; velocità fino a 10 Gbps per porta, in base all’unità e al cavo utilizzati"
-    ]
-  },
-  {
-    "asin": "B0HJVD67GY",
-    "category": "mini-pc",
-    "title": "Getorli GT101 Mini PC Ryzen 5 3501U, 8 GB RAM, SSD NVMe 256 GB, Wi-Fi 6 | Per trasferire file ed espandere lo spazio: due slot M.2 NVMe, USB-A a 10 Gbps, due HDMI 4K/60 Hz e Bluetooth 5.3",
-    "brand": "Getorli",
-    "model": "GT101",
-    "image": "https://m.media-amazon.com/images/I/4162bGvRMML._SL500_.jpg",
-    "price": {
-      "value": 299,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 19,
-      "salesRank": 27546,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "SSD esterni subito accessibili: due porte USB-A 3.2 Gen 2 frontali, ciascuna fino a 10 Gbps, per trasferire cartelle di lavoro, foto e backup; la velocità effettiva dipende dall’unità e dal cavo utilizzati",
-      "Spazio che segue i tuoi progetti: SSD NVMe da 256 GB incluso; uno slot M.2 2280 e uno M.2 2242 consentono di aggiungere un secondo SSD NVMe compatibile per ampliare l’archivio; unità aggiuntiva venduta separatamente",
-      "Una base per le applicazioni di ogni giorno: Ryzen 5 3501U con 4 core, 8 thread e frequenza fino a 3,7 GHz, insieme a 8 GB di RAM DDR4 per documenti, fogli di calcolo e app web; memoria espandibile fino a 32 GB totali su due slot",
-      "La rete e gli accessori, come preferisci: Wi-Fi 6 per il collegamento wireless, Ethernet Gigabit per la connessione via cavo e Bluetooth 5.3 per abbinare tastiera, mouse o cuffie compatibili alla tua postazione",
-      "Distribuisci il lavoro su due schermi: due uscite HDMI supportano ciascuna fino a 4K a 60 Hz con monitor compatibili; consulta la posta su uno schermo e tieni aperti i documenti sull’altro"
-    ]
-  },
-  {
-    "asin": "B0HJW9DT6P",
-    "category": "mini-pc",
-    "title": "Getorli GT101 Mini PC Ryzen 5 3501U, 16 GB RAM SSD NVMe 512 GB, Wi-Fi 6 | Per trasferire file ed espandere lo spazio: due slot M.2 NVMe, USB-A a 10 Gbps, due HDMI 4K/60 Hz e Bluetooth 5.3",
-    "brand": "Getorli",
-    "model": "GT101",
-    "image": "https://m.media-amazon.com/images/I/4162bGvRMML._SL500_.jpg",
-    "price": {
-      "value": 399,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 20,
-      "salesRank": 27546,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "SSD esterni subito accessibili: due porte USB-A 3.2 Gen 2 frontali, ciascuna fino a 10 Gbps, per trasferire cartelle di lavoro, foto e backup; la velocità effettiva dipende dall’unità e dal cavo utilizzati",
-      "Spazio che segue i tuoi progetti: SSD NVMe da 512 GB incluso; uno slot M.2 2280 e uno M.2 2242 consentono di aggiungere un secondo SSD NVMe compatibile per ampliare l’archivio; unità aggiuntiva venduta separatamente",
-      "Una base per le applicazioni di ogni giorno: Ryzen 5 3501U con 4 core, 8 thread e frequenza fino a 3,7 GHz, insieme a 16 GB di RAM DDR4 per documenti, fogli di calcolo e app web; memoria espandibile fino a 32 GB totali su due slot",
-      "La rete e gli accessori, come preferisci: Wi-Fi 6 per il collegamento wireless, Ethernet Gigabit per la connessione via cavo e Bluetooth 5.3 per abbinare tastiera, mouse o cuffie compatibili alla tua postazione",
-      "Distribuisci il lavoro su due schermi: due uscite HDMI supportano ciascuna fino a 4K a 60 Hz con monitor compatibili; consulta la posta su uno schermo e tieni aperti i documenti sull’altro"
-    ]
-  },
-  {
-    "asin": "B0BYHRYHRM",
-    "category": "mini-pc",
-    "title": "NiPoGi GK3PLUS Mini PC,Ιntel N5030,W-11 Pro,12GB RAM 256GB SSD | (fino a 3,1GHz),Mini Computer per Ufficio,Casa,Affari,WiFi 5/BT/LAN/HDMI Pantalla Doble 4K@60Hz,10 W per un risparmio totale",
-    "brand": "NiPoGi",
-    "model": "GK3PLUS",
-    "image": "https://m.media-amazon.com/images/I/41d9EbCnxQL._SL500_.jpg",
-    "price": {
-      "value": 239.95,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 21,
-      "salesRank": 3046,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "【Mini PC Ιntel N5030】Il NiPoGi GK3PLUS mini PC viene con W-11 Pro già preinstallato. Monta il processore Intel N5030 (fino a 3,1 GHz, 4 MB di cache, 4 thread), offrendo prestazioni fluide per le attività quotidiane. La grafica Intel UHD 605 gestisce senza problemi tutti i contenuti visivi. Ideale per ufficio, casa o apprendimento scolastico. Design compatto, affidabilità e sistema professionale. Tutto ciò che serve per iniziare, senza sorprese.",
-      "【Memoria Ampliable Flexible】Il NiPoGi GK3PLUS è dotato di 12 GB di RAM e di un SSD M.2 da 256 GB. Dispone inoltre di uno slot M.2 compatibile con SATA e NVMe PCIe, che consente di espandere facilmente la memoria fino a 2 TB. Ciò offre maggiore spazio per archiviare file e progetti, e rende più rapido il passaggio tra le applicazioni, l'apertura di documenti pesanti e lo spostamento di grandi quantità di dati, senza tempi di attesa.Sistema più fluido, operatività continua e affidabile.",
-      "【Dual Pantalla 4K@60Hz: un festín visual】 El NiPoGi GK3PLUS Mini PC, equipado con gráficos Intel UHD 605, te permite disfrutar de hasta dos pantallas 4K a 60 Hz gracias a sus puertos HDMI 2.0, DisplayPort 1.4. Olvídate de las ventanas superpuestas: trabaja, reproduce contenido o desarrolla proyectos creativos con una fluidez impresionante. El GK3PLUS multiplica tu productividad y hace que cada tarea sea más cómoda y eficiente.",
-      "【WiFi+Bluetooth: rápida y estable conexión】El NiPoGi GK3PLUS incluye WiFi 5 de doble banda, ideal para conexiones inalámbricas rápidas y estables.Disfruta de transmisiones fluidas y descargas veloces sin interrupciones.Con Bluetooth 4.2,podrás conectar fácilmente teclados, ratones,auriculares,impresoras y proyectores de forma inalámbrica.Además,es compatible con Wake on LAN,arranque PXE,activación por RTC y encendido automático, ofreciéndote un control total y una experiencia más cómoda.",
-      "【Múltiples Interfaces: Plug & Play】El NiPoGi GK3PLUS está equipado con múltiples interfaces para conectarlo todo sin complicaciones: 1 RJ45 Gigabit Ethernet, 2 USB 3.2 Gen1 Tipo A, 2 USB 2.0 Tipo A, 1 entrada de CC, 2 HDMI 2.0 y 1 conector de audio de 3,5 mm. Con un consumo de energía de tan solo 6 W, ahorra energía y es respetuoso con el medio ambiente.Plug and Play: solo conéctalo y empieza a usarlo. Además, viene con W-11 Pro preinstalado, listo para funcionar desde el primer momento."
-    ]
-  },
-  {
-    "asin": "B0HJBS4Q15",
-    "category": "mini-pc",
-    "title": "Mini PC i5-4260U, 8GB DDR3L, SSD 256GB, Doppia HDMI per Casa e Ufficio | Computer desktop compatto, Wi-Fi 5 e Bluetooth 4.2, LAN Gigabit, USB-C con quattro porte USB 3.0, doppia HDMI e jack audio",
-    "brand": "SUKOTOP",
-    "model": "DR01",
-    "image": "https://m.media-amazon.com/images/I/41ERhQA0eJL._SL500_.jpg",
-    "price": {
-      "value": 165.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 22,
-      "salesRank": 11544,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
-    },
-    "features": [
-      "💻【Salvaspazio】Mini PC i5-4260U con 8GB DDR3L e SSD 256GB per casa, studio o reception. Il formato compatto supporta documenti, e-mail, navigazione web, apprendimento online e multitasking leggero quotidiano.",
-      "💻【Prestazioni】Il mini computer desktop i5-4260U con 8GB DDR3L gestisce testi, fogli di calcolo, web ed e-mail. L'SSD da 256GB conserva ambiente operativo e file comuni, con avvio e accesso ai file reattivi.",
-      "💻【Due Schermi】Micro PC con due HDMI per monitor, TV o proiettori compatibili: documenti, lezioni e presentazioni. Include USB-C per dispositivi compatibili, quattro USB 3.0, LAN Gigabit, jack cuffie e DC.",
-      "💻【Porte】Questo PC compatto offre quattro USB 3.0 per tastiera, mouse, stampante o memoria, riducendo i cambi. LAN Gigabit per rete cablata stabile, jack cuffie per audio compatibile e DC per l'alimentazione.",
-      "💻【Wireless】Il computer desktop compatto offre Wi-Fi 5 e Bluetooth 4.2 per tastiere, mouse o audio compatibili. Per home office, studenti, reception, documenti digitali e attività aziendali leggere quotidiane."
     ]
   },
   {
@@ -599,14 +198,14 @@
     "price": {
       "value": 459.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 23,
+      "reviewSortRank": 11,
       "salesRank": 1399,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
+      "checkedAt": "2026-12-30T11:07:35.466Z"
     },
     "features": [
       "✅【Ryzen 7 6800H + Radeon 680M: Potenza Reale per Ogni Attività】Il processore AMD Ryzen 7 6800H (8 core, 16 thread, fino a 4.7GHz) abbinato alla GPU AMD Radeon 680M rende questo mini PC capace di gestire multitasking pesante, smart working, programmazione, fogli di calcolo complessi e gaming leggero/indie senza rallentamenti — ben oltre quanto offre un mini PC con processore entry-level.",
@@ -617,30 +216,111 @@
     ]
   },
   {
-    "asin": "B0DMSH27CZ",
+    "asin": "B0BYHRYHRM",
     "category": "mini-pc",
-    "title": "GMKtec Mini PC Ryzen 5 3500U (Supera 4300U/N150/N95), 16 GB di RAM e 256 GB SSD M.2, Mini Computer Desktop con LAN 2,5G, Triplo Schermo 4K (HDMI/DP/Type C), Micro PC per Ufficio e Gaming",
-    "brand": "GMKtec",
-    "model": "G10",
-    "image": "https://m.media-amazon.com/images/I/41xhqazCtaL._SL500_.jpg",
+    "title": "NiPoGi GK3PLUS Mini PC,Ιntel N5030,W-11 Pro,12GB RAM 256GB SSD | (fino a 3,1GHz),Mini Computer per Ufficio,Casa,Affari,WiFi 5/BT/LAN/HDMI Pantalla Doble 4K@60Hz,10 W per un risparmio totale",
+    "brand": "NiPoGi",
+    "model": "GK3PLUS",
+    "image": "https://m.media-amazon.com/images/I/41d9EbCnxQL._SL500_.jpg",
     "price": {
-      "value": 309.96,
+      "value": 239.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 24,
-      "salesRank": 2524,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
+      "reviewSortRank": 10,
+      "salesRank": 3046,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
     },
     "features": [
-      "[MINI PC UFFICIO E GAMING LEGGERO – GMKtec Nucbox G10] La serie GMKtec Nucbox G10 è equipaggiata con il Ryzen 5 3500U, un processore mobile x64 quad-core con prestazioni medie. Questo processore si basa sull'architettura Zen+ di AMD e viene fabbricato con tecnologia a 12 nm. Il 3500U opera a una frequenza base di 2,1 GHz con un TDP di 15 W e una frequenza di Boost fino a 3,7 GHz. Questo APU supporta fino a 32 GB di memoria DDR4-2400 in doppio canale e integra grafica Radeon Vega 8 che funziona fino a 1,2 GHz. Un aumento del 35% nelle prestazioni rispetto ai chip Intel N-Series N150/N100/N97/N95 simili.",
-      "CONFRONTO RYZEN 5 3500U vs RYZEN 3 4300U – Perché scegliere Ryzen 5 3500U: Migliori prestazioni multi-thread: Più thread, più adatto al multitasking e alle applicazioni impegnative. Grafica migliore: Con Vega 8, è superiore per il gaming occasionale, la riproduzione video e le attività intensive sulla GPU. Prestazioni complessive più elevate: Frequenza boost più alta e migliore capacità di gestire diversi carichi di lavoro, dal gaming leggero alle attività di produttività. Pertanto, se cerchi un processore più equilibrato con forti capacità di multitasking e migliori prestazioni grafiche, il Ryzen 5 3500U è la scelta più chiara.",
-      "[16 GB DDR4 DUAL CHANNEL + 256 GB SSD] Il mini PC Nucbox G10 viene fornito con 16 GB di RAM SO-DIMM DDR4 in doppio canale (2x8 GB) e un SSD da 256 GB. Supporta un'espansione della memoria fino a 64 GB. Con due slot M.2 2280 PCIe 3.0, consente di espandere lo spazio di archiviazione fino a 16 TB (2x8 TB). (Gli aggiornamenti non sono inclusi). Questo modello supporta un TDP configurabile da 12 W (basso) a 35 W (alto).",
-      "[RETE ETHERNET 2,5 GbE – VELOCITÀ RAPIDA] Goditi velocità di trasmissione dati fino a 2500 Mbps senza preoccuparti di ritardi. Ideale per lavorare, giocare e navigare su Internet. Perfetto per Untangle, PfSense o come PC server per ufficio.",
-      "[MINI COMPUTER DESKTOP CON TRIPLE SCHERMO] Il Nucbox G10 integra una GPU AMD Radeon Vega 8 1200 MHz per una potente elaborazione grafica, in grado di gestire facilmente l'editing video, la riproduzione o il gaming leggero. Può connettersi contemporaneamente a 3 schermi tramite HDMI 2.1 TMDS/DPv1.4/Type-C."
+      "【Mini PC Ιntel N5030】Il NiPoGi GK3PLUS mini PC viene con W-11 Pro già preinstallato. Monta il processore Intel N5030 (fino a 3,1 GHz, 4 MB di cache, 4 thread), offrendo prestazioni fluide per le attività quotidiane. La grafica Intel UHD 605 gestisce senza problemi tutti i contenuti visivi. Ideale per ufficio, casa o apprendimento scolastico. Design compatto, affidabilità e sistema professionale. Tutto ciò che serve per iniziare, senza sorprese.",
+      "【Memoria Ampliable Flexible】Il NiPoGi GK3PLUS è dotato di 12 GB di RAM e di un SSD M.2 da 256 GB. Dispone inoltre di uno slot M.2 compatibile con SATA e NVMe PCIe, che consente di espandere facilmente la memoria fino a 2 TB. Ciò offre maggiore spazio per archiviare file e progetti, e rende più rapido il passaggio tra le applicazioni, l'apertura di documenti pesanti e lo spostamento di grandi quantità di dati, senza tempi di attesa.Sistema più fluido, operatività continua e affidabile.",
+      "【Dual Pantalla 4K@60Hz: un festín visual】 El NiPoGi GK3PLUS Mini PC, equipado con gráficos Intel UHD 605, te permite disfrutar de hasta dos pantallas 4K a 60 Hz gracias a sus puertos HDMI 2.0, DisplayPort 1.4. Olvídate de las ventanas superpuestas: trabaja, reproduce contenido o desarrolla proyectos creativos con una fluidez impresionante. El GK3PLUS multiplica tu productividad y hace que cada tarea sea más cómoda y eficiente.",
+      "【WiFi+Bluetooth: rápida y estable conexión】El NiPoGi GK3PLUS incluye WiFi 5 de doble banda, ideal para conexiones inalámbricas rápidas y estables.Disfruta de transmisiones fluidas y descargas veloces sin interrupciones.Con Bluetooth 4.2,podrás conectar fácilmente teclados, ratones,auriculares,impresoras y proyectores de forma inalámbrica.Además,es compatible con Wake on LAN,arranque PXE,activación por RTC y encendido automático, ofreciéndote un control total y una experiencia más cómoda.",
+      "【Múltiples Interfaces: Plug & Play】El NiPoGi GK3PLUS está equipado con múltiples interfaces para conectarlo todo sin complicaciones: 1 RJ45 Gigabit Ethernet, 2 USB 3.2 Gen1 Tipo A, 2 USB 2.0 Tipo A, 1 entrada de CC, 2 HDMI 2.0 y 1 conector de audio de 3,5 mm. Con un consumo de energía de tan solo 6 W, ahorra energía y es respetuoso con el medio ambiente.Plug and Play: solo conéctalo y empieza a usarlo. Además, viene con W-11 Pro preinstalado, listo para funcionar desde el primer momento."
+    ]
+  },
+  {
+    "asin": "B0DDKZW186",
+    "category": "mini-pc",
+    "title": "MINIX NEO Z300-0dB Fanless Mini PC Intel i3-N300, 16GB DDR4 512GB PCIe SSD | Doppio display 4K a 60 Hz, LAN 2,5 G, montaggio VESA, HDMI, USB C, micro computer desktop per lavoro, casa, ufficio",
+    "brand": "MINIX",
+    "model": "NEO Z300-0dB (512GB)",
+    "image": "https://m.media-amazon.com/images/I/41cGmwMYBsL._SL500_.jpg",
+    "price": {
+      "value": 549,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 38097,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
+    },
+    "features": [
+      "Affidabile 24/7 Operazione: Engineered for continue 24/7 operation, this mini PC Windows 11 Pro device maintains top performance under heavy loads, ensuring consistent and reliable computing without any performance drops",
+      "Protezione antistatica durevole: il design antistatico di questo piccolo PC protegge il sistema dalle interferenze elettromagnetiche, prolungando la vita dell'hardware e garantendo prestazioni stabili e di lunga durata nei tuoi mini computer",
+      "Multitasking efficace: l'architettura multi-core di questo mini computer desktop supporta un multitasking efficiente, consentendo un funzionamento regolare di varie applicazioni, sia per lavoro d'ufficio, navigazione web o attività multimediali",
+      "Prestazioni efficienti: NEO Z300-0dB Alimentato dal processore octa-core Intel Alder Lake-N N300 e dalla scheda grafica Intel UHD, questo mini PC N300 garantisce una gestione rapida e fluida delle attività quotidiane in ufficio e della navigazione web, come un mini computer desktop compatto",
+      "Design ad alta efficienza energetica: costruito pensando all'efficienza energetica, questo mini PC N300 riduce il consumo energetico, riducendo i costi operativi pur offrendo elaborazioni ad alte prestazioni in un mini computer desktop compatto per l'uso quotidiano"
+    ]
+  },
+  {
+    "asin": "B0DT8T1WY2",
+    "category": "mini-pc",
+    "title": "ACEMAGIC K1 Mini PC con AMD Ryzen 5 7430U(Fino a 4.3GHz)16GB DDR4 512GB SSD | (bis zu 4TB) Mini Computer per Ufficio,Studio,Business,AMD Radeon Graphics 1800MHz, W-11 Pro/BT 5.2/WIFI 6",
+    "brand": "ACEMAGIC",
+    "model": "ACEMAGIC AMD Ryzen 5",
+    "image": "https://m.media-amazon.com/images/I/310SSzgWg+L._SL500_.jpg",
+    "price": {
+      "value": 449,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 11947,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
+    },
+    "features": [
+      "【Supera RYZEN 7】 il processore AMD Ryzen 5 7430U integrato nel K1 Mini PC si basa sull'architettura Zen 3 e offre prestazioni single e multi-core superiori (paragonabile al Ryzen 7 5850U). Gestisce le applicazioni multitasking e complesse con 6 core, 12 thread e 16 MB di cache L3. Con una frequenza di clock di base di 2,3 GHz, il processore raggiunge un turbo clock massimo di 4,3 GHz, consentendo un aumento immediato delle prestazioni per attività improvvise e scenari di carichi elevati.",
+      "【Eccellente grafica integrata】dotata dell'unità grafica AMD Radeon RX Vega 7, offre una frequenza di clock base di 400 MHz, che può raggiungere fino a 1800 MHz in modalità turbo. Supporta video HD a 1080p, giochi leggeri e requisiti di elaborazione grafica essenziali, per soddisfare le esigenze quotidiane di intrattenimento e creative. Le prestazioni non sono eccezionali, ma sicuramente sufficienti.",
+      "【Controllo del consumo energetico】 basato sul processo di produzione FET da 7 nm, consente una maggiore efficienza energetica e una minore generazione di calore. Il TDP standard è di 15 W, il che mostra un eccellente controllo del consumo di energia. Inoltre, il mini computer K1 ha un sistema di raffreddamento intelligente che offre una soluzione di raffreddamento efficiente. Ciò consente al mini PC K1 Ryzen dotato di questo processore di controllare bene lo sviluppo di calore anche durante il funzionamento a lungo termine e di mantenere la stabilità delle prestazioni.",
+      "【Tecnologia intelligente AMD】funzioni di accelerazione AI integrate (come la tecnologia AMD Pro), che ottimizzano la reattività del sistema e l'efficienza energetica; protezione di sicurezza basata su hardware (come il processore Secure Processor), che offre protezione di sicurezza basata su hardware e garantisce la privacy e la sicurezza dei dati; Supporto per la tecnologia AMD SmartShift, che assegna dinamicamente il consumo di potenza di CPU e GPU per un perfetto equilibrio tra Potenza e durata della batteria a Tecnologia AMD SenseMI che monitora e regola lo stato operativo del processore in tempo reale per garantire che il Mini PC sia sempre in condizioni ottimali durante l'uso.",
+      "【Specifiche della memoria】 Il PC desktop K1 Mini dispone di 16 GB di memoria DDR4 integrata (Espandibile fino a 64 GB), che aumenta efficacemente la larghezza di banda della memoria e accelera il trasferimento dei dati per garantire un'esperienza fluida senza strappi. L'unità SSD M.2 2280 integrata (supporta SATA/NVMe) gestisce facilmente il multitasking e supporta un'espansione di almeno 2 TB SSD, offrendo ampio spazio per grandi quantità di dati e contenuti video di grandi dimensioni."
+    ]
+  },
+  {
+    "asin": "B0HJBS4Q15",
+    "category": "mini-pc",
+    "title": "Mini PC i5-4260U, 8GB DDR3L, SSD 256GB, Doppia HDMI per Casa e Ufficio | Computer desktop compatto, Wi-Fi 5 e Bluetooth 4.2, LAN Gigabit, USB-C con quattro porte USB 3.0, doppia HDMI e jack audio",
+    "brand": "SUKOTOP",
+    "model": "DR01",
+    "image": "https://m.media-amazon.com/images/I/41ERhQA0eJL._SL500_.jpg",
+    "price": {
+      "value": 165.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 11544,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
+    },
+    "features": [
+      "💻【Salvaspazio】Mini PC i5-4260U con 8GB DDR3L e SSD 256GB per casa, studio o reception. Il formato compatto supporta documenti, e-mail, navigazione web, apprendimento online e multitasking leggero quotidiano.",
+      "💻【Prestazioni】Il mini computer desktop i5-4260U con 8GB DDR3L gestisce testi, fogli di calcolo, web ed e-mail. L'SSD da 256GB conserva ambiente operativo e file comuni, con avvio e accesso ai file reattivi.",
+      "💻【Due Schermi】Micro PC con due HDMI per monitor, TV o proiettori compatibili: documenti, lezioni e presentazioni. Include USB-C per dispositivi compatibili, quattro USB 3.0, LAN Gigabit, jack cuffie e DC.",
+      "💻【Porte】Questo PC compatto offre quattro USB 3.0 per tastiera, mouse, stampante o memoria, riducendo i cambi. LAN Gigabit per rete cablata stabile, jack cuffie per audio compatibile e DC per l'alimentazione.",
+      "💻【Wireless】Il computer desktop compatto offre Wi-Fi 5 e Bluetooth 4.2 per tastiere, mouse o audio compatibili. Per home office, studenti, reception, documenti digitali e attività aziendali leggere quotidiane."
     ]
   },
   {
@@ -653,14 +333,14 @@
     "price": {
       "value": 339.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:00:14.778Z",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 25,
+      "reviewSortRank": 13,
       "salesRank": 2525,
-      "checkedAt": "2026-12-30T11:00:14.778Z"
+      "checkedAt": "2026-12-30T11:07:35.466Z"
     },
     "features": [
       "【PRESTAZIONI POTENTI DELL’ΑΜD 5400U PER UN FUNZIONAMENTO FLUIDO IN MOLTEPLICI SCENARI UFFICIALI E COMMERCIALI 】Dotato del processore ΑΜD 5400U con 8 MB di cache L3 ad alta velocità, raggiunge una frequenza turbo massima di 4,0 GHz su singolo core, garantendo risposte più veloci e cambi di attività fluidi. Progettato per l’uso aziendale e per la proiezione pubblicitaria nei negozi, gestisce senza sforzo riunioni online, riproduzione video in alta definizione e l’esecuzione simultanea di più software in background. Combina calcoli efficienti e stabilità a lungo termine, soddisfacendo le esigenze di utilizzo giornaliero sia domestico che commerciale leggero.",
@@ -668,6 +348,87 @@
       "【DESIDERI UN MINI PC ADATTO SIA AL LAVORO CHE ALL’INTRATTENIMENTO? 】È equipaggiato con scheda grafica ΑΜD Radeon a 8 core (1600 MHz), che offre straordinarie visualizzazioni 4K@60Hz. Supporta fino a 3 monitor (HDMI2.0 + DP1.4 + Type‑C) per svolgere più attività contemporaneamente e passare facilmente da una sessione di lavoro all’altra. Il sistema di raffreddamento da 28 W con ventola silenziosa e doppia uscita d’aria mantiene il dispositivo fresco e silenzioso anche durante sessioni di lavoro prolungate, senza rumori fastidiosi che disturbino la tua concentrazione.",
       "【RESTA CONNESSO OVUNQUE TI TROVI!】 Il WiFi 5 dual‑band garantisce una connessione wireless stabile e veloce: scarica file di grandi dimensioni o partecipa a videochiamate senza buffering. Il Bluetooth 4.2 consente l’abbinamento senza problemi con mouse, tastiere, cuffie o stampanti wireless, per una scrivania più ordinata. Dispone di tutte le porte necessarie: Type‑C, HDMI2.0, DP1.4, porta LAN RJ45, jack audio, porta DC e 4 porte Type‑A. Connetti monitor esterni, dischi rigidi, proiettori o altoparlanti in pochi secondi, senza bisogno di adattatori.",
       "【POCO SPAZIO SULLA SCRIVANIA?】Il modello P1 misura soltanto 12,8 × 12,8 × 5,1 cm: può essere collocato su uno scaffale o dietro il monitor ed è compatibile con supporto VESA, per creare un ambiente di lavoro pulito e ordinato. Compatto e facilmente trasportabile, è perfetto per allestire un ufficio domestico, un centro multimediale o una postazione scolastica. Il mini PC NiPoGi P1 riunisce potenza, capacità di espansione e portabilità, rendendolo la scelta ideale per lavoratori domestici, studenti, creatori di contenuti e giocatori occasionali."
+    ]
+  },
+  {
+    "asin": "B0DMSH27CZ",
+    "category": "mini-pc",
+    "title": "GMKtec Mini PC Ryzen 5 3500U (Supera 4300U/N150/N95), 16 GB di RAM e 256 GB SSD M.2, Mini Computer Desktop con LAN 2,5G, Triplo Schermo 4K (HDMI/DP/Type C), Micro PC per Ufficio e Gaming",
+    "brand": "GMKtec",
+    "model": "G10",
+    "image": "https://m.media-amazon.com/images/I/41xhqazCtaL._SL500_.jpg",
+    "price": {
+      "value": 309.96,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 2524,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
+    },
+    "features": [
+      "[MINI PC UFFICIO E GAMING LEGGERO – GMKtec Nucbox G10] La serie GMKtec Nucbox G10 è equipaggiata con il Ryzen 5 3500U, un processore mobile x64 quad-core con prestazioni medie. Questo processore si basa sull'architettura Zen+ di AMD e viene fabbricato con tecnologia a 12 nm. Il 3500U opera a una frequenza base di 2,1 GHz con un TDP di 15 W e una frequenza di Boost fino a 3,7 GHz. Questo APU supporta fino a 32 GB di memoria DDR4-2400 in doppio canale e integra grafica Radeon Vega 8 che funziona fino a 1,2 GHz. Un aumento del 35% nelle prestazioni rispetto ai chip Intel N-Series N150/N100/N97/N95 simili.",
+      "CONFRONTO RYZEN 5 3500U vs RYZEN 3 4300U – Perché scegliere Ryzen 5 3500U: Migliori prestazioni multi-thread: Più thread, più adatto al multitasking e alle applicazioni impegnative. Grafica migliore: Con Vega 8, è superiore per il gaming occasionale, la riproduzione video e le attività intensive sulla GPU. Prestazioni complessive più elevate: Frequenza boost più alta e migliore capacità di gestire diversi carichi di lavoro, dal gaming leggero alle attività di produttività. Pertanto, se cerchi un processore più equilibrato con forti capacità di multitasking e migliori prestazioni grafiche, il Ryzen 5 3500U è la scelta più chiara.",
+      "[16 GB DDR4 DUAL CHANNEL + 256 GB SSD] Il mini PC Nucbox G10 viene fornito con 16 GB di RAM SO-DIMM DDR4 in doppio canale (2x8 GB) e un SSD da 256 GB. Supporta un'espansione della memoria fino a 64 GB. Con due slot M.2 2280 PCIe 3.0, consente di espandere lo spazio di archiviazione fino a 16 TB (2x8 TB). (Gli aggiornamenti non sono inclusi). Questo modello supporta un TDP configurabile da 12 W (basso) a 35 W (alto).",
+      "[RETE ETHERNET 2,5 GbE – VELOCITÀ RAPIDA] Goditi velocità di trasmissione dati fino a 2500 Mbps senza preoccuparti di ritardi. Ideale per lavorare, giocare e navigare su Internet. Perfetto per Untangle, PfSense o come PC server per ufficio.",
+      "[MINI COMPUTER DESKTOP CON TRIPLE SCHERMO] Il Nucbox G10 integra una GPU AMD Radeon Vega 8 1200 MHz per una potente elaborazione grafica, in grado di gestire facilmente l'editing video, la riproduzione o il gaming leggero. Può connettersi contemporaneamente a 3 schermi tramite HDMI 2.1 TMDS/DPv1.4/Type-C."
+    ]
+  },
+  {
+    "asin": "B0HJQYMKMF",
+    "category": "mini-pc",
+    "title": "SUKOTOP Mini PC Core i3-4012Y 1,50GHz, RAM 8 GB, SSD 128 GB, desktop | Doppio HDMI per 2 monitor, Wi-Fi 5 e Bluetooth 5 wireless, 4 porte USB 3.0 per i tuoi dispositivi, USB-C e rete Ethernet.",
+    "brand": "SUKOTOP",
+    "model": "DR02",
+    "image": "https://m.media-amazon.com/images/I/3168nOJJICL._SL500_.jpg",
+    "price": {
+      "value": 149.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 11544,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
+    },
+    "features": [
+      "🖥️【Più spazio per scrivere】Un case tradizionale può occupare lo spazio di quaderni e fogli su una scrivania piccola. Questo mini PC, grazie al suo case compatto, si posiziona accanto al monitor, lasciando più superficie per tastiera e documenti. Crea un angolo informatico in una stanza condivisa mantenendo lo spazio per i tuoi lavori su carta.",
+      "🖥️【Mantieni visibili i tuoi riferimenti】Passare continuamente da una finestra all'altra rende difficile il confronto delle informazioni. Questo mini computer gestisce due schermi simultaneamente tramite le sue due porte HDMI. Visualizza una pagina di riferimento su un monitor e il tuo documento sull'altro per leggere, verificare e digitare il testo senza dover nascondere ogni volta la fonte consultata.",
+      "🖥️【Organizza tutto in un unico posto】Gli appunti sparsi sono meno pratici di cartelle con nomi chiari. Questo PC compatto combina un processore Core i3-4012Y a 1,50GHz, RAM DDR3L da 8GB e SSD M.2 da 128GB. Questa configurazione di base è adatta a testi, email e piccole tabelle, offrendo uno spazio locale per una quantità moderata di documenti personali o scolastici.",
+      "🖥️【Evita di scollegare il mouse】Liberare una porta per una chiavetta USB può interrompere la gestione dei file. Questo mini PC dispone di quattro porte USB 3.0 per tastiera, mouse e chiavette compatibili, lasciando comunque una connessione disponibile. Mantieni i tuoi strumenti di input collegati durante la copia di documenti o l'aggiunta di un altro dispositivo compatibile.",
+      "🖥️【Adatta la connessione all'ambiente】Far passare un cavo fino alla scrivania non è sempre pratico. Questo mini computer offre Wi-Fi 5 per reti wireless compatibili e Bluetooth 5 per cuffie o tastiere compatibili. La porta Ethernet permette inoltre di collegare il router via cavo quando questa soluzione è più adatta al tuo spazio di lavoro."
+    ]
+  },
+  {
+    "asin": "B0DLTXRFJ6",
+    "category": "mini-pc",
+    "title": "BOSGAME P4 Plus Dual 2.5G LAN Mini PC da gioco, processore Ryzen 7 5825U (fino a 4,5 GHz), Windows 11 Pro Mini Computer da 16 GB DDR4 RAM, SSD da 512 GB PCIe 3.0, Mini PC da gioco",
+    "brand": "BOSGAME",
+    "model": "P4 Plus",
+    "image": "https://m.media-amazon.com/images/I/41Xe-apAmxL._SL500_.jpg",
+    "price": {
+      "value": 374,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:07:35.466Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "salesRank": 2590,
+      "checkedAt": "2026-12-30T11:07:35.466Z"
+    },
+    "features": [
+      "Ryzen 7 5825U ad alte prestazioni - Mini PC BOSGAME P4 Plus alimentato dal processore Ryzen 7 5825U (8 core, 16 thread, cache da 16 MB, 4,5 GHz). L'architettura Zen 2 fornisce un'elaborazione efficiente del set di istruzioni e una gestione avanzata dell'efficienza energetica, consentendo al processore di funzionare bene in varie attività. Scheda grafica integrata Radeon RX Vega 8 integrata, ha capacità di elaborazione grafica efficienti ed è adatto a varie applicazioni grafiche",
+      "Ampio spazio di archiviazione ed espansione - Il mini PC BOSGAME 5825U è dotato di DDR4 da 16 GB ad alta velocità e SSD M.2 NVMe 2280 PCIe da 512GB. Supporta l'espansione massima di DDR4 da 64 GB e SSD da 2 TB. Memorizza facilmente file video e immagini ad alta risoluzione, è sufficiente per gestire molti giochi leggeri tradizionali, come League of Legends, Dota 2, ecc",
+      "WIFI6E&BT5.2&Dual 2.5G LAN - Il Wi-Fi 6E equipaggiato sul mini PC BOSGAME migliora ulteriormente le prestazioni di connessione in ambienti ad alta densità e può essere utilizzato in spazi di lavoro più grandi o luoghi pubblici. Il Bluetooth 5.2 supporta connessioni di più dispositivi per multitasking e interoperabilità dei dispositivi. Come OpenWRT, DD-WRT, firewall, ecc. Le doppie porte di rete supportano il lavoro in diversi ambienti di rete, disperdendo il traffico di rete e riducendo il carico su una singola interfaccia di rete",
+      "Supporta triplo display 4K UHD - Questo mini PC si collega a tre display contemporaneamente, supporta display ad alta risoluzione 4K, applicazioni di collaborazione multischermo più complesse e altro ancora, senza la necessità di cambiare frequentemente finestra, migliorando notevolmente l'efficienza del lavoro. È preinstallato con il sistema Windows 11 Pro e supporta l'auto-sostituzione con altri sistemi come Ubuntu",
+      "Ventola silenziosa e interfacce ricche: il mini PC BOSGAME 5825U è dotato di 2 porte USB 3.2, 2 porte USB 2.0, 1 porta USB 4.0, 1 porta DP1.4, 1 porta HDMI 2.0, 2 porte Ethernet 2.5G e le interfacce sono sufficientemente ricche per soddisfare le varie esigenze degli utenti. Il sistema di raffreddamento è dotato della più recente tecnologia di raffreddamento, che può ridurre efficacemente la temperatura del dispositivo. E ridurre il rumore del sistema per creare un ambiente operativo silenzioso"
     ]
   }
 ]
