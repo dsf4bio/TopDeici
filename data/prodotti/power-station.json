@@ -1,46 +1,29 @@
 [
   {
-    "asin": "B0DRFZ8C31",
+    "asin": "B0CM6BC72L",
     "category": "power-station",
-    "title": "BLUETTI Elite 200 V2 Centrale Elettrica Portatile con Batt",
-    "brand": "BLUETTI",
-    "image": "https://m.media-amazon.com/images/I/51-34lxNq7L._SL500_.jpg",
+    "title": "AFERIY P010 Power Station 800W Centrale Elettrica Portatile Solare 512Wh | Picco 1600W Ricarica Rapida Generatore Corrente Batteria LiFePO4 Casa Campeggio Viaggio Accumulatore di Energia UPS Emergenze",
+    "brand": "AFERIY",
+    "model": "AF-P180",
+    "image": "https://m.media-amazon.com/images/I/41drWnlNdvL._SL500_.jpg",
     "price": {
-      "value": 1299,
+      "value": 329,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
-    "rating": {
-      "average": 4.8,
-      "count": 252,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Rapporto qualità-prezzo",
-        "Consumi energetici"
-      ],
-      "mixed": [
-        "Durata"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 5534,
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
-      "[Energizza il tuo viaggio] - Con una capacità di 2073,6Wh e un'uscita AC da 2600W (5200W di picco), Elite 200 V2 alimenta fino a 7 dispositivi contemporaneamente. Ultra compatto e ideale per il campeggio, i viaggi in auto e il backup a casa.",
-      "[Durata di vita di 17 anni] - Grazie alle batterie LFP auto-grade con oltre 6000 cicli, Elite 200 V2 ha una durata 12 volte superiore. La protezione multistrato garantisce un funzionamento sicuro anche a temperature estreme.",
-      "[Ricarica rapida] - Dotato di tecnologia TurboBoost e moduli MPPT integrati, questo dispositivo si ricarica fino all'80% in soli 45 minuti con una doppia ricarica CA e CC, massimizzando l'efficienza ovunque ci si trovi.",
-      "[Tutto in uno] - Consuma poca energia e garantisce prestazioni prolungate. L'app aggiornata offre un controllo intuitivo e informazioni sull'alimentazione in tempo reale per garantire un funzionamento regolare.",
-      "[Cosa Ottieni] - BLUETTI Elite 200 V2 Centrale Elettrica Portatile, cavo di ricarica AC, vite di messa a terra, manuale d'uso."
-    ],
-    "priceHistory": [
-      {
-        "value": 1299,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
+      "【Ricarica completa in 1 ora】4 metodi di alimentazione: alimentazione CA (220V-240V, 400W) + pannello solare (200W, 50V, MC4-XT60) simultaneamente, il generatore può essere ricaricato completamente in solo 1 ora; Caricalo solo con l'ingresso CA 400W, ci vorrà solo 1,5 ore; Caricalo con un caricabatteria per auto o solo con il pannello solare. Il controller MPPT è dotato di un sistema che consente di ottenere la massima potenza in tutte le condizioni meteorologiche.",
+      "【Grande capacità e alta sicurezza】 Il generatore elettrico AFERIY con batterie LifePO4 ha una capacità di 512Wh, superiore a quella dei generatori elettrici convenzionali. La presa CA 220-240 V con onda sinusoidale pura offre corrente e tensione stabili. Il BMS è dotato di un sistema che regola automaticamente la tensione e la temperatura appropriate durante l'uso, al fine di evitare sovraccarichi, cortocircuiti, ecc., garantendo così una migliore protezione dei vostri dispositivi.",
+      "【Alta efficienza e ampia compatibilità】 Questo generatore elettrico è dotato di 8 uscite, che consentono di ricaricare fino a 8 dispositivi contemporaneamente. Dimensioni: L27 x L18,8 x H24 cm, peso netto 6,5 kg. In caso di interruzione di corrente, questo generatore elettrico si accende automaticamente in soli 10 millisecondi per garantire il corretto funzionamento dei dispositivi ed evitare qualsiasi interruzione che potrebbe compromettere i dati importanti.",
+      "【Utilizzo per oltre 10 anni】 La durata di funzionamento di questo generatore elettrico è 6 volte superiore a quella degli altri, rendendolo la scelta ideale per le attività all'aperto. Le batterie LifePO4 consentono oltre 3500 cicli di carica e scarica, offrendo una durata di oltre 10 anni. Inoltre, lo schermo LCD consente di visualizzare lo stato di funzionamento. La luce LED ha 3 modalità: continua, lampeggiante, SOS.",
+      "【Contenuto della confezione e garanzia】AFERIY offre una garanzia di 5 anni che può essere estesa gratuitamente fino a 7 anni, oltre a un servizio di assistenza post-vendita a vita. Contenuto della confezione: Generatore elettrico portatile 800W x1, cavo di ricarica CA (standard UE) x1, MC4-XT60 da 60 cm x1, manuale d'uso x1, borsa degli attrezzi x1, custodia protettiva x1. Scheda di garanzia x1."
     ]
   },
   {
@@ -108,40 +91,48 @@
     ]
   },
   {
-    "asin": "B0DFPW2Y2C",
+    "asin": "B0DRFZ8C31",
     "category": "power-station",
-    "title": "EcoFlow Centrale elettrica portatile DELTA 3 Plus, 1024Wh",
-    "brand": "EcoFlow",
-    "image": "https://m.media-amazon.com/images/I/31mG6LFj3WL._SL500_.jpg",
+    "title": "BLUETTI Elite 200 V2 Centrale Elettrica Portatile con Batt",
+    "brand": "BLUETTI",
+    "image": "https://m.media-amazon.com/images/I/51-34lxNq7L._SL500_.jpg",
     "price": {
-      "value": 749,
+      "value": 1299,
       "currency": "EUR",
       "checkedAt": "2026-12-30T11:36:36.357Z",
       "source": "api"
     },
     "rating": {
-      "average": 4.7,
-      "count": 246,
+      "average": 4.8,
+      "count": 252,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Rapporto qualità-prezzo",
+        "Consumi energetici"
+      ],
+      "mixed": [
+        "Durata"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
     "features": [
-      "[Ricarica ultra rapida, 0-100% in 56 minuti] Con un ingresso CA da 1.500 W, raggiunge un livello di carica dell’80% in soli 40 minuti e si ricarica dallo 0 al 100% in 56 minuti. Con la ricarica solare, raggiunge l’80% in 1 ora e il 100% in 70 minuti. L’alternatore da 800 W ricarica DELTA 3 Plus fino all’80% in 1 ora e completamente in 1,3 ore. Utilizzando il generatore intelligente EcoFlow, si ricarica all’80% in 40 minuti e al 100% in 56 minuti. La ricarica ibrida (CA + solare) garantisce la stessa ricarica rapida.",
-      "[Fino a 2.400 W, alimenta il 99% degli elettrodomestici] Grazie alle diverse interfacce di cui è dotata, è in grado di alimentare fino a 11 dispositivi contemporaneamente. Ciò la rende una soluzione ideale per le emergenze. La tecnologia X-Boost permette di supportare senza interruzioni gli apparecchi resistivi con un fabbisogno energetico superiore a 2.400 W.",
-      "[Sistema di gestione intelligente dell’energia] L’app fornisce avvisi di maltempo e interruzioni di corrente previsti nelle successive 12 ore, promemoria per stoccaggio/batteria in esaurimento e una dashboard con dati dettagliati sull’utilizzo. Puoi regolare la velocità di ricarica, impostare programmi di alimentazione e attivare la modalità di risparmio energetico. La modalità avanzata TOU (tempo di utilizzo) calcola automaticamente i possibili risparmi e ottimizza gli orari di carica e scarica.",
-      "[Funzionamento ultra silenzioso e protezione con gruppo di continuità con tempo di commutazione di 10 ms] La tecnologia X-Quiet garantisce livelli di rumorosità bassissimi, pari ad appena 30 dB al di sotto dei 600 W e 40 dB a 1.200 W. Ciò la rende una soluzione perfetta da usare in tenda oppure a casa senza disturbare il riposo notturno. DELTA 3 Plus funge da vero e proprio gruppo di continuità con un tempo di commutazione di 10 ms, offrendo così una soluzione ideale per NAS, server, sistemi POS e backup di importanza critica, dato che impedisce la perdita di dati in caso di arresti improvvisi.",
-      "[Durevole e affidabile per 10 anni] Dotata di celle (LFP) LiFePO4, la power station offre 4.000 cicli prima di scendere a una capacità dell’80%, garantendo una durata del 25% maggiore rispetto agli standard del settore. Il pacco batteria IP65 assicura una tripla protezione: batteria LFP, alloggiamento con grado di protezione IP65 e un sistema di gestione della batteria (BMS) avanzato."
+      "[Energizza il tuo viaggio] - Con una capacità di 2073,6Wh e un'uscita AC da 2600W (5200W di picco), Elite 200 V2 alimenta fino a 7 dispositivi contemporaneamente. Ultra compatto e ideale per il campeggio, i viaggi in auto e il backup a casa.",
+      "[Durata di vita di 17 anni] - Grazie alle batterie LFP auto-grade con oltre 6000 cicli, Elite 200 V2 ha una durata 12 volte superiore. La protezione multistrato garantisce un funzionamento sicuro anche a temperature estreme.",
+      "[Ricarica rapida] - Dotato di tecnologia TurboBoost e moduli MPPT integrati, questo dispositivo si ricarica fino all'80% in soli 45 minuti con una doppia ricarica CA e CC, massimizzando l'efficienza ovunque ci si trovi.",
+      "[Tutto in uno] - Consuma poca energia e garantisce prestazioni prolungate. L'app aggiornata offre un controllo intuitivo e informazioni sull'alimentazione in tempo reale per garantire un funzionamento regolare.",
+      "[Cosa Ottieni] - BLUETTI Elite 200 V2 Centrale Elettrica Portatile, cavo di ricarica AC, vite di messa a terra, manuale d'uso."
     ],
     "priceHistory": [
       {
-        "value": 749,
+        "value": 1299,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ],
-    "listPrice": {
-      "value": 805,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
+    ]
   },
   {
     "asin": "B0GMH5VKNH",
@@ -152,7 +143,7 @@
     "price": {
       "value": 929,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "rating": {
@@ -191,8 +182,71 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 21149,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "salesRank": 21151,
+      "checkedAt": "2026-12-30T12:15:39.825Z"
+    }
+  },
+  {
+    "asin": "B0FX53T2RS",
+    "category": "power-station",
+    "title": "CTOLITY Power Station portatile da 345 Wh, generatore solare da 500 W con modalità UltraFast Batteria, LiFePO4, Power Station Solar con 220 V AC/Car Lighter Port/uscita USB per campeggio all'aperto",
+    "brand": "CTOLITY",
+    "model": "345Wh",
+    "image": "https://m.media-amazon.com/images/I/41vF-ZuqejL._SL500_.jpg",
+    "price": {
+      "value": 199.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 5300,
+      "checkedAt": "2026-12-30T12:15:39.825Z"
+    },
+    "features": [
+      "【Massima Efficienza Solare per un ROI Più Rapido】La AP400 come power station solare offre un tasso di conversione solare significativamente superiore alla concorrenza. Con un potente pannello solare portatile da 100W, l'accumulatore di batteria si carica velocemente. A differenza di molti generatori elettrici per esterni, questa power station portatile utilizza l'energia solare in modo ottimale, trasformandosi in un generatore di corrente solare ad alto rendimento.",
+      "【Amplo Spettro Termico】Come generatore portatile per esterni, mantiene stabilità sia nel freddo invernale che nel calore estivo. Come batteria di emergenza, alimenta anche seminterrati o tetti con fluttuazioni termiche estreme. Il sistema BMS adatto per veicoli protegge l'accumulatore energetico meglio dei semplici generatori, rafforzando il suo valore come power station resistente e affidabile. diventando il compagno ideale per uso domestico e all'aperto.",
+      "【Corrente di Emergenza in Millisecondi】La AP400 come generatore di corrente di emergenza passa in modalità di backup in millisecondi, senza perdita di dati sui computer o interruzioni sui dispositivi medici. L'uscita a onda sinusoidale pura del generatore elettrico con THD inferiore protegge i dispositivi sensibili meglio delle comuni power station. combina mobilità e sicurezza energetica di backup, confermandosi come la tua centrali elettrica portatile indispensabile per situazioni critiche.",
+      "【Protezione Completa】Questa station di carica portatile è equipaggiata con un sistema BMS di alta qualità con 8 funzioni di protezione (sovraccarico, cortocircuito, surriscaldamento, basso voltaggio), molto più completo della protezione base di molti generatori elettrici. La batteria LiFePO4 ha bassa velocità di auto-scarica e alta stabilità termica: questa power station solare supera i standard di sicurezza, trasformandosi in un generatore solare affidabile e duraturo.",
+      "【Inverter Bidirezionale per Uso Multiplo】Il generatore elettrico AP400 supporta la tecnologia di inverter bidirezionale. A differenza dei gruppi eletrogeni di emergenza a basso rendimento, è versatile: accumulo energetico per balcone, approvvigionamento all'aperto e energia di emergenza per veicoli, tutto in uno. Questa power station portatile è il generatore solare portatile perfetto per chi cerca funzionalità, sostenibilità e praticità in un unico prodotto."
+    ]
+  },
+  {
+    "asin": "B0DFPW2Y2C",
+    "category": "power-station",
+    "title": "EcoFlow Centrale elettrica portatile DELTA 3 Plus, 1024Wh",
+    "brand": "EcoFlow",
+    "image": "https://m.media-amazon.com/images/I/31mG6LFj3WL._SL500_.jpg",
+    "price": {
+      "value": 749,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 246,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "features": [
+      "[Ricarica ultra rapida, 0-100% in 56 minuti] Con un ingresso CA da 1.500 W, raggiunge un livello di carica dell’80% in soli 40 minuti e si ricarica dallo 0 al 100% in 56 minuti. Con la ricarica solare, raggiunge l’80% in 1 ora e il 100% in 70 minuti. L’alternatore da 800 W ricarica DELTA 3 Plus fino all’80% in 1 ora e completamente in 1,3 ore. Utilizzando il generatore intelligente EcoFlow, si ricarica all’80% in 40 minuti e al 100% in 56 minuti. La ricarica ibrida (CA + solare) garantisce la stessa ricarica rapida.",
+      "[Fino a 2.400 W, alimenta il 99% degli elettrodomestici] Grazie alle diverse interfacce di cui è dotata, è in grado di alimentare fino a 11 dispositivi contemporaneamente. Ciò la rende una soluzione ideale per le emergenze. La tecnologia X-Boost permette di supportare senza interruzioni gli apparecchi resistivi con un fabbisogno energetico superiore a 2.400 W.",
+      "[Sistema di gestione intelligente dell’energia] L’app fornisce avvisi di maltempo e interruzioni di corrente previsti nelle successive 12 ore, promemoria per stoccaggio/batteria in esaurimento e una dashboard con dati dettagliati sull’utilizzo. Puoi regolare la velocità di ricarica, impostare programmi di alimentazione e attivare la modalità di risparmio energetico. La modalità avanzata TOU (tempo di utilizzo) calcola automaticamente i possibili risparmi e ottimizza gli orari di carica e scarica.",
+      "[Funzionamento ultra silenzioso e protezione con gruppo di continuità con tempo di commutazione di 10 ms] La tecnologia X-Quiet garantisce livelli di rumorosità bassissimi, pari ad appena 30 dB al di sotto dei 600 W e 40 dB a 1.200 W. Ciò la rende una soluzione perfetta da usare in tenda oppure a casa senza disturbare il riposo notturno. DELTA 3 Plus funge da vero e proprio gruppo di continuità con un tempo di commutazione di 10 ms, offrendo così una soluzione ideale per NAS, server, sistemi POS e backup di importanza critica, dato che impedisce la perdita di dati in caso di arresti improvvisi.",
+      "[Durevole e affidabile per 10 anni] Dotata di celle (LFP) LiFePO4, la power station offre 4.000 cicli prima di scendere a una capacità dell’80%, garantendo una durata del 25% maggiore rispetto agli standard del settore. Il pacco batteria IP65 assicura una tripla protezione: batteria LFP, alloggiamento con grado di protezione IP65 e un sistema di gestione della batteria (BMS) avanzato."
+    ],
+    "priceHistory": [
+      {
+        "value": 749,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 805,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },
   {
@@ -234,38 +288,6 @@
     "priceHistory": [
       {
         "value": 699,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
-    "asin": "B0CD1ZYLFP",
-    "category": "power-station",
-    "title": "AFERIY P210 Power Station 2400W Picco 4800W Centrale Elett",
-    "brand": "AFERIY",
-    "image": "https://m.media-amazon.com/images/I/41UT2B2Ic3L._SL500_.jpg",
-    "price": {
-      "value": 729,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.7,
-      "count": 115,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "features": [
-      "[Grande capacità e potenza di picco 4800W] Stazione di energia portatile AFERIY AF-P210 da 2048Wh, potenza AC continua 2400W con picco 4800W. Inverter a pura onda sinusoidale. Potenza di ingresso CA regolabile su 5 livelli (300W-1100W), evita il salto dell’interruttore nelle abitazioni italiane con impianti datati. 13 uscite simultanee, tra cui USB‑C PD 100W, XT60, DC e prese AC, per alimentare frigoriferi, trapani, fornelli a induzione e molti altri dispositivi. Ideale per backup domestico blackout, camper e campeggio.",
-      "[Ricarica ultraveloce in 1,5 ore] 4 modalità di ricarica: ricarica combinata CA 1100W + pannello solare max 500W (MC4‑XT90), carica completa in 1,5 ore. Solo ricarica CA domestica: piena carica in 2 ore. Supporta anche ricarica da presa auto o pannello solare singolo. MPPT integrato per sfruttare al massimo l’energia solare, funzione pass‑through: puoi usare dispositivi durante la ricarica.",
-      "[Funzione UPS <10 ms per emergenze domestiche] In caso di blackout o calo di tensione, passa automaticamente all’alimentazione a batteria in meno di 10 ms. Protege PC, router, frigoriferi e apparecchi medici, evitando perdite dati e interruzioni di servizio. Perfetto per smart working e backup energetico domestico affidabile.",
-      "[Batteria LiFePO4 SuperSafe e BMS avanzato] Batteria LiFePO4, conserva oltre l’85% della capacità originale dopo oltre 4000 cicli di carica/scarica. Sistema BMS protegge da surriscaldamento, basse temperature, sovraccarico e cortocircuito. Funzionamento stabile tra -10°C e 40°C, rumorosità inferiore a 30dB. Ampio display LED e luce SOS a 3 modalità. Peso 22 kg, dimensioni 39,8×28×31,5 cm.",
-      "[APP, certificazioni e garanzia 7 anni] Monitoraggio e programmazione ricarica a tariffa ridotta tramite APP AFERIY. Certificazioni CE, UL, FCC, RoHS, TELEC, UN38.3. Include una garanzia di 7 anni e assistenza tecnica a vita.Contenuto confezione: 1×Stazione AF-P210, cavo CA UE, cavo MC4‑XT90, manuale utente, scheda garanzia. Nota: pannello solare non incluso."
-    ],
-    "priceHistory": [
-      {
-        "value": 729,
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
@@ -314,33 +336,6 @@
     ]
   },
   {
-    "asin": "B0CM6BC72L",
-    "category": "power-station",
-    "title": "AFERIY P010 Power Station 800W Centrale Elettrica Portatile Solare 512Wh | Picco 1600W Ricarica Rapida Generatore Corrente Batteria LiFePO4 Casa Campeggio Viaggio Accumulatore di Energia UPS Emergenze",
-    "brand": "AFERIY",
-    "model": "AF-P180",
-    "image": "https://m.media-amazon.com/images/I/41drWnlNdvL._SL500_.jpg",
-    "price": {
-      "value": 329,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 1,
-      "salesRank": 5534,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
-    },
-    "features": [
-      "【Ricarica completa in 1 ora】4 metodi di alimentazione: alimentazione CA (220V-240V, 400W) + pannello solare (200W, 50V, MC4-XT60) simultaneamente, il generatore può essere ricaricato completamente in solo 1 ora; Caricalo solo con l'ingresso CA 400W, ci vorrà solo 1,5 ore; Caricalo con un caricabatteria per auto o solo con il pannello solare. Il controller MPPT è dotato di un sistema che consente di ottenere la massima potenza in tutte le condizioni meteorologiche.",
-      "【Grande capacità e alta sicurezza】 Il generatore elettrico AFERIY con batterie LifePO4 ha una capacità di 512Wh, superiore a quella dei generatori elettrici convenzionali. La presa CA 220-240 V con onda sinusoidale pura offre corrente e tensione stabili. Il BMS è dotato di un sistema che regola automaticamente la tensione e la temperatura appropriate durante l'uso, al fine di evitare sovraccarichi, cortocircuiti, ecc., garantendo così una migliore protezione dei vostri dispositivi.",
-      "【Alta efficienza e ampia compatibilità】 Questo generatore elettrico è dotato di 8 uscite, che consentono di ricaricare fino a 8 dispositivi contemporaneamente. Dimensioni: L27 x L18,8 x H24 cm, peso netto 6,5 kg. In caso di interruzione di corrente, questo generatore elettrico si accende automaticamente in soli 10 millisecondi per garantire il corretto funzionamento dei dispositivi ed evitare qualsiasi interruzione che potrebbe compromettere i dati importanti.",
-      "【Utilizzo per oltre 10 anni】 La durata di funzionamento di questo generatore elettrico è 6 volte superiore a quella degli altri, rendendolo la scelta ideale per le attività all'aperto. Le batterie LifePO4 consentono oltre 3500 cicli di carica e scarica, offrendo una durata di oltre 10 anni. Inoltre, lo schermo LCD consente di visualizzare lo stato di funzionamento. La luce LED ha 3 modalità: continua, lampeggiante, SOS.",
-      "【Contenuto della confezione e garanzia】AFERIY offre una garanzia di 5 anni che può essere estesa gratuitamente fino a 7 anni, oltre a un servizio di assistenza post-vendita a vita. Contenuto della confezione: Generatore elettrico portatile 800W x1, cavo di ricarica CA (standard UE) x1, MC4-XT60 da 60 cm x1, manuale d'uso x1, borsa degli attrezzi x1, custodia protettiva x1. Scheda di garanzia x1."
-    ]
-  },
-  {
     "asin": "B0FZ9L8P5T",
     "category": "power-station",
     "title": "AFERIY 2800W Centrale Elettrica Portatile Power Station Espandibile 10240Wh | P280 2048Wh Generatore APP Ricarica Rapida Batteria LiFePO4 per Casa Campeggio Viaggio Accumulatore di Energia UPS Emergenze",
@@ -350,14 +345,14 @@
     "price": {
       "value": 869,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 63931,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "POTENZA ESPANDIBILE E GRANDE CAPACITÀ: Questa power station portatile AFERIY P280 è una centrale elettrica portatile con batteria LiFePO4 da 2048Wh e potenza di uscita AC massima 2800W; puoi aggiungere fino a 4 batterie supplementari per trasformarla in un accumulatore di energia portatile con capacità massima 10,24kWh, perfetta come batteria portatile campeggio, batteria da campeggio e batteria campeggio per viaggi, camper e utilizzi domestici di emergenza.",
@@ -365,33 +360,6 @@
       "NUMEROSE USCITE E FUNZIONE UPS ISTANTANEA: La stazione di alimentazione portatile e stazione di energia portatile monta 3 prese AC 220-240V, 4 porte Type-C, 2 porte USB-A, uscite DC5521, porta XT60 e accendisigari auto; la commutazione UPS inferiore a 10ms rende questo accumulatore di corrente portatile indispensabile per router, frigoriferi ed elettrodomestici durante le interruzioni di corrente, inserendosi tra i generatori corrente batteria e generatori solari più funzionali.",
       "STRUTTURA PRATICA, BATTERIA LONGEVA E MASSIMA SICUREZZA: La centrale elettrica portatile pesa 21,6kg con maniglie laterali integrate e vano superiore per riporre cavi; la batteria LiFePO4 garantisce oltre 4000 cicli di ricarica, funzionamento silenzioso e zero emissioni rispetto ai generatori a combustibile; dotata di sistema BMS protettivo e certificazioni PSE/CE/FCC/RoHS, questa stazione energia portatile è sicura per uso interno ed esterno.",
       "GARANZIA ESTESA E CONTROLLO REMOTO TRAMITE APP: Il power station portatile AFERIY prevede una garanzia base di 2 anni ampliabile gratuitamente fino a 7 anni, con servizio post-vendita a vita; tramite app monitori lo stato di carica e regoli la potenza di ricarica AC su 5 livelli; la confezione contiene tutti i cavi base necessari, questo generatore solare e accumulatore di energia è subito pronto per campeggio, gite e situazioni di emergenza domestica."
-    ]
-  },
-  {
-    "asin": "B0FX53T2RS",
-    "category": "power-station",
-    "title": "CTOLITY Power Station portatile da 345 Wh, generatore solare da 500 W con modalità UltraFast Batteria, LiFePO4, Power Station Solar con 220 V AC/Car Lighter Port/uscita USB per campeggio all'aperto",
-    "brand": "CTOLITY",
-    "model": "345Wh",
-    "image": "https://m.media-amazon.com/images/I/41vF-ZuqejL._SL500_.jpg",
-    "price": {
-      "value": 199.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 3,
-      "salesRank": 5300,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
-    },
-    "features": [
-      "【Massima Efficienza Solare per un ROI Più Rapido】La AP400 come power station solare offre un tasso di conversione solare significativamente superiore alla concorrenza. Con un potente pannello solare portatile da 100W, l'accumulatore di batteria si carica velocemente. A differenza di molti generatori elettrici per esterni, questa power station portatile utilizza l'energia solare in modo ottimale, trasformandosi in un generatore di corrente solare ad alto rendimento.",
-      "【Amplo Spettro Termico】Come generatore portatile per esterni, mantiene stabilità sia nel freddo invernale che nel calore estivo. Come batteria di emergenza, alimenta anche seminterrati o tetti con fluttuazioni termiche estreme. Il sistema BMS adatto per veicoli protegge l'accumulatore energetico meglio dei semplici generatori, rafforzando il suo valore come power station resistente e affidabile. diventando il compagno ideale per uso domestico e all'aperto.",
-      "【Corrente di Emergenza in Millisecondi】La AP400 come generatore di corrente di emergenza passa in modalità di backup in millisecondi, senza perdita di dati sui computer o interruzioni sui dispositivi medici. L'uscita a onda sinusoidale pura del generatore elettrico con THD inferiore protegge i dispositivi sensibili meglio delle comuni power station. combina mobilità e sicurezza energetica di backup, confermandosi come la tua centrali elettrica portatile indispensabile per situazioni critiche.",
-      "【Protezione Completa】Questa station di carica portatile è equipaggiata con un sistema BMS di alta qualità con 8 funzioni di protezione (sovraccarico, cortocircuito, surriscaldamento, basso voltaggio), molto più completo della protezione base di molti generatori elettrici. La batteria LiFePO4 ha bassa velocità di auto-scarica e alta stabilità termica: questa power station solare supera i standard di sicurezza, trasformandosi in un generatore solare affidabile e duraturo.",
-      "【Inverter Bidirezionale per Uso Multiplo】Il generatore elettrico AP400 supporta la tecnologia di inverter bidirezionale. A differenza dei gruppi eletrogeni di emergenza a basso rendimento, è versatile: accumulo energetico per balcone, approvvigionamento all'aperto e energia di emergenza per veicoli, tutto in uno. Questa power station portatile è il generatore solare portatile perfetto per chi cerca funzionalità, sostenibilità e praticità in un unico prodotto."
     ]
   },
   {
@@ -404,14 +372,14 @@
     "price": {
       "value": 371.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 326300,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "Alimenta le tue aspettative: dispone di 2 prese AC, 1 porta USB-C PD da 60 W (ingresso/uscita supportata), 1 porta Quick Charge 3.0, 1 porta USB-A e 1 porta DC per auto, 1 porta DC (ingresso/uscita supportata) La centrale elettrica portatile può essere ricaricata e caricata (fino a 7 dispositivi (ad es. Droni, MacBook, fotocamere, ecc.) allo stesso tempo per soddisfare le vostre esigenze in aria Free.",
@@ -431,13 +399,13 @@
     "price": {
       "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "Potente: il generatore solare AFERIY è una stazione di alimentazione portatile da 800 W e un pannello solare pieghevole da 100 W. Può convertire l'energia solare in corrente e quindi caricare i dispositivi multipli in qualsiasi momento. Power station portatile e pannelli solari pieghevoli in uno! Un prodotto ideale per brevi gite in famiglia.",
@@ -457,14 +425,14 @@
     "price": {
       "value": 759.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 133056,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "【Capacità Gigante 2304Wh e Potenza 2500W】 — Il modello SolarPlay Q2402M alimenta il 99% dei tuoi elettrodomestici (macchine del caffè, forni a microonde, asciugacapelli) con una batteria LiFePO4 ultra-resistente. Grazie ai suoi 4000+ cicli di vita e un peso ottimizzato del 23% rispetto alla concorrenza, è il compagno ideale per camper, officine mobili e avventure off-grid di lunga durata.",
@@ -484,14 +452,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 138092,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "【89,6 Wh di enorme capacità】: la centralina portatile ha una capacità totale di 89,6 Wh e offre 3,2 V a 28000 mAh con capacità estremamente elevata, sufficiente per le vostre esigenze di ricarica quotidiane. Compatibile con una presa CA da 230 V, supporta una potenza CA fino a 100 W e può alimentare la maggior parte dei dispositivi ad alte prestazioni come TV, laptop, proiettori, radio e dispositivi CPAP. Carica anche dispositivi USB fino a 100 W, come ad esempio telefoni cellulari, iPad, piccoli ventilatori, mini frigoriferi per auto, tablet, fotocamere, droni, luci a LED e molto altro ancora.",
@@ -511,14 +479,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 142794,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "SUPER POTENZA DA 240W E RICARICA FINO A 6 DISPOSITIVI: Alimenta contemporaneamente fino a 6 dispositivi con una sola stazione da scrivania. La soluzione ideale per eliminare il disordine dei cavi e mantenere laptop, tablet, smartphone e accessori sempre carichi e pronti all'uso in casa o in ufficio.",
@@ -538,14 +506,14 @@
     "price": {
       "value": 372.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 241937,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "Capacità espandibile fino a 999 Wh: onda sinusoidale pura da 1000 W (2000 W) supporta la maggior parte dei laptop, tablet, telefoni, luci, ventilatori, dispositivi medici CPAP, proiettori, TV, mini-frigoriferi, altoparlanti, fotocamere e alcuni cuociriso. L'enorme capacità di 999 Wh pesa solo 7,7 kg, il che lo rende compatto e perfetto per gli elementi essenziali del campeggio estivo, viaggi in auto e altre gite in famiglia."
@@ -561,14 +529,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 523,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "Ricarica Veloce Potente da 45W: Il Power Bank CUKTECH da 20.000mAh offre una rapida uscita da 45W, ricaricando velocemente il tuo iPhone 15 Pro Max, MacBook Air, Samsung Galaxy S24 Ultra, ecc. Perfetto per una ricarica rapida mentre sei in movimento, questo caricatore portatile assicura che i tuoi dispositivi rimangano alimentati durante viaggi, lavoro o situazioni di emergenza.（Peso: 498g，Dimensioni: 16,21 x 7,19 x 2,97 cm）",
@@ -588,14 +556,14 @@
     "price": {
       "value": 172.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 392004,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "Accumulatore di energia portatile (power bank) con luce led",
@@ -613,14 +581,14 @@
     "price": {
       "value": 100.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 273407,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "VELOCE ED EFFICIENTE: la PROTECT Powerbank Extreme 100 ha una capacità di 99,9 Wh (27.000 mAh) ed è quindi un compagno potente e affidabile che non ti lascia mai a piedi.",
@@ -628,6 +596,32 @@
       "ALTA AFFIDABILITÀ: il power bank ricarica con lo standard PD 65W e dispone di un involucro IP66 impermeabile e robusto con ammortizzatori che lo proteggono dai danni in caso di urti o cadute.",
       "MASSIMA SICUREZZA: la più moderna tecnologia di controller e chip protegge in modo affidabile da sovraccarico, sovracorrente, sottotensione, cortocircuito e surriscaldamento.",
       "SEMPRE A PORTATA DI MANO: offre inoltre una pratica torcia LED e un gancio per appenderlo, per un trasporto semplice."
+    ]
+  },
+  {
+    "asin": "B0HG16Z1WY",
+    "category": "power-station",
+    "title": "65W Power Bank 42800mAh Laptop Caricatore Portatile Cavi Integrati USB C | Capacità 42800mAh, ricarica rapida 65W PD, cavi integrati USB-C & Lighting, display a colori, 4 uscite per computer",
+    "brand": "Kruilan",
+    "image": "https://m.media-amazon.com/images/I/41wbQxgkYQL._SL500_.jpg",
+    "price": {
+      "value": 49.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 60965,
+      "checkedAt": "2026-12-30T12:15:39.825Z"
+    },
+    "features": [
+      "1. 【Ricarica Rapida PD 65W Bidirezionale – Potenza Lampo per Laptop】 Grazie all'ultra-velocità Power Delivery da 65W, questo power bank ricarica un MacBook Air, MacBook Pro 14\" o Dell XPS fino al 50% in soli 30 minuti. Con un'elevata potenza di ingresso da 65W tramite la porta Type-C o il cavo integrato, l'enorme batteria si ricarica completamente a velocità record quando collegata a un caricatore da parete PD 65W.",
+      "2. 【Capacità Massima da 42.800 mAh – Riserva d'Energia per Più Giorni】 Con una capacità potenziata di 42.800 mAh, questo carica batterie portatile ad alte prestazioni mantiene tutti i tuoi dispositivi carichi per diversi giorni. È l'accessorio da viaggio indispensabile per lunghi trasferimenti di lavoro, campeggio, smart working all'aperto o improvvise interruzioni di corrente.",
+      "3. 【Doppio Cavo Integrato e Fissaggio Magnetico – Mai Più Grovigli】 Dotato di 2 cavi intrecciati integrati ultra-resistenti (USB-C ad alta velocità e Lighting), offre una compatibilità perfetta sia con dispositivi Android che Apple. L'innovativo supporto magnetico laterale tiene i connettori saldamente in posizione quando non in uso, evitando qualsiasi disordine nella borsa.",
+      "4. 【4 Uscite Contemporanee e Modalità a Bassa Corrente】 Grazie ai 2 cavi integrati (USB-C e Lighting) e alle 2 porte indipendenti (Type-C 65W e USB-A 22.5W), puoi caricare fino a 4 dispositivi contemporaneamente. Un doppio clic attiva la modalità a bassa corrente per ricaricare in totale sicurezza piccoli accessori come AirPods, Apple Watch e cuffie Bluetooth.",
+      "5. 【Schermo Digitale a Colori e Protezione Multilivello】 Il display LCD a colori di nuova generazione mostra chiaramente e in tempo reale la percentuale esatta della batteria, la tensione e lo stato di carica. Un sistema avanzato di chip integrati protegge i tuoi preziosi dispositivi da sovraccarico, sovratensione, sovracorrente, cortocircuito e surriscaldamento."
     ]
   },
   {
@@ -640,14 +634,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 14,
+      "reviewSortRank": 15,
       "salesRank": 25198,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
       "USB-C1 Ricarica Rapida: supporta la ricarica superveloce PD 3.1 da 140W Max per laptop, in 30 minuti avrai un MacBook Pro 16\" al 59%, SteamDeck al 36%, iPhone 15 Pro Max al 68% e Samsung S23 Ultra al 58%. E specificatamente progettati per i dispositivi Samsung compatibili con Super Fast Charging 2.0. Il tuo Galaxy S23 Ultra può raggiungere la batteria completa in meno di 60 minuti.",
@@ -658,29 +652,62 @@
     ]
   },
   {
-    "asin": "B0F9P2B39T",
+    "asin": "B0C2KKSTLP",
     "category": "power-station",
-    "title": "Power Bank 70000mAh 140W, Batteria Esterna Ricarica Rapida PD 3.1 & QC 4.0, Caricabatterie Portatile USB C 4 Porte con Display LED, per PC Portatile, MacBook, Smartphone, Tablet (Nero)",
-    "brand": "Kruilan",
-    "image": "https://m.media-amazon.com/images/I/41AZDMHwtrL._SL500_.jpg",
+    "title": "VIYISI Power Bank 30000mAh, Caricatore Portatile Ricarica Rapida 22,5W | Potente Batteria Portatile USB C con Display LED, 4 Uscite e 3 Ingressi Compatibili con iPhone/Samsung/Xiaomi/iPad, Nero",
+    "brand": "VIYISI",
+    "model": "G3015",
+    "image": "https://m.media-amazon.com/images/I/51K89k5-a+L._SL500_.jpg",
     "price": {
-      "value": 65.99,
+      "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:44:15.287Z",
+      "checkedAt": "2026-12-30T12:15:39.825Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 15,
-      "salesRank": 40004,
-      "checkedAt": "2026-12-30T11:44:15.287Z"
+      "reviewSortRank": 16,
+      "salesRank": 1901,
+      "checkedAt": "2026-12-30T12:15:39.825Z"
     },
     "features": [
-      "[Ricarica Ultra-Rapida 140W & PD 3.1] Scopri la velocità di ricarica di nuova generazione: questo power bank è dotato dei più recenti protocolli PD 3.1 e QC 4.0. Con un'incredibile potenza di uscita di 140W, è in grado di ricaricare un MacBook Pro 16\" dallo 0 all'80% in soli 30 minuti. (Nota: per ricaricare il power bank in modo ottimale, consigliamo di utilizzare un caricatore da parete da 65W o superiore insieme al cavo da 100W in dotazione).",
-      "[4 Uscite & 2 Ingressi - Carica 4 Dispositivi] Dotata di 2 porte USB-C (140W) e 2 porte USB-A (30W), questa stazione di ricarica permette di alimentare fino a 4 dispositivi contemporaneamente senza cali di potenza. Ricarica facilmente 2 PC portatili e 2 smartphone allo stesso tempo. Grazie alla distribuzione intelligente dell'energia, ogni dispositivo viene caricato in modo sicuro ed efficiente. Un cavo di ricarica rapida USB-C da 100W è incluso nella confezione.",
-      "[Capacità Gigantesca da 70.000 mAh] Liberati dalle prese di corrente! Con la sua immensa capacità di 50.000 mAh, questa batteria esterna alimenta i tuoi dispositivi per giorni. Ricarica un iPhone circa 15 volte, uno Steam Deck oltre 10 volte o un MacBook Pro 14\" oltre 8 volte. È la soluzione di backup ideale per lo smart working, i lunghi viaggi, i voli e il campeggio all'aperto.",
-      "[Custodia in Alluminio Premium & Sicurezza Massima] La sicurezza incontra la durabilità: la nostra batteria utilizza celle in polimero di grado automobilistico (EV), conformi ai più severi standard di sicurezza globali. Il robusto guscio in lega di alluminio non offre solo un design elegante, ma garantisce anche un'eccellente dissipazione del calore e resistenza alle cadute. I chip intelligenti integrati proteggono i tuoi dispositivi da sovraccarichi, sovracorrenti e cortocircuiti.",
-      "[Display LED Intelligente & Compatibilità Universale] Non farti mai cogliere impreparato grazie al display digitale LED che mostra con precisione la percentuale di batteria residua in tempo reale. Questo power bank è universalmente compatibile con la maggior parte dei dispositivi USB-C e USB-A, inclusi computer portatili, tablet, smartphone, Switch, droni e molto altro."
+      "✅【30000mAh di Mega Capacità Reale per Massima Autonomia】Le vere celle di marca ad alta capacità da 30000mAh richiedono spazio e comportano un peso di 612g. Questo non è un power bank tascabile ultraleggero, ma una potente riserva di energia! Perfetta per giorni di campeggio all'aperto, festival, escursioni o viaggi in auto. Offre la massima potenza e un'autonomia affidabile quando sei lontano da una presa di corrente.",
+      "✅【Ricarica rapida ed efficiente】Questo caricabatterie portatile supporta vari protocolli di ricarica rapida come PD2.0/PD3.0, QC2.0, Huawei FCP. La potenza di ricarica fino a 22,5W, può caricare il telefono più del 50% in soli 30 minuti, risparmiando tempo di ricarica.",
+      "✅【4 porte di uscita del pacco batteria】Questo power bank a ricarica rapida è abbinato a una porta TYP-C (ingresso e uscita) e a 3 porte USB-A, in modo da poter caricare fino a 4 dispositivi contemporaneamente. Ideale per la ricarica da condividere con gli amici.",
+      "✅【3 opzioni di ricarica】Con le porte di ingresso Micro, USB-C e Lighting, la Powerbank ha 1-2 opzioni in più rispetto a una normale batteria, in modo da poter scegliere il metodo di ricarica più conveniente. Con una corrente di ingresso massima di 18W, il power bank può essere caricato rapidamente. (Si consiglia di utilizzare un adattatore da 18W o superiore per la ricarica).",
+      "✅【Facilità d'uso e display】Grazie all'intuitivo display digitale, è possibile vedere chiaramente quanta energia è rimasta in questo generatore. Il Powerbank ha un design moderno e semplice con una struttura antiscivolo nella parte inferiore."
+    ]
+  },
+  {
+    "asin": "B0CD1ZYLFP",
+    "category": "power-station",
+    "title": "AFERIY P210 Power Station 2400W Picco 4800W Centrale Elett",
+    "brand": "AFERIY",
+    "image": "https://m.media-amazon.com/images/I/41UT2B2Ic3L._SL500_.jpg",
+    "price": {
+      "value": 729,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 115,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "features": [
+      "[Grande capacità e potenza di picco 4800W] Stazione di energia portatile AFERIY AF-P210 da 2048Wh, potenza AC continua 2400W con picco 4800W. Inverter a pura onda sinusoidale. Potenza di ingresso CA regolabile su 5 livelli (300W-1100W), evita il salto dell’interruttore nelle abitazioni italiane con impianti datati. 13 uscite simultanee, tra cui USB‑C PD 100W, XT60, DC e prese AC, per alimentare frigoriferi, trapani, fornelli a induzione e molti altri dispositivi. Ideale per backup domestico blackout, camper e campeggio.",
+      "[Ricarica ultraveloce in 1,5 ore] 4 modalità di ricarica: ricarica combinata CA 1100W + pannello solare max 500W (MC4‑XT90), carica completa in 1,5 ore. Solo ricarica CA domestica: piena carica in 2 ore. Supporta anche ricarica da presa auto o pannello solare singolo. MPPT integrato per sfruttare al massimo l’energia solare, funzione pass‑through: puoi usare dispositivi durante la ricarica.",
+      "[Funzione UPS <10 ms per emergenze domestiche] In caso di blackout o calo di tensione, passa automaticamente all’alimentazione a batteria in meno di 10 ms. Protege PC, router, frigoriferi e apparecchi medici, evitando perdite dati e interruzioni di servizio. Perfetto per smart working e backup energetico domestico affidabile.",
+      "[Batteria LiFePO4 SuperSafe e BMS avanzato] Batteria LiFePO4, conserva oltre l’85% della capacità originale dopo oltre 4000 cicli di carica/scarica. Sistema BMS protegge da surriscaldamento, basse temperature, sovraccarico e cortocircuito. Funzionamento stabile tra -10°C e 40°C, rumorosità inferiore a 30dB. Ampio display LED e luce SOS a 3 modalità. Peso 22 kg, dimensioni 39,8×28×31,5 cm.",
+      "[APP, certificazioni e garanzia 7 anni] Monitoraggio e programmazione ricarica a tariffa ridotta tramite APP AFERIY. Certificazioni CE, UL, FCC, RoHS, TELEC, UN38.3. Include una garanzia di 7 anni e assistenza tecnica a vita.Contenuto confezione: 1×Stazione AF-P210, cavo CA UE, cavo MC4‑XT90, manuale utente, scheda garanzia. Nota: pannello solare non incluso."
+    ],
+    "priceHistory": [
+      {
+        "value": 729,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
     ]
   },
   {

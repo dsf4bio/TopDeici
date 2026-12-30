@@ -1,5 +1,59 @@
 [
   {
+    "asin": "B092DQKKMS",
+    "category": "bollitori-elettrici",
+    "title": "Smeg, Bollitore Elettrico Piccolo KLF05CREU 0,8 L, Filtro Acciaio Inox, Autospegnimento di Sicurezza, Indicatore Livello Acqua, Base Antiscivolo e Avvolgicavo Integrato, Potenza 1400W, Panna",
+    "brand": "Smeg",
+    "model": "KLF05CREU",
+    "image": "https://m.media-amazon.com/images/I/31wO9crjtAL._SL500_.jpg",
+    "price": {
+      "value": 122.2,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 5516,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    },
+    "features": [
+      "CAPACITÀ 0,8 LITRI: Veloce, sicuro, affidabile questo bollitore ha una capacità di 0,8 L (3 tazze), con un corpo in acciaio inox e una pratica base con piedini antiscivolo",
+      "FILTRO ACCIAIO INOX: Il prodotto è dotato di un filtro in acciaio inox per una pulizia duratura nel tempo",
+      "MASSIMA SICUREZZA: Il bollitore è dotato di un sistema di autospegnimento automatico che si attiva al raggiungimento dei 100° di temperatura",
+      "PRATICO UTILIZZO: Il comodo beccuccio di erogazione, il manico con impugnatura ergonomica, l'indicatore del livello dell'acqua e l'avvolgicavo integrato rendono il prodotto pratico e funzionale",
+      "PERFORMANCE E STILE: Con il suo mix di tecnologia e di stile un po’ retro, il bollitore Smeg rende ogni momento speciale scaldando l'acqua in un attimo e in modo preciso ed efficiente"
+    ]
+  },
+  {
+    "asin": "B075FC8ZJ3",
+    "category": "bollitori-elettrici",
+    "title": "Philips Bollitore Elettrico Daily, 1,7 L, Ebollizione rapida, Acciaio Inox | Bollitore acqua elettrico con filtro anticalcare, inox per uso alimentare, coperchio a molla, spia luminosa (HD9350/90)",
+    "brand": "PHILIPS",
+    "model": "HD9350/90",
+    "image": "https://m.media-amazon.com/images/I/31SboQD+oyL._SL500_.jpg",
+    "price": {
+      "value": 28.49,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 56,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    },
+    "features": [
+      "REALIZZATO PER DURARE NEL TEMPO: Dispositivo resistente dotato di resistenza piatta super efficiente per garantire una bollitura rapida",
+      "CAPACITÀ DI 1,7 L: Prepara più di 7 tazze a capacità massima",
+      "DESIGN IN ACCIAIO INOX: Realizzato in resistente acciaio inox spazzolato per un utilizzo affidabile e di lunga durata",
+      "PULIZIA SEMPLICE: Coperchio a molla con ampia apertura per una facile pulizia - Il pulsante di apertura è progettato per evitare il contatto con il vapore",
+      "ELEGANTE SPIA LUMINOSA: la luce blu integrata nell'interruttore si illumina quando il bollitore è in funzione"
+    ]
+  },
+  {
     "asin": "B07ND8MYKY",
     "category": "bollitori-elettrici",
     "title": "Russell Hobbs Bollitore Elettrico Piccolo 1 L Rosso, 2400 W, 24992-70",
@@ -99,7 +153,7 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
       "source": "api"
     },
     "rating": {
@@ -142,8 +196,35 @@
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 217,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
+      "checkedAt": "2026-12-30T12:19:48.514Z"
     }
+  },
+  {
+    "asin": "B0H4GZT915",
+    "category": "bollitori-elettrici",
+    "title": "Tefal Subito KO5S08E0 - Bollitore elettrico, 2400 W, indicatore di una tazza, apertura con una sola mano, filtro anticalcare, capacità 1,7 litri, base girevole a 360°, nero/grigio",
+    "brand": "Tefal",
+    "model": "KO5S08E0",
+    "image": "https://m.media-amazon.com/images/I/310c4bP0hYL._SL500_.jpg",
+    "price": {
+      "value": 58.05,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 300803,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    },
+    "features": [
+      "Indicatore di una tazza: goditi la tua tazza di tè fino a 2 volte più velocemente grazie all'indicatore di una tazza (rispetto all'ebollizione di 600 ml di acqua)",
+      "Apertura con una sola mano: apertura automatica con una mano premendo un pulsante, per un facile riempimento e pulizia",
+      "Design elegante nella tua cucina: i contorni eleganti e moderni del bollitore aggiungono un tocco di stile alla tua mattina",
+      "Filtro rimovibile: il filtro anticalcare del bollitore è facile da rimuovere e facile da pulire, per acqua pulita e tè e caffè dal sapore migliore",
+      "Grande capacità: bollitore con una generosa capacità di 1,7 litri, ideale per preparare fino a 7 tazze"
+    ]
   },
   {
     "asin": "B07G8PJ19P",
@@ -188,6 +269,33 @@
         "value": 29.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B08CXTZF5H",
+    "category": "bollitori-elettrici",
+    "title": "Philips Bollitore Elettrico 3000, 1,7 L, Ebollizione rapida, Nero | Bollitore acqua elettrico con base girevole 360°, indicatore tazze, protezione anti-secco, coperchio a pulsante (HD9318/20)",
+    "brand": "PHILIPS",
+    "model": "Series 3000",
+    "image": "https://m.media-amazon.com/images/I/31GsBJ7RE4L._SL500_.jpg",
+    "price": {
+      "value": 28.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 273,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    },
+    "features": [
+      "GUSTA BEVANDE CALDE PRONTE IN UN MINUTO: La resistenza piatta super efficiente garantisce una bollitura rapida",
+      "CAPACITÀ DI 1,7 L: Prepara più di 7 tazze a capacità massima",
+      "PULIZIA SEMPLICE: Coperchio a molla con ampia apertura per una facile pulizia - Il pulsante di apertura è progettato per evitare il contatto con il vapore",
+      "PRATICO E SENZA FILO: rimuovilo facilmente dalla base girevole a 360° per riempirlo o versare l'acqua in tutta semplicità",
+      "ELEGANTE SPIA LUMINOSA: la luce LED integrata nell'interruttore si illumina quando il bollitore è in funzione"
     ]
   },
   {
@@ -283,6 +391,198 @@
     ]
   },
   {
+    "asin": "B0CJK276VP",
+    "category": "bollitori-elettrici",
+    "title": "Bosch MyMoment bollitore elettrico 1,7 L 3000 W Beige (MYMOMENT DELIGHT KETTLE - CREAM)",
+    "brand": "Bosch",
+    "price": {
+      "value": 49.94,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 633,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31Och4H+BBL._SL500_.jpg",
+    "priceHistory": [
+      {
+        "value": 49.94,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "model": "TWK1M127GB",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    }
+  },
+  {
+    "asin": "B07HM13DMJ",
+    "category": "bollitori-elettrici",
+    "title": "Alessi Plissé - Bollitore Elettrico in Resina Termoplastica, 170 cl, Bianco | Bollitore elettrico disegnato da Michele De Lucchi, per acqua, tè e tisane",
+    "brand": "Alessi",
+    "model": "MDL06 W",
+    "image": "https://m.media-amazon.com/images/I/21l-nzcVMFL._SL500_.jpg",
+    "price": {
+      "value": 99.47,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 63356,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    },
+    "features": [
+      "Bollitore per acqua elettrico con presa europea",
+      "Designer: Michele de Lucchi",
+      "Materiale: resina termoplastica",
+      "Dimensioni e capacità: altezza 29 cm, lunghezza 21 cm, larghezza 16 cm, capacità 170 cl",
+      "Colori disponibili: nero, rosso, grigio e bianco"
+    ]
+  },
+  {
+    "asin": "B0FHDNMGTJ",
+    "category": "bollitori-elettrici",
+    "title": "Quaxwell - Bollitore elettrico con indicatore di temperatura, bianco e oro",
+    "brand": "QUAXWELL",
+    "model": "YK-862T",
+    "image": "https://m.media-amazon.com/images/I/31nc730p0uL._SL500_.jpg",
+    "price": {
+      "value": 278.41,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    },
+    "features": [
+      "Misuratore di temperatura: dispone di un indicatore di temperatura integrato con segni chiari da 7,2 °C a 82,2 °C per un controllo preciso della temperatura dell'acqua",
+      "Design elegante: l'esterno bianco con accenti dorati di alta qualità e manico ad anello crea un look sofisticato per qualsiasi bancone della cucina",
+      "Caratteristiche pratiche: bollitore di grande capacità con manico facile da impugnare e beccuccio progettato per versare in modo controllato e preciso",
+      "CARATTERISTICHE DI SICUREZZA La protezione di spegnimento automatico e la protezione dall'ebollizione garantiscono un funzionamento sicuro durante ogni",
+      "Riscaldamento rapido: il potente elemento riscaldante fa bollire rapidamente l'acqua per tè, caffè o altre bevande calde su richiesta"
+    ]
+  },
+  {
+    "asin": "B0GTV447W6",
+    "category": "bollitori-elettrici",
+    "title": "Cosori Bollitore Elettrico in Acciaio Inox 1,7 Litri, Senza Plastica | Senza plastica a contatto con l’acqua, Tecnologia del Strix, Ebollizione in 3 minuti, Base Girevole a 360°",
+    "brand": "Cosori",
+    "model": "CEK-S152-VEU",
+    "image": "https://m.media-amazon.com/images/I/41ZvIwLxxVL._SL500_.jpg",
+    "price": {
+      "value": 29.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 1751,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    },
+    "features": [
+      "Ogni sorso è sicuro: il beccuccio, il coperchio interno e il filtro sono realizzati in acciaio inox 304. L’assenza di finestre in plastica evita al 100% qualsiasi contaminazione da plastica, garantendo la migliore qualità dell’acqua per un’esperienza di idratazione sana e pura",
+      "Bollitura rapida: riscalda 2 tazze (0,5 litri) fino a portarle a ebollizione in 3 minuti, ideale per tè e caffè.",
+      "Tecnologia Strix: il termostato Strix proveniente dall'UE: offre una protezione di sicurezza e garantisce una maggiore durata.",
+      "Facile da pulire: il coperchio a due stadi (30° & >70°) – il piccolo angolo di apertura protegge dal vapore, l'angolo grande per facilemente pulire",
+      "Facile da usare: il tacche interne per il livello dell'acqua per un riempimento preciso; la luce LED blu si spegne al termine dell'ebollizione."
+    ]
+  },
+  {
+    "asin": "B07KPTB56T",
+    "category": "bollitori-elettrici",
+    "title": "Amazon Basics Bollitore elettrico in vetro, 1.7 l, 2200W, Nero, Argento",
+    "brand": "Amazon Basics",
+    "model": "F-625GS",
+    "image": "https://m.media-amazon.com/images/I/31Z7E7SmbrL._SL500_.jpg",
+    "price": {
+      "value": 25.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 298,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    },
+    "features": [
+      "Bollitore elettrico in vetro e acciaio a riscaldamento rapido, per far bollire l’acqua rapidamente e in modo pratico",
+      "Prepara una tisana, una cioccolata calda, delle zuppe istantanee e altro senza la seccatura di dover scaldare l’acqua sul piano cottura",
+      "La caraffa in vetro con manico che non si scalda si separa facilmente dalla base, per servire senza fili",
+      "Le funzioni di sicurezza includono lo spegnimento automatico, le luci blu di funzionamento e la protezione contro il funzionamento a secco",
+      "Design moderno e compatto che si adatta facilmente a un piano di lavoro, a una mensola o a un armadietto; comprende un vano per avvolgere il cavo"
+    ]
+  },
+  {
+    "asin": "B0G3Y5PWK6",
+    "category": "bollitori-elettrici",
+    "title": "Girmi BL34 Bollitore Elettrico, 2200W, Capacità 1,7 Litri, Caraffa Inox Graduata, Spegnimento Automatico, Base girevole 360°",
+    "brand": "Girmi",
+    "model": "BL34",
+    "image": "https://m.media-amazon.com/images/I/31DiyHZe4FL._SL500_.jpg",
+    "price": {
+      "value": 25.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 1179,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    },
+    "features": [
+      "Potenza 2200W per un'ebollizione rapida: tè, tisane e caffè solubili pronti in pochi minuti, con spegnimento automatico che riduce consumi e sprechi.",
+      "Capacità 1,7L con finestra graduata: caraffa inox capiente e resistente con indicatore di livello per un riempimento rapido e preciso, ideale per l'uso quotidiano.",
+      "Pratico e sicuro: protezione anti-surriscaldamento quanto il bollitore è vuoto e arresto automatico quando l’acqua bolle.",
+      "Comodità a 360°: base con rotazione completa e avvolgicavo integrato, per un utilizzo stabile e ordinato anche negli spazi più piccoli.",
+      "Resistenza nascosta e filtro removibile: per ridurre il calcare e trattenere le impurità, offrendo acqua più pulita e prestazioni costanti nel tempo. Alimentazione: AC 220-240V ~ 50-60 Hz | Dimensioni (mm): 225 x 245 x 145"
+    ]
+  },
+  {
+    "asin": "B08Q3GWBHP",
+    "category": "bollitori-elettrici",
+    "title": "Cosori Bollitore Elettrico in Vetro 1,7 Litri, Senza Plastica, 2200 W | Contatta con l'Acqua Senza Plastica, Filtro Anticalcare in Acciaio Inox, Protezione da Surriscaldamento, Base Girevole a 360°",
+    "brand": "Cosori",
+    "model": "GK151-CO",
+    "image": "https://m.media-amazon.com/images/I/41sm6KoHb9L._SL500_.jpg",
+    "price": {
+      "value": 25.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:19:48.514Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 1751,
+      "checkedAt": "2026-12-30T12:19:48.514Z"
+    },
+    "features": [
+      "Affidabilità COSORI: Oltre 3 milioni di elettrodomestici da cucina venduti in tutto il mondo, a garanzia di qualità e fiducia del marchio.",
+      "Struttura in acciaio inossidabile: Filtro, coperchio interno e fondo sono tutti in acciaio inossidabile per un'acqua potabile sana e sicura.",
+      "Materiali di eccellente qualità: tubo dell'acqua senza BPA, vetro borosilicato ad alta resistenza termica e acciaio inossidabile alimentare 304.",
+      "Indicatore LED: L'indicatore LED blu si accende durante l'ebollizione e si spegne automaticamente al termine, per un utilizzo semplice e intuitivo.",
+      "Design senza fili e facilissimo da usare: Rotazione a 360°, protezione contro il funzionamento a secco e base wireless per massimo comfort."
+    ]
+  },
+  {
     "asin": "B06ZZQMVBK",
     "category": "bollitori-elettrici",
     "title": "Breville BKE700BSS - Bollitore da tè Soft Top elettrico puro, argento",
@@ -312,306 +612,6 @@
         "value": 259.66,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B0CJK276VP",
-    "category": "bollitori-elettrici",
-    "title": "Bosch MyMoment bollitore elettrico 1,7 L 3000 W Beige (MYMOMENT DELIGHT KETTLE - CREAM)",
-    "brand": "Bosch",
-    "price": {
-      "value": 49.94,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.7,
-      "count": 633,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31Och4H+BBL._SL500_.jpg",
-    "priceHistory": [
-      {
-        "value": 49.94,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "model": "TWK1M127GB",
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    }
-  },
-  {
-    "asin": "B0H4GZT915",
-    "category": "bollitori-elettrici",
-    "title": "Tefal Subito KO5S08E0 - Bollitore elettrico, 2400 W, indicatore di una tazza, apertura con una sola mano, filtro anticalcare, capacità 1,7 litri, base girevole a 360°, nero/grigio",
-    "brand": "Tefal",
-    "model": "KO5S08E0",
-    "image": "https://m.media-amazon.com/images/I/310c4bP0hYL._SL500_.jpg",
-    "price": {
-      "value": 58.05,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 1,
-      "salesRank": 300803,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    },
-    "features": [
-      "Indicatore di una tazza: goditi la tua tazza di tè fino a 2 volte più velocemente grazie all'indicatore di una tazza (rispetto all'ebollizione di 600 ml di acqua)",
-      "Apertura con una sola mano: apertura automatica con una mano premendo un pulsante, per un facile riempimento e pulizia",
-      "Design elegante nella tua cucina: i contorni eleganti e moderni del bollitore aggiungono un tocco di stile alla tua mattina",
-      "Filtro rimovibile: il filtro anticalcare del bollitore è facile da rimuovere e facile da pulire, per acqua pulita e tè e caffè dal sapore migliore",
-      "Grande capacità: bollitore con una generosa capacità di 1,7 litri, ideale per preparare fino a 7 tazze"
-    ]
-  },
-  {
-    "asin": "B092DQKKMS",
-    "category": "bollitori-elettrici",
-    "title": "Smeg, Bollitore Elettrico Piccolo KLF05CREU 0,8 L, Filtro Acciaio Inox, Autospegnimento di Sicurezza, Indicatore Livello Acqua, Base Antiscivolo e Avvolgicavo Integrato, Potenza 1400W, Panna",
-    "brand": "Smeg",
-    "model": "KLF05CREU",
-    "image": "https://m.media-amazon.com/images/I/31wO9crjtAL._SL500_.jpg",
-    "price": {
-      "value": 122.2,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 5516,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    },
-    "features": [
-      "CAPACITÀ 0,8 LITRI: Veloce, sicuro, affidabile questo bollitore ha una capacità di 0,8 L (3 tazze), con un corpo in acciaio inox e una pratica base con piedini antiscivolo",
-      "FILTRO ACCIAIO INOX: Il prodotto è dotato di un filtro in acciaio inox per una pulizia duratura nel tempo",
-      "MASSIMA SICUREZZA: Il bollitore è dotato di un sistema di autospegnimento automatico che si attiva al raggiungimento dei 100° di temperatura",
-      "PRATICO UTILIZZO: Il comodo beccuccio di erogazione, il manico con impugnatura ergonomica, l'indicatore del livello dell'acqua e l'avvolgicavo integrato rendono il prodotto pratico e funzionale",
-      "PERFORMANCE E STILE: Con il suo mix di tecnologia e di stile un po’ retro, il bollitore Smeg rende ogni momento speciale scaldando l'acqua in un attimo e in modo preciso ed efficiente"
-    ]
-  },
-  {
-    "asin": "B07HM13DMJ",
-    "category": "bollitori-elettrici",
-    "title": "Alessi Plissé - Bollitore Elettrico in Resina Termoplastica, 170 cl, Bianco | Bollitore elettrico disegnato da Michele De Lucchi, per acqua, tè e tisane",
-    "brand": "Alessi",
-    "model": "MDL06 W",
-    "image": "https://m.media-amazon.com/images/I/21l-nzcVMFL._SL500_.jpg",
-    "price": {
-      "value": 99.47,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 4,
-      "salesRank": 63356,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    },
-    "features": [
-      "Bollitore per acqua elettrico con presa europea",
-      "Designer: Michele de Lucchi",
-      "Materiale: resina termoplastica",
-      "Dimensioni e capacità: altezza 29 cm, lunghezza 21 cm, larghezza 16 cm, capacità 170 cl",
-      "Colori disponibili: nero, rosso, grigio e bianco"
-    ]
-  },
-  {
-    "asin": "B0FHDNMGTJ",
-    "category": "bollitori-elettrici",
-    "title": "Quaxwell - Bollitore elettrico con indicatore di temperatura, bianco e oro",
-    "brand": "QUAXWELL",
-    "model": "YK-862T",
-    "image": "https://m.media-amazon.com/images/I/31nc730p0uL._SL500_.jpg",
-    "price": {
-      "value": 278.41,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    },
-    "features": [
-      "Misuratore di temperatura: dispone di un indicatore di temperatura integrato con segni chiari da 7,2 °C a 82,2 °C per un controllo preciso della temperatura dell'acqua",
-      "Design elegante: l'esterno bianco con accenti dorati di alta qualità e manico ad anello crea un look sofisticato per qualsiasi bancone della cucina",
-      "Caratteristiche pratiche: bollitore di grande capacità con manico facile da impugnare e beccuccio progettato per versare in modo controllato e preciso",
-      "CARATTERISTICHE DI SICUREZZA La protezione di spegnimento automatico e la protezione dall'ebollizione garantiscono un funzionamento sicuro durante ogni",
-      "Riscaldamento rapido: il potente elemento riscaldante fa bollire rapidamente l'acqua per tè, caffè o altre bevande calde su richiesta"
-    ]
-  },
-  {
-    "asin": "B075FC8ZJ3",
-    "category": "bollitori-elettrici",
-    "title": "Philips Bollitore Elettrico Daily, 1,7 L, Ebollizione rapida, Acciaio Inox | Bollitore acqua elettrico con filtro anticalcare, inox per uso alimentare, coperchio a molla, spia luminosa (HD9350/90)",
-    "brand": "PHILIPS",
-    "model": "HD9350/90",
-    "image": "https://m.media-amazon.com/images/I/31SboQD+oyL._SL500_.jpg",
-    "price": {
-      "value": 28.49,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 6,
-      "salesRank": 56,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    },
-    "features": [
-      "REALIZZATO PER DURARE NEL TEMPO: Dispositivo resistente dotato di resistenza piatta super efficiente per garantire una bollitura rapida",
-      "CAPACITÀ DI 1,7 L: Prepara più di 7 tazze a capacità massima",
-      "DESIGN IN ACCIAIO INOX: Realizzato in resistente acciaio inox spazzolato per un utilizzo affidabile e di lunga durata",
-      "PULIZIA SEMPLICE: Coperchio a molla con ampia apertura per una facile pulizia - Il pulsante di apertura è progettato per evitare il contatto con il vapore",
-      "ELEGANTE SPIA LUMINOSA: la luce blu integrata nell'interruttore si illumina quando il bollitore è in funzione"
-    ]
-  },
-  {
-    "asin": "B08CXTZF5H",
-    "category": "bollitori-elettrici",
-    "title": "Philips Bollitore Elettrico 3000, 1,7 L, Ebollizione rapida, Nero | Bollitore acqua elettrico con base girevole 360°, indicatore tazze, protezione anti-secco, coperchio a pulsante (HD9318/20)",
-    "brand": "PHILIPS",
-    "model": "Series 3000",
-    "image": "https://m.media-amazon.com/images/I/31GsBJ7RE4L._SL500_.jpg",
-    "price": {
-      "value": 28.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 7,
-      "salesRank": 273,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    },
-    "features": [
-      "GUSTA BEVANDE CALDE PRONTE IN UN MINUTO: La resistenza piatta super efficiente garantisce una bollitura rapida",
-      "CAPACITÀ DI 1,7 L: Prepara più di 7 tazze a capacità massima",
-      "PULIZIA SEMPLICE: Coperchio a molla con ampia apertura per una facile pulizia - Il pulsante di apertura è progettato per evitare il contatto con il vapore",
-      "PRATICO E SENZA FILO: rimuovilo facilmente dalla base girevole a 360° per riempirlo o versare l'acqua in tutta semplicità",
-      "ELEGANTE SPIA LUMINOSA: la luce LED integrata nell'interruttore si illumina quando il bollitore è in funzione"
-    ]
-  },
-  {
-    "asin": "B0GTV447W6",
-    "category": "bollitori-elettrici",
-    "title": "Cosori Bollitore Elettrico in Acciaio Inox 1,7 Litri, Senza Plastica | Senza plastica a contatto con l’acqua, Tecnologia del Strix, Ebollizione in 3 minuti, Base Girevole a 360°",
-    "brand": "Cosori",
-    "model": "CEK-S152-VEU",
-    "image": "https://m.media-amazon.com/images/I/41ZvIwLxxVL._SL500_.jpg",
-    "price": {
-      "value": 29.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 9,
-      "salesRank": 1751,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    },
-    "features": [
-      "Ogni sorso è sicuro: il beccuccio, il coperchio interno e il filtro sono realizzati in acciaio inox 304. L’assenza di finestre in plastica evita al 100% qualsiasi contaminazione da plastica, garantendo la migliore qualità dell’acqua per un’esperienza di idratazione sana e pura",
-      "Bollitura rapida: riscalda 2 tazze (0,5 litri) fino a portarle a ebollizione in 3 minuti, ideale per tè e caffè.",
-      "Tecnologia Strix: il termostato Strix proveniente dall'UE: offre una protezione di sicurezza e garantisce una maggiore durata.",
-      "Facile da pulire: il coperchio a due stadi (30° & >70°) – il piccolo angolo di apertura protegge dal vapore, l'angolo grande per facilemente pulire",
-      "Facile da usare: il tacche interne per il livello dell'acqua per un riempimento preciso; la luce LED blu si spegne al termine dell'ebollizione."
-    ]
-  },
-  {
-    "asin": "B07KPTB56T",
-    "category": "bollitori-elettrici",
-    "title": "Amazon Basics Bollitore elettrico in vetro, 1.7 l, 2200W, Nero, Argento",
-    "brand": "Amazon Basics",
-    "model": "F-625GS",
-    "image": "https://m.media-amazon.com/images/I/31Z7E7SmbrL._SL500_.jpg",
-    "price": {
-      "value": 25.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 10,
-      "salesRank": 298,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    },
-    "features": [
-      "Bollitore elettrico in vetro e acciaio a riscaldamento rapido, per far bollire l’acqua rapidamente e in modo pratico",
-      "Prepara una tisana, una cioccolata calda, delle zuppe istantanee e altro senza la seccatura di dover scaldare l’acqua sul piano cottura",
-      "La caraffa in vetro con manico che non si scalda si separa facilmente dalla base, per servire senza fili",
-      "Le funzioni di sicurezza includono lo spegnimento automatico, le luci blu di funzionamento e la protezione contro il funzionamento a secco",
-      "Design moderno e compatto che si adatta facilmente a un piano di lavoro, a una mensola o a un armadietto; comprende un vano per avvolgere il cavo"
-    ]
-  },
-  {
-    "asin": "B0G3Y5PWK6",
-    "category": "bollitori-elettrici",
-    "title": "Girmi BL34 Bollitore Elettrico, 2200W, Capacità 1,7 Litri, Caraffa Inox Graduata, Spegnimento Automatico, Base girevole 360°",
-    "brand": "Girmi",
-    "model": "BL34",
-    "image": "https://m.media-amazon.com/images/I/31DiyHZe4FL._SL500_.jpg",
-    "price": {
-      "value": 25.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 11,
-      "salesRank": 1179,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    },
-    "features": [
-      "Potenza 2200W per un'ebollizione rapida: tè, tisane e caffè solubili pronti in pochi minuti, con spegnimento automatico che riduce consumi e sprechi.",
-      "Capacità 1,7L con finestra graduata: caraffa inox capiente e resistente con indicatore di livello per un riempimento rapido e preciso, ideale per l'uso quotidiano.",
-      "Pratico e sicuro: protezione anti-surriscaldamento quanto il bollitore è vuoto e arresto automatico quando l’acqua bolle.",
-      "Comodità a 360°: base con rotazione completa e avvolgicavo integrato, per un utilizzo stabile e ordinato anche negli spazi più piccoli.",
-      "Resistenza nascosta e filtro removibile: per ridurre il calcare e trattenere le impurità, offrendo acqua più pulita e prestazioni costanti nel tempo. Alimentazione: AC 220-240V ~ 50-60 Hz | Dimensioni (mm): 225 x 245 x 145"
-    ]
-  },
-  {
-    "asin": "B08Q3GWBHP",
-    "category": "bollitori-elettrici",
-    "title": "Cosori Bollitore Elettrico in Vetro 1,7 Litri, Senza Plastica, 2200 W | Contatta con l'Acqua Senza Plastica, Filtro Anticalcare in Acciaio Inox, Protezione da Surriscaldamento, Base Girevole a 360°",
-    "brand": "Cosori",
-    "model": "GK151-CO",
-    "image": "https://m.media-amazon.com/images/I/41sm6KoHb9L._SL500_.jpg",
-    "price": {
-      "value": 25.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:48:22.761Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 12,
-      "salesRank": 1751,
-      "checkedAt": "2026-12-30T11:48:22.761Z"
-    },
-    "features": [
-      "Affidabilità COSORI: Oltre 3 milioni di elettrodomestici da cucina venduti in tutto il mondo, a garanzia di qualità e fiducia del marchio.",
-      "Struttura in acciaio inossidabile: Filtro, coperchio interno e fondo sono tutti in acciaio inossidabile per un'acqua potabile sana e sicura.",
-      "Materiali di eccellente qualità: tubo dell'acqua senza BPA, vetro borosilicato ad alta resistenza termica e acciaio inossidabile alimentare 304.",
-      "Indicatore LED: L'indicatore LED blu si accende durante l'ebollizione e si spegne automaticamente al termine, per un utilizzo semplice e intuitivo.",
-      "Design senza fili e facilissimo da usare: Rotazione a 360°, protezione contro il funzionamento a secco e base wireless per massimo comfort."
     ]
   },
   {

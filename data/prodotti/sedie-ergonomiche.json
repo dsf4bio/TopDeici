@@ -1,5 +1,701 @@
 [
   {
+    "asin": "B07C9FHZG8",
+    "category": "sedie-ergonomiche",
+    "title": "Hardware di bulloni originali della sedia della scrivania ergonomica dell'ufficio",
+    "brand": "INDEPENDENT",
+    "image": "https://m.media-amazon.com/images/I/41a+S2jp-HL._SL500_.jpg",
+    "price": {
+      "value": 25.34,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Genuwine"
+    ]
+  },
+  {
+    "asin": "B0FQ599D9N",
+    "category": "sedie-ergonomiche",
+    "title": "SONGMICS Sedia da Studio Girevole, Velluto morbido, Regolabile in Altezza | Sedia ufficio, Velluto morbido, retro in PU lavabile, Camera da Letto, Bianco Crema, Collezione LENNA OBG020WD01",
+    "brand": "SONGMICS",
+    "model": "OBG020WD01",
+    "image": "https://m.media-amazon.com/images/I/31cGyNamGOL._SL500_.jpg",
+    "price": {
+      "value": 85.01,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 9150,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Elegante e versatile: Con il suo aspetto chic e le linee semplici e geometriche, questa sedia girevole aggiungerà un fascino unico alla tua stanza. Puoi usarla per lavoro, studio o trucco",
+      "Compatta: Questa sedia da scrivania compatta e girevole a 360° (60 x 60 cm) è regolabile in altezza di 10 cm e non ha braccioli. Quando non è in uso, puoi far scorrere la sedia sotto la scrivania per risparmiare spazio",
+      "Elevato comfort di seduta: Doppio cuscino ben imbottito (spessore superiore 7 cm), sedile curvo e ampio allevia la pressione sui fianchi; la parte anteriore in tessuto di velluto è traspirante. Tutto offre un elevato comfort di seduta",
+      "Montaggio facile: Fissare il supporto della seduta sotto il sedile con le viti, installare il pistone a gas e le rotelle: la sedia per computer è pronta in pochi passaggi",
+      "Robusta e resistente: Grazie al pistone a gas di alta qualità, alle rotelle premium e alla base stabile, la sedia da scrivania offre una presa forte e può supportare fino a 110 kg"
+    ]
+  },
+  {
+    "asin": "B07TDPZM2K",
+    "category": "sedie-ergonomiche",
+    "title": "Yaheetech Sedia da Ufficio Ergonomica Poltrona con Supporto Lombare Nera | Poggiatesta Braccioli Regolabile Schienale Alto Funzione Dondolo Route Girevole in Rete Traspirante Capacità 150 kg",
+    "brand": "Yaheetech",
+    "model": "FR-5927170820",
+    "image": "https://m.media-amazon.com/images/I/417bqQN37PL._SL500_.jpg",
+    "price": {
+      "value": 89.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 559,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Test di resistenza rigorosi: Questa sedia da ufficio è certificata SGS (SDHL241202405001FT) e conforme agli standard EN1335. Il cilindro di sollevamento a gas ha superato i test BIFMA, oltre a 100.000 cicli di impatto e 120.000 cicli di rotazione certificati da SGS. Con una capacità di carico di 150 kg e una base dal diametro di 70 cm, offre maggiore stabilità e resistenza per un utilizzo affidabile",
+      "Poggiatesta extralarge e regolabile: Un grande poggiatesta della sedia imbottita offre un supporto comfort e adeguato per la testa. Inoltre, regolabilità in altezza consente di effettuare regolazioni personalizzate per rilassare il collo e la testa",
+      "Stabilità e Comfort: Questa sedia da ufficio ha una base larga a stella Ø 70 cm per stabilità ideale. Il cuscino per sedile in schiuma spesso 9,5 cm offre comfort prolungato, migliorando l'esperienza di lavoro",
+      "Braccioli imbottiti regolabili a 90°: Stai ancora lottando con i braccioli della tua sedia da scrivania? Piega i braccioli verso l'alto e otterrai una sedia da ufficio senza braccioli. Apriteli, la imbottitura porge il comfort e relax per le braccia",
+      "Ergonomia Avanzata, Comfort Prolungato: Questa sedia da ufficio in rete traspirante combina seduta in schiuma da 9,5 cm, supporto lombare regolabile di 5 cm e altezza seduta regolabile da 45 a 55 cm, per aiutare ad alleviare la pressione su schiena e glutei durante studio o lavoro. Capacità di carico massima: 150 kg"
+    ]
+  },
+  {
+    "asin": "B0BGZB6VZM",
+    "category": "sedie-ergonomiche",
+    "title": "CLOUVOU Sedia Ufficio Ergonomica con Supporto Lombare Adattivo | con Ruote | Sedia da scrivania | Poggiatesta Largo Regolabile | Braccioli Begolabili | Schienale Traspirante | Comfort per la casa | Nero",
+    "brand": "CLOUVOU",
+    "model": "CleverSeat",
+    "image": "https://m.media-amazon.com/images/I/51z8OsLfWCL._SL500_.jpg",
+    "price": {
+      "value": 249.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 19969,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "ALZA IL LIVELLO - Pensata per prestazioni ottimali, la sedia ergonomica da ufficio CleverSeat presenta uno schienale con esclusivo supporto lombare preformato, braccioli in 4D e poggiatesta in 3D.",
+      "COMFORT A LUNGA DURATA - La sedia per scrivania ergonomica favorisce una postura corretta e confortevole. Ideale per home office o postazioni PC, ti fa sentire a tuo agio anche dopo ore di lavoro.",
+      "PER OGNI TUA ESIGENZA - La sedia ergonomica posturale con supporto lombare presenta regolazioni personalizzate, come braccioli in 4D e poggiatesta in 3D. Una poltrona da ufficio comoda e produttiva.",
+      "SILENZIOSA E DELICATA - Sedia da ufficio con rotelle pensata per un ambiente di lavoro ordinato e funzionale. Le BladeWheels consentono movimenti fluidi senza segnare parquet, piastrelle e tappeti.",
+      "TESSUTO TRASPIRANTE - La particolare lavorazione a rete rende questa sedia girevole per scrivania fresca in ogni stagione, confermandosi una soluzione confortevole per qualsiasi spazio lavorativo."
+    ]
+  },
+  {
+    "asin": "B0C2HQB3SX",
+    "category": "sedie-ergonomiche",
+    "title": "Sedia da Ufficio con Supporto Lombare e Braccioli Regolabili, Nero | Sedia Ufficio Ergonomica in Rete Traspirante, Altezza Regolabile e Schienale Inclinabile con Ruote Girevoli",
+    "brand": "rattantree",
+    "model": "AM128-AB",
+    "image": "https://m.media-amazon.com/images/I/41-N88vKn6L._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 547,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "【Braccioli regolabili a 90°】 I braccioli regolabili consentono di spingere la sedia sotto la scrivania per risparmiare spazio. O quando vuoi riposare le mani, i braccioli imbottiti possono sostenere perfettamente i gomiti e fornire supporto alle spalle e alla parte superiore del corpo.",
+      "【Schienale ergonomico】 Lo schienale ergonomico si adatta alla curva naturale della parte bassa della schiena, consentendoti di rimanere concentrato e rilassato prevenendo il dolore alla colonna vertebrale. La parte posteriore in rete di poliestere premium mantiene il tuo corpo fresco e confortevole consentendo un flusso d'aria continuo.",
+      "【Morbidezza e traspirabilità】 Riempito con schiuma morbida ad alta densità per contribuire a creare comfort e supporto duraturi, consentendo di mantenere uno stato confortevole. Questa sedia da ufficio ti aiuterà a ridurre l'affaticamento e a rimanere produttivo per tutto il giorno.",
+      "【Forte e durevole】 Certificato SGS Level 2 Gaslift, più sicuro e stabile. La base robusta e le ruote in nylon a scorrimento regolare conferiscono alla sedia ergonomica un'eccellente stabilità e mobilità. Ha inoltre superato il test di spinta di 102 kg e la pressione statica di 950 kg.",
+      "【Facile da montare】 Nella confezione sono inclusi un manuale di assemblaggio dettagliato e tutte le parti necessarie. Puoi facilmente assemblare questa sedia per computer seguendo i passaggi nelle istruzioni senza strumenti aggiuntivi. È facile da configurare e può essere eseguito da una sola persona in soli 20 minuti."
+    ]
+  },
+  {
+    "asin": "B0C2HQ1R11",
+    "category": "sedie-ergonomiche",
+    "title": "Sedia da Ufficio, Sedie Scrivania con Poggiatesta Regolabile, Nero | Sedia Ergonomica per Computer con Braccioli Regolabili e Supporto Lombare per Home Office",
+    "brand": "rattantree",
+    "model": "AM128-AB",
+    "image": "https://m.media-amazon.com/images/I/416ROn+SGjL._SL500_.jpg",
+    "price": {
+      "value": 76.94,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 547,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "[Design ergonomico] con il poggiatesta ergonomico a forma di S, lo schienale e il supporto lombare, la sedia per computer rattantree si adatta perfettamente ai contorni del tuo corpo e offre un comfort ottimale per la schiena. Ti aiuta a ridurre l'affaticamento e a rimanere produttivo per tutto il giorno.",
+      "[Funzioni multi-regolabili] 5 funzioni di regolazione intuitive ti consentono di trovare la posizione di seduta più comoda e rilassarti per lunghe ore. Poggiatesta regolabile, braccioli, supporto lombare, altezza del sedile e modalità rocker ti offrono un'esperienza di seduta personalizzata.",
+      "[Comodo e durevole] La superficie dello schienale e del cuscino è realizzata in rete di poliestere di alta qualità, che ha un'elevata elasticità, resistente all'usura e traspirante. il cuscino del sedile è imbottito con una spessa spugna ad alta densità, morbida e resistente. Le ruote in nylon girano liberamente a 360 gradi e scorrono silenziose su qualsiasi tipo di pavimento.",
+      "La base metallica e le ruote lisce in nylon offrono un'eccellente stabilità e mobilità. Ha inoltre superato un test di spinta di 102 kg e un test di pressione statica di 950 kg.",
+      "[Facile da montare] il manuale di istruzioni dettagliato e tutte le parti necessarie sono incluse nella confezione. Puoi facilmente assemblare questa sedia da ufficio seguendo I passaggi nelle istruzioni senza strumenti aggiuntivi. È facile da configurare e può essere eseguito da una sola persona in soli 20 minuti."
+    ]
+  },
+  {
+    "asin": "B07ZCM9YH1",
+    "category": "sedie-ergonomiche",
+    "title": "SONGMICS Sedia da Ufficio, Sedia da Computer Ergonomica, con Poggiatesta | Sedia Girevole, Sedia di Rete, Supporto Lombare, Braccioli Pieghevoli, Oscillante, Nero Inchiostro, COLLEZIONE KIME OBN37BK",
+    "brand": "SONGMICS",
+    "model": "OBN37BK",
+    "image": "https://m.media-amazon.com/images/I/41SmwlDqBQL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 1115,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Sedia Ergonomica Posturale: Lo schienale a forma di S si adatta alla curva della colonna vertebrale, mentre il supporto lombare regolabile e il poggiatesta alleviano la fatica; questa sedia ufficio Nero Inchiostro è ideale per lunghe ore di lavoro",
+      "Seduta Imbottita Traspirante: Il cuscino in spugna spesso 8 cm riduce la pressione sui fianchi, mentre la rete dello schienale offre un'ottima traspirabilità, mantenendoti fresco anche se rimani seduto a lungo sulla sedia da scrivania",
+      "Altezza e Inclinazione Regolabili: Regola l'altezza in base alle tue esigenze e inclina questa sedia pc tra 90 e 105 gradi per rilassare il corpo; una poltrona ufficio perfetta per alternare momenti di concentrazione a pause rigeneranti",
+      "Braccioli Ribaltabili Salvaspazio: I braccioli possono essere sollevati per spingere la sedia sotto il tavolo, risparmiando spazio; con dimensioni di 64 x 64 x (110-118) cm, è un'ottima sedia scrivania per mantenere la stanza in ordine",
+      "Base In Acciaio: Dotata di un pistone a gas e una base in acciaio che supporta fino a 120 kg; questa sedia da scrivania è dotata di rotelle che scorrono fluide e silenziose"
+    ]
+  },
+  {
+    "asin": "B08J3SGS1Q",
+    "category": "sedie-ergonomiche",
+    "title": "DIABLO X-Horn 2.0 Sedia da Gaming Gamer Poltrona da Ufficio Scrivania Girevole Braccioli 3D Design Ergonomico Supporto Lombare Meccanismo di Inclinazione Bianco Normal (L)",
+    "brand": "DIABLO",
+    "model": "5902560337853",
+    "image": "https://m.media-amazon.com/images/I/31ABjPrK1eL._SL500_.jpg",
+    "price": {
+      "value": 194.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 36105,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "X-Horn 2.0 - La nostra robusta sedia da gioco promette un'esperienza di seduta unica durante le ore di sessioni di gioco o il lavoro a lungo termine sul PC. La costruzione ergonomica della sedia offre un eccellente supporto per la testa e l'intera colonna vertebrale. Ideale per l'uso in casa o in ufficio per diverse ore.",
+      "Molto confortevole - Il compito dell'X-Horn è aumentare notevolmente il comfort di seduta. Lo schienale con funzione di inclinazione può essere inclinato fino a circa 160 °. I comodi braccioli possono essere regolati in 3 direzioni (verticalmente, orizzontalmente e ruotabili da sinistra a destra) e possono essere impostati individualmente in base alle proprie esigenze.",
+      "COLONNA VERTEBRALE SANA - La sedia ha una forma ergonomica e costringe il corpo a sedersi in una posizione seduta dritta e corretta e previene potenziali mal di testa e mal di schiena. I cuscini regolabili in memory schiuma per la testa e la regione lombare si adattano perfettamente al corpo e riducono l'affaticamento fisico.",
+      "Colonna vertebrale sana - Il robusto telaio in metallo e la base stabile rendono la sedia durevole. Le ruote in gomma assicurano movimenti fluidi senza graffiare il pavimento. La pistone a gas antideflagrante (classe di sicurezza 4) può essere caricata fino a 150 kg. Regolabile in altezza e ruotabile liberamente di 360 °.",
+      "Stabilita e durata - La sedia da ufficio è rifinita con cura fin nei minimi dettagli. I materiali utilizzati sono di altissima qualità. Il rivestimento in finta pelle HDS è piacevole al tatto ed è impermeabile e facile da pulire. La schiuma fredda di alta qualità garantisce elasticità e comfort di seduta eccezionale. Dimensioni consigliate per la sedia: fino a 180 cm."
+    ]
+  },
+  {
+    "asin": "B07KJTS356",
+    "category": "sedie-ergonomiche",
+    "title": "IDEALSEDIE Sedia ufficio con schienale in rete, finta pelle nero | Meccanismo syncro, altezza regolabile a gas, braccioli regolabili, per scrivania e studio, produzione italiana",
+    "brand": "IDEALSEDIE DI GALIZIA MICHELE",
+    "model": "A02-01",
+    "image": "https://m.media-amazon.com/images/I/31xYKfD+nmL._SL500_.jpg",
+    "price": {
+      "value": 180,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 259662,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "SEDIA UFFICIO CON RETE: lo schienale in rete lascia passare l’aria nella zona di appoggio della schiena. Una struttura per la postazione alla scrivania, adatta ad arredare lo studio o l’ufficio insieme alle regolazioni della seduta.",
+      "MECCANISMO SYNCRO: il movimento sincronizzato collega l’inclinazione di sedile e schienale durante l’utilizzo. La sedia accompagna così i cambi di posizione alla scrivania attraverso un meccanismo dedicato alla regolazione della seduta.",
+      "BRACCIOLI REGOLABILI: i braccioli possono essere regolati per impostare l’appoggio delle braccia rispetto alla postazione. Una funzione da affiancare alla regolazione dell’altezza per predisporre la sedia in base alla scrivania utilizzata.",
+      "ALZATA A GAS: l’elevazione a gas permette di variare l’altezza della seduta, proposta nella variante finta pelle nero. La base con ruote consente di spostare la sedia e modificare l’orientamento nell’area della propria postazione di lavoro.",
+      "PRODUZIONE ITALIANA: sedia da ufficio prodotta in Italia, con schienale in rete, meccanismo syncro e braccioli regolabili. Le funzioni sono riunite in una seduta per la scrivania, pensata per organizzare la postazione in ufficio o nello studio di casa."
+    ]
+  },
+  {
+    "asin": "B0GZ4G3TZC",
+    "category": "sedie-ergonomiche",
+    "title": "ELABEST X100 Sedia da Ufficio Ergonomica in Rete con Poggiapiedi Retrattile | Schienale Alto, Supporto Lombare 3D, Inclinazione a 120°, Poggiatesta 3D, Braccioli 5D Pieghevoli per Smart Working e Studio",
+    "brand": "ELABEST",
+    "model": "X100",
+    "image": "https://m.media-amazon.com/images/I/51F-UzvRWkL._SL500_.jpg",
+    "price": {
+      "value": 329.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 21305,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "【Comfort per Smart Working e Ufficio】 ELABEST X100 è una sedia da scrivania girevole sviluppata per professionisti e telelavoratori. Combina uno schienale alto, supporto lombare 3D, poggiatesta regolabile e un'inclinazione di 90-120°. Una soluzione ergonomica ideale per la casa e contesti di coworking",
+      "【Supporto Lombare Attivo 3D】 Il sistema di sostegno vertebrale si regola in profondità (±4cm), altezza (±5cm) e inclinazione (15°). Riempie con precisione la curva della schiena per garantire un allineamento posturale ottimale, riducendo drasticamente la fatiga durante giornate lavorative di oltre 8 ore",
+      "【Braccioli 5D Pieghevoli a 90°】 Gestisci lo spazio in modo efficiente grazie ai braccioli 5D configurabili (altezza, larghezza, profondità, rotazione) e ribaltabili. Consentono di risparmiare il 30% di ingombro, permettendo alla struttura di scorrere sotto la scrivania. Perfetta per stanze piccole e open space",
+      "【Inclinazione 90-120° con Poggiapiedi】 Comfort personalizzato per ogni attività. La reclinazione bloccabile in 3 posizioni (90°-110°-120°) e il poggiapiedi retrattile da 46 cm offrono il massimo relax durante la lettura o il riposo. Svolge anche un'eccellente funzione come sedia da gaming nelle pause",
+      "【Regolazione Morfologica su Misura】 Adatta a utenti da 1,55 m a 1,90 m. Il poggiatesta 3D (altezza 5,8 cm, angolo 45°, profondità 75°) riduce l'affaticamento cervicale del 31%. La seduta si eleva da 46,5 a 58,5 cm, accogliendo perfettamente sia studenti che professionisti"
+    ]
+  },
+  {
+    "asin": "B0GYFKPLYG",
+    "category": "sedie-ergonomiche",
+    "title": "DIABLO Sedia Gaming Ergonomica Professionale Sedia Ufficio Reclinabile 140 Gradi Supporto Lombare Schienale Alto Accoudoirs Regolabili Altezza Regolabile Tessuto Traspirante Comfort",
+    "brand": "DIABLO",
+    "model": "X one",
+    "image": "https://m.media-amazon.com/images/I/312JnCd4aZL._SL500_.jpg",
+    "price": {
+      "value": 249.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 49481,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "ERGONOMIA AVANZATA PER POSTURA CORRETTA E COMFORT PROLUNGATO - La sedia gaming ergonomica è progettata per sostenere l’intero corpo durante lunghe sessioni di lavoro, studio o gioco. La struttura favorisce l’allineamento naturale della colonna vertebrale, riducendo la pressione su schiena e zona cervicale.",
+      "ESSUTO TRASPIRANTE RESISTENTE PER UTILIZZO INTENSIVO - Il rivestimento in tessuto tecnico garantisce una ventilazione costante, evitando accumulo di calore e sudorazione durante sessioni prolungate. Il materiale è progettato per resistere all’usura quotidiana mantenendo nel tempo le sue proprietà. La superficie è facile da pulire, permettendo di mantenere la sedia sempre in condizioni ottimali sia in ambiente domestico che professionale.",
+      "SEDUTA CON SCHIUMA DOPPIA DENSITÀ PER SUPPORTO EQUILIBRATO - La tecnologia a doppio strato combina morbidezza e stabilità, offrendo una seduta confortevole e resistente alla deformazione. La schiuma si adatta ai movimenti del corpo, distribuendo il peso in modo uniforme e riducendo i punti di pressione. Ideale per chi trascorre molte ore seduto e cerca una soluzione durevole e performante.",
+      "REGOLAZIONI COMPLETE PER MASSIMA PERSONALIZZAZIONE - Lo schienale reclinabile fino a 140 gradi consente di passare facilmente da una posizione attiva a una rilassata. L’altezza regolabile permette un adattamento perfetto alla scrivania, mentre i braccioli regolabili supportano correttamente le braccia. Questa combinazione migliora l’ergonomia complessiva e riduce l’affaticamento durante l’utilizzo prolungato.",
+      "STRUTTURA ROBUSTA FINO A 140 KG CON MOVIMENTO FLUIDO E SILENZIOSO - La costruzione solida garantisce stabilità e sicurezza durante l’uso quotidiano. Il pistone di alta qualità permette regolazioni fluide e precise, mentre le ruote silenziose assicurano spostamenti senza sforzo su diversi tipi di pavimento. Una soluzione affidabile pensata per durare nel tempo e offrire comfort costante"
+    ]
+  },
+  {
+    "asin": "B0GKVPPQPV",
+    "category": "sedie-ergonomiche",
+    "title": "WXJHL Sedia da Ufficio Domestico Ergonomica in Maglia Traspirante - Schienale Alto Regolabile in Altezza,Girevole con Braccioli Ribaltabili e Supporto Lombare(Grigio)",
+    "brand": "WXJHL",
+    "model": "03IT-EU-699-Grey",
+    "image": "https://m.media-amazon.com/images/I/61qfuJBfwjL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 249250,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "[Braccioli Ribaltabili]La sedia da ufficio è dotata di braccioli ribaltabili studiati per massimizzare l'uso dello spazio.I comodi braccioli alleviano il disagio ai gomiti e, quando non in uso,si ripiegano di 90° verso l'alto per riporre la sedia sotto la scrivania,risparmiando spazio prezioso.",
+      "[Sedia da Computer Ergonomica]La sedia presenta una schienale alto a forma di S con supporto lombare.Assume una corretta postura seduta per un'esperienza più confortevole.L'elasticità della rete migliora il comfort dorsale disperdendo il calore in eccesso.",
+      "[Design Multifunzionale]L'altezza della seduta di questa sedia girevole 360° è regolabile facilmente con una leva pneumatica (intervallo 10 cm).In più,la comoda sedia da ufficio ha rotelle in PU silenziose che ruotano liberamente a 360°,proteggendo il pavimento.",
+      "[Design in mesh traspirante]Schienale e cuscino sono realizzati in mesh nylon traspirante di alta qualità,che disperde aria e calore corporeo in tempo reale,assicurando freschezza e comfort durante il lavoro.Il tessuto elastico e resistente all'usura ne migliora la praticità.Ideale per uffici,camere da letto,studi e soggiorni.",
+      "[Montaggio Semplice]La vostra sedia per ufficio domestico include una guida all'installazione e tutti gli elementi e gli strumenti necessari.Potete assemblare la sedia seguendo i passi nel manuale. Il montaggio può essere completato in 10-15 minuti."
+    ]
+  },
+  {
+    "asin": "B0DCJYBJ4V",
+    "category": "sedie-ergonomiche",
+    "title": "naspaluro Sedia da Ufficio Ergonomica Poltrona con Supporto Lombare, Grigio | Con Braccioli Pieghevoli, Altezza Regolabile, Seduta e Schienale in Rete Respirante, Girevole con Ruote, Funzione Oscillante",
+    "brand": "naspaluro",
+    "image": "https://m.media-amazon.com/images/I/41gK5TAxpbL._SL500_.jpg",
+    "price": {
+      "value": 61.74,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 1005,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Comfort",
+        "Facilità di montaggio",
+        "Estetica",
+        "Rapporto qualità-prezzo"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Design ergonomico: la sedia ergonomica si adatta perfettamente alla forma del corpo umano. La comoda sedia da ufficio utilizza una spugna ad alta densità come cuscino del sedile, quindi non ti sentirai stanco anche se ti siedi e lavori per molto tempo",
+      "Regolazione flessibile: i braccioli pieghevoli a 90° possono far risparmiare 1㎡ di spazio. Durante il lavoro, puoi regolare la poltrona ufficio a un'altezza adatta. Dopo aver lavorato per un po', puoi attivare il meccanismo di oscillazione del sedile per allungare il corpo e rilassare la mente",
+      "Schienale comodo e traspirante: lo schienale della sedia ufficio adotta uno speciale design ad arco, che si adatta perfettamente alle linee del corpo e fornisce un comodo supporto per la schiena. Il design in rete traspirante mantiene la schiena fresca",
+      "Materiali di alta qualità: grazie al dispositivo di sollevamento pneumatico di alta qualità e alla solida base in metallo, alla resistente rete in nylon e alla spugna ad alta densità, la sedia da ufficio ha una lunga durata e può sostenere 150 kg",
+      "Facile da montare: le istruzioni di installazione di questa sedia scrivania in rete sono semplici e facili da capire e sono dotate di accessori di installazione. Tutte le parti sono molto standard, le posizioni dei fori delle viti sono molto precise e puoi completare il montaggio in poco tempo"
+    ],
+    "priceHistory": [
+      {
+        "value": 61.74,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 69.99,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "IT-M",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 1489,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    }
+  },
+  {
+    "asin": "B0H69GSQ9C",
+    "category": "sedie-ergonomiche",
+    "title": "naspaluro Sedia Ergonomica da Ufficio con Poggiapiedi, Braccioli 6D Ribaltabili, Supporto Lombare Regolabile, Poggiatesta 3D, Sedia Scrivania Posturale per Casa Ufficio, 150 kg, Nero",
+    "brand": "naspaluro",
+    "model": "P04-IT",
+    "image": "https://m.media-amazon.com/images/I/51BTFuf6kAL._SL500_.jpg",
+    "price": {
+      "value": 179.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 13460,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "【Appendiabiti Integrato e Struttura Robusta – Praticità e Stabilità】La sedia ergonomica da ufficio Naspaluro è dotata di un pratico appendiabiti integrato sul retro dello schienale, ideale per tenere giacche, blazer e altri indumenti sempre a portata di mano, mantenendo la postazione di lavoro ordinata. La struttura rinforzata, la base in metallo e le rotelle silenziose a 360° garantiscono stabilità nell'utilizzo quotidiano, con una portata massima di 150 kg. Disponibile in Nero e Grigio, è ideale per ufficio, home office e postazioni gaming.",
+      "【Braccioli 6D Ribaltabili – Massima Libertà di Movimento】 I braccioli 6D offrono 6 possibilità di regolazione per adattarsi alle diverse posture e attività quotidiane. Grazie alla funzione ribaltabile fino a 90°, puoi sollevarli facilmente per avvicinare la sedia alla scrivania e risparmiare spazio quando non la utilizzi.",
+      "【Poggiatesta 3D Regolabile – Supporto Personalizzato per il Collo】Il poggiatesta 3D Naspaluro si regola in altezza, inclinazione e profondità per adattarsi alla tua corporatura, garantendo un sostegno confortevole a testa e collo. Perfetto per lavorare al computer, leggere o rilassarsi, aiuta a mantenere una postura corretta anche dopo molte ore di utilizzo.",
+      "【Poggiapiedi Estraibile e Schienale Reclinabile a 145° – Relax Quando Vuoi】 Estrai il poggiapiedi e reclina lo schienale fino a 145°, per passare facilmente dalla posizione di lavoro a quella di riposo. La combinazione di poggiapiedi estraibile e schienale reclinabile crea una comoda postazione per rilassarti durante le pause.",
+      "【Supporto Lombare Regolabile in Altezza – Sostegno Ergonomico】 Il supporto lombare regolabile in altezza permette di individuare la posizione più adatta alla zona inferiore della schiena, offrendo un sostegno mirato durante il lavoro. Una soluzione pratica per migliorare il comfort e mantenere una postura più naturale durante le lunghe sessioni alla scrivania."
+    ]
+  },
+  {
+    "asin": "B08S41S9R5",
+    "category": "sedie-ergonomiche",
+    "title": "BASETBL Sedia da ufficio ergonomica con supporto lombare, Nera | Poltrona da ufficio con altezza regolabile, schienale alto e seduta girevole per studio e lavoro",
+    "brand": "BASETBL",
+    "model": "DECHAF003",
+    "image": "https://m.media-amazon.com/images/I/41EwW1In0xL._SL500_.jpg",
+    "price": {
+      "value": 109.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 4523,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "【Eccellenza ergonomica】Sperimenta la sedia da ufficio BASETBL con un'ergonomia personalizzabile. È dotata di supporto lombare, schienale alto, sedile imbottito e soffice, e cuscino in schiuma spessa per offrire un comfort personalizzato. La sedia scrivania può essere reclinata fino a un angolo rilassante di 110°.",
+      "【Sedia versatile per qualsiasi ambiente di lavoro】Progettata con una gamma di regolazione dell'altezza del poltrona ufficio da 46 a 56 cm e una capacità di carico di 150 kg (330 libbre), questa sedia è adatta a persone con altezze comprese tra 155 cm e 190 cm. Il suo design semplice e moderno si adatta perfettamente a uffici aziendali, uffici domestici, spazi di co-working e istituti di istruzione. Una scelta versatile per qualsiasi ambiente professionale.",
+      "【Componenti robusti】Dotata di rotelle silenziose in PU a 360°, questa sedia scivola facilmente su qualsiasi tipo di pavimento, inclusi legno, moquette e piastrelle. Goditi una mobilità fluida e silenziosa senza preoccuparti di graffi o segni sul tuo pavimento. La nostra sedia ergonomica vanta una solida base in metallo da 67 cm, più ampia per una maggiore stabilità, e un pistone a gas certificato SGS di classe 3.",
+      "【Manutenzione senza problemi】La superficie resistente alle macchie mantiene non solo un aspetto premium, ma garantisce anche una facile pulizia per una manutenzione senza problemi. I braccioli morbidi, anch'essi rivestiti in pelle PU, offrono un'esperienza confortevole e di supporto per le tue braccia.",
+      "【Facile montaggio】Tutti gli strumenti necessari e le istruzioni dettagliate sono inclusi per la tua comodità. Goditi la tranquillità con la nostra politica di reso e cambio di 30 giorni, oltre a sostituzioni gratuite dei pezzi entro 2 anni. Se hai domande post-vendita, rapidamente accedi al supporto - \"I tuoi ordini\" > trova l'ID dell'ordine > fai clic su \"Contatta il vendito-re\"."
+    ]
+  },
+  {
+    "asin": "B082PWGGMD",
+    "category": "sedie-ergonomiche",
+    "title": "SONGMICS Sedia da Ufficio, Poltrona Girevole, Regolabile in Altezza | Seduta e Schienale in Rete Respirante, Inclinazione Libera, Portata di 120 kg, Nero Inchiostro, Collezione Kime OBN22BK",
+    "brand": "SONGMICS",
+    "model": "OBN22BK",
+    "image": "https://m.media-amazon.com/images/I/41HPACE-sQL._SL500_.jpg",
+    "price": {
+      "value": 56.16,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 3203,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Schienale Inclinabile 15°: Questa sedia ufficio ergonomica offre un'inclinazione di 15° per rilassarsi. Allevia la pressione lombare e mantiene la postura corretta, ideale come sedia ergonomica posturale per lavorare alla scrivania",
+      "Rete Traspirante E Schiuma: Il sedile e lo schienale di questa sedia comoda usano rete traspirante per evitare il sudore. La schiuma di alta qualità distribuisce la pressione, rendendola una sedia da scrivania perfetta per l'uso quotidiano",
+      "Ruote Silenziose E Scorrevoli: Dotata di ruote testate per 100.000 cicli, questa sedia con rotelle scivola silenziosamente proteggendo i pavimenti. È un'ottima sedia studio o sedia pc per lavorare a casa senza disturbare gli altri",
+      "Portata 120 kg E Regolabile: In colore Nero Inchiostro e dimensioni 64x64x(96-104) cm, questa sedia girevole scrivania si adatta ovunque. Il pistone a gas supporta fino a 120 kg, offrendo una poltrona ufficio stabile per ogni corporatura",
+      "Montaggio Rapido In Minuti: I fori allineati con precisione e le istruzioni chiare permettono di montare questa SONGMICS sedia da ufficio in pochi minuti. Include gli accessori necessari, offrendo sedie per scrivania pronte all'uso"
+    ]
+  },
+  {
+    "asin": "B0FFB7CCV3",
+    "category": "sedie-ergonomiche",
+    "title": "Soberine Sedia Scrivania Ufficio Ergonomica con Supporto Lombare Nero | Altezza Regolabile, con Braccioli, Ruote Girevole, Traspirante, Funzione Dondolo, per Camera Ufficio Soggiorno",
+    "brand": "Soberine",
+    "model": "SO3l7f0001001",
+    "image": "https://m.media-amazon.com/images/I/41Uxr8bJfTL._SL500_.jpg",
+    "price": {
+      "value": 50.34,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "salesRank": 5618,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Base a stella e Ruote Orientabili: la sedia dispone una base grande a stella stabile con diametro di 60 cm e 5 ruote girevoli a 360 gradi, garantendo un movimento fluido e mantenendo il tuo ritmo di lavoro veloce",
+      "Sedia da ufficio Reclinabile: questa sedia da ufficio in rete può essere inclinata all'indietro semplicemente estraendo la leva, inoltre sotto il sedile trovate una manopola per il controllo della tensione dell’inclinazione, al fine di regolare l’angolo",
+      "Altezza Regolabile: In base alle proprie esigenze, l'altezza del sedile di questa sedia in rete può essere regolata fino a 45 cm tirando semplicemente la leva sotto il sedile",
+      "Sedile più Grande e Girevole a 360°: In questo modello abbiamo aggiornato le dimensioni del sedile, impostando la larghezza a 52,5 cm, la profondità a 51 cm e lo spessore a 6,5 cm. Questi aggiornamenti ci permettono di offrirti un sedile più morbido e più ampio. Il sedile girevole a 360°, ti permette di parlare comodamente con i tuoi colleghi e prendere le tue cose",
+      "Schienale Ergonomico e Traspirante: la sedia è dotata di schienale in rete a maglia densa che consente un migliore flusso d'aria, accelerando la dissipazione di calore e umidità. Lo schienale curvo può allinearsi perfettamente con la linea del corpo e supportare la curva della colonna vertebrale"
+    ]
+  },
+  {
+    "asin": "B0CLRCBH5T",
+    "category": "sedie-ergonomiche",
+    "title": "Yaheetech Poltrona/Sedia Ufficio Bloccabile Ergonomica Lombare Ruote Nera | Poggiatesta Braccioli Regolabile Schienale Reclinabile Bloccabile tra 90° e 130° in Rete Traspirante a Ruote Girevole",
+    "brand": "Yaheetech",
+    "model": "YA6142850806",
+    "image": "https://m.media-amazon.com/images/I/31eIn6Zao0L._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 18,
+      "salesRank": 7496,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Poltrona Reclinabile e Bloccabile: Sia che preferiate stare seduti in posizione eretta per lavorare, sia che preferiate appoggiarvi allo schienale e rilassarvi durante le pause, lo schienale può essere inclinato e bloccato in qualsiasi direzione tra i 90 e i 130° per adattarsi alle vostre esigenze",
+      "Sedia da Ufficio Ergonomica Lombare: Questa sedia girevole per computer è progettata con uno schienale a forma di S che si adatta alla curvatura della colonna vertebrale e fornisce un ampio sostegno a tutta la schiena. Il supporto lombare si muove verso l'alto e verso il basso e può essere spinto verso l'interno e verso l'esterno. Il poggiatesta regolabile in altezza e angolazione aiuta a ridurre l'affaticamento del collo e fornisce un sostegno ideale",
+      "Regolazione multifunzionale: Il poggiatesta in rete può essere facilmente sollevato o abbassato di 8 cm e regolato in modo flessibile di 45° per adattarsi al collo. Anche i braccioli possono essere regolati verticalmente fino a un'altezza di 7 cm per sostenere le mani e trovare una posizione di seduta confortevole",
+      "Ampio Sedile Imbottito: L'ampia seduta e il cuscino in spugna ad alta resilienza forniscono un buon supporto a questa sedia da ufficio per alleviare la stanchezza dopo una lunga giornata di lavoro. Lo schienale in rete traspirante permette all'aria di passare liberamente e di mantenere la temperatura fresca",
+      "Facile da montare: Questa sedia da lavoro è facile da assemblare. Le istruzioni illustrate e gli accessori numerati consentono di assemblare la sedia in modo rapido e semplice. Il montaggio richiede circa 30 minuti"
+    ]
+  },
+  {
+    "asin": "B0F9N8SJLN",
+    "category": "sedie-ergonomiche",
+    "title": "Soberine Sedia da Ufficio Scrivania Ergonomica Lombare Portata 136kg Nero | Altezza Regolabile, con Braccioli, Ruote Girevole, Traspirante, Funzione Dondolo, per Camera Ufficio Soggiorno",
+    "brand": "Soberine",
+    "model": "SOf3j10002001",
+    "image": "https://m.media-amazon.com/images/I/41A4hXaENNL._SL500_.jpg",
+    "price": {
+      "value": 50.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 19,
+      "salesRank": 5207,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Base a stella e Ruote orientabili: la sedia dispone una base grande a stella stabile con diametro di 60 cm e 5 ruote girevoli a 360 gradi, garantendo un movimento fluido e mantenendo il tuo ritmo di lavoro veloce",
+      "Ergonomica e Reclinabile: lo schienale della sedia può allinearsi perfettamente alla linea del corpo umano e sostenere la curva della colonna vertebrale. Il sistema di supporto lombare assomiglia a un paio di mani, che spingono verso l'alto e tengono la schiena bassa. Anche lo schienale è reclinabile, basta estrarre la leva sotto il sedile e ruotare la manopola rotonda per controllare la tensione",
+      "Struttura Robusta e Sicura: questa sedia da ufficio è costruita in una resistente rete di nylon, presenta una base a stella robusta, rotelle solide e un cilindro a gas. Il prodotto ha superato il test BIFMA X5.1, raccomandato dunque per l'uso in ufficio, non superando comunque i 136 kg",
+      "Massimo Comfort: per offrirvi un’esperienza ottimale, le dimensioni di questa sedia sono state aggiornate per rispettare le vostre esigenze quotidiane. Il sedile di questa sedia ergonomica presenta una larghezza di 52,5 cm, 51 cm di profondità e 7 cm di spessore",
+      "Regolabile: l’altezza del sedile della sedia può essere regolato da 35 fino a 45 cm, esercitando una piccola pressione verso il basso in corrispondenza della leva sotto il sedile. Inoltre, spingendo o tirando la leva sotto il sedile, questa sedia può essere inclinata in avanti o all’indietro, in base alle proprie esigenze"
+    ]
+  },
+  {
+    "asin": "B0F6L79CXS",
+    "category": "sedie-ergonomiche",
+    "title": "SONGMICS Sedia da Ufficio Ergonomica, Portata Fino a 150 kg | Poggiatesta e Supporto Lombare Regolabili, Regolabile in Altezza, Nero Inchiostro, Collezione KIME OBN066BH01",
+    "brand": "SONGMICS",
+    "model": "OBN066BH01",
+    "image": "https://m.media-amazon.com/images/I/31567z87ZkL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 20,
+      "salesRank": 6883,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Sedia Ufficio Ergonomica Posturale: Lo schienale a forma di S si adatta al corpo e disperde la pressione. Inclinabile e bloccabile tra 90° e 135°, ti permette di trovare una postura comoda per lavorare, studiare o rilassarti.",
+      "Supporto Lombare Regolabile: Regola l'altezza complessiva di 10 cm per adattarla alla tua scrivania. Il cuscino lombare in spugna si muove in alto, in basso, avanti e indietro, i braccioli si alzano di 7 cm e il poggiatesta largo 40 cm è flessibile.",
+      "Poltrona Gaming Traspirante: La doppia rete traspirante è delicata sulla pelle. Il cuscino in spugna spesso 7 cm e i braccioli imbottiti offrono un comfort ottimale, rendendo questa sedia pc ideale per lunghe sessioni di lavoro o di gioco.",
+      "Sedie Scrivania Cameretta: Con dimensioni di 70x70x(113-130) cm e un elegante colore Nero Inchiostro, si adatta a qualsiasi stanza. Le istruzioni chiare permettono a una sola persona di montare facilmente questa sedia da scrivania in 15-20 minuti.",
+      "Postazione Gaming Robusta: Dotata di un pistone a gas di classe 3 e un vassoio spesso 2,5 mm. La base a stella in metallo supporta fino a 150 kg per questa sedia da gaming ergonomica."
+    ]
+  },
+  {
+    "asin": "B0DZGGYQ6T",
+    "category": "sedie-ergonomiche",
+    "title": "SONGMICS Sedia Ufficio Ergonomica, Girevole in Rete, Supporto Lombare | Sedia Scrivania, Funzione Oscillante, Beige Sabbia, Collezione KIME OBN041L01",
+    "brand": "SONGMICS",
+    "model": "OBN041L01",
+    "image": "https://m.media-amazon.com/images/I/31lRdVRISrL._SL500_.jpg",
+    "price": {
+      "value": 89.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 21,
+      "salesRank": 889,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Supporto Lombare Ergonomico: Lo schienale si adatta alla curva naturale della colonna vertebrale, offrendo un supporto lombare curvo e regolabile; questa sedia ufficio ergonomica riduce la pressione sulla schiena per lavorare ore senza affaticarsi.",
+      "Schienale in Rete Traspirante: Questa sedia scrivania ergonomica presenta uno schienale in rete a doppio strato e un cuscino spesso 8 cm; l'altezza è regolabile e la funzione basculante a 90-115° permette di rilassarsi comodamente.",
+      "Postazione Gaming e Studio: Perfetta per studiare o lavorare, questa sedia pc con poggiatesta regolabile in altezza e angolazione si integra facilmente in ogni ambiente, offrendo comfort continuo.",
+      "Design Compatto con Rotelle: Misura 70 x 70 x (116-135) cm nel colore Beige Sabbia; i braccioli ribaltabili a 90° e le ruote ottimizzano lo spazio e facilitano i movimenti.",
+      "Base a Stella in Acciaio: Dotata di un pistone a gas sicuro e una struttura resistente che supporta fino a 120 kg; questa poltrona ufficio include istruzioni chiare e parti etichettate per un montaggio rapido da soli senza attrezzi extra."
+    ]
+  },
+  {
+    "asin": "B0D8K66SJ3",
+    "category": "sedie-ergonomiche",
+    "title": "TONFARY Sedia da ufficio ergonomica per casa, schienale alto in rete, con supporto lombare regolabile, braccioli pieghevoli, poggiatesta rimovibile, salvaspazio, 150 kg",
+    "brand": "TONFARY",
+    "model": "Funchair",
+    "image": "https://m.media-amazon.com/images/I/517Yp1C7t5L._SL500_.jpg",
+    "price": {
+      "value": 179.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 22,
+      "salesRank": 8397,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Traspirante – Confortevole – Estetica: Lo schienale in rete elastica e traspirante, il supporto lombare e il poggiatesta mantengono la schiena fresca e confortevole anche durante l'uso prolungato. Il cuscino del sedile in schiuma ad alta densità è resistente, offre un rapido recupero e ha una media rigidità per un’esperienza di seduta piacevole. Il design è visivamente accattivante e si adatta facilmente a vari stili di arredamento.",
+      "Sedia da Ufficio Ergonomica: Progettata ergonomicamente, la sedia è dotata di un poggiatesta 2D rimovibile, un supporto lombare 2D flessibile, braccioli 3D ribaltabili, altezza del sedile regolabile e ruote a 360°, rendendola adatta per persone di diversa altezza per trovare un supporto ottimale. Lo schienale offre una funzione di inclinazione da 100° a 120° e può essere bloccato alla posizione di 100°. Questa regolazione personalizzata migliora il comfort durante il lavoro e aiuta a mantenere una buona postura.",
+      "Sedia da Scrivania per Home Office con Supporto Lombare: Il supporto lombare in rete è regolabile in avanti/indietro e su/giù per un sostegno mirato della zona lombare. Aiuta a mantenere la naturale curva a S della colonna vertebrale e allevia la pressione sui dischi. Favorisce una postura corretta per una seduta più sana. Adatta per lunghe sessioni come sedia per home office, sedia gaming, sedia per computer, sedia da studio o poltrona direzionale.",
+      "Salva Spazio con Braccioli Ribaltabili: Dotata di braccioli in schiuma ad alta densità e rete elastica per un morbido supporto delle braccia. Il design ribaltabile permette di sollevare i braccioli quando non vengono utilizzati, consentendo alla sedia di scivolare facilmente sotto la scrivania per risparmiare spazio - adatta per ambienti limitati o da usare come sedia senza braccioli. I braccioli sono inoltre regolabili in avanti/indietro e lateralmente per una maggiore flessibilità.",
+      "Robusta e Facile da Montare: Telaio dello schienale e dei braccioli in nylon ad alta resistenza, con base in metallo per stabilità e durata. Questa sedia supporta un peso massimo di 150 kg, mentre la base è testata per un carico statico fino a 1136 kg. La sedia è conforme agli standard BIFMA ed EN1335. Tutte le parti e gli strumenti necessari sono inclusi, con un video di installazione per un montaggio semplice e veloce."
+    ]
+  },
+  {
+    "asin": "B0DLG3JSMQ",
+    "category": "sedie-ergonomiche",
+    "title": "HOMCOM Sedia da Ufficio Ergonomica, Braccioli Ribaltabili, Girevole, Nero | Poggiatesta, Sedia Scrivania, Altezza Regolabile, Supporto Lombare, Funzione Dondolo, Tessuto in Rete, per Studio",
+    "brand": "HOMCOM",
+    "model": "921-743V00BK",
+    "image": "https://m.media-amazon.com/images/I/41FgCMg+syL._SL500_.jpg",
+    "price": {
+      "value": 88.95,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 23,
+      "salesRank": 24010,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "SUPPORTO COMODO: Questa sedia per computer è dotata di seduta imbottita con schiuma ad alta densità, braccioli, supporto lombare e schienale in rete a doppio strato per una traspirabilità ottimale e un sostegno superiore durante le ore di lavoro",
+      "DESIGN REGOLABILE: La sedia da ufficio ergonomica è regolabile in altezza da 112 a 120 cm. Il poggiatesta è orientabile e regolabile in su e in giù per adattarsi a persone alte fino a 190 cm, mentre i braccioli ribaltabili consentono di risparmiare spazio",
+      "INCLINAZIONE RILASSANTE: Alleggerisci la pressione lombare grazie allo schienale alto di questa poltrona da ufficio e sfrutta la funzione di inclinazione integrata per un dolce oscillazione avanti e indietro, ideale per concedersi momenti di relax",
+      "MOBILITÀ FLUIDA: La seduta della sedia girevole a 360° e le ruote bianche in PU, assicurano spostamenti fluidi su diverse superfici, facilitando la mobilità nel tuo spazio di lavoro",
+      "DIMENSIONE: Dimensioni complessive della sedia ergonomica: 62L x 61P x 112-120A cm. Capacità di peso: 120 kg. Montaggio richiesto"
+    ]
+  },
+  {
+    "asin": "B0D4F4R48Y",
+    "category": "sedie-ergonomiche",
+    "title": "naspaluro Sedia da Ufficio Ergonomica,Lombare Adattativo a Forma Di C, Nero | Sedia Scrivania Poggiatesta Regolabile, Braccioli Ribaltabili, Poltrone Ufficio a Rete Traspirante per Scrivania, Casa",
+    "brand": "naspaluro",
+    "model": "0519",
+    "image": "https://m.media-amazon.com/images/I/31Ofd2afKUL._SL500_.jpg",
+    "price": {
+      "value": 81.22,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 24,
+      "salesRank": 5208,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "【Design Ergonomico】: Sedia ufficio ha un design ergonomico avanzato con supporto lombare regolabile da 0 a 20°, schienale inclinabile da 90 a 120° e poggiatesta regolabile in altezza e angolazione, sedia ufficio ergonomica con un design ergonomico multi-angolo che si adatta perfettamente alle curve del corpo. La base è in alluminio industriale e ha una capacità di peso di 136 kg. Le ruote in nylon sono girevoli a 360° e scivolano silenziosamente sui pavimenti duri per garantire comfort e durata",
+      "【Supporto Lombare Adattabile】: Questa sedia ufficio è progettata con un supporto lombare e un supporto per la schiena separati, il supporto lombare è flessibile e adattabile per sostenere meglio il collo, la parte bassa della schiena e la schiena, lo schienale della sedia scrivania può essere inclinato e ruotato tra 90° e 120°, in modo da non sentirsi stanchi dopo essere stati seduti a lungo, e aiuta a mantenere una postura confortevole e uno stile di vita sano",
+      "【Tessuto Traspirante E Comodo】: la superficie di questa sedia ergonomica con supporto lombare è rivestita da un tessuto a rete morbido, altamente elastico, traspirante e resistente, in grado di mantenerla traspirante e rinfrescante per garantire il vostro comfort, sedia scrivania mentre il cuscino del sedile è imbottito con schiuma spessa ad alta densità per offrirvi un'esperienza e un comfort meravigliosi",
+      "【Salvaspazio】: Sedia ufficio I braccioli sono girevoli verso l'alto e verso il basso a 90°, i braccioli imbottiti sostengono bene i gomiti durante il lavoro e, quando si può fare a meno della sedia ergonomica, si possono sollevare i braccioli e spingere la sedia sotto il tavolo per risparmiare spazio",
+      "【Sedia Da Ufficio Multiuso】: Sedia ufficio L'altezza e il poggiatesta della sedia da ufficio sono regolabili, in modo da poter scegliere la posizione di seduta più comoda in base alla propria altezza e concentrarsi sul proprio lavoro. Che la usiate per l'ufficio, lo studio o l'intrattenimento, che siate ingegneri, game master o addetti al servizio clienti, purché stiate seduti a lungo, scrivania regolabile in altezza è una buona scelta"
+    ]
+  },
+  {
+    "asin": "B0G5WQ65P2",
+    "category": "sedie-ergonomiche",
+    "title": "SIHOO B100 Sedia da Ufficio Rete, Supporto Lombare Adattivo, 136kg, Bianco | Poggiatesta Largo Regolabile, Braccioli Ribaltabili, Schienale Full-Mesh Traspirante, Blocco Inclinazione 3 Velocità, Comfort",
+    "brand": "SIHOO",
+    "model": "B300-XX-JP",
+    "image": "https://m.media-amazon.com/images/I/41TRUMUnnXL._SL500_.jpg",
+    "price": {
+      "value": 169.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:06.104Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 25,
+      "salesRank": 2401,
+      "checkedAt": "2026-12-30T12:26:06.104Z"
+    },
+    "features": [
+      "Supporto lombare dinamico che si muove con te - Di' addio alla pressione sulla schiena durante le lunghe giornate di lavoro. La SIHOO B100 presenta un design elastico a doppio schienale con supporto lombare adattivo che segue i tuoi movimenti naturali. Che tu ti pieghi in avanti per concentrarti o ti reclini per rilassarti, la sedia si adatta a te, offrendoti un supporto continuo e confortevole senza vincolarti a una posizione specifica.",
+      "Reclinazione multi-angolo per una transizione fluida - Passa facilmente dal lavoro al riposo con tre angoli di reclinazione regolabili: 110° per attività concentrate, 123° per conversazioni informali e 135° per il relax completo. Il poggiatesta 2D offre un supporto extra per il collo, mentre i braccioli ribaltabili seguono l'inclinazione e scivolano ordinatamente sotto la scrivania, ideale per spazi compatti.",
+      "Rete traspirante per un comfort che dura tutto il giorno - Rimani fresco e comodo grazie al design interamente in rete che favorisce il flusso d'aria e riduce l'accumulo di calore. La seduta più ampia distribuisce uniformemente il peso, riducendo al minimo i punti di pressione e migliorando il comfort durante le lunghe sedute: una scelta pratica per le lunghe ore alla scrivania.",
+      "Robusta, silenziosa e scorrevole - Realizzata con un telaio rinforzato e una base robusta, questa sedia supporta fino a 136 kg con una stabilità affidabile. Il meccanismo di inclinazione fluido funziona silenziosamente e le rotelle antirumore scorrono senza sforzo su diversi tipi di pavimento: perfetta per uffici condivisi, videochiamate o ambienti domestici silenziosi.",
+      "Assistenza affidabile su cui contare - SIHOO B100 è dotata di una garanzia di 3 anni e di resi senza problemi entro 30 giorni. In caso di problemi, il nostro team di assistenza risponde entro 24 ore per garantire una risoluzione rapida e agevole, così puoi acquistare in tutta sicurezza."
+    ]
+  },
+  {
     "asin": "B0BRKBR39M",
     "category": "sedie-ergonomiche",
     "title": "Yaheetech Sedia Ufficio Scrivania Senza Braccioli Regolabile Grigio",
@@ -202,60 +898,6 @@
     ]
   },
   {
-    "asin": "B0DCJYBJ4V",
-    "category": "sedie-ergonomiche",
-    "title": "naspaluro Sedia da Ufficio Ergonomica Poltrona con Supporto Lombare, Grigio | Con Braccioli Pieghevoli, Altezza Regolabile, Seduta e Schienale in Rete Respirante, Girevole con Ruote, Funzione Oscillante",
-    "brand": "naspaluro",
-    "image": "https://m.media-amazon.com/images/I/41gK5TAxpbL._SL500_.jpg",
-    "price": {
-      "value": 61.74,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.5,
-      "count": 1005,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Comfort",
-        "Facilità di montaggio",
-        "Estetica",
-        "Rapporto qualità-prezzo"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Design ergonomico: la sedia ergonomica si adatta perfettamente alla forma del corpo umano. La comoda sedia da ufficio utilizza una spugna ad alta densità come cuscino del sedile, quindi non ti sentirai stanco anche se ti siedi e lavori per molto tempo",
-      "Regolazione flessibile: i braccioli pieghevoli a 90° possono far risparmiare 1㎡ di spazio. Durante il lavoro, puoi regolare la poltrona ufficio a un'altezza adatta. Dopo aver lavorato per un po', puoi attivare il meccanismo di oscillazione del sedile per allungare il corpo e rilassare la mente",
-      "Schienale comodo e traspirante: lo schienale della sedia ufficio adotta uno speciale design ad arco, che si adatta perfettamente alle linee del corpo e fornisce un comodo supporto per la schiena. Il design in rete traspirante mantiene la schiena fresca",
-      "Materiali di alta qualità: grazie al dispositivo di sollevamento pneumatico di alta qualità e alla solida base in metallo, alla resistente rete in nylon e alla spugna ad alta densità, la sedia da ufficio ha una lunga durata e può sostenere 150 kg",
-      "Facile da montare: le istruzioni di installazione di questa sedia scrivania in rete sono semplici e facili da capire e sono dotate di accessori di installazione. Tutte le parti sono molto standard, le posizioni dei fori delle viti sono molto precise e puoi completare il montaggio in poco tempo"
-    ],
-    "priceHistory": [
-      {
-        "value": 61.74,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 69.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    },
-    "model": "IT-M",
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 13,
-      "salesRank": 1489,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    }
-  },
-  {
     "asin": "B07GNDDNMW",
     "category": "sedie-ergonomiche",
     "title": "SIHOO M18 Sedia Ufficio Ergonómica, Supporto Lombare Regolabile,150Kg",
@@ -390,432 +1032,6 @@
         "value": 189.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B07C9FHZG8",
-    "category": "sedie-ergonomiche",
-    "title": "Hardware di bulloni originali della sedia della scrivania ergonomica dell'ufficio",
-    "brand": "INDEPENDENT",
-    "image": "https://m.media-amazon.com/images/I/41a+S2jp-HL._SL500_.jpg",
-    "price": {
-      "value": 25.34,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "Genuwine"
-    ]
-  },
-  {
-    "asin": "B07KJTS356",
-    "category": "sedie-ergonomiche",
-    "title": "IDEALSEDIE Sedia ufficio con schienale in rete, finta pelle nero | Meccanismo syncro, altezza regolabile a gas, braccioli regolabili, per scrivania e studio, produzione italiana",
-    "brand": "IDEALSEDIE DI GALIZIA MICHELE",
-    "model": "A02-01",
-    "image": "https://m.media-amazon.com/images/I/31xYKfD+nmL._SL500_.jpg",
-    "price": {
-      "value": 180,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 259662,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "SEDIA UFFICIO CON RETE: lo schienale in rete lascia passare l’aria nella zona di appoggio della schiena. Una struttura per la postazione alla scrivania, adatta ad arredare lo studio o l’ufficio insieme alle regolazioni della seduta.",
-      "MECCANISMO SYNCRO: il movimento sincronizzato collega l’inclinazione di sedile e schienale durante l’utilizzo. La sedia accompagna così i cambi di posizione alla scrivania attraverso un meccanismo dedicato alla regolazione della seduta.",
-      "BRACCIOLI REGOLABILI: i braccioli possono essere regolati per impostare l’appoggio delle braccia rispetto alla postazione. Una funzione da affiancare alla regolazione dell’altezza per predisporre la sedia in base alla scrivania utilizzata.",
-      "ALZATA A GAS: l’elevazione a gas permette di variare l’altezza della seduta, proposta nella variante finta pelle nero. La base con ruote consente di spostare la sedia e modificare l’orientamento nell’area della propria postazione di lavoro.",
-      "PRODUZIONE ITALIANA: sedia da ufficio prodotta in Italia, con schienale in rete, meccanismo syncro e braccioli regolabili. Le funzioni sono riunite in una seduta per la scrivania, pensata per organizzare la postazione in ufficio o nello studio di casa."
-    ]
-  },
-  {
-    "asin": "B0BGZB6VZM",
-    "category": "sedie-ergonomiche",
-    "title": "CLOUVOU Sedia Ufficio Ergonomica con Supporto Lombare Adattivo | con Ruote | Sedia da scrivania | Poggiatesta Largo Regolabile | Braccioli Begolabili | Schienale Traspirante | Comfort per la casa | Nero",
-    "brand": "CLOUVOU",
-    "model": "CleverSeat",
-    "image": "https://m.media-amazon.com/images/I/51z8OsLfWCL._SL500_.jpg",
-    "price": {
-      "value": 249.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 3,
-      "salesRank": 19969,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "ALZA IL LIVELLO - Pensata per prestazioni ottimali, la sedia ergonomica da ufficio CleverSeat presenta uno schienale con esclusivo supporto lombare preformato, braccioli in 4D e poggiatesta in 3D.",
-      "COMFORT A LUNGA DURATA - La sedia per scrivania ergonomica favorisce una postura corretta e confortevole. Ideale per home office o postazioni PC, ti fa sentire a tuo agio anche dopo ore di lavoro.",
-      "PER OGNI TUA ESIGENZA - La sedia ergonomica posturale con supporto lombare presenta regolazioni personalizzate, come braccioli in 4D e poggiatesta in 3D. Una poltrona da ufficio comoda e produttiva.",
-      "SILENZIOSA E DELICATA - Sedia da ufficio con rotelle pensata per un ambiente di lavoro ordinato e funzionale. Le BladeWheels consentono movimenti fluidi senza segnare parquet, piastrelle e tappeti.",
-      "TESSUTO TRASPIRANTE - La particolare lavorazione a rete rende questa sedia girevole per scrivania fresca in ogni stagione, confermandosi una soluzione confortevole per qualsiasi spazio lavorativo."
-    ]
-  },
-  {
-    "asin": "B0FQ599D9N",
-    "category": "sedie-ergonomiche",
-    "title": "SONGMICS Sedia da Studio Girevole, Velluto morbido, Regolabile in Altezza | Sedia ufficio, Velluto morbido, retro in PU lavabile, Camera da Letto, Bianco Crema, Collezione LENNA OBG020WD01",
-    "brand": "SONGMICS",
-    "model": "OBG020WD01",
-    "image": "https://m.media-amazon.com/images/I/31cGyNamGOL._SL500_.jpg",
-    "price": {
-      "value": 85.01,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 4,
-      "salesRank": 9150,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "Elegante e versatile: Con il suo aspetto chic e le linee semplici e geometriche, questa sedia girevole aggiungerà un fascino unico alla tua stanza. Puoi usarla per lavoro, studio o trucco",
-      "Compatta: Questa sedia da scrivania compatta e girevole a 360° (60 x 60 cm) è regolabile in altezza di 10 cm e non ha braccioli. Quando non è in uso, puoi far scorrere la sedia sotto la scrivania per risparmiare spazio",
-      "Elevato comfort di seduta: Doppio cuscino ben imbottito (spessore superiore 7 cm), sedile curvo e ampio allevia la pressione sui fianchi; la parte anteriore in tessuto di velluto è traspirante. Tutto offre un elevato comfort di seduta",
-      "Montaggio facile: Fissare il supporto della seduta sotto il sedile con le viti, installare il pistone a gas e le rotelle: la sedia per computer è pronta in pochi passaggi",
-      "Robusta e resistente: Grazie al pistone a gas di alta qualità, alle rotelle premium e alla base stabile, la sedia da scrivania offre una presa forte e può supportare fino a 110 kg"
-    ]
-  },
-  {
-    "asin": "B08J3SGS1Q",
-    "category": "sedie-ergonomiche",
-    "title": "DIABLO X-Horn 2.0 Sedia da Gaming Gamer Poltrona da Ufficio Scrivania Girevole Braccioli 3D Design Ergonomico Supporto Lombare Meccanismo di Inclinazione Bianco Normal (L)",
-    "brand": "DIABLO",
-    "model": "5902560337853",
-    "image": "https://m.media-amazon.com/images/I/31ABjPrK1eL._SL500_.jpg",
-    "price": {
-      "value": 194.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "salesRank": 36105,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "X-Horn 2.0 - La nostra robusta sedia da gioco promette un'esperienza di seduta unica durante le ore di sessioni di gioco o il lavoro a lungo termine sul PC. La costruzione ergonomica della sedia offre un eccellente supporto per la testa e l'intera colonna vertebrale. Ideale per l'uso in casa o in ufficio per diverse ore.",
-      "Molto confortevole - Il compito dell'X-Horn è aumentare notevolmente il comfort di seduta. Lo schienale con funzione di inclinazione può essere inclinato fino a circa 160 °. I comodi braccioli possono essere regolati in 3 direzioni (verticalmente, orizzontalmente e ruotabili da sinistra a destra) e possono essere impostati individualmente in base alle proprie esigenze.",
-      "COLONNA VERTEBRALE SANA - La sedia ha una forma ergonomica e costringe il corpo a sedersi in una posizione seduta dritta e corretta e previene potenziali mal di testa e mal di schiena. I cuscini regolabili in memory schiuma per la testa e la regione lombare si adattano perfettamente al corpo e riducono l'affaticamento fisico.",
-      "Colonna vertebrale sana - Il robusto telaio in metallo e la base stabile rendono la sedia durevole. Le ruote in gomma assicurano movimenti fluidi senza graffiare il pavimento. La pistone a gas antideflagrante (classe di sicurezza 4) può essere caricata fino a 150 kg. Regolabile in altezza e ruotabile liberamente di 360 °.",
-      "Stabilita e durata - La sedia da ufficio è rifinita con cura fin nei minimi dettagli. I materiali utilizzati sono di altissima qualità. Il rivestimento in finta pelle HDS è piacevole al tatto ed è impermeabile e facile da pulire. La schiuma fredda di alta qualità garantisce elasticità e comfort di seduta eccezionale. Dimensioni consigliate per la sedia: fino a 180 cm."
-    ]
-  },
-  {
-    "asin": "B0GYFKPLYG",
-    "category": "sedie-ergonomiche",
-    "title": "DIABLO Sedia Gaming Ergonomica Professionale Sedia Ufficio Reclinabile 140 Gradi Supporto Lombare Schienale Alto Accoudoirs Regolabili Altezza Regolabile Tessuto Traspirante Comfort",
-    "brand": "DIABLO",
-    "model": "X one",
-    "image": "https://m.media-amazon.com/images/I/312JnCd4aZL._SL500_.jpg",
-    "price": {
-      "value": 249.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 6,
-      "salesRank": 49481,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "ERGONOMIA AVANZATA PER POSTURA CORRETTA E COMFORT PROLUNGATO - La sedia gaming ergonomica è progettata per sostenere l’intero corpo durante lunghe sessioni di lavoro, studio o gioco. La struttura favorisce l’allineamento naturale della colonna vertebrale, riducendo la pressione su schiena e zona cervicale.",
-      "ESSUTO TRASPIRANTE RESISTENTE PER UTILIZZO INTENSIVO - Il rivestimento in tessuto tecnico garantisce una ventilazione costante, evitando accumulo di calore e sudorazione durante sessioni prolungate. Il materiale è progettato per resistere all’usura quotidiana mantenendo nel tempo le sue proprietà. La superficie è facile da pulire, permettendo di mantenere la sedia sempre in condizioni ottimali sia in ambiente domestico che professionale.",
-      "SEDUTA CON SCHIUMA DOPPIA DENSITÀ PER SUPPORTO EQUILIBRATO - La tecnologia a doppio strato combina morbidezza e stabilità, offrendo una seduta confortevole e resistente alla deformazione. La schiuma si adatta ai movimenti del corpo, distribuendo il peso in modo uniforme e riducendo i punti di pressione. Ideale per chi trascorre molte ore seduto e cerca una soluzione durevole e performante.",
-      "REGOLAZIONI COMPLETE PER MASSIMA PERSONALIZZAZIONE - Lo schienale reclinabile fino a 140 gradi consente di passare facilmente da una posizione attiva a una rilassata. L’altezza regolabile permette un adattamento perfetto alla scrivania, mentre i braccioli regolabili supportano correttamente le braccia. Questa combinazione migliora l’ergonomia complessiva e riduce l’affaticamento durante l’utilizzo prolungato.",
-      "STRUTTURA ROBUSTA FINO A 140 KG CON MOVIMENTO FLUIDO E SILENZIOSO - La costruzione solida garantisce stabilità e sicurezza durante l’uso quotidiano. Il pistone di alta qualità permette regolazioni fluide e precise, mentre le ruote silenziose assicurano spostamenti senza sforzo su diversi tipi di pavimento. Una soluzione affidabile pensata per durare nel tempo e offrire comfort costante"
-    ]
-  },
-  {
-    "asin": "B0GZ4G3TZC",
-    "category": "sedie-ergonomiche",
-    "title": "ELABEST X100 Sedia da Ufficio Ergonomica in Rete con Poggiapiedi Retrattile | Schienale Alto, Supporto Lombare 3D, Inclinazione a 120°, Poggiatesta 3D, Braccioli 5D Pieghevoli per Smart Working e Studio",
-    "brand": "ELABEST",
-    "model": "X100",
-    "image": "https://m.media-amazon.com/images/I/51F-UzvRWkL._SL500_.jpg",
-    "price": {
-      "value": 329.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 7,
-      "salesRank": 21305,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "【Comfort per Smart Working e Ufficio】 ELABEST X100 è una sedia da scrivania girevole sviluppata per professionisti e telelavoratori. Combina uno schienale alto, supporto lombare 3D, poggiatesta regolabile e un'inclinazione di 90-120°. Una soluzione ergonomica ideale per la casa e contesti di coworking",
-      "【Supporto Lombare Attivo 3D】 Il sistema di sostegno vertebrale si regola in profondità (±4cm), altezza (±5cm) e inclinazione (15°). Riempie con precisione la curva della schiena per garantire un allineamento posturale ottimale, riducendo drasticamente la fatiga durante giornate lavorative di oltre 8 ore",
-      "【Braccioli 5D Pieghevoli a 90°】 Gestisci lo spazio in modo efficiente grazie ai braccioli 5D configurabili (altezza, larghezza, profondità, rotazione) e ribaltabili. Consentono di risparmiare il 30% di ingombro, permettendo alla struttura di scorrere sotto la scrivania. Perfetta per stanze piccole e open space",
-      "【Inclinazione 90-120° con Poggiapiedi】 Comfort personalizzato per ogni attività. La reclinazione bloccabile in 3 posizioni (90°-110°-120°) e il poggiapiedi retrattile da 46 cm offrono il massimo relax durante la lettura o il riposo. Svolge anche un'eccellente funzione come sedia da gaming nelle pause",
-      "【Regolazione Morfologica su Misura】 Adatta a utenti da 1,55 m a 1,90 m. Il poggiatesta 3D (altezza 5,8 cm, angolo 45°, profondità 75°) riduce l'affaticamento cervicale del 31%. La seduta si eleva da 46,5 a 58,5 cm, accogliendo perfettamente sia studenti che professionisti"
-    ]
-  },
-  {
-    "asin": "B0GKVPPQPV",
-    "category": "sedie-ergonomiche",
-    "title": "WXJHL Sedia da Ufficio Domestico Ergonomica in Maglia Traspirante - Schienale Alto Regolabile in Altezza,Girevole con Braccioli Ribaltabili e Supporto Lombare(Grigio)",
-    "brand": "WXJHL",
-    "model": "03IT-EU-699-Grey",
-    "image": "https://m.media-amazon.com/images/I/61qfuJBfwjL._SL500_.jpg",
-    "price": {
-      "value": 79.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 8,
-      "salesRank": 249250,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "[Braccioli Ribaltabili]La sedia da ufficio è dotata di braccioli ribaltabili studiati per massimizzare l'uso dello spazio.I comodi braccioli alleviano il disagio ai gomiti e, quando non in uso,si ripiegano di 90° verso l'alto per riporre la sedia sotto la scrivania,risparmiando spazio prezioso.",
-      "[Sedia da Computer Ergonomica]La sedia presenta una schienale alto a forma di S con supporto lombare.Assume una corretta postura seduta per un'esperienza più confortevole.L'elasticità della rete migliora il comfort dorsale disperdendo il calore in eccesso.",
-      "[Design Multifunzionale]L'altezza della seduta di questa sedia girevole 360° è regolabile facilmente con una leva pneumatica (intervallo 10 cm).In più,la comoda sedia da ufficio ha rotelle in PU silenziose che ruotano liberamente a 360°,proteggendo il pavimento.",
-      "[Design in mesh traspirante]Schienale e cuscino sono realizzati in mesh nylon traspirante di alta qualità,che disperde aria e calore corporeo in tempo reale,assicurando freschezza e comfort durante il lavoro.Il tessuto elastico e resistente all'usura ne migliora la praticità.Ideale per uffici,camere da letto,studi e soggiorni.",
-      "[Montaggio Semplice]La vostra sedia per ufficio domestico include una guida all'installazione e tutti gli elementi e gli strumenti necessari.Potete assemblare la sedia seguendo i passi nel manuale. Il montaggio può essere completato in 10-15 minuti."
-    ]
-  },
-  {
-    "asin": "B07TDPZM2K",
-    "category": "sedie-ergonomiche",
-    "title": "Yaheetech Sedia da Ufficio Ergonomica Poltrona con Supporto Lombare Nera | Poggiatesta Braccioli Regolabile Schienale Alto Funzione Dondolo Route Girevole in Rete Traspirante Capacità 150 kg",
-    "brand": "Yaheetech",
-    "model": "FR-5927170820",
-    "image": "https://m.media-amazon.com/images/I/417bqQN37PL._SL500_.jpg",
-    "price": {
-      "value": 89.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 9,
-      "salesRank": 559,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "Test di resistenza rigorosi: Questa sedia da ufficio è certificata SGS (SDHL241202405001FT) e conforme agli standard EN1335. Il cilindro di sollevamento a gas ha superato i test BIFMA, oltre a 100.000 cicli di impatto e 120.000 cicli di rotazione certificati da SGS. Con una capacità di carico di 150 kg e una base dal diametro di 70 cm, offre maggiore stabilità e resistenza per un utilizzo affidabile",
-      "Poggiatesta extralarge e regolabile: Un grande poggiatesta della sedia imbottita offre un supporto comfort e adeguato per la testa. Inoltre, regolabilità in altezza consente di effettuare regolazioni personalizzate per rilassare il collo e la testa",
-      "Stabilità e Comfort: Questa sedia da ufficio ha una base larga a stella Ø 70 cm per stabilità ideale. Il cuscino per sedile in schiuma spesso 9,5 cm offre comfort prolungato, migliorando l'esperienza di lavoro",
-      "Braccioli imbottiti regolabili a 90°: Stai ancora lottando con i braccioli della tua sedia da scrivania? Piega i braccioli verso l'alto e otterrai una sedia da ufficio senza braccioli. Apriteli, la imbottitura porge il comfort e relax per le braccia",
-      "Ergonomia Avanzata, Comfort Prolungato: Questa sedia da ufficio in rete traspirante combina seduta in schiuma da 9,5 cm, supporto lombare regolabile di 5 cm e altezza seduta regolabile da 45 a 55 cm, per aiutare ad alleviare la pressione su schiena e glutei durante studio o lavoro. Capacità di carico massima: 150 kg"
-    ]
-  },
-  {
-    "asin": "B0C2HQB3SX",
-    "category": "sedie-ergonomiche",
-    "title": "Sedia da Ufficio con Supporto Lombare e Braccioli Regolabili, Nero | Sedia Ufficio Ergonomica in Rete Traspirante, Altezza Regolabile e Schienale Inclinabile con Ruote Girevoli",
-    "brand": "rattantree",
-    "model": "AM128-AB",
-    "image": "https://m.media-amazon.com/images/I/41-N88vKn6L._SL500_.jpg",
-    "price": {
-      "value": 69.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 10,
-      "salesRank": 547,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "【Braccioli regolabili a 90°】 I braccioli regolabili consentono di spingere la sedia sotto la scrivania per risparmiare spazio. O quando vuoi riposare le mani, i braccioli imbottiti possono sostenere perfettamente i gomiti e fornire supporto alle spalle e alla parte superiore del corpo.",
-      "【Schienale ergonomico】 Lo schienale ergonomico si adatta alla curva naturale della parte bassa della schiena, consentendoti di rimanere concentrato e rilassato prevenendo il dolore alla colonna vertebrale. La parte posteriore in rete di poliestere premium mantiene il tuo corpo fresco e confortevole consentendo un flusso d'aria continuo.",
-      "【Morbidezza e traspirabilità】 Riempito con schiuma morbida ad alta densità per contribuire a creare comfort e supporto duraturi, consentendo di mantenere uno stato confortevole. Questa sedia da ufficio ti aiuterà a ridurre l'affaticamento e a rimanere produttivo per tutto il giorno.",
-      "【Forte e durevole】 Certificato SGS Level 2 Gaslift, più sicuro e stabile. La base robusta e le ruote in nylon a scorrimento regolare conferiscono alla sedia ergonomica un'eccellente stabilità e mobilità. Ha inoltre superato il test di spinta di 102 kg e la pressione statica di 950 kg.",
-      "【Facile da montare】 Nella confezione sono inclusi un manuale di assemblaggio dettagliato e tutte le parti necessarie. Puoi facilmente assemblare questa sedia per computer seguendo i passaggi nelle istruzioni senza strumenti aggiuntivi. È facile da configurare e può essere eseguito da una sola persona in soli 20 minuti."
-    ]
-  },
-  {
-    "asin": "B07ZCM9YH1",
-    "category": "sedie-ergonomiche",
-    "title": "SONGMICS Sedia da Ufficio, Sedia da Computer Ergonomica, con Poggiatesta | Sedia Girevole, Sedia di Rete, Supporto Lombare, Braccioli Pieghevoli, Oscillante, Nero Inchiostro, COLLEZIONE KIME OBN37BK",
-    "brand": "SONGMICS",
-    "model": "OBN37BK",
-    "image": "https://m.media-amazon.com/images/I/41SmwlDqBQL._SL500_.jpg",
-    "price": {
-      "value": 79.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 11,
-      "salesRank": 1115,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "Sedia Ergonomica Posturale: Lo schienale a forma di S si adatta alla curva della colonna vertebrale, mentre il supporto lombare regolabile e il poggiatesta alleviano la fatica; questa sedia ufficio Nero Inchiostro è ideale per lunghe ore di lavoro",
-      "Seduta Imbottita Traspirante: Il cuscino in spugna spesso 8 cm riduce la pressione sui fianchi, mentre la rete dello schienale offre un'ottima traspirabilità, mantenendoti fresco anche se rimani seduto a lungo sulla sedia da scrivania",
-      "Altezza e Inclinazione Regolabili: Regola l'altezza in base alle tue esigenze e inclina questa sedia pc tra 90 e 105 gradi per rilassare il corpo; una poltrona ufficio perfetta per alternare momenti di concentrazione a pause rigeneranti",
-      "Braccioli Ribaltabili Salvaspazio: I braccioli possono essere sollevati per spingere la sedia sotto il tavolo, risparmiando spazio; con dimensioni di 64 x 64 x (110-118) cm, è un'ottima sedia scrivania per mantenere la stanza in ordine",
-      "Base In Acciaio: Dotata di un pistone a gas e una base in acciaio che supporta fino a 120 kg; questa sedia da scrivania è dotata di rotelle che scorrono fluide e silenziose"
-    ]
-  },
-  {
-    "asin": "B0C2HQ1R11",
-    "category": "sedie-ergonomiche",
-    "title": "Sedia da Ufficio, Sedie Scrivania con Poggiatesta Regolabile, Nero | Sedia Ergonomica per Computer con Braccioli Regolabili e Supporto Lombare per Home Office",
-    "brand": "rattantree",
-    "model": "AM128-AB",
-    "image": "https://m.media-amazon.com/images/I/416ROn+SGjL._SL500_.jpg",
-    "price": {
-      "value": 76.94,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 12,
-      "salesRank": 547,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "[Design ergonomico] con il poggiatesta ergonomico a forma di S, lo schienale e il supporto lombare, la sedia per computer rattantree si adatta perfettamente ai contorni del tuo corpo e offre un comfort ottimale per la schiena. Ti aiuta a ridurre l'affaticamento e a rimanere produttivo per tutto il giorno.",
-      "[Funzioni multi-regolabili] 5 funzioni di regolazione intuitive ti consentono di trovare la posizione di seduta più comoda e rilassarti per lunghe ore. Poggiatesta regolabile, braccioli, supporto lombare, altezza del sedile e modalità rocker ti offrono un'esperienza di seduta personalizzata.",
-      "[Comodo e durevole] La superficie dello schienale e del cuscino è realizzata in rete di poliestere di alta qualità, che ha un'elevata elasticità, resistente all'usura e traspirante. il cuscino del sedile è imbottito con una spessa spugna ad alta densità, morbida e resistente. Le ruote in nylon girano liberamente a 360 gradi e scorrono silenziose su qualsiasi tipo di pavimento.",
-      "La base metallica e le ruote lisce in nylon offrono un'eccellente stabilità e mobilità. Ha inoltre superato un test di spinta di 102 kg e un test di pressione statica di 950 kg.",
-      "[Facile da montare] il manuale di istruzioni dettagliato e tutte le parti necessarie sono incluse nella confezione. Puoi facilmente assemblare questa sedia da ufficio seguendo I passaggi nelle istruzioni senza strumenti aggiuntivi. È facile da configurare e può essere eseguito da una sola persona in soli 20 minuti."
-    ]
-  },
-  {
-    "asin": "B08S41S9R5",
-    "category": "sedie-ergonomiche",
-    "title": "BASETBL Sedia da ufficio ergonomica con supporto lombare, Nera | Poltrona da ufficio con altezza regolabile, schienale alto e seduta girevole per studio e lavoro",
-    "brand": "BASETBL",
-    "model": "DECHAF003",
-    "image": "https://m.media-amazon.com/images/I/41EwW1In0xL._SL500_.jpg",
-    "price": {
-      "value": 109.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 14,
-      "salesRank": 4523,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "【Eccellenza ergonomica】Sperimenta la sedia da ufficio BASETBL con un'ergonomia personalizzabile. È dotata di supporto lombare, schienale alto, sedile imbottito e soffice, e cuscino in schiuma spessa per offrire un comfort personalizzato. La sedia scrivania può essere reclinata fino a un angolo rilassante di 110°.",
-      "【Sedia versatile per qualsiasi ambiente di lavoro】Progettata con una gamma di regolazione dell'altezza del poltrona ufficio da 46 a 56 cm e una capacità di carico di 150 kg (330 libbre), questa sedia è adatta a persone con altezze comprese tra 155 cm e 190 cm. Il suo design semplice e moderno si adatta perfettamente a uffici aziendali, uffici domestici, spazi di co-working e istituti di istruzione. Una scelta versatile per qualsiasi ambiente professionale.",
-      "【Componenti robusti】Dotata di rotelle silenziose in PU a 360°, questa sedia scivola facilmente su qualsiasi tipo di pavimento, inclusi legno, moquette e piastrelle. Goditi una mobilità fluida e silenziosa senza preoccuparti di graffi o segni sul tuo pavimento. La nostra sedia ergonomica vanta una solida base in metallo da 67 cm, più ampia per una maggiore stabilità, e un pistone a gas certificato SGS di classe 3.",
-      "【Manutenzione senza problemi】La superficie resistente alle macchie mantiene non solo un aspetto premium, ma garantisce anche una facile pulizia per una manutenzione senza problemi. I braccioli morbidi, anch'essi rivestiti in pelle PU, offrono un'esperienza confortevole e di supporto per le tue braccia.",
-      "【Facile montaggio】Tutti gli strumenti necessari e le istruzioni dettagliate sono inclusi per la tua comodità. Goditi la tranquillità con la nostra politica di reso e cambio di 30 giorni, oltre a sostituzioni gratuite dei pezzi entro 2 anni. Se hai domande post-vendita, rapidamente accedi al supporto - \"I tuoi ordini\" > trova l'ID dell'ordine > fai clic su \"Contatta il vendito-re\"."
-    ]
-  },
-  {
-    "asin": "B0H69GSQ9C",
-    "category": "sedie-ergonomiche",
-    "title": "naspaluro Sedia Ergonomica da Ufficio con Poggiapiedi, Braccioli 6D Ribaltabili, Supporto Lombare Regolabile, Poggiatesta 3D, Sedia Scrivania Posturale per Casa Ufficio, 150 kg, Nero",
-    "brand": "naspaluro",
-    "model": "P04-IT",
-    "image": "https://m.media-amazon.com/images/I/51BTFuf6kAL._SL500_.jpg",
-    "price": {
-      "value": 179.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 15,
-      "salesRank": 13460,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "【Appendiabiti Integrato e Struttura Robusta – Praticità e Stabilità】La sedia ergonomica da ufficio Naspaluro è dotata di un pratico appendiabiti integrato sul retro dello schienale, ideale per tenere giacche, blazer e altri indumenti sempre a portata di mano, mantenendo la postazione di lavoro ordinata. La struttura rinforzata, la base in metallo e le rotelle silenziose a 360° garantiscono stabilità nell'utilizzo quotidiano, con una portata massima di 150 kg. Disponibile in Nero e Grigio, è ideale per ufficio, home office e postazioni gaming.",
-      "【Braccioli 6D Ribaltabili – Massima Libertà di Movimento】 I braccioli 6D offrono 6 possibilità di regolazione per adattarsi alle diverse posture e attività quotidiane. Grazie alla funzione ribaltabile fino a 90°, puoi sollevarli facilmente per avvicinare la sedia alla scrivania e risparmiare spazio quando non la utilizzi.",
-      "【Poggiatesta 3D Regolabile – Supporto Personalizzato per il Collo】Il poggiatesta 3D Naspaluro si regola in altezza, inclinazione e profondità per adattarsi alla tua corporatura, garantendo un sostegno confortevole a testa e collo. Perfetto per lavorare al computer, leggere o rilassarsi, aiuta a mantenere una postura corretta anche dopo molte ore di utilizzo.",
-      "【Poggiapiedi Estraibile e Schienale Reclinabile a 145° – Relax Quando Vuoi】 Estrai il poggiapiedi e reclina lo schienale fino a 145°, per passare facilmente dalla posizione di lavoro a quella di riposo. La combinazione di poggiapiedi estraibile e schienale reclinabile crea una comoda postazione per rilassarti durante le pause.",
-      "【Supporto Lombare Regolabile in Altezza – Sostegno Ergonomico】 Il supporto lombare regolabile in altezza permette di individuare la posizione più adatta alla zona inferiore della schiena, offrendo un sostegno mirato durante il lavoro. Una soluzione pratica per migliorare il comfort e mantenere una postura più naturale durante le lunghe sessioni alla scrivania."
-    ]
-  },
-  {
-    "asin": "B0FFB7CCV3",
-    "category": "sedie-ergonomiche",
-    "title": "Soberine Sedia Scrivania Ufficio Ergonomica con Supporto Lombare Nero | Altezza Regolabile, con Braccioli, Ruote Girevole, Traspirante, Funzione Dondolo, per Camera Ufficio Soggiorno",
-    "brand": "Soberine",
-    "model": "SO3l7f0001001",
-    "image": "https://m.media-amazon.com/images/I/41Uxr8bJfTL._SL500_.jpg",
-    "price": {
-      "value": 50.34,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 16,
-      "salesRank": 5618,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "Base a stella e Ruote Orientabili: la sedia dispone una base grande a stella stabile con diametro di 60 cm e 5 ruote girevoli a 360 gradi, garantendo un movimento fluido e mantenendo il tuo ritmo di lavoro veloce",
-      "Sedia da ufficio Reclinabile: questa sedia da ufficio in rete può essere inclinata all'indietro semplicemente estraendo la leva, inoltre sotto il sedile trovate una manopola per il controllo della tensione dell’inclinazione, al fine di regolare l’angolo",
-      "Altezza Regolabile: In base alle proprie esigenze, l'altezza del sedile di questa sedia in rete può essere regolata fino a 45 cm tirando semplicemente la leva sotto il sedile",
-      "Sedile più Grande e Girevole a 360°: In questo modello abbiamo aggiornato le dimensioni del sedile, impostando la larghezza a 52,5 cm, la profondità a 51 cm e lo spessore a 6,5 cm. Questi aggiornamenti ci permettono di offrirti un sedile più morbido e più ampio. Il sedile girevole a 360°, ti permette di parlare comodamente con i tuoi colleghi e prendere le tue cose",
-      "Schienale Ergonomico e Traspirante: la sedia è dotata di schienale in rete a maglia densa che consente un migliore flusso d'aria, accelerando la dissipazione di calore e umidità. Lo schienale curvo può allinearsi perfettamente con la linea del corpo e supportare la curva della colonna vertebrale"
-    ]
-  },
-  {
-    "asin": "B0F9N8SJLN",
-    "category": "sedie-ergonomiche",
-    "title": "Soberine Sedia da Ufficio Scrivania Ergonomica Lombare Portata 136kg Nero | Altezza Regolabile, con Braccioli, Ruote Girevole, Traspirante, Funzione Dondolo, per Camera Ufficio Soggiorno",
-    "brand": "Soberine",
-    "model": "SOf3j10002001",
-    "image": "https://m.media-amazon.com/images/I/41A4hXaENNL._SL500_.jpg",
-    "price": {
-      "value": 50.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:01.767Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 17,
-      "salesRank": 5207,
-      "checkedAt": "2026-12-30T11:54:01.767Z"
-    },
-    "features": [
-      "Base a stella e Ruote orientabili: la sedia dispone una base grande a stella stabile con diametro di 60 cm e 5 ruote girevoli a 360 gradi, garantendo un movimento fluido e mantenendo il tuo ritmo di lavoro veloce",
-      "Ergonomica e Reclinabile: lo schienale della sedia può allinearsi perfettamente alla linea del corpo umano e sostenere la curva della colonna vertebrale. Il sistema di supporto lombare assomiglia a un paio di mani, che spingono verso l'alto e tengono la schiena bassa. Anche lo schienale è reclinabile, basta estrarre la leva sotto il sedile e ruotare la manopola rotonda per controllare la tensione",
-      "Struttura Robusta e Sicura: questa sedia da ufficio è costruita in una resistente rete di nylon, presenta una base a stella robusta, rotelle solide e un cilindro a gas. Il prodotto ha superato il test BIFMA X5.1, raccomandato dunque per l'uso in ufficio, non superando comunque i 136 kg",
-      "Massimo Comfort: per offrirvi un’esperienza ottimale, le dimensioni di questa sedia sono state aggiornate per rispettare le vostre esigenze quotidiane. Il sedile di questa sedia ergonomica presenta una larghezza di 52,5 cm, 51 cm di profondità e 7 cm di spessore",
-      "Regolabile: l’altezza del sedile della sedia può essere regolato da 35 fino a 45 cm, esercitando una piccola pressione verso il basso in corrispondenza della leva sotto il sedile. Inoltre, spingendo o tirando la leva sotto il sedile, questa sedia può essere inclinata in avanti o all’indietro, in base alle proprie esigenze"
     ]
   },
   {

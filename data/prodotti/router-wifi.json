@@ -1,5 +1,86 @@
 [
   {
+    "asin": "B0DFWMZ168",
+    "category": "router-wifi",
+    "title": "FRITZ!Box 5690 Pro, Premium Modem Router Wi-Fi 7 Tri Band (2.4 GHz, 5 GHz, 6 GHz) Fino a 18.500 Mbit/s, per FTTC E/VDSL, ADSL e Fibra Ottica con ONT, 1x Wan 2,5 Gb, 4x Lan Gb, Zigbee, Mesh",
+    "brand": "FRITZ!",
+    "model": "20003058",
+    "image": "https://m.media-amazon.com/images/I/312iYE3ZxOL._SL500_.jpg",
+    "price": {
+      "value": 349,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 4826,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Connessione flessibile per fibra ottica: Supporta gli standard GPON e AON, offrendo la massima compatibilità con le diverse connessioni in fibra ottica.",
+      "Porta WAN da 2,5 Gigabit: Permette di collegare il router a qualsiasi modem, sia esso per linea telefonica o fibra ottica, sfruttando al massimo la velocità di connessione.",
+      "4 porte LAN Gigabit: Ideali per collegare computer, console di gioco e altri dispositivi alla rete locale con la massima velocità.",
+      "Porta USB 3.1: Per collegare hard disk esterni, stampanti o altri dispositivi USB.",
+      "Wi-Fi 7 tri-band: Garantisce velocità di connessione elevatissime, una maggiore efficienza nella gestione di più dispositivi connessi contemporaneamente e una latenza ridotta. La tri-band, con l'aggiunta della banda a 6 GHz, offre una capacità e velocità senza precedenti."
+    ]
+  },
+  {
+    "asin": "B0CYT3Q54S",
+    "category": "router-wifi",
+    "title": "Cudy AX3000 5-Porta GbE WiFi 6 Router, Controllo Cloud, OpenWrt, WR3000S | Compatibile con OpenWrt, 2402+574 Mbps, 5x GbE, Copertura 130 m², 200 Dispositivi, MU-MIMO, Cudy Mesh, Server e Client VPN",
+    "brand": "Cudy",
+    "model": "WR3000S",
+    "image": "https://m.media-amazon.com/images/I/418wURLxJhL._SL500_.jpg",
+    "price": {
+      "value": 59.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 6243,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Wi-Fi 6 AX3000 e Ampia Copertura: Wi-Fi 6 dual-band a 4 stream con velocità fino a 2402 Mbps su 5 GHz e 574 Mbps su 2,4 GHz; copre fino a 130 m² (1.400 ft²) e migliora la copertura del segnale grazie alla tecnologia Beamforming",
+      "5 Porte Gigabit e CPU Dual-Core: Dotato di 1 porta WAN Gigabit e 4 porte LAN Gigabit per connessioni cablate veloci; il processore dual-core da 1,3 GHz supporta attività di rete impegnative e la gestione di più operazioni contemporaneamente",
+      "200 Dispositivi e Wi-Fi Efficiente: Supporta fino a 200 dispositivi connessi consigliati, con una capacità massima di 512; OFDMA, MU-MIMO e BSS Color migliorano l'efficienza della rete quando numerosi dispositivi sono attivi contemporaneamente",
+      "Cudy Mesh e Modalità Flessibili: Estendi la copertura Wi-Fi con Cudy Mesh tramite collegamento cablato o wireless; modalità Router, Access Point, Ripetitore, WISP e Client, con configurazione e gestione tramite Cudy App e controllo cloud",
+      "VPN e Sicurezza Avanzata: Server e client VPN con WireGuard, OpenVPN, IPsec, ZeroTier, PPTP e L2TP; WPA3, isolamento client, WPS, Captive Portal, Wake on LAN e rilevamento online; firmware OpenWrt scaricabile dal sito ufficiale Cudy"
+    ]
+  },
+  {
+    "asin": "B0CG9YMR1W",
+    "category": "router-wifi",
+    "title": "TP-Link Deco S1900 Sistema Mesh Wi-Fi AC1900Mbps, Router/Access Point, 3pz | 3 Porte Gigabit, Parental Control, Compatibile con Alexa, Copertura Fino a 520m², Massima Compatibilità",
+    "brand": "TP-Link",
+    "model": "Deco S1900(3-pack)",
+    "image": "https://m.media-amazon.com/images/I/41XKPr7Js7L._SL500_.jpg",
+    "price": {
+      "value": 129.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 1941,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Velocità WiFi a 1900 Mbps - Goditi le tue serie preferite in 4K con velocità combinate fino a 1900 Mbps (600 Mbps su 2,4 GHz e 1300 Mbps su 5 GHz) con tecnologia MIMO 3×3 MU-MIMO",
+      "Connetti 100+ dispositivi - Connetti 100+ dispositivi - Deco gestisce il traffico anche sulle reti più trafficate e offre connessioni senza ritardi per oltre 100 dispositivi",
+      "Copertura senza soluzione di continuità migliorata: grazie alla tecnologia Deco Mesh avanzata, i dispositivi lavorano insieme per creare una rete unificata con un unico nome di rete. I dispositivi passano automaticamente tra i dispositivi Deco quando ci si sposta nel tuo appartamento per raggiungere la massima velocità possibile",
+      "Gigabit Ethernet completo – 3 porte Gigabit WAN/LAN Ethernet offrono un solido accesso a Internet ad alta velocità",
+      "Robusto controllo parentale: limita il tempo online e blocca i siti Web non idonei in base ai profili creati per ogni membro della famiglia"
+    ]
+  },
+  {
     "asin": "B07KJ2TDMR",
     "category": "router-wifi",
     "title": "TP-Link Deco M4 Sistema Mesh Wi-Fi AC1200Mbps, Router/Access Point, 2pz",
@@ -40,6 +121,109 @@
         "value": 89.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0H7WJT288",
+    "category": "router-wifi",
+    "title": "Cudy AX3000 Wi-Fi 6 2-Porta Gigabit Sistema WiFi Mesh, 80 m², M3000S 1-Pack | 2402+574 Mbps Dual Band WiFi 6, 2x Gigabit Ethernet Porta, Mesh Senza Interruzioni, Server e Client VPN, 160MHz",
+    "brand": "Cudy",
+    "model": "M3000S 1-Pack",
+    "image": "https://m.media-amazon.com/images/I/21ardwuBAZL._SL500_.jpg",
+    "price": {
+      "value": 49.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 21614,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Wi-Fi 6 AX3000 e ampia copertura: Wi-Fi 6 dual band a 4 stream con velocità fino a 2402 Mbps su 5 GHz e 574 Mbps su 2,4 GHz; 1 unità: 90 m² (970 sq.ft), 2 unità: 200 m² (2100 sq.ft), 3 unità: 270 m² (2900 sq.ft)",
+      "Porte Gigabit e CPU dual-core: Ogni unità Mesh integra 2 porte Ethernet Gigabit per collegare via cavo PC, console e Smart TV, oltre a un processore dual-core da 1,2 GHz per prestazioni di rete fluide",
+      "Wi-Fi Mesh e connessione stabile: Cudy Mesh estende la copertura wireless in tutta la casa; il backhaul simultaneo multibanda e Beamforming migliorano la stabilità del segnale, supportando fino a 128 dispositivi (50 consigliati)",
+      "Gestione semplice e modalità flessibili: Configura e gestisci la rete con l’app Cudy e il controllo cloud, collega rapidamente i dispositivi tramite WPS e scegli tra router Wi-Fi, access point, ripetitore, WISP e client",
+      "VPN e sicurezza avanzata: Supporta WireGuard, OpenVPN, IPsec, PPTP e L2TP come server e client VPN, oltre a WPA/WPA2/WPA3, isolamento Separate Client, Wake on LAN e Online Detection"
+    ]
+  },
+  {
+    "asin": "B0DBVYKZT8",
+    "category": "router-wifi",
+    "title": "TP-Link Archer NX200 Router 5G con Sim WiFi 6 AX1800 Dual Band Gigabit",
+    "brand": "TP-Link",
+    "image": "https://m.media-amazon.com/images/I/3106MPkVPgL._SL500_.jpg",
+    "price": {
+      "value": 219.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 44602,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Velocità",
+        "Rapporto qualità-prezzo",
+        "Facilità di configurazione"
+      ],
+      "mixed": [
+        "Affidabilità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Supporto connettività 5G - Connetti la tua casa sfruttando connettività 5G avanzata con velocità di download fino a 4,6 Gbps e condividi la rete con più dispositivi Wi-Fi",
+      "Wi-Fi 6 AX1800 - Fino a 1201Mbps (5GHz) + 574Mbps (2.4GHz)",
+      "Plug & Play - Inserisci una SIM Card e sei subito pronto a connetterti",
+      "Supporto EasyMesh - Espandi Wi-Fi aggiungendo un extender compatibile con EasyMesh e goditi una rete senza interruzioni di segnale",
+      "Porta Gigabit WAN/LAN - La porta WAN/LAN gigabit consente a NX200 di funzionare come un router wireless tradizionale compatibile con modem via cavo, fibra e DSL"
+    ],
+    "priceHistory": [
+      {
+        "value": 219.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 329.99,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
+  },
+  {
+    "asin": "B0FT84BSG5",
+    "category": "router-wifi",
+    "title": "Router HUAWEI WiFi Mesh 3+, Wi-Fi 6 a doppia banda AX3000, Wi-Fi per tutta la casa, oltre 250 connessioni di dispositivi, roaming senza interruzioni, penetrazione delle pareti, confezione da 3",
+    "brand": "HUAWEI",
+    "model": "NVWA-AX30-23",
+    "image": "https://m.media-amazon.com/images/I/31aWDJbv68L._SL500_.jpg",
+    "price": {
+      "value": 109.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 3000,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "HUAWEI WiFi 6 Plus supporta connessioni a 3.000 Mbps velocissime, supportato dalla tecnologia Wi-Fi 6 a doppia banda, per consentire lo streaming, il download e la navigazione in un batter d'occhio",
+      "Mesh connette il dispositivo al segnale più forte in 50 ms, per una connessione fluida e ininterrotta mentre ti sposti da una stanza all'altra, scegliendo la soluzione più adatta alla tua casa, la confezione da 1 per 2-3 camere³, la confezione da 2 per 3-4 camere, o la confezione da 3 per 4-6 camere",
+      "HUAWEI WiFi Mesh 3+ è progettato per oltre 250 dispositivi (confezione da 3) per streaming 4k senza ritardi, videogame competitivi e conferenze senza interruzioni3",
+      "Gli amplificatori di potenza ad alte prestazioni penetrano nella parete per trasmettere un segnale più forte in ogni momento",
+      "Game Turbo è in grado di rilevare a quale gioco stai giocando e di spianarti la strada grazie alla creazione di una super connessione con un ritardo minimo e il 20% di latenza in meno5"
     ]
   },
   {
@@ -184,6 +368,353 @@
     ]
   },
   {
+    "asin": "B0DF7CVGCD",
+    "category": "router-wifi",
+    "title": "FRITZ!Box 4050 (Wi-Fi 6 Mesh Router, fino a 2.400 Mbit/s (5 GHz) e 600 Mbit/s (2,4 GHz), 3 LAN Gigabit, base DECT, USB 2.0, versione in lingua tedesca)",
+    "brand": "FRITZ!",
+    "model": "FRITZ!Box 4050",
+    "image": "https://m.media-amazon.com/images/I/31QOqC77tzL._SL500_.jpg",
+    "price": {
+      "value": 193.44,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 100621,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Router rete Wi-Fi 6 (WLAN AX) per velocità di 2.400 Mbit/s (5 GHz) e 600 Mbit/s (2,4 GHz), tutte le bande di frequenza sono retrocompatibili con IEEE 802.11a/g/n/ac",
+      "Porta WAN Gigabit per la connessione Internet al modem via cavo, DSL o fibra ottica e tre porte Gigabit Ethernet per collegare computer o dispositivi di rete Gigabit a velocità elevata nella rete domestica",
+      "Base DECT con ULE DECT per telefonia con fino a 6 telefoni cordless, diverse segreterie telefoniche integrate e connessione Smart Home, ad esempio per prese commutabili, regolatori del radiatore e molto altro ancora",
+      "Funzioni multimediali versatili: distribuzione di musica, film e immagini tramite server multimediali integrati (USB 2.0, NAS)",
+      "Contenuto della confezione: FRITZ!Box 4050, alimentatore di rete, cavo LAN da 1,5 metri, istruzioni brevi (lingua italiana non garantita)"
+    ]
+  },
+  {
+    "asin": "B0CL573PRH",
+    "category": "router-wifi",
+    "title": "TP-Link Deco X1500 Sistema Mesh Wi-Fi 6 AX1500Mbps, 2 Porte Gigabit, 3pz | Fino a 120 Dispositivi, Router/Access Point, Streaming 4K, Compatibile con Alexa, Copertura Fino a 520m2, Controllo Parental",
+    "brand": "TP-Link",
+    "price": {
+      "value": 149.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 3084,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31Zrj+dYrNL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Connettività",
+        "Facilità d'installazione",
+        "Funzionalità",
+        "Rapporto qualità-prezzo"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Connessioni più veloci: Wi-Fi 6 raggiunge velocità fino a 1.500 Mbps: 1.201 Mbps su 5 GHz e 300 Mbps su 2,4 GHz.",
+      "Connetti più dispositivi: le tecnologie OFDMA e MU-MIMO quadruplicano la capacità per consentire la trasmissione simultanea a più dispositivi.",
+      "Copertura continua potenziata: ottieni una copertura perfetta in tutta la casa con un segnale Wi-Fi più chiaro e più forte in tutta la casa generato dal Wi-Fi 6.",
+      "Latenza ultrabassa: una maggiore riduzione della latenza consente giochi e chat video più reattivi.",
+      "Una rete unificata: più unità formano una rete per tutta la casa che seleziona automaticamente la migliore connessione mentre ti sposti all'interno della casa"
+    ],
+    "priceHistory": [
+      {
+        "value": 149.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "model": "Deco X1500(3-pack)",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 1154,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    }
+  },
+  {
+    "asin": "B0CS6XMQN7",
+    "category": "router-wifi",
+    "title": "MERCUSYS Halo H1500X Sistema Mesh Wi-Fi 6 AX1500Mbps, 2 Porte Gigabit, 3pz | Copertura Fino a 550m2, Parental Control, Modalità Router e Ripetitore, 100+ Dispositivi, Modalità AP, WPA3, per Streaming",
+    "brand": "MERCUSYS",
+    "model": "Halo H1500X(3-pack)",
+    "image": "https://m.media-amazon.com/images/I/41RJN49zCQL._SL500_.jpg",
+    "price": {
+      "value": 109.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 2323,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Velocità fino a 1500 Mbps – 1201 Mbps su 5 GHz e 300 Mbps su 2,4 GHz.",
+      "Roaming senza soluzione di continuità con una rete unificata: le unità Halo lavorano insieme per passare automaticamente da Halo mentre ti muovi in casa con un unico nome e password WiFi unificati.",
+      "Copertura dell'intera casa – Coperta fino a 550 m² con WiFi ad alta velocità, eliminando le zone morte WiFi a casa tua.",
+      "Connetti più di 100 dispositivi: fornisci connessioni veloci e stabili su 100 dispositivi.",
+      "Gestisci facilmente la tua rete domestica – Usa l'app MERCUSYS per configurare e gestire rapidamente il tuo WiFi. Puoi anche gestire il tempo e i contenuti online dei tuoi figli."
+    ]
+  },
+  {
+    "asin": "B0FDWMZMMY",
+    "category": "router-wifi",
+    "title": "TP-Link WiFi 7 Deco BE3600 Sistema Mesh BE3600Mbps, 2 Porte Gigabit, 3pz | WPA3, Dual-Band, Canali 160 MHz, 4K-QAM, 4 Antenne Interne, Compatibile con Alexa, MLO, AI-Driven Roaming, OFDMA, 4 Streams",
+    "brand": "TP-Link",
+    "model": "Deco BE3600(3-pack)",
+    "image": "https://m.media-amazon.com/images/I/31vECz-lh6L._SL500_.jpg",
+    "price": {
+      "value": 271.13,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 3736,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "𝐖𝐢-𝐅𝐢 𝐃𝐮𝐚𝐥-𝐁𝐚𝐧𝐝 𝐚 𝟑,𝟔 𝐆𝐛𝐩𝐬: 2882 Mbps (5 GHz) + 688 Mbps (2,4 GHz).",
+      "𝐂𝐨𝐧𝐧𝐞𝐬𝐬𝐢𝐨𝐧𝐢 𝐜𝐚𝐛𝐥𝐚𝐭𝐞 𝐆𝐢𝐠𝐚𝐛𝐢𝐭:2 porte da 1,0 Gbps garantiscono la massima flessibilità e un throughput potenziato.",
+      "𝐁𝐚𝐜𝐤𝐡𝐚𝐮𝐥 𝐜𝐨𝐦𝐛𝐢𝐧𝐚𝐭𝐨 𝐰𝐢𝐫𝐞𝐥𝐞𝐬𝐬 𝐞 𝐜𝐚𝐛𝐥𝐚𝐭𝐨: Collega simultaneamente un backhaul wireless e cablato a ciascuna unità per migliorare il throughput complessivo e ridurre la latenza.",
+      "𝐎𝐩𝐞𝐫𝐚𝐳𝐢𝐨𝐧𝐞 𝐌𝐮𝐥𝐭𝐢-𝐋𝐢𝐧𝐤 (𝐌𝐋𝐎): Invia e ricevi dati simultaneamente su diverse bande e canali per aumentare il throughput, ridurre la latenza e migliorare l'affidabilità.",
+      "𝐑𝐨𝐚𝐦𝐢𝐧𝐠 𝐟𝐥𝐮𝐢𝐝𝐨 𝐛𝐚𝐬𝐚𝐭𝐨 𝐬𝐮𝐥𝐥'𝐢𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐳𝐚 𝐚𝐫𝐭𝐢𝐟𝐢𝐜𝐢𝐚𝐥𝐞: Crea una rete unificata con roaming basato sull'intelligenza artificiale integrato, creando la soluzione Wi-Fi ideale per la tua casa. TP-Link HomeShield: offre una protezione di rete completa, un solido controllo parentale e sicurezza IoT in tempo reale."
+    ]
+  },
+  {
+    "asin": "B076VPYT36",
+    "category": "router-wifi",
+    "title": "Tenda Nova MW6 WiFi Mesh, Dual Band AC1200, 2 Porte Ethernet Gigabit, Modalità Router e Access Point, Parental Control, 3 Pezzi con Copertura 300m",
+    "brand": "Tenda",
+    "model": "MW6",
+    "image": "https://m.media-amazon.com/images/I/2140DFl7krL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 1735,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Rete WI-FI per tutta la casa: supporta 802.11S per una vera rete mesh WiFi, progettata per le tue case intelligenti con zone morte WiFi a casa",
+      "Posizione router e ripetitore WIFI: ideale per sostituire le tue soluzioni Wi-Fi esistenti, come estensore WiFi, router WiFi tradizionale, ripetitore wifi e PLC, fornisce una copertura di wifi fino a 300 m². Compatibile con tutti i provider di servizi Internet (livebox, freebox, ecc.)",
+      "Gigabit e sicuro: MW6 implementa una rete gigabit completa e prestazioni di streaming wireless più potenti. Compatibile anche con Nova MW3 e MW5, in modo da poter ampliare la gamma con più scelte. Crittografa la password WiFi con WPA2-PSK, proteggi la tua casa intelligente e le tue connessioni da hacking e attacchi",
+      "Alta capacità e completa flessibilità: crea un'unica rete Wi-Fi senza soluzione di continuità per tutti i tuoi dispositivi. Mantieni fino a 50 dispositivi collegati contemporaneamente. Ogni nodo copre fino a 100 m² di spazio abitativo ed elimina le ombre Wi-Fi. Estendi facilmente la copertura Wi-Fi di casa.",
+      "Roaming wireless senza zona morta: Ogni unità lavora insieme per formare un'unica rete Mesh Wi-Fi reale, creando un'esperienza online davvero efficace e stabile"
+    ]
+  },
+  {
+    "asin": "B09LVFVRYB",
+    "category": "router-wifi",
+    "title": "TP-Link Deco X50 Sistema Mesh Wi-Fi 6 AX3000Mbps, Router/Access Point, 1pz | Dual-Band, Copertura Fino a 600m2, Parental Control, 3 Porte Gigabit per Unità, HE160, 150+ Dispositivi, Streaming 8K",
+    "brand": "TP-Link",
+    "model": "DECO X50(1-PACK)",
+    "image": "https://m.media-amazon.com/images/I/41R+LhE-dGL._SL500_.jpg",
+    "price": {
+      "value": 89.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 1258,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "AX3000 Dual Band WiFi - WiFi 6 super veloce con velocità fino a 3,0 Gbps",
+      "4 flussi, meno ritardo - 2×2/HE160 2402 Mbps + 2×2 574 Mbps",
+      "Velocità cablata Gigabit : 3 porte Gigabit forniscono una connettività sufficiente",
+      "Copertura senza soluzione di continuità potenziata - Copertura Wi-Fi mesh senza interruzioni fino al 230 metri quadri",
+      "Mesh basata sull'intelligenza artificiale: apprende in modo intelligente l'ambiente di rete per fornire il WiFi ideale unico per la tua casa"
+    ]
+  },
+  {
+    "asin": "B0CG9X8743",
+    "category": "router-wifi",
+    "title": "MERCUSYS Halo H1900G Sistema Mesh Wi-Fi AC1900Mbps, 3 Porte Gigabit, 3pz | Dual-Band, Parental Control, Copertura Fino a 550m2, 6 Stream, Router/AP, Case Ampie, Streaming e Gaming, WPA2-PSK",
+    "brand": "MERCUSYS",
+    "model": "Halo H1900G(3-pack)",
+    "image": "https://m.media-amazon.com/images/I/413QwZ404NL._SL500_.jpg",
+    "price": {
+      "value": 100.79,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 1698,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Una rete unificata: grazie all'avanzata tecnologia Mesh, le unità Halo lavorano insieme per formare un'unica rete domestica unificata con un unico nome WiFi e password.",
+      "Roaming senza interruzioni: passa automaticamente da un Halos all'altro mentre ti sposti in casa, ottenendo sempre il segnale migliore per usufruire delle connessioni più veloci per tutti i tuoi dispositivi.",
+      "Copertura per tutta la casa: copre fino a 550 m² (6.000 piedi quadrati) con WiFi ad alta velocità, eliminando le zone morte del WiFi in casa tua.",
+      "WiFi dual band da 1,9 Gbps: Halo H19000G fornisce connessioni veloci e stabili per oltre 100 dispositivi con velocità fino a 1.900 Mbps e funziona con i principali provider di servizi Internet (ISP) e modem.",
+      "Facile controllo dell'app: utilizza l'app MERCUSYS per configurare e gestire rapidamente il tuo WiFi."
+    ]
+  },
+  {
+    "asin": "B07SGF4N8D",
+    "category": "router-wifi",
+    "title": "TP-Link Deco E4 Sistema Mesh Wi-Fi AC1200Mbps, Router/Access Point, 3pz | 2 Porte Ethernet 100Mbps, Parental Control, Copertura Fino a 370m², Facile da Configurare, Unità Aggiuntiva",
+    "brand": "TP-Link",
+    "model": "Deco E4(3-pack)",
+    "image": "https://m.media-amazon.com/images/I/41OA2IrFObL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 968,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "[Mesh Wi-Fi] - Grazie alla tecnologia Mesh i sistemi Deco consentono di creare una rete wireless unificata senza interruzioni di segnale, stabile e diffusa in tutta la casa",
+      "[Seamless Roaming] - tp-link mesh è sinonimo di network unificato: muovendoti da una stanza all'altra il tuo smartphone o tablet si connetterà automaticamente al deco più rapido, senza avvertire interruzioni di segnale",
+      "[Router & Powerline Sostituzione] - Ideale per sostituire le soluzioni Wi-Fi esistenti, come router wifi tradizionale, range extender, powerline e access point, fornisce copertura Wi-Fi fino a 370 m². Compatibile con tutti i fornitori di servizi internet",
+      "[Gestione Intuitiva] - Configura la tua rete seguendo la semplice procedura guidata e gestisci le funzionalità avanzate con APP Deco. Puoi trovare il video di unboxing e di configurazione in questa pagina",
+      "[Parental Control] - Settaggi avanzati per la massima sicurezza dei tuoi bambini"
+    ]
+  },
+  {
+    "asin": "B0D6W2BPFC",
+    "category": "router-wifi",
+    "title": "TP-Link WiFi 7 Deco BE25 Sistema Mesh BE3600Mbps, Router/Access Point, 3pz | 2 Porte 2.5Gbps, HomeShield, 4 Antenne Interne, MLO, AI-Roaming, Streaming 8K, Gaming, Fino a 150 Dispositivi, 4K-QAM",
+    "brand": "TP-Link",
+    "model": "Deco BE25(3-pack)",
+    "image": "https://m.media-amazon.com/images/I/31B9c1ZL+sL._SL500_.jpg",
+    "price": {
+      "value": 274.21,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 2108,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "WiFi Dual-Band da 3,6 Gbps: 2882 Mbps (5 GHz) + 688 Mbps (2,4 GHz). Connessioni cablate da 2,5 Gbps: 2 porte da 2,5 Gbps offrono la massima flessibilità e una maggiore produttività.",
+      "Backhaul wireless e cablato combinato: collega un backhaul wireless e cablato a ciascuna unità contemporaneamente per migliorare la produttività complessiva e ridurre la latenza.",
+      "Multi-Link Operation (MLO): invia e ricevi dati contemporaneamente su bande e canali diversi per aumentare la produttività, ridurre la latenza e migliorare l'affidabilità.",
+      "Roaming AI-Driven senza interruzioni: crea una rete unificata con AI-Roaming integrato, creando la soluzione Wi-Fi ideale per la tua casa.",
+      "TP-Link HomeShield: fornisce una protezione di rete completa, solidi controlli parentali e sicurezza IoT in tempo reale."
+    ]
+  },
+  {
+    "asin": "B09M2XS9FZ",
+    "category": "router-wifi",
+    "title": "Tenda RX12 Pro Router WiFi 6 AX3000 Dual Band Gigabit, 2404Mbps/5GHz + 574 Mbps/2.4GHz, 4 Porte Gigabit, Larghezza di banda 160MHz, WiFi+ Mesh, OFDMA/VPN/WPA3/IPV6/TWT",
+    "brand": "Tenda",
+    "model": "RX12 Pro",
+    "image": "https://m.media-amazon.com/images/I/41RAWWs3OIL._SL500_.jpg",
+    "price": {
+      "value": 45.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 1795,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Router WiFi 6 - Compatibile IEEE 802.11b/g/n/ac/ax, 2402 Mbps su 5 GHz e 574 Mbps su banda 2,4 GHz, perfetto per giochi online, streaming video 4K e download più veloci. Supporto larghezza di banda 160MHz per un'esperienza di rete più fluida.",
+      "Copertura Wi-Fi estesa - Antenne esterne 5x6dBi e tecnologia Beamforming si combinano per estendere il Wi-Fi più forte e affidabile in tutta la casa. Attenzione: la potenza del segnale WiFi è influenzata dalla distanza o dagli ostacoli tra il router e i dispositivi terminali.",
+      "Copertura ampia con Wi-Fi+ - Dotata della rete Wi-Fi+ per realizzare un'esperienza Wi-Fi domestica ad alta velocità per unità più grandi. RX12 Pro può essere collegato in rete con Tenda WiFi 6 Mesh, come MX12, MX15.",
+      "Modalità operative multiple - RX12 Pro è un router wireless e non supporta le funzioni DSL. Il dispositivo può essere utilizzato come punto di accesso o extender WiFi. Attenzione: il router non è un router LTE e non dispone di slot per scheda SIM.",
+      "Easy Setup - È possibile gestire la rete sul sito web (192.168.0.1) o Tenda App, più funzioni speciali possono essere raggiunte come Guest Wi-Fi, Wi-Fi Schedule e Parents Control."
+    ]
+  },
+  {
+    "asin": "B07P495TQ4",
+    "category": "router-wifi",
+    "title": "TP-Link Deco M4 Sistema Mesh Wi-Fi AC1200Mbps, Router/Access Point, 3pz | 2 Porte Gigabit per Unità, Parental Control, Copertura Fino a 370m2, per Case a Più Piani, Fino a 100 Dispositivi",
+    "brand": "TP-Link",
+    "model": "Deco M4(3-pack)",
+    "image": "https://m.media-amazon.com/images/I/41genyz84GL._SL500_.jpg",
+    "price": {
+      "value": 115,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 1590,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Nessun punto morto, area di copertura fino a 370m² (confezione da 3), per una copertura maggiore è sufficiente aggiungere più unità decorative",
+      "Velocità wireless dual band ac1200 fino a 1167 MBps",
+      "Trasmissione continua attraverso un'unica rete unificata grazie alla tecnologia mesh tp-link, connessione automatica anche quando ci si sposta a casa come tablet o smartphone",
+      "Connessione con un massimo di 100 dispositivi, facile gestione tramite deco-app",
+      "Fornitura: 3 unità deco, 1 cavo lan rj45, 3 adattatori di alimentazione, 1 cavo per installazione rapida"
+    ]
+  },
+  {
+    "asin": "B0BFBC7VB4",
+    "category": "router-wifi",
+    "title": "TP-Link Deco S7 Sistema Mesh Wi-Fi AC1900Mbps, 3 Porte Gigabit, 1pz | Parental Control, Modalità Router e Ripetitore, Compatibile con Alexa, Facile da Configurare, Streaming 4K e Gaming",
+    "brand": "TP-Link",
+    "model": "Deco S7(1-pack)",
+    "image": "https://m.media-amazon.com/images/I/21eHWxnxmAL._SL500_.jpg",
+    "price": {
+      "value": 49.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:32.441Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "salesRank": 6278,
+      "checkedAt": "2026-12-30T12:16:32.441Z"
+    },
+    "features": [
+      "Velocità Wi-Fi a 1900 Mbps: divertiti a guardare le tue serie preferite in 4K con velocità combinate fino a 1900 Mbps (600 Mbps su 2,4 GHz e 1300 Mbps su 5 GHz) con la tecnologia 3×3 MU-MIMO.",
+      "Connetti oltre 100 dispositivi: Deco gestisce il traffico anche dalle reti più trafficate, fornendo connessioni senza ritardi per oltre 100 dispositivi.",
+      "Copertura potenziata senza soluzione di continuità: con l'avanzata tecnologia Deco Mesh, le unità lavorano insieme per formare una rete unificata con un unico nome di rete. I dispositivi passano automaticamente da un Deco all'altro mentre ti muovi in casa per la massima velocità possibile.",
+      "Full Gigabit Ethernet: 3 porte Gigabit WAN/LAN Ethernet forniscono un solido accesso a Internet ad alta velocità",
+      "Robusti controlli parentali: limita il tempo online e blocca i siti Web inappropriati in base ai profili univoci che crei per ciascun membro della famiglia."
+    ]
+  },
+  {
     "asin": "B09ZRY9YHB",
     "category": "router-wifi",
     "title": "TP-Link Deco XE75 Sistema Mesh Wi-Fi 6E AXE5400Mbps, Porte Gigabit, 3pz",
@@ -227,105 +758,6 @@
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
-  },
-  {
-    "asin": "B0CL573PRH",
-    "category": "router-wifi",
-    "title": "TP-Link Deco X1500 Sistema Mesh Wi-Fi 6 AX1500Mbps, 2 Porte Gigabit, 3pz | Fino a 120 Dispositivi, Router/Access Point, Streaming 4K, Compatibile con Alexa, Copertura Fino a 520m2, Controllo Parental",
-    "brand": "TP-Link",
-    "price": {
-      "value": 149.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 3084,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31Zrj+dYrNL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Connettività",
-        "Facilità d'installazione",
-        "Funzionalità",
-        "Rapporto qualità-prezzo"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Connessioni più veloci: Wi-Fi 6 raggiunge velocità fino a 1.500 Mbps: 1.201 Mbps su 5 GHz e 300 Mbps su 2,4 GHz.",
-      "Connetti più dispositivi: le tecnologie OFDMA e MU-MIMO quadruplicano la capacità per consentire la trasmissione simultanea a più dispositivi.",
-      "Copertura continua potenziata: ottieni una copertura perfetta in tutta la casa con un segnale Wi-Fi più chiaro e più forte in tutta la casa generato dal Wi-Fi 6.",
-      "Latenza ultrabassa: una maggiore riduzione della latenza consente giochi e chat video più reattivi.",
-      "Una rete unificata: più unità formano una rete per tutta la casa che seleziona automaticamente la migliore connessione mentre ti sposti all'interno della casa"
-    ],
-    "priceHistory": [
-      {
-        "value": 149.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "model": "Deco X1500(3-pack)",
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 6,
-      "salesRank": 1154,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    }
-  },
-  {
-    "asin": "B0DBVYKZT8",
-    "category": "router-wifi",
-    "title": "TP-Link Archer NX200 Router 5G con Sim WiFi 6 AX1800 Dual Band Gigabit",
-    "brand": "TP-Link",
-    "image": "https://m.media-amazon.com/images/I/3106MPkVPgL._SL500_.jpg",
-    "price": {
-      "value": 219.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.5,
-      "count": 44602,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Velocità",
-        "Rapporto qualità-prezzo",
-        "Facilità di configurazione"
-      ],
-      "mixed": [
-        "Affidabilità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Supporto connettività 5G - Connetti la tua casa sfruttando connettività 5G avanzata con velocità di download fino a 4,6 Gbps e condividi la rete con più dispositivi Wi-Fi",
-      "Wi-Fi 6 AX1800 - Fino a 1201Mbps (5GHz) + 574Mbps (2.4GHz)",
-      "Plug & Play - Inserisci una SIM Card e sei subito pronto a connetterti",
-      "Supporto EasyMesh - Espandi Wi-Fi aggiungendo un extender compatibile con EasyMesh e goditi una rete senza interruzioni di segnale",
-      "Porta Gigabit WAN/LAN - La porta WAN/LAN gigabit consente a NX200 di funzionare come un router wireless tradizionale compatibile con modem via cavo, fibra e DSL"
-    ],
-    "priceHistory": [
-      {
-        "value": 219.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 329.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
   },
   {
     "asin": "B0CFYJSQ62",
@@ -414,438 +846,6 @@
         "value": 69.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B0DFWMZ168",
-    "category": "router-wifi",
-    "title": "FRITZ!Box 5690 Pro, Premium Modem Router Wi-Fi 7 Tri Band (2.4 GHz, 5 GHz, 6 GHz) Fino a 18.500 Mbit/s, per FTTC E/VDSL, ADSL e Fibra Ottica con ONT, 1x Wan 2,5 Gb, 4x Lan Gb, Zigbee, Mesh",
-    "brand": "FRITZ!",
-    "model": "20003058",
-    "image": "https://m.media-amazon.com/images/I/312iYE3ZxOL._SL500_.jpg",
-    "price": {
-      "value": 349,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 1,
-      "salesRank": 4829,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Connessione flessibile per fibra ottica: Supporta gli standard GPON e AON, offrendo la massima compatibilità con le diverse connessioni in fibra ottica.",
-      "Porta WAN da 2,5 Gigabit: Permette di collegare il router a qualsiasi modem, sia esso per linea telefonica o fibra ottica, sfruttando al massimo la velocità di connessione.",
-      "4 porte LAN Gigabit: Ideali per collegare computer, console di gioco e altri dispositivi alla rete locale con la massima velocità.",
-      "Porta USB 3.1: Per collegare hard disk esterni, stampanti o altri dispositivi USB.",
-      "Wi-Fi 7 tri-band: Garantisce velocità di connessione elevatissime, una maggiore efficienza nella gestione di più dispositivi connessi contemporaneamente e una latenza ridotta. La tri-band, con l'aggiunta della banda a 6 GHz, offre una capacità e velocità senza precedenti."
-    ]
-  },
-  {
-    "asin": "B0CYT3Q54S",
-    "category": "router-wifi",
-    "title": "Cudy AX3000 5-Porta GbE WiFi 6 Router, Controllo Cloud, OpenWrt, WR3000S | Compatibile con OpenWrt, 2402+574 Mbps, 5x GbE, Copertura 130 m², 200 Dispositivi, MU-MIMO, Cudy Mesh, Server e Client VPN",
-    "brand": "Cudy",
-    "model": "WR3000S",
-    "image": "https://m.media-amazon.com/images/I/418wURLxJhL._SL500_.jpg",
-    "price": {
-      "value": 59.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 6243,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Wi-Fi 6 AX3000 e Ampia Copertura: Wi-Fi 6 dual-band a 4 stream con velocità fino a 2402 Mbps su 5 GHz e 574 Mbps su 2,4 GHz; copre fino a 130 m² (1.400 ft²) e migliora la copertura del segnale grazie alla tecnologia Beamforming",
-      "5 Porte Gigabit e CPU Dual-Core: Dotato di 1 porta WAN Gigabit e 4 porte LAN Gigabit per connessioni cablate veloci; il processore dual-core da 1,3 GHz supporta attività di rete impegnative e la gestione di più operazioni contemporaneamente",
-      "200 Dispositivi e Wi-Fi Efficiente: Supporta fino a 200 dispositivi connessi consigliati, con una capacità massima di 512; OFDMA, MU-MIMO e BSS Color migliorano l'efficienza della rete quando numerosi dispositivi sono attivi contemporaneamente",
-      "Cudy Mesh e Modalità Flessibili: Estendi la copertura Wi-Fi con Cudy Mesh tramite collegamento cablato o wireless; modalità Router, Access Point, Ripetitore, WISP e Client, con configurazione e gestione tramite Cudy App e controllo cloud",
-      "VPN e Sicurezza Avanzata: Server e client VPN con WireGuard, OpenVPN, IPsec, ZeroTier, PPTP e L2TP; WPA3, isolamento client, WPS, Captive Portal, Wake on LAN e rilevamento online; firmware OpenWrt scaricabile dal sito ufficiale Cudy"
-    ]
-  },
-  {
-    "asin": "B0DF7CVGCD",
-    "category": "router-wifi",
-    "title": "FRITZ!Box 4050 (Wi-Fi 6 Mesh Router, fino a 2.400 Mbit/s (5 GHz) e 600 Mbit/s (2,4 GHz), 3 LAN Gigabit, base DECT, USB 2.0, versione in lingua tedesca)",
-    "brand": "FRITZ!",
-    "model": "FRITZ!Box 4050",
-    "image": "https://m.media-amazon.com/images/I/31QOqC77tzL._SL500_.jpg",
-    "price": {
-      "value": 193.44,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 3,
-      "salesRank": 100621,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Router rete Wi-Fi 6 (WLAN AX) per velocità di 2.400 Mbit/s (5 GHz) e 600 Mbit/s (2,4 GHz), tutte le bande di frequenza sono retrocompatibili con IEEE 802.11a/g/n/ac",
-      "Porta WAN Gigabit per la connessione Internet al modem via cavo, DSL o fibra ottica e tre porte Gigabit Ethernet per collegare computer o dispositivi di rete Gigabit a velocità elevata nella rete domestica",
-      "Base DECT con ULE DECT per telefonia con fino a 6 telefoni cordless, diverse segreterie telefoniche integrate e connessione Smart Home, ad esempio per prese commutabili, regolatori del radiatore e molto altro ancora",
-      "Funzioni multimediali versatili: distribuzione di musica, film e immagini tramite server multimediali integrati (USB 2.0, NAS)",
-      "Contenuto della confezione: FRITZ!Box 4050, alimentatore di rete, cavo LAN da 1,5 metri, istruzioni brevi (lingua italiana non garantita)"
-    ]
-  },
-  {
-    "asin": "B0H7WJT288",
-    "category": "router-wifi",
-    "title": "Cudy AX3000 Wi-Fi 6 2-Porta Gigabit Sistema WiFi Mesh, 80 m², M3000S 1-Pack | 2402+574 Mbps Dual Band WiFi 6, 2x Gigabit Ethernet Porta, Mesh Senza Interruzioni, Server e Client VPN, 160MHz",
-    "brand": "Cudy",
-    "model": "M3000S 1-Pack",
-    "image": "https://m.media-amazon.com/images/I/21ardwuBAZL._SL500_.jpg",
-    "price": {
-      "value": 49.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 4,
-      "salesRank": 21614,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Wi-Fi 6 AX3000 e ampia copertura: Wi-Fi 6 dual band a 4 stream con velocità fino a 2402 Mbps su 5 GHz e 574 Mbps su 2,4 GHz; 1 unità: 90 m² (970 sq.ft), 2 unità: 200 m² (2100 sq.ft), 3 unità: 270 m² (2900 sq.ft)",
-      "Porte Gigabit e CPU dual-core: Ogni unità Mesh integra 2 porte Ethernet Gigabit per collegare via cavo PC, console e Smart TV, oltre a un processore dual-core da 1,2 GHz per prestazioni di rete fluide",
-      "Wi-Fi Mesh e connessione stabile: Cudy Mesh estende la copertura wireless in tutta la casa; il backhaul simultaneo multibanda e Beamforming migliorano la stabilità del segnale, supportando fino a 128 dispositivi (50 consigliati)",
-      "Gestione semplice e modalità flessibili: Configura e gestisci la rete con l’app Cudy e il controllo cloud, collega rapidamente i dispositivi tramite WPS e scegli tra router Wi-Fi, access point, ripetitore, WISP e client",
-      "VPN e sicurezza avanzata: Supporta WireGuard, OpenVPN, IPsec, PPTP e L2TP come server e client VPN, oltre a WPA/WPA2/WPA3, isolamento Separate Client, Wake on LAN e Online Detection"
-    ]
-  },
-  {
-    "asin": "B0CG9YMR1W",
-    "category": "router-wifi",
-    "title": "TP-Link Deco S1900 Sistema Mesh Wi-Fi AC1900Mbps, Router/Access Point, 3pz | 3 Porte Gigabit, Parental Control, Compatibile con Alexa, Copertura Fino a 520m², Massima Compatibilità",
-    "brand": "TP-Link",
-    "model": "Deco S1900(3-pack)",
-    "image": "https://m.media-amazon.com/images/I/41XKPr7Js7L._SL500_.jpg",
-    "price": {
-      "value": 129.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "salesRank": 1941,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Velocità WiFi a 1900 Mbps - Goditi le tue serie preferite in 4K con velocità combinate fino a 1900 Mbps (600 Mbps su 2,4 GHz e 1300 Mbps su 5 GHz) con tecnologia MIMO 3×3 MU-MIMO",
-      "Connetti 100+ dispositivi - Connetti 100+ dispositivi - Deco gestisce il traffico anche sulle reti più trafficate e offre connessioni senza ritardi per oltre 100 dispositivi",
-      "Copertura senza soluzione di continuità migliorata: grazie alla tecnologia Deco Mesh avanzata, i dispositivi lavorano insieme per creare una rete unificata con un unico nome di rete. I dispositivi passano automaticamente tra i dispositivi Deco quando ci si sposta nel tuo appartamento per raggiungere la massima velocità possibile",
-      "Gigabit Ethernet completo – 3 porte Gigabit WAN/LAN Ethernet offrono un solido accesso a Internet ad alta velocità",
-      "Robusto controllo parentale: limita il tempo online e blocca i siti Web non idonei in base ai profili creati per ogni membro della famiglia"
-    ]
-  },
-  {
-    "asin": "B0FT84BSG5",
-    "category": "router-wifi",
-    "title": "Router HUAWEI WiFi Mesh 3+, Wi-Fi 6 a doppia banda AX3000, Wi-Fi per tutta la casa, oltre 250 connessioni di dispositivi, roaming senza interruzioni, penetrazione delle pareti, confezione da 3",
-    "brand": "HUAWEI",
-    "model": "NVWA-AX30-23",
-    "image": "https://m.media-amazon.com/images/I/31aWDJbv68L._SL500_.jpg",
-    "price": {
-      "value": 109.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 7,
-      "salesRank": 3000,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "HUAWEI WiFi 6 Plus supporta connessioni a 3.000 Mbps velocissime, supportato dalla tecnologia Wi-Fi 6 a doppia banda, per consentire lo streaming, il download e la navigazione in un batter d'occhio",
-      "Mesh connette il dispositivo al segnale più forte in 50 ms, per una connessione fluida e ininterrotta mentre ti sposti da una stanza all'altra, scegliendo la soluzione più adatta alla tua casa, la confezione da 1 per 2-3 camere³, la confezione da 2 per 3-4 camere, o la confezione da 3 per 4-6 camere",
-      "HUAWEI WiFi Mesh 3+ è progettato per oltre 250 dispositivi (confezione da 3) per streaming 4k senza ritardi, videogame competitivi e conferenze senza interruzioni3",
-      "Gli amplificatori di potenza ad alte prestazioni penetrano nella parete per trasmettere un segnale più forte in ogni momento",
-      "Game Turbo è in grado di rilevare a quale gioco stai giocando e di spianarti la strada grazie alla creazione di una super connessione con un ritardo minimo e il 20% di latenza in meno5"
-    ]
-  },
-  {
-    "asin": "B0CS6XMQN7",
-    "category": "router-wifi",
-    "title": "MERCUSYS Halo H1500X Sistema Mesh Wi-Fi 6 AX1500Mbps, 2 Porte Gigabit, 3pz | Copertura Fino a 550m2, Parental Control, Modalità Router e Ripetitore, 100+ Dispositivi, Modalità AP, WPA3, per Streaming",
-    "brand": "MERCUSYS",
-    "model": "Halo H1500X(3-pack)",
-    "image": "https://m.media-amazon.com/images/I/41RJN49zCQL._SL500_.jpg",
-    "price": {
-      "value": 109.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 8,
-      "salesRank": 2325,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Velocità fino a 1500 Mbps – 1201 Mbps su 5 GHz e 300 Mbps su 2,4 GHz.",
-      "Roaming senza soluzione di continuità con una rete unificata: le unità Halo lavorano insieme per passare automaticamente da Halo mentre ti muovi in casa con un unico nome e password WiFi unificati.",
-      "Copertura dell'intera casa – Coperta fino a 550 m² con WiFi ad alta velocità, eliminando le zone morte WiFi a casa tua.",
-      "Connetti più di 100 dispositivi: fornisci connessioni veloci e stabili su 100 dispositivi.",
-      "Gestisci facilmente la tua rete domestica – Usa l'app MERCUSYS per configurare e gestire rapidamente il tuo WiFi. Puoi anche gestire il tempo e i contenuti online dei tuoi figli."
-    ]
-  },
-  {
-    "asin": "B0FDWMZMMY",
-    "category": "router-wifi",
-    "title": "TP-Link WiFi 7 Deco BE3600 Sistema Mesh BE3600Mbps, 2 Porte Gigabit, 3pz | WPA3, Dual-Band, Canali 160 MHz, 4K-QAM, 4 Antenne Interne, Compatibile con Alexa, MLO, AI-Driven Roaming, OFDMA, 4 Streams",
-    "brand": "TP-Link",
-    "model": "Deco BE3600(3-pack)",
-    "image": "https://m.media-amazon.com/images/I/31vECz-lh6L._SL500_.jpg",
-    "price": {
-      "value": 271.13,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 9,
-      "salesRank": 3736,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "𝐖𝐢-𝐅𝐢 𝐃𝐮𝐚𝐥-𝐁𝐚𝐧𝐝 𝐚 𝟑,𝟔 𝐆𝐛𝐩𝐬: 2882 Mbps (5 GHz) + 688 Mbps (2,4 GHz).",
-      "𝐂𝐨𝐧𝐧𝐞𝐬𝐬𝐢𝐨𝐧𝐢 𝐜𝐚𝐛𝐥𝐚𝐭𝐞 𝐆𝐢𝐠𝐚𝐛𝐢𝐭:2 porte da 1,0 Gbps garantiscono la massima flessibilità e un throughput potenziato.",
-      "𝐁𝐚𝐜𝐤𝐡𝐚𝐮𝐥 𝐜𝐨𝐦𝐛𝐢𝐧𝐚𝐭𝐨 𝐰𝐢𝐫𝐞𝐥𝐞𝐬𝐬 𝐞 𝐜𝐚𝐛𝐥𝐚𝐭𝐨: Collega simultaneamente un backhaul wireless e cablato a ciascuna unità per migliorare il throughput complessivo e ridurre la latenza.",
-      "𝐎𝐩𝐞𝐫𝐚𝐳𝐢𝐨𝐧𝐞 𝐌𝐮𝐥𝐭𝐢-𝐋𝐢𝐧𝐤 (𝐌𝐋𝐎): Invia e ricevi dati simultaneamente su diverse bande e canali per aumentare il throughput, ridurre la latenza e migliorare l'affidabilità.",
-      "𝐑𝐨𝐚𝐦𝐢𝐧𝐠 𝐟𝐥𝐮𝐢𝐝𝐨 𝐛𝐚𝐬𝐚𝐭𝐨 𝐬𝐮𝐥𝐥'𝐢𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐳𝐚 𝐚𝐫𝐭𝐢𝐟𝐢𝐜𝐢𝐚𝐥𝐞: Crea una rete unificata con roaming basato sull'intelligenza artificiale integrato, creando la soluzione Wi-Fi ideale per la tua casa. TP-Link HomeShield: offre una protezione di rete completa, un solido controllo parentale e sicurezza IoT in tempo reale."
-    ]
-  },
-  {
-    "asin": "B076VPYT36",
-    "category": "router-wifi",
-    "title": "Tenda Nova MW6 WiFi Mesh, Dual Band AC1200, 2 Porte Ethernet Gigabit, Modalità Router e Access Point, Parental Control, 3 Pezzi con Copertura 300m",
-    "brand": "Tenda",
-    "model": "MW6",
-    "image": "https://m.media-amazon.com/images/I/2140DFl7krL._SL500_.jpg",
-    "price": {
-      "value": 99.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 10,
-      "salesRank": 1735,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Rete WI-FI per tutta la casa: supporta 802.11S per una vera rete mesh WiFi, progettata per le tue case intelligenti con zone morte WiFi a casa",
-      "Posizione router e ripetitore WIFI: ideale per sostituire le tue soluzioni Wi-Fi esistenti, come estensore WiFi, router WiFi tradizionale, ripetitore wifi e PLC, fornisce una copertura di wifi fino a 300 m². Compatibile con tutti i provider di servizi Internet (livebox, freebox, ecc.)",
-      "Gigabit e sicuro: MW6 implementa una rete gigabit completa e prestazioni di streaming wireless più potenti. Compatibile anche con Nova MW3 e MW5, in modo da poter ampliare la gamma con più scelte. Crittografa la password WiFi con WPA2-PSK, proteggi la tua casa intelligente e le tue connessioni da hacking e attacchi",
-      "Alta capacità e completa flessibilità: crea un'unica rete Wi-Fi senza soluzione di continuità per tutti i tuoi dispositivi. Mantieni fino a 50 dispositivi collegati contemporaneamente. Ogni nodo copre fino a 100 m² di spazio abitativo ed elimina le ombre Wi-Fi. Estendi facilmente la copertura Wi-Fi di casa.",
-      "Roaming wireless senza zona morta: Ogni unità lavora insieme per formare un'unica rete Mesh Wi-Fi reale, creando un'esperienza online davvero efficace e stabile"
-    ]
-  },
-  {
-    "asin": "B09LVFVRYB",
-    "category": "router-wifi",
-    "title": "TP-Link Deco X50 Sistema Mesh Wi-Fi 6 AX3000Mbps, Router/Access Point, 1pz | Dual-Band, Copertura Fino a 600m2, Parental Control, 3 Porte Gigabit per Unità, HE160, 150+ Dispositivi, Streaming 8K",
-    "brand": "TP-Link",
-    "model": "DECO X50(1-PACK)",
-    "image": "https://m.media-amazon.com/images/I/41R+LhE-dGL._SL500_.jpg",
-    "price": {
-      "value": 89.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 11,
-      "salesRank": 1258,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "AX3000 Dual Band WiFi - WiFi 6 super veloce con velocità fino a 3,0 Gbps",
-      "4 flussi, meno ritardo - 2×2/HE160 2402 Mbps + 2×2 574 Mbps",
-      "Velocità cablata Gigabit : 3 porte Gigabit forniscono una connettività sufficiente",
-      "Copertura senza soluzione di continuità potenziata - Copertura Wi-Fi mesh senza interruzioni fino al 230 metri quadri",
-      "Mesh basata sull'intelligenza artificiale: apprende in modo intelligente l'ambiente di rete per fornire il WiFi ideale unico per la tua casa"
-    ]
-  },
-  {
-    "asin": "B0CG9X8743",
-    "category": "router-wifi",
-    "title": "MERCUSYS Halo H1900G Sistema Mesh Wi-Fi AC1900Mbps, 3 Porte Gigabit, 3pz | Dual-Band, Parental Control, Copertura Fino a 550m2, 6 Stream, Router/AP, Case Ampie, Streaming e Gaming, WPA2-PSK",
-    "brand": "MERCUSYS",
-    "model": "Halo H1900G(3-pack)",
-    "image": "https://m.media-amazon.com/images/I/413QwZ404NL._SL500_.jpg",
-    "price": {
-      "value": 100.79,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 12,
-      "salesRank": 1698,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Una rete unificata: grazie all'avanzata tecnologia Mesh, le unità Halo lavorano insieme per formare un'unica rete domestica unificata con un unico nome WiFi e password.",
-      "Roaming senza interruzioni: passa automaticamente da un Halos all'altro mentre ti sposti in casa, ottenendo sempre il segnale migliore per usufruire delle connessioni più veloci per tutti i tuoi dispositivi.",
-      "Copertura per tutta la casa: copre fino a 550 m² (6.000 piedi quadrati) con WiFi ad alta velocità, eliminando le zone morte del WiFi in casa tua.",
-      "WiFi dual band da 1,9 Gbps: Halo H19000G fornisce connessioni veloci e stabili per oltre 100 dispositivi con velocità fino a 1.900 Mbps e funziona con i principali provider di servizi Internet (ISP) e modem.",
-      "Facile controllo dell'app: utilizza l'app MERCUSYS per configurare e gestire rapidamente il tuo WiFi."
-    ]
-  },
-  {
-    "asin": "B0D6W2BPFC",
-    "category": "router-wifi",
-    "title": "TP-Link WiFi 7 Deco BE25 Sistema Mesh BE3600Mbps, Router/Access Point, 3pz | 2 Porte 2.5Gbps, HomeShield, 4 Antenne Interne, MLO, AI-Roaming, Streaming 8K, Gaming, Fino a 150 Dispositivi, 4K-QAM",
-    "brand": "TP-Link",
-    "model": "Deco BE25(3-pack)",
-    "image": "https://m.media-amazon.com/images/I/31B9c1ZL+sL._SL500_.jpg",
-    "price": {
-      "value": 274.21,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 13,
-      "salesRank": 2108,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "WiFi Dual-Band da 3,6 Gbps: 2882 Mbps (5 GHz) + 688 Mbps (2,4 GHz). Connessioni cablate da 2,5 Gbps: 2 porte da 2,5 Gbps offrono la massima flessibilità e una maggiore produttività.",
-      "Backhaul wireless e cablato combinato: collega un backhaul wireless e cablato a ciascuna unità contemporaneamente per migliorare la produttività complessiva e ridurre la latenza.",
-      "Multi-Link Operation (MLO): invia e ricevi dati contemporaneamente su bande e canali diversi per aumentare la produttività, ridurre la latenza e migliorare l'affidabilità.",
-      "Roaming AI-Driven senza interruzioni: crea una rete unificata con AI-Roaming integrato, creando la soluzione Wi-Fi ideale per la tua casa.",
-      "TP-Link HomeShield: fornisce una protezione di rete completa, solidi controlli parentali e sicurezza IoT in tempo reale."
-    ]
-  },
-  {
-    "asin": "B07SGF4N8D",
-    "category": "router-wifi",
-    "title": "TP-Link Deco E4 Sistema Mesh Wi-Fi AC1200Mbps, Router/Access Point, 3pz | 2 Porte Ethernet 100Mbps, Parental Control, Copertura Fino a 370m², Facile da Configurare, Unità Aggiuntiva",
-    "brand": "TP-Link",
-    "model": "Deco E4(3-pack)",
-    "image": "https://m.media-amazon.com/images/I/41OA2IrFObL._SL500_.jpg",
-    "price": {
-      "value": 99.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 14,
-      "salesRank": 968,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "[Mesh Wi-Fi] - Grazie alla tecnologia Mesh i sistemi Deco consentono di creare una rete wireless unificata senza interruzioni di segnale, stabile e diffusa in tutta la casa",
-      "[Seamless Roaming] - tp-link mesh è sinonimo di network unificato: muovendoti da una stanza all'altra il tuo smartphone o tablet si connetterà automaticamente al deco più rapido, senza avvertire interruzioni di segnale",
-      "[Router & Powerline Sostituzione] - Ideale per sostituire le soluzioni Wi-Fi esistenti, come router wifi tradizionale, range extender, powerline e access point, fornisce copertura Wi-Fi fino a 370 m². Compatibile con tutti i fornitori di servizi internet",
-      "[Gestione Intuitiva] - Configura la tua rete seguendo la semplice procedura guidata e gestisci le funzionalità avanzate con APP Deco. Puoi trovare il video di unboxing e di configurazione in questa pagina",
-      "[Parental Control] - Settaggi avanzati per la massima sicurezza dei tuoi bambini"
-    ]
-  },
-  {
-    "asin": "B09M2XS9FZ",
-    "category": "router-wifi",
-    "title": "Tenda RX12 Pro Router WiFi 6 AX3000 Dual Band Gigabit, 2404Mbps/5GHz + 574 Mbps/2.4GHz, 4 Porte Gigabit, Larghezza di banda 160MHz, WiFi+ Mesh, OFDMA/VPN/WPA3/IPV6/TWT",
-    "brand": "Tenda",
-    "model": "RX12 Pro",
-    "image": "https://m.media-amazon.com/images/I/41RAWWs3OIL._SL500_.jpg",
-    "price": {
-      "value": 45.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 15,
-      "salesRank": 1795,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Router WiFi 6 - Compatibile IEEE 802.11b/g/n/ac/ax, 2402 Mbps su 5 GHz e 574 Mbps su banda 2,4 GHz, perfetto per giochi online, streaming video 4K e download più veloci. Supporto larghezza di banda 160MHz per un'esperienza di rete più fluida.",
-      "Copertura Wi-Fi estesa - Antenne esterne 5x6dBi e tecnologia Beamforming si combinano per estendere il Wi-Fi più forte e affidabile in tutta la casa. Attenzione: la potenza del segnale WiFi è influenzata dalla distanza o dagli ostacoli tra il router e i dispositivi terminali.",
-      "Copertura ampia con Wi-Fi+ - Dotata della rete Wi-Fi+ per realizzare un'esperienza Wi-Fi domestica ad alta velocità per unità più grandi. RX12 Pro può essere collegato in rete con Tenda WiFi 6 Mesh, come MX12, MX15.",
-      "Modalità operative multiple - RX12 Pro è un router wireless e non supporta le funzioni DSL. Il dispositivo può essere utilizzato come punto di accesso o extender WiFi. Attenzione: il router non è un router LTE e non dispone di slot per scheda SIM.",
-      "Easy Setup - È possibile gestire la rete sul sito web (192.168.0.1) o Tenda App, più funzioni speciali possono essere raggiunte come Guest Wi-Fi, Wi-Fi Schedule e Parents Control."
-    ]
-  },
-  {
-    "asin": "B07P495TQ4",
-    "category": "router-wifi",
-    "title": "TP-Link Deco M4 Sistema Mesh Wi-Fi AC1200Mbps, Router/Access Point, 3pz | 2 Porte Gigabit per Unità, Parental Control, Copertura Fino a 370m2, per Case a Più Piani, Fino a 100 Dispositivi",
-    "brand": "TP-Link",
-    "model": "Deco M4(3-pack)",
-    "image": "https://m.media-amazon.com/images/I/41genyz84GL._SL500_.jpg",
-    "price": {
-      "value": 115,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 16,
-      "salesRank": 1590,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Nessun punto morto, area di copertura fino a 370m² (confezione da 3), per una copertura maggiore è sufficiente aggiungere più unità decorative",
-      "Velocità wireless dual band ac1200 fino a 1167 MBps",
-      "Trasmissione continua attraverso un'unica rete unificata grazie alla tecnologia mesh tp-link, connessione automatica anche quando ci si sposta a casa come tablet o smartphone",
-      "Connessione con un massimo di 100 dispositivi, facile gestione tramite deco-app",
-      "Fornitura: 3 unità deco, 1 cavo lan rj45, 3 adattatori di alimentazione, 1 cavo per installazione rapida"
-    ]
-  },
-  {
-    "asin": "B07YZDGS7M",
-    "category": "router-wifi",
-    "title": "Tenda Nova MW5G Sistema WiFi Mesh, Dual Band AC1200 con Copertura Fino a 350 ㎡, 2 Porte Gigabit Ethernet, Soluzione WiFi Ideale per Casa Grandi con Muro Spesso, Confezione da 3 Pezzi",
-    "brand": "Tenda",
-    "model": "MW5G(3-Pack)",
-    "image": "https://m.media-amazon.com/images/I/41HJqgdpLIL._SL500_.jpg",
-    "price": {
-      "value": 90.3,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:07.321Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 17,
-      "salesRank": 3196,
-      "checkedAt": "2026-12-30T11:45:07.321Z"
-    },
-    "features": [
-      "Mesh WiFi di Nuova Generazione: sostituisci il tuo vecchio router wireless con il nuovo sistema WiFi Mesh MW5G. Dotato di Gigabit Ethernet, tecnologia dual band AC1200 stabile e veloce, il nuovo Mesh MW5G supporta fino a 80 dispositivi, è un hub intelligente per connettere i tuoi dispositivi smart da PC, cellulare, TV e telecamera IP.",
-      "Elimina le Classiche \"Zone d'Ombra\", riuscendo a coprire più di 325m²/3500ft² grazie ad una omogenea distribuzione del segnale. Indipendentemente che tu sia in un appartamento, in una villa o in un ufficio, Tenda Mesh MW5G è pronto a soddisfare qualsiasi esigenza di connettività.",
-      "One Home, One WiFi, One App: con l'app mobile Tenda WiFi, imposta il tuo nuovo sistema Mesh MW5G in pochi minuti. La gestione remota ti consente di controllare lo stato del sistema WiFi anche quando sei fuori. È inoltre possibile impostare una rete dedicata agli ospiti e, proteggere i più piccoli da contenuti indesiderati e controllare le attività degli utenti.",
-      "Gigabit, Flessibile e Sicuro: MW5G implementa una completa connettività Ethernet Gigabit ed una potente trasmissione wireless. Mesh MW5 è in grado di estendere la tua rete già esistente basata basata sui modelli MW3 e MW6, per una completa flessibilità. Non manca un avanzato sistema di crittografia delle password WiFi con WPA/WPA2-PSK, per una granitica protezione della rete.",
-      "Controllo nel Palmo della Mano: un'app semplice ed intelligente ti aiuta a vedere i dispositivi collegati, crea una zona WiFi dedicata agli ospiti e gestisce l'accesso a Internet dei bambini per una protezione totale."
     ]
   },
   {

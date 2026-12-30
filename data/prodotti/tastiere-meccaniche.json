@@ -116,6 +116,87 @@
     ]
   },
   {
+    "asin": "B07G11G2X8",
+    "category": "tastiere-meccaniche",
+    "title": "Redragon K580 Tastiera Meccanica RGB Tasti Macro Hot-Swap Blu",
+    "brand": "Redragon",
+    "price": {
+      "value": 64.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 4205,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/51I5qT5AU4L._SL500_.jpg",
+    "features": [
+      "US ANSI QWERTY layout",
+      "5 tasti macro - Ci sono 5 tasti macro programmabili (G1~G5) sulla tastiera, che possono essere registrati al volo senza necessità di installare software aggiuntivo",
+      "Controlli multimediali dedicati - I controlli multimediali ti consentono di riprodurre, mettere in pausa e saltare la musica direttamente dalla tastiera senza interrompere il gioco. Inoltre, dotata di una manopola per la regolazione del volume/della retroilluminazione, è facile regolare il volume o la luminosità della retroilluminazione direttamente con la manopola nell'angolo in alto a destra della tastiera",
+      "Hot-swap aggiornato - Il nuovo aggiornamento con quasi tutti gli interruttori (3/5 pin) compatibili, il socket hot-swappable è ora disponibile. L'esclusivo socket di nuova generazione rende il montaggio degli interruttori più facile e stabile che mai",
+      "Durabilità - Test di 50 milioni di battute, forza di attuazione di 60g e corsa breve di 2,3 mm. I tasti in plastica a doppia iniezione non sbiadiscono mai e sono dotati di interruttori meccanici resistenti all'acqua e alla polvere"
+    ],
+    "priceHistory": [
+      {
+        "value": 64.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
+    "asin": "B0CMWJSQMB",
+    "category": "tastiere-meccaniche",
+    "title": "EPOMAKER Ajazz AK820 Pro Tastiera Meccanica Wireless con Schermo TFT",
+    "brand": "EPOMAKER",
+    "price": {
+      "value": 63.07,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 3104,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41ja+uHK6yL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Qualità del suono",
+        "Rapporto qualità-prezzo",
+        "Estetica",
+        "Personalizzazione"
+      ],
+      "mixed": [
+        "Funzionalità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "【Schermo TFT: l'interfaccia interattiva】 Lo schermo TFT dell'AK820 Pro è un'interfaccia interattiva per aggiornamenti e personalizzazione in tempo reale. Lo schermo ad alta definizione visualizza informazioni personalizzabili, come stato della batteria, data e ora e LED RGB. Le funzionalità dello schermo TFT sono potenti come elencato e spiega perché l'Ajazz AK820 Pro si distingue dalle altre tastiere sul mercato.",
+      "【Un design compatto e popolare al 75%】Ajazz AK820 Pro è adatto agli appassionati di tastiere e ai professionisti, offrendo innovazione e maestria difficili da battere. La tastiera meccanica compatta al 75% ti offre più spazio sulla scrivania e ha un aspetto elegante. È anche perfettamente portatile, così puoi portare con te un'esperienza di digitazione superiore senza compromettere lo stile o la funzionalità ovunque tu vada.",
+      "【Connettività wireless e cablata】Ajazz AK820 Pro supporta la connessione BT e wireless a 2,4 GHz, nonché il cavo USB di tipo C. Con il BT5.1 aggiornato, la tastiera risponde più velocemente e costa meno energia. Passare da una modalità all'altra è semplice e veloce, per un multitasking efficiente e prestazioni veloci, mentre la batteria da 4000 mAh garantisce un utilizzo lungo e costante.",
+      "【Piastra PC e PCB con montaggio flessibile e con guarnizione】Prova la sensazione di digitazione che non hai mai avuto, con il nostro design con guarnizione e taglio flessibile. Lo stile Guarnizione riduce significativamente le vibrazioni e il rumore, mentre la piastra PC e il PCB Flex-cut sono stabili e leggermente flessibili durante la digitazione. Ogni pressione dei tasti è ammortizzata e precisa con una costruzione così innovativa, con sequenze di tasti ottimali e veramente personalizzate.",
+      "【LED RGB rivolti a sud e compatibilità Mac】Illumina la tua configurazione con i vivaci LED di AK820 Pro, che è rivolto a sud e luminoso con l'incredibile cifra di 1,6 milioni di colori. Puoi personalizzare l'illuminazione RGB per riflettere la tua personalità e il tuo stile. Grazie alla compatibilità con Mac, puoi usufruire dell'intera gamma di funzionalità su PC e MacBook."
+    ],
+    "priceHistory": [
+      {
+        "value": 63.07,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 88.06,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
+  },
+  {
     "asin": "B0FLX873X1",
     "category": "tastiere-meccaniche",
     "title": "YUNZII C75 Tastiera Meccanica Wireless Gaming (Blu, Candy Switch)",
@@ -229,87 +310,6 @@
     ],
     "listPrice": {
       "value": 107.12,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
-  },
-  {
-    "asin": "B07G11G2X8",
-    "category": "tastiere-meccaniche",
-    "title": "Redragon K580 Tastiera Meccanica RGB Tasti Macro Hot-Swap Blu",
-    "brand": "Redragon",
-    "price": {
-      "value": 64.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 4205,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/51I5qT5AU4L._SL500_.jpg",
-    "features": [
-      "US ANSI QWERTY layout",
-      "5 tasti macro - Ci sono 5 tasti macro programmabili (G1~G5) sulla tastiera, che possono essere registrati al volo senza necessità di installare software aggiuntivo",
-      "Controlli multimediali dedicati - I controlli multimediali ti consentono di riprodurre, mettere in pausa e saltare la musica direttamente dalla tastiera senza interrompere il gioco. Inoltre, dotata di una manopola per la regolazione del volume/della retroilluminazione, è facile regolare il volume o la luminosità della retroilluminazione direttamente con la manopola nell'angolo in alto a destra della tastiera",
-      "Hot-swap aggiornato - Il nuovo aggiornamento con quasi tutti gli interruttori (3/5 pin) compatibili, il socket hot-swappable è ora disponibile. L'esclusivo socket di nuova generazione rende il montaggio degli interruttori più facile e stabile che mai",
-      "Durabilità - Test di 50 milioni di battute, forza di attuazione di 60g e corsa breve di 2,3 mm. I tasti in plastica a doppia iniezione non sbiadiscono mai e sono dotati di interruttori meccanici resistenti all'acqua e alla polvere"
-    ],
-    "priceHistory": [
-      {
-        "value": 64.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
-    "asin": "B0CMWJSQMB",
-    "category": "tastiere-meccaniche",
-    "title": "EPOMAKER Ajazz AK820 Pro Tastiera Meccanica Wireless con Schermo TFT",
-    "brand": "EPOMAKER",
-    "price": {
-      "value": 63.07,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 3104,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41ja+uHK6yL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Qualità del suono",
-        "Rapporto qualità-prezzo",
-        "Estetica",
-        "Personalizzazione"
-      ],
-      "mixed": [
-        "Funzionalità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "【Schermo TFT: l'interfaccia interattiva】 Lo schermo TFT dell'AK820 Pro è un'interfaccia interattiva per aggiornamenti e personalizzazione in tempo reale. Lo schermo ad alta definizione visualizza informazioni personalizzabili, come stato della batteria, data e ora e LED RGB. Le funzionalità dello schermo TFT sono potenti come elencato e spiega perché l'Ajazz AK820 Pro si distingue dalle altre tastiere sul mercato.",
-      "【Un design compatto e popolare al 75%】Ajazz AK820 Pro è adatto agli appassionati di tastiere e ai professionisti, offrendo innovazione e maestria difficili da battere. La tastiera meccanica compatta al 75% ti offre più spazio sulla scrivania e ha un aspetto elegante. È anche perfettamente portatile, così puoi portare con te un'esperienza di digitazione superiore senza compromettere lo stile o la funzionalità ovunque tu vada.",
-      "【Connettività wireless e cablata】Ajazz AK820 Pro supporta la connessione BT e wireless a 2,4 GHz, nonché il cavo USB di tipo C. Con il BT5.1 aggiornato, la tastiera risponde più velocemente e costa meno energia. Passare da una modalità all'altra è semplice e veloce, per un multitasking efficiente e prestazioni veloci, mentre la batteria da 4000 mAh garantisce un utilizzo lungo e costante.",
-      "【Piastra PC e PCB con montaggio flessibile e con guarnizione】Prova la sensazione di digitazione che non hai mai avuto, con il nostro design con guarnizione e taglio flessibile. Lo stile Guarnizione riduce significativamente le vibrazioni e il rumore, mentre la piastra PC e il PCB Flex-cut sono stabili e leggermente flessibili durante la digitazione. Ogni pressione dei tasti è ammortizzata e precisa con una costruzione così innovativa, con sequenze di tasti ottimali e veramente personalizzate.",
-      "【LED RGB rivolti a sud e compatibilità Mac】Illumina la tua configurazione con i vivaci LED di AK820 Pro, che è rivolto a sud e luminoso con l'incredibile cifra di 1,6 milioni di colori. Puoi personalizzare l'illuminazione RGB per riflettere la tua personalità e il tuo stile. Grazie alla compatibilità con Mac, puoi usufruire dell'intera gamma di funzionalità su PC e MacBook."
-    ],
-    "priceHistory": [
-      {
-        "value": 63.07,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 88.06,
       "checkedAt": "2026-12-30T11:36:36.357Z"
     }
   },

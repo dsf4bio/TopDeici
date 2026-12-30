@@ -1,5 +1,32 @@
 [
   {
+    "asin": "B07CGPZ3ZQ",
+    "category": "mouse-wireless",
+    "title": "Logitech G G305 LIGHTSPEED Mouse Gaming Wireless - Nero | Sensore 12K HERO, 12.000 DPI, Design Leggero, 6 Pulsanti Programmabili, Batteria 250 Ore, Memoria Integrata, PC/Laptop",
+    "brand": "Logitech G",
+    "model": "910-005283",
+    "image": "https://m.media-amazon.com/images/I/21jWsSL5HmL._SL500_.jpg",
+    "price": {
+      "value": 32.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 26,
+      "checkedAt": "2026-12-30T12:16:20.027Z"
+    },
+    "features": [
+      "Sensore per gaming: il sensore HERO di questo mouse gaming per PC fornisce una precisione e una reattività eccezionali, con un tracciamento a oltre 400 IPS e una sensibilità fino a 12000 DPI",
+      "Wireless LIGHTSPEED: la tecnologia wireless LIGHTSPEED ultraveloce fornisce un'esperienza di gaming priva di ritardi, con una reattività e un'affidabilità incredibili, grazie alla velocità di aggiornamento di 1 kHz",
+      "Estrema durata della batteria: 250 ore di gioco continuativo con una sola batteria AA; un indicatore LED ti avvisa quando rimane il 15% di batteria, per poter continuare a giocare al massimo delle prestazioni",
+      "Design classico: con un peso di 99 grammi, il leggero mouse simmetrico G305 presenta un profilo basso e un dorso arrotondato per una presa confortevole e un controllo agile per vari stili di gioco",
+      "Prestazioni portatili: grazie al design durevole e compatto con alloggiamento per ricevitore USB integrato, G305 è un ottimo mouse da scrivania, ma anche un accessorio da gaming portatile facile da portare ovunque tu voglia giocare"
+    ]
+  },
+  {
     "asin": "B07W4DJ16Z",
     "category": "mouse-wireless",
     "title": "Logitech M220 SILENT Mouse Wireless",
@@ -42,6 +69,33 @@
         "value": 34.4,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B07W6G822T",
+    "category": "mouse-wireless",
+    "title": "Logitech Signature M650 Mouse wireless - Per mani piccole e medie | Batteria 2 anni, Clic Silenziosi, Tasti Personalizzabili, Bluetooth, per PC/Mac/Più dispositivi/Chromebook - Grafite",
+    "brand": "Logitech",
+    "model": "910-006253",
+    "image": "https://m.media-amazon.com/images/I/31aXYAH5j2L._SL500_.jpg",
+    "price": {
+      "value": 26.2,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 210,
+      "checkedAt": "2026-12-30T12:16:20.027Z"
+    },
+    "features": [
+      "Scorrimento intelligente: Signature M650 ti offre precisione riga per riga per i documenti e uno scorrimento iperveloce per pagine web lunghe; cambia modalità con il solo tocco della SmartWheel",
+      "La misura ottimale per la tua mano: il comodo mouse da lavoro è progettato per mani di piccole e medie dimensioni, per offrire una presa ottimale",
+      "Migliora il comfort: il mouse offre lunghe ore di comfort grazie alla forma sagomata, all'area morbida per il pollice e a impugnature laterali in gomma che mantengono la mano aderente e in posizione",
+      "Collegati nella modalità che preferisci: collega questo mouse per computer senza fili in un istante tramite Bluetooth Low Energy o ricevitore USB Logi Bolt",
+      "Meno rumore, più concentrazione: sia per chi lavora in ufficio o a casa, Signature M650 è un mouse silenzioso che consente di ridurre del 90% il rumore dei clic grazie alla tecnologia SilentTouch*"
     ]
   },
   {
@@ -91,6 +145,59 @@
       "value": 99.99,
       "checkedAt": "2026-12-30T11:36:36.357Z"
     }
+  },
+  {
+    "asin": "B01ENSIY1Q",
+    "category": "mouse-wireless",
+    "title": "Amazon Basics - Borsa per tablet e portatile da 14.1 pollici e mouse wireless con microricevitore USB 2.0",
+    "brand": "Amazon Basics",
+    "image": "https://m.media-amazon.com/images/I/4106bEJyq9L._SL500_.jpg",
+    "price": {
+      "value": 26.5,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 281496,
+      "checkedAt": "2026-12-30T12:16:20.027Z"
+    },
+    "features": [
+      "Una custodia snella e compatta per trasportare laptop fino a 14,1'' senza ingombro inutile",
+      "Tasche accessorie per mouse, iPod, cellulare e penne",
+      "Include tracolla imbottita",
+      "Mouse ottico senza fili con 3 pulsanti e microricevitore: preciso, veloce e pratico, adatto a portatili, PC e netbook",
+      "Collegamento senza fili di 2,4 GHz affidabile e potente"
+    ]
+  },
+  {
+    "asin": "B0BT4VRZGV",
+    "category": "mouse-wireless",
+    "title": "Razer Basilisk V3 X HyperSpeed - Mouse wireless da gaming personalizzabile (9 comandi personalizzabili, HyperSpeed Wireless e BT, Sensore ottico avanzato 5G da 18K, Tecnologia Chroma RGB) Nero",
+    "brand": "Razer",
+    "model": "RZ01-04870100-R3G1",
+    "image": "https://m.media-amazon.com/images/I/31lZPsdb8SL._SL500_.jpg",
+    "price": {
+      "value": 49.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 174,
+      "checkedAt": "2026-12-30T12:16:20.027Z"
+    },
+    "features": [
+      "Forma ergonomica e iconica con 9 comandi personalizzabili per una maneggevolezza e un controllo mai visti Scelta da milioni di giocatori, la forma distintiva del mouse sostiene perfettamente la tua mano in varie prese, con tasti facili da raggiungere per una combinazione infinita di comandi e macro",
+      "Razer HyperSpeed Wireless (2,4 GHz) e Bluetooth per una latenza ultra bassa o un'autonomia prolungata Sfrutta prestazioni fluide, a bassa latenza e più veloci di altre tecnologie wireless o passa al Bluetooth per giocare più ore Semplifica il tuo setup grazie al supporto per più dispositivi",
+      "Fino a 285 ore di autonomia per prestazioni prolungate Con fino a 535* ore in Bluetooth e 285 ore con Razer HyperSpeed Wireless, questo mouse è progettato per durare più a lungo, così puoi continuare a combattere *Può variare in base all'uso",
+      "Sensore ottico avanzato 5G Razer da 18K per una precisione perfetta Personalizza il mouse in base al tuo stile di gioco, con un nuovo e ampio set di impostazioni per la sensibilità Sfrutta una mira responsiva e precisa al pixel, con un sensore ultra affidabile che tiene perfettamente traccia dei tuoi movimenti senza perderne neanche uno",
+      "Switch meccanici per mouse Razer di 2a generazione per una maggiore precisione e più clic di durata Con i nuovi punti di contatto placcati in oro, gli switch si usurano meno e hanno una maggiore durata, fino a 60 milioni di clic: goditi un'esecuzione precisa e omogenea"
+    ]
   },
   {
     "asin": "B07W5JHLCB",
@@ -274,6 +381,114 @@
       "value": 64.99,
       "checkedAt": "2026-12-30T11:36:36.357Z"
     }
+  },
+  {
+    "asin": "B07W6JG6Z7",
+    "category": "mouse-wireless",
+    "title": "Logitech MX Master 3 Mouse Wireless Avanzato | Ricevitore Bluetooth/USB 2,4 GHz, Scorrimento Ultrarapido, 4000 DPI, Ergonomico, 7 Pulsanti, PC/Mac/iPadOS - Grigio Scuro",
+    "brand": "Logitech",
+    "model": "910-005694",
+    "image": "https://m.media-amazon.com/images/I/41a-hd-W1LL._SL500_.jpg",
+    "price": {
+      "value": 152,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 107510,
+      "checkedAt": "2026-12-30T12:16:20.027Z"
+    },
+    "features": [
+      "Scorrimento ad alta efficienza: Velocità impressionante, precisione e scorrevolezza grazie alla nuova ruota MagSpeed di Reduce, fino al 90% più veloce, 87% più preciso e ultra silenzioso",
+      "Design ergonomico e controllo intuitivo: Lavorare comodamente grazie al design confortevole realizzato a mano con pratica rotella laterale e controlli posizionati strategicamente",
+      "App personalizzata: Lavora in modo più rapido ed efficiente con profili predefiniti e numerose opzioni di personalizzazione con l'app Logitech Options",
+      "Controllo completo su più computer: Consente di lavorare in modalità wireless su un massimo di tre computer e trasferire cursore, testo e file tra Windows e MacOS, desktop PC e laptop",
+      "Funziona su qualsiasi superficie, anche sul vetro: Il sensore di precisione Darkfield 4000 DPI è stato progettato per funzionare su quasi tutte le superfici. Ricarica rapida con USB-C: Una ricarica completa del mouse Bluetooth MX dura fino a 70 giorni e la carica dopo un minuto consente 3 ore di utilizzo"
+    ]
+  },
+  {
+    "asin": "B07W5JHM12",
+    "category": "mouse-wireless",
+    "title": "Logitech Signature M650 L Mouse wireless - Per mani grandi | Batteria 2 anni, Clic Silenziosi, Tasti Personalizzabili, Bluetooth, per PC/Mac/Più dispositivi/Chromebook - Grafite",
+    "brand": "Logitech",
+    "model": "910-006236",
+    "image": "https://m.media-amazon.com/images/I/31AM2sue5ML._SL500_.jpg",
+    "price": {
+      "value": 31.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 210,
+      "checkedAt": "2026-12-30T12:16:20.027Z"
+    },
+    "features": [
+      "Scorrimento intelligente: Signature M650 ti offre una precisione riga per riga per i documenti e uno scorrimento iperveloce per pagine web lunghe; cambia modalità con il solo tocco della SmartWheel",
+      "Migliora il tuo comfort: Questo mouse offre molte ore di comfort grazie alla sua forma, all'area morbida per il pollice e ai comodi inserti laterali in gomma. Disponibile in diverse dimensioni e con design per mano sinistra o destra.",
+      "Scegli il metodo di connessione che preferisci: Collega all'istante questo mouse per computer cordless tramite Bluetooth Low Energy o il ricevitore USB Logi Bolt",
+      "Meno rumore, più concentrazione: Che tu stia lavorando in ufficio o da casa, Logitech Signature M650 ti consente di ottenere un rumore dei clic ridotto del 90% grazie alla tecnologia Logitech SilentTouch*.",
+      "Tasti laterali personalizzabili: Personalizza facilmente i pulsanti laterali con Logitech Options+, disponibile per Windows e macOS, in base alle tue scelte rapide preferite, ad esempio indietro/avanti o copia/incolla"
+    ]
+  },
+  {
+    "asin": "B003STDR1E",
+    "category": "mouse-wireless",
+    "title": "Logitech M705 Marathon Mouse Wireless | Ricevitore USB Unifying 2,4 GHz, 1000 DPI, 5 Pulsanti, Batteria 3 Anni, PC/Mac/Laptop/Chromebook - Grafite",
+    "brand": "Logitech",
+    "model": "910-001949",
+    "image": "https://m.media-amazon.com/images/I/31gsIkNpN6L._SL500_.jpg",
+    "price": {
+      "value": 29.61,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 1191,
+      "checkedAt": "2026-12-30T12:16:20.027Z"
+    },
+    "features": [
+      "Durata delle Batterie di 3 Anni: il mouse ottico wireless è dotato di modalità automatica di risparmio energetico e di interruttore on/off per godere fino a 3 anni (1) di carica con 2 batterie AA",
+      "Progettato per il Comfort: con un design sagomato che segue la curva naturale della tua mano destra, il tuo mouse wireless per computer è confortevole e ha tutti i controlli a portata di mano",
+      "Scorrimento Ultraveloce: con la doppia modalità di scorrimento puoi passare dalla velocità alla precisione con un clic e scorrere velocemente lunghi documenti e pagine Web o scorrerli riga per riga",
+      "Libertà Senza Fili: il piccolo ricevitore USB Unifying associa fino a 6 dispositivi compatibili offrendo uno spazio di lavoro senza ingombro e una connessione affidabile fino a 10 m (3)",
+      "Extra Produttività: mouse con 5 tasti personalizzabili, inclusi i tasti avanti-indietro azionabili dal pollice; crea scorciatoie, vai alla modalità a schermo intero, apri applicazioni e altro ancora"
+    ]
+  },
+  {
+    "asin": "B0GLFQ561N",
+    "category": "mouse-wireless",
+    "title": "TECKNET Mouse Bluetooth Ricaricabile con Scorrimento Ultraveloce e Laterale | 4 Connessioni (2BT/2,4G/Cablata), 4800 DPI, Mouse Wireless Silenzioso ed Ergonomico per PC, Mac e Laptop",
+    "brand": "TECKNET",
+    "model": "TK-MS030",
+    "image": "https://m.media-amazon.com/images/I/31zPG3mDloL._SL500_.jpg",
+    "price": {
+      "value": 32.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:16:20.027Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 1887,
+      "checkedAt": "2026-12-30T12:16:20.027Z"
+    },
+    "features": [
+      "【Scorrimento Ultraveloce】Il TECKNET Mouse Bluetooth è dotato di una precisa rotella in metallo che scorre fino a 1.000 righe al secondo e si arresta con precisione a livello di pixel. Ideale per navigare rapidamente in documenti lunghi e pagine web, riduce i movimenti ripetitivi della rotella e l'affaticamento di dita e polso durante l'uso prolungato.",
+      "【Rotella Laterale – Scorrimento Orizzontale Più Efficiente】Questo mouse wireless è dotato di una rotella laterale per il pollice che consente di scorrere facilmente a sinistra e a destra. Ideale per grandi fogli Excel, tele di Photoshop e pagine web, riduce i movimenti del mouse e migliora l'efficienza. I pulsanti Avanti/Indietro facilitano la navigazione web. (Nota: la rotella laterale potrebbe non funzionare con versioni meno recenti dei documenti.)",
+      "【4 Modalità di Connessione – Controllo Multi-Dispositivo】Questo mouse Bluetooth ricaricabile supporta Bluetooth 5.3/5.0, wireless 2,4 GHz e connessione cablata. Può collegare fino a 3 dispositivi e passare con un clic tra PC, smartphone e tablet. Inserisci il ricevitore USB per utilizzare la modalità 2,4 GHz senza driver. Disattiva il Bluetooth e collega il cavo per passare alla modalità cablata e utilizzare il mouse durante la ricarica.",
+      "【Design Ergonomico】Questo mause semza filo presenta un design ergonomico con dorso arcuato che si adatta naturalmente al palmo e un profilo inclinato che favorisce una posizione naturale del polso. Il supporto laterale per il pollice distribuisce la pressione e riduce l'affaticamento, offrendo una presa confortevole durante lunghe ore di lavoro, gaming o studio.",
+      "【6 Livelli DPI per un Tracciamento Preciso】Questo mouse ergonomico offre 6 livelli DPI (4800/3200/2400/1600/1200/800) per un tracciamento fluido, preciso e stabile. L’indicatore LED mostra chiaramente il livello DPI selezionato."
+    ]
   },
   {
     "asin": "B0D12PGGKK",

@@ -7,7 +7,7 @@
     "price": {
       "value": 1138.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:49.102Z",
+      "checkedAt": "2026-12-30T12:15:09.918Z",
       "source": "api"
     },
     "rating": {
@@ -35,62 +35,35 @@
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 658277,
-      "checkedAt": "2026-12-30T11:43:49.102Z"
+      "checkedAt": "2026-12-30T12:15:09.918Z"
     }
   },
   {
-    "asin": "B0C65KQ5CH",
+    "asin": "B0FVFYJ8ZJ",
     "category": "fotocamere-mirrorless",
-    "title": "Canon EOS R100 Fotocamera Mirrorless 24 Megapixel APS-C + RF-S 18-45mm | Per principianti; sensore APS-C 24.1MP, mirino elettronico OLED da 0.39 pollici, obiettivo RF-S 18-45mm versatile",
-    "brand": "Canon",
+    "title": "Fujifilm X-T30 III Fotocamera Digitale Mirrorless 26MP, solo corpo, Sensore APS-C X-Trans CMOS 4, Filmati 6.2K 30p, Mirino EVF, Schermo LCD 3\" orientabile, Antracite",
+    "brand": "Fujifilm",
+    "model": "16957918",
+    "image": "https://m.media-amazon.com/images/I/41xk5cfmbuL._SL500_.jpg",
     "price": {
-      "value": 469.81,
+      "value": 859.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:49.102Z",
+      "checkedAt": "2026-12-30T12:15:09.918Z",
       "source": "api"
     },
-    "rating": {
-      "average": 4.7,
-      "count": 570,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41UOZFCw1iL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Rapporto qualità-prezzo",
-        "Qualità dell'immagine",
-        "Funzionalità",
-        "Adatto per principianti"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "COMPATIBILE CON OBIETTIVI RF: inclusi RF 75-300mm, RF-S 55-210mm e RF 100-400mm – ideali per fotografia di fauna selvatica, viaggi e sport – scopri di più nel Canon Brand Store",
-      "DESIGN COMPATTO E LEGGERO: la macchina fotografica digitale EOS è la più piccola e leggera della serie R, perfetta per i viaggi e la vita quotidiana, per fotografie e video che dureranno a lungo.",
-      "AUTOFOCUS VELOCE E PRECISO: grazie alla tecnologia di messa a fuoco automatica Dual Pixel CMOS, segui le persone nell'88% dell'inquadratura con precisione millimetrica e messa a fuoco intuitiva per foto e video, mentre la messa a fuoco automatica con riconoscimento del viso e rilevamento degli occhi ti consente di catturare facilmente e in modo rapido i soggetti lontani.",
-      "DESIGN CONFORTEVOLE: goditi una macchina fotografica compatta dalla presa professionale per scatti stabili, abbinata a un'interfaccia utente guidata, pulsanti e ghiere tattili per un comfort che dura tutto il giorno.",
-      "VIDEOCAMERA 4K: registra splendidi video 4K(2) a 24 fps o filmati Full HD fino a 60 fps, combinati con lo stabilizzatore di immagini Movie Digital(3) per filmati nitidi."
-    ],
-    "priceHistory": [
-      {
-        "value": 469.81,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 739.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    },
-    "model": "6052C013",
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 4,
-      "salesRank": 3620,
-      "checkedAt": "2026-12-30T11:43:49.102Z"
-    }
+      "reviewSortRank": 1,
+      "salesRank": 12667,
+      "checkedAt": "2026-12-30T12:15:09.918Z"
+    },
+    "features": [
+      "Sensore APS-C X-Trans CMOS 4 (BSI) da 26MP, con X-Processor 5 HIGH SPEED, scatto a raffica 8fps (MS), 20fps (ES no-crop), 30fps (ES crop1.25x)",
+      "Autofocus AF ibrido 425 punti, rilevamento oggetti AI \"Deep Learning\" (Animali/ Uccelli/ Automobili/ Motocicli & biciclette/ Aerei/ Treni)",
+      "Filmati 6.2K OPEN-GATE 30p, 4K/4KDCI 60p, HIGH SPEED FHD 240p, codec H.265 10bit 4:2:2 (ProResRAW e BRAW 12bit su HDMI)",
+      "Mirino elettronico EVF 2.36MP e schermo LCD 3\" Touch 1,62M orientabile 2 way-tilt, funzione Webcam 4K, batteria NP-W126S, 425 scatti (CIPA)",
+      "Solo corpo"
+    ]
   },
   {
     "asin": "B07MWDP1VD",
@@ -135,6 +108,87 @@
         "value": 1149,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0C65KQ5CH",
+    "category": "fotocamere-mirrorless",
+    "title": "Canon EOS R100 Fotocamera Mirrorless 24 Megapixel APS-C + RF-S 18-45mm | Per principianti; sensore APS-C 24.1MP, mirino elettronico OLED da 0.39 pollici, obiettivo RF-S 18-45mm versatile",
+    "brand": "Canon",
+    "price": {
+      "value": 469.81,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 570,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41UOZFCw1iL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Rapporto qualità-prezzo",
+        "Qualità dell'immagine",
+        "Funzionalità",
+        "Adatto per principianti"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "COMPATIBILE CON OBIETTIVI RF: inclusi RF 75-300mm, RF-S 55-210mm e RF 100-400mm – ideali per fotografia di fauna selvatica, viaggi e sport – scopri di più nel Canon Brand Store",
+      "DESIGN COMPATTO E LEGGERO: la macchina fotografica digitale EOS è la più piccola e leggera della serie R, perfetta per i viaggi e la vita quotidiana, per fotografie e video che dureranno a lungo.",
+      "AUTOFOCUS VELOCE E PRECISO: grazie alla tecnologia di messa a fuoco automatica Dual Pixel CMOS, segui le persone nell'88% dell'inquadratura con precisione millimetrica e messa a fuoco intuitiva per foto e video, mentre la messa a fuoco automatica con riconoscimento del viso e rilevamento degli occhi ti consente di catturare facilmente e in modo rapido i soggetti lontani.",
+      "DESIGN CONFORTEVOLE: goditi una macchina fotografica compatta dalla presa professionale per scatti stabili, abbinata a un'interfaccia utente guidata, pulsanti e ghiere tattili per un comfort che dura tutto il giorno.",
+      "VIDEOCAMERA 4K: registra splendidi video 4K(2) a 24 fps o filmati Full HD fino a 60 fps, combinati con lo stabilizzatore di immagini Movie Digital(3) per filmati nitidi."
+    ],
+    "priceHistory": [
+      {
+        "value": 469.81,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 739.99,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "6052C013",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 3620,
+      "checkedAt": "2026-12-30T12:15:09.918Z"
+    }
+  },
+  {
+    "asin": "B0FT63BHKJ",
+    "category": "fotocamere-mirrorless",
+    "title": "Canon EOS R6 II Fotocamera Mirrorless Full Frame 24,2MP + 2x Batterie | Video 4K in bassa luce, fotografia matrimoniale con sensore full frame 24,2 megapixel, Dual Pixel CMOS AF II affidabile",
+    "brand": "Canon",
+    "model": "Mark II",
+    "image": "https://m.media-amazon.com/images/I/31BosUeTsGL._SL500_.jpg",
+    "price": {
+      "value": 1949,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:15:09.918Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 26032,
+      "checkedAt": "2026-12-30T12:15:09.918Z"
+    },
+    "features": [
+      "Fotocamera Mirrorless Full Frame Professionale – La Canon EOS R6 Mark II è una fotocamera mirrorless full frame progettata per i creatori ibridi, capace di offrire qualità d’immagine straordinaria e velocità sia per la fotografia che per i video.",
+      "Cattura ogni momento a 40fps – Scatta soggetti in rapido movimento fino a 40 fps con l’otturatore elettronico silenzioso. Perfetta come fotocamera professionale per fotografia naturalistica, matrimoni e per chi cerca una mirrorless Canon ad alte prestazioni.",
+      "Avanzato Dual Pixel CMOS AF II – Goditi un autofocus intelligente con riconoscimento dei soggetti basato su deep learning, in grado di seguire persone, animali e veicoli. Offre risultati rapidi e precisi in una fotocamera full frame progettata anche per scatti in condizioni di bassa luminosità.",
+      "Video Cinematici 4K e 6K RAW – Registra in 4K 60p oversampled o in 6K RAW a pieno formato. La Canon EOS R6 Mark II è la fotocamera 4K ideale per vlogging e streaming, pensata per i creatori che cercano la massima qualità video.",
+      "Connettività smart per creatori – Questa fotocamera con Wi-Fi e Bluetooth rende la condivisione immediata. Usala come fotocamera per streaming o webcam con supporto plug-and-play UVC: la scelta ideale per i creatori che vogliono scattare e condividere ovunque. + 2x Batterie ( Kit Batteria Aggiuntiva)"
     ]
   },
   {
@@ -260,60 +314,6 @@
     ]
   },
   {
-    "asin": "B0FVFYJ8ZJ",
-    "category": "fotocamere-mirrorless",
-    "title": "Fujifilm X-T30 III Fotocamera Digitale Mirrorless 26MP, solo corpo, Sensore APS-C X-Trans CMOS 4, Filmati 6.2K 30p, Mirino EVF, Schermo LCD 3\" orientabile, Antracite",
-    "brand": "Fujifilm",
-    "model": "16957918",
-    "image": "https://m.media-amazon.com/images/I/41xk5cfmbuL._SL500_.jpg",
-    "price": {
-      "value": 859.89,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:49.102Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 1,
-      "salesRank": 12667,
-      "checkedAt": "2026-12-30T11:43:49.102Z"
-    },
-    "features": [
-      "Sensore APS-C X-Trans CMOS 4 (BSI) da 26MP, con X-Processor 5 HIGH SPEED, scatto a raffica 8fps (MS), 20fps (ES no-crop), 30fps (ES crop1.25x)",
-      "Autofocus AF ibrido 425 punti, rilevamento oggetti AI \"Deep Learning\" (Animali/ Uccelli/ Automobili/ Motocicli & biciclette/ Aerei/ Treni)",
-      "Filmati 6.2K OPEN-GATE 30p, 4K/4KDCI 60p, HIGH SPEED FHD 240p, codec H.265 10bit 4:2:2 (ProResRAW e BRAW 12bit su HDMI)",
-      "Mirino elettronico EVF 2.36MP e schermo LCD 3\" Touch 1,62M orientabile 2 way-tilt, funzione Webcam 4K, batteria NP-W126S, 425 scatti (CIPA)",
-      "Solo corpo"
-    ]
-  },
-  {
-    "asin": "B0FT63BHKJ",
-    "category": "fotocamere-mirrorless",
-    "title": "Canon EOS R6 II Fotocamera Mirrorless Full Frame 24,2MP + 2x Batterie | Video 4K in bassa luce, fotografia matrimoniale con sensore full frame 24,2 megapixel, Dual Pixel CMOS AF II affidabile",
-    "brand": "Canon",
-    "model": "Mark II",
-    "image": "https://m.media-amazon.com/images/I/31BosUeTsGL._SL500_.jpg",
-    "price": {
-      "value": 1949,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:49.102Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 26033,
-      "checkedAt": "2026-12-30T11:43:49.102Z"
-    },
-    "features": [
-      "Fotocamera Mirrorless Full Frame Professionale – La Canon EOS R6 Mark II è una fotocamera mirrorless full frame progettata per i creatori ibridi, capace di offrire qualità d’immagine straordinaria e velocità sia per la fotografia che per i video.",
-      "Cattura ogni momento a 40fps – Scatta soggetti in rapido movimento fino a 40 fps con l’otturatore elettronico silenzioso. Perfetta come fotocamera professionale per fotografia naturalistica, matrimoni e per chi cerca una mirrorless Canon ad alte prestazioni.",
-      "Avanzato Dual Pixel CMOS AF II – Goditi un autofocus intelligente con riconoscimento dei soggetti basato su deep learning, in grado di seguire persone, animali e veicoli. Offre risultati rapidi e precisi in una fotocamera full frame progettata anche per scatti in condizioni di bassa luminosità.",
-      "Video Cinematici 4K e 6K RAW – Registra in 4K 60p oversampled o in 6K RAW a pieno formato. La Canon EOS R6 Mark II è la fotocamera 4K ideale per vlogging e streaming, pensata per i creatori che cercano la massima qualità video.",
-      "Connettività smart per creatori – Questa fotocamera con Wi-Fi e Bluetooth rende la condivisione immediata. Usala come fotocamera per streaming o webcam con supporto plug-and-play UVC: la scelta ideale per i creatori che vogliono scattare e condividere ovunque. + 2x Batterie ( Kit Batteria Aggiuntiva)"
-    ]
-  },
-  {
     "asin": "B0DPN4HNPR",
     "category": "fotocamere-mirrorless",
     "title": "Sony Alpha 6100 Kit Fotocamera Digitale Mirrorless con Obiettivo Intercambiabile SELP 16-50mm, Sensore APS-C, Video 4K, Real Time Eye AF, Real Time Tracking, ILCE6100AB + SELP16502B, Nero",
@@ -323,14 +323,14 @@
     "price": {
       "value": 649,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:49.102Z",
+      "checkedAt": "2026-12-30T12:15:09.918Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 17089,
-      "checkedAt": "2026-12-30T11:43:49.102Z"
+      "salesRank": 17082,
+      "checkedAt": "2026-12-30T12:15:09.918Z"
     },
     "features": [
       "AUTOFOCUS VELOCE E PRECISO: sfrutta l'AF in 0,02s, Real Time Eye AF e Real Time Tracking per mantenere il tuo soggetto a fuoco in ogni situazione",
@@ -350,14 +350,14 @@
     "price": {
       "value": 1315.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:49.102Z",
+      "checkedAt": "2026-12-30T12:15:09.918Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 18732,
-      "checkedAt": "2026-12-30T11:43:49.102Z"
+      "salesRank": 18733,
+      "checkedAt": "2026-12-30T12:15:09.918Z"
     },
     "features": [
       "Compattezza e prestazioni: amplia le tue possibilità creative con la Nikon Z50II, che unisce potenza di elaborazione delle immagini a un’interfaccia intuitiva; che si tratti di foto, video, vlog o streaming live, esprimi al meglio la tua creatività. Garanzia Estesa Nital V.I.P. – acquistando da Nikon Store Amazon Italia ricevi 6 anni di garanzia totale su fotocamere mirrorless Z e obiettivi NIKKOR Z: un'estensione gratuita esclusiva Nital che protegge il tuo investimento nel tempo. Estensione valida solo su prodotti nuovi. Non applicabile all'usato",
@@ -377,14 +377,14 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:49.102Z",
+      "checkedAt": "2026-12-30T12:15:09.918Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 14545,
-      "checkedAt": "2026-12-30T11:43:49.102Z"
+      "salesRank": 14541,
+      "checkedAt": "2026-12-30T12:15:09.918Z"
     },
     "features": [
       "COMPATIBILE CON OBIETTIVI RF: inclusi RF-S 55-210mm, RF 100-400mm e RF 75-300mm – ideali per fauna selvatica, viaggi e fotografia quotidiana – scopri di più nel Canon Brand Store",
@@ -404,14 +404,14 @@
     "price": {
       "value": 888,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:49.102Z",
+      "checkedAt": "2026-12-30T12:15:09.918Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 10924,
-      "checkedAt": "2026-12-30T11:43:49.102Z"
+      "checkedAt": "2026-12-30T12:15:09.918Z"
     },
     "features": [
       "Sensore APS-C X-Trans CMOS 4 (BSI) da 26MP, con X-Processor 5 HIGH SPEED",
@@ -431,14 +431,14 @@
     "price": {
       "value": 132.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:49.102Z",
+      "checkedAt": "2026-12-30T12:15:09.918Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 338160,
-      "checkedAt": "2026-12-30T11:43:49.102Z"
+      "checkedAt": "2026-12-30T12:15:09.918Z"
     },
     "features": [
       "Praktica – Combinando oltre 70 anni di eccellenza ottica con innovazione moderna. Affidabile dal 1949, con assistenza clienti con sede nel Regno Unito per la massima tranquillità",

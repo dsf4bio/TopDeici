@@ -8,7 +8,7 @@
     "price": {
       "value": 138.36,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
       "source": "api"
     },
     "rating": {
@@ -36,7 +36,7 @@
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 151880,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
+      "checkedAt": "2026-12-30T12:21:08.855Z"
     }
   },
   {
@@ -80,6 +80,60 @@
     ]
   },
   {
+    "asin": "B0CZ9SHW6W",
+    "category": "piastre-grill",
+    "title": "Philips Griglia elettrica 5000 Grill ampio, temperatura regolabile, 2200W | Piastre antiaderenti e vassoio raccogli grasso rimovibili, ampia superficie, apertura a 180°, bistecchiera (HD6301/90)",
+    "brand": "PHILIPS",
+    "model": "HD6301/90",
+    "image": "https://m.media-amazon.com/images/I/41RUF6HuJqL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 246,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "POTENTE CONTACT GRILL CON RISCALDAMENTO RAPIDO DA 2200 W: si scalda velocemente e mantiene una temperatura precisa e costante per una cottura uniforme. Ideale come griglia elettrica, pressa per panini e tostiera.",
+      "AMPIA SUPERFICIE DI COTTURA PER PASTI IN FAMIGLIA: Le ampie piastre del grill da tavolo Philips offrono spazio per carne, verdure, sandwich e panini, rendendolo pratico per ogni preparazione.",
+      "APERTURA A 180° PER UNA COTTURA VERSATILE: si apre completamente per creare un'area di cottura più ampia e grigliare più alimenti contemporaneamente.",
+      "CONTROLLO DELLA TEMPERATURA REGOLABILE: seleziona il livello di calore giusto per bistecche, hamburger, verdure, sandwich e panini.",
+      "PIASTRE ANTIADERENTI RIMOVIBILI PER UNA PULIZIA FACILE: le piastre rimovibili e la vaschetta raccogli-grasso estraibile rendono la pulizia del grill elettrico rapida e semplice."
+    ]
+  },
+  {
+    "asin": "B0DFYY8VGL",
+    "category": "piastre-grill",
+    "title": "Braun MultiGrill 9 CG 9167, Griglia Elettrica Panini Con Piastre, Waffle, 2 Termostati Indipendenti, 3 Posizioni Di Cottura, Sonda Inclusa, Piastre Lavabili In Lavastoviglie, 2000W, Nero/Acciaio",
+    "brand": "Braun",
+    "model": "CG 9167",
+    "image": "https://m.media-amazon.com/images/I/415wqY8v0sL._SL500_.jpg",
+    "price": {
+      "value": 290.96,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 4374,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "3 POSIZIONI: Con la regolazione della piastra per panini, grigliate il cibo dal basso e dall'alto simultaneamente, la posizione aperta offre 2 ampie superfici di cottura o potete usare la griglia come un forno.",
+      "ELEMENTI RISCALDANTI INTEGRATI: per un riscaldamento rapido e un veloce recupero della temperatura una volta posati cibi freddi sui piatti; ottimizza i risultati di grigliatura per colazione, pranzo, cena e spuntini.",
+      "TEMPERATURE REGOLABILI INDIVIDUALMENTE: la temperatura delle due piastre di riscaldamento può essere regolata singolarmente; in questo modo, ottieni risultati di grigliatura ottimali a seconda del cibo da grigliare.",
+      "TERMOPROBE INTEGRATA: grazie alla precisione di un grado della termoprobe integrata, puoi gustare la tua carne preferita grigliata da al sangue a ben cotta.",
+      "BOOST FUNCTION: rosola il tuo cibo con un extra di potenza, portando la griglia a 265°C per alcuni minuti per formare una crosta marrone ricca che amplifica il sapore delle tue carni spesse preferite."
+    ]
+  },
+  {
     "asin": "B003UD7ZS4",
     "category": "piastre-grill",
     "title": "Tefal Ultra Compact 600 GC 3050 Grill a contatto",
@@ -116,6 +170,33 @@
         "value": 107.19,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0CZ9RZ9W5",
+    "category": "piastre-grill",
+    "title": "Philips Griglia elettrica 7000 Grill ampio, temperatura regolabile, 2000W | 8 funzioni preimpostate, sensore di temperatura, ampia superficie, apertura 180°, facile da pulire, bistecchiera (HD6307/70)",
+    "brand": "PHILIPS",
+    "model": "HD6307/70",
+    "image": "https://m.media-amazon.com/images/I/41aYtIEzM2L._SL500_.jpg",
+    "price": {
+      "value": 107.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 246,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "FUNZIONI PREIMPOSTATE INTELLIGENTI: I programmi per scongelamento, hamburger, pesce, pollo, verdure e cottura della carne rendono questo grill da tavolo Philips facile da usare.",
+      "AMPIA SUPERFICIE DI COTTURA PER PASTI IN FAMIGLIA: Le ampie piastre offrono spazio per sandwich, panini, carne e verdure, adattandosi a ogni preparazione.",
+      "RISCALDAMENTO RAPIDO E POTENTE DA 2200 W: Si riscalda rapidamente e mantiene una temperatura precisa e costante per risultati di cottura uniformi. Ideale come griglia elettrica.",
+      "CONTROLLO DIGITALE PRECISO DELLA TEMPERATURA: La sonda di temperatura e i controlli digitali aiutano a monitorare la cottura di carne, pesce, verdure e altro ancora.",
+      "PIASTRE ANTIADERENTI RIMOVIBILI PER UNA PULIZIA FACILE: le piastre rimovibili e la vaschetta raccogli-grasso estraibile rendono la pulizia del grill elettrico rapida e semplice."
     ]
   },
   {
@@ -166,35 +247,57 @@
     }
   },
   {
-    "asin": "B08XBSLSZB",
+    "asin": "B08DYKC3KS",
     "category": "piastre-grill",
-    "title": "Tefal Plancha Booster Griglia Elettrica da Interno, Potenza 2200 W, Ri",
+    "title": "TEFAL OptiGrill Elite XL GC760D12 - Grill - elektrisch | Display digitale con indicatore del livello di cottura, funzione Grillboost, funzionamento intuitivo, grill elettrico",
     "brand": "Tefal",
-    "image": "https://m.media-amazon.com/images/I/41KQXxyjPZL._SL500_.jpg",
+    "model": "GC760D",
+    "image": "https://m.media-amazon.com/images/I/31zvr-I9-WL._SL500_.jpg",
     "price": {
-      "value": 89.99,
+      "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
       "source": "api"
     },
-    "rating": {
-      "average": 4.6,
-      "count": 488,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 120626,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
     },
     "features": [
-      "COTTURA: Una griglia elettrica ottima nel suo genere, con una zona Boost ad alte prestazioni e potenza ottima, che si attiva al bisogno per rosolare i tuoi tagli preferiti di carne",
-      "SUPERFICIE ANTIADERENTE: L'ottimo rivestimento antiaderente Tefal Resist+ è dotato della tecnologia Thermo-Spot che si colora di rosso quando la griglia raggiunge la temperatura ottima per rosolare",
-      "SUPERFICIE XL: Griglia elettrica da interno con ampia superficie di cottura di 1300 cm2 per 6-8 persone",
-      "SUPERFICIE DI RISCALDAMENTO UNIFORME: Tecnologia con una superficie di cottura che assicura grigliate sempre uniformi",
-      "TERMOSTATO REGOLABILE: Termostato multi-posizione con 5 posizioni di cottura, per tutti gli alimenti"
-    ],
-    "priceHistory": [
-      {
-        "value": 89.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
+      "Griglia elettrica a contatto con tecnologia intelligente: Misura lo spessore e il numero di ingredienti e regola automaticamente il tempo di cottura e il ciclo di cottura.",
+      "Grande versatilità: 16 programmi preimpostati, una modalità manuale, una modalità aggiuntiva per gli ingredienti congelati e il barbecue per strisce extra croccanti accontentano ogni esigenza.",
+      "Grande e resistente: 2.200 Watt di potenza su una grande superficie XL di 800 cm² garantiscono un vero divertimento, bistecche succose e pronte velocemente e altri cibi grigliati per fino a 8 persone contemporaneamente.",
+      "Facile da usare: L'assistente intelligente per il barbecue vi guida attraverso i programmi e il processo di grigliata, durante il conto alla rovescia accurato al secondo e vi informa con un segnale acustico quando il risultato perfetto è raggiunto.",
+      "Semplice da pulire: Le piastre antiaderenti e la vaschetta di raccolta dei liquidi sono rimovibili e lavabili in lavastoviglie."
+    ]
+  },
+  {
+    "asin": "B0CN6XY7W3",
+    "category": "piastre-grill",
+    "title": "Braun MultiGrill 7 CG 7020, Piastra Elettrica Panini Con Controllo Elettronico, 2 Termostati Indipendenti, 3 Posizioni Di Cottura, Piastre Lavabili In Lavastoviglie, 2000W, Nero/Acciaio Inossidabile",
+    "brand": "Braun",
+    "model": "CG 7020",
+    "image": "https://m.media-amazon.com/images/I/31Z9QquiurL._SL500_.jpg",
+    "price": {
+      "value": 85.95,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 4374,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "3 POSIZIONI DI COTTURA: regola la posizione del piatto; aperto, per una grande superficie di cottura; forno, per friggere; a contatto, per una cottura rapida, per panini croccanti.",
+      "ELEMENTI RISCALDANTI INTEGRATI: per un riscaldamento rapido e un veloce recupero della temperatura una volta posati cibi freddi sui piatti; ottimizza i risultati di grigliatura per colazione, pranzo, cena e spuntini.",
+      "DUE TERMOSTATI ELETTRONICI INDIPENDENTI: controlla separatamente la temperatura di ciascun piatto, permettendo di cucinare diversi alimenti contemporaneamente senza compromettere la temperatura.",
+      "LAVABILE IN LAVASTOVIGLIE: le piastre antiaderenti e il vassoio raccogligocce sono tutti lavabili in lavastoviglie, rendendo la pulizia semplice e veloce.",
+      "FACILITÀ DI STOCCAGGIO E PULIZIA: sistema di bloccaggio per lo stoccaggio e vassoio per grasso rimovibile integrato per eliminare l'olio in eccesso, ti aiuterà a preparare pasti sani."
     ]
   },
   {
@@ -206,7 +309,7 @@
     "price": {
       "value": 29.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
       "source": "api"
     },
     "rating": {
@@ -245,8 +348,251 @@
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 771,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
+      "checkedAt": "2026-12-30T12:21:08.855Z"
     }
+  },
+  {
+    "asin": "B0CZXJZ115",
+    "category": "piastre-grill",
+    "title": "Moulinex Optigrill+ XL, Griglia Elettrica da Interno, GI722D | con Indicatore di Cottura, Piastre Antiaderenti, Ideale per Carne, Pesce e Verdure, 9 Programmi Automatici",
+    "brand": "Moulinex",
+    "model": "GI722D10",
+    "image": "https://m.media-amazon.com/images/I/41PP3UqSNcL._SL500_.jpg",
+    "price": {
+      "value": 149.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 6442,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "OPTIGRILL+ XL: la griglia elettrica da interno utilizza una tecnologia brevettata per regolare automaticamente il tempo di cottura in base allo spessore e alla quantità della carne. Supercifie di cottura XL, per servire fino a 6 persone",
+      "COTTURA PERFETTA: la piastra Optigrill+ XL ti avverte quando la carne è pronta, garantendo una cottura impeccabile ogni volta, dal sangue a ben cotto. Ideale per un'ampia varietà di alimenti: Hamburger, Pollo, Sandwich, Salsicce, Carne Rossa, Pesce, Frutti di Mare, Maiale e Bacon",
+      "UTILIZZI: la bistecchiera elettrica è ideale per una famiglia fino a 6 persone, offrendo 9 programmi automatici e una modalità manuale per una varietà di opzioni di cottura",
+      "FACILITÀ DI PULIZIA: la griglia elettrica Optigrill+ XL è dotata di piastre antiaderenti lavabili in lavastoviglie rendendo la pulizia semplice e veloce",
+      "CARATTERISTICHE: la griglia Optigrill+ presenta una capiente vaschetta raccogligrassi con angolo a 7° per garantire la raccolta dei liquidi di cottura, per pasti più sani"
+    ]
+  },
+  {
+    "asin": "B0822N3B24",
+    "category": "piastre-grill",
+    "title": "Cecotec Griglia Elettrica Rock'Ngrill 1500 Rapid. 1500 W, Rivestimento Rockstone, Piastra Superiore Regolabile in Altezza, Vassoio Raccogli Grasso, 12,4x30,8x33,2 cm",
+    "brand": "Cecotec",
+    "model": "3175636",
+    "image": "https://m.media-amazon.com/images/I/41Sn1GPq8nL._SL500_.jpg",
+    "price": {
+      "value": 29.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 3491,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "la griglia elettrica contact grill con 1500w di potenza e il rivestimento in pietra rockstone isce la massima non adesione e la migliore p izia.",
+      "Rivestimento privo di PTFE, pfoa e altre sostanze tossiche",
+      "Piastre adattate con beccuccio per grasso per un uso più comodo e p ito e vassoio per grasso per un utilizzo e una p izia migliori.",
+      "Piastra superiore galleggiante che si adatta automaticamente allo spessore del cibo"
+    ]
+  },
+  {
+    "asin": "B0GVY1113X",
+    "category": "piastre-grill",
+    "title": "Olvy Bistecchiera Elettrica 2000W, Piastra per Panini, 5 Programmi, 180° | 2000 W | 5 programmi + manuale | Coperchio flottante regolabile in altezza | Apertura 180° | Piastre rimovibili senza PFAS",
+    "brand": "Olvy",
+    "model": "JPM-168A",
+    "image": "https://m.media-amazon.com/images/I/41AjlJtpbBL._SL500_.jpg",
+    "price": {
+      "value": 62.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 9588,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "BISTECCHIERA ELETTRICA 2000 W: È pronta in 3-5 minuti e griglia bistecche, hamburger e verdure con righe decise, tenere dentro e dorate fuori, senza padella e senza schizzi di grasso.",
+      "5 PROGRAMMI + MODALITÀ MANUALE: Impostazioni con un tocco per bistecca, pollo, pesce, panini e hamburger, oppure temperatura e timer a scelta sul display digitale; un segnale acustico avvisa quando è pronto.",
+      "PIASTRA PER PANINI E TOAST: Panini, toast e piadine dorati in modo uniforme con le righe della griglia; il coperchio flottante si regola in altezza per non schiacciare pane alto o pesce delicato. La tostiera elettrica di tutti i giorni.",
+      "APERTURA A 180° COME GRIGLIA ELETTRICA: Aprendo le piastre a libro si raddoppia la superficie di cottura per grigliare per famiglia e amici, ideale per cucinare carne, pesce e verdure in casa.",
+      "PIASTRE RIMOVIBILI FACILI DA PULIRE: Piastre antiaderenti senza PFAS che si estraggono con un pulsante e si lavano in acqua calda e sapone; vaschetta raccogligrasso estraibile, maniglia atermica e protezione dal surriscaldamento."
+    ]
+  },
+  {
+    "asin": "B081QJ614G",
+    "category": "piastre-grill",
+    "title": "Cecotec Rock´n Grill 2400 Ultra Rapid - Rivestimento in pietra RockStone, apertura di 180º e piastra superiore galleggiante, 2400 W",
+    "brand": "Cecotec",
+    "model": "Rock’nGrill 2400 UltraRapid",
+    "image": "https://m.media-amazon.com/images/I/417m7NJfXVL._SL500_.jpg",
+    "price": {
+      "value": 44.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 776,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "Grill a contatto con potenza di 2400 W con rivestimento in pietra RockStone che garantisce la massima non aderenza e una migliore pulizia.",
+      "Temperatura regolabile per soddisfare le esigenze degli alimenti con apertura a 180 per sfruttare al massimo la superficie di cottura.",
+      "Distribuzione ottimale del calore per un riscaldamento rapido e uniforme su tutta la superficie di cottura di 28,5 x 2,5 cm.",
+      "Vassoio per grasso per un utilizzo migliore e una facile pulizia.",
+      "Rivestimento privo di PTFE, PFOA e altre sostanze tossiche."
+    ]
+  },
+  {
+    "asin": "B0G3PFGYQQ",
+    "category": "piastre-grill",
+    "title": "BEPER P101BBQ070 Piastra Teppanyaki Elettrica XL 70x23 cm, Griglia Antiaderente con Termostato Regolabile, Manici Termoisolanti, Vassoio Raccogli-Grassi e Cavo Rimovibile, 2000W, BPA e PFOS Free",
+    "brand": "BEPER",
+    "model": "P101BBQ070",
+    "image": "https://m.media-amazon.com/images/I/31T8yDDsGEL._SL500_.jpg",
+    "price": {
+      "value": 49.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 61700,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "PIASTRA TEPPANYAKI XL DA 70X23 CM: La piastra elettrica ha un’ampia superficie antiaderente ideale per cuocere contemporaneamente carne, pesce, verdure, uova, pancetta e molto altro. Perfetta per famiglie e cene tra amici.",
+      "BPA E PFOS FREE: La piastra Beper ha un rivestimento non-stick permette di cuocere senza olio aggiunto e facilita la pulizia. Materiali sicuri BPA Free e PFOS Free.",
+      "5 LIVELLI DI TEMPERATURA REGOLABILI: La griglia elettrica possiede un termostato staccabile per scegliere la cottura ideale e mantenere sempre un calore uniforme per ogni pietanza.",
+      "MANICI TERMOISOLANTI E CAVO RIMOVIBILE: Porta la piastra direttamente in tavola in totale sicurezza, trasformando ogni pasto in un momento conviviale.",
+      "VASSOIO RACCOGLI-GRASSI REMOVIBILE: La piastra elettrica è facilmente estraibile e lavabile in lavastoviglie per una pulizia veloce e pratica. Potenza 2000W per prestazioni elevate."
+    ]
+  },
+  {
+    "asin": "B0D6Z5P63D",
+    "category": "piastre-grill",
+    "title": "Moulinex Optigrill+ Griglia Elettrica, Nera, GI717810 | 2000W, con Indicatore di Cottura, Piastre Antiaderenti, Ideale per Carne, Pesce e Verdure",
+    "brand": "Moulinex",
+    "model": "GI717810",
+    "image": "https://m.media-amazon.com/images/I/31g1H6Bpw1L._SL500_.jpg",
+    "price": {
+      "value": 119,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 13952,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "OPTIGRILL+: la griglia elettrica da interno utilizza una tecnologia brevettata per regolare automaticamente il tempo di cottura in base allo spessore e alla quantità della carne, adatta per una famiglia di 4 persone",
+      "COTTURA PERFETTA: la piastra Optigrill+ ti avverte quando la carne è pronta, garantendo una cottura impeccabile ogni volta, dal sangue a ben cotto, adatta per un'ampia varietà di alimenti: hamburger, pollo, sandwich, salsicce, carni rosse e pesce",
+      "PROGRAMMI DI COTTURA: la bistecchiera elettrica offre 6 programmi automatici e una modalità manuale per una varietà di opzioni di cottura, adatta per una famiglia fino a 4 persone",
+      "FACILITÀ DI PULIZIA: la griglia elettrica Optigrill+ è dotata di piastre antiaderenti lavabili in lavastoviglie rendendo la pulizia semplice e veloce",
+      "VASCHETTA RACCOGLIGRASSI: la griglia Optigrill+ presenta una capiente vaschetta raccogligrassi con angolo a 7° per garantire la raccolta dei liquidi di cottura, per pasti più sani"
+    ]
+  },
+  {
+    "asin": "B0FKNHNCJT",
+    "category": "piastre-grill",
+    "title": "Cecotec Griglia Elettrica con Grill Rock'nGrill 2000 Full Open. 2000W, 279x229mm, Apertura 180°, RockStone Antiaderente, Piastra Galleggiante, Raccogli Grasso, Stoccaggio Verticale, Temp. Regolabile",
+    "brand": "Cecotec",
+    "model": "A01_EU01_117516",
+    "image": "https://m.media-amazon.com/images/I/31URPiDe6cL._SL500_.jpg",
+    "price": {
+      "value": 37.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 21613,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "Cucina come un professionista con 2000 W di potenza, prepara tutti i tipi di ricette e ottieni risultati deliziosi grazie alla sua ampia superficie di cottura (279 x 229 mm), ideale per carni, verdure o fino a 4 fette alla volta.",
+      "Design versatile a 180°: il suo sistema di apertura completa consente di utilizzarlo come grill o piastra doppia, massimizzando lo spazio per cucinare grandi quantità contemporaneamente.",
+      "Risultati perfetti indipendentemente dallo spessore: la piastra superiore flottante si adatta all'altezza del cibo, evitando che venga schiacciato e garantendo una cottura uniforme.",
+      "Cottura pulita e senza problemi: il rivestimento antiaderente RockStone impedisce al cibo di attaccarsi e facilita la pulizia, insieme a una vaschetta raccogli-gocce per raccogliere l'olio in eccesso.",
+      "Controllo completo della cottura: regola la temperatura in base a ogni ricetta e sfrutta la spia luminosa che ti avvisa quando è acceso e pronto all'uso."
+    ]
+  },
+  {
+    "asin": "B0DCCCG2G9",
+    "category": "piastre-grill",
+    "title": "Taurus - Grill Elettrico 1500W, Apertura 180°, Antiaderente, Termostato | Temperatura regolabile",
+    "brand": "Taurus",
+    "model": "GR1500X",
+    "image": "https://m.media-amazon.com/images/I/41zhXW8MoJL._SL500_.jpg",
+    "price": {
+      "value": 37.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:21:08.855Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 13999,
+      "checkedAt": "2026-12-30T12:21:08.855Z"
+    },
+    "features": [
+      "?POTENZA E DIMENSIONI? Grill elettrico da 1500W con piastre da 27,5 x 17,3 cm che assicurano una distribuzione uniforme del calore per una cottura rapida e omogenea."
+    ]
+  },
+  {
+    "asin": "B08XBSLSZB",
+    "category": "piastre-grill",
+    "title": "Tefal Plancha Booster Griglia Elettrica da Interno, Potenza 2200 W, Ri",
+    "brand": "Tefal",
+    "image": "https://m.media-amazon.com/images/I/41KQXxyjPZL._SL500_.jpg",
+    "price": {
+      "value": 89.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 488,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "features": [
+      "COTTURA: Una griglia elettrica ottima nel suo genere, con una zona Boost ad alte prestazioni e potenza ottima, che si attiva al bisogno per rosolare i tuoi tagli preferiti di carne",
+      "SUPERFICIE ANTIADERENTE: L'ottimo rivestimento antiaderente Tefal Resist+ è dotato della tecnologia Thermo-Spot che si colora di rosso quando la griglia raggiunge la temperatura ottima per rosolare",
+      "SUPERFICIE XL: Griglia elettrica da interno con ampia superficie di cottura di 1300 cm2 per 6-8 persone",
+      "SUPERFICIE DI RISCALDAMENTO UNIFORME: Tecnologia con una superficie di cottura che assicura grigliate sempre uniformi",
+      "TERMOSTATO REGOLABILE: Termostato multi-posizione con 5 posizioni di cottura, per tutti gli alimenti"
+    ],
+    "priceHistory": [
+      {
+        "value": 89.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
   },
   {
     "asin": "B0FC2KM6XW",
@@ -353,352 +699,6 @@
         "value": 217.35,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B08DYKC3KS",
-    "category": "piastre-grill",
-    "title": "TEFAL OptiGrill Elite XL GC760D12 - Grill - elektrisch | Display digitale con indicatore del livello di cottura, funzione Grillboost, funzionamento intuitivo, grill elettrico",
-    "brand": "Tefal",
-    "model": "GC760D",
-    "image": "https://m.media-amazon.com/images/I/31zvr-I9-WL._SL500_.jpg",
-    "price": {
-      "value": 299.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 120626,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "Griglia elettrica a contatto con tecnologia intelligente: Misura lo spessore e il numero di ingredienti e regola automaticamente il tempo di cottura e il ciclo di cottura.",
-      "Grande versatilità: 16 programmi preimpostati, una modalità manuale, una modalità aggiuntiva per gli ingredienti congelati e il barbecue per strisce extra croccanti accontentano ogni esigenza.",
-      "Grande e resistente: 2.200 Watt di potenza su una grande superficie XL di 800 cm² garantiscono un vero divertimento, bistecche succose e pronte velocemente e altri cibi grigliati per fino a 8 persone contemporaneamente.",
-      "Facile da usare: L'assistente intelligente per il barbecue vi guida attraverso i programmi e il processo di grigliata, durante il conto alla rovescia accurato al secondo e vi informa con un segnale acustico quando il risultato perfetto è raggiunto.",
-      "Semplice da pulire: Le piastre antiaderenti e la vaschetta di raccolta dei liquidi sono rimovibili e lavabili in lavastoviglie."
-    ]
-  },
-  {
-    "asin": "B0DFYY8VGL",
-    "category": "piastre-grill",
-    "title": "Braun MultiGrill 9 CG 9167, Griglia Elettrica Panini Con Piastre, Waffle, 2 Termostati Indipendenti, 3 Posizioni Di Cottura, Sonda Inclusa, Piastre Lavabili In Lavastoviglie, 2000W, Nero/Acciaio",
-    "brand": "Braun",
-    "model": "CG 9167",
-    "image": "https://m.media-amazon.com/images/I/415wqY8v0sL._SL500_.jpg",
-    "price": {
-      "value": 290.96,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 3,
-      "salesRank": 4374,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "3 POSIZIONI: Con la regolazione della piastra per panini, grigliate il cibo dal basso e dall'alto simultaneamente, la posizione aperta offre 2 ampie superfici di cottura o potete usare la griglia come un forno.",
-      "ELEMENTI RISCALDANTI INTEGRATI: per un riscaldamento rapido e un veloce recupero della temperatura una volta posati cibi freddi sui piatti; ottimizza i risultati di grigliatura per colazione, pranzo, cena e spuntini.",
-      "TEMPERATURE REGOLABILI INDIVIDUALMENTE: la temperatura delle due piastre di riscaldamento può essere regolata singolarmente; in questo modo, ottieni risultati di grigliatura ottimali a seconda del cibo da grigliare.",
-      "TERMOPROBE INTEGRATA: grazie alla precisione di un grado della termoprobe integrata, puoi gustare la tua carne preferita grigliata da al sangue a ben cotta.",
-      "BOOST FUNCTION: rosola il tuo cibo con un extra di potenza, portando la griglia a 265°C per alcuni minuti per formare una crosta marrone ricca che amplifica il sapore delle tue carni spesse preferite."
-    ]
-  },
-  {
-    "asin": "B0CZ9SHW6W",
-    "category": "piastre-grill",
-    "title": "Philips Griglia elettrica 5000 Grill ampio, temperatura regolabile, 2200W | Piastre antiaderenti e vassoio raccogli grasso rimovibili, ampia superficie, apertura a 180°, bistecchiera (HD6301/90)",
-    "brand": "PHILIPS",
-    "model": "HD6301/90",
-    "image": "https://m.media-amazon.com/images/I/41RUF6HuJqL._SL500_.jpg",
-    "price": {
-      "value": 79.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "salesRank": 246,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "POTENTE CONTACT GRILL CON RISCALDAMENTO RAPIDO DA 2200 W: si scalda velocemente e mantiene una temperatura precisa e costante per una cottura uniforme. Ideale come griglia elettrica, pressa per panini e tostiera.",
-      "AMPIA SUPERFICIE DI COTTURA PER PASTI IN FAMIGLIA: Le ampie piastre del grill da tavolo Philips offrono spazio per carne, verdure, sandwich e panini, rendendolo pratico per ogni preparazione.",
-      "APERTURA A 180° PER UNA COTTURA VERSATILE: si apre completamente per creare un'area di cottura più ampia e grigliare più alimenti contemporaneamente.",
-      "CONTROLLO DELLA TEMPERATURA REGOLABILE: seleziona il livello di calore giusto per bistecche, hamburger, verdure, sandwich e panini.",
-      "PIASTRE ANTIADERENTI RIMOVIBILI PER UNA PULIZIA FACILE: le piastre rimovibili e la vaschetta raccogli-grasso estraibile rendono la pulizia del grill elettrico rapida e semplice."
-    ]
-  },
-  {
-    "asin": "B0CN6XY7W3",
-    "category": "piastre-grill",
-    "title": "Braun MultiGrill 7 CG 7020, Piastra Elettrica Panini Con Controllo Elettronico, 2 Termostati Indipendenti, 3 Posizioni Di Cottura, Piastre Lavabili In Lavastoviglie, 2000W, Nero/Acciaio Inossidabile",
-    "brand": "Braun",
-    "model": "CG 7020",
-    "image": "https://m.media-amazon.com/images/I/31Z9QquiurL._SL500_.jpg",
-    "price": {
-      "value": 85.95,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 6,
-      "salesRank": 4374,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "3 POSIZIONI DI COTTURA: regola la posizione del piatto; aperto, per una grande superficie di cottura; forno, per friggere; a contatto, per una cottura rapida, per panini croccanti.",
-      "ELEMENTI RISCALDANTI INTEGRATI: per un riscaldamento rapido e un veloce recupero della temperatura una volta posati cibi freddi sui piatti; ottimizza i risultati di grigliatura per colazione, pranzo, cena e spuntini.",
-      "DUE TERMOSTATI ELETTRONICI INDIPENDENTI: controlla separatamente la temperatura di ciascun piatto, permettendo di cucinare diversi alimenti contemporaneamente senza compromettere la temperatura.",
-      "LAVABILE IN LAVASTOVIGLIE: le piastre antiaderenti e il vassoio raccogligocce sono tutti lavabili in lavastoviglie, rendendo la pulizia semplice e veloce.",
-      "FACILITÀ DI STOCCAGGIO E PULIZIA: sistema di bloccaggio per lo stoccaggio e vassoio per grasso rimovibile integrato per eliminare l'olio in eccesso, ti aiuterà a preparare pasti sani."
-    ]
-  },
-  {
-    "asin": "B0CZ9RZ9W5",
-    "category": "piastre-grill",
-    "title": "Philips Griglia elettrica 7000 Grill ampio, temperatura regolabile, 2000W | 8 funzioni preimpostate, sensore di temperatura, ampia superficie, apertura 180°, facile da pulire, bistecchiera (HD6307/70)",
-    "brand": "PHILIPS",
-    "model": "HD6307/70",
-    "image": "https://m.media-amazon.com/images/I/41aYtIEzM2L._SL500_.jpg",
-    "price": {
-      "value": 107.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 7,
-      "salesRank": 246,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "FUNZIONI PREIMPOSTATE INTELLIGENTI: I programmi per scongelamento, hamburger, pesce, pollo, verdure e cottura della carne rendono questo grill da tavolo Philips facile da usare.",
-      "AMPIA SUPERFICIE DI COTTURA PER PASTI IN FAMIGLIA: Le ampie piastre offrono spazio per sandwich, panini, carne e verdure, adattandosi a ogni preparazione.",
-      "RISCALDAMENTO RAPIDO E POTENTE DA 2200 W: Si riscalda rapidamente e mantiene una temperatura precisa e costante per risultati di cottura uniformi. Ideale come griglia elettrica.",
-      "CONTROLLO DIGITALE PRECISO DELLA TEMPERATURA: La sonda di temperatura e i controlli digitali aiutano a monitorare la cottura di carne, pesce, verdure e altro ancora.",
-      "PIASTRE ANTIADERENTI RIMOVIBILI PER UNA PULIZIA FACILE: le piastre rimovibili e la vaschetta raccogli-grasso estraibile rendono la pulizia del grill elettrico rapida e semplice."
-    ]
-  },
-  {
-    "asin": "B0CZXJZ115",
-    "category": "piastre-grill",
-    "title": "Moulinex Optigrill+ XL, Griglia Elettrica da Interno, GI722D | con Indicatore di Cottura, Piastre Antiaderenti, Ideale per Carne, Pesce e Verdure, 9 Programmi Automatici",
-    "brand": "Moulinex",
-    "model": "GI722D10",
-    "image": "https://m.media-amazon.com/images/I/41PP3UqSNcL._SL500_.jpg",
-    "price": {
-      "value": 149.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 8,
-      "salesRank": 6442,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "OPTIGRILL+ XL: la griglia elettrica da interno utilizza una tecnologia brevettata per regolare automaticamente il tempo di cottura in base allo spessore e alla quantità della carne. Supercifie di cottura XL, per servire fino a 6 persone",
-      "COTTURA PERFETTA: la piastra Optigrill+ XL ti avverte quando la carne è pronta, garantendo una cottura impeccabile ogni volta, dal sangue a ben cotto. Ideale per un'ampia varietà di alimenti: Hamburger, Pollo, Sandwich, Salsicce, Carne Rossa, Pesce, Frutti di Mare, Maiale e Bacon",
-      "UTILIZZI: la bistecchiera elettrica è ideale per una famiglia fino a 6 persone, offrendo 9 programmi automatici e una modalità manuale per una varietà di opzioni di cottura",
-      "FACILITÀ DI PULIZIA: la griglia elettrica Optigrill+ XL è dotata di piastre antiaderenti lavabili in lavastoviglie rendendo la pulizia semplice e veloce",
-      "CARATTERISTICHE: la griglia Optigrill+ presenta una capiente vaschetta raccogligrassi con angolo a 7° per garantire la raccolta dei liquidi di cottura, per pasti più sani"
-    ]
-  },
-  {
-    "asin": "B0822N3B24",
-    "category": "piastre-grill",
-    "title": "Cecotec Griglia Elettrica Rock'Ngrill 1500 Rapid. 1500 W, Rivestimento Rockstone, Piastra Superiore Regolabile in Altezza, Vassoio Raccogli Grasso, 12,4x30,8x33,2 cm",
-    "brand": "Cecotec",
-    "model": "3175636",
-    "image": "https://m.media-amazon.com/images/I/41Sn1GPq8nL._SL500_.jpg",
-    "price": {
-      "value": 29.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 9,
-      "salesRank": 3491,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "la griglia elettrica contact grill con 1500w di potenza e il rivestimento in pietra rockstone isce la massima non adesione e la migliore p izia.",
-      "Rivestimento privo di PTFE, pfoa e altre sostanze tossiche",
-      "Piastre adattate con beccuccio per grasso per un uso più comodo e p ito e vassoio per grasso per un utilizzo e una p izia migliori.",
-      "Piastra superiore galleggiante che si adatta automaticamente allo spessore del cibo"
-    ]
-  },
-  {
-    "asin": "B0GVY1113X",
-    "category": "piastre-grill",
-    "title": "Olvy Bistecchiera Elettrica 2000W, Piastra per Panini, 5 Programmi, 180° | 2000 W | 5 programmi + manuale | Coperchio flottante regolabile in altezza | Apertura 180° | Piastre rimovibili senza PFAS",
-    "brand": "Olvy",
-    "model": "JPM-168A",
-    "image": "https://m.media-amazon.com/images/I/41AjlJtpbBL._SL500_.jpg",
-    "price": {
-      "value": 62.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 10,
-      "salesRank": 9588,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "BISTECCHIERA ELETTRICA 2000 W: È pronta in 3-5 minuti e griglia bistecche, hamburger e verdure con righe decise, tenere dentro e dorate fuori, senza padella e senza schizzi di grasso.",
-      "5 PROGRAMMI + MODALITÀ MANUALE: Impostazioni con un tocco per bistecca, pollo, pesce, panini e hamburger, oppure temperatura e timer a scelta sul display digitale; un segnale acustico avvisa quando è pronto.",
-      "PIASTRA PER PANINI E TOAST: Panini, toast e piadine dorati in modo uniforme con le righe della griglia; il coperchio flottante si regola in altezza per non schiacciare pane alto o pesce delicato. La tostiera elettrica di tutti i giorni.",
-      "APERTURA A 180° COME GRIGLIA ELETTRICA: Aprendo le piastre a libro si raddoppia la superficie di cottura per grigliare per famiglia e amici, ideale per cucinare carne, pesce e verdure in casa.",
-      "PIASTRE RIMOVIBILI FACILI DA PULIRE: Piastre antiaderenti senza PFAS che si estraggono con un pulsante e si lavano in acqua calda e sapone; vaschetta raccogligrasso estraibile, maniglia atermica e protezione dal surriscaldamento."
-    ]
-  },
-  {
-    "asin": "B081QJ614G",
-    "category": "piastre-grill",
-    "title": "Cecotec Rock´n Grill 2400 Ultra Rapid - Rivestimento in pietra RockStone, apertura di 180º e piastra superiore galleggiante, 2400 W",
-    "brand": "Cecotec",
-    "model": "Rock’nGrill 2400 UltraRapid",
-    "image": "https://m.media-amazon.com/images/I/417m7NJfXVL._SL500_.jpg",
-    "price": {
-      "value": 44.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 11,
-      "salesRank": 776,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "Grill a contatto con potenza di 2400 W con rivestimento in pietra RockStone che garantisce la massima non aderenza e una migliore pulizia.",
-      "Temperatura regolabile per soddisfare le esigenze degli alimenti con apertura a 180 per sfruttare al massimo la superficie di cottura.",
-      "Distribuzione ottimale del calore per un riscaldamento rapido e uniforme su tutta la superficie di cottura di 28,5 x 2,5 cm.",
-      "Vassoio per grasso per un utilizzo migliore e una facile pulizia.",
-      "Rivestimento privo di PTFE, PFOA e altre sostanze tossiche."
-    ]
-  },
-  {
-    "asin": "B0G3PFGYQQ",
-    "category": "piastre-grill",
-    "title": "BEPER P101BBQ070 Piastra Teppanyaki Elettrica XL 70x23 cm, Griglia Antiaderente con Termostato Regolabile, Manici Termoisolanti, Vassoio Raccogli-Grassi e Cavo Rimovibile, 2000W, BPA e PFOS Free",
-    "brand": "BEPER",
-    "model": "P101BBQ070",
-    "image": "https://m.media-amazon.com/images/I/31T8yDDsGEL._SL500_.jpg",
-    "price": {
-      "value": 49.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 12,
-      "salesRank": 61700,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "PIASTRA TEPPANYAKI XL DA 70X23 CM: La piastra elettrica ha un’ampia superficie antiaderente ideale per cuocere contemporaneamente carne, pesce, verdure, uova, pancetta e molto altro. Perfetta per famiglie e cene tra amici.",
-      "BPA E PFOS FREE: La piastra Beper ha un rivestimento non-stick permette di cuocere senza olio aggiunto e facilita la pulizia. Materiali sicuri BPA Free e PFOS Free.",
-      "5 LIVELLI DI TEMPERATURA REGOLABILI: La griglia elettrica possiede un termostato staccabile per scegliere la cottura ideale e mantenere sempre un calore uniforme per ogni pietanza.",
-      "MANICI TERMOISOLANTI E CAVO RIMOVIBILE: Porta la piastra direttamente in tavola in totale sicurezza, trasformando ogni pasto in un momento conviviale.",
-      "VASSOIO RACCOGLI-GRASSI REMOVIBILE: La piastra elettrica è facilmente estraibile e lavabile in lavastoviglie per una pulizia veloce e pratica. Potenza 2000W per prestazioni elevate."
-    ]
-  },
-  {
-    "asin": "B0D6Z5P63D",
-    "category": "piastre-grill",
-    "title": "Moulinex Optigrill+ Griglia Elettrica, Nera, GI717810 | 2000W, con Indicatore di Cottura, Piastre Antiaderenti, Ideale per Carne, Pesce e Verdure",
-    "brand": "Moulinex",
-    "model": "GI717810",
-    "image": "https://m.media-amazon.com/images/I/31g1H6Bpw1L._SL500_.jpg",
-    "price": {
-      "value": 119,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 13,
-      "salesRank": 13952,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "OPTIGRILL+: la griglia elettrica da interno utilizza una tecnologia brevettata per regolare automaticamente il tempo di cottura in base allo spessore e alla quantità della carne, adatta per una famiglia di 4 persone",
-      "COTTURA PERFETTA: la piastra Optigrill+ ti avverte quando la carne è pronta, garantendo una cottura impeccabile ogni volta, dal sangue a ben cotto, adatta per un'ampia varietà di alimenti: hamburger, pollo, sandwich, salsicce, carni rosse e pesce",
-      "PROGRAMMI DI COTTURA: la bistecchiera elettrica offre 6 programmi automatici e una modalità manuale per una varietà di opzioni di cottura, adatta per una famiglia fino a 4 persone",
-      "FACILITÀ DI PULIZIA: la griglia elettrica Optigrill+ è dotata di piastre antiaderenti lavabili in lavastoviglie rendendo la pulizia semplice e veloce",
-      "VASCHETTA RACCOGLIGRASSI: la griglia Optigrill+ presenta una capiente vaschetta raccogligrassi con angolo a 7° per garantire la raccolta dei liquidi di cottura, per pasti più sani"
-    ]
-  },
-  {
-    "asin": "B0FKNHNCJT",
-    "category": "piastre-grill",
-    "title": "Cecotec Griglia Elettrica con Grill Rock'nGrill 2000 Full Open. 2000W, 279x229mm, Apertura 180°, RockStone Antiaderente, Piastra Galleggiante, Raccogli Grasso, Stoccaggio Verticale, Temp. Regolabile",
-    "brand": "Cecotec",
-    "model": "A01_EU01_117516",
-    "image": "https://m.media-amazon.com/images/I/31URPiDe6cL._SL500_.jpg",
-    "price": {
-      "value": 37.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 14,
-      "salesRank": 21613,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "Cucina come un professionista con 2000 W di potenza, prepara tutti i tipi di ricette e ottieni risultati deliziosi grazie alla sua ampia superficie di cottura (279 x 229 mm), ideale per carni, verdure o fino a 4 fette alla volta.",
-      "Design versatile a 180°: il suo sistema di apertura completa consente di utilizzarlo come grill o piastra doppia, massimizzando lo spazio per cucinare grandi quantità contemporaneamente.",
-      "Risultati perfetti indipendentemente dallo spessore: la piastra superiore flottante si adatta all'altezza del cibo, evitando che venga schiacciato e garantendo una cottura uniforme.",
-      "Cottura pulita e senza problemi: il rivestimento antiaderente RockStone impedisce al cibo di attaccarsi e facilita la pulizia, insieme a una vaschetta raccogli-gocce per raccogliere l'olio in eccesso.",
-      "Controllo completo della cottura: regola la temperatura in base a ogni ricetta e sfrutta la spia luminosa che ti avvisa quando è acceso e pronto all'uso."
-    ]
-  },
-  {
-    "asin": "B0DCCCG2G9",
-    "category": "piastre-grill",
-    "title": "Taurus - Grill Elettrico 1500W, Apertura 180°, Antiaderente, Termostato | Temperatura regolabile",
-    "brand": "Taurus",
-    "model": "GR1500X",
-    "image": "https://m.media-amazon.com/images/I/41zhXW8MoJL._SL500_.jpg",
-    "price": {
-      "value": 37.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:49:36.836Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 15,
-      "salesRank": 13999,
-      "checkedAt": "2026-12-30T11:49:36.836Z"
-    },
-    "features": [
-      "?POTENZA E DIMENSIONI? Grill elettrico da 1500W con piastre da 27,5 x 17,3 cm che assicurano una distribuzione uniforme del calore per una cottura rapida e omogenea."
     ]
   },
   {

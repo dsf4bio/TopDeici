@@ -1,5 +1,27 @@
 [
   {
+    "asin": "B002G5ALF6",
+    "category": "ventilatori",
+    "title": "Tirare il ventilatore delle tartarughe marine",
+    "brand": "Clementine",
+    "model": "077",
+    "image": "https://m.media-amazon.com/images/I/41sV72dw9LL._SL500_.jpg",
+    "price": {
+      "value": 65.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "checkedAt": "2026-12-30T12:17:31.903Z"
+    },
+    "features": [
+      "Importato"
+    ]
+  },
+  {
     "asin": "B001R1Q2C6",
     "category": "ventilatori",
     "title": "Honeywell Kaz HT-904 ventilatore da tavolo, 3 velocità",
@@ -29,6 +51,31 @@
     ]
   },
   {
+    "asin": "B09WQMYH3P",
+    "category": "ventilatori",
+    "title": "Catena di trazione verde in vetro di cristallo con sfere incrinate per ventilatore da soffitto, decorazione per luce da soffitto, catena di estensione da 50 cm, 2 pezzi",
+    "brand": "LONGSHENG - SINCE 2001 -",
+    "image": "https://m.media-amazon.com/images/I/41Nl4Q8P2ML._SL500_.jpg",
+    "price": {
+      "value": 30.3,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "checkedAt": "2026-12-30T12:17:31.903Z"
+    },
+    "features": [
+      "Materiale cristallo: i tiri del ventilatore sono realizzati con sfera di cristallo di alta qualità incrinata di ghiaccio, non plastica o acrilico.",
+      "Lunghezza regolabile: basta tagliare la lunghezza desiderata della catena di trazione per installarla sul posto. Rende facile e conveniente raggiungere la ventola e la plafoniera",
+      "Applicazione: facile da sostituire per maniglia o catena di estensione; adatto per plafoniere, ventilatore a soffitto, lampada da scrivania, finestra.",
+      "Confezione: confezione da 2 pezzi, lunghezza della catena: 50 cm, dimensione sfera: 30 mm, con connettore extra.",
+      "Avviso: si tratta di una palla rotta di ghiaccio, si prega di tenere lontano dalla portata dei bambini, è facile da rompere."
+    ]
+  },
+  {
     "asin": "B0CSG46SSN",
     "category": "ventilatori",
     "title": "DREO 23dB Ventilatore a Piantana silenzioso, 120°+120°Omni-directional Oscillating Fan, Portata di 24M, Volume d'aria1200m³/h, DC Motor Quiet Standing Fans, Adjustable Height, 8 Speeds, 3 Modes",
@@ -36,7 +83,7 @@
     "price": {
       "value": 142.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "rating": {
@@ -75,10 +122,36 @@
     "model": "DR-HPF002 Silver",
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 13,
+      "reviewSortRank": 14,
       "salesRank": 49922,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     }
+  },
+  {
+    "asin": "B0G57T4SWP",
+    "category": "ventilatori",
+    "title": "Glowivia Ventilatore da soffitto per esterni da 117 cm, senza luci, impermeabile IP65, ventilatore per gazebo con telecomando, motore DC a 6 velocità, ventilatore a sospensione senza luce",
+    "brand": "Glowivia",
+    "model": "QX46",
+    "image": "https://m.media-amazon.com/images/I/51-+qs9-VpL._SL500_.jpg",
+    "price": {
+      "value": 275.82,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "checkedAt": "2026-12-30T12:17:31.903Z"
+    },
+    "features": [
+      "Installazione Plug and Play: il ventilatore da soffitto per esterni viene fornito con un cavo di alimentazione da 3 m (pronto per il collegamento) per una facile configurazione e non richiede cablaggio. Tutti gli accessori di montaggio e le istruzioni chiare sono inclusi per un'installazione rapida e senza problemi.",
+      "Classificazione impermeabile IP65 e struttura durevole: classe IP 65 per una totale resistenza alle intemperie, protezione contro polvere e getti d'acqua. Le pale in ABS e l'alloggiamento sigillato del motore resistono alla ruggine, all'umidità e all'esposizione ai raggi UV per un uso duraturo all'aperto.",
+      "Flusso d'aria regolabile ed efficiente: il ventilatore da soffitto Gazebo è dotato di un motore reversibile con impostazioni a 6 velocità per un controllo ottimale del flusso d'aria. Il funzionamento efficiente dal punto di vista energetico aiuta a ridurre i costi di raffreddamento durante le stagioni calde.",
+      "Ottimizzato per esterni e versatile: progettato per luoghi umidi, questo ventilatore da soffitto è perfetto per cortili coperti, gazebo, pergolati, verande e terrazze. Il design senza luce si integra perfettamente con la configurazione di illuminazione esterna esistente.",
+      "Supporto affidabile: sosteniamo i nostri prodotti con un servizio clienti 24/7. Se hai domande o dubbi, il nostro team è qui per aiutarti a garantire la tua completa soddisfazione."
+    ]
   },
   {
     "asin": "B0F2J2P4GV",
@@ -110,6 +183,33 @@
         "value": 33.45,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0957YM8JS",
+    "category": "ventilatori",
+    "title": "Senelux Ventilatore da pavimento, cromato da palestra, ventilatore da, elettrico portatile, per uso domestico/palestra/ufficio, 3 impostazioni di velocità con funzione di inclinazione",
+    "brand": "Senelux",
+    "model": "SN2003",
+    "image": "https://m.media-amazon.com/images/I/51uJ8tJDx-L._SL500_.jpg",
+    "price": {
+      "value": 44.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 7506,
+      "checkedAt": "2026-12-30T12:17:31.903Z"
+    },
+    "features": [
+      "Tre impostazioni di velocità: con questo ventilatore da pavimento in metallo è possibile scegliere tra impostazioni di bassa, media o alta potenza. Così puoi impostare la temperatura perfetta: sia a casa che in palestra, questo ventilatore è ideale per qualsiasi ambiente.",
+      "Posizione fissa: questa ventola ha una posizione fissa stabile grazie al supporto cromato, ma è comunque possibile regolare completamente l'angolo di questa ventola inclinandola verso l'alto o verso il basso a seconda delle esigenze.",
+      "3 pale: le tre pale offrono un potente flusso d'aria che consente all'aria fresca di circolare in tutta la stanza. Che tu lo usi al mattino o alla sera, questo ventilatore super silenzioso è proprio ciò di cui hai bisogno.",
+      "Portatile: questo ventilatore è portatile e facile da montare. Include una maniglia integrata per il trasporto per garantire che non abbiate problemi a spostare il prodotto. Il montaggio è senza attrezzi.",
+      "VENTILATORE AD ALTA VELOCITÀ: Il ventilatore da pavimento ad alta velocità Senelux da 30 cm / 12 pollici è una perfetta combinazione di design, prestazioni e qualità. Il ventilatore a piantana fornisce aria fresca su una vasta area, mentre la posizione trasversale con piedini in gomma garantisce una base solida e stabile."
     ]
   },
   {
@@ -152,7 +252,7 @@
     "price": {
       "value": 50.53,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "rating": {
@@ -179,108 +279,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     }
-  },
-  {
-    "asin": "B002G5ALF6",
-    "category": "ventilatori",
-    "title": "Tirare il ventilatore delle tartarughe marine",
-    "brand": "Clementine",
-    "model": "077",
-    "image": "https://m.media-amazon.com/images/I/41sV72dw9LL._SL500_.jpg",
-    "price": {
-      "value": 65.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
-    },
-    "features": [
-      "Importato"
-    ]
-  },
-  {
-    "asin": "B09WQMYH3P",
-    "category": "ventilatori",
-    "title": "Catena di trazione verde in vetro di cristallo con sfere incrinate per ventilatore da soffitto, decorazione per luce da soffitto, catena di estensione da 50 cm, 2 pezzi",
-    "brand": "LONGSHENG - SINCE 2001 -",
-    "image": "https://m.media-amazon.com/images/I/41Nl4Q8P2ML._SL500_.jpg",
-    "price": {
-      "value": 30.3,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
-    },
-    "features": [
-      "Materiale cristallo: i tiri del ventilatore sono realizzati con sfera di cristallo di alta qualità incrinata di ghiaccio, non plastica o acrilico.",
-      "Lunghezza regolabile: basta tagliare la lunghezza desiderata della catena di trazione per installarla sul posto. Rende facile e conveniente raggiungere la ventola e la plafoniera",
-      "Applicazione: facile da sostituire per maniglia o catena di estensione; adatto per plafoniere, ventilatore a soffitto, lampada da scrivania, finestra.",
-      "Confezione: confezione da 2 pezzi, lunghezza della catena: 50 cm, dimensione sfera: 30 mm, con connettore extra.",
-      "Avviso: si tratta di una palla rotta di ghiaccio, si prega di tenere lontano dalla portata dei bambini, è facile da rompere."
-    ]
-  },
-  {
-    "asin": "B0G57T4SWP",
-    "category": "ventilatori",
-    "title": "Glowivia Ventilatore da soffitto per esterni da 117 cm, senza luci, impermeabile IP65, ventilatore per gazebo con telecomando, motore DC a 6 velocità, ventilatore a sospensione senza luce",
-    "brand": "Glowivia",
-    "model": "QX46",
-    "image": "https://m.media-amazon.com/images/I/51-+qs9-VpL._SL500_.jpg",
-    "price": {
-      "value": 275.84,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
-    },
-    "features": [
-      "Installazione Plug and Play: il ventilatore da soffitto per esterni viene fornito con un cavo di alimentazione da 3 m (pronto per il collegamento) per una facile configurazione e non richiede cablaggio. Tutti gli accessori di montaggio e le istruzioni chiare sono inclusi per un'installazione rapida e senza problemi.",
-      "Classificazione impermeabile IP65 e struttura durevole: classe IP 65 per una totale resistenza alle intemperie, protezione contro polvere e getti d'acqua. Le pale in ABS e l'alloggiamento sigillato del motore resistono alla ruggine, all'umidità e all'esposizione ai raggi UV per un uso duraturo all'aperto.",
-      "Flusso d'aria regolabile ed efficiente: il ventilatore da soffitto Gazebo è dotato di un motore reversibile con impostazioni a 6 velocità per un controllo ottimale del flusso d'aria. Il funzionamento efficiente dal punto di vista energetico aiuta a ridurre i costi di raffreddamento durante le stagioni calde.",
-      "Ottimizzato per esterni e versatile: progettato per luoghi umidi, questo ventilatore da soffitto è perfetto per cortili coperti, gazebo, pergolati, verande e terrazze. Il design senza luce si integra perfettamente con la configurazione di illuminazione esterna esistente.",
-      "Supporto affidabile: sosteniamo i nostri prodotti con un servizio clienti 24/7. Se hai domande o dubbi, il nostro team è qui per aiutarti a garantire la tua completa soddisfazione."
-    ]
-  },
-  {
-    "asin": "B0957YM8JS",
-    "category": "ventilatori",
-    "title": "Senelux Ventilatore da pavimento, cromato da palestra, ventilatore da, elettrico portatile, per uso domestico/palestra/ufficio, 3 impostazioni di velocità con funzione di inclinazione",
-    "brand": "Senelux",
-    "model": "SN2003",
-    "image": "https://m.media-amazon.com/images/I/51uJ8tJDx-L._SL500_.jpg",
-    "price": {
-      "value": 44.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "salesRank": 7506,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
-    },
-    "features": [
-      "Tre impostazioni di velocità: con questo ventilatore da pavimento in metallo è possibile scegliere tra impostazioni di bassa, media o alta potenza. Così puoi impostare la temperatura perfetta: sia a casa che in palestra, questo ventilatore è ideale per qualsiasi ambiente.",
-      "Posizione fissa: questa ventola ha una posizione fissa stabile grazie al supporto cromato, ma è comunque possibile regolare completamente l'angolo di questa ventola inclinandola verso l'alto o verso il basso a seconda delle esigenze.",
-      "3 pale: le tre pale offrono un potente flusso d'aria che consente all'aria fresca di circolare in tutta la stanza. Che tu lo usi al mattino o alla sera, questo ventilatore super silenzioso è proprio ciò di cui hai bisogno.",
-      "Portatile: questo ventilatore è portatile e facile da montare. Include una maniglia integrata per il trasporto per garantire che non abbiate problemi a spostare il prodotto. Il montaggio è senza attrezzi.",
-      "VENTILATORE AD ALTA VELOCITÀ: Il ventilatore da pavimento ad alta velocità Senelux da 30 cm / 12 pollici è una perfetta combinazione di design, prestazioni e qualità. Il ventilatore a piantana fornisce aria fresca su una vasta area, mentre la posizione trasversale con piedini in gomma garantisce una base solida e stabile."
-    ]
   },
   {
     "asin": "B0C8NVBGV6",
@@ -292,14 +292,14 @@
     "price": {
       "value": 29.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 19393,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     },
     "features": [
       "Leggero e trasportabile: la dimensione di 17,8 cm lo rende adatto per l'uso in spazi ridotti, su scrivanie, comodini e piani di lavoro in camera da letto, soggiorno o cucina.",
@@ -319,14 +319,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 33358,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     },
     "features": [
       "🔄【Funzione di oscillazione automatica】Questa ventola da tavolo è dotata di oscillazione automatica a 120° (attivabile tramite il tasto S) e di inclinazione manuale regolabile a 90°. Garantisce un’ottimale circolazione dell’aria in tutta la stanza e previene dolori al collo e mal di testa causati dal flusso d’aria diretto prolungato.",
@@ -346,14 +346,14 @@
     "price": {
       "value": 55.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 7001,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     },
     "features": [
       "Il ventilatore a soffitto è stato progettato per formare un apparecchio misto che garantisce un'illuminazione elegante senza diminuire l'efficienza nella distribuzione dell'aria. Le pale sono retrattili, in modo da poterle nascondere quando lo si desidera, a differenza di altri ventole.",
@@ -373,14 +373,14 @@
     "price": {
       "value": 52.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 10487,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     },
     "features": [
       "Design moderno con pale retrattili: ventilatore a soffitto bianco con pale pieghevoli che aggiungono un tocco contemporaneo a soggiorni e camere da letto",
@@ -400,14 +400,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 649,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     },
     "features": [
       "Design rivoluzionario: si trasforma da elegante lampada a ventilatore in pochi secondi. Le sue pale si nascondono per offrire una luce LED minimalista, o si dispiegano per una brezza fresca. La soluzione 2 in 1 perfetta per modernizzare il tuo soggiorno o la tua camera da letto.Il design compatto lo rende ideale per stanze con spazio limitato. Goditi bellezza e praticità in un lampadario ventilatore.",
@@ -427,14 +427,14 @@
     "price": {
       "value": 50.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 66964,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "salesRank": 66968,
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     },
     "features": [
       "RINFRESCA L’INTERO AMBIENTE: scegli tra le 3 velocità per rinfrescare il soggiorno, la camera da letto, l’ufficio o la cucina. Premendo un pulsante puoi attivare l’oscillazione a 60° per far circolare l’aria in tutta la stanza",
@@ -454,14 +454,14 @@
     "price": {
       "value": 33.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 244872,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "salesRank": 244899,
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     },
     "features": [
       "Potente motore da 45 watt per un flusso d'aria rinfrescante",
@@ -481,14 +481,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 14,
-      "salesRank": 43891,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "reviewSortRank": 13,
+      "salesRank": 43894,
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     },
     "features": [
       "Potente ventilatore da tavolo: questo mini ventilatore da 20 cm di diametro con pinza presenta un potente motore da 15W e una clip ad alta resistenza che ne consente il montaggio su qualsiasi superficie, rendendolo ideale per letti, tavoli, scrivanie e scaffali.",
@@ -508,14 +508,14 @@
     "price": {
       "value": 54.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:45:56.873Z",
+      "checkedAt": "2026-12-30T12:17:31.903Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
       "salesRank": 43950,
-      "checkedAt": "2026-12-30T11:45:56.873Z"
+      "checkedAt": "2026-12-30T12:17:31.903Z"
     },
     "features": [
       "RAFFRESCA GLI AMBIENTI CON POTENZA EFFICIENTE DA 50W: Il ventilatore da parete Duronic FN42 è dotato di un motore da 50W progettato per offrire una potente circolazione dell’aria e un funzionamento affidabile anche durante utilizzi prolungati, riducendo il rischio di surriscaldamento.",

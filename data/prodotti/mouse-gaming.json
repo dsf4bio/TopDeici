@@ -7,7 +7,7 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
       "source": "api"
     },
     "rating": {
@@ -50,7 +50,7 @@
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 35,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
+      "checkedAt": "2026-12-30T12:27:21.860Z"
     }
   },
   {
@@ -155,7 +155,7 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
       "source": "api"
     },
     "rating": {
@@ -198,7 +198,7 @@
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 26,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
+      "checkedAt": "2026-12-30T12:27:21.860Z"
     }
   },
   {
@@ -245,44 +245,6 @@
     ]
   },
   {
-    "asin": "B082PZB7J6",
-    "category": "mouse-gaming",
-    "title": "Redragon M711W COBRA White Mouse Gaming Bianco, Sensore Ottico Pixart P3325 da 10.000 DPI, Illuminazione RGB",
-    "brand": "Redragon",
-    "price": {
-      "value": 50.72,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.8,
-      "count": 2451,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31BIoI+TIES._SL500_.jpg",
-    "features": [
-      "Il mouse gamer Cobra White superiore per completare le nostre periferiche con una proposta diversa. Con caratteristiche e qualità già conosciute, ma con quel plus unico che gli conferisce l'estetica bianca. Sappiamo che cercate di essere diversi. Non c'è un CD software incluso",
-      "DPI: Cobra va da 100 a 10.000 DPI, configurabile tramite software indipendente. Dispone inoltre di due pulsanti programmabili per questa funzione. Tutto questo può essere salvato nella memoria interna integrata.",
-      "ILLUMINAZIONE RGB CHROMA: La retroilluminazione Cobra merita davvero un punto a parte, dai suoi millenni di colori agli effetti di transizione disponibili e configurabili dal software indipendente rendono illimitate le configurazioni possibili relative all'illuminazione del nostro dispositivo, situate sul logo, laterali dello scroll e una banda che va da lato a lato del dispositivo.",
-      "Costruzione in ABS rinforzato, con cavo a rete da 1,8 metri che resiste fino a 12 kg di carico e 10,000 flessioni brusche. Scheda USB placcata in oro per una migliore conduttività e un connettore inossidabile. I lati hanno una struttura a nido d'ape che lo rendono comodo e stabile alla presa.",
-      "Sensore e interruttori: l'interno è ben accompagnato come l'esterno, con il sensore Pixart P3325 ottico e i suoi interruttori Huano, che supportano oltre 50 milioni di click, rendono Cobra un mouse durevole e di qualità"
-    ],
-    "priceHistory": [
-      {
-        "value": 50.72,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "model": "9011965",
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
-    }
-  },
-  {
     "asin": "B082XQHPCL",
     "category": "mouse-gaming",
     "title": "SteelSeries Rival 3 - Mouse da gioco, sensore ottico TrueMove Core da",
@@ -326,6 +288,97 @@
     ]
   },
   {
+    "asin": "B078PSHR1F",
+    "category": "mouse-gaming",
+    "title": "Redragon NOTHOSAUR M606 GAMING MOUSE",
+    "brand": "Redragon",
+    "model": "M606",
+    "image": "https://m.media-amazon.com/images/I/41yAcoTeobL._SL500_.jpg",
+    "price": {
+      "value": 78.51,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 25168,
+      "checkedAt": "2026-12-30T12:27:21.860Z"
+    },
+    "features": [
+      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
+      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
+      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
+      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
+      "REDRAGON NOTHOSAUR M606 GAMING MOUSE"
+    ]
+  },
+  {
+    "asin": "B0HGWKWPMD",
+    "category": "mouse-gaming",
+    "title": "ATTACK SHARK F1 AIR Mouse Gaming Wireless 39g 8K PAW3955MAX, Nero Bianco A | Chip Nordic 54L15, 60K DPI, Mouse gaming ultraleggero 39 g, Doppio 8K Hz, 100 mln clic, BT/2,4G/cavo per eSport e gamer pro",
+    "brand": "ATTACK SHARK",
+    "image": "https://m.media-amazon.com/images/I/31ePHsV7+eL._SL500_.jpg",
+    "price": {
+      "value": 75.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 1462,
+      "checkedAt": "2026-12-30T12:27:21.860Z"
+    },
+    "features": [
+      "Mouse gaming wireless ultraleggero da 39 g: Con soli 39 g ±3 g, il compatto F1 AIR agevola scatti rapidi e sollevamenti facili per mani piccole e medie; la batteria ad alta densità da 250 mAh offre fino a 720 ore a 1000 Hz in condizioni controllate",
+      "Nordic 54L15 & PAW3955MAX: Elaborazione di fascia alta e tracciamento preciso fino a 60.000 DPI, regolazione a passi di 1 DPI, 850 IPS e accelerazione di 75 G per movimenti rapidi e microregolazioni",
+      "20.000 FPS & LOD a 5 livelli: La modalità HUNTING SHARK porta la scansione statica ad almeno 20.000 FPS; le distanze 0,7 / 0,9 / 1,2 / 1,4 / 1,6 mm affinano il controllo su diversi mousepad",
+      "Connessione tri-mode & doppio polling 8000 Hz: Passa tra wireless 2,4 GHz, Bluetooth 5.2 e USB-C cablato; via cavo e 2,4 GHz raggiunge 8000 Hz e 0,168 ms di latenza con il ricevitore SHARK 8K incluso",
+      "Switch ottici da 100 mln & rotella TTC Gold: I microswitch ottici offrono clic nitidi e uniformi per il gaming competitivo, mentre l’encoder TTC Gold garantisce uno scorrimento preciso e tattile"
+    ]
+  },
+  {
+    "asin": "B082PZB7J6",
+    "category": "mouse-gaming",
+    "title": "Redragon M711W COBRA White Mouse Gaming Bianco, Sensore Ottico Pixart P3325 da 10.000 DPI, Illuminazione RGB",
+    "brand": "Redragon",
+    "price": {
+      "value": 50.72,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.8,
+      "count": 2451,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31BIoI+TIES._SL500_.jpg",
+    "features": [
+      "Il mouse gamer Cobra White superiore per completare le nostre periferiche con una proposta diversa. Con caratteristiche e qualità già conosciute, ma con quel plus unico che gli conferisce l'estetica bianca. Sappiamo che cercate di essere diversi. Non c'è un CD software incluso",
+      "DPI: Cobra va da 100 a 10.000 DPI, configurabile tramite software indipendente. Dispone inoltre di due pulsanti programmabili per questa funzione. Tutto questo può essere salvato nella memoria interna integrata.",
+      "ILLUMINAZIONE RGB CHROMA: La retroilluminazione Cobra merita davvero un punto a parte, dai suoi millenni di colori agli effetti di transizione disponibili e configurabili dal software indipendente rendono illimitate le configurazioni possibili relative all'illuminazione del nostro dispositivo, situate sul logo, laterali dello scroll e una banda che va da lato a lato del dispositivo.",
+      "Costruzione in ABS rinforzato, con cavo a rete da 1,8 metri che resiste fino a 12 kg di carico e 10,000 flessioni brusche. Scheda USB placcata in oro per una migliore conduttività e un connettore inossidabile. I lati hanno una struttura a nido d'ape che lo rendono comodo e stabile alla presa.",
+      "Sensore e interruttori: l'interno è ben accompagnato come l'esterno, con il sensore Pixart P3325 ottico e i suoi interruttori Huano, che supportano oltre 50 milioni di click, rendono Cobra un mouse durevole e di qualità"
+    ],
+    "priceHistory": [
+      {
+        "value": 50.72,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "model": "9011965",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "checkedAt": "2026-12-30T12:27:21.860Z"
+    }
+  },
+  {
     "asin": "B08T68T1T6",
     "category": "mouse-gaming",
     "title": "Redragon M612 Predator RGB Gaming Mouse, 8000 DPI Mouse ottico cablato Gamer con 11 pulsanti programmabili e 5 modalità retroilluminate, software supporta tasti fai da te pulsante di fuoco rapido - nero",
@@ -347,7 +400,7 @@
     "price": {
       "value": 50.67,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
       "source": "api"
     },
     "priceHistory": [
@@ -360,35 +413,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
+      "checkedAt": "2026-12-30T12:27:21.860Z"
     }
-  },
-  {
-    "asin": "B078PSHR1F",
-    "category": "mouse-gaming",
-    "title": "Redragon NOTHOSAUR M606 GAMING MOUSE",
-    "brand": "Redragon",
-    "model": "M606",
-    "image": "https://m.media-amazon.com/images/I/41yAcoTeobL._SL500_.jpg",
-    "price": {
-      "value": 78.51,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 25168,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
-    },
-    "features": [
-      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
-      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
-      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
-      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
-      "REDRAGON NOTHOSAUR M606 GAMING MOUSE"
-    ]
   },
   {
     "asin": "B0FLW29J1G",
@@ -400,14 +426,14 @@
     "price": {
       "value": 139.65,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 130646,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
+      "checkedAt": "2026-12-30T12:27:21.860Z"
     },
     "features": [
       "SENSORE OTTICO DA 6.400 DPI AD ALTA PRECISIONE - Questo mouse offre una regolazione della sensibilità al volo tramite pulsanti DPI dedicati (riprogrammabili) per il gioco e il lavoro creativo",
@@ -415,32 +441,6 @@
       "5 pulsanti programmabili: consentono la rimappatura dei pulsanti e l'assegnazione di funzioni macro complesse tramite Razer Synapse",
       "Interruttori meccanici durevoli: il mouse DeathAdder Essental supporta fino a 10 milioni di clic, coperto da una garanzia di 2 anni",
       "SLICK, TAUT WEAVE FOR SPEED GAMEPLAY - Il tappetino Goliathus è progettato per ridurre la necessità di sollevare e riposizionare i topi"
-    ]
-  },
-  {
-    "asin": "B0HGWKWPMD",
-    "category": "mouse-gaming",
-    "title": "ATTACK SHARK F1 AIR Mouse Gaming Wireless 39g 8K PAW3955MAX, Nero Bianco A | Chip Nordic 54L15, 60K DPI, Mouse gaming ultraleggero 39 g, Doppio 8K Hz, 100 mln clic, BT/2,4G/cavo per eSport e gamer pro",
-    "brand": "ATTACK SHARK",
-    "image": "https://m.media-amazon.com/images/I/31ePHsV7+eL._SL500_.jpg",
-    "price": {
-      "value": 75.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "salesRank": 1462,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
-    },
-    "features": [
-      "Mouse gaming wireless ultraleggero da 39 g: Con soli 39 g ±3 g, il compatto F1 AIR agevola scatti rapidi e sollevamenti facili per mani piccole e medie; la batteria ad alta densità da 250 mAh offre fino a 720 ore a 1000 Hz in condizioni controllate",
-      "Nordic 54L15 & PAW3955MAX: Elaborazione di fascia alta e tracciamento preciso fino a 60.000 DPI, regolazione a passi di 1 DPI, 850 IPS e accelerazione di 75 G per movimenti rapidi e microregolazioni",
-      "20.000 FPS & LOD a 5 livelli: La modalità HUNTING SHARK porta la scansione statica ad almeno 20.000 FPS; le distanze 0,7 / 0,9 / 1,2 / 1,4 / 1,6 mm affinano il controllo su diversi mousepad",
-      "Connessione tri-mode & doppio polling 8000 Hz: Passa tra wireless 2,4 GHz, Bluetooth 5.2 e USB-C cablato; via cavo e 2,4 GHz raggiunge 8000 Hz e 0,168 ms di latenza con il ricevitore SHARK 8K incluso",
-      "Switch ottici da 100 mln & rotella TTC Gold: I microswitch ottici offrono clic nitidi e uniformi per il gaming competitivo, mentre l’encoder TTC Gold garantisce uno scorrimento preciso e tattile"
     ]
   },
   {
@@ -453,14 +453,14 @@
     "price": {
       "value": 150.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 6172,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
+      "checkedAt": "2026-12-30T12:27:21.860Z"
     },
     "features": [
       "Realizzato con e per i gamer professionisti, il mouse Logitech G è progettato con i migliori professionisti di eSport con un obiettivo: offrire il più alto livello di prestazioni per vincere",
@@ -480,14 +480,14 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 174,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
+      "checkedAt": "2026-12-30T12:27:21.860Z"
     },
     "features": [
       "Forma ergonomica e iconica con 9 comandi personalizzabili per una maneggevolezza e un controllo mai visti Scelta da milioni di giocatori, la forma distintiva del mouse sostiene perfettamente la tua mano in varie prese, con tasti facili da raggiungere per una combinazione infinita di comandi e macro",
@@ -507,14 +507,14 @@
     "price": {
       "value": 103,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 234,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
+      "checkedAt": "2026-12-30T12:27:21.860Z"
     },
     "features": [
       "Il nostro mouse gaming wireless per vincere campionati, è ora ancora migliore: aggiornamento a 8 kHz, ricarica USB-C, 95 ore di batteria e compatibilità con POWERPLAY in appena 60 g",
@@ -534,14 +534,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 170,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
+      "checkedAt": "2026-12-30T12:27:21.860Z"
     },
     "features": [
       "Un’icona reinventata: partendo dall'eredità leggendaria del design di G502, il mouse wireless G502 X PLUS per desktop o laptop è stato ripensato con le più recenti tecnologie gaming",
@@ -561,14 +561,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 3130,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
+      "checkedAt": "2026-12-30T12:27:21.860Z"
     },
     "features": [
       "CONNESSIONE: la connettività wireless a 2,4 GHz offre una comunicazione a bassa latenza; utilizza il dongle USB-A per passare alla modalità Bluetooth 5.2 e collegarlo ai dispositivi compatibili",
@@ -588,14 +588,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "checkedAt": "2026-12-30T12:27:21.860Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
       "salesRank": 575,
-      "checkedAt": "2026-12-30T11:55:13.446Z"
+      "checkedAt": "2026-12-30T12:27:21.860Z"
     },
     "features": [
       "【Sensore ad alte prestazioni】Il mouse offre un'impressionante frequenza di polling di 1000 Hz. Può comunicare con il computer 1000 volte al secondo, garantendo un tracciamento estremamente reattivo. Con un'accelerazione di 20 G, può adattarsi rapidamente ai movimenti rapidi, garantendo un controllo del cursore fluido e preciso anche durante sessioni di gioco intense o lavori di grafica frenetici.",

@@ -1,5 +1,32 @@
 [
   {
+    "asin": "B0987D6J4J",
+    "category": "stufette-elettriche",
+    "title": "Imetec Compact Air – Termoventilatore 2000W | Stufetta elettrica compatta con maniglia | Temperatura regolabile | Funzione antigelo | Protezione surriscaldamento",
+    "brand": "Imetec",
+    "model": "4032",
+    "image": "https://m.media-amazon.com/images/I/41wR-Q4QYxL._SL500_.jpg",
+    "price": {
+      "value": 29,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:18:04.663Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 204,
+      "checkedAt": "2026-12-30T12:18:04.663Z"
+    },
+    "features": [
+      "Potenza 2000W per un riscaldamento rapido e immediato",
+      "Design compatto non ingombrante, adatto ad ogni esigenza",
+      "Pratico da utilizzare e da riporre grazie alla maniglia integrata",
+      "Temperatura regolabile secondo le esigenze grazie al termostato facile da usare",
+      "Funzione antigelo: la temperatura ambiente non scenda mai al di sotto dei 5 °C"
+    ]
+  },
+  {
     "asin": "B0C9D4KL9D",
     "category": "stufette-elettriche",
     "title": "Dreo Termoventilatore a risparmio energetico, 34 dB, silen",
@@ -40,6 +67,33 @@
         "value": 49.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0H8RGVJCG",
+    "category": "stufette-elettriche",
+    "title": "Unipampa Termoventilatore, 800W/1500W Stufetta Elettrica Basso Consumo | 1/2/4/8H Timer, Display LED, Protezione da Surriscaldamento e Ribaltamento, Per Desktop Ufficio",
+    "brand": "Unipampa",
+    "model": "E03",
+    "image": "https://m.media-amazon.com/images/I/41cAGq4BeOL._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:18:04.663Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 46540,
+      "checkedAt": "2026-12-30T12:18:04.663Z"
+    },
+    "features": [
+      "【Riscaldamento rapido in ceramica PTC】La ventola Termoventilatore in ceramica è riscaldata utilizzando ceramica 1500W PTC e combinata con una ventola ad alta efficienza per massimizzare l'efficienza. Può riscaldarsi rapidamente in 3 secondi e il calore viene distribuito uniformemente, regalandoti una sensazione di comfort e calore in breve tempo, rendendolo perfetto per uffici e camere da letto.",
+      "【2 livelli di potenza】Questa Stufetta Elettrica ceramica PTC ha 2 impostazioni di riscaldamento (800 W/1500 W), rendendola la soluzione ideale per tutte le esigenze di riscaldamento. 1500 W fornisce un riscaldamento potente e rapido, mentre 800 W fornisce un riscaldamento più delicato ed efficiente dal punto di vista energetico per offrirti calore durante il freddo inverno.",
+      "【Timer e display LED】La Stufetta Elettrica offre quattro impostazioni del timer: 1/2/4/8 ore, con una precisione al minuto per l'ultima ora. Il display LED mostra chiaramente l'impostazione e l'ora. L'illuminazione ambientale statica e dinamica crea una calda atmosfera invernale.",
+      "【Protezione di sicurezza multipla】Il rivestimento della Stufetta Elettrica ceramica è realizzato in materiale ignifugo, che può sopprimere la fiamma e agire come ritardante di fiamma. Il sistema di protezione dal surriscaldamento integrato spegne il dispositivo quando una qualsiasi parte della stufa si surriscalda. Se la stufa si ribalta accidentalmente, il sistema di protezione da surriscaldamento spegne anche la stufa per prevenire incidenti.",
+      "【Design silenzioso】Questo Termoventilatore elettrico compatto e compatto è progettato con un sistema silenzioso, che dissipa il calore più velocemente e produce meno rumore, a soli 40 decibel. Questo permette al calore di coprire più aree in modo silenzioso e uniforme, senza disturbare il sonno o il lavoro. Termoventilatore Adatto a spazi interni come uffici, appartamenti, camere da letto, soggiorni, ecc."
     ]
   },
   {
@@ -176,49 +230,6 @@
     ]
   },
   {
-    "asin": "B0D73CM9S8",
-    "category": "stufette-elettriche",
-    "title": "Dreo Riscaldatore intelligente per spazio, Riscaldatore el",
-    "brand": "Dreo",
-    "image": "https://m.media-amazon.com/images/I/51BPBAvTB5L._SL500_.jpg",
-    "price": {
-      "value": 69.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 1153,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Potenza",
-        "Funzionalità",
-        "Dimensioni",
-        "Silenziosità"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Calore più veloce che mai: con la tecnologia Dreo Hyperamics, il riscaldatore Atom One si riscalda in modo più efficiente con una potenza fino a 1500 W e raggiunge istantaneamente la temperatura desiderata. Questo riscaldatore portatile è progettato per essere portato in giro sul pavimento accanto ai piedi, su una scrivania vicino a te o all'interno. Aggiungi il nostro piccolo riscaldatore al carrello e vivi il nostro fantastico riscaldatore e servizio clienti",
-      "Più sicuro sul mercato: riscaldatore intelligente con funzioni integrate di alta qualità supera test di sicurezza. Il sistema Shield360° offre protezione antiribaltamento e protezione contro il surriscaldamento e una presa di sicurezza migliorata. Insieme ai materiali ignifughi UL94 V-0 garantisce la massima sicurezza in tutti i settori. Riscalda giorno e notte senza preoccupazioni.",
-      "Controllo a mani libere: Alexa e Google Assistant rendono più facile e veloce controllare il riscaldatore della stanza da qualsiasi luogo. Anche se non riesci a trovare il telecomando, basta accedere al riscaldatore oscillante tramite l'app Dreo (lingua italiana non garantita).",
-      "Risparmia di più sui costi energetici: la modalità ECO regola automaticamente il livello di calore per raggiungere la temperatura desiderata risparmiando più energia. Personalizza il tuo comfort con il termostato digitale regolabile da 5 a 35 ℃ con incrementi di 1 ℃. Calore preciso, comfort preciso.",
-      "Riscalda ogni angolo: scopri il calore che li avvolge nel modo più ampio. L'oscillazione a 70° si estende intorno all'intera area e offre un calore a lungo raggio per la vostra camera da letto, garage, cantina, ufficio, desktop, ecc."
-    ],
-    "priceHistory": [
-      {
-        "value": 69.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
     "asin": "B00ZUUEBOQ",
     "category": "stufette-elettriche",
     "title": "De'Longhi TRRS0920 Radiatore Ad Olio Elettrico, 9 Elementi",
@@ -312,6 +323,49 @@
     ]
   },
   {
+    "asin": "B0D73CM9S8",
+    "category": "stufette-elettriche",
+    "title": "Dreo Riscaldatore intelligente per spazio, Riscaldatore el",
+    "brand": "Dreo",
+    "image": "https://m.media-amazon.com/images/I/51BPBAvTB5L._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 1153,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Potenza",
+        "Funzionalità",
+        "Dimensioni",
+        "Silenziosità"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Calore più veloce che mai: con la tecnologia Dreo Hyperamics, il riscaldatore Atom One si riscalda in modo più efficiente con una potenza fino a 1500 W e raggiunge istantaneamente la temperatura desiderata. Questo riscaldatore portatile è progettato per essere portato in giro sul pavimento accanto ai piedi, su una scrivania vicino a te o all'interno. Aggiungi il nostro piccolo riscaldatore al carrello e vivi il nostro fantastico riscaldatore e servizio clienti",
+      "Più sicuro sul mercato: riscaldatore intelligente con funzioni integrate di alta qualità supera test di sicurezza. Il sistema Shield360° offre protezione antiribaltamento e protezione contro il surriscaldamento e una presa di sicurezza migliorata. Insieme ai materiali ignifughi UL94 V-0 garantisce la massima sicurezza in tutti i settori. Riscalda giorno e notte senza preoccupazioni.",
+      "Controllo a mani libere: Alexa e Google Assistant rendono più facile e veloce controllare il riscaldatore della stanza da qualsiasi luogo. Anche se non riesci a trovare il telecomando, basta accedere al riscaldatore oscillante tramite l'app Dreo (lingua italiana non garantita).",
+      "Risparmia di più sui costi energetici: la modalità ECO regola automaticamente il livello di calore per raggiungere la temperatura desiderata risparmiando più energia. Personalizza il tuo comfort con il termostato digitale regolabile da 5 a 35 ℃ con incrementi di 1 ℃. Calore preciso, comfort preciso.",
+      "Riscalda ogni angolo: scopri il calore che li avvolge nel modo più ampio. L'oscillazione a 70° si estende intorno all'intera area e offre un calore a lungo raggio per la vostra camera da letto, garage, cantina, ufficio, desktop, ecc."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
     "asin": "B0DJDD4K99",
     "category": "stufette-elettriche",
     "title": "Rowenta My Nomad Heater, Potente Termoventilatore, Silenzi",
@@ -352,6 +406,85 @@
         "value": 72.9,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0H1PWBFFR",
+    "category": "stufette-elettriche",
+    "title": "QEXREED Stufetta Elettrica Basso Consumo, 1500W, PTC, Modalità ECO | 4 Modalità,Termostato,Ultra-silenzioso, Timer 24H, Telecomando, Protezione da Ribaltamento e Surriscaldamento per Uso Interno",
+    "brand": "QEXREED",
+    "model": "DH-QN039",
+    "image": "https://m.media-amazon.com/images/I/41lGj30hzsL._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:18:04.663Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 5345,
+      "checkedAt": "2026-12-30T12:18:04.663Z"
+    },
+    "features": [
+      "Riscaldamento rapido, calore istantaneo: Il termoventilatore da 1500 W utilizza un sistema di stufa elettrica PTC che migliora l'efficienza termica del 50% e accelera la circolazione dell'aria, riscaldando rapidamente gli ambienti ed eliminando i lunghi tempi di attesa del preriscaldamento. Ideale per le mattine fredde, i bagni gelidi o quando tornate a casa in una serata glaciale.",
+      "Risparmio energetico e controllo preciso della temperatura: La modalità ECO del stufa elettrica basso consumo regola la temperatura tra 15 °C e 35 °C, grazie a un termostato integrato e a una potenza termica regolabile, riducendo i costi di riscaldamento. Offre inoltre tre modalità: H1, H2, H3 e Vento naturale, per soddisfare diverse esigenze di riscaldamento.",
+      "Sempre sicuro: Realizzato con materiali ignifughi classe V0, il stufetta elettricaè dotato di protezione contro il ribaltamento, protezione contro il surriscaldamento, protezione contro le bruciature, spegnimento automatico dopo 24 ore, spina di sicurezza potenziata, base girevole anti-avvolgimento e spegnimento ritardato della ventola di 15 secondi per evitare il surriscaldamento interno. È certificato CE, garantendo che si tratti di un elettrodomestico conforme che offre una sicurezza completa per la vostra famiglia.",
+      "Copertura di riscaldamento più ampia: Il termoventilatore diffonde il calore in ogni angolo della stanza grazie a un motore a coppia elevata migliorato, alla tecnologia della girante e a una funzione di oscillazione a 80°. Personalizza il comfort sia per l'uso individuale che per contesti di gruppo, rendendolo una soluzione di riscaldamento versatile per tutte le vostre esigenze indoor.",
+      "Funzionamento ultra-silenzioso, compagno discreto delle notti: Il rumore del termoventilatore portatile durante il funzionamento è di soli 39 dB, grazie ai condotti dell'aria e al motore ottimizzati, garantendo un sonno confortevole e ristoratore."
+    ]
+  },
+  {
+    "asin": "B003WJR6DK",
+    "category": "stufette-elettriche",
+    "title": "De'Longhi HVY1030 Joung Termoventilatore Verticale, Grigio/Bianco | Stufetta Elettrica da Bagno, 2 Livelli di Potenza, Termostato Ambiente, Antigelo, Ventilazione Estiva, Maniglia, HVY1030",
+    "brand": "De'Longhi",
+    "model": "HVY1030",
+    "image": "https://m.media-amazon.com/images/I/41vEQobdOVL._SL500_.jpg",
+    "price": {
+      "value": 53.94,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:18:04.663Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 5224,
+      "checkedAt": "2026-12-30T12:18:04.663Z"
+    },
+    "features": [
+      "Termoventilatore verticale",
+      "Potenza 2000 W",
+      "Termostato ambiente per impostare e mantenere automaticamente la temperatura desiderata"
+    ]
+  },
+  {
+    "asin": "B0FF9SCJHD",
+    "category": "stufette-elettriche",
+    "title": "Rowenta Compact Power, Termoventilatore Compatto, Calore Rapido, SO2212 | Stufetta Elettrica Compatta, 2000 W, Termostato Regolabile, Modalità ECO e TURBO, Ventilazione Fredda, Doppia Protezione",
+    "brand": "Rowenta",
+    "model": "SO2212F0",
+    "image": "https://m.media-amazon.com/images/I/41hB9FrxolL._SL500_.jpg",
+    "price": {
+      "value": 41.26,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:18:04.663Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 1997,
+      "checkedAt": "2026-12-30T12:18:04.663Z"
+    },
+    "features": [
+      "CALORE ISTANTANEO E MIRATO: Termoventilatore compatto da 2000 W per riscaldare rapidamente ambienti fino a 35 m²",
+      "CONSUMO EFFICIENTE: Risparmia fino al 50% di energia grazie alla modalità ECO",
+      "RISCALDAMENTO PERSONALIZZATO: Termostato meccanico regolabile e due modalità di potenza: ECO (1000 W) e TURBO (2000 W) RISCALDAMENTO PERSONALIZZATO: Termostato meccanico regolabile e due modalità di potenza: ECO (1000 W) e TURBO (2000 W)",
+      "DESIGN COMPATTO E PORTATILE: Stufetta elettrica ideale per piccoli spazi, con impugnatura ergonomica per un facile trasporto",
+      "SICUREZZA AVANZATA: Doppia protezione, spegnimento automatico in caso di surriscaldamento e fusibile termico integrato"
     ]
   },
   {
@@ -399,139 +532,6 @@
       "value": 47.9,
       "checkedAt": "2026-12-30T11:36:36.357Z"
     }
-  },
-  {
-    "asin": "B0H8RGVJCG",
-    "category": "stufette-elettriche",
-    "title": "Unipampa Termoventilatore, 800W/1500W Stufetta Elettrica Basso Consumo | 1/2/4/8H Timer, Display LED, Protezione da Surriscaldamento e Ribaltamento, Per Desktop Ufficio",
-    "brand": "Unipampa",
-    "model": "E03",
-    "image": "https://m.media-amazon.com/images/I/41cAGq4BeOL._SL500_.jpg",
-    "price": {
-      "value": 39.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:46:19.552Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 1,
-      "salesRank": 46540,
-      "checkedAt": "2026-12-30T11:46:19.552Z"
-    },
-    "features": [
-      "【Riscaldamento rapido in ceramica PTC】La ventola Termoventilatore in ceramica è riscaldata utilizzando ceramica 1500W PTC e combinata con una ventola ad alta efficienza per massimizzare l'efficienza. Può riscaldarsi rapidamente in 3 secondi e il calore viene distribuito uniformemente, regalandoti una sensazione di comfort e calore in breve tempo, rendendolo perfetto per uffici e camere da letto.",
-      "【2 livelli di potenza】Questa Stufetta Elettrica ceramica PTC ha 2 impostazioni di riscaldamento (800 W/1500 W), rendendola la soluzione ideale per tutte le esigenze di riscaldamento. 1500 W fornisce un riscaldamento potente e rapido, mentre 800 W fornisce un riscaldamento più delicato ed efficiente dal punto di vista energetico per offrirti calore durante il freddo inverno.",
-      "【Timer e display LED】La Stufetta Elettrica offre quattro impostazioni del timer: 1/2/4/8 ore, con una precisione al minuto per l'ultima ora. Il display LED mostra chiaramente l'impostazione e l'ora. L'illuminazione ambientale statica e dinamica crea una calda atmosfera invernale.",
-      "【Protezione di sicurezza multipla】Il rivestimento della Stufetta Elettrica ceramica è realizzato in materiale ignifugo, che può sopprimere la fiamma e agire come ritardante di fiamma. Il sistema di protezione dal surriscaldamento integrato spegne il dispositivo quando una qualsiasi parte della stufa si surriscalda. Se la stufa si ribalta accidentalmente, il sistema di protezione da surriscaldamento spegne anche la stufa per prevenire incidenti.",
-      "【Design silenzioso】Questo Termoventilatore elettrico compatto e compatto è progettato con un sistema silenzioso, che dissipa il calore più velocemente e produce meno rumore, a soli 40 decibel. Questo permette al calore di coprire più aree in modo silenzioso e uniforme, senza disturbare il sonno o il lavoro. Termoventilatore Adatto a spazi interni come uffici, appartamenti, camere da letto, soggiorni, ecc."
-    ]
-  },
-  {
-    "asin": "B0987D6J4J",
-    "category": "stufette-elettriche",
-    "title": "Imetec Compact Air – Termoventilatore 2000W | Stufetta elettrica compatta con maniglia | Temperatura regolabile | Funzione antigelo | Protezione surriscaldamento",
-    "brand": "Imetec",
-    "model": "4032",
-    "image": "https://m.media-amazon.com/images/I/41wR-Q4QYxL._SL500_.jpg",
-    "price": {
-      "value": 29,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:46:19.552Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 204,
-      "checkedAt": "2026-12-30T11:46:19.552Z"
-    },
-    "features": [
-      "Potenza 2000W per un riscaldamento rapido e immediato",
-      "Design compatto non ingombrante, adatto ad ogni esigenza",
-      "Pratico da utilizzare e da riporre grazie alla maniglia integrata",
-      "Temperatura regolabile secondo le esigenze grazie al termostato facile da usare",
-      "Funzione antigelo: la temperatura ambiente non scenda mai al di sotto dei 5 °C"
-    ]
-  },
-  {
-    "asin": "B0H1PWBFFR",
-    "category": "stufette-elettriche",
-    "title": "QEXREED Stufetta Elettrica Basso Consumo, 1500W, PTC, Modalità ECO | 4 Modalità,Termostato,Ultra-silenzioso, Timer 24H, Telecomando, Protezione da Ribaltamento e Surriscaldamento per Uso Interno",
-    "brand": "QEXREED",
-    "model": "DH-QN039",
-    "image": "https://m.media-amazon.com/images/I/41lGj30hzsL._SL500_.jpg",
-    "price": {
-      "value": 39.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:46:19.552Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 3,
-      "salesRank": 5345,
-      "checkedAt": "2026-12-30T11:46:19.552Z"
-    },
-    "features": [
-      "Riscaldamento rapido, calore istantaneo: Il termoventilatore da 1500 W utilizza un sistema di stufa elettrica PTC che migliora l'efficienza termica del 50% e accelera la circolazione dell'aria, riscaldando rapidamente gli ambienti ed eliminando i lunghi tempi di attesa del preriscaldamento. Ideale per le mattine fredde, i bagni gelidi o quando tornate a casa in una serata glaciale.",
-      "Risparmio energetico e controllo preciso della temperatura: La modalità ECO del stufa elettrica basso consumo regola la temperatura tra 15 °C e 35 °C, grazie a un termostato integrato e a una potenza termica regolabile, riducendo i costi di riscaldamento. Offre inoltre tre modalità: H1, H2, H3 e Vento naturale, per soddisfare diverse esigenze di riscaldamento.",
-      "Sempre sicuro: Realizzato con materiali ignifughi classe V0, il stufetta elettricaè dotato di protezione contro il ribaltamento, protezione contro il surriscaldamento, protezione contro le bruciature, spegnimento automatico dopo 24 ore, spina di sicurezza potenziata, base girevole anti-avvolgimento e spegnimento ritardato della ventola di 15 secondi per evitare il surriscaldamento interno. È certificato CE, garantendo che si tratti di un elettrodomestico conforme che offre una sicurezza completa per la vostra famiglia.",
-      "Copertura di riscaldamento più ampia: Il termoventilatore diffonde il calore in ogni angolo della stanza grazie a un motore a coppia elevata migliorato, alla tecnologia della girante e a una funzione di oscillazione a 80°. Personalizza il comfort sia per l'uso individuale che per contesti di gruppo, rendendolo una soluzione di riscaldamento versatile per tutte le vostre esigenze indoor.",
-      "Funzionamento ultra-silenzioso, compagno discreto delle notti: Il rumore del termoventilatore portatile durante il funzionamento è di soli 39 dB, grazie ai condotti dell'aria e al motore ottimizzati, garantendo un sonno confortevole e ristoratore."
-    ]
-  },
-  {
-    "asin": "B003WJR6DK",
-    "category": "stufette-elettriche",
-    "title": "De'Longhi HVY1030 Joung Termoventilatore Verticale, Grigio/Bianco | Stufetta Elettrica da Bagno, 2 Livelli di Potenza, Termostato Ambiente, Antigelo, Ventilazione Estiva, Maniglia, HVY1030",
-    "brand": "De'Longhi",
-    "model": "HVY1030",
-    "image": "https://m.media-amazon.com/images/I/41vEQobdOVL._SL500_.jpg",
-    "price": {
-      "value": 53.94,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:46:19.552Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 4,
-      "salesRank": 5226,
-      "checkedAt": "2026-12-30T11:46:19.552Z"
-    },
-    "features": [
-      "Termoventilatore verticale",
-      "Potenza 2000 W",
-      "Termostato ambiente per impostare e mantenere automaticamente la temperatura desiderata"
-    ]
-  },
-  {
-    "asin": "B0FF9SCJHD",
-    "category": "stufette-elettriche",
-    "title": "Rowenta Compact Power, Termoventilatore Compatto, Calore Rapido, SO2212 | Stufetta Elettrica Compatta, 2000 W, Termostato Regolabile, Modalità ECO e TURBO, Ventilazione Fredda, Doppia Protezione",
-    "brand": "Rowenta",
-    "model": "SO2212F0",
-    "image": "https://m.media-amazon.com/images/I/41hB9FrxolL._SL500_.jpg",
-    "price": {
-      "value": 41.26,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:46:19.552Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "salesRank": 1998,
-      "checkedAt": "2026-12-30T11:46:19.552Z"
-    },
-    "features": [
-      "CALORE ISTANTANEO E MIRATO: Termoventilatore compatto da 2000 W per riscaldare rapidamente ambienti fino a 35 m²",
-      "CONSUMO EFFICIENTE: Risparmia fino al 50% di energia grazie alla modalità ECO",
-      "RISCALDAMENTO PERSONALIZZATO: Termostato meccanico regolabile e due modalità di potenza: ECO (1000 W) e TURBO (2000 W) RISCALDAMENTO PERSONALIZZATO: Termostato meccanico regolabile e due modalità di potenza: ECO (1000 W) e TURBO (2000 W)",
-      "DESIGN COMPATTO E PORTATILE: Stufetta elettrica ideale per piccoli spazi, con impugnatura ergonomica per un facile trasporto",
-      "SICUREZZA AVANZATA: Doppia protezione, spegnimento automatico in caso di surriscaldamento e fusibile termico integrato"
-    ]
   },
   {
     "asin": "B07D3F4PKP",

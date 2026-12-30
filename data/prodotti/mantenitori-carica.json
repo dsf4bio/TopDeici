@@ -7,7 +7,7 @@
     "price": {
       "value": 82.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:51:30.820Z",
+      "checkedAt": "2026-12-30T12:23:18.016Z",
       "source": "api"
     },
     "rating": {
@@ -50,8 +50,35 @@
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 86,
-      "checkedAt": "2026-12-30T11:51:30.820Z"
+      "checkedAt": "2026-12-30T12:23:18.016Z"
     }
+  },
+  {
+    "asin": "B0828L4H1P",
+    "category": "mantenitori-carica",
+    "title": "NOCO GENIUS1 Caricabatterie Intelligente 1A 6/12V e Mantenitore di Carica | Batterie al piombo (AGM, gel, EFB) e al litio (LiFePO4). Desolfatatore automatico, compensazione termica. Per auto, moto ecc.",
+    "brand": "NOCO",
+    "model": "GENIUS1EU",
+    "image": "https://m.media-amazon.com/images/I/41lyjWECh8L._SL500_.jpg",
+    "price": {
+      "value": 39.49,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:23:18.016Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 32,
+      "checkedAt": "2026-12-30T12:23:18.016Z"
+    },
+    "features": [
+      "TUTTO IN UNO: caricabatterie intelligente da 1 A, mantenitore di carica e desolfatatore in un solo dispositivo compatto; ricarica batterie fino a 30 Ah e mantiene cariche quelle di qualsiasi capacità.",
+      "PIOMBO E LITIO: per batterie al piombo da 6 V e 12 V (tradizionali, senza manutenzione, al calcio, gel, SLA, AGM ed EFB, comprese quelle start-stop), anche a ciclo profondo, e per batterie al litio LiFePO4.",
+      "RICARICA CON PRECISIONE: il sensore termico integrato adatta la carica alla temperatura ambiente, da -20 a 40 °C, per evitare la sovraccarica con il caldo e la carica insufficiente con il freddo.",
+      "RICARICA BATTERIE SCARICHE: riconosce e carica le batterie scese fino a 1 V; con la modalità Force, da attivare manualmente, carica anche quelle completamente a terra, fino a 0 V.",
+      "MANTENITORE DI CARICA: controlla di continuo la batteria e la mantiene carica senza rischio di sovraccarica, così può restare collegato a lungo, anche durante il rimessaggio invernale; antiscintilla e protetto dall’inversione di polarità."
+    ]
   },
   {
     "asin": "B00FGX3CT2",
@@ -61,7 +88,7 @@
     "price": {
       "value": 68.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:51:30.820Z",
+      "checkedAt": "2026-12-30T12:23:18.016Z",
       "source": "api"
     },
     "rating": {
@@ -99,7 +126,7 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T11:51:30.820Z"
+      "checkedAt": "2026-12-30T12:23:18.016Z"
     }
   },
   {
@@ -147,6 +174,147 @@
     "listPrice": {
       "value": 61.9,
       "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
+  },
+  {
+    "asin": "B0828KQKBM",
+    "category": "mantenitori-carica",
+    "title": "NOCO GENIUS5 Caricabatterie Intelligente 5A 6/12V e Mantenitore di Carica | Batterie al piombo (AGM, gel, EFB) e al litio (LiFePO4). Desolfatatore automatico, compensazione termica. Per auto, moto ecc.",
+    "brand": "NOCO",
+    "price": {
+      "value": 76.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:23:18.016Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 6614,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/51VPVo5HL3L._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Facilità d'uso",
+        "Rapporto qualità-prezzo",
+        "Dimensioni"
+      ],
+      "mixed": [
+        "Affidabilità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "TUTTO IN UNO: caricabatterie intelligente da 5 A, mantenitore di carica e desolfatatore in un solo dispositivo compatto, resistente ad acqua e polvere (IP65); ricarica batterie fino a 120 Ah e mantiene cariche quelle di qualsiasi capacità.",
+      "PIOMBO E LITIO: per batterie al piombo da 6 V e 12 V (tradizionali, senza manutenzione, al calcio, gel, SLA, AGM ed EFB, comprese quelle start-stop), anche a ciclo profondo, e per batterie al litio LiFePO4.",
+      "RICARICA CON PRECISIONE: il sensore termico integrato adatta la carica alla temperatura ambiente, da -20 a 40 °C, per evitare la sovraccarica con il caldo e la carica insufficiente con il freddo.",
+      "RICARICA BATTERIE SCARICHE: riconosce e carica le batterie scese fino a 1 V; con la modalità forzata, da attivare manualmente, carica anche quelle completamente a terra, fino a 0 V.",
+      "MANTENITORE DI CARICA: controlla di continuo la batteria e la mantiene carica senza rischio di sovraccarica, così può restare collegato a lungo, anche durante il rimessaggio invernale; antiscintilla e protetto dall’inversione di polarità."
+    ],
+    "priceHistory": [
+      {
+        "value": 76.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "model": "GENIUS5EU",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 102,
+      "checkedAt": "2026-12-30T12:23:18.016Z"
+    }
+  },
+  {
+    "asin": "B07KSFBMXF",
+    "category": "mantenitori-carica",
+    "title": "Dino KRAFTPAKET Caricabatterie Intelligente e Automatico da 4 A",
+    "brand": "Dino",
+    "price": {
+      "value": 30.01,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 4976,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/51d1JEMY4oL._SL500_.jpg",
+    "features": [
+      "Caricabatteria automatico per auto con tester per batterie e carica di mantenimento per tutti i tipi di batterie comuni: piombo-acido, WET, MF, GEL e AGM (1,2-120 Ah).",
+      "Tester della batteria: mostra la tensione della batteria dell'auto. Funziona con batterie da 12 V senza collegamento alla rete. Per le batterie da 6 V è necessaria una presa di corrente",
+      "Funzione MEMORY per una carica sicura dopo l'interruzione di corrente. Dopo una nuova alimentazione, il dispositivo si avvia automaticamente nell'ultimo programma utilizzato",
+      "Sei programmi: 7.2V-1A/7.4V-1A/14.4V-1A/14.7V-1A/14.4V-4A/14.7V-4A, anti-polarizzazione, senza scintille, protezione IP65 contro l'acqua",
+      "AVVOLGI DI CARICA: misura 1, 2-desolfatazione, 3 soft start, corrente costante 4-7, tensione costante, carica di mantenimento 9, analisi 10, manutenzione 11"
+    ],
+    "priceHistory": [
+      {
+        "value": 30.01,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 34.99,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
+  },
+  {
+    "asin": "B08F37P7H3",
+    "category": "mantenitori-carica",
+    "title": "NOCO GENIUS2X2 Caricabatterie 4A 6/12V a 2 Canali e Mantenitore di Carica | 2 A per canale. Batterie al piombo (AGM, gel, EFB) e litio (LiFePO4). Ricarica intelligente, desolfatatore. Auto, moto ecc.",
+    "brand": "NOCO",
+    "price": {
+      "value": 114.17,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:23:18.016Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 4594,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/51FEYvU5+aL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Praticità",
+        "Facilità d'uso",
+        "Adattabilità",
+        "Carica batterie"
+      ],
+      "mixed": [
+        "Funzionalità",
+        "Rapporto qualità-prezzo"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "DUE BATTERIE INSIEME: caricabatterie intelligente, mantenitore di carica e desolfatatore con 2 canali indipendenti da 2 A, per due batterie, anche di tipo o tensione diversi; ricarica batterie fino a 40 Ah e mantiene cariche quelle di qualsiasi capacità.",
+      "PIOMBO E LITIO: per batterie al piombo da 6 V e 12 V (tradizionali, senza manutenzione, al calcio, gel, SLA, VRLA, AGM ed EFB, comprese quelle start-stop), anche a ciclo profondo, e per batterie al litio LiFePO4.",
+      "RICARICA CON PRECISIONE: il sensore termico integrato adatta la carica alla temperatura ambiente, da -20 a 40 °C, per evitare la sovraccarica con il caldo e la carica insufficiente con il freddo.",
+      "RICARICA BATTERIE SCARICHE: riconosce e carica le batterie scese fino a 1 V; con la modalità forzata, da attivare manualmente, carica anche quelle completamente a terra, fino a 0 V.",
+      "MANTENITORE DI CARICA: controlla di continuo le batterie e le mantiene cariche senza rischio di sovraccarica, così può restare collegato a lungo, anche durante il rimessaggio invernale; antiscintilla e protetto dall’inversione di polarità."
+    ],
+    "priceHistory": [
+      {
+        "value": 114.17,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "model": "GENIUS2X2",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 3262,
+      "checkedAt": "2026-12-30T12:23:18.016Z"
     }
   },
   {
@@ -225,174 +393,6 @@
     ]
   },
   {
-    "asin": "B0828KQKBM",
-    "category": "mantenitori-carica",
-    "title": "NOCO GENIUS5 Caricabatterie Intelligente 5A 6/12V e Mantenitore di Carica | Batterie al piombo (AGM, gel, EFB) e al litio (LiFePO4). Desolfatatore automatico, compensazione termica. Per auto, moto ecc.",
-    "brand": "NOCO",
-    "price": {
-      "value": 76.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:51:30.820Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 6614,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/51VPVo5HL3L._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Facilità d'uso",
-        "Rapporto qualità-prezzo",
-        "Dimensioni"
-      ],
-      "mixed": [
-        "Affidabilità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "TUTTO IN UNO: caricabatterie intelligente da 5 A, mantenitore di carica e desolfatatore in un solo dispositivo compatto, resistente ad acqua e polvere (IP65); ricarica batterie fino a 120 Ah e mantiene cariche quelle di qualsiasi capacità.",
-      "PIOMBO E LITIO: per batterie al piombo da 6 V e 12 V (tradizionali, senza manutenzione, al calcio, gel, SLA, AGM ed EFB, comprese quelle start-stop), anche a ciclo profondo, e per batterie al litio LiFePO4.",
-      "RICARICA CON PRECISIONE: il sensore termico integrato adatta la carica alla temperatura ambiente, da -20 a 40 °C, per evitare la sovraccarica con il caldo e la carica insufficiente con il freddo.",
-      "RICARICA BATTERIE SCARICHE: riconosce e carica le batterie scese fino a 1 V; con la modalità forzata, da attivare manualmente, carica anche quelle completamente a terra, fino a 0 V.",
-      "MANTENITORE DI CARICA: controlla di continuo la batteria e la mantiene carica senza rischio di sovraccarica, così può restare collegato a lungo, anche durante il rimessaggio invernale; antiscintilla e protetto dall’inversione di polarità."
-    ],
-    "priceHistory": [
-      {
-        "value": 76.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "model": "GENIUS5EU",
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 6,
-      "salesRank": 102,
-      "checkedAt": "2026-12-30T11:51:30.820Z"
-    }
-  },
-  {
-    "asin": "B07KSFBMXF",
-    "category": "mantenitori-carica",
-    "title": "Dino KRAFTPAKET Caricabatterie Intelligente e Automatico da 4 A",
-    "brand": "Dino",
-    "price": {
-      "value": 30.01,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 4976,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/51d1JEMY4oL._SL500_.jpg",
-    "features": [
-      "Caricabatteria automatico per auto con tester per batterie e carica di mantenimento per tutti i tipi di batterie comuni: piombo-acido, WET, MF, GEL e AGM (1,2-120 Ah).",
-      "Tester della batteria: mostra la tensione della batteria dell'auto. Funziona con batterie da 12 V senza collegamento alla rete. Per le batterie da 6 V è necessaria una presa di corrente",
-      "Funzione MEMORY per una carica sicura dopo l'interruzione di corrente. Dopo una nuova alimentazione, il dispositivo si avvia automaticamente nell'ultimo programma utilizzato",
-      "Sei programmi: 7.2V-1A/7.4V-1A/14.4V-1A/14.7V-1A/14.4V-4A/14.7V-4A, anti-polarizzazione, senza scintille, protezione IP65 contro l'acqua",
-      "AVVOLGI DI CARICA: misura 1, 2-desolfatazione, 3 soft start, corrente costante 4-7, tensione costante, carica di mantenimento 9, analisi 10, manutenzione 11"
-    ],
-    "priceHistory": [
-      {
-        "value": 30.01,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 34.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
-  },
-  {
-    "asin": "B08F37P7H3",
-    "category": "mantenitori-carica",
-    "title": "NOCO GENIUS2X2 Caricabatterie 4A 6/12V a 2 Canali e Mantenitore di Carica | 2 A per canale. Batterie al piombo (AGM, gel, EFB) e litio (LiFePO4). Ricarica intelligente, desolfatatore. Auto, moto ecc.",
-    "brand": "NOCO",
-    "price": {
-      "value": 114.17,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:51:30.820Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 4594,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/51FEYvU5+aL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Praticità",
-        "Facilità d'uso",
-        "Adattabilità",
-        "Carica batterie"
-      ],
-      "mixed": [
-        "Funzionalità",
-        "Rapporto qualità-prezzo"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "DUE BATTERIE INSIEME: caricabatterie intelligente, mantenitore di carica e desolfatatore con 2 canali indipendenti da 2 A, per due batterie, anche di tipo o tensione diversi; ricarica batterie fino a 40 Ah e mantiene cariche quelle di qualsiasi capacità.",
-      "PIOMBO E LITIO: per batterie al piombo da 6 V e 12 V (tradizionali, senza manutenzione, al calcio, gel, SLA, VRLA, AGM ed EFB, comprese quelle start-stop), anche a ciclo profondo, e per batterie al litio LiFePO4.",
-      "RICARICA CON PRECISIONE: il sensore termico integrato adatta la carica alla temperatura ambiente, da -20 a 40 °C, per evitare la sovraccarica con il caldo e la carica insufficiente con il freddo.",
-      "RICARICA BATTERIE SCARICHE: riconosce e carica le batterie scese fino a 1 V; con la modalità forzata, da attivare manualmente, carica anche quelle completamente a terra, fino a 0 V.",
-      "MANTENITORE DI CARICA: controlla di continuo le batterie e le mantiene cariche senza rischio di sovraccarica, così può restare collegato a lungo, anche durante il rimessaggio invernale; antiscintilla e protetto dall’inversione di polarità."
-    ],
-    "priceHistory": [
-      {
-        "value": 114.17,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "model": "GENIUS2X2",
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 3,
-      "salesRank": 3262,
-      "checkedAt": "2026-12-30T11:51:30.820Z"
-    }
-  },
-  {
-    "asin": "B0828L4H1P",
-    "category": "mantenitori-carica",
-    "title": "NOCO GENIUS1 Caricabatterie Intelligente 1A 6/12V e Mantenitore di Carica | Batterie al piombo (AGM, gel, EFB) e al litio (LiFePO4). Desolfatatore automatico, compensazione termica. Per auto, moto ecc.",
-    "brand": "NOCO",
-    "model": "GENIUS1EU",
-    "image": "https://m.media-amazon.com/images/I/41lyjWECh8L._SL500_.jpg",
-    "price": {
-      "value": 39.49,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:51:30.820Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 4,
-      "salesRank": 32,
-      "checkedAt": "2026-12-30T11:51:30.820Z"
-    },
-    "features": [
-      "TUTTO IN UNO: caricabatterie intelligente da 1 A, mantenitore di carica e desolfatatore in un solo dispositivo compatto; ricarica batterie fino a 30 Ah e mantiene cariche quelle di qualsiasi capacità.",
-      "PIOMBO E LITIO: per batterie al piombo da 6 V e 12 V (tradizionali, senza manutenzione, al calcio, gel, SLA, AGM ed EFB, comprese quelle start-stop), anche a ciclo profondo, e per batterie al litio LiFePO4.",
-      "RICARICA CON PRECISIONE: il sensore termico integrato adatta la carica alla temperatura ambiente, da -20 a 40 °C, per evitare la sovraccarica con il caldo e la carica insufficiente con il freddo.",
-      "RICARICA BATTERIE SCARICHE: riconosce e carica le batterie scese fino a 1 V; con la modalità Force, da attivare manualmente, carica anche quelle completamente a terra, fino a 0 V.",
-      "MANTENITORE DI CARICA: controlla di continuo la batteria e la mantiene carica senza rischio di sovraccarica, così può restare collegato a lungo, anche durante il rimessaggio invernale; antiscintilla e protetto dall’inversione di polarità."
-    ]
-  },
-  {
     "asin": "B0DRVTWK54",
     "category": "mantenitori-carica",
     "title": "HAUSPROFI Caricabatterie per Auto e Moto 15A/8A 12V/24V, Mantenitore di Carica Intelligente con Desolfatazione, Ricarica a 9 Fasi e LCD Touchscreen, per Batterie al Piombo, AGM, EFB e LiFePO4",
@@ -401,14 +401,14 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:51:30.820Z",
+      "checkedAt": "2026-12-30T12:23:18.016Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 147,
-      "checkedAt": "2026-12-30T11:51:30.820Z"
+      "checkedAt": "2026-12-30T12:23:18.016Z"
     },
     "features": [
       "【AMPIA COMPATIBILITÀ】Un solo dispositivo per tutto il garage. Adatto a batterie da 12V (2 Ah–200 Ah) e 24V (2 Ah–100 Ah), è ampiamente compatibile con moto, auto, SUV, furgoni, macchine agricole, camper e barche. Supporta batterie al piombo (WET, MF, EFB, AGM, GEL) e batterie al litio LiFePO4 (con BMS integrato), soddisfacendo ogni esigenza di ricarica per tutti i mezzi di famiglia.",
@@ -427,14 +427,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:51:30.820Z",
+      "checkedAt": "2026-12-30T12:23:18.016Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 340,
-      "checkedAt": "2026-12-30T11:51:30.820Z"
+      "checkedAt": "2026-12-30T12:23:18.016Z"
     },
     "features": [
       "【AMPIA COMPATIBILITÀ】 Caricabatterie auto professionale: un solo caricabatterie per tutto il garage. Il microprocessore intelligente riconosce automaticamente se la batteria è a 12V o a 24V e gestisce batterie da 2 Ah fino a 300 Ah (12V) e da 2 Ah fino a 150 Ah (24V). Ideale per ricaricare in tutta sicurezza la batteria di auto, moto, camion, camper, trattori e veicoli agricoli.",
@@ -454,14 +454,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:51:30.820Z",
+      "checkedAt": "2026-12-30T12:23:18.016Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 1834,
-      "checkedAt": "2026-12-30T11:51:30.820Z"
+      "checkedAt": "2026-12-30T12:23:18.016Z"
     },
     "features": [
       "🔋【Compatibilità universale 6V/12V】Caricabatterie auto intelligente compatibile con batterie al piombo-acido (AGM, GEL, EFB, SLA, Flooded) e batterie LiFePO4 al litio. Ideale per auto, moto, scooter, camper e altri veicoli. Un unico dispositivo per tutte le esigenze di ricarica quotidiana.",

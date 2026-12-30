@@ -79,6 +79,96 @@
     ]
   },
   {
+    "asin": "B0GKP643Q4",
+    "category": "zaini-porta-pc",
+    "title": "KROSER Zaino per Laptop 15,6 Pollici Zaino Elegante per Computer",
+    "brand": "KROSER",
+    "price": {
+      "value": 41.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 25002,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41YfWlSryqL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Capienza",
+        "Comfort",
+        "Estetica",
+        "Versatilità"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Materiale: pelle PU / nylon, idrorepellente; dimensioni: 41,9 x 26,5 x 16,9 cm/16,9 x 11,2 x 7,5 pollici; peso 0,7 kg / 0,8 kg.",
+      "La porta USB integrata è comoda per ricaricare il telefono cellulare tramite il power bank collegato. (Power Bank NON È INCLUSO)",
+      "Spazio spazioso per il vostro laptop e tablet. Uno scomparto aperto e una tasca a rete offrono spazio perfetto per i vostri piccoli oggetti come carte di credito e chiavi. Scomparto con cerniera e tasche laterali tutte in un design semplice e pratico, i cinturini in pelle nera sono la scelta migliore della moda. Inoltre, la borsa è leggera e facile da trasportare.",
+      "Bordi rinforzati e telaio in acciaio dello scomparto principale mantengono la forma perfetta della borsa e sono durevoli nell'uso. Manici in pelle unici si adattano bene agli spallacci.",
+      "1 anno Mfg. La garanzia contro tutti i difetti prolunga la durata della borsa. Tutte le altre domande che potete liberare di contattarci, vi forniremo il miglior servizio per voi."
+    ],
+    "priceHistory": [
+      {
+        "value": 41.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
+    "asin": "B003OSUDOS",
+    "category": "zaini-porta-pc",
+    "title": "EASTPAK Out of Office Zaino 27L (44 x 29,5 x 22 cm)",
+    "brand": "EASTPAK",
+    "price": {
+      "value": 54.38,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 24780,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31gFHbsJS+L._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Capienza",
+        "Robustezza",
+        "Estetica",
+        "Comfort"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "DESIGN COMPATTO E CAPIENTE: Struttura compatta con grande capacità – ideale per libri, documenti A4 e oggetti quotidiani",
+      "SCOMPARTO LAPTOP IMBOTTITO: Tasca dedicata per laptop da 13–15” per una protezione pratica e un’organizzazione efficiente",
+      "RESISTENTE E DUREVOLE: Materiali robusti, cuciture rinforzate e zip affidabili per un utilizzo quotidiano a lungo termine",
+      "COMFORT TUTTO IL GIORNO: Spallacci regolabili imbottiti e schienale confortevole per un trasporto comodo anche a pieno carico",
+      "ZAINO VERSATILE PER OGNI GIORNO: Perfetto per scuola, lavoro, commuting e viaggio – design semplice e intramontabile"
+    ],
+    "priceHistory": [
+      {
+        "value": 54.38,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 67,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
+  },
+  {
     "asin": "B0BRXTXTHD",
     "category": "zaini-porta-pc",
     "title": "LOVEVOOK Zaino Donna Porta PC 15.6&17.3 Pollici, Impermeabile per Viaggio | Scuola, Università e Lavoro - Zainetto Computer Portatile",
@@ -86,7 +176,7 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
     "rating": {
@@ -113,7 +203,7 @@
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 56042,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     }
   },
   {
@@ -274,94 +364,30 @@
     ]
   },
   {
-    "asin": "B0GKP643Q4",
+    "asin": "B08PL64QLP",
     "category": "zaini-porta-pc",
-    "title": "KROSER Zaino per Laptop 15,6 Pollici Zaino Elegante per Computer",
-    "brand": "KROSER",
+    "title": "Zaino per computer portatile da donna, con tecnologia RFID, antifurto, per laptop da 15,6 pollici, ampia porta di ricarica USB, resistente all'acqua, durevole, per dottori, insegnanti, università,",
+    "brand": "FALANKO",
+    "model": "JK2008-pink",
+    "image": "https://m.media-amazon.com/images/I/51w9j1vs4VL._SL500_.jpg",
     "price": {
-      "value": 41.99,
+      "value": 93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
-    "rating": {
-      "average": 4.7,
-      "count": 25002,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41YfWlSryqL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Capienza",
-        "Comfort",
-        "Estetica",
-        "Versatilità"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     },
     "features": [
-      "Materiale: pelle PU / nylon, idrorepellente; dimensioni: 41,9 x 26,5 x 16,9 cm/16,9 x 11,2 x 7,5 pollici; peso 0,7 kg / 0,8 kg.",
-      "La porta USB integrata è comoda per ricaricare il telefono cellulare tramite il power bank collegato. (Power Bank NON È INCLUSO)",
-      "Spazio spazioso per il vostro laptop e tablet. Uno scomparto aperto e una tasca a rete offrono spazio perfetto per i vostri piccoli oggetti come carte di credito e chiavi. Scomparto con cerniera e tasche laterali tutte in un design semplice e pratico, i cinturini in pelle nera sono la scelta migliore della moda. Inoltre, la borsa è leggera e facile da trasportare.",
-      "Bordi rinforzati e telaio in acciaio dello scomparto principale mantengono la forma perfetta della borsa e sono durevoli nell'uso. Manici in pelle unici si adattano bene agli spallacci.",
-      "1 anno Mfg. La garanzia contro tutti i difetti prolunga la durata della borsa. Tutte le altre domande che potete liberare di contattarci, vi forniremo il miglior servizio per voi."
-    ],
-    "priceHistory": [
-      {
-        "value": 41.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
+      "Zaino grande da donna: 29 x 17,8 x 39,9 cm (lunghezza x larghezza x altezza), capacità: 20 l. Robusto tessuto impermeabile, robusta cerniera in metallo. Design da viaggio per lavoro, può ospitare tutto ciò di cui hai bisogno, zaino per laptop da donna di colore rosa, zaino per studenti universitari per ragazze, zaino convertibile, borsa per libri da donna, zaino per laptop da lavoro, ecc. I grandi zaini per compleanni e vacanze",
+      "Zaino multifunzione da donna: 2 tasche anteriori, 4 piccole tasche interne, 2 tasche esterne, 1 tasca principale, 1 scomparto per laptop imbottito per laptop da 15,6 pollici, 1 tasca per iPad, 1 tasca interna con cerniera, spazioso zaino con cerniera antifurto sul retro e telaio in acciaio dello scomparto principale mantiene la bella forma della borsa e robusto di utilizzo. Zaino per computer da donna con pannello posteriore imbottito e tracolla per un trasporto confortevole; e spallacci regolabili, offrono comfort di trasporto",
+      "Ampio design aperto: lo zaino per laptop da donna può accedere facilmente all'apertura della borsa medica, questo zaino da donna per laptop ha una struttura rettangolare per mantenere il supporto grande, fornendo un accesso visibile e facile agli oggetti nella parte inferiore. Niente più scavi. Può essere largo 19,8 cm di larghezza. Bordi rinforzati e telaio in acciaio dello scomparto principale mantengono la forma della borsa",
+      "Zaino per laptop con design porta USB: lo zaino da lavoro da donna con cavo di ricarica USB integrato e tasca interna per power bank, grande comodità per caricare i tuoi dispositivi elettronici tramite il collegamento del tuo power bank. Offre un facile accesso per caricare il telefono quando si trasporta uno zaino sulla strada (POWER BANK non è incluso)",
+      "Blocco RFID per proteggere le tue informazioni: la tasca frontale dello zaino per laptop da 15,6 pollici da donna con tecnologia avanzata di sicurezza RFID, compositi metallici unici, progettati specificamente per bloccare segnali RFID fino a 13,56 MHz o superiore, e proteggere le tue preziose informazioni come passaporto, carte di credito, carte di debito e bancomat, patenti di guida, carte di transito da scansioni non autorizzate"
     ]
-  },
-  {
-    "asin": "B003OSUDOS",
-    "category": "zaini-porta-pc",
-    "title": "EASTPAK Out of Office Zaino 27L (44 x 29,5 x 22 cm)",
-    "brand": "EASTPAK",
-    "price": {
-      "value": 54.38,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.7,
-      "count": 24780,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31gFHbsJS+L._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Capienza",
-        "Robustezza",
-        "Estetica",
-        "Comfort"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "DESIGN COMPATTO E CAPIENTE: Struttura compatta con grande capacità – ideale per libri, documenti A4 e oggetti quotidiani",
-      "SCOMPARTO LAPTOP IMBOTTITO: Tasca dedicata per laptop da 13–15” per una protezione pratica e un’organizzazione efficiente",
-      "RESISTENTE E DUREVOLE: Materiali robusti, cuciture rinforzate e zip affidabili per un utilizzo quotidiano a lungo termine",
-      "COMFORT TUTTO IL GIORNO: Spallacci regolabili imbottiti e schienale confortevole per un trasporto comodo anche a pieno carico",
-      "ZAINO VERSATILE PER OGNI GIORNO: Perfetto per scuola, lavoro, commuting e viaggio – design semplice e intramontabile"
-    ],
-    "priceHistory": [
-      {
-        "value": 54.38,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 67,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
   },
   {
     "asin": "B0H5R17L2Q",
@@ -372,14 +398,14 @@
     "price": {
       "value": 41.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 38446,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     },
     "features": [
       "Notebook fino a 15,6 pollici: 31 x 43 x 16,5 cm (L x A x P), scomparto imbottito dedicato e spazio per una cartellina A4 nella tasca principale con zip - per ufficio, università e spostamenti quotidiani.",
@@ -387,32 +413,6 @@
       "19 scomparti: tasca frontale con zip, tasca antifurto sul retro, fascia per il trolley, divisori interni - ogni cosa al suo posto, senza più cercare.",
       "Schienale traspirante e doppia fibbia pettorale: l'imbottitura a rete areata e i due ganci sulle spalline distribuiscono il peso - tutta la giornata senza segni sulle spalle.",
       "Tessuto antipioggia e nappe intrecciate: la trama fine si pulisce con una spugna; i cursori con nappe intrecciate a mano definiscono il look."
-    ]
-  },
-  {
-    "asin": "B08PL64QLP",
-    "category": "zaini-porta-pc",
-    "title": "Zaino per computer portatile da donna, con tecnologia RFID, antifurto, per laptop da 15,6 pollici, ampia porta di ricarica USB, resistente all'acqua, durevole, per dottori, insegnanti, università,",
-    "brand": "FALANKO",
-    "model": "JK2008-pink",
-    "image": "https://m.media-amazon.com/images/I/51w9j1vs4VL._SL500_.jpg",
-    "price": {
-      "value": 93,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
-    },
-    "features": [
-      "Zaino grande da donna: 29 x 17,8 x 39,9 cm (lunghezza x larghezza x altezza), capacità: 20 l. Robusto tessuto impermeabile, robusta cerniera in metallo. Design da viaggio per lavoro, può ospitare tutto ciò di cui hai bisogno, zaino per laptop da donna di colore rosa, zaino per studenti universitari per ragazze, zaino convertibile, borsa per libri da donna, zaino per laptop da lavoro, ecc. I grandi zaini per compleanni e vacanze",
-      "Zaino multifunzione da donna: 2 tasche anteriori, 4 piccole tasche interne, 2 tasche esterne, 1 tasca principale, 1 scomparto per laptop imbottito per laptop da 15,6 pollici, 1 tasca per iPad, 1 tasca interna con cerniera, spazioso zaino con cerniera antifurto sul retro e telaio in acciaio dello scomparto principale mantiene la bella forma della borsa e robusto di utilizzo. Zaino per computer da donna con pannello posteriore imbottito e tracolla per un trasporto confortevole; e spallacci regolabili, offrono comfort di trasporto",
-      "Ampio design aperto: lo zaino per laptop da donna può accedere facilmente all'apertura della borsa medica, questo zaino da donna per laptop ha una struttura rettangolare per mantenere il supporto grande, fornendo un accesso visibile e facile agli oggetti nella parte inferiore. Niente più scavi. Può essere largo 19,8 cm di larghezza. Bordi rinforzati e telaio in acciaio dello scomparto principale mantengono la forma della borsa",
-      "Zaino per laptop con design porta USB: lo zaino da lavoro da donna con cavo di ricarica USB integrato e tasca interna per power bank, grande comodità per caricare i tuoi dispositivi elettronici tramite il collegamento del tuo power bank. Offre un facile accesso per caricare il telefono quando si trasporta uno zaino sulla strada (POWER BANK non è incluso)",
-      "Blocco RFID per proteggere le tue informazioni: la tasca frontale dello zaino per laptop da 15,6 pollici da donna con tecnologia avanzata di sicurezza RFID, compositi metallici unici, progettati specificamente per bloccare segnali RFID fino a 13,56 MHz o superiore, e proteggere le tue preziose informazioni come passaporto, carte di credito, carte di debito e bancomat, patenti di guida, carte di transito da scansioni non autorizzate"
     ]
   },
   {
@@ -425,14 +425,14 @@
     "price": {
       "value": 40.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 80240,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     },
     "features": [
       "Materiale di alta qualità: lo zaino per laptop è realizzato in tessuto di tela ecologica in poliestere con una nuova funzione idrorepellente. Dimensioni esterne: 43,2 x 31,2 x 19,3 cm. Peso dell'articolo: 0,56 kg.",
@@ -452,13 +452,13 @@
     "price": {
       "value": 63.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     },
     "features": [
       "Zaino da lavoro di grande capacità: questo zaino per laptop è progettato con 18 tasche. Lo scomparto principale riempie i tuoi grandi oggetti che contengono cartelle A4, libri di testo, vestiti, accessori per infermieri, ecc. Due scomparti separati imbottiti per il tuo laptop da 17,3\". Tasche frontali per piccoli oggetti quotidiani come cellulare e chiavi. Mantieni tutto organizzato e facilmente accessibile.",
@@ -477,14 +477,14 @@
     "price": {
       "value": 32.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 1094,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     },
     "features": [
       "❤️【Tessuto anti-splash】 Questo meraviglioso zaino è stato realizzato di Membrana in Pelle PU di alta qualità: materiale impermeabile, resistente agli schizzi d'acqua, molto resistente all'abrasione ed antigraffio. Le sue cerniere sono lisce e scorrevoli, le cuciture sono precise e rinforzate per una maggiore durata. Può essere utilizzato come bagaglio a mano perché dotato di 2 maniglie robuste, ed un cinturino sullo schienale che ti permette di fissare lo zaino su un trolley.",
@@ -504,14 +504,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 1290,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     },
     "features": [
       "Anti-furto e Sicuro: Proteggi i tuoi beni con fiducia! Questo zaino antifurto è dotato di un lucchetto antifurto sullo scomparto principale, garantendo la sicurezza dei tuoi effetti personali. Perfetto sia per pendolari che per viaggiatori, il lucchetto scoraggia i furti",
@@ -531,14 +531,14 @@
     "price": {
       "value": 30.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 1955,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     },
     "features": [
       "【TESSUTO IMPERMEABILE】: Questo zaino Ultra-sottile è stato realizzato in Membrana PU impermeabile, che è molto resistente all'abrasione ed antigraffio. Le sue cerniere sono lisce e scorrevoli, le cuciture sono precise e rinforzate per una maggiore durata. Sullo schienale è dotato di una fascia che ti permette di fissare lo zaino sul trolley, quindi è perfetto come bagaglio a mano in viaggio, ideale anche a scuola, al lavoro, all’attività all’aperto oppure ovunque tu sia!",
@@ -558,14 +558,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 695,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     },
     "features": [
       "✔ Materiale durevole: Dimensioni: 48x35x20cm. il nostro elegante zaino per laptop da 17,3 pollici è realizzato in tessuto impermeabile di alta qualità; si adatta a laptop fino a 17,3 pollici (non sono raccomandati alcuni laptop spessi da 17 a 17,3 pollici). Peso: 1,1 kg.",
@@ -584,14 +584,14 @@
     "price": {
       "value": 26.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 1827,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     },
     "features": [
       "❤️ 【Qualità premium】 Questo fantastico zaino è stato realizzato in tessuto Oxford di ottima qualità, molto resistente all'abrasione ed antigraffio, con cerniere lisce molto scorrevoli, e cuciture rinforzate per una maggiore durata. Tutto è rifinito nei minimi dettagli. E' adatto ai pc portatili fino ai 15.6\" pollici. Può essere utilizzato come bagaglio a mano perché è dotato di un cinturino sullo schienale che ti permette di fissarlo sul trolley.",
@@ -611,14 +611,14 @@
     "price": {
       "value": 88.25,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:39.055Z",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 2165,
-      "checkedAt": "2026-12-30T11:54:39.055Z"
+      "checkedAt": "2026-12-30T12:26:44.588Z"
     },
     "features": [
       "Prodotto realizzato in materiale con struttura robusta",
@@ -626,6 +626,32 @@
       "All’esterno è dotato di porta usb integrata, porta bottiglia, Smart Sleeve, maniglie e spallacci imbottiti",
       "Interno con oranizzazione business, comparto per laptop e tablet, una tasca per powerbank, portapenne amovibile",
       "Sistema di gestione dei cavi Easy Pass"
+    ]
+  },
+  {
+    "asin": "B0B2RC7F6M",
+    "category": "zaini-porta-pc",
+    "title": "PUSLOM Zaino Uomo Grande 55L Zaino per PC Portatile 18.4 Pollici | Zaino Porta PC con Caricatore USB Zaino Lavoro Uomo Impermeabile Zaini per PC Portatili per Viaggio Ufficio Scuola, Nero",
+    "brand": "PUSLOM",
+    "image": "https://m.media-amazon.com/images/I/41-xJpzWiZL._SL500_.jpg",
+    "price": {
+      "value": 27.35,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:26:44.588Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 2152,
+      "checkedAt": "2026-12-30T12:26:44.588Z"
+    },
+    "features": [
+      "SUPER GRANDE CAPACITÀ E TASCHE MULTI - Lo zaino di grandi dimensioni possiede oltre 20 tasche indipendenti per ampio stoccaggio e organizzazione per piccoli articoli.3 Compartimento principale, 1 tasca separata del vagone per laptop imbottito, 1 tasca anteriore con zip. Compartment netto Montare i tuoi accessori per laptop, materiali scolastici.9 tasche interne per chiavi, penna o piccoli articoli. Con il design per cordini sulla tracolla, gli occhiali da sole sono facilmente da appendere.",
+      "TSA APPROVATO E MULTIUSO - Comodo al Checkpoint, lo zaino da viaggio può essere aperto liberamente di 90-180 gradi per passare rapidamente attraverso la sicurezza dell'aeroporto e mantenere gli oggetti in ordine, progettato esclusivamente per i viaggi in aereo. Il grande zaino è perfetto per attività indoor/outdoor. Servito come una grande borsa per laptop, un grande zaino da scuola per ragazzi adolescenti, un grande zaino da lavoro, una borsa da lavoro.",
+      "GRANDI DIMENSIONI E ADATTO PER MULTI LAPTOP -3 Multi compartimenti principali spaziosi danno un'eccellente protezione per un laptop 18,4 e tablet. Dimensioni esterne dello zaino nero: 21,3*16,1*10,6 (pollici) .Capacità: 55l.FITS la maggior parte 19,18,4,18, 17,3,17,15,6,15 pollici di laptop. Il compartimento per laptop è abbastanza grande per contenere il laptop da gioco.",
+      "USB CHARGING PORT DESIGN E ANTIFURTO E LUCE NOTTURNA RIFLETTENTE - Lo zaino per laptop di ricarica USB con cavo di ricarica integrato offre un modo conveniente per caricare il tuo telefono e altri dispositivi elettronici durante la cammina Thieves.night Light riflettente Design sul davanti e la spalla per farti notare al buio. Questo grande zaino perfetto per il lavoro / viaggio in aereo / viaggio d'affari / campeggio escursionistico / viaggio durante la notte.",
+      "DUREVOLE E ROBUSTO E CONFORTEVOLE - Questo zaino per laptop da 18,4 pollici è realizzato con materiale in poliestere ad alta densità, leggero e resistente, senza odore, resistente all'acqua con cerniere impermeabili. Le imbottitura a spugna ventilata multi-pannello spessa e morbida ti danno il massimo supporto alla schiena. Spallacci traspiranti e regolabili in modo mobile e allentati allentano lo stress delle spalle. Una maniglia robusta con schiuma imbottita per lungo tempo."
     ]
   },
   {

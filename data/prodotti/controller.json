@@ -1,5 +1,54 @@
 [
   {
+    "asin": "B0F2NCQYTX",
+    "category": "controller",
+    "title": "Xbox Controller Wireless – Robot White Series X|S, One, PC, TV, dispositivi mobili e altro",
+    "brand": "Xbox",
+    "image": "https://m.media-amazon.com/images/I/31qD8jTno4L._SL500_.jpg",
+    "price": {
+      "value": 57.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 4,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    },
+    "features": [
+      "Associa più dispositivi, come console, PC e dispositivi mobili, gioca e passa rapidamente dall'uno all'altro."
+    ]
+  },
+  {
+    "asin": "B0DHRWNMV2",
+    "category": "controller",
+    "title": "ECHTPower Controller per Switch/Switch 2 2025, con Hall Grilletti Lineari, 1000mAh Batteria, Rimappatura dei Tasti ABXY, Giroscopico, Turbo, Vibrazione, Controller Wireless PRO per NS/PC/Android/iOS",
+    "brand": "ECHTPower",
+    "model": "SP06BK",
+    "image": "https://m.media-amazon.com/images/I/31bPLbi5h2L._SL500_.jpg",
+    "price": {
+      "value": 29.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 28,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    },
+    "features": [
+      "【MANETTE SWITCH PRO MIGLIORATO】: Vuoi acquistare un controller switch e usarlo anche su dispositivi PC? Scegli ECHTPower controller switch wireless, che non è solo compatibile con la console Switch/OLED/Lite, ma che può anche connettersi ai dispositivi PC (Connessione cablata o Connessione Bluetooth) e sistemi Android e IOS, è un potente controller switch/PC wireless",
+      "【NUOVO DESIGN LED LUCI】 I joystick e il D-pad del controller pro switch sono circondati da luci sorprendenti, 9 colori con 5 modalità, puoi scegliere i colori e le modalità in base alle tue preferenze, le luci cool ti daranno un'esperienza diversa e ti immergeranno nel magico mondo dei giochi. ECHTPower nuovo controller switch led è anche un ottimo regalo di compleanno o di Natale per la famiglia e gli amici",
+      "【HALL DECENSIONATORE E JOBSTICK DI PRECISIONE】: Il controller wireless ECHTPower switch è dotato del trigger a hall effetto, che è guidato dalla tecnologia di induzione elettromagnetica per un trigger più sensibile e una lunga durata. I joystick ad alta precisione rispondono rapidamente e senza derivare nei giochi. Che ti piacciano i giochi di avventura o i giochi di combattimento, questo switch controller wireless soddisferà le tue esigenze",
+      "【FUNZIONE TURBO】 Il controller switch pro ECHTPower supporta la funzione Turbo Auto/Manuale, che consente di premere un pulsante continuamente senza interruzioni, che allevia l'affaticamento delle dita e ti consente di vincere i giochi più facilmente. Ideale per giochi NS come \"Super Mario Bros. Wonder\", \"Zelda Tears of the Kindom\", \"Hogwarts Legacy\", \"Minecraft\", \"Mario Kart\"etc",
+      "【ALTA CAPACITÀ DELLA BATTERIA E FUNZIONI DI PROGRAMMAZIONE】: Il controller switch pro ECHTPower è dotato di una batteria ad alta capacità da 1000 mAh, due volte la capacità di una normale batteria del controller e offre un'autonomia di 18 ore con una carica completamente 3 ore. Sul retro del controller switch, ci sono 2 pulsanti personalizzati, puoi abbinare a un pulsante o una combinazione di pulsanti secondo le tue esigenze, per combo in un tocco nei giochi intensi"
+    ]
+  },
+  {
     "asin": "B01N4ND1T2",
     "category": "controller",
     "title": "Nintendo Switch: Pro Controller, Nero",
@@ -43,57 +92,110 @@
     ]
   },
   {
-    "asin": "B0F3JR79YY",
+    "asin": "B0CQKLDWY8",
     "category": "controller",
-    "title": "Nintendo Switch 2 Pro Controller ​",
-    "brand": "Nintendo",
+    "title": "Sony Official PlayStation 5 - DualSense Wireless Controller - Gray Camouflage - US/LATAM (PS5)",
+    "brand": "Playstation",
+    "model": "CFI-ZCT1W",
+    "image": "https://m.media-amazon.com/images/I/31ncKhYIlvL._SL500_.jpg",
     "price": {
-      "value": 74.9,
+      "value": 96.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
-    "rating": {
-      "average": 4.8,
-      "count": 3592,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/314IRx0UI2L._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Comfort",
-        "Sensibilità dei tasti"
-      ],
-      "mixed": [
-        "Costo"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Integra un pulsante C, per avviare GameChat",
-      "Sul retro ci sono i nuovi pulsanti GL & GR, che è possibile assegnare a pulsanti già esistenti",
-      "Include anche una presa audio"
-    ],
-    "priceHistory": [
-      {
-        "value": 74.9,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 89.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    },
-    "model": "10015392",
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 3,
-      "salesRank": 32,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    }
+      "reviewSortRank": 2,
+      "salesRank": 2371,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    },
+    "features": [
+      "Dai vita ai mondi di gioco - Senti le tue azioni di gioco e l'ambiente simulati attraverso feedback tattili*. Prova forza e tensione variabili a portata di mano con trigger adattivi*",
+      "Trova la tua voce, condividi la tua passione - Chatta online attraverso il microfono integrato. Collegare un auricolare direttamente tramite il jack da 3,5 mm. Registra e trasmetti i tuoi momenti epici di gioco con il pulsante Crea",
+      "Un'icona di gioco nelle tue mani - Goditi un design comodo e evoluto con un layout iconico e bastoncini migliorati. Ascolta effetti sonori ad alta fedeltà** attraverso l'altoparlante integrato nei giochi supportati"
+    ]
+  },
+  {
+    "asin": "B0D8LJWZPB",
+    "category": "controller",
+    "title": "Controller Luna wireless",
+    "brand": "Amazon",
+    "model": "T28B69",
+    "image": "https://m.media-amazon.com/images/I/518MvsV4nWL._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 13,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    },
+    "features": [
+      "PROGETTATO PER AMAZON LUNA: il controller Luna offre la migliore esperienza di gioco su Luna, il servizio di cloud gaming di Amazon.",
+      "FUNZIONA CON MOLTI DISPOSITIVI: compatibile con PC Windows, Mac, Fire TV, tablet Fire, iPhone, iPad, Chromebook, dispositivi Android, Smart TV Samsung e LG (solo dispositivi compatibili).",
+      "PASSAGGIO SEMPLICE DA UNO SCHERMO ALL’ALTRO: quando giochi su Luna, puoi mettere in pausa il gioco su uno schermo e riprenderlo direttamente su un altro.",
+      "CONNESSIONE TRAMITE WI-FI: si collega direttamente ai server di gioco di Amazon con la tecnologia Cloud Direct, per un'esperienza di gioco a bassa latenza.",
+      "CONNESSIONE TRAMITE BLUETOOTH: utilizza il controller Luna come controller di gioco per qualsiasi dispositivo Bluetooth compatibile."
+    ]
+  },
+  {
+    "asin": "B0FRFTJKV8",
+    "category": "controller",
+    "title": "EasySMX X05PRO Controller Wireless PC con Tasti Quiet, Trigger 2 Livelli, Joystick Hall, 2 Pulsanti Programmabili, Batteria 1000mAh, Compatibile PC Windows/Switch/Android/iOS-Nero",
+    "brand": "EasySMX",
+    "model": "X05PRO",
+    "image": "https://m.media-amazon.com/images/I/419LNCXYObL._SL500_.jpg",
+    "price": {
+      "value": 27.69,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 87,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    },
+    "features": [
+      "LEISE TASTEN: X05PRO Wireless Controller PC è dotato di ammortizzatori in silicone per un gioco silenzioso. Ideale per sessioni notturne senza disturbare familiari, coinquilini o vicini.",
+      "ZWEI STUFIGE TRIGGER: Blocco grilletti regolabile per corsa lunga o corta, con 4 motori vibrazione. Perfetto per utenti controller PC che cercano un'esperienza racing o FPS immersiva.",
+      "PROGRAMMIERBARE TASTEN: Due tasti configurabili sulla parte superiore, prevengono azioni involontarie.",
+      "1000HZ-ABFRAGEFREQUENZ: Modalità cablata e 2.4G wireless supportano polling 1000Hz, mentre la modalità Bluetooth offre 125Hz per gaming mobile o rilassato.",
+      "HALL EFFECT JOYSTICKS: Sensori avanzati 11-bit per precisione senza drift e lunga durata."
+    ]
+  },
+  {
+    "asin": "B0FND1XM3Q",
+    "category": "controller",
+    "title": "Controller per PC/ Switch, con Base di Ricarica, 1000Hz Polling Rate, Hall Joystick, 3 Modalità - 2.4GHz/BT/Cavo, Batteria 800mAh, Turbo, Vibrazione, Controller Gaming per PC/NS/Switch 2/iOS/Android",
+    "brand": "ECHTPower",
+    "model": "EP01BK",
+    "image": "https://m.media-amazon.com/images/I/312OKVSK6oL._SL500_.jpg",
+    "price": {
+      "value": 32.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 55,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    },
+    "features": [
+      "【Base di Ricarica Rapida ed Esclusiva】Appoggialo e si ricaricherà. Un ciclo di ricarica completo richiede solo 2-3 ore per fino a 15 ore di gioco. Questa base non solo ricarica in modo efficiente, ma funge anche da elegante supporto, mantenendo tutto in ordine. Design senza cavi per una scrivania pulita e moderna.",
+      "【Design Compatto con Dongle USB Nascosto】Il prodotto include un ricevitore USB che ti permette di godere di una connessione stabile e veloce quando il controller per PC è collegato al computer. NOTA: La porta USB è elegantemente nascosta all'interno della base, garantendo una conservazione sicura per non perderlo.",
+      "【Connettività Totale 3 in 1】Il controller PC wireless offre 3 modalità di connessione: 2.4G USB, Bluetooth o cavo. Connettiti all'istante a Switch, Switch 2, iOS e Android via Bluetooth o cavo. Sul retro del controller gaming c'è un pulsante per cambiare modalità, permettendoti di passare da una piattaforma all'altra senza limiti e giocare dove vuoi.",
+      "【Joystick Hall: Precisione Senza Drift】Grazie alla tecnologia a effetto Hall nei joystick, dimentica per sempre il problema della deriva (drift). Goditi movimenti fluidi e precisi, ideali per sparatutto e giochi di guida dove ogni millimetro fa la differenza.",
+      "【Prestazioni da E-Sports 1000Hz】 Frequenza di polling di 1000Hz in modalità 2.4G/cavo. Registra ogni comando all'istante per darti il vantaggio competitivo di cui hai bisogno."
+    ]
   },
   {
     "asin": "B01MRUUSPR",
@@ -140,6 +242,162 @@
     ]
   },
   {
+    "asin": "B0F3VTFD6J",
+    "category": "controller",
+    "title": "Controller Nintendo Switch 2 Pro",
+    "brand": "Nintendo",
+    "model": "BEEAFSSKA",
+    "image": "https://m.media-amazon.com/images/I/31taAknJsbL._SL500_.jpg",
+    "price": {
+      "value": 194.5,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    },
+    "features": [
+      "HD Rumble 2",
+      "Controlli di movimento",
+      "Funzionalità amiibo integrata*",
+      "Pulsante Cattura",
+      "Pulsante C per GameChat**"
+    ]
+  },
+  {
+    "asin": "B0FNR27TBT",
+    "category": "controller",
+    "title": "LATEC Controller per PS4 con Bluetooth, Controller Wireless PS4 con 2 Pulsanti Macro Programmabili, Sensore Giroscopico a 6 Assi, Doppia Vibrazione, Touchpad, Nero",
+    "brand": "LATEC",
+    "model": "T29",
+    "image": "https://m.media-amazon.com/images/I/41g+rpxqtsL._SL500_.jpg",
+    "price": {
+      "value": 28.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 43,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    },
+    "features": [
+      "Controller wireless progettato specificamente per PS4/Pro/PS4 Slim, che offre un'eccellente compatibilità e una comoda connettività. Dotato di funzionalità Bluetooth, garantisce connessioni senza ritardi e interruzioni per un'esperienza di gioco coinvolgente",
+      "Dotato di due pulsanti macro programmabili sul retro, consente di mappare combinazioni di abilità complesse su un singolo tasto. Ciò consente l'esecuzione con un solo tocco di abilità complesse, migliorando notevolmente la praticità operativa",
+      "Il controller incorpora un sensore giroscopico a sei assi, che consente una rotazione intuitiva per un controllo migliorato. Il suo design ergonomico garantisce una presa confortevole, completata da superfici antiscivolo per prevenire l'affaticamento durante le sessioni di gioco prolungate",
+      "Dotato di una funzione Turbo, premendo il pulsante dedicato si ottengono raffiche di fuoco rapido negli sparatutto. In combinazione con il feedback tattile a doppio motore, questa funzione amplifica l'immersione e approfondisce l'esperienza di gioco",
+      "Il controller ospita una batteria ad alta capacità da 800 mAh, che garantisce fino a 8 ore di utilizzo continuo con una carica completa. Non dovrete preoccuparvi della durata della batteria"
+    ]
+  },
+  {
+    "asin": "B0HF4RXYX2",
+    "category": "controller",
+    "title": "GameSir G8 SE Controller Gaming Mobile Cablato USB-C - Bianco | Design leggero, stick e grilletti a effetto Hall, ricarica pass-through e jack audio da 3,5 mm",
+    "brand": "GameSir",
+    "image": "https://m.media-amazon.com/images/I/21cBoCwhw7L._SL500_.jpg",
+    "price": {
+      "value": 74.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 85861,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    },
+    "features": [
+      "Adattabilità universale e porta USB-C mobile: Grazie al connettore USB-C mobile, G8 SE supporta smartphone con una lunghezza compresa tra 92 e 172 mm. Il design ottimizzato lascia spazio anche ai moduli fotocamera più grandi, garantendo una connessione semplice e una presa sicura.",
+      "Stick e grilletti a effetto Hall: Gli stick e i grilletti a effetto Hall di G8 SE offrono un controllo preciso e fluido, maggiore durata e protezione dal drift degli stick per un'esperienza di gioco mobile reattiva.",
+      "Ricarica pass-through e jack audio da 3,5 mm: Continua a giocare mentre ricarichi lo smartphone grazie alla ricarica pass-through. Collega le tue cuffie al jack audio integrato da 3,5 mm per un'esperienza di gioco coinvolgente con latenza audio ultra-ridotta.",
+      "Vibrazione immersiva e pulsanti resistenti: I due motori di vibrazione offrono un feedback aptico realistico per un'esperienza di gioco ancora più coinvolgente. I pulsanti ABXY a membrana ammortizzati e il D-pad garantiscono un feedback confortevole e una durata fino a 2 milioni di pressioni.",
+      "Personalizza la tua esperienza di gioco: Imposta il Turbo per i pulsanti A/B/X/Y/LB/RB/LT/RT e rimappa i due pulsanti posteriori facilmente accessibili. Con l'app GameSir puoi aggiornare il firmware, regolare le zone morte di stick e grilletti, personalizzare l'intensità della vibrazione e testare i pulsanti."
+    ]
+  },
+  {
+    "asin": "B0F3JR79YY",
+    "category": "controller",
+    "title": "Nintendo Switch 2 Pro Controller ​",
+    "brand": "Nintendo",
+    "price": {
+      "value": 74.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.8,
+      "count": 3592,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/314IRx0UI2L._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Comfort",
+        "Sensibilità dei tasti"
+      ],
+      "mixed": [
+        "Costo"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Integra un pulsante C, per avviare GameChat",
+      "Sul retro ci sono i nuovi pulsanti GL & GR, che è possibile assegnare a pulsanti già esistenti",
+      "Include anche una presa audio"
+    ],
+    "priceHistory": [
+      {
+        "value": 74.9,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 89.99,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "10015392",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 32,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    }
+  },
+  {
+    "asin": "B0BZTFWHV9",
+    "category": "controller",
+    "title": "Nintendo Switch Pro Controller - The Legend of Zelda: Tears of the Kingdom Edition",
+    "brand": "Nintendo",
+    "model": "10013369",
+    "image": "https://m.media-amazon.com/images/I/41k-X1uxMiL._SL500_.jpg",
+    "price": {
+      "value": 172.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 22227,
+      "checkedAt": "2026-12-30T12:27:09.131Z"
+    },
+    "features": [
+      "Take your game sessions up a notch with the Pro Controller for Nintendo Switch",
+      "Includes motion controls, HD rumble, built-in amiibo functionality, and more"
+    ]
+  },
+  {
     "asin": "B0F3JM95S4",
     "category": "controller",
     "title": "Set da due Controller Joy-Con Rosso-Blu per Nintendo Switch 2",
@@ -148,7 +406,7 @@
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "rating": {
@@ -191,239 +449,8 @@
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 19,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     }
-  },
-  {
-    "asin": "B0HF4RXYX2",
-    "category": "controller",
-    "title": "GameSir G8 SE Controller Gaming Mobile Cablato USB-C - Bianco | Design leggero, stick e grilletti a effetto Hall, ricarica pass-through e jack audio da 3,5 mm",
-    "brand": "GameSir",
-    "image": "https://m.media-amazon.com/images/I/21cBoCwhw7L._SL500_.jpg",
-    "price": {
-      "value": 74.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 1,
-      "salesRank": 85861,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    },
-    "features": [
-      "Adattabilità universale e porta USB-C mobile: Grazie al connettore USB-C mobile, G8 SE supporta smartphone con una lunghezza compresa tra 92 e 172 mm. Il design ottimizzato lascia spazio anche ai moduli fotocamera più grandi, garantendo una connessione semplice e una presa sicura.",
-      "Stick e grilletti a effetto Hall: Gli stick e i grilletti a effetto Hall di G8 SE offrono un controllo preciso e fluido, maggiore durata e protezione dal drift degli stick per un'esperienza di gioco mobile reattiva.",
-      "Ricarica pass-through e jack audio da 3,5 mm: Continua a giocare mentre ricarichi lo smartphone grazie alla ricarica pass-through. Collega le tue cuffie al jack audio integrato da 3,5 mm per un'esperienza di gioco coinvolgente con latenza audio ultra-ridotta.",
-      "Vibrazione immersiva e pulsanti resistenti: I due motori di vibrazione offrono un feedback aptico realistico per un'esperienza di gioco ancora più coinvolgente. I pulsanti ABXY a membrana ammortizzati e il D-pad garantiscono un feedback confortevole e una durata fino a 2 milioni di pressioni.",
-      "Personalizza la tua esperienza di gioco: Imposta il Turbo per i pulsanti A/B/X/Y/LB/RB/LT/RT e rimappa i due pulsanti posteriori facilmente accessibili. Con l'app GameSir puoi aggiornare il firmware, regolare le zone morte di stick e grilletti, personalizzare l'intensità della vibrazione e testare i pulsanti."
-    ]
-  },
-  {
-    "asin": "B0CQKLDWY8",
-    "category": "controller",
-    "title": "Sony Official PlayStation 5 - DualSense Wireless Controller - Gray Camouflage - US/LATAM (PS5)",
-    "brand": "Playstation",
-    "model": "CFI-ZCT1W",
-    "image": "https://m.media-amazon.com/images/I/31ncKhYIlvL._SL500_.jpg",
-    "price": {
-      "value": 96.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 2371,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    },
-    "features": [
-      "Dai vita ai mondi di gioco - Senti le tue azioni di gioco e l'ambiente simulati attraverso feedback tattili*. Prova forza e tensione variabili a portata di mano con trigger adattivi*",
-      "Trova la tua voce, condividi la tua passione - Chatta online attraverso il microfono integrato. Collegare un auricolare direttamente tramite il jack da 3,5 mm. Registra e trasmetti i tuoi momenti epici di gioco con il pulsante Crea",
-      "Un'icona di gioco nelle tue mani - Goditi un design comodo e evoluto con un layout iconico e bastoncini migliorati. Ascolta effetti sonori ad alta fedeltà** attraverso l'altoparlante integrato nei giochi supportati"
-    ]
-  },
-  {
-    "asin": "B0F3VTFD6J",
-    "category": "controller",
-    "title": "Controller Nintendo Switch 2 Pro",
-    "brand": "Nintendo",
-    "model": "BEEAFSSKA",
-    "image": "https://m.media-amazon.com/images/I/31taAknJsbL._SL500_.jpg",
-    "price": {
-      "value": 194.5,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    },
-    "features": [
-      "HD Rumble 2",
-      "Controlli di movimento",
-      "Funzionalità amiibo integrata*",
-      "Pulsante Cattura",
-      "Pulsante C per GameChat**"
-    ]
-  },
-  {
-    "asin": "B0BZTFWHV9",
-    "category": "controller",
-    "title": "Nintendo Switch Pro Controller - The Legend of Zelda: Tears of the Kingdom Edition",
-    "brand": "Nintendo",
-    "model": "10013369",
-    "image": "https://m.media-amazon.com/images/I/41k-X1uxMiL._SL500_.jpg",
-    "price": {
-      "value": 172.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "salesRank": 22227,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    },
-    "features": [
-      "Take your game sessions up a notch with the Pro Controller for Nintendo Switch",
-      "Includes motion controls, HD rumble, built-in amiibo functionality, and more"
-    ]
-  },
-  {
-    "asin": "B0DHRWNMV2",
-    "category": "controller",
-    "title": "ECHTPower Controller per Switch/Switch 2 2025, con Hall Grilletti Lineari, 1000mAh Batteria, Rimappatura dei Tasti ABXY, Giroscopico, Turbo, Vibrazione, Controller Wireless PRO per NS/PC/Android/iOS",
-    "brand": "ECHTPower",
-    "model": "SP06BK",
-    "image": "https://m.media-amazon.com/images/I/31bPLbi5h2L._SL500_.jpg",
-    "price": {
-      "value": 29.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 7,
-      "salesRank": 28,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    },
-    "features": [
-      "【MANETTE SWITCH PRO MIGLIORATO】: Vuoi acquistare un controller switch e usarlo anche su dispositivi PC? Scegli ECHTPower controller switch wireless, che non è solo compatibile con la console Switch/OLED/Lite, ma che può anche connettersi ai dispositivi PC (Connessione cablata o Connessione Bluetooth) e sistemi Android e IOS, è un potente controller switch/PC wireless",
-      "【NUOVO DESIGN LED LUCI】 I joystick e il D-pad del controller pro switch sono circondati da luci sorprendenti, 9 colori con 5 modalità, puoi scegliere i colori e le modalità in base alle tue preferenze, le luci cool ti daranno un'esperienza diversa e ti immergeranno nel magico mondo dei giochi. ECHTPower nuovo controller switch led è anche un ottimo regalo di compleanno o di Natale per la famiglia e gli amici",
-      "【HALL DECENSIONATORE E JOBSTICK DI PRECISIONE】: Il controller wireless ECHTPower switch è dotato del trigger a hall effetto, che è guidato dalla tecnologia di induzione elettromagnetica per un trigger più sensibile e una lunga durata. I joystick ad alta precisione rispondono rapidamente e senza derivare nei giochi. Che ti piacciano i giochi di avventura o i giochi di combattimento, questo switch controller wireless soddisferà le tue esigenze",
-      "【FUNZIONE TURBO】 Il controller switch pro ECHTPower supporta la funzione Turbo Auto/Manuale, che consente di premere un pulsante continuamente senza interruzioni, che allevia l'affaticamento delle dita e ti consente di vincere i giochi più facilmente. Ideale per giochi NS come \"Super Mario Bros. Wonder\", \"Zelda Tears of the Kindom\", \"Hogwarts Legacy\", \"Minecraft\", \"Mario Kart\"etc",
-      "【ALTA CAPACITÀ DELLA BATTERIA E FUNZIONI DI PROGRAMMAZIONE】: Il controller switch pro ECHTPower è dotato di una batteria ad alta capacità da 1000 mAh, due volte la capacità di una normale batteria del controller e offre un'autonomia di 18 ore con una carica completamente 3 ore. Sul retro del controller switch, ci sono 2 pulsanti personalizzati, puoi abbinare a un pulsante o una combinazione di pulsanti secondo le tue esigenze, per combo in un tocco nei giochi intensi"
-    ]
-  },
-  {
-    "asin": "B0FRFTJKV8",
-    "category": "controller",
-    "title": "EasySMX X05PRO Controller Wireless PC con Tasti Quiet, Trigger 2 Livelli, Joystick Hall, 2 Pulsanti Programmabili, Batteria 1000mAh, Compatibile PC Windows/Switch/Android/iOS-Nero",
-    "brand": "EasySMX",
-    "model": "X05PRO",
-    "image": "https://m.media-amazon.com/images/I/419LNCXYObL._SL500_.jpg",
-    "price": {
-      "value": 27.69,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 8,
-      "salesRank": 87,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    },
-    "features": [
-      "LEISE TASTEN: X05PRO Wireless Controller PC è dotato di ammortizzatori in silicone per un gioco silenzioso. Ideale per sessioni notturne senza disturbare familiari, coinquilini o vicini.",
-      "ZWEI STUFIGE TRIGGER: Blocco grilletti regolabile per corsa lunga o corta, con 4 motori vibrazione. Perfetto per utenti controller PC che cercano un'esperienza racing o FPS immersiva.",
-      "PROGRAMMIERBARE TASTEN: Due tasti configurabili sulla parte superiore, prevengono azioni involontarie.",
-      "1000HZ-ABFRAGEFREQUENZ: Modalità cablata e 2.4G wireless supportano polling 1000Hz, mentre la modalità Bluetooth offre 125Hz per gaming mobile o rilassato.",
-      "HALL EFFECT JOYSTICKS: Sensori avanzati 11-bit per precisione senza drift e lunga durata."
-    ]
-  },
-  {
-    "asin": "B0FND1XM3Q",
-    "category": "controller",
-    "title": "Controller per PC/ Switch, con Base di Ricarica, 1000Hz Polling Rate, Hall Joystick, 3 Modalità - 2.4GHz/BT/Cavo, Batteria 800mAh, Turbo, Vibrazione, Controller Gaming per PC/NS/Switch 2/iOS/Android",
-    "brand": "ECHTPower",
-    "model": "EP01BK",
-    "image": "https://m.media-amazon.com/images/I/312OKVSK6oL._SL500_.jpg",
-    "price": {
-      "value": 32.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 9,
-      "salesRank": 55,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    },
-    "features": [
-      "【Base di Ricarica Rapida ed Esclusiva】Appoggialo e si ricaricherà. Un ciclo di ricarica completo richiede solo 2-3 ore per fino a 15 ore di gioco. Questa base non solo ricarica in modo efficiente, ma funge anche da elegante supporto, mantenendo tutto in ordine. Design senza cavi per una scrivania pulita e moderna.",
-      "【Design Compatto con Dongle USB Nascosto】Il prodotto include un ricevitore USB che ti permette di godere di una connessione stabile e veloce quando il controller per PC è collegato al computer. NOTA: La porta USB è elegantemente nascosta all'interno della base, garantendo una conservazione sicura per non perderlo.",
-      "【Connettività Totale 3 in 1】Il controller PC wireless offre 3 modalità di connessione: 2.4G USB, Bluetooth o cavo. Connettiti all'istante a Switch, Switch 2, iOS e Android via Bluetooth o cavo. Sul retro del controller gaming c'è un pulsante per cambiare modalità, permettendoti di passare da una piattaforma all'altra senza limiti e giocare dove vuoi.",
-      "【Joystick Hall: Precisione Senza Drift】Grazie alla tecnologia a effetto Hall nei joystick, dimentica per sempre il problema della deriva (drift). Goditi movimenti fluidi e precisi, ideali per sparatutto e giochi di guida dove ogni millimetro fa la differenza.",
-      "【Prestazioni da E-Sports 1000Hz】 Frequenza di polling di 1000Hz in modalità 2.4G/cavo. Registra ogni comando all'istante per darti il vantaggio competitivo di cui hai bisogno."
-    ]
-  },
-  {
-    "asin": "B0F2NCQYTX",
-    "category": "controller",
-    "title": "Xbox Controller Wireless – Robot White Series X|S, One, PC, TV, dispositivi mobili e altro",
-    "brand": "Xbox",
-    "image": "https://m.media-amazon.com/images/I/31qD8jTno4L._SL500_.jpg",
-    "price": {
-      "value": 57.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 10,
-      "salesRank": 4,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    },
-    "features": [
-      "Associa più dispositivi, come console, PC e dispositivi mobili, gioca e passa rapidamente dall'uno all'altro."
-    ]
-  },
-  {
-    "asin": "B0D8LJWZPB",
-    "category": "controller",
-    "title": "Controller Luna wireless",
-    "brand": "Amazon",
-    "model": "T28B69",
-    "image": "https://m.media-amazon.com/images/I/518MvsV4nWL._SL500_.jpg",
-    "price": {
-      "value": 69.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 11,
-      "salesRank": 13,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    },
-    "features": [
-      "PROGETTATO PER AMAZON LUNA: il controller Luna offre la migliore esperienza di gioco su Luna, il servizio di cloud gaming di Amazon.",
-      "FUNZIONA CON MOLTI DISPOSITIVI: compatibile con PC Windows, Mac, Fire TV, tablet Fire, iPhone, iPad, Chromebook, dispositivi Android, Smart TV Samsung e LG (solo dispositivi compatibili).",
-      "PASSAGGIO SEMPLICE DA UNO SCHERMO ALL’ALTRO: quando giochi su Luna, puoi mettere in pausa il gioco su uno schermo e riprenderlo direttamente su un altro.",
-      "CONNESSIONE TRAMITE WI-FI: si collega direttamente ai server di gioco di Amazon con la tecnologia Cloud Direct, per un'esperienza di gioco a bassa latenza.",
-      "CONNESSIONE TRAMITE BLUETOOTH: utilizza il controller Luna come controller di gioco per qualsiasi dispositivo Bluetooth compatibile."
-    ]
   },
   {
     "asin": "B0F9P7XP9J",
@@ -434,14 +461,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 12,
+      "reviewSortRank": 13,
       "salesRank": 81,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     },
     "features": [
       "【GIOCA DOVE VUOI】: Collegalo a PC, Switch, iOS o Android (Bluetooth/2.4G/USB-C) e cambia piattaforma all'istante. Più giochi, meno complicazioni! NOTA: Prima della connessione, assicurati che il pulsante \"Modalità\" sul retro sia impostato sulla piattaforma corretta.",
@@ -449,33 +476,6 @@
       "【ADDIO AL DRIFT!】: Grazie agli joystick con tecnologia Hall Effect a precisione magnetica, dimentica per sempre il problema del drift. Godi di movimenti fluidi e precisi, ideali per giochi di spari o corse dove ogni millimetro fa la differenza.",
       "【PERSONALIZZAZIONE AVANZATA】: Turbo a 3 livelli: Automatizza le azioni ripetitive e gioca con un vantaggio competitivo. Vibrazione a 4 livelli: Dalle sottigliezze immersive agli impatti intensi, per un feedback perfetto. Illuminazione RGB personalizzabile: 9 colori e 4 modalità per adattarsi al tuo stile di gioco.",
       "【BATTERIA DA 800mAh】: Fino a 15 ore di gioco continuo con una singola carica. Perfetta per maratone di gaming o viaggi senza interruzioni."
-    ]
-  },
-  {
-    "asin": "B0FNR27TBT",
-    "category": "controller",
-    "title": "LATEC Controller per PS4 con Bluetooth, Controller Wireless PS4 con 2 Pulsanti Macro Programmabili, Sensore Giroscopico a 6 Assi, Doppia Vibrazione, Touchpad, Nero",
-    "brand": "LATEC",
-    "model": "T29",
-    "image": "https://m.media-amazon.com/images/I/41g+rpxqtsL._SL500_.jpg",
-    "price": {
-      "value": 28.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 13,
-      "salesRank": 43,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
-    },
-    "features": [
-      "Controller wireless progettato specificamente per PS4/Pro/PS4 Slim, che offre un'eccellente compatibilità e una comoda connettività. Dotato di funzionalità Bluetooth, garantisce connessioni senza ritardi e interruzioni per un'esperienza di gioco coinvolgente",
-      "Dotato di due pulsanti macro programmabili sul retro, consente di mappare combinazioni di abilità complesse su un singolo tasto. Ciò consente l'esecuzione con un solo tocco di abilità complesse, migliorando notevolmente la praticità operativa",
-      "Il controller incorpora un sensore giroscopico a sei assi, che consente una rotazione intuitiva per un controllo migliorato. Il suo design ergonomico garantisce una presa confortevole, completata da superfici antiscivolo per prevenire l'affaticamento durante le sessioni di gioco prolungate",
-      "Dotato di una funzione Turbo, premendo il pulsante dedicato si ottengono raffiche di fuoco rapido negli sparatutto. In combinazione con il feedback tattile a doppio motore, questa funzione amplifica l'immersione e approfondisce l'esperienza di gioco",
-      "Il controller ospita una batteria ad alta capacità da 800 mAh, che garantisce fino a 8 ore di utilizzo continuo con una carica completa. Non dovrete preoccuparvi della durata della batteria"
     ]
   },
   {
@@ -488,14 +488,14 @@
     "price": {
       "value": 28.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 47,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     },
     "features": [
       "Analogico/Digitale Gamepad PC, Xbox, Xbox One, Xbox Series S, Xbox Series X D-pad, Pulsante Opzioni, Microphone mute button",
@@ -513,14 +513,14 @@
     "price": {
       "value": 42.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
       "salesRank": 38,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     },
     "features": [
       "Due confezioni più convenienti: due controller dello stesso colore in un'unica confezione sono più convenienti rispetto all'acquisto di due controller separati. È possibile ottenere due controller personalizzati identici allo stesso tempo, adatti a due giocatori per giocare contemporaneamente.",
@@ -540,14 +540,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
       "salesRank": 69,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     },
     "features": [
       "Grilletti regolabili a 3 corse Hall-Effect - Regola la sensibilità del grilletto grazie all'opzione a 3 corse che ti consente di personalizzare la distanza di tiro in base alle tue preferenze o al tuo stile di gioco. Inoltre, con la tecnologia Hall-Effect, i grilletti forniscono un controllo preciso, affidabile e duraturo",
@@ -567,14 +567,14 @@
     "price": {
       "value": 83.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
       "salesRank": 138,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     },
     "features": [
       "Joystick TMR - Offrono una sensibilità più elevata, una maggiore precisione e una maggiore durata.",
@@ -594,14 +594,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
       "salesRank": 639,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     },
     "features": [
       "7 RGB LUCI: Il controller EasySMX X15 dispone di luci regolabili sui joystick e manici, con 7 colori e 2 modalità luminose.",
@@ -620,13 +620,13 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     },
     "features": [
       "❗Nota: Questo dispositivo dispone di una modalità blocco; al primo utilizzo deve essere caricato tramite cavo per disattivare il blocco.",
@@ -645,14 +645,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
       "salesRank": 84,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     },
     "features": [
       "🎮 【Compatibile con più piattaforme · Plug & Play senza driver】 Il controller wireless AceGamer è pienamente compatibile con Nintendo Switch, Switch Lite e Switch OLED. È inoltre compatibile con PC Windows (solo tramite connessione via cavo USB) e si adatta perfettamente a tutti i tipi di giochi. Non è necessaria alcuna installazione di driver.",
@@ -672,14 +672,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
       "salesRank": 406,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     },
     "features": [
       "Nuovo form factor familiare",
@@ -698,14 +698,14 @@
     "price": {
       "value": 32.68,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:54:59.557Z",
+      "checkedAt": "2026-12-30T12:27:09.131Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
       "salesRank": 99,
-      "checkedAt": "2026-12-30T11:54:59.557Z"
+      "checkedAt": "2026-12-30T12:27:09.131Z"
     },
     "features": [
       "Connessione via cavo (staccabile) e compatibile con Windows e Android.",

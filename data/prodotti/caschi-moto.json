@@ -1,5 +1,49 @@
 [
   {
+    "asin": "B01HB9QWOK",
+    "category": "caschi-moto",
+    "title": "LS2, Casco Moto Jet AIRFLOW SOLID Matt Black, M",
+    "brand": "LS2",
+    "image": "https://m.media-amazon.com/images/I/41hwrEfalgL._SL500_.jpg",
+    "price": {
+      "value": 49,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 6024,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Rapporto qualità-prezzo",
+        "Comfort",
+        "Leggerezza",
+        "Estetica"
+      ],
+      "mixed": [
+        "Resistenza"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Casco jet in policarbonato interno anallergico, sfoderabile e lavabile schermo lungo trasparente",
+      "Stile: Universal Fit",
+      "305625011M",
+      "Scopri la nostra gamma completa di prodotti"
+    ],
+    "priceHistory": [
+      {
+        "value": 49,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
     "asin": "B07B661Q3T",
     "category": "caschi-moto",
     "title": "AGV K1 Solid Casco Moto Integrale",
@@ -85,50 +129,6 @@
     "priceHistory": [
       {
         "value": 209.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
-    "asin": "B01HB9QWOK",
-    "category": "caschi-moto",
-    "title": "LS2, Casco Moto Jet AIRFLOW SOLID Matt Black, M",
-    "brand": "LS2",
-    "image": "https://m.media-amazon.com/images/I/41hwrEfalgL._SL500_.jpg",
-    "price": {
-      "value": 49,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.5,
-      "count": 6024,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Rapporto qualità-prezzo",
-        "Comfort",
-        "Leggerezza",
-        "Estetica"
-      ],
-      "mixed": [
-        "Resistenza"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Casco jet in policarbonato interno anallergico, sfoderabile e lavabile schermo lungo trasparente",
-      "Stile: Universal Fit",
-      "305625011M",
-      "Scopri la nostra gamma completa di prodotti"
-    ],
-    "priceHistory": [
-      {
-        "value": 49,
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
@@ -333,6 +333,51 @@
     ]
   },
   {
+    "asin": "B076H9FS59",
+    "category": "caschi-moto",
+    "title": "LS2, Casco Moto Integrale RAPID SOLID White, M",
+    "brand": "LS2",
+    "price": {
+      "value": 118.58,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 345,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/414MO4EytzS._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Rapporto qualità-prezzo",
+        "Leggerezza",
+        "Estetica",
+        "Comfort"
+      ],
+      "mixed": [
+        "Vestibilità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Prodotto non originale compatibile con LS2 LS2 RAPID FF353 SOLID White - M",
+      "Lenti in policarbonato di classe A",
+      "Imbottitura di protezione composta di polistirene espanso",
+      "Sistema di ventilazione del flusso d'aria dinamico",
+      "Per altre informazioni e compatibilità, si prega di visitare il sito officiale GPR ITALIA SRL"
+    ],
+    "priceHistory": [
+      {
+        "value": 118.58,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
     "asin": "B0DWXT2J38",
     "category": "caschi-moto",
     "title": "ACERBIS CASCO SEREL 2206 BLU/BIANCO M",
@@ -378,50 +423,5 @@
       "value": 89.9,
       "checkedAt": "2026-12-30T11:36:36.357Z"
     }
-  },
-  {
-    "asin": "B076H9FS59",
-    "category": "caschi-moto",
-    "title": "LS2, Casco Moto Integrale RAPID SOLID White, M",
-    "brand": "LS2",
-    "price": {
-      "value": 118.58,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.5,
-      "count": 345,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/414MO4EytzS._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Rapporto qualità-prezzo",
-        "Leggerezza",
-        "Estetica",
-        "Comfort"
-      ],
-      "mixed": [
-        "Vestibilità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Prodotto non originale compatibile con LS2 LS2 RAPID FF353 SOLID White - M",
-      "Lenti in policarbonato di classe A",
-      "Imbottitura di protezione composta di polistirene espanso",
-      "Sistema di ventilazione del flusso d'aria dinamico",
-      "Per altre informazioni e compatibilità, si prega di visitare il sito officiale GPR ITALIA SRL"
-    ],
-    "priceHistory": [
-      {
-        "value": 118.58,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
   }
 ]

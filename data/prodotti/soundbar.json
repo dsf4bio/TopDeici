@@ -1,5 +1,85 @@
 [
   {
+    "asin": "B0CVGZBYBQ",
+    "category": "soundbar",
+    "title": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio | Speaker con Illuminazione Regolabile, Alimentazione USB, Jack 3.5 mm, Altoparlanti per Computer Laptop TV",
+    "brand": "GXTrust",
+    "model": "25332",
+    "image": "https://m.media-amazon.com/images/I/31o4Q0RH3pL._SL500_.jpg",
+    "price": {
+      "value": 31.44,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 250,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
+    },
+    "features": [
+      "PICCOLO ALTOPARLANTE, SUONO COMPATTO – Con una potenza di picco di 12 W (6 W RMS), la soundbar Rhox offre un audio nitido per l’uso quotidiano senza occupare spazio",
+      "POTENZA STEREO – Anche se la soundbar Rhox sembra un unico altoparlante PC, in realtà contiene due altoparlanti integrati. Goditi un suono stereo chiaro progettato per l'ascolto a corto raggio",
+      "SPETTACOLO DI LUCI – Una soundbar da PC con la barra luminosa; con le luci RGB in fondo alla soundbar Thorne regolabili in 6 diverse modalità luminose, il successo della festa è garantito!",
+      "COMANDI A PORTATA DI MANO – Con la grande manopola illuminata al centro della soundbar Rhox, hai il pieno controllo sul volume",
+      "PLUG & PLAY – Collega il cavo da 3,5 mm per l’audio, collega la porta USB per l’alimentazione e riproduci le tue canzoni preferite! L’affidabile connessione cablata di Rhox è sempre pronta all’uso"
+    ]
+  },
+  {
+    "asin": "B0FD467CS5",
+    "category": "soundbar",
+    "title": "CINEBAR 11 for Dolby Atmos 2.1 Set, Soundbar Dolby Atmos con Subwoofer Wireless, Bluetooth, HDMI 3D ARC CEC, 4K Pass Through, Touch Panel, Espandibile, Nero",
+    "brand": "Teufel",
+    "model": "Cinebar 11 Mk4",
+    "image": "https://m.media-amazon.com/images/I/21LJQZyy74L._SL500_.jpg",
+    "price": {
+      "value": 329.98,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 109128,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
+    },
+    "features": [
+      "Soundbar sottile 2.1 / 4.1 di prima classe per una riproduzione emozionante di audio TV, videogiochi e musica",
+      "Dolby Atmos per un suono 3D avvolgente che riempie la stanza e sembra provenire dall'alto per la musica, l'audio dei film o i giochi.",
+      "Suono surround virtuale attivabile e disattivabile, suono surround autentico con gli altoparlanti wireless EFFEKT 2 disponibili opzionalmente",
+      "8 driver High Performance a lunga escursione ad alte prestazioni, 8 amplificatori di potenza, sistema a 2 vie e subwoofer wireless T 6 per livelli elevati una privi di distorsioni anche e la migliore intelligibilità del parlato, con la possibilità di selezionare diverse modalità sonore (notte, parlato, ecc.) e impostazioni sonore per le preferenze individuali",
+      "Subwoofer wireless T 6 salvaspazio per bassi profondi e precisi, può essere sistemato sotto il divano o in posizione verticale, è possibile selezionare varie modalità di suono (notte, parlato, ecc.) e impostazioni sonore per le preferenze individuali"
+    ]
+  },
+  {
+    "asin": "B0CCRDYSNS",
+    "category": "soundbar",
+    "title": "Hisense HS2100 Soundbar 2.1, 240W, Subwoofer Sottile Esterno wireless, Supporta Dolby Digital e DTS Virtual:X, Bluetooth, HDMI, USB, Ingresso Audio Ottico",
+    "brand": "Hisense",
+    "model": "HS2100",
+    "image": "https://m.media-amazon.com/images/I/21CdyQOvbbL._SL500_.jpg",
+    "price": {
+      "value": 88.49,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 937,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
+    },
+    "features": [
+      "Soundbar 2.1 240W",
+      "Subwoofer Esterno wireless con design sottile ed elegante",
+      "Supporta Dolby Digital e DTS Virtual:X",
+      "HDMI, USB, Ingresso Audio Ottico, Cavo Ottico"
+    ]
+  },
+  {
     "asin": "B0G6BT1C8Q",
     "category": "soundbar",
     "title": "ULTIMEA Soundbar 2.1 canali per TV, subwoofer integrato | Design tutto in uno | Bluetooth 5.4, App EQ, 132W | Per TV e Home Theater e Gaming",
@@ -7,7 +87,7 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
       "source": "api"
     },
     "rating": {
@@ -48,7 +128,7 @@
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 612,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
+      "checkedAt": "2026-12-30T12:14:58.827Z"
     }
   },
   {
@@ -95,40 +175,31 @@
     ]
   },
   {
-    "asin": "B0DDZ6P92X",
+    "asin": "B0F635Z5TS",
     "category": "soundbar",
-    "title": "Sonos Soundbar Arc Ultra con Dolby Atmos e controllo vocale",
-    "brand": "Sonos",
+    "title": "Samsung Soundbar HW-B46CF/ZF Serie B, 3 Speaker, Wireless, Dolby 2ch, Audio a 2.1 Canali, DTS 2ch, Surround Sound Expansion, Voice Enhance Mode, Titan Black, 2025",
+    "brand": "Samsung",
+    "model": "HW-B46CF/ZF",
+    "image": "https://m.media-amazon.com/images/I/21+VcFNcnrL._SL500_.jpg",
     "price": {
-      "value": 849,
+      "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
       "source": "api"
     },
-    "rating": {
-      "average": 4.6,
-      "count": 428,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 1573,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
     },
-    "image": "https://m.media-amazon.com/images/I/21Ki6wyOpzL._SL500_.jpg",
     "features": [
-      "La nuova architettura acustica dotata della tecnologia Sound Motion permette ai suoni di raggiungere ogni angolo della stanza e li posiziona con precisione intorno all’ascoltatore",
-      "Esperienza audio spaziale 9.1.4 senza precedenti con Dolby Atmos¹",
-      "Dialoghi chiarissimi e funzionalità di miglioramento del parlato per rendere ogni parola ancora più nitida",
-      "Il design elegante si adatta perfettamente agli arredi di casa e non ti distrarrà dall’intrattenimento",
-      "Controlla tutto usando il telecomando della TV, l’app Sonos, i controlli touch, Sonos Voice Control e Amazon Alexa²"
-    ],
-    "priceHistory": [
-      {
-        "value": 849,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 1099,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
+      "Soundbar Samsung Serie B con 3 speaker, Dolby Atmos wireless sui TV Samsung e DTS Virtual:X per un suono 3D super immersivo, Compatibile con il telecomando TV Samsung, Collegamento tramite Bluetooth",
+      "Audio a 2.1 canali: suono surround potenziato dal woofer integrato che supporta la modalità Bass Boost, Audio perfettamente bilanciato per regalarti un’esperienza di ascolto da cinema",
+      "Compatibile con Wireless Surround Sound: espandi il suono grazie al kit di diffusori posteriori wireless, Adaptive Sound per un suono ottimizzato in base alla scena, Night Mode per ridurre i decibel durante la visione nelle ore notturne",
+      "Voice Enhance per cogliere ogni parola nei dialoghi, Game Mode per effetti sonori 3D durante il gioco, HDMI ARC con qualità audio invariata",
+      "Contenuto: 1x Samsung Soundbar HW-B46CF/ZF Serie B, Include telecomando e staffa da muro, Dimensioni speaker principale (LxAxP): 85,8 x 5,9 x 7,5 cm, Peso: 1,8 kg, Colore: Titan Black"
+    ]
   },
   {
     "asin": "B0CD2PJSRH",
@@ -178,6 +249,33 @@
     ]
   },
   {
+    "asin": "B0FD46M519",
+    "category": "soundbar",
+    "title": "CINEBAR 11 Surround for Dolby Atmos 4.1 Set, Soundbar Dolby Atmos con Subwoofer e Altoparlanti Posteriori Wireless, Bluetooth, HDMI 3D ARC CEC, 4K Pass Through, Touch Panel, Nero",
+    "brand": "Teufel",
+    "model": "Cinebar 11",
+    "image": "https://m.media-amazon.com/images/I/21g0jW2-8FL._SL500_.jpg",
+    "price": {
+      "value": 639.98,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 963487,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
+    },
+    "features": [
+      "Soundbar sottile 4.1 di prima classe per una riproduzione emozionante di audio TV, videogiochi e musica e un autentico suono surround",
+      "Dolby Atmos per un suono cinematografico 3D avvolgente che riempie la stanza e sembra provenire dall'alto per la musica, l'audio dei film o i giochi.",
+      "Con EFFEKT 2 come coppia di altoparlanti posteriori attivi, controllabili senza fili via radio, da montare su stativo o a parete, e con portata fino a 15 m, funzione di accensione e spegnimento automatico, sistema a 2 vie per un suono surround realistico.",
+      "8 driver High Performance a lunga escursione ad alte prestazioni, 8 amplificatori di potenza, sistema a 2 vie e subwoofer T 6 controllato in modalità wireless per livelli elevati, privi di distorsioni e la migliore intelligibilità del parlato possibile",
+      "Gli altoparlanti EFFEKT 2 possono essere montati opzionalmente sullo stand AC 1001 SP, possibilità di attivare e disattivare modalità audio aggiuntive (notte, parlato, ecc.), Innovativo e versatile subwoofer Teufel T 6 per bassi profondi e precisi, posizionabile in orizzontale (sotto il divano) o in verticale"
+    ]
+  },
+  {
     "asin": "B0F6NK5773",
     "category": "soundbar",
     "title": "ULTIMEA 5.1ch Soundbar TV con Dolby Atmos, 340W, Impianto Audio Surround per Home Theater, Soundbar con Subwoofer per TV, Bassi Regolabili, APP, Bluetooth 5.4, Poseidon M60 Boom",
@@ -185,7 +283,7 @@
     "price": {
       "value": 135.36,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
       "source": "api"
     },
     "rating": {
@@ -230,8 +328,205 @@
       "minStars": 4,
       "reviewSortRank": 9,
       "salesRank": 612,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
+      "checkedAt": "2026-12-30T12:14:58.827Z"
     }
+  },
+  {
+    "asin": "B0DDZ6P92X",
+    "category": "soundbar",
+    "title": "Sonos Soundbar Arc Ultra con Dolby Atmos e controllo vocale",
+    "brand": "Sonos",
+    "price": {
+      "value": 849,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 428,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/21Ki6wyOpzL._SL500_.jpg",
+    "features": [
+      "La nuova architettura acustica dotata della tecnologia Sound Motion permette ai suoni di raggiungere ogni angolo della stanza e li posiziona con precisione intorno all’ascoltatore",
+      "Esperienza audio spaziale 9.1.4 senza precedenti con Dolby Atmos¹",
+      "Dialoghi chiarissimi e funzionalità di miglioramento del parlato per rendere ogni parola ancora più nitida",
+      "Il design elegante si adatta perfettamente agli arredi di casa e non ti distrarrà dall’intrattenimento",
+      "Controlla tutto usando il telecomando della TV, l’app Sonos, i controlli touch, Sonos Voice Control e Amazon Alexa²"
+    ],
+    "priceHistory": [
+      {
+        "value": 849,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 1099,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
+  },
+  {
+    "asin": "B0HFWRP6PN",
+    "category": "soundbar",
+    "title": "WiiM Bar Smart Soundbar 3.0.2 Dolby Atmos & DTS, touchscreen da 2,1 pollici | 8 Driver, 4 Radiatori Passivi, RoomFit, HDMI eARC; Espandibile a 5.1.2 con Dispositivi WiiM Compatibili Venduti Separatamente",
+    "brand": "WiiM",
+    "model": "BAR001",
+    "image": "https://m.media-amazon.com/images/I/219GvYujGLL._SL500_.jpg",
+    "price": {
+      "value": 499,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 887841,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
+    },
+    "features": [
+      "Guarda il suono – Controlla il tuo intrattenimento a colpo d’occhio grazie al vivace display touch rotondo da 2,1\" di WiiM Bar. Visualizza copertine degli album, informazioni sulla riproduzione, impostazioni EQ, preset e altro ancora direttamente dalla soundbar, mentre ti godi un’esperienza TV e musicale di qualità premium.",
+      "Audio cinematografico immersivo – Dai vita a film, serie TV e videogiochi con Dolby Atmos e DTS:X. Il sistema a 8 driver di WiiM Bar, con 4 radiatori passivi, offre un ampio palcoscenico sonoro, dialoghi nitidi, bassi potenti ed effetti sonori dall’alto grazie al design a 3.0.2 canali.",
+      "Costruisci il tuo home theater nel tempo – Inizia con un coinvolgente audio Dolby Atmos 3.0.2 ed espandi il sistema fino a un home theater wireless 5.1.2 quando vuoi. Aggiungi diffusori surround e subwoofer WiiM compatibili per un’esperienza ancora più ampia e immersiva.",
+      "Musica quando vuoi – Più di una semplice soundbar per TV, WiiM Bar riproduce musica di alta qualità in streaming da Spotify, TIDAL, Qobuz, radio Internet e dalla tua libreria personale. Usa l’app WiiM Home, Google Cast, Spotify Connect, TIDAL Connect, Alexa Cast o Roon per ascoltare la musica come preferisci.",
+      "Audio intelligente per ogni momento – La correzione automatica RoomFit aiuta a ottimizzare la riproduzione in base al tuo ambiente, mentre Clear Voice, AI Dialog Enhancement e Night Mode migliorano la chiarezza dei dialoghi e aiutano a gestire gli effetti sonori più intensi durante film, TV e ascolti notturni. Personalizza il suono con l’EQ e controlla tutto tramite l’app WiiM Home o il telecomando."
+    ]
+  },
+  {
+    "asin": "B0D7ZVFSPW",
+    "category": "soundbar",
+    "title": "Hisense HS2000, soundbar a 2.1 canali con subwoofer integrato, potenza audio max 240 W, Dolby Audio, DTS Virtual:X, TV Mode, EzPlay",
+    "brand": "Hisense",
+    "model": "HS2000",
+    "image": "https://m.media-amazon.com/images/I/11SQmlQFqbL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 1788,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
+    },
+    "features": [
+      "Soundbar All in One 2.1 240W",
+      "Subwoofer Integrato",
+      "Supporta Dolby Digital Plus e DTS Virtual:X",
+      "Bluetooth 5.3/ HDMI ARC/USB/Ingresso Audio Ottico"
+    ]
+  },
+  {
+    "asin": "B0HC7JV5DX",
+    "category": "soundbar",
+    "title": "Bose Diffusore per TV (2ª Gen) – Soundbar compatta con Bluetooth e collegamento HDMI-ARC, dialoghi nitidi, Dolby Atmos, bassi profondi, telecomando incluso per una configurazione semplice, nero",
+    "brand": "Bose",
+    "model": "901067-2100",
+    "image": "https://m.media-amazon.com/images/I/31etv7lDHfL._SL500_.jpg",
+    "price": {
+      "value": 249.95,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 4622,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
+    },
+    "features": [
+      "SUONO TV MIGLIORE: Una sola soundbar per un audio cristallino. Il tweeter centrale rende i dialoghi nitidi. I diffusori destro e sinistro sono orientati per offrire un’ampia scena sonora naturale, bassi profondi e un suono migliore rispetto alla generazione precedente.",
+      "DIALOGHI MIGLIORATI: Non perderti nemmeno una sillaba di ciò che guardi. La tecnologia proprietaria Bose Dialogue Mode migliora i contenuti ricchi di dialoghi, mettendo le voci in primo piano rispetto ai suoni di sottofondo, per un audio forte e chiaro.",
+      "CONFIGURAZIONE SEMPLICISSIMA: Un audio da cinema con la semplicità del plug and play. Usa il cavo HDMI incluso per configurare la soundbar in pochi secondi o collegala tramite cavo audio ottico (venduto separatamente).",
+      "SOUNDBAR BLUETOOTH: Quando tutto è a un livello superiore, anche la musica lo è. Collega la musica, i contenuti audio o i podcast che preferisci tramite Bluetooth e controlla la connessione e la riproduzione con il telecomando incluso.",
+      "DESIGN RINNOVATO E COMPATTO: Le stesse dimensioni compatte, oggi con uno stile rinnovato. La soundbar si adatta perfettamente allo spazio davanti al televisore. Alta poco più di 5 cm, presenta un nuovo design dai profili arrotondati."
+    ]
+  },
+  {
+    "asin": "B0D1CR2C3J",
+    "category": "soundbar",
+    "title": "Bose Solo Soundbar Serie 2 diffusore per TV Bluetooth, Nero",
+    "brand": "Bose",
+    "model": "885866-2100",
+    "image": "https://m.media-amazon.com/images/I/21qgbVlxR7L._SL500_.jpg",
+    "price": {
+      "value": 159.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 4029,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
+    },
+    "features": [
+      "Suono straordinario dalla tua TV—La Bose Solo Soundbar Serie 2 è un diffusore per TV Bluetooth che semplifica la comprensione di ogni parola e migliora il suono della TV con dialoghi più chiari grazie alla modalità dialogo ottimizzata. All'interno, due driver full-range angolati che assicurano prestazioni audio ampie.",
+      "Soundbar Bluetooth compatta e facile da usare—Questa soundbar è alta circa 7 cm e può essere posizionata sotto la maggior parte dei TV. È inoltre inclusa una staffa da parete in acciaio di alta qualità per montare la soundbar a filo con la parete. Fissa la soundbar alla parete per un design minimalista e utilizza un telecomando intuitivo per navigare rapidamente. Piccole spie LED sulla parte anteriore indicano quando sono attivate determinate funzioni.",
+      "Design rinnovato con colore della griglia e logo lavorato in modo nuovo.—La Bose Solo Soundbar Serie 2 presenta una griglia nera per un modello più al passo coi tempi ed esteticamente rifinito con un nuovo look.",
+      "Maggiore chiarezza: soundbar per dialoghi chiari. In modalità dialogo migliore, la Bose Solo Soundbar Serie 2 semplifica la comprensione di ogni singola parola, senza la necessità di regolare il volume. Basta premere il pulsante \"Dialogue Mode\" sul telecomando in dotazione per attivare questa funzione.",
+      "Decodifica Dolby integrata—La Solo Soundbar Serie 2 presenta la decodifica Dolby integrata per creare un'esperienza di ascolto più ricca e soddisfacente con un'autenticità straordinaria."
+    ]
+  },
+  {
+    "asin": "B0F1D7Y1YG",
+    "category": "soundbar",
+    "title": "Samsung Soundbar HW-B400F/ZF Serie B, 4 Speaker, Wireless, Dolby 2ch, Audio a 2.0 Canali, DTS 2ch, Surround Sound Expansion, Voice Enhance Mode, Titan Black, 2025",
+    "brand": "Samsung",
+    "model": "HW-B400F/ZF",
+    "image": "https://m.media-amazon.com/images/I/11woYNH4U2L._SL500_.jpg",
+    "price": {
+      "value": 79,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 1573,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
+    },
+    "features": [
+      "Soundbar Samsung Serie B con 4 speaker per un'esperienza di ascolto immersiva, Compatibile con il telecomando TV Samsung, Collegamento tramite Bluetooth",
+      "Audio a 2.0 canali: sistema audio completo con un woofer integrato per bassi potenti, Audio perfettamente bilanciato per regalarti un’esperienza di ascolto da cinema",
+      "Surround Sound Expansion per proiettare il suono in tutte le direzioni, verticalmente e orizzontalmente, Voice Enhance per ascoltare chiaramente i dialoghi senza perdere una parola",
+      "Night Mode comprime i bassi e riduce i decibel per poter guardare la TV anche di notte senza disturbare, HDMI ARC con qualità audio invariata",
+      "Contenuto: 1x Samsung Soundbar HW-B400F/ZF Serie B, Include telecomando e staffa da muro, Dimensioni speaker principale (LxAxP): 103 x 5,9 x 10,5 cm, Peso: 2,2 kg, Colore: Black"
+    ]
+  },
+  {
+    "asin": "B0HHMG1HRZ",
+    "category": "soundbar",
+    "title": "Saiyin Soundbar Bluetooth per TV, da 11,7 pollici | Formato compatto e grande potenza, ingressi BT/Ottico/Aux, potenza di picco 48 W, per TV/PC/Video Giochi",
+    "brand": "Saiyin",
+    "model": "SDS6301M Plus-ITSY",
+    "image": "https://m.media-amazon.com/images/I/31OcwWbNerL._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:14:58.827Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 2898,
+      "checkedAt": "2026-12-30T12:14:58.827Z"
+    },
+    "features": [
+      "【Audio Cristallino e Bilanciato】Goditi un suono ricco e completo con questa soundbar (alimentata da un adattatore CA), che vanta 48 W di potenza di picco e bassi e alti perfettamente calibrati. Ideale per film, musica e giochi, senza acuti stridenti né bassi confusi. Sistemi stereo da scaffale.",
+      "【Design Compatto, Grande Impatto】Con dimensioni di soli 11,7\" x 3,5\" x 2,5\", questa elegante soundbar si adatta perfettamente sotto qualsiasi schermo o su mensole strette, rendendola la soluzione ideale per risparmiare spazio nei sistemi audio per smart TV.",
+      "【Tre Opzioni di Connessione + Uscita Sub】Collega questa soundbar al tuo TV, computer o smartphone tramite Bluetooth, ottico o AUX. Quando sei pronto per un basso più profondo, basta collegare un subwoofer attivo all'uscita dedicata per potenziare il tuo sistema audio per smart TV.",
+      "【Esperienza Visiva Senza Distrazioni】Delicati e discreti indicatori LED sul lato destro rimangono fuori dalla vista durante film o programmi, così la tua soundbar per TV migliora l'audio senza che luci lampeggianti rovinino l'atmosfera — puro immersive, zero abbagliamento.",
+      "【Modalità Standby Intelligente】La spia rossa della soundbar indica la modalità standby sicura. Consuma energia minima e non influisce sulla durata del prodotto. Non è necessario scollegarla quando non è in uso."
+    ]
   },
   {
     "asin": "B00BD1I8P4",
@@ -263,301 +558,6 @@
         "value": 1390,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B0FD467CS5",
-    "category": "soundbar",
-    "title": "CINEBAR 11 for Dolby Atmos 2.1 Set, Soundbar Dolby Atmos con Subwoofer Wireless, Bluetooth, HDMI 3D ARC CEC, 4K Pass Through, Touch Panel, Espandibile, Nero",
-    "brand": "Teufel",
-    "model": "Cinebar 11 Mk4",
-    "image": "https://m.media-amazon.com/images/I/21LJQZyy74L._SL500_.jpg",
-    "price": {
-      "value": 329.98,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 1,
-      "salesRank": 109128,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "Soundbar sottile 2.1 / 4.1 di prima classe per una riproduzione emozionante di audio TV, videogiochi e musica",
-      "Dolby Atmos per un suono 3D avvolgente che riempie la stanza e sembra provenire dall'alto per la musica, l'audio dei film o i giochi.",
-      "Suono surround virtuale attivabile e disattivabile, suono surround autentico con gli altoparlanti wireless EFFEKT 2 disponibili opzionalmente",
-      "8 driver High Performance a lunga escursione ad alte prestazioni, 8 amplificatori di potenza, sistema a 2 vie e subwoofer wireless T 6 per livelli elevati una privi di distorsioni anche e la migliore intelligibilità del parlato, con la possibilità di selezionare diverse modalità sonore (notte, parlato, ecc.) e impostazioni sonore per le preferenze individuali",
-      "Subwoofer wireless T 6 salvaspazio per bassi profondi e precisi, può essere sistemato sotto il divano o in posizione verticale, è possibile selezionare varie modalità di suono (notte, parlato, ecc.) e impostazioni sonore per le preferenze individuali"
-    ]
-  },
-  {
-    "asin": "B0FD46M519",
-    "category": "soundbar",
-    "title": "CINEBAR 11 Surround for Dolby Atmos 4.1 Set, Soundbar Dolby Atmos con Subwoofer e Altoparlanti Posteriori Wireless, Bluetooth, HDMI 3D ARC CEC, 4K Pass Through, Touch Panel, Nero",
-    "brand": "Teufel",
-    "model": "Cinebar 11",
-    "image": "https://m.media-amazon.com/images/I/21g0jW2-8FL._SL500_.jpg",
-    "price": {
-      "value": 639.98,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 963487,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "Soundbar sottile 4.1 di prima classe per una riproduzione emozionante di audio TV, videogiochi e musica e un autentico suono surround",
-      "Dolby Atmos per un suono cinematografico 3D avvolgente che riempie la stanza e sembra provenire dall'alto per la musica, l'audio dei film o i giochi.",
-      "Con EFFEKT 2 come coppia di altoparlanti posteriori attivi, controllabili senza fili via radio, da montare su stativo o a parete, e con portata fino a 15 m, funzione di accensione e spegnimento automatico, sistema a 2 vie per un suono surround realistico.",
-      "8 driver High Performance a lunga escursione ad alte prestazioni, 8 amplificatori di potenza, sistema a 2 vie e subwoofer T 6 controllato in modalità wireless per livelli elevati, privi di distorsioni e la migliore intelligibilità del parlato possibile",
-      "Gli altoparlanti EFFEKT 2 possono essere montati opzionalmente sullo stand AC 1001 SP, possibilità di attivare e disattivare modalità audio aggiuntive (notte, parlato, ecc.), Innovativo e versatile subwoofer Teufel T 6 per bassi profondi e precisi, posizionabile in orizzontale (sotto il divano) o in verticale"
-    ]
-  },
-  {
-    "asin": "B0CVGZBYBQ",
-    "category": "soundbar",
-    "title": "GXTrust Rhox Soundbar PC Illuminata RGB, 12W Casse PC Stereo, Nero/Grigio | Speaker con Illuminazione Regolabile, Alimentazione USB, Jack 3.5 mm, Altoparlanti per Computer Laptop TV",
-    "brand": "GXTrust",
-    "model": "25332",
-    "image": "https://m.media-amazon.com/images/I/31o4Q0RH3pL._SL500_.jpg",
-    "price": {
-      "value": 31.44,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 3,
-      "salesRank": 250,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "PICCOLO ALTOPARLANTE, SUONO COMPATTO – Con una potenza di picco di 12 W (6 W RMS), la soundbar Rhox offre un audio nitido per l’uso quotidiano senza occupare spazio",
-      "POTENZA STEREO – Anche se la soundbar Rhox sembra un unico altoparlante PC, in realtà contiene due altoparlanti integrati. Goditi un suono stereo chiaro progettato per l'ascolto a corto raggio",
-      "SPETTACOLO DI LUCI – Una soundbar da PC con la barra luminosa; con le luci RGB in fondo alla soundbar Thorne regolabili in 6 diverse modalità luminose, il successo della festa è garantito!",
-      "COMANDI A PORTATA DI MANO – Con la grande manopola illuminata al centro della soundbar Rhox, hai il pieno controllo sul volume",
-      "PLUG & PLAY – Collega il cavo da 3,5 mm per l’audio, collega la porta USB per l’alimentazione e riproduci le tue canzoni preferite! L’affidabile connessione cablata di Rhox è sempre pronta all’uso"
-    ]
-  },
-  {
-    "asin": "B0HFWRP6PN",
-    "category": "soundbar",
-    "title": "WiiM Bar Smart Soundbar 3.0.2 Dolby Atmos & DTS, touchscreen da 2,1 pollici | 8 Driver, 4 Radiatori Passivi, RoomFit, HDMI eARC; Espandibile a 5.1.2 con Dispositivi WiiM Compatibili Venduti Separatamente",
-    "brand": "WiiM",
-    "model": "BAR001",
-    "image": "https://m.media-amazon.com/images/I/219GvYujGLL._SL500_.jpg",
-    "price": {
-      "value": 499,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 4,
-      "salesRank": 887841,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "Guarda il suono – Controlla il tuo intrattenimento a colpo d’occhio grazie al vivace display touch rotondo da 2,1\" di WiiM Bar. Visualizza copertine degli album, informazioni sulla riproduzione, impostazioni EQ, preset e altro ancora direttamente dalla soundbar, mentre ti godi un’esperienza TV e musicale di qualità premium.",
-      "Audio cinematografico immersivo – Dai vita a film, serie TV e videogiochi con Dolby Atmos e DTS:X. Il sistema a 8 driver di WiiM Bar, con 4 radiatori passivi, offre un ampio palcoscenico sonoro, dialoghi nitidi, bassi potenti ed effetti sonori dall’alto grazie al design a 3.0.2 canali.",
-      "Costruisci il tuo home theater nel tempo – Inizia con un coinvolgente audio Dolby Atmos 3.0.2 ed espandi il sistema fino a un home theater wireless 5.1.2 quando vuoi. Aggiungi diffusori surround e subwoofer WiiM compatibili per un’esperienza ancora più ampia e immersiva.",
-      "Musica quando vuoi – Più di una semplice soundbar per TV, WiiM Bar riproduce musica di alta qualità in streaming da Spotify, TIDAL, Qobuz, radio Internet e dalla tua libreria personale. Usa l’app WiiM Home, Google Cast, Spotify Connect, TIDAL Connect, Alexa Cast o Roon per ascoltare la musica come preferisci.",
-      "Audio intelligente per ogni momento – La correzione automatica RoomFit aiuta a ottimizzare la riproduzione in base al tuo ambiente, mentre Clear Voice, AI Dialog Enhancement e Night Mode migliorano la chiarezza dei dialoghi e aiutano a gestire gli effetti sonori più intensi durante film, TV e ascolti notturni. Personalizza il suono con l’EQ e controlla tutto tramite l’app WiiM Home o il telecomando."
-    ]
-  },
-  {
-    "asin": "B0CCRDYSNS",
-    "category": "soundbar",
-    "title": "Hisense HS2100 Soundbar 2.1, 240W, Subwoofer Sottile Esterno wireless, Supporta Dolby Digital e DTS Virtual:X, Bluetooth, HDMI, USB, Ingresso Audio Ottico",
-    "brand": "Hisense",
-    "model": "HS2100",
-    "image": "https://m.media-amazon.com/images/I/21CdyQOvbbL._SL500_.jpg",
-    "price": {
-      "value": 88.49,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "salesRank": 937,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "Soundbar 2.1 240W",
-      "Subwoofer Esterno wireless con design sottile ed elegante",
-      "Supporta Dolby Digital e DTS Virtual:X",
-      "HDMI, USB, Ingresso Audio Ottico, Cavo Ottico"
-    ]
-  },
-  {
-    "asin": "B0F635Z5TS",
-    "category": "soundbar",
-    "title": "Samsung Soundbar HW-B46CF/ZF Serie B, 3 Speaker, Wireless, Dolby 2ch, Audio a 2.1 Canali, DTS 2ch, Surround Sound Expansion, Voice Enhance Mode, Titan Black, 2025",
-    "brand": "Samsung",
-    "model": "HW-B46CF/ZF",
-    "image": "https://m.media-amazon.com/images/I/21+VcFNcnrL._SL500_.jpg",
-    "price": {
-      "value": 149,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 7,
-      "salesRank": 1573,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "Soundbar Samsung Serie B con 3 speaker, Dolby Atmos wireless sui TV Samsung e DTS Virtual:X per un suono 3D super immersivo, Compatibile con il telecomando TV Samsung, Collegamento tramite Bluetooth",
-      "Audio a 2.1 canali: suono surround potenziato dal woofer integrato che supporta la modalità Bass Boost, Audio perfettamente bilanciato per regalarti un’esperienza di ascolto da cinema",
-      "Compatibile con Wireless Surround Sound: espandi il suono grazie al kit di diffusori posteriori wireless, Adaptive Sound per un suono ottimizzato in base alla scena, Night Mode per ridurre i decibel durante la visione nelle ore notturne",
-      "Voice Enhance per cogliere ogni parola nei dialoghi, Game Mode per effetti sonori 3D durante il gioco, HDMI ARC con qualità audio invariata",
-      "Contenuto: 1x Samsung Soundbar HW-B46CF/ZF Serie B, Include telecomando e staffa da muro, Dimensioni speaker principale (LxAxP): 85,8 x 5,9 x 7,5 cm, Peso: 1,8 kg, Colore: Titan Black"
-    ]
-  },
-  {
-    "asin": "B0D7ZVFSPW",
-    "category": "soundbar",
-    "title": "Hisense HS2000, soundbar a 2.1 canali con subwoofer integrato, potenza audio max 240 W, Dolby Audio, DTS Virtual:X, TV Mode, EzPlay",
-    "brand": "Hisense",
-    "model": "HS2000",
-    "image": "https://m.media-amazon.com/images/I/11SQmlQFqbL._SL500_.jpg",
-    "price": {
-      "value": 79.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 8,
-      "salesRank": 1788,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "Soundbar All in One 2.1 240W",
-      "Subwoofer Integrato",
-      "Supporta Dolby Digital Plus e DTS Virtual:X",
-      "Bluetooth 5.3/ HDMI ARC/USB/Ingresso Audio Ottico"
-    ]
-  },
-  {
-    "asin": "B0HC7JV5DX",
-    "category": "soundbar",
-    "title": "Bose Diffusore per TV (2ª Gen) – Soundbar compatta con Bluetooth e collegamento HDMI-ARC, dialoghi nitidi, Dolby Atmos, bassi profondi, telecomando incluso per una configurazione semplice, nero",
-    "brand": "Bose",
-    "model": "901067-2100",
-    "image": "https://m.media-amazon.com/images/I/31etv7lDHfL._SL500_.jpg",
-    "price": {
-      "value": 249.95,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 10,
-      "salesRank": 4622,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "SUONO TV MIGLIORE: Una sola soundbar per un audio cristallino. Il tweeter centrale rende i dialoghi nitidi. I diffusori destro e sinistro sono orientati per offrire un’ampia scena sonora naturale, bassi profondi e un suono migliore rispetto alla generazione precedente.",
-      "DIALOGHI MIGLIORATI: Non perderti nemmeno una sillaba di ciò che guardi. La tecnologia proprietaria Bose Dialogue Mode migliora i contenuti ricchi di dialoghi, mettendo le voci in primo piano rispetto ai suoni di sottofondo, per un audio forte e chiaro.",
-      "CONFIGURAZIONE SEMPLICISSIMA: Un audio da cinema con la semplicità del plug and play. Usa il cavo HDMI incluso per configurare la soundbar in pochi secondi o collegala tramite cavo audio ottico (venduto separatamente).",
-      "SOUNDBAR BLUETOOTH: Quando tutto è a un livello superiore, anche la musica lo è. Collega la musica, i contenuti audio o i podcast che preferisci tramite Bluetooth e controlla la connessione e la riproduzione con il telecomando incluso.",
-      "DESIGN RINNOVATO E COMPATTO: Le stesse dimensioni compatte, oggi con uno stile rinnovato. La soundbar si adatta perfettamente allo spazio davanti al televisore. Alta poco più di 5 cm, presenta un nuovo design dai profili arrotondati."
-    ]
-  },
-  {
-    "asin": "B0D1CR2C3J",
-    "category": "soundbar",
-    "title": "Bose Solo Soundbar Serie 2 diffusore per TV Bluetooth, Nero",
-    "brand": "Bose",
-    "model": "885866-2100",
-    "image": "https://m.media-amazon.com/images/I/21qgbVlxR7L._SL500_.jpg",
-    "price": {
-      "value": 159.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 11,
-      "salesRank": 4029,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "Suono straordinario dalla tua TV—La Bose Solo Soundbar Serie 2 è un diffusore per TV Bluetooth che semplifica la comprensione di ogni parola e migliora il suono della TV con dialoghi più chiari grazie alla modalità dialogo ottimizzata. All'interno, due driver full-range angolati che assicurano prestazioni audio ampie.",
-      "Soundbar Bluetooth compatta e facile da usare—Questa soundbar è alta circa 7 cm e può essere posizionata sotto la maggior parte dei TV. È inoltre inclusa una staffa da parete in acciaio di alta qualità per montare la soundbar a filo con la parete. Fissa la soundbar alla parete per un design minimalista e utilizza un telecomando intuitivo per navigare rapidamente. Piccole spie LED sulla parte anteriore indicano quando sono attivate determinate funzioni.",
-      "Design rinnovato con colore della griglia e logo lavorato in modo nuovo.—La Bose Solo Soundbar Serie 2 presenta una griglia nera per un modello più al passo coi tempi ed esteticamente rifinito con un nuovo look.",
-      "Maggiore chiarezza: soundbar per dialoghi chiari. In modalità dialogo migliore, la Bose Solo Soundbar Serie 2 semplifica la comprensione di ogni singola parola, senza la necessità di regolare il volume. Basta premere il pulsante \"Dialogue Mode\" sul telecomando in dotazione per attivare questa funzione.",
-      "Decodifica Dolby integrata—La Solo Soundbar Serie 2 presenta la decodifica Dolby integrata per creare un'esperienza di ascolto più ricca e soddisfacente con un'autenticità straordinaria."
-    ]
-  },
-  {
-    "asin": "B0F1D7Y1YG",
-    "category": "soundbar",
-    "title": "Samsung Soundbar HW-B400F/ZF Serie B, 4 Speaker, Wireless, Dolby 2ch, Audio a 2.0 Canali, DTS 2ch, Surround Sound Expansion, Voice Enhance Mode, Titan Black, 2025",
-    "brand": "Samsung",
-    "model": "HW-B400F/ZF",
-    "image": "https://m.media-amazon.com/images/I/11woYNH4U2L._SL500_.jpg",
-    "price": {
-      "value": 79,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 12,
-      "salesRank": 1573,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "Soundbar Samsung Serie B con 4 speaker per un'esperienza di ascolto immersiva, Compatibile con il telecomando TV Samsung, Collegamento tramite Bluetooth",
-      "Audio a 2.0 canali: sistema audio completo con un woofer integrato per bassi potenti, Audio perfettamente bilanciato per regalarti un’esperienza di ascolto da cinema",
-      "Surround Sound Expansion per proiettare il suono in tutte le direzioni, verticalmente e orizzontalmente, Voice Enhance per ascoltare chiaramente i dialoghi senza perdere una parola",
-      "Night Mode comprime i bassi e riduce i decibel per poter guardare la TV anche di notte senza disturbare, HDMI ARC con qualità audio invariata",
-      "Contenuto: 1x Samsung Soundbar HW-B400F/ZF Serie B, Include telecomando e staffa da muro, Dimensioni speaker principale (LxAxP): 103 x 5,9 x 10,5 cm, Peso: 2,2 kg, Colore: Black"
-    ]
-  },
-  {
-    "asin": "B0HHMG1HRZ",
-    "category": "soundbar",
-    "title": "Saiyin Soundbar Bluetooth per TV, da 11,7 pollici | Formato compatto e grande potenza, ingressi BT/Ottico/Aux, potenza di picco 48 W, per TV/PC/Video Giochi",
-    "brand": "Saiyin",
-    "model": "SDS6301M Plus-ITSY",
-    "image": "https://m.media-amazon.com/images/I/31OcwWbNerL._SL500_.jpg",
-    "price": {
-      "value": 39.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:43:38.092Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 13,
-      "salesRank": 2898,
-      "checkedAt": "2026-12-30T11:43:38.092Z"
-    },
-    "features": [
-      "【Audio Cristallino e Bilanciato】Goditi un suono ricco e completo con questa soundbar (alimentata da un adattatore CA), che vanta 48 W di potenza di picco e bassi e alti perfettamente calibrati. Ideale per film, musica e giochi, senza acuti stridenti né bassi confusi. Sistemi stereo da scaffale.",
-      "【Design Compatto, Grande Impatto】Con dimensioni di soli 11,7\" x 3,5\" x 2,5\", questa elegante soundbar si adatta perfettamente sotto qualsiasi schermo o su mensole strette, rendendola la soluzione ideale per risparmiare spazio nei sistemi audio per smart TV.",
-      "【Tre Opzioni di Connessione + Uscita Sub】Collega questa soundbar al tuo TV, computer o smartphone tramite Bluetooth, ottico o AUX. Quando sei pronto per un basso più profondo, basta collegare un subwoofer attivo all'uscita dedicata per potenziare il tuo sistema audio per smart TV.",
-      "【Esperienza Visiva Senza Distrazioni】Delicati e discreti indicatori LED sul lato destro rimangono fuori dalla vista durante film o programmi, così la tua soundbar per TV migliora l'audio senza che luci lampeggianti rovinino l'atmosfera — puro immersive, zero abbagliamento.",
-      "【Modalità Standby Intelligente】La spia rossa della soundbar indica la modalità standby sicura. Consuma energia minima e non influisce sulla durata del prodotto. Non è necessario scollegarla quando non è in uso."
     ]
   },
   {
