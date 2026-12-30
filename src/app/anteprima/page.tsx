@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { ComparisonTable } from "@/components/ComparisonTable";
 import { RankingBoard } from "@/components/RankingBoard";
-import { getCategory } from "@/lib/catalog";
+import { categoryPath, getCategory } from "@/lib/catalog";
 import { rankCategory } from "@/lib/ranking";
 import type { Product } from "@/lib/types";
 import { toCardModel } from "@/lib/view";
@@ -38,7 +38,7 @@ export default function PreviewPage() {
     <>
       <div className="preview-banner"><p>ANTEPRIMA DI SVILUPPO · DATI DI ESEMPIO FITTIZI · NON PUBBLICATA</p></div>
       <div className="container doc">
-        <RankingBoard products={cards} category={category.slug} />
+        <RankingBoard products={cards} category={category.slug} categoryName={category.name} categoryPath={categoryPath(category)} />
         <div className="mt-6"><ComparisonTable products={cards} specs={category.specs} category={category.slug} /></div>
       </div>
     </>

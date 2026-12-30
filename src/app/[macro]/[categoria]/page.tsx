@@ -135,7 +135,7 @@ export default async function CategoryPage({ params }: Props) {
 
         <section aria-label="Classifica">
           {cards.length > 0 ? (
-            <RankingBoard products={cards} category={category.slug} />
+            <RankingBoard products={cards} category={category.slug} categoryName={category.name} categoryPath={categoryPath(category)} />
           ) : (
             <div className="pending">
               <h2>Classifica in aggiornamento</h2>

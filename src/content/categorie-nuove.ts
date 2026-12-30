@@ -226,6 +226,12 @@ export const AREA_IN_ATTESA: Record<string, string> = {
   ...Object.fromEntries(Object.entries(PROPOSTE_DICEMBRE_2026).flatMap(([macro, rows]) => rows.map((r) => [r[0], macro]))),
 };
 
+/**
+ * Categorie di IN_ATTESA già pubblicate: compaiono sul sito nell'area indicata da AREA_IN_ATTESA.
+ * Per pubblicarne un'altra basta aggiungere qui il suo slug.
+ */
+export const PUBBLICATE_DA_ATTESA: string[] = [];
+
 export const IN_ATTESA: Row[] = [
   ["lettiere-autopulenti", "Lettiere autopulenti", "Lettiere automatiche che separano e raccolgono i rifiuti da sole, per meno pulizie e meno odori.", "capacita:Capacità cassetto|peso-gatto:Peso gatto:kg|sensori:Sensori|app:App"],
   ["gps-cani", "Localizzatori GPS per cani", "Tracker GPS da collare per sapere sempre dove si trova il cane, con zone sicure e storico delle passeggiate.", "copertura:Copertura|autonomia:Autonomia:giorni|abbonamento:Abbonamento|impermeabile:Impermeabile"],

@@ -3,12 +3,22 @@ import { ProductCard } from "./ProductCard";
 
 // Classifica: solo 10 prodotti, nell'ordine ufficiale. Niente filtri né ordinamenti:
 // con una lista così corta basta scorrerla.
-export function RankingBoard({ products, category }: { products: CardModel[]; category: string }) {
+export function RankingBoard({
+  products,
+  category,
+  categoryName,
+  categoryPath,
+}: {
+  products: CardModel[];
+  category: string;
+  categoryName: string;
+  categoryPath: string;
+}) {
   if (!products.length) return <p className="pending">Classifica in preparazione.</p>;
   return (
     <ol className="ranking">
       {products.map((p) => (
-        <ProductCard key={p.asin} p={p} category={category} />
+        <ProductCard key={p.asin} p={p} category={category} categoryName={categoryName} categoryPath={categoryPath} />
       ))}
     </ol>
   );

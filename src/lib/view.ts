@@ -50,7 +50,7 @@ export function toCardModel(p: RankedProduct, category: Category, now = new Date
     } : undefined,
     price: price && { value: p.price!.value, ...price },
     specs: category.specs.map((s) => ({ key: s.key, label: s.label, value: formatSpec(p.specs?.[s.key], s.unit) })),
-    features: (p.features ?? []).map((f) => (f.length > 180 ? f.slice(0, 177).trimEnd() + "…" : f)).slice(0, 3),
+    features: (p.features ?? []).map((f) => (f.length > 180 ? f.slice(0, 177).trimEnd() + "…" : f)).slice(0, 5),
     strengths: (p.strengths ?? []).slice(0, 4),
     weaknesses: (p.weaknesses ?? []).slice(0, 3),
     breakdown: {
