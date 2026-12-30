@@ -36,12 +36,12 @@
     "category": "droni",
     "title": "DJI Air 3S Combo Fly More (RC 2 con schermo), drone 4K",
     "brand": "DJI",
-    "image": "https://m.media-amazon.com/images/I/61t4RQOHaML._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41usgOywFPL._SL500_.jpg",
     "price": {
-      "value": 1577.99,
+      "value": 1599,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:44:24.560Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.7,
@@ -59,19 +59,32 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Fotocamera ottimizzata per immagini di viaggio - La fotocamera principale con CMOS da 1\" di Air 3S offre immagini mozzafiato ricche di dettagli in scenari a bassa luminosità come tramonti o paesaggi notturni.",
+      "Cattura immagini con dettagli vibranti - Registra video cinematografici in 4K/60fps HDR fino a 14 stop di gamma dinamica [4] per osservare la bellezza delle nuvole e l'alba e il tramonto nei minimi dettagli.",
+      "Modalità Panorami liberi - Crea scatti panoramici perfetti unendo più immagini. I panorami grandangolari offrono un raggio di selezione più ampio, i panorami con teleobiettivo medio offrono immagini con più dettagli e meno distorsione.",
+      "Riprese notturne in sicurezza - LiDAR frontale e sensori addizionali consentono il rilevamento omnidirezionale degli ostacoli in notturna, permettendo al drone di aggirare gli edifici durante il volo. [1]",
+      "Ritorno automatico intelligente di nuova generazione - Algoritmi aggiornati e potenti permettono a Air 3S di selezionare in modo intelligente il percorso RTH ottimale per tornare velocemente al punto di partenza, anche in aree con segnale GPS debole. [6]"
+    ],
+    "priceHistory": [
+      {
+        "value": 1599,
+        "at": "2026-12-30T10:44:24.560Z"
+      }
+    ]
   },
   {
     "asin": "B0CFF4RYDM",
     "category": "droni",
     "title": "DJI Mini 4 Pro Fly More Combo con DJI RC 2 (radiocomando c",
     "brand": "DJI",
-    "image": "https://m.media-amazon.com/images/I/51l0mrdW+VL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31cfpX7ZzNL._SL500_.jpg",
     "price": {
-      "value": 938.24,
+      "value": 929.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:44:24.560Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -91,19 +104,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Sotto i 249 g, non è richiesto alcun esame[1] - Leggero, conforme alle normative C0, nessun test richiesto nella maggior parte dei Paesi! Goditi il divertimento del volo senza noiosi processi di richiesta e tempi di attesa infiniti.",
+      "Video verticali HDR in 4K/60fps - Mostra albe, tramonti e scene notturne con una chiarezza impressionante. Condividi i video istantaneamente e senza bisogno di alcuna modifica. Goditi filmati di alta qualità direttamente dalla fotocamera!",
+      "Rilevamento omnidirezionale degli ostacoli per una maggiore sicurezza - Grazie a capacità di rilevamento precise in tutte le direzioni, puoi volare in sicurezza con il drone che rileverà meglio gli ostacoli!",
+      "Voli ininterrotti con durata della batteria estesa - Sperimenta una durata della batteria estesa per voli ininterrotti e più lunghi[3]. Non preoccuparti più della batteria e lascia che nulla ti fermi durante i tuoi voli.",
+      "Riprese aeree in tempo reale con trasmissione video FHD fino a 20 km[2] - Un elemento essenziale per voli lunghi e immagini di alta qualità. Sperimenta una trasmissione senza ritardi, immergendoti in prospettive in tempo reale come mai prima d'ora."
+    ],
+    "priceHistory": [
+      {
+        "value": 929.87,
+        "at": "2026-12-30T10:44:24.560Z"
+      }
+    ]
   },
   {
     "asin": "B0CQ8DG1CX",
     "category": "droni",
     "title": "Drone DJI Mini 3 con video 4K HDR e autonomia di 38 min",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/51XA64YttvL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31vQU6r5pvL._SL500_.jpg",
     "price": {
       "value": 339,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:44:24.560Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -123,19 +149,32 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Leggero e compatto: Mini 3 pesa meno di 249 g. Perfetto da portare con te nelle tue avventure, da escursioni, viaggi on the road e giornate in spiaggia",
+      "Durata della batteria estesa: con un’autonomia fino a 38 minuti, puoi portare Mini 3 ovunque durante il tuo viaggio o effettuare lunghi voli senza preoccuparti della batteria",
+      "Immagini straordinarie: Riprendi in 4K HDR per riprese aeree cristalline. Cattura i dettagli nelle luci e nelle ombre, sia di giorno che di notte",
+      "Cattura l'altezza, sii social: con la funzione Riprese verticali, potrai facilmente riprendere soggetti alti come grattacieli e cascate. Dopo aver scattato, le immagini avranno l'orientamento perfetto per postarle su Instagram o TikTok",
+      "Concentrati sul momento: scatti epici sono sempre a portata di mano. Usa QuickShots per scegliere modelli di volo dinamici o catturare una vista mozzafiato con la funzione Panorama"
+    ],
+    "priceHistory": [
+      {
+        "value": 339,
+        "at": "2026-12-30T10:44:24.560Z"
+      }
+    ]
   },
   {
     "asin": "B087N4WY8V",
     "category": "droni",
     "title": "DJI Mavic Air 2 Fly More Combo Drone Quadcopter UAV con Te",
     "brand": "DJI",
-    "image": "https://m.media-amazon.com/images/I/71QJRpLCFTL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41Ma6KiD2BL._SL500_.jpg",
     "price": {
-      "value": 835,
+      "value": 530,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:44:24.560Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.6,
@@ -153,38 +192,52 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Dettagli nitidi: realizza scatti da 48 mp con un sensore cmos da 1/2\", mentre lo stabilizzatore a 3 assi consente di creare video 4k/60fps molto fluidi",
+      "Effetti cinematografici: mavic air 2 supporta hyperlapse 8k, per reinterpretare il tempo e lo spazio in riprese sorpredenti, non sarà necessario ricorrere a complessi lavori di post-produzione",
+      "Voli lunghi: grazie alla durata della batteria di ben 34 minuti, realizzerai scatti epici, mentre il sistema anti-collisione usa sensori avanti, indietro e verso il basso per una maggior sicurezza",
+      "Voli distanti: ocusync 2.0 offre una distanza di trasmissione video fino a 10 km, con immagini in streaming full HD a 1080p, esplora con libertà e nitidezza il tuo scatto ottimo",
+      "Voli smart: grazie a spotlight 2.0 la telecamera inquadra un soggetto durante il volo, mentre con activetrack 3.0 il soggetto sta al centro dell'inquadratura; poi 3.0 traccia soggetti in movimento"
+    ],
+    "priceHistory": [
+      {
+        "value": 530,
+        "at": "2026-12-30T10:44:24.560Z"
+      }
+    ]
   },
   {
     "asin": "B0H7R54KTX",
     "category": "droni",
     "title": "Drone con Telecamera 4K HD per Principianti, 84 Minuti di",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/71OeMjuqbuL._AC_SL500_.jpg",
-    "price": {
-      "value": 89.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/513khOF9pKL._SL500_.jpg",
     "rating": {
       "average": 5,
       "count": 111,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "【Gittata di controllo ultra-lunga | 800 m (2650 piedi)】Dotata di una gittata straordinaria di 800 m (2650 piedi), supera di gran lunga i modelli standard limitati a 250 piedi. Questa portata estesa garantisce un volo totalmente libero e senza limiti nel cielo, per esplorazioni aeree senza vincoli.",
+      "【Motori brushless resistenti + 3 batterie potenziate | 60 min di volo cumulato】I motori brushless in lega robusta resistono perfettamente ai venti forti, offrendo un volo più veloce, silenzioso e stabile. Grazie a 3 batterie migliorate, raggiunge fino a 84 minuti di volo cumulato: un’esperienza aerea continua, senza interruzioni fastidiose.",
+      "【Fotocamera 4K HD grandangolare 120° | Doppia fotocamera intercambiabile】Fotocamera frontale HD e fotocamera ottica inferiore a flusso sono intercambiabili, catturando immagini in tempo reale mozzafiato dal cielo e monitoraggio preciso del terreno sottostante. Scatta foto e registra video 4K HD grandangolare 120° con alta definizione, ovunque tu sia.",
+      "【Funzionalità intelligenti complete | Pilotaggio intuitivo per principianti】Tutte le funzioni essenziali per un volo semplice e divertente: posizionamento ottico a flusso, mantenimento dell’altitudine automatico, FPV (visuale in prima persona), decollo/atterraggio one-click, capriola e rotazione one-click, modalità Segui-Me, volo su traiettoria predefinita, modalità senza orientamento, regolazione di velocità, selfie con gesti e volo agile.",
+      "【Design compatto pieghevole | Acquista 100% sicuro】Pesa meno di 249 g, il regalo perfetto per Natale, anniversari e occasioni speciali per i tuoi cari. Design compatto pieghevole + borsa trasportabile inclusa: portalo con te dovunque, senza sforzo. Inoltre, garanzia 1 anno + supporto clienti permanente ti assicurano un acquisto senza preoccupazioni."
+    ]
   },
   {
     "asin": "B0H44PNQC8",
     "category": "droni",
     "title": "Drone con Camera, Droni per Bambini Schermo LCD FPV Live V",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/61Ps3Oz7dzL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/415tO0H7jKL._SL500_.jpg",
     "price": {
-      "value": 59.99,
+      "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:44:24.560Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.8,
@@ -201,39 +254,47 @@
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "【Drone con Fotocamera per Adulti】Sebbene il TT19LCD non sia un drone dotato di fotocamera 4K, è provvisto di una fotocamera FPV HD con obiettivo regolabile elettricamente a 90°. Dai continenti agli oceani, dalle foreste alle montagne, offre immagini ricche di dettagli e una riproduzione accurata dei colori. I video e le immagini risultano più nitidi e fluidi rispetto a quelli di molti droni a 720p e 1080p. , potrai catturare senza sforzo splendide riprese aeree. Inoltre, la seconda telecamera — la telecamera a flusso ottico — analizza continuamente i dati delle immagini del terreno durante il volo, consentendo un posizionamento preciso in volo stazionario anche in piccoli spazi interni.",
+      "【Drone con Schermo sul Telecomando】Il drone è dotato di uno schermo HD da 2,8 pollici che garantisce una trasmissione video in tempo reale stabile e fluida. Ciò elimina la seccatura di dover collegare uno smartphone come monitor, come invece avviene con i droni tradizionali, ed evita inoltre problemi quali il surriscaldamento costante del telefono e le interruzioni dell'immagine durante le calde giornate estive. Il controller supporta una memoria espandibile fino a 32 GB e offre spazio in abbondanza, consentendovi di immortalare innumerevoli momenti indimenticabili senza dovervi preoccupare che lo spazio di archiviazione si esaurisca.",
+      "【Drone per Adulti FPV Droni】Questo drone telecomandato con schermo LCD è dotato di un sistema integrato di prevenzione degli ostacoli a 270°, che rileva con precisione gli ostacoli sulla sua traiettoria ed esegue manovre evasive, riducendo notevolmente il rischio di collisione. Sia in spazi interni ristretti che su terreni esterni complessi, garantisce una protezione a 360°. Il controller con schermo è dotato di una batteria al litio ricaricabile integrata, che può essere ricaricata più volte. In questo modo si risparmia sul costo di acquisto delle batterie di ricambio e si contribuisce alla tutela dell’ambiente.",
+      "【Mini Drone with Camera】Questo mini drone è dotato di potenti funzionalità. Tramite i pulsanti sullo schermo LCD è possibile eseguire con estrema facilità acrobazie a 360° e capriole, seguire percorsi prestabiliti, utilizzare la modalità headless, regolare la velocità su 3 livelli e decollare e atterrare con un semplice tocco. Che siate principianti o piloti esperti, la disposizione intuitiva dei pulsanti del telecomando garantisce una maggiore sicurezza durante l'utilizzo. Grazie alla fotografia aerea e a una vasta gamma di modalità di volo, il divertimento senza pensieri è assicurato.",
+      "【Batteria Modulare + Design Pieghevole】Questo drone con fotocamera per adulti soddisfa le diverse esigenze di fotografia quotidiana e riprese aeree. Grazie al design a bracci pieghevoli, si ripiega fino a raggiungere dimensioni incredibilmente compatte, entrando facilmente in uno zaino o persino nella tasca di un cappotto. Che si tratti di escursioni in montagna o di voli sopra i paesaggi urbani, questo drone è il tuo compagno di viaggio più compatto, sempre pronto a spiccare il volo. Il design modulare offre un montaggio e uno smontaggio più efficienti durante l'uso del prodotto, garantendo al contempo una maggiore sicurezza."
+    ],
+    "priceHistory": [
+      {
+        "value": 69.99,
+        "at": "2026-12-30T10:44:24.560Z"
+      }
+    ]
   },
   {
     "asin": "B0H552Z8D3",
     "category": "droni",
     "title": "Drone GPS con Fotocamera 4K UHD, 90 min Volo (3 Batterie)",
     "brand": "Generico",
-    "image": "https://m.media-amazon.com/images/I/71ZmFrxEesL._AC_SL500_.jpg",
-    "price": {
-      "value": 109.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/418XzJmRnXL._SL500_.jpg",
     "rating": {
       "average": 4.9,
       "count": 105,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
-    }
+    },
+    "features": [
+      "【Drone di dimensioni medie < 0,25 kg – Pratico & di Alta Qualità】Il N11 PRO è realizzato con una composizione di materiali esclusiva e si presenta come un drone GPS di dimensioni medie di notevole qualità (non un drone mini). Con un peso inferiore a 0,25 kg, offre una soluzione di volo semplice ed è quindi ideale per scattare riprese mozzafiato in movimento, ovunque tu sia.",
+      "【Potenti Funzioni GPS – Volo Intelligente】Le funzioni di volo intelligente supportate da GPS come \"Seguimento Automatico\", \"Volo con Tocco\" e \"Punto di Interesse\" permettono al drone di volare autonomamente. In questo modo, le tue mani e la tua mente sono libere per creare video e foto, permettendoti di divertirti di più nel processo creativo – perfetto sia per creativi solitari che per principianti.",
+      "【Motori Senza Spazzole & Eccellente Prestazione di Volo】I robusti motori senza spazzole in lega si distinguono per l'elevata resistenza al vento, garantendo un volo più veloce, silenzioso e potente. Dotato di tre batterie, il drone raggiunge un tempo di volo totale di fino a 90 minuti, con un raggio di controllo di 3328 piedi (circa 1014 metri) – permettendogli di muoversi liberamente e senza limiti nel cielo.",
+      "【Fotocamera 4K UHD – Riprese Professionali con Flessibilità】La fotocamera UHD 4K offre immagini ad alta risoluzione e ti permette di catturare foto mozzafiato (4096x3072 pixel) e video (2048x1080 pixel). È dotata di un obiettivo grandangolare da 100°, regolabile fino a 90° tramite telecomando o app – ampliare il tuo campo visivo e aumentare il divertimento in ogni momento prezioso. La trasmissione FPV a 5GHz garantisce inoltre una trasmissione video in tempo reale stabile e fluida.",
+      "【Doppio Sistema di Posizionamento – Volo Sicuro】 Il flusso ottico garantisce voli sicuri in ambiente interno, mentre il GPS è responsabile delle manovre stabili all'aperto. Il sistema mantiene il drone con precisione all'altitudine desiderata, per assicurare riprese di maggiore qualità. Inoltre, il GPS consente il ritorno automatico in caso di batteria scarica, perdita di segnale o semplicemente premendo il tasto Return con un solo tocco, riducendo notevolmente le preoccupazioni per la perdita del drone."
+    ]
   },
   {
     "asin": "B07FTPX71F",
     "category": "droni",
     "title": "DJI Neo, mini drone con fotocamera UHD 4K per adulti",
     "brand": "DJI",
-    "image": "https://m.media-amazon.com/images/I/61en6CJXsFL._AC_SL500_.jpg",
-    "price": {
-      "value": 132,
-      "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
+    "image": "https://m.media-amazon.com/images/I/31PFJaM0S0L._SL500_.jpg",
     "rating": {
       "average": 4.5,
       "count": 12575,
@@ -252,19 +313,26 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
+    },
+    "features": [
+      "Leggero e conforme alle normative - Neo è più leggero di molti smartphone! Mai più esami di certificazione: con soli 135 g di peso, Neo rientra nelle categorie A1 e A3 ed è conforme alla normativa C0.",
+      "Decollo e atterraggio sul palmo della mano, vai senza radiocomando [1] - Neo decolla dalla tua mano solo premendo un pulsante. Sicuro e facile da usare, Neo è il compagno ideale per i tuoi BBQ in famiglia e le escursioni con gli amici.",
+      "Tracciamento del soggetto e QuickShot - Registra facilmente vlog straordinari mentre DJI Neo ti segue con intelligenza. Filmare immagini professionali non è mai stato così facile, grazie alle otto modalità creative QuickShot!",
+      "Diverse modalità di controllo, divertimento versatile - Fai volare Neo senza radiocomando, con i comandi vocali (inglese/cinese), usando l'app mobile oppure il radiocomando. Tante opzioni per far volare chiunque!",
+      "Video ultra stabilizzati in 4K [8] - Nelle escursioni, in kayak, la tecnologia di stabilizzazione DJI, insieme alla resistenza al vento di livello e all'UHD 4K, ti garantiranno filmati fluidi e di alta qualità."
+    ]
   },
   {
     "asin": "B0FJ1S18HF",
     "category": "droni",
     "title": "DJI Neo 2 (drone singolo), drone 4K leggero con fotocamera",
     "brand": "DJI",
-    "image": "https://m.media-amazon.com/images/I/61a0qGNG7KL._AC_SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31tMJ8yb-QL._SL500_.jpg",
     "price": {
-      "value": 212.49,
+      "value": 221.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
+      "checkedAt": "2026-12-30T10:44:24.560Z",
+      "source": "api"
     },
     "rating": {
       "average": 4.5,
@@ -284,6 +352,23 @@
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Design leggero e portatile - Con un peso di soli 151 g [9] e certificazione C0, questo drone compatto è dotato di paraeliche a copertura totale per un trasporto e un volo più sicuri e senza preoccupazioni.",
+      "Decollo e atterraggio dal palmo [1], controllo con gesti [2] - Goditi la semplicità del decollo e dell’atterraggio dal palmo della mano, oltre a controlli gestuali intuitivi per un utilizzo a mani libere e un’esperienza di volo senza interruzioni.",
+      "Tracciamento fluido e affidabile - ActiveTrack [3] mantiene il soggetto sempre a fuoco, mentre Apple Watch consente di visualizzare la trasmissione in diretta, controllare lo stato di volo o utilizzare il controllo vocale per regolare il tracciamento [17].",
+      "Cattura facilmente i tuoi momenti con SelfieShot - Scatta ricordi memorabili in modo semplice con SelfieShot, che consente selfie rapidi e comodi in qualsiasi momento con un semplice tocco.",
+      "Sicurezza a 360° e volo flessibile - Vola con sicurezza grazie al rilevamento ostacoli omnidirezionale [8] e goditi un volo versatile [13] per avventure aeree più sicure e dinamiche."
+    ],
+    "priceHistory": [
+      {
+        "value": 221.99,
+        "at": "2026-12-30T10:44:24.560Z"
+      }
+    ],
+    "listPrice": {
+      "value": 239,
+      "checkedAt": "2026-12-30T10:44:24.560Z"
     }
   }
 ]
