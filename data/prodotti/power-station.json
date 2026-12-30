@@ -28,7 +28,7 @@
     "price": {
       "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -59,7 +59,7 @@
     "priceHistory": [
       {
         "value": 1299,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -81,6 +81,18 @@
       "𝐁𝐚𝐭𝐭𝐞𝐫𝐢𝐚 𝐋𝐅𝐏 𝐝𝐚 𝟏𝟎.𝟎𝟎𝟎 𝐜𝐢𝐜𝐥𝐢 : alimentata da celle LFP da 314 Ah, l'S2000 ha una durata di 15 anni, equivalente a 10.000 cicli di ricarica.",
       "𝟔 𝐦𝐨𝐝𝐚𝐥𝐢𝐭à 𝐝𝐢 𝐫𝐢𝐜𝐚𝐫𝐢𝐜𝐚 : Supporta fino a 400 W di ingresso solare. Ricarica tramite CA + solare, presa a muro, generatore, pannelli solari, caricabatterie per alternatore o presa per auto, sempre e Xovunque.",
       "𝐀𝐥𝐢𝐦𝐞𝐧𝐭𝐚 𝐢𝐥 𝟗𝟗% 𝐝𝐞𝐠𝐥𝐢 𝐞𝐥𝐞𝐭𝐭𝐫𝐨𝐝𝐨𝐦𝐞𝐬𝐭𝐢𝐜𝐢 𝐞𝐬𝐬𝐞𝐧𝐳𝐢𝐚𝐥𝐢 : la potenza continua di 1500 W e la potenza di picco di 3000 W mantengono in funzione quasi tutti gli elettrodomestici essenziali."
+    ],
+    "price": {
+      "value": 1199.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 1199.99,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -101,6 +113,18 @@
       "𝐁𝐚𝐭𝐭𝐞𝐫𝐢𝐚 𝐋𝐢𝐅𝐞𝐏𝐎𝟒 𝐚 𝐥𝐮𝐧𝐠𝐚 𝐝𝐮𝐫𝐚𝐭𝐚 𝐝𝐚 𝟏𝟎.𝟎𝟎𝟎 𝐜𝐢𝐜𝐥𝐢 : Grazie alla tecnologia LiFePO4, S2000 offre fino a 10.000 cicli di ricarica per prestazioni affidabili e durature.",
       "𝐂𝐞𝐧𝐭𝐫𝐚𝐥𝐞 𝐞𝐥𝐞𝐭𝐭𝐫𝐢𝐜𝐚 𝐩𝐨𝐫𝐭𝐚𝐭𝐢𝐥𝐞 𝐝𝐚 𝟐𝐤𝐖𝐡 𝐜𝐨𝐦𝐩𝐚𝐭𝐭𝐚 : Progettata per offrire grande capacità in un formato portatile, S2000 è ideale per casa, attività all'aperto ed emergenze.",
       "𝐒𝐨𝐥𝐮𝐳𝐢𝐨𝐧𝐞 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐚 𝐜𝐨𝐧 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐨𝐫𝐞 𝐬𝐨𝐥𝐚𝐫𝐞 : Include un pannello solare da 400W e supporta fino a 400W di ingresso solare per una ricarica rinnovabile fuori rete."
+    ],
+    "price": {
+      "value": 1949.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 1949.99,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -132,7 +156,7 @@
     "price": {
       "value": 749,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -151,12 +175,12 @@
     "priceHistory": [
       {
         "value": 749,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 805,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -168,7 +192,7 @@
     "price": {
       "value": 929,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -200,7 +224,7 @@
     "priceHistory": [
       {
         "value": 929,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -233,6 +257,18 @@
       "[Ricarica Completa Rapida in 70 Minuti] - Ricarica la stazione di alimentazione in soli 70 minuti tramite energia solare da 1000W o ricarica CA da 1200W. La ricarica dal veicolo può essere 6 volte più veloce con il opzionale Charger 1.",
       "[Backup di Emergenza Affidabile] - Elite 100 V2 commuta istantaneamente durante un'interruzione di corrente, proteggendo il router WiFi e il PC dallo spegnimento. Funziona anche silenziosamente a 30 dB, livello di libreria.",
       "[Cosa Ottieni] - BLUETTI Elite 100 V2 centrale elettrica portatile, vite di messa a terra, manuale utente."
+    ],
+    "price": {
+      "value": 699,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 699,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -244,7 +280,7 @@
     "price": {
       "value": 729,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -263,7 +299,7 @@
     "priceHistory": [
       {
         "value": 729,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -296,6 +332,18 @@
       "[Potenza oltre ogni Limite] - Potenza di sollevamento di 1500W, che può alimentare facilmente piccoli apparecchi di riscaldamento elettrici come bollitori e tostapane, ampliando notevolmente le possibilità di utilizzo.",
       "[UPS Affidabile] - In caso di interruzione di corrente di emergenza, la modalità UPS commuta in modo fluido in soli 10 ms, praticamente senza che si accorga di nulla. La modalità UPS salvaguarda ogni momento critico, offrendo maggiore stabilità e tranquillità.",
       "[Ricarica Solare] - Gli accessori standard dell'Elite 30 V2 non includono un cavo di ricarica solare. Se è necessario ricaricare con un pannello solare da 100W o 200W, sarà necessario acquistare un cavo di ricarica solare aggiuntivo."
+    ],
+    "price": {
+      "value": 279,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 279,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   }
 ]

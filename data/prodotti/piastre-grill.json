@@ -8,7 +8,7 @@
     "price": {
       "value": 140.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -24,12 +24,12 @@
     "priceHistory": [
       {
         "value": 140.14,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 157.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -41,7 +41,7 @@
     "price": {
       "value": 115.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -68,7 +68,7 @@
     "priceHistory": [
       {
         "value": 115.49,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -97,6 +97,18 @@
       "GRIGLIA INTERNA CON 2 POSIZIONI: grill e BBQ - per pasti deliziosi con la famiglia e gli amici",
       "GRIGLIA ELETTRICA AD ALTE PRESTAZIONI con 2000 W per risultati deliziosi; GRIGLIA SANA: piastre con rivestimento antiaderente per una cottura sana senza grassi o oli aggiuntivi",
       "CONTROLLO DELLA TEMPERATURA REGOLABILE per risultati deliziosi con carne, pesce o verdure, panini e altro ancora; PULIZIA FACILE grazie alle piastre rimovibili in lavastoviglie e alla vaschetta raccogli-succo"
+    ],
+    "price": {
+      "value": 107.19,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 107.19,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -108,7 +120,7 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -138,12 +150,12 @@
     "priceHistory": [
       {
         "value": 39.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 64.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -188,7 +200,7 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -207,7 +219,7 @@
     "priceHistory": [
       {
         "value": 89.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -220,7 +232,7 @@
     "price": {
       "value": 29.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -251,7 +263,7 @@
     "priceHistory": [
       {
         "value": 29.49,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -264,7 +276,7 @@
     "price": {
       "value": 146.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -283,7 +295,7 @@
     "priceHistory": [
       {
         "value": 146.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -296,7 +308,7 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -326,7 +338,7 @@
     "priceHistory": [
       {
         "value": 139.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -339,7 +351,7 @@
     "price": {
       "value": 217.35,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -358,7 +370,7 @@
     "priceHistory": [
       {
         "value": 217.35,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   }

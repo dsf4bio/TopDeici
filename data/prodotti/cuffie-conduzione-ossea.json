@@ -8,7 +8,7 @@
     "price": {
       "value": 99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -41,12 +41,12 @@
     "priceHistory": [
       {
         "value": 99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 139,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -58,7 +58,7 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -88,7 +88,7 @@
     "priceHistory": [
       {
         "value": 179.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -141,7 +141,7 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -171,7 +171,7 @@
     "priceHistory": [
       {
         "value": 129.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -184,7 +184,7 @@
     "price": {
       "value": 118.24,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -217,12 +217,12 @@
     "priceHistory": [
       {
         "value": 118.24,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 125.61,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -234,7 +234,7 @@
     "price": {
       "value": 159,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -253,12 +253,12 @@
     "priceHistory": [
       {
         "value": 159,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 199,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -270,7 +270,7 @@
     "price": {
       "value": 64,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -303,12 +303,12 @@
     "priceHistory": [
       {
         "value": 64,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 89.95,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -320,7 +320,7 @@
     "price": {
       "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -353,12 +353,12 @@
     "priceHistory": [
       {
         "value": 33.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -370,7 +370,7 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -405,12 +405,12 @@
     "priceHistory": [
       {
         "value": 149,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 199,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   }
 ]

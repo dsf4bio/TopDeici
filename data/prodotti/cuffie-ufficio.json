@@ -7,7 +7,7 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -38,12 +38,12 @@
     "priceHistory": [
       {
         "value": 35.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 49.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -54,7 +54,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -74,7 +74,7 @@
     "priceHistory": [
       {
         "value": 29.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -86,7 +86,7 @@
     "price": {
       "value": 22.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -119,12 +119,12 @@
     "priceHistory": [
       {
         "value": 22.79,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 32.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -135,7 +135,7 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -155,7 +155,7 @@
     "priceHistory": [
       {
         "value": 39.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -167,7 +167,7 @@
     "price": {
       "value": 24,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -200,12 +200,12 @@
     "priceHistory": [
       {
         "value": 24,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 27.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -250,7 +250,7 @@
     "price": {
       "value": 40.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -270,12 +270,12 @@
     "priceHistory": [
       {
         "value": 40.37,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 62.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -286,7 +286,7 @@
     "price": {
       "value": 37.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -316,7 +316,7 @@
     "priceHistory": [
       {
         "value": 37.95,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -351,6 +351,18 @@
       "Auricolari girevoli a 90° e comfort universale: i padiglioni in memory foam possono essere modellati delicatamente sulle orecchie e i giunti girevoli dell'archetto regoleranno automaticamente l'angolazione dei padiglioni per adattarsi alla forma della testa. E le cuffie Over Ear pesano solo 7. 2 once (204 g) per un uso prolungato.",
       "Microfono integrato di alta qualità e Bluetooth 5.3: il microfono CVC8.0 integrato può garantire chiamate chiare. Puoi effettuare chiamate in vivavoce, il che ti consente di liberarti facilmente delle catene dei cavi. Nota: il microfono può funzionare solo in modalità Bluetooth.",
       "Potente effetto dei bassi: i driver da 40 mm possono offrire bassi migliori. Le cuffie surround con cancellazione attiva del rumore di Infurture ti offrono un suono nitido e potente e un suono silenzioso, che ti aiuterà a goderti meglio la musica. Ascolto straordinariamente silenzioso di bassi completamente bilanciati e toni ad alta fedeltà, con straordinaria chiarezza."
+    ],
+    "price": {
+      "value": 87.51,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 87.51,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -362,7 +374,7 @@
     "price": {
       "value": 28.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -389,12 +401,12 @@
     "priceHistory": [
       {
         "value": 28.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 34.9,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   }
 ]

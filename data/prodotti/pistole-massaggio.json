@@ -7,7 +7,7 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -40,7 +40,7 @@
     "priceHistory": [
       {
         "value": 89.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -86,7 +86,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -117,7 +117,7 @@
     "priceHistory": [
       {
         "value": 49.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -129,7 +129,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -160,7 +160,7 @@
     "priceHistory": [
       {
         "value": 109.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -205,7 +205,7 @@
     "price": {
       "value": 52.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -236,12 +236,12 @@
     "priceHistory": [
       {
         "value": 52.52,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -252,7 +252,7 @@
     "price": {
       "value": 119.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -286,7 +286,7 @@
     "priceHistory": [
       {
         "value": 119.98,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -298,7 +298,7 @@
     "price": {
       "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -318,7 +318,7 @@
     "priceHistory": [
       {
         "value": 44.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -330,7 +330,7 @@
     "price": {
       "value": 249.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -362,7 +362,7 @@
     "priceHistory": [
       {
         "value": 249.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -374,7 +374,7 @@
     "price": {
       "value": 49.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -394,12 +394,12 @@
     "priceHistory": [
       {
         "value": 49.63,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 75.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   }
 ]

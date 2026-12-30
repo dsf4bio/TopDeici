@@ -4,12 +4,6 @@
     "category": "scanner-documenti",
     "title": "ScanSnap iX1600 Bianca - Scanner documenti per ufficio",
     "brand": "ScanSnap",
-    "price": {
-      "value": 545,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 1132,
@@ -98,7 +92,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -132,7 +126,7 @@
     "priceHistory": [
       {
         "value": 79.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -144,7 +138,7 @@
     "price": {
       "value": 179.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -162,7 +156,7 @@
     "priceHistory": [
       {
         "value": 179.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -174,7 +168,7 @@
     "price": {
       "value": 305.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -203,7 +197,7 @@
     "priceHistory": [
       {
         "value": 305.3,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -233,6 +227,18 @@
       "Formato della carta (fino a): A4",
       "Velocità di scansione (fino a): 30,0 ppm",
       "Collegamenti: 1x USB Type B"
+    ],
+    "price": {
+      "value": 329,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 329,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -243,7 +249,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -274,12 +280,12 @@
     "priceHistory": [
       {
         "value": 109.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 153.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -313,6 +319,18 @@
       "ALIMENTAZIONE: diretta tramite porta USB 3.0",
       "COMPATIBILITA': Windows e MacOS",
       "FUNZIONALITA': Scanner ultra compatto e leggero per usi in mobilità, con scansione fronte e retro e autoalimentato tramite USB"
+    ],
+    "price": {
+      "value": 167.39,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 167.39,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -323,7 +341,7 @@
     "price": {
       "value": 219,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -357,7 +375,7 @@
     "priceHistory": [
       {
         "value": 219,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   }

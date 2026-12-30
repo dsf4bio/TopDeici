@@ -7,7 +7,7 @@
     "price": {
       "value": 208.34,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:53:00.952Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -38,7 +38,7 @@
     "priceHistory": [
       {
         "value": 208.34,
-        "at": "2026-12-30T10:53:00.952Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -50,7 +50,7 @@
     "price": {
       "value": 1180.82,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:53:00.952Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -83,7 +83,7 @@
     "priceHistory": [
       {
         "value": 1180.82,
-        "at": "2026-12-30T10:53:00.952Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -119,6 +119,18 @@
       "Hdr: dettagli ultradefiniti e sfumature da non perdere, grazie alla tecnologia high dynamic range",
       "Compatibilità con assistenti vocali: comanda tutto semplicemente con la voce, alexa, google assistant e bixby sono compatibili con il TV",
       "I TV Samsung sono già predisposti a ricevere il digitale terrestre 2.0"
+    ],
+    "price": {
+      "value": 620,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 620,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -150,6 +162,18 @@
       "Slim Design: lasciati affascinare dall’eleganza di un design slim",
       "Universal Guide: guarda di più e cerca di meno",
       "Dimensioni con base (LxAxP) 970.2 x 636.3 x 210.3 mm Dimensioni senza base (LxAxP) 970.2 x 563.2 x 58.2 mm"
+    ],
+    "price": {
+      "value": 520,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 520,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -160,7 +184,7 @@
     "price": {
       "value": 904.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:53:00.952Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -180,7 +204,7 @@
     "priceHistory": [
       {
         "value": 904.93,
-        "at": "2026-12-30T10:53:00.952Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -247,6 +271,18 @@
       "PurColor: guarda colori più intensi, naturali e realistici e vivi un’esperienza visiva senza precedenti",
       "Processore Crystal 4K: con questo processore di ultima generazione vedrai in 4K tutti i tuoi contenuti preferiti.",
       "Adaptive Sound: il suono viene ottimizzato in base a quello che stai guardando, per offrirti un audio perfetto in ogni scena."
+    ],
+    "price": {
+      "value": 842,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 842,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -276,6 +312,18 @@
       "Lg 55um7100plb TV 139.7 cm (55\") 4k ultra HD smart TV Wi-Fi nero",
       "Design moderno",
       "Ottima risoluzione e ottima qualità dell'immagine"
+    ],
+    "price": {
+      "value": 599,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 599,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -292,6 +340,18 @@
     "image": "https://m.media-amazon.com/images/I/51nTSnHULbL._SL500_.jpg",
     "features": [
       "Smart TV LG 55UP75006LF 55' 4K Ultra HD LED WiFi"
+    ],
+    "price": {
+      "value": 599,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 599,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -302,7 +362,7 @@
     "price": {
       "value": 269,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:53:00.952Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -335,7 +395,7 @@
     "priceHistory": [
       {
         "value": 269,
-        "at": "2026-12-30T10:53:00.952Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   }

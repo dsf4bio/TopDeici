@@ -7,7 +7,7 @@
     "price": {
       "value": 209.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -38,7 +38,7 @@
     "priceHistory": [
       {
         "value": 209.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -50,7 +50,7 @@
     "price": {
       "value": 135.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -83,12 +83,12 @@
     "priceHistory": [
       {
         "value": 135.37,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 149.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -109,7 +109,23 @@
       "【3.0 CV Tapis Roulant Elettrico】Questo tapis roulant silenzioso produce solo 40 decibel di rumore, non disturba familiari e colleghi ed è silenzioso come una biblioteca, diventando un perfetto tapis roulant scrivania. La struttura con supporto speciale ti permette di allenarti tranquillamente anche durante le riunioni, senza creare disagio agli altri.",
       "【Doppia Ammortizzazione & Antiscivolo】Questo tapis roulant professionale è dotato di 8 ammortizzatori in silicone, 2 cuscinetti in gomma e una pista antiscivolo a 7 strati 92 x 41 cm, che garantisce massima stabilità e supporta un peso massimo di 145 kg. Il tappeto con doppio ammortizzatore protegge le ginocchia e assicura un utilizzo sicuro anche per lunghi periodi.",
       "【Controllo: App, Voce, Telecomando,AI】Questo tapis roulant elettrico professionale offre un allenamento fluido e professionale. Tramite l'app Wellfit puoi monitorare i dati in tempo reale e impostare obiettivi personalizzati. Compatibile anche con Kinomap e dotato di controllo vocale AI, per vivere un'esperienza di allenamento coinvolgente direttamente a casa tua."
-    ]
+    ],
+    "price": {
+      "value": 159.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 159.99,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
+    ],
+    "listPrice": {
+      "value": 199.99,
+      "checkedAt": "2026-12-30T10:54:18.824Z"
+    }
   },
   {
     "asin": "B0GY11CJM5",
@@ -119,7 +135,7 @@
     "price": {
       "value": 209.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -150,12 +166,12 @@
     "priceHistory": [
       {
         "value": 209.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 219.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -166,7 +182,7 @@
     "price": {
       "value": 499.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -186,7 +202,7 @@
     "priceHistory": [
       {
         "value": 499.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -282,7 +298,7 @@
     "price": {
       "value": 499.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -302,7 +318,7 @@
     "priceHistory": [
       {
         "value": 499.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -314,7 +330,7 @@
     "price": {
       "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -345,7 +361,7 @@
     "priceHistory": [
       {
         "value": 299.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   }

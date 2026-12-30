@@ -7,7 +7,7 @@
     "price": {
       "value": 149.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -36,7 +36,7 @@
     "priceHistory": [
       {
         "value": 149.1,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -48,7 +48,7 @@
     "price": {
       "value": 198.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -78,7 +78,7 @@
     "priceHistory": [
       {
         "value": 198.63,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -90,7 +90,7 @@
     "price": {
       "value": 188.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -121,7 +121,7 @@
     "priceHistory": [
       {
         "value": 188.51,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -133,7 +133,7 @@
     "price": {
       "value": 130,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -162,7 +162,7 @@
     "priceHistory": [
       {
         "value": 130,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -206,7 +206,7 @@
     "price": {
       "value": 159,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -235,7 +235,7 @@
     "priceHistory": [
       {
         "value": 159,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -247,7 +247,7 @@
     "price": {
       "value": 235.26,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -278,7 +278,7 @@
     "priceHistory": [
       {
         "value": 235.26,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -300,6 +300,18 @@
       "SISTEMA DI CAMBIO RAPIDO DEL DISCO: Rimozione e sostituzione del disco semplici e veloci grazie al pratico meccanismo di rilascio, per risparmiare tempo su ogni lavoro.",
       "PROTEZIONE DEL DISCO SENZA CHIAVE: Regolazione immediata della protezione del disco per una versatilità superiore in una vasta gamma di applicazioni.",
       "GRILLETTO CON BLOCCO: Grilletto avanzato e interruttore di blocco offrono massima sicurezza e controllo durante l’uso."
+    ],
+    "price": {
+      "value": 196.59,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 196.59,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -310,7 +322,7 @@
     "price": {
       "value": 234.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -330,7 +342,7 @@
     "priceHistory": [
       {
         "value": 234.43,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -342,7 +354,7 @@
     "price": {
       "value": 57.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -373,7 +385,7 @@
     "priceHistory": [
       {
         "value": 57.8,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   }

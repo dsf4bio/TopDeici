@@ -8,7 +8,7 @@
     "price": {
       "value": 162.33,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -27,7 +27,7 @@
     "priceHistory": [
       {
         "value": 162.33,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -56,6 +56,18 @@
     },
     "features": [
       "WD Elements External HDD (2 TB; 2.5\"; USB 3.0; Black; WDBU6Y0020BBK-WESN)"
+    ],
+    "price": {
+      "value": 168,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 168,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -67,7 +79,7 @@
     "price": {
       "value": 152.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -99,7 +111,7 @@
     "priceHistory": [
       {
         "value": 152.43,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -112,7 +124,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -144,7 +156,7 @@
     "priceHistory": [
       {
         "value": 229.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -157,7 +169,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -189,12 +201,12 @@
     "priceHistory": [
       {
         "value": 119.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 133.5,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -206,7 +218,7 @@
     "price": {
       "value": 195.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -236,7 +248,7 @@
     "priceHistory": [
       {
         "value": 195.4,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -254,6 +266,18 @@
     },
     "features": [
       "styling sofisticato, quattro colori unici"
+    ],
+    "price": {
+      "value": 178.39,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 178.39,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -265,7 +289,7 @@
     "price": {
       "value": 205.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -295,7 +319,7 @@
     "priceHistory": [
       {
         "value": 205.13,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -308,7 +332,7 @@
     "price": {
       "value": 205.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -341,7 +365,7 @@
     "priceHistory": [
       {
         "value": 205.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },

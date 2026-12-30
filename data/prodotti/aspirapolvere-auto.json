@@ -32,6 +32,18 @@
       "PRESTAZIONI POTENTI A 18V: La batteria al litio fornisce una forte aspirazione per una pulizia impeccabile.",
       "STRUMENTO PER CREPE INTEGRATO: L'estensione incorporata offre un facile accesso agli spazi stretti senza ulteriori accessori.",
       "DUE IMPOSTAZIONI DI VELOCITÀ: Passa tra bassa e alta velocità per gestire senza sforzo piccoli disordine o detriti più grandi."
+    ],
+    "price": {
+      "value": 99.7,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 99.7,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -62,7 +74,7 @@
     "price": {
       "value": 121.32,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -96,12 +108,12 @@
     "priceHistory": [
       {
         "value": 121.32,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 139.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -112,7 +124,7 @@
     "price": {
       "value": 120.31,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -132,7 +144,7 @@
     "priceHistory": [
       {
         "value": 120.31,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -144,7 +156,7 @@
     "price": {
       "value": 85.75,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -179,7 +191,7 @@
     "priceHistory": [
       {
         "value": 85.75,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -191,7 +203,7 @@
     "price": {
       "value": 89.47,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -226,7 +238,7 @@
     "priceHistory": [
       {
         "value": 89.47,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -238,7 +250,7 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -272,7 +284,7 @@
     "priceHistory": [
       {
         "value": 49.9,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -284,7 +296,7 @@
     "price": {
       "value": 91.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -319,7 +331,7 @@
     "priceHistory": [
       {
         "value": 91.39,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -351,7 +363,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -371,7 +383,7 @@
     "priceHistory": [
       {
         "value": 119.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   }

@@ -7,7 +7,7 @@
     "price": {
       "value": 438.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -27,7 +27,7 @@
     "priceHistory": [
       {
         "value": 438.13,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -82,6 +82,18 @@
       "Refresh rate 60 hz, response time 4 ms, freesync",
       "Contrasto dinamico",
       "Flicker free, eye saver mode, eco saving plus, game mode, image size"
+    ],
+    "price": {
+      "value": 249,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 249,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -102,6 +114,18 @@
       "16,7 milioni di colori",
       "ComfortView.",
       "Antireflessione con cappotto duro 3h"
+    ],
+    "price": {
+      "value": 329,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 329,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -112,7 +136,7 @@
     "price": {
       "value": 259.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -143,7 +167,7 @@
     "priceHistory": [
       {
         "value": 259.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -155,7 +179,7 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -186,7 +210,7 @@
     "priceHistory": [
       {
         "value": 299,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -221,6 +245,18 @@
       "Pannello IPS per una visione ottimale da qualsiasi angolazione (16.7 M colori - NTSC 72%)",
       "1ms Motion Blur Reduction",
       "Schermo Multitasking; ScreenSplit; Speaker stereo 10 W"
+    ],
+    "price": {
+      "value": 329,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 329,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -231,7 +267,7 @@
     "price": {
       "value": 127.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -266,7 +302,7 @@
     "priceHistory": [
       {
         "value": 127.9,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -279,7 +315,7 @@
     "price": {
       "value": 119.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -309,7 +345,7 @@
     "priceHistory": [
       {
         "value": 119.9,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -322,7 +358,7 @@
     "price": {
       "value": 89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -353,12 +389,12 @@
     "priceHistory": [
       {
         "value": 89,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 109,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   }
 ]

@@ -35,7 +35,7 @@
     "price": {
       "value": 205.04,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -55,7 +55,7 @@
     "priceHistory": [
       {
         "value": 205.04,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -67,7 +67,7 @@
     "price": {
       "value": 369,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -87,7 +87,7 @@
     "priceHistory": [
       {
         "value": 369,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -99,7 +99,7 @@
     "price": {
       "value": 337.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -115,7 +115,7 @@
     "priceHistory": [
       {
         "value": 337.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -127,7 +127,7 @@
     "price": {
       "value": 125.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -146,7 +146,7 @@
     "priceHistory": [
       {
         "value": 125.54,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -168,6 +168,18 @@
       "Fino a 3/4\". capacità di taglio",
       "La rimozione dei detriti per la pulizia delle siepi cancella i ritagli durante il taglio. Manico girevole per tagliare a tutti gli angoli",
       "Solo strumento: batteria e caricabatterie non inclusi - Oltre 125 strumenti ONE+ - Tutti funzionano con qualsiasi batteria RYOBI ONE+ 18V"
+    ],
+    "price": {
+      "value": 468.41,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 468.41,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -198,7 +210,7 @@
     "price": {
       "value": 65.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -229,7 +241,7 @@
     "priceHistory": [
       {
         "value": 65.9,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -241,7 +253,7 @@
     "price": {
       "value": 324.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -259,7 +271,7 @@
     "priceHistory": [
       {
         "value": 324.9,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -281,6 +293,18 @@
       "Strumento versatile 2 in 1: efficiente lama tagliasiepi da 20,3 cm per arbusti e lama da taglio per erba da 10,2 cm per tagliare festuce e pulire aiuole",
       "Cambio rapido della lama: converte comodamente da cespugliatore a strumento di taglio dell'erba",
       "Include: (1) Shrubber CMCSS800 (1) V20 CMCB2015 batteria agli ioni di litio da 1,5 Ah (1) caricabatterie agli ioni di litio V20 (1) lama tagliasiepi (1) lama per taglio erba"
+    ],
+    "price": {
+      "value": 154.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 154.99,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   }
 ]

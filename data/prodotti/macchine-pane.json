@@ -8,7 +8,7 @@
     "price": {
       "value": 122.82,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -40,7 +40,7 @@
     "priceHistory": [
       {
         "value": 122.82,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -84,9 +84,9 @@
     "brand": "Unold",
     "image": "https://m.media-amazon.com/images/I/41FVNGoNpTL._SL500_.jpg",
     "price": {
-      "value": 179.44,
+      "value": 179.42,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -102,8 +102,8 @@
     ],
     "priceHistory": [
       {
-        "value": 179.44,
-        "at": "2026-12-30T10:48:09.015Z"
+        "value": 179.42,
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -116,7 +116,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -149,7 +149,7 @@
     "priceHistory": [
       {
         "value": 119.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -194,7 +194,7 @@
     "price": {
       "value": 119.2,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -209,7 +209,7 @@
     "priceHistory": [
       {
         "value": 119.2,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -222,7 +222,7 @@
     "price": {
       "value": 187.08,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -241,7 +241,7 @@
     "priceHistory": [
       {
         "value": 187.08,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -263,6 +263,18 @@
       "Rivestimento antiaderente: Scatenate le vostre abilità di cottura con la teglia antiaderente: togliere il pane è un gioco da ragazzi",
       "Impostazioni individuali: Regolate il risultato di cottura a vostro piacimento: la doratura della crosta e la quantità di impasto possono essere impostate individualmente",
       "Variabilità: Scoprite molte possibilità di cottura con 12 programmi di cottura e 53 opzioni di combinazione"
+    ],
+    "price": {
+      "value": 86.06,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 86.06,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -274,7 +286,7 @@
     "price": {
       "value": 88.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -307,12 +319,12 @@
     "priceHistory": [
       {
         "value": 88.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 114.9,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -324,7 +336,7 @@
     "price": {
       "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -352,7 +364,7 @@
     "priceHistory": [
       {
         "value": 219.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   }

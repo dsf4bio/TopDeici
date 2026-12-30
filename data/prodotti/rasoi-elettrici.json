@@ -7,7 +7,7 @@
     "price": {
       "value": 215.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -27,7 +27,7 @@
     "priceHistory": [
       {
         "value": 215.95,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -37,9 +37,9 @@
     "title": "Braun Serie 9 Pro + Rasoio Elettrico Barba, Powercase",
     "brand": "Braun",
     "price": {
-      "value": 457.38,
+      "value": 457.41,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -72,13 +72,13 @@
     ],
     "priceHistory": [
       {
-        "value": 457.38,
-        "at": "2026-12-30T10:48:09.015Z"
+        "value": 457.41,
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 659.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -89,7 +89,7 @@
     "price": {
       "value": 85.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -124,7 +124,7 @@
     "priceHistory": [
       {
         "value": 85.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -166,6 +166,18 @@
       "27 lame autoaffilanti garantiscono un prodotto di facile manutenzione",
       "Completa il tuo look con il nostro trimmer integrato. Ideale per mantenere i baffi e tagliare le basette!",
       "Rasatura senza fili fino a 60 minuti dopo un'ora di carica e una ricarica rapida di 5 minuti per ottenere abbastanza potenza per 1 rasatura completa! Tipo di alimentazione: alimentato a batteria"
+    ],
+    "price": {
+      "value": 116.39,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 116.39,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -176,7 +188,7 @@
     "price": {
       "value": 48.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -207,12 +219,12 @@
     "priceHistory": [
       {
         "value": 48.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 56.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -223,7 +235,7 @@
     "price": {
       "value": 98.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -258,12 +270,12 @@
     "priceHistory": [
       {
         "value": 98.49,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -274,7 +286,7 @@
     "price": {
       "value": 48.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -305,7 +317,7 @@
     "priceHistory": [
       {
         "value": 48.98,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -318,7 +330,7 @@
     "price": {
       "value": 44.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -352,12 +364,12 @@
     "priceHistory": [
       {
         "value": 44.81,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 49.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -384,6 +396,18 @@
     },
     "features": [
       "Black"
+    ],
+    "price": {
+      "value": 29.88,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 29.88,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   }
 ]

@@ -7,7 +7,7 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -38,12 +38,12 @@
     "priceHistory": [
       {
         "value": 34.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 59.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -77,6 +77,18 @@
       "LIGHTSPEED Wireless: con prestazioni USB wireless di livello professionale, LIGHTSPEED offre una connessione stabile e ultraveloce da 1 ms, senza fastidiosi fili",
       "Sensore HERO 44K: il mouse gaming è dotato del sensore da gaming HERO di ultima generazione; ancora più preciso, performante ed efficiente, supera i 400 fps e offre un tracciamento da 25600 DPI",
       "Disponibile in 2 colori: il mouse gaming wireless Logitech G PRO X SUPERLIGHT è disponibile in bianco e nero"
+    ],
+    "price": {
+      "value": 162.51,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 162.51,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -106,7 +118,7 @@
     "price": {
       "value": 71.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -139,12 +151,12 @@
     "priceHistory": [
       {
         "value": 71.63,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 75.16,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -155,7 +167,7 @@
     "price": {
       "value": 19.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -175,7 +187,7 @@
     "priceHistory": [
       {
         "value": 19.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -187,7 +199,7 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -218,12 +230,12 @@
     "priceHistory": [
       {
         "value": 32.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 59.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -234,7 +246,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -265,7 +277,7 @@
     "priceHistory": [
       {
         "value": 49.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -277,7 +289,7 @@
     "price": {
       "value": 50.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -297,7 +309,7 @@
     "priceHistory": [
       {
         "value": 50.72,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -310,7 +322,7 @@
     "price": {
       "value": 41.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -340,7 +352,7 @@
     "priceHistory": [
       {
         "value": 41.72,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -362,6 +374,18 @@
       "12 mesi di garanzia",
       "Illuminazione RGB",
       "HardwareMarket"
+    ],
+    "price": {
+      "value": 50.67,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 50.67,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   }
 ]

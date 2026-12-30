@@ -38,7 +38,7 @@
     "price": {
       "value": 74.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -68,12 +68,12 @@
     "priceHistory": [
       {
         "value": 74.9,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -136,6 +136,18 @@
       "La parte superiore del touch pad e' trasparente, lasciando intravedere la barra luminosa",
       "Le superfici a contatto con le mani hanno delle texture con maggiore grip",
       "Compatibile con tutti i titoli usciti finora e con tutti i titoli di uscita futura"
+    ],
+    "price": {
+      "value": 165.73,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 165.73,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -146,7 +158,7 @@
     "price": {
       "value": 90.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -180,7 +192,7 @@
     "priceHistory": [
       {
         "value": 90.98,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -213,7 +225,7 @@
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -244,12 +256,12 @@
     "priceHistory": [
       {
         "value": 74.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {

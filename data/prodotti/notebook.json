@@ -7,7 +7,7 @@
     "price": {
       "value": 631.68,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -26,7 +26,7 @@
     "priceHistory": [
       {
         "value": 631.68,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -38,7 +38,7 @@
     "price": {
       "value": 849,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -69,12 +69,12 @@
     "priceHistory": [
       {
         "value": 849,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 899,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -95,6 +95,18 @@
       "Visualizzazione dinamica e immagini fluide: immergetevi in immagini straordinarie con lo schermo FHD+ liscio da 165 Hz per giochi, creazione e intrattenimento. Dotato di una nuova pellicola ACR che migliora il contrasto e riduce l'abbagliamento.",
       "Raffreddamento intelligente ROG avanzato: i termici avanzati di ROG mantengono il vostro sistema fresco, silenzioso e confortevole. Il raffreddamento avanzato equivale alle migliori prestazioni della sua categoria. Dotato di camera di vapore end-to-end, tecnologia a tre ventilatori e metallo liquido Conductonaut estremo applicato al chipset per un gioco veloce.",
       "Barra luminosa RGB completa, a modo tuo: evidenzia il tuo stile con una barra luminosa RGB a 360° che si sincronizza con la tastiera e i dispositivi ROG. In ambienti professionali, la modalità stealth spegne tutte le luci per un look elegante e raffinato."
+    ],
+    "price": {
+      "value": 1799,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 1799,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -138,7 +150,7 @@
     "price": {
       "value": 449.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -167,7 +179,7 @@
     "priceHistory": [
       {
         "value": 449.9,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -179,7 +191,7 @@
     "price": {
       "value": 639,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -213,7 +225,7 @@
     "priceHistory": [
       {
         "value": 639,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -225,7 +237,7 @@
     "price": {
       "value": 505.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -245,7 +257,7 @@
     "priceHistory": [
       {
         "value": 505.6,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -280,6 +292,18 @@
       "Security Chip Firmware TPM 2.0 Serrature fisiche Abilitato Kensington Nano Security Slot, 2.5 x 6 mm Camera Privacy Shutter",
       "Porte standard: 1 x USB 2.0 1 x USB 3.2 Gen 1 1 x USB-C 3.2 Gen 1 1 x HDMI 1.4b 1 x Ethernet 100/1000M (RJ-45) 1x jack combo cuffie/microfono (3,5 mm)",
       "Porte standard: 1 x USB 2.0 1 x USB 3.2 Gen 1 1 x USB-C 3.2 Gen 1 1 x HDMI 1.4b 1 x Ethernet 100/1000M (RJ-45) 1x jack combo cuffie/microfono (3,5 mm)"
+    ],
+    "price": {
+      "value": 499.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 499.9,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -290,7 +314,7 @@
     "price": {
       "value": 1299.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -321,7 +345,7 @@
     "priceHistory": [
       {
         "value": 1299.9,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -333,7 +357,7 @@
     "price": {
       "value": 799.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -365,7 +389,7 @@
     "priceHistory": [
       {
         "value": 799.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   }

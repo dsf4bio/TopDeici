@@ -8,7 +8,7 @@
     "price": {
       "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -38,12 +38,12 @@
     "priceHistory": [
       {
         "value": 219.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 329.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -54,7 +54,7 @@
     "price": {
       "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -85,7 +85,7 @@
     "priceHistory": [
       {
         "value": 219.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -97,7 +97,7 @@
     "price": {
       "value": 168.29,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -130,12 +130,12 @@
     "priceHistory": [
       {
         "value": 168.29,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 197.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -146,7 +146,7 @@
     "price": {
       "value": 359.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -176,7 +176,7 @@
     "priceHistory": [
       {
         "value": 359.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -188,7 +188,7 @@
     "price": {
       "value": 249.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -219,7 +219,7 @@
     "priceHistory": [
       {
         "value": 249.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -231,7 +231,7 @@
     "price": {
       "value": 887,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -251,7 +251,7 @@
     "priceHistory": [
       {
         "value": 887,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -294,7 +294,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -325,7 +325,7 @@
     "priceHistory": [
       {
         "value": 229.99,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -337,7 +337,7 @@
     "price": {
       "value": 142.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -370,12 +370,12 @@
     "priceHistory": [
       {
         "value": 142.49,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ],
     "listPrice": {
       "value": 149.99,
-      "checkedAt": "2026-12-30T10:48:09.015Z"
+      "checkedAt": "2026-12-30T10:54:18.824Z"
     }
   },
   {
@@ -407,6 +407,18 @@
       "ALLENAMENTO ALL'AVANGUARDIA: integrato alla cyclette pieghevole un computer di allenamento multifunzionale con display LCD, ti aiuta tenere traccia degli allenamenti intensi, mentre un pratico supporto ti permette di ospitare tablet, smartphone etc.",
       "DESIGN SALVASPAZIO: Grazie al suo design salvaspazio, la nostra cyclette da camera può essere ripiegata in pochi secondi. Le sue caratteristiche compatte ti consentono di allenarti sempre e ovunque e di conservarla facilmente dopo l'uso.",
       "SILENZIOSA E POTENTE: la nostra cyclette pieghevole è dotata di una trasmissione a cinghia di livello professionale e di una resistenza magnetica che garantiscono una pedalata fluida per la protezione delle articolazioni e riduce al minimo il rumore."
+    ],
+    "price": {
+      "value": 255.89,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 255.89,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   }
 ]

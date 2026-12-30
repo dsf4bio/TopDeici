@@ -17,6 +17,18 @@
       "Suono superiore: con due altoparlanti integrati da 2,5 W e chip DSP, sintonizzazione precisa di treVolo con tre modalità audio personalizzate",
       "Comodità: con navigatore a 5 vie, mappatura scenario e OSD per un facile controllo, regolazione in altezza/inclinazione e Eye-Care per una migliore esperienza",
       "Connettività: fornisce connettività HDMI e DP"
+    ],
+    "price": {
+      "value": 1199.17,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 1199.17,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -27,7 +39,7 @@
     "price": {
       "value": 571.41,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -47,7 +59,7 @@
     "priceHistory": [
       {
         "value": 571.41,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -92,7 +104,7 @@
     "price": {
       "value": 411.78,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -112,7 +124,7 @@
     "priceHistory": [
       {
         "value": 411.78,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -124,7 +136,7 @@
     "price": {
       "value": 98.42,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -154,7 +166,7 @@
     "priceHistory": [
       {
         "value": 98.42,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -166,7 +178,7 @@
     "price": {
       "value": 228,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -186,7 +198,7 @@
     "priceHistory": [
       {
         "value": 228,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -231,7 +243,7 @@
     "price": {
       "value": 132.24,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -264,7 +276,7 @@
     "priceHistory": [
       {
         "value": 132.24,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -276,7 +288,7 @@
     "price": {
       "value": 470.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -296,7 +308,7 @@
     "priceHistory": [
       {
         "value": 470.62,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -309,7 +321,7 @@
     "price": {
       "value": 159,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -328,7 +340,7 @@
     "priceHistory": [
       {
         "value": 159,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   }

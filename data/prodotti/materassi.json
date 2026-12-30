@@ -31,6 +31,18 @@
       "Rivestimento in tessuto anallergico, antiacaro, fresco e con mano morbida.",
       "Completamente sfoderabile e con fodera lavabile in lavatrice fino a 30 gradi.",
       "Prodotto Made in Italy 100% e certificato Certipur."
+    ],
+    "price": {
+      "value": 149,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 149,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
     ]
   },
   {
@@ -41,7 +53,7 @@
     "price": {
       "value": 294.25,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -61,7 +73,7 @@
     "priceHistory": [
       {
         "value": 294.25,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -73,7 +85,7 @@
     "price": {
       "value": 235.78,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -93,7 +105,7 @@
     "priceHistory": [
       {
         "value": 235.78,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -125,7 +137,7 @@
     "price": {
       "value": 264.27,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -145,7 +157,7 @@
     "priceHistory": [
       {
         "value": 264.27,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -157,7 +169,7 @@
     "price": {
       "value": 290.78,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -177,7 +189,7 @@
     "priceHistory": [
       {
         "value": 290.78,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -189,7 +201,7 @@
     "price": {
       "value": 135.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -209,7 +221,7 @@
     "priceHistory": [
       {
         "value": 135.87,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -274,7 +286,7 @@
     "price": {
       "value": 320.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -294,7 +306,7 @@
     "priceHistory": [
       {
         "value": 320.79,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   }

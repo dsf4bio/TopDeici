@@ -7,7 +7,7 @@
     "price": {
       "value": 311.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -36,7 +36,7 @@
     "priceHistory": [
       {
         "value": 311.89,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -48,7 +48,7 @@
     "price": {
       "value": 379.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -82,7 +82,7 @@
     "priceHistory": [
       {
         "value": 379.9,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -94,7 +94,7 @@
     "price": {
       "value": 834.76,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -125,7 +125,7 @@
     "priceHistory": [
       {
         "value": 834.76,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -137,7 +137,7 @@
     "price": {
       "value": 235.47,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -157,7 +157,7 @@
     "priceHistory": [
       {
         "value": 235.47,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -169,7 +169,7 @@
     "price": {
       "value": 672.02,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -189,7 +189,7 @@
     "priceHistory": [
       {
         "value": 672.02,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -201,7 +201,7 @@
     "price": {
       "value": 682.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T10:48:09.015Z",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
       "source": "api"
     },
     "rating": {
@@ -221,7 +221,7 @@
     "priceHistory": [
       {
         "value": 682.1,
-        "at": "2026-12-30T10:48:09.015Z"
+        "at": "2026-12-30T10:54:18.824Z"
       }
     ]
   },
@@ -257,6 +257,22 @@
       "CAFFÈ FRESCO: la tecnologia della macchina macina la quantità esatta di chicchi, senza lasciare residui nella macchina, garantendo una tazza di caffè sempre fresca",
       "CONTROLLO DELLA TEMPERATURA: Il sistema Thermoblock De'Longhi prepara il caffè alla giusta temperatura riscaldando solo l'acqua necessaria per ogni bevanda",
       "FACILE DA PULIRE: molti componenti rimovibili di questa macchina da caffè sono lavabili in lavastoviglie per una facile manutenzione"
-    ]
+    ],
+    "price": {
+      "value": 356.17,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T10:54:18.824Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 356.17,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
+    ],
+    "listPrice": {
+      "value": 399.9,
+      "checkedAt": "2026-12-30T10:54:18.824Z"
+    }
   }
 ]
