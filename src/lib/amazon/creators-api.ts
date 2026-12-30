@@ -108,7 +108,7 @@ function pick(obj: unknown, dotted: string): unknown {
 const str = (v: unknown) => (typeof v === "string" && v.trim() ? v.trim() : undefined);
 const numOrUndef = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? v : undefined);
 
-/** Tipi di disponibilità che contano come "disponibile subito" (visti nelle risposte reali di Amazon.it). */
+/** Tipi di disponibilità "in magazzino" (visti nelle risposte reali di Amazon.it). */
 const IN_STOCK = new Set(["IN_STOCK", "IN_STOCK_SCARCE"]);
 
 /** L'offerta che Amazon mostra nella pagina prodotto (Buy Box); se manca, la prima. */
@@ -144,10 +144,14 @@ export function mapItem(raw: unknown): ApiItem | undefined {
         ? { starRating: stars, reviewCount: count }
         : {};
     })(),
-    // Esauriti, preordini (AVAILABLE_DATE) e spedizioni in settimane o mesi (LEADTIME) non contano come disponibili.
+    // Disponibili: in magazzino, o spedizione in pochi giorni (LEADTIME "spedito entro 2-3 giorni").
+    // Non disponibili: esauriti, preordini (AVAILABLE_DATE), spedizione in settimane o mesi.
     available: (() => {
-      const type = str(pick(offer, "availability.type"));
-      return type ? IN_STOCK.has(type.toUpperCase()) : offer ? false : undefined;
+      const type = str(pick(offer, "availability.type"))?.toUpperCase();
+      if (!type) return offer ? false : undefined;
+      if (IN_STOCK.has(type)) return true;
+      if (type === "LEADTIME") return !/settiman|mes[ei]/i.test(str(pick(offer, "availability.message")) ?? "");
+      return false;
     })(),
   };
 }
