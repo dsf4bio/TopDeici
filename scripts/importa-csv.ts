@@ -19,7 +19,7 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 import { extractAsin } from "../src/lib/affiliate";
 import { parseCsv } from "../src/lib/csv";
-import { DATA_DIR, getCategory } from "../src/lib/catalog";
+import { DATA_DIR, getCategory, getPendingCategories } from "../src/lib/catalog";
 import type { Product } from "../src/lib/types";
 import { validateProduct } from "../src/lib/validate";
 
@@ -71,7 +71,8 @@ function load(slug: string): Product[] {
 rows.forEach((r, i) => {
   const line = `riga ${i + 2}`;
   try {
-    const category = getCategory(r.categoria ?? "");
+    // Anche le categorie in attesa: così si possono verificare stelle e recensioni prima di pubblicarle.
+    const category = getCategory(r.categoria ?? "") ?? getPendingCategories().find((c) => c.slug === r.categoria);
     if (!category) throw new Error(`categoria sconosciuta "${r.categoria}"`);
     // Basta il link del prodotto: l'ASIN si ricava da lì. Per i link corti (amzn.to, amzn.eu) si crea un codice interno.
     const link = text(r.link);
