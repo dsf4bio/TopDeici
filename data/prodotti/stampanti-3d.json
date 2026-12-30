@@ -9,14 +9,14 @@
     "price": {
       "value": 363.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:12:54.491Z",
+      "checkedAt": "2026-12-30T12:35:39.383Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 4760,
-      "checkedAt": "2026-12-30T11:12:54.491Z"
+      "salesRank": 4762,
+      "checkedAt": "2026-12-30T12:35:39.383Z"
     },
     "features": [
       "500 mm/s ad alta velocità: firmware Klipper, velocità di stampa fino a 500 mm/s e accelerazione di 10.000 mm/s² per una stampa FDM efficiente e veloce",
@@ -35,13 +35,13 @@
     "price": {
       "value": 2075.12,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:12:54.491Z",
+      "checkedAt": "2026-12-30T12:35:39.383Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T11:12:54.491Z"
+      "checkedAt": "2026-12-30T12:35:39.383Z"
     },
     "features": [
       "Sistema a 4 testine con cambio utensile in 5 secondi: alimentata dal sistema SnapSwap, la stampante 3D multicolore Snapmaker U1 dispone di quattro testine indipendenti con filamenti precaricati e preriscaldati, consentendo una vera stampa multicolore senza scambio manuale di filamenti o spurgo. Il cambio automatico degli utensili riduce il tempo di sostituzione degli utensili da circa 2 minuti a sole 5 secondi. Il suo robusto meccanismo di bloccaggio è stato testato per oltre 1.000.000 di interazioni senza guasti, facilitando e accelerando la creazione di parti funzionali, prototipi dettagliati e modelli finali in un'unica stampa.",
@@ -60,14 +60,14 @@
     "price": {
       "value": 474.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:12:54.491Z",
+      "checkedAt": "2026-12-30T12:35:39.383Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 1291,
-      "checkedAt": "2026-12-30T11:12:54.491Z"
+      "checkedAt": "2026-12-30T12:35:39.383Z"
     },
     "features": [
       "Da Rigido a Flessibile: Una gestione senza sforzo. ACE GEN 2 è dotato di una compensazione adattiva della forza di estrusione che si adatta costantemente e in modo completamente automatico alla durezza del filamento utilizzato. Ciò consente transizioni fluide e impeccabili durante il cambio di materiale, anche quando si combina il PLA con il TPU 68D o il PVA. Non noterete mai il cambio, ma solo il risultato finale perfetto.",
@@ -75,32 +75,6 @@
       "7 Colori di Base e Fino a 19 Colori: Il pacchetto Anycubic Kobra X Combo include 1 unità ACE 2 Pro, che garantisce la stampa nativa a 7 colori fin dal primo utilizzo. Ottieni stampe multicolori vivaci e professionali per giocattoli, decorazioni per la casa e progetti creativi senza alcuna configurazione aggiuntiva. Espandi la gamma fino a 19 colori con 4 unità ACE 2 Pro per sbloccare un potenziale creativo illimitato.",
       "Migliore Controllo Dell'umidità: Mantieni i tuoi filamenti perfettamente asciutti senza interrompere il tuo flusso di lavoro. L'ACE 2 Pro asciuga attivamente a 65 °C durante la stampa, mentre sensori in tempo reale e una valvola elettromagnetica rimuovono attivamente l'umidità, garantendo stampe impeccabili e prive di bolle.",
       "Garanzia e Assistenza: Anycubic Kobra X Combo viene fornita con un diritto di restituzione di 30 giorni e una garanzia limitata di un anno. (La garanzia copre 3 mesi per la testina di stampa e i componenti dell'estrusore, 6 mesi/12 mesi per altri componenti principali, esclusi gli utensili). Inoltre, il produttore offre assistenza tecnica professionale a vita."
-    ]
-  },
-  {
-    "asin": "B0C5JM4WF6",
-    "category": "stampanti-3d",
-    "title": "ELEGOO Saturn 3 Ultra 12K MSLA Stampante 3D | LCD monocromatico da 10 pollici 12K, trasferimento Wi-Fi, pellicola di rivestimento del rilascio ACF",
-    "brand": "ELEGOO",
-    "model": "SATURN 3 ULTRA",
-    "image": "https://m.media-amazon.com/images/I/51plONc-0yL._SL500_.jpg",
-    "price": {
-      "value": 649.36,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:12:54.491Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T11:12:54.491Z"
-    },
-    "features": [
-      "LCD mono da 10 pollici 12 K: con un LCD mono da 10 pollici 12K che vanta un'incredibile risoluzione di 11520 × 5120 e una risoluzione XY di 19 × 24 μm, è possibile stampare modelli altamente dettagliati con chiarezza e precisione straordinarie. Il vetro temperato 9H sopra il display LCD offre un'eccellente durata e resistenza ai graffi, proteggendo efficacemente lo schermo LCD da graffi e danni.",
-      "Grande volume di costruzione: con un ampio volume di costruzione di 218,88 × 122,88 × 260 mm³/21,89 × 12,29 × 26 cm, è possibile stampare oggetti più grandi con facilità o più modelli più piccoli contemporaneamente, aumentando la produttività.",
-      "Sistema operativo Linux: la stampante 3D ELEGOO Saturn 3 UItra Resin è alimentata da un nuovo sistema operativo Linux con RAM 4G, che garantisce un trasferimento stabile dei file e una velocità di esecuzione più veloce, rendendo la tua esperienza di stampa più fluida ed efficiente.",
-      "Trasferimento Wi-Fi: la stampante in resina ELEGOO Saturn 3 UItra supporta il trasferimento Wi-Fi di file, con velocità di trasferimento di 6-10 Mbps, ed è compatibile con reti 2,4G e 5G, offrendo la flessibilità di trasferire i file dal computer o dal dispositivo mobile con facilità.",
-      "Prestazioni di stampa affidabili: il sistema di livellamento a 4 punti della stampante in resina ELEGOO Saturn 3 Ultra è facile da usare e non è necessario ripetere il livellamento dopo un livellamento. La piastra di costruzione incisa al laser offre un'eccellente adesione durante il processo di stampa e modelli facili da rimuovere. La nuova pellicola ACF release liner con meno tensione di rilascio per una stampa più veloce."
     ]
   },
   {
@@ -113,14 +87,14 @@
     "price": {
       "value": 549.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:12:54.491Z",
+      "checkedAt": "2026-12-30T12:35:39.383Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 24585,
-      "checkedAt": "2026-12-30T11:12:54.491Z"
+      "checkedAt": "2026-12-30T12:35:39.383Z"
     },
     "features": [
       "【Struttura Robusta, Nessuna Oscillazione】 Anycubic Photon P1 utilizza viti a ricircolo di sfere stabili e guide di precisione, combinate con una piattaforma di stampa progettata con precisione, per creare una struttura di stampa stabile. Ciò riduce al minimo le vibrazioni dovute al movimento, consentendo un sollevamento e un abbassamento più fluidi e garantendo una precisione dei dettagli impeccabile",
@@ -139,14 +113,14 @@
     "price": {
       "value": 249,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:12:54.491Z",
+      "checkedAt": "2026-12-30T12:35:39.383Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 6,
+      "reviewSortRank": 5,
       "salesRank": 1719,
-      "checkedAt": "2026-12-30T11:12:54.491Z"
+      "checkedAt": "2026-12-30T12:35:39.383Z"
     },
     "features": [
       "【Riuscire con un primo strato perfetto】 Il livellamento automatico con un clic calibra e livella correttamente il letto, rendendolo un primo strato perfetto per ogni stampa 3D. Fornisce una superficie accurata e liscia per ottenere prestazioni di stampa di qualità.",

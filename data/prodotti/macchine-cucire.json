@@ -1,32 +1,5 @@
 [
   {
-    "asin": "B0CG6CHJGT",
-    "category": "macchine-cucire",
-    "title": "Brother CX70PES (Nuovo Modello) - Macchina da Cucire Elettronica con 70 Punti Cucito, Infila Ago Automatico, Facile da Usare, Doppia Alzata del Piedino per Tessuti Spessi, Braccio Libero",
-    "brand": "Brother",
-    "model": "CX70PES",
-    "image": "https://m.media-amazon.com/images/I/41izEDaaegL._SL500_.jpg",
-    "price": {
-      "value": 249.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 4,
-      "salesRank": 6130,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
-    },
-    "features": [
-      "【FACILE DA USARE】Adatta per sarte provette, ma anche per chi si addentra per la prima volta nel mondo del cucito e vuole una macchina completa ed affidabile sin da subito. Il tasto Start/Stop ti permette di usarla senza dover ricorrere al reostato avendo così ancora più praticità nel gestire il tessuto liberamente con le vostre mani. Grazie all'apposito cursore è ancor più semplice e comodo regolare la velocità di cucitura in base alle proprie necessità e abitudini. La Brother CX70PE è dotata di un infilatore d’ago e di un sistema semplificato per l’inserimento della spoline",
-      "【SUPER COMPLETA】Dispone di 70 funzioni di cucito di cui 7 tipi di asole automatiche in una sola fase; Larghezza e lunghezza dei punti di cucitura regolabili: larghezza fino a 7 mm e lunghezza fino a 5 mm; Tasto posizione ago su/giù; Cursore per regolare la velocità; Schermo LCD; Doppia illuminazione a LED; Massima velocità di cucitura 850 punti al minuto; DVD d’istruzione; Infila ago automatico; Griffa a sei ranghi; Inserimento rapido della bobina; Braccio libero; Tasto per retromarcia; Regolazione manuale della tensione del filo superiore",
-      "【ROBUSTA E DIVERTENTE】Corpo in metallo. Grazie alla struttura interna in metallo CX70PEs è solida e robusta. Qualità che permettono l’esecuzione di precise cuciture sia tessuti pesanti (jeans, velluto, etc) che leggeri (cotone, tela, etc.). Lasciati ispirare! Brother CX70PEs è dotata di numerose funzioni, attivabili attraverso comodi e pratici pulsanti, atte a soddisfare ogni esigenza di cucito: da quello utile a quello creativo (patchwork ed quilting)",
-      "【SPECIALE SU TUTTI I TESSUTI】Dotata di doppia alzata del piedino, placca in metallo, robusto crochet, potente motore e griffa di trasporto del tessuto a 6 rangh, struttura interna in metalloi e comdodo piano di lavoro illuminato tramite Led; tutte queste importanti caratteristiche assicurano una cucitura perfetta sia su tessuti leggeri che spessi come il Jeans a più strati. Garanzia Ufficiale Brother di 3 anni",
-      "【TANTI ACCESSORI IN DOTAZIONE】La macchina per cucire Brother CX70PES contiene in dotazione innumerevoli accessori, tra cui: Piedino per asole “A”; Spolina; Piedino per sopraggitto “G”; Set di aghi; Piedino per monogrammi “N ”; Piedino per cerniere “I”; Spazzolino di pulizia; Piedino per zig-zag “J” (sulla macchina); Cacciavite; Piedino per punto invisibile “R”; Piedino di cucitura bottone “M”; Pedale reostato; Taglia asole; Libretto d'uso; Bustina morbida copri polvere"
-    ]
-  },
-  {
     "asin": "B07W7YZJQH",
     "category": "macchine-cucire",
     "title": "Brother JX17FE Macchina da Cucire per Principianti – Riparazioni Domestiche Facili, 17 Punti, Cuce Anche Jeans, Luce LED, Braccio Libero, Robusta e Affidabile per Casa e Fai da Te",
@@ -36,14 +9,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 2557,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 2556,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "🧵 RIPARA I TUOI VESTITI IN POCHI MINUTI Dimentica il sarto: accorcia pantaloni, sistema cuciture e ripara capi rovinati direttamente a casa in modo semplice e veloce.",
@@ -51,6 +24,33 @@
       "👖 CUCE ANCHE JEANS E TESSUTI PIÙ SPESSI A differenza delle mini macchine, offre stabilità e potenza per lavorare su più strati di tessuto (uso domestico reale).",
       "✂️ 17 PUNTI PER OGNI LAVORO Dal punto dritto allo zig-zag fino ai punti elastici: tutto ciò che serve per riparazioni, modifiche e progetti creativi.",
       "🔄 PERFETTA PER MANICHE E PANTALONI Il braccio libero permette di lavorare facilmente su capi difficili e dettagli stretti."
+    ]
+  },
+  {
+    "asin": "B0CG6CHJGT",
+    "category": "macchine-cucire",
+    "title": "Brother CX70PES (Nuovo Modello) - Macchina da Cucire Elettronica con 70 Punti Cucito, Infila Ago Automatico, Facile da Usare, Doppia Alzata del Piedino per Tessuti Spessi, Braccio Libero",
+    "brand": "Brother",
+    "model": "CX70PES",
+    "image": "https://m.media-amazon.com/images/I/41izEDaaegL._SL500_.jpg",
+    "price": {
+      "value": 249.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 6128,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
+    },
+    "features": [
+      "【FACILE DA USARE】Adatta per sarte provette, ma anche per chi si addentra per la prima volta nel mondo del cucito e vuole una macchina completa ed affidabile sin da subito. Il tasto Start/Stop ti permette di usarla senza dover ricorrere al reostato avendo così ancora più praticità nel gestire il tessuto liberamente con le vostre mani. Grazie all'apposito cursore è ancor più semplice e comodo regolare la velocità di cucitura in base alle proprie necessità e abitudini. La Brother CX70PE è dotata di un infilatore d’ago e di un sistema semplificato per l’inserimento della spoline",
+      "【SUPER COMPLETA】Dispone di 70 funzioni di cucito di cui 7 tipi di asole automatiche in una sola fase; Larghezza e lunghezza dei punti di cucitura regolabili: larghezza fino a 7 mm e lunghezza fino a 5 mm; Tasto posizione ago su/giù; Cursore per regolare la velocità; Schermo LCD; Doppia illuminazione a LED; Massima velocità di cucitura 850 punti al minuto; DVD d’istruzione; Infila ago automatico; Griffa a sei ranghi; Inserimento rapido della bobina; Braccio libero; Tasto per retromarcia; Regolazione manuale della tensione del filo superiore",
+      "【ROBUSTA E DIVERTENTE】Corpo in metallo. Grazie alla struttura interna in metallo CX70PEs è solida e robusta. Qualità che permettono l’esecuzione di precise cuciture sia tessuti pesanti (jeans, velluto, etc) che leggeri (cotone, tela, etc.). Lasciati ispirare! Brother CX70PEs è dotata di numerose funzioni, attivabili attraverso comodi e pratici pulsanti, atte a soddisfare ogni esigenza di cucito: da quello utile a quello creativo (patchwork ed quilting)",
+      "【SPECIALE SU TUTTI I TESSUTI】Dotata di doppia alzata del piedino, placca in metallo, robusto crochet, potente motore e griffa di trasporto del tessuto a 6 rangh, struttura interna in metalloi e comdodo piano di lavoro illuminato tramite Led; tutte queste importanti caratteristiche assicurano una cucitura perfetta sia su tessuti leggeri che spessi come il Jeans a più strati. Garanzia Ufficiale Brother di 3 anni",
+      "【TANTI ACCESSORI IN DOTAZIONE】La macchina per cucire Brother CX70PES contiene in dotazione innumerevoli accessori, tra cui: Piedino per asole “A”; Spolina; Piedino per sopraggitto “G”; Set di aghi; Piedino per monogrammi “N ”; Piedino per cerniere “I”; Spazzolino di pulizia; Piedino per zig-zag “J” (sulla macchina); Cacciavite; Piedino per punto invisibile “R”; Piedino di cucitura bottone “M”; Pedale reostato; Taglia asole; Libretto d'uso; Bustina morbida copri polvere"
     ]
   },
   {
@@ -63,14 +63,14 @@
     "price": {
       "value": 112,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 3882,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 3880,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "14 programmi tra punti utili, essenziali, decorativi e 1 asola a 4 tempi",
@@ -90,14 +90,14 @@
     "price": {
       "value": 127,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 414982,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 415003,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "Singer M1605 è ideale per tutti i tipi di lavori di cucito quotidiani. Numerose funzioni di cucito: 6 programmi di punta, cucitura di base e decorativa, asola in quattro fasi, lunghezza dei punti di cucitura regolabili, retromarcia. Braccio libero: essenziale per una macchina da cucire, permette di effettuare delle cuciture circolari che servono a seguire i contorni di qualsiasi abbigliamento, come pantaloni, polsi delle camicie, guanti, maniche, ecc. Semplice e facile da usare: Singer M1605 è un'ottima macchina da cucire per gli amanti e i principianti"
@@ -113,14 +113,14 @@
     "price": {
       "value": 130,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 7415,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 7413,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "M 2405 è l’ideale per i lavori di cucito quotidiani. Dispone di 8 punti in totale, utility, allungamento e accessori per soddisfare tutte le tue esigenze. È particolarmente leggera e quindi facile da trasportare. Un resistente alloggiamento in metallo garantisce una lunga durata di vita. La selezione del punto è chiara e la lunghezza e la larghezza del punto sono regolabili in modo personalizzato (regolazione della larghezza del punto solo a zig zag). Asola in 4 passaggi, spolina a caricamento frontale, infilatura rapida grazie al percorso colorato e alla modalità a braccio libero per cucitura tubolare di pantaloni o polsini."
@@ -136,14 +136,14 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 272697,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 272720,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "[SPECIALE SERVOMOTORE E CUCITURA SU OGNI TESSUTO] La macchina per cucire Prêt-à-porter PT34 è dotata di servomotore che adatta automaticamente la potenza di cucitura allo spessore del tessuto, garantendo risultati precisi e uniformi su stoffe sottili, pesanti e sovrapposte. La struttura interna in alluminio, la doppia alzata del piedino e la pressione del piedino consentono di lavorare facilmente anche materiali stratificati come feltro e più strati di jeans.",
@@ -151,33 +151,6 @@
       "[FACILE DA USARE E RICCA DI FUNZIONI] Infilatura automatica dell’ago, guida numerata per l’infilatura superiore, pulsante Start/Stop per cucire anche senza pedale, regolazione della velocità, posizione ago su/giù, cucitura all’indietro con doppio punto, taglierino laterale e avvolgimento automatico della spolina per lavorare con praticità e precisione.",
       "[COMFORT E FUNZIONI AVANZATE] Il crochet rotativo orizzontale con sportellino trasparente consente di controllare il filo residuo e sostituire facilmente la spolina. Il trasporto a 7 griffe, il disinnesto del trasporto per cuciture a mano libera e applicazione bottoni, il braccio libero per tessuti tubolari, la luce LED e la possibilità di utilizzare l’ago gemello (non incluso) offrono massima versatilità in ogni lavorazione.",
       "[RICCA DOTAZIONE DI ACCESSORI] Include kit aghi, taglia-asole/pennellino, cacciavite per placca ago, doppio portarocchetto ausiliario, 4 bobine (1 installata nella macchina), piedino standard, piedino per cerniere, piedino per applicazione bottoni, piedino antiaderente, piedino per asole, copertina morbida copri polvere, manuale d’uso multilingua e pedale. La pratica maniglia e il peso contenuto facilitano trasporto e riposizionamento della macchina."
-    ]
-  },
-  {
-    "asin": "B0037XM4YC",
-    "category": "macchine-cucire",
-    "title": "Janome Macchina da cucire 423S",
-    "brand": "Janome",
-    "model": "423S",
-    "image": "https://m.media-amazon.com/images/I/4184grzZ63L._SL500_.jpg",
-    "price": {
-      "value": 548.92,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 1296923,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
-    },
-    "features": [
-      "Punto 24 selezioni",
-      "Bobina di carica frontale",
-      "Lunghezza del punto variabile",
-      "Larghezza del punto variabile",
-      "Velocità massima: : 700 SPM"
     ]
   },
   {
@@ -190,14 +163,14 @@
     "price": {
       "value": 145,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 8263,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 8262,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "Scocca interna in metallo",
@@ -205,6 +178,33 @@
       "Braccio libero per cuciture tubolari (come pantaloni e maniche)",
       "Lunghezza del punto regolabile",
       "Ventitré punti: 6 base, 7 elastici, 9 decorativi"
+    ]
+  },
+  {
+    "asin": "B0037XM4YC",
+    "category": "macchine-cucire",
+    "title": "Janome Macchina da cucire 423S",
+    "brand": "Janome",
+    "model": "423S",
+    "image": "https://m.media-amazon.com/images/I/4184grzZ63L._SL500_.jpg",
+    "price": {
+      "value": 548.92,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 1296947,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
+    },
+    "features": [
+      "Punto 24 selezioni",
+      "Bobina di carica frontale",
+      "Lunghezza del punto variabile",
+      "Larghezza del punto variabile",
+      "Velocità massima: : 700 SPM"
     ]
   },
   {
@@ -217,14 +217,14 @@
     "price": {
       "value": 167.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 15293,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 15292,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "Impuntura centrale elasticizzata a lunghezza variabile",
@@ -244,14 +244,14 @@
     "price": {
       "value": 109,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 23435,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 23438,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "7 punti fissi disponibili; Crochet oscillante verticale",
@@ -270,14 +270,14 @@
     "price": {
       "value": 199.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 35313,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "【ADATTA A TUTTI】Inizia a cucire o porta le tue creazioni al livello successivo con questa macchina per cucire adatta sia ai principianti che agli esperti! Il suo design semplice e intuitivo è perfetto per chi muove i primi passi, mentre la struttura robusta e l’ampia gamma di funzioni avanzate soddisfano anche chi ha già esperienza nel cucito. Che tu stia iniziando a cucire un orlo o progettando un capo di abbigliamento su misura, questa cucitrice sarà la tua alleata ideale: facile per chi comincia, potente per chi sa già creare. Libera la tua creatività, punto per punto!",
@@ -297,14 +297,14 @@
     "price": {
       "value": 179,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 12900,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "Per cucire tutti i tessuti - grazie alla doppia alzata del piedino, al robusto crochet oscillante in metallo, all'elevata velocità di cucitura, al potente motore di nuova generazione, alla griffa di trasporto a 6 ranghi e al telaio interno in metallo resistente, questa nuova macchina da cucire è ideale per cucire su qualsiasi tipo di tessuto, sia pesante che leggero; singer m3505 è una cucitrice professionale e automatica molto completa, ideale per le tutti i tipi di lavori di cucito quotidi",
@@ -324,14 +324,14 @@
     "price": {
       "value": 179,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 35025,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 35026,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "40 punti",
@@ -351,14 +351,14 @@
     "price": {
       "value": 88.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
       "salesRank": 16235,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "Grazie ai suoi 15 punti incorporati, questa macchina da cucire è versatile, adatta sia ai progetti più semplici che a quelli più elaborati. Include punto dritto in 6 varianti, elastico, zigzag e rovescio per rinforzo. Il suo design intuitivo e le funzioni semplici lo rendono ideale per i principianti che desiderano migliorare facilmente le proprie competenze. Compatta e maneggevole, è perfetta per chi è alle prime armi con il cucito e cerca la semplicità.",
@@ -378,14 +378,14 @@
     "price": {
       "value": 139,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 40692,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 40695,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "19 punti disponibili; Crochet oscillante verticale",
@@ -405,14 +405,14 @@
     "price": {
       "value": 157,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 22885,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 22889,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "Dotato di 32 operazioni di cucito: 6 punti utili, 6 punti elastici e 19 punti decorativi;",
@@ -432,14 +432,14 @@
     "price": {
       "value": 294,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 16985,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 16984,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "Con spina Schuko (CEE 7/7), compatibile con le prese tedesche di tipo F, progettato per circa 230 V / 50 Hz."
@@ -455,14 +455,14 @@
     "price": {
       "value": 175.16,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:13:27.256Z",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 34008,
-      "checkedAt": "2026-12-30T11:13:27.256Z"
+      "salesRank": 34010,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
     },
     "features": [
       "Impuntura centrale elasticizzata a lunghezza variabile",
@@ -470,6 +470,33 @@
       "Cucitura con doppio ago (opzionale)",
       "Zig-zag fino a 6 mm di ampiezza",
       "Cordoncino per giunzioni e bordi"
+    ]
+  },
+  {
+    "asin": "B019CABSR2",
+    "category": "macchine-cucire",
+    "title": "Necchi N82 Macchina per Cucire, Interno in pressofusione in Alluminio, scocca in ABS, Rose, Regular",
+    "brand": "Necchi",
+    "model": "N82",
+    "image": "https://m.media-amazon.com/images/I/31N8LDb1HqL._SL500_.jpg",
+    "price": {
+      "value": 129,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T12:36:06.286Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 19,
+      "salesRank": 106644,
+      "checkedAt": "2026-12-30T12:36:06.286Z"
+    },
+    "features": [
+      "8 punti disponibili; Crochet Oscillante verticale",
+      "Regolazione lunghezza punto; regolazione punto zig-zag",
+      "Regolazione pressione piedino; Sgancio rapido del piedino",
+      "Tagliafilo laterale; Braccio libero",
+      "Infila ago automatico"
     ]
   }
 ]
