@@ -68,4 +68,8 @@ jobs:
           git config user.email "bot@topdieci.click"
           git add data/prodotti
           git diff --cached --quiet || git commit -m "Classifiche aggiornate $(date -u +%F)"
-          git push
+          # Se nel frattempo main è cambiato (altre modifiche o un altro aggiornamento), ci si riallinea e si riprova.
+          for i in 1 2 3; do
+            git push && break
+            git pull --rebase origin main
+          done
