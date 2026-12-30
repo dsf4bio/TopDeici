@@ -45,12 +45,12 @@
   {
     "asin": "B0FJ8X8D1R",
     "category": "lampadine-smart",
-    "title": "Philips Hue Essential A60, Lampadina smart E27, Confezione da 4",
+    "title": "Philips Hue Essential A60, Lampadina smart E27, Confezione da 4 | Luce bianca e colorata, 8 W, Smart Home, Dimmerabile, Compatibile con Alexa, Google Assistant e Apple Home",
     "brand": "Philips Hue",
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
       "source": "api"
     },
     "rating": {
@@ -82,17 +82,24 @@
         "value": 69.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "929004235403",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 262,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    }
   },
   {
     "asin": "B0C3VPLLMY",
     "category": "lampadine-smart",
-    "title": "Govee Lampadine LED E27 Intelligenti WiFi e Bluetooth, Set di 4",
+    "title": "Govee Lampadine LED E27 Intelligenti WiFi e Bluetooth, Set di 4 | Compatibile con SmartThings, Matter, Alexa e Google Assistant, 800lm, 16 Milioni di Colori RGBWW fai da te",
     "brand": "Govee",
     "price": {
       "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
       "source": "api"
     },
     "rating": {
@@ -127,7 +134,14 @@
         "value": 44.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "B60083C3DE",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 125,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    }
   },
   {
     "asin": "B07XC1RTXQ",
@@ -203,26 +217,6 @@
         "value": 127.24,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B0FJ8WL5WK",
-    "category": "lampadine-smart",
-    "title": "Philips Hue LED A60, Lampadine smart E27, Confezione da 1",
-    "brand": "Philips Hue",
-    "rating": {
-      "average": 4.7,
-      "count": 349,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31suy7tQVUL._SL500_.jpg",
-    "features": [
-      "LUCE BIANCA CALDA - Illumina la tua casa con le lampadine led smart e crea un'atmosfera calda e accogliente con una luce bianca tenue (2.700 K) di alta qualità, ideale per camere da letto, soggiorni e altre stanze dove desideri rilassarti nella massima comodità",
-      "LAMPADINE WIFI- Regola le lampadine dimmerabili con fluidità dalla massima luminosità fino al 5% per ottenere il livello di illuminazione giusto per qualsiasi cosa tu stia facendo, che tu stia guardando un film sul divano o rilassandoti prima di dormire",
-      "CONTROLLI INTEGRATI - Controlla le tue lampadine multicolore da remoto utilizzando l'app Hue pluripremiata o aggiungi un Hue Bridge per controllarla con il tuo assistente domestico preferito; compatibile con Alexa, Google Assistant e Apple Home",
-      "FACILE DA UTILIZZARE - Basta avvitare le nuove lampadine rgb, scaricare l'app Hue pluripremiata e iniziare a usufruire di tutti i vantaggi dell'illuminazione smart. Niente di più facile!",
-      "FATTE PER DURARE - Realizzate con materiali della massima qualità, queste lampadine colorate led Hue LED sono progettate per durare, con una durata media di 25.000 ore"
     ]
   },
   {
@@ -371,6 +365,268 @@
         "value": 59.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0B598YXMK",
+    "category": "lampadine-smart",
+    "title": "PHILIPS Hue White Filament, Lampadina LED smart a globo E27 | Luce bianca calda, Dimmerabile, A filamento vintage, Smart Home, Controllo vocale e via app",
+    "brand": "Philips Hue",
+    "model": "929003052101",
+    "image": "https://m.media-amazon.com/images/I/41jnpVJXHyL._SL500_.jpg",
+    "price": {
+      "value": 62.49,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 1265,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    },
+    "features": [
+      "Controllo immediato tramite Bluetooth: con l'app Bluetooth di Hue, puoi controllare le luci intelligenti all'interno di una stanza, in stile vintage ma moderno, con facilità dal tuo dispositivo mobile.",
+      "Controlla le tue luci con la voce: funziona con Assistente Google e Amazon Alexa, ti consentono di controllare più luci in una stanza contemporaneamente o solo una lampada senza usare le mani.",
+      "Caratteristiche principali: lampadina LED globo con filamento a spirale, potenza assorbita 7W, flusso luminoso 550 Lumen, temperatura colore 2100K, compatibile con la funzione Effetti, con il Bridge Hue puoi sbloccare altre funzionalità.",
+      "Compatibile con molti dispositivi: con l'app Philips Hue, iOS 11 e versioni successive, Android 7.0 e versioni successive, con gli assistenti vocali Amazon Alexa, Assistente Google, Apple HomeKit e Microsoft Cortana (tramite Hue Bridge).",
+      "Eleva il tuo stile con la lampadina LED G125 Philips Hue, una scelta di design e di tecnologia per illuminare il tuo ambiente in modo unico e personalizzato, con la possibilità di controllo vocale e tramite app, è la scelta ideale per qualsiasi stanza."
+    ]
+  },
+  {
+    "asin": "B0797WGVWW",
+    "category": "lampadine-smart",
+    "title": "Philips Lighting White and Color Ambiance Starter Kit con 2 Lampadine Smart Attacco E27 e un Bridge Lighting per il Controllo del Sistema",
+    "brand": "Philips Hue",
+    "model": "929001257307",
+    "image": "https://m.media-amazon.com/images/I/31SfX6BD8BL._SL500_.jpg",
+    "price": {
+      "value": 107.51,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    },
+    "features": [
+      "Controlla le luci intelligenti Philips Hue con il tuo Smartphone o con gli assistenti vocali (Amazon Alexa, Google Nest, Apple HomeKit)",
+      "Grazie al Bridge Hue incluso nel kit potrai accedere a tutte le funzionalità completa del sistema di illuminazione smart Hue",
+      "Attraverso lo Hue Bridge potrai collegare fino a 50 apparecchi di illuminazione al tuo sistema di illuminazione smart Hue",
+      "Alcune possibilità che il sistema Hue offre: controllo vocale, controllo intelligente dentro/fuori casa, luce calda/fredda, luce per il relax o la concentrazione, 16 milioni di colori, luce per gaming",
+      "Utilizzalo come sveglia: imposta l'ora, seleziona l'effetto di illuminazione desiderato e risvegliati con una luce graduale che riproduce quella del sole"
+    ]
+  },
+  {
+    "asin": "B0FJ8TTZJG",
+    "category": "lampadine-smart",
+    "title": "Philips Hue LED A60, Lampadine smart E27, Confezione da 4 | Luce bianca calda, 6 W, 810 lm, Dimmerabili fino allo 0,2%, Durata 25000 ore, Smart Home, Compatibili con Alexa & Apple Home",
+    "brand": "Philips Hue",
+    "model": "929003854808",
+    "image": "https://m.media-amazon.com/images/I/41+Rpzc5YkL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 2494,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    },
+    "features": [
+      "LUCE DIURNA NATURALE A CASA - Questa lampadine led smart hanno una portata CCT più ampia della media e coprono l'intero spettro della luce diurna: tonalità profonde e rilassanti sotto ai 2.700 K, cielo terso a 12.000 K e luce bianca a 17.000 K",
+      "LAMPADINE WIFI- Regola le lampadine dimmerabili con fluidità dalla massima luminosità fino allo 0,2% per ottenere il livello di illuminazione giusto per qualsiasi cosa tu stia facendo, che tu stia guardando un film sul divano o rilassandoti prima di dormire",
+      "CONTROLLI INTEGRATI - Controlla le tue lampadine multicolore da remoto utilizzando l'app Hue pluripremiata o aggiungi un Hue Bridge per controllarla con il tuo assistente domestico preferito; compatibile con Alexa, Google Assistant e Apple Home",
+      "FACILE DA UTILIZZARE - Basta avvitare le nuove lampadine rgb, scaricare l'app Hue pluripremiata e iniziare a usufruire di tutti i vantaggi dell'illuminazione smart. Niente di più facile!",
+      "FATTE PER DURARE - Realizzate con materiali della massima qualità, queste lampadine colorate led Hue LED sono progettate per durare, con una durata media di 25.000 ore"
+    ]
+  },
+  {
+    "asin": "B09MM39P84",
+    "category": "lampadine-smart",
+    "title": "Tapo L530E Lampadina Smart WiFi E27 Multicolore 806lm 9W Alexa Google, 4pz | Per Soggiorno e Camera, RGB Multicolore, Dimmerabile, Controllo da App, Programmazione Oraria, Senza Hub, Alexa e Google",
+    "brand": "Tapo",
+    "model": "Tapo L530E(4-pack)",
+    "image": "https://m.media-amazon.com/images/I/412POvRZHIL._SL500_.jpg",
+    "price": {
+      "value": 31.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 582,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    },
+    "features": [
+      "Multicolore: progetta facilmente scenari per la tua routine quotidiana o le tue attività personalizzando luminosità, temperatura della luce e colori, con tante tonalità tra cui scegliere.",
+      "Equivalente a 60 watt: la lampadina a LED produce fino a 806 lumen di luminosità bianca e ha un intervallo di attenuazione dall'1% al 100%.",
+      "Preimpostato per comodità: hai trovato la tua illuminazione preferita per guardare i film? Salvalo come impostazione che puoi semplicemente selezionare per le future serate al cinema.",
+      "Programmazione e timer: crea programmi e conta i piani per accendere/spegnere con la luminosità/il colore che hai impostato.",
+      "Modalità alba e tramonto: attiva automaticamente la luce in base al tuo fuso orario."
+    ]
+  },
+  {
+    "asin": "B0BG64ZG8Q",
+    "category": "lampadine-smart",
+    "title": "Tapo L630(4-Pack) Lampadina WiFi Intelligente LED Smart GU10, RGBW Multicolore, 16 Milioni di Colori, Amazon Alexa, 350 Lumen, 3.5W, Risparmio Energetico, Confezione da 4 Pezzi",
+    "brand": "Tapo",
+    "model": "Tapo L630(4-Pack)",
+    "image": "https://m.media-amazon.com/images/I/51SsF+fSgdL._SL500_.jpg",
+    "price": {
+      "value": 35.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 298,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    },
+    "features": [
+      "16 milioni di colori: modella l'atmosfera straordinaria scegliendo le luci da un'ampia gamma di colori, anche attenuandole a qualsiasi luminosità desideri per l'atmosfera perfetta.",
+      "White Tunable - Regola la temperatura del colore da 2.200 K a 6.500 K in base alle tue mutevoli esigenze.",
+      "Alto lumen e dimmerabile: emette una luce di 350 lm abbastanza luminosa da illuminare qualsiasi oggetto e può essere attenuata dall'1% al 100%.",
+      "Base della lampada GU10 - Compatibile con qualsiasi apparecchio GU10 Nessun onere aggiuntivo per il primo tentativo.",
+      "Raggruppamento: controlla tutti i Tapo Smart Spotlight con un solo clic sull'app."
+    ]
+  },
+  {
+    "asin": "B0DM9NQNHL",
+    "category": "lampadine-smart",
+    "title": "Amazon Basics Lampadina Intelligente Smart Dimmerabile E14, 2,4 GHz Wi-Fi, 16 Milioni di Colori, Cambia Colore, Controllo Vocale, Funziona Solo con Alexa, Nessun Hub Richiesto, Confezione da 4",
+    "brand": "Amazon Basics",
+    "model": "14aSA-C470ST-E1T_EU_4P",
+    "image": "https://m.media-amazon.com/images/I/31zDP0jPFjL._SL500_.jpg",
+    "price": {
+      "value": 29.27,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 621,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    },
+    "features": [
+      "EFFICIENZA ENERGETICA: Lampadina LED da 4,7 W equivalente a 40 W a incandescenza; controlla le luci con la voce o tramite l'app Alexa e crea routine per l'alba e il tramonto",
+      "SEMPLICE DA CONFIGURARE CON ALEXA: avvita la lampadina e connettiti tramite l'app Alexa: bastano pochi minuti, senza bisogno di hub, app di terze parti o competenze. Utilizza solo Wi-Fi a 2,4 GHz.",
+      "COLORI E LUMINOSITÀ: Luce multicolore fino a 500 lumen con milioni di colori e temperatura regolabile da tonalità calde a 2700 K alla luce diurna; dimmerabile solo tramite Alexa",
+      "CONTROLLO REMOTO: Gestisci le luci da remoto con l'app Alexa, crea routine che fanno sembrare la casa abitata e raggruppa le luci per locale con un unico comando vocale",
+      "CONFEZIONE DA 4: Confezione da 4 lampadine LED con attacco E14 e tensione di 230 V, adatte all'uso in lampade; funzionano esclusivamente con Alexa"
+    ]
+  },
+  {
+    "asin": "B07YKG34L4",
+    "category": "lampadine-smart",
+    "title": "LVWIT Lampadina LED Smart Wifi Attacco E27, Forma A70, 14W Equivalenti a 100W, 1521Lm, Compatibile con Alexa, Echo and Google Assistant, Intelligente Dimmerabile, Controllo a Distanza da App",
+    "brand": "LVWIT",
+    "model": "A70-30 WIFI DIM+CCT+RGB 12W E27 X-Y",
+    "image": "https://m.media-amazon.com/images/I/31PEPmFwPTL._SL500_.jpg",
+    "price": {
+      "value": 28.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 445,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    },
+    "features": [
+      "☀ Collegamento Facile: Lampadine alexa collegamento fra la lampadina LED smart e L’APP ”Tuya Smart” o “Smart Life” attraverso WiFi o Bluetooth. Collegamento raccomandato attraverso Bluetooth(necessario che Bluetooth di cellulare sia attivo)! Nel caso di collegamento attraverso Bluetooth, anche ci vuole il WiFi connesso fra il cellulare e il Wireless Router(attualmente è solo compatibile con il WiFi 2,4 g).",
+      "☀ Controllo Sonoro e impostazione di Timer: Lampadina smart e27 Compatibile con Alexa, google home, puoi controllare la lampadina intelligente semplicemente dando comando sonoro; Impostare il Timer e la luce intelligente si accenderà e spegnerà automaticamente in base alle proprie esigenze.",
+      "☀ 16 milioni di colori, Luce 2700k a 6500k: Lampadina con telecomando 16 milioni di colori di cui si puo’ scegliere e regolare la luminosità e la saturazione, con il progresso della tecnologia, il flusso luminoso di RGB è aumentato notevolmente rispetto alle lampadine LED smart precedenti; Temperatura colore dimmerabile da luce bianca calda 2700K a luce bianca fredda 6500K;",
+      "☀ Funzione musicale(New): Lampadina alexa e27 le luci lampeggiano al ritmo della musica. Puoi goderti la sensazione di un bar a casa. Puoi invitare i tuoi amici a iniziare una festa a casa, con l'aiuto di Smart Lights LVWIT puoi creare un'atmosfera ideale per la stanza.",
+      "☀ Ampiamente Utilizzato: Lampadina wifi e27 in base alle diverse occasioni, è possibile scegliere diverse scene predefinite, come \"Notte\" \"Lettura\" \"Party\" \"Tempo libero\", ecc. Grazie alla sua vita utile di 15.000 ore, aggiunta al suo basso consumo, 猫 possibile risparmiare fino all'85% del consumo energetico. Approvata da CE."
+    ]
+  },
+  {
+    "asin": "B0DL5XMY12",
+    "category": "lampadine-smart",
+    "title": "ANTELA Lampadine LED Alexa Inteligente WiFi E27 12W 1350LM Lampadina Smart | Dimmerabile, 94W Equivalente, RGB&2700K-6500K Bianco freddo caldo, Compatibile con Alexa/Google Home, 4 pezzi",
+    "brand": "ANTELA",
+    "model": "AN-EU-A65-12w-2Pack-MK",
+    "image": "https://m.media-amazon.com/images/I/41zyq72h1kL._SL500_.jpg",
+    "price": {
+      "value": 39.79,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 147,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    },
+    "features": [
+      "CONTROLLO VOCALE: controlla le tue lampadine intelligenti ANTELA tramite la tua voce con Alexa o Google Home Assistant. Basta dare un semplice comando vocale per accendere / spegnere o aumentare / diminuire la luce, o cambiare la luce su un colore specifico (ad esempio: Alexa, imposta la luce del soggiorno su rosso). Nessun hub richiesto e facile da installare. Nessun abbonamento necessario.",
+      "CONTROLLO REMOTO DA OVUNQUE: Anche se non sei a casa, puoi anche controllare l'accensione / spegnimento della tua lampadina intelligente direttamente tramite l'app del telefono, purché il tuo telefono acceda a una rete Wi-Fi sicura a 2,4 GHz (SOLO) ed è disponibile. Puoi creare un gruppo per tutte le tue lampadine intelligenti ANTELA e controllarle con un solo pulsante.",
+      "MULTICOLORE E AMPIA APPLICAZIONE: le nostre lampadine intelligenti RGBCW forniscono 16 milioni di colori, puoi scegliere un colore che si adatti al tuo umore da loro. Inoltre, ci sono 8 scene pre-programmate tra cui scegliere, oppure puoi scene fai-da-te per abbinare varie occasioni. C'è anche una funzione musicale in cui le luci cambieranno colore e lampeggeranno al ritmo.",
+      "PROGRAMMAZIONE E IMPOSTAZIONI DIMMERABILI: puoi programmare l'accensione / spegnimento automatico delle lampadine intelligenti tramite l'APP del telefono. E puoi anche impostare un timer per il conto alla rovescia. Le nostre lampadine intelligenti forniscono colori caldi e morbidi standard, è possibile in base alle proprie esigenze creare un'atmosfera rilassante e confortevole impostando le lampadine alla giusta luminosità.",
+      "RISPARMIO ENERGETICO E FACILE DA INSTALLARE: la lampadina LED intelligente ANTELA da 12 W è equivalente a una lampadina a incandescenza tradizionale da 94 W, risparmia fino all'85% di energia. Per l'installazione, è sufficiente avvitare le lampadine intelligenti in qualsiasi presa o dispositivo di illuminazione E27 standard."
+    ]
+  },
+  {
+    "asin": "B0BFR3BX75",
+    "category": "lampadine-smart",
+    "title": "ANTELA Lampadine LED WiFi Smart Faretti Alexa GU10 5W | Dimmerabile, Controllo App con Alexa/Google Home, RGB&2700K-6500K Bianco Freddo Caldo, 8PCS, 2.4Ghz wifi",
+    "brand": "ANTELA",
+    "model": "MK-020011001860",
+    "image": "https://m.media-amazon.com/images/I/41X+xpl-c5L._SL500_.jpg",
+    "price": {
+      "value": 49.89,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:46:06.037Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 1064,
+      "checkedAt": "2026-12-30T11:46:06.037Z"
+    },
+    "features": [
+      "【Lampadina Alexa con controllo vocale】Puoi connettere Alexa o Google Home a casa e controllare le luci a LED con semplici istruzioni vocali. Ad esempio, la lampadina è accesa o spenta, la luminosità, la temperatura del colore o la variazione del colore.",
+      "【Controllo APP】: con l'APP gratuita «Smart Life» o «Tuya Smart», puoi controllare le luci sempre e ovunque. Nessun hub richiesto, è richiesto solo WiFi a 2,4 GHz. Puoi controllare individualmente la tua lampadina intelligente o il controllo di gruppo.",
+      "【RGB, luce bianca calda/bianca fredda】: lampadina LED dimmerabile, RGB, luce fredda, luce calda. La luminosità del fiore intelligente può essere regolata dall'1% al 100% e può selezionare 16 milioni di colori.",
+      "【Impostazioni del timer】La lampadina Alexa ha una funzione di impostazione del timer, si accende e si spegne automaticamente in base all'ora preimpostata. Ciò consente di risparmiare meglio sui costi energetici.",
+      "【Sincronizzazione musicale】Quando si apre la funzione di sincronizzazione musicale della lampadina GU10 con l'app Smart Life. Le lampade GU10 cambiano in base alla melodia della musica."
+    ]
+  },
+  {
+    "asin": "B0FJ8WL5WK",
+    "category": "lampadine-smart",
+    "title": "Philips Hue LED A60, Lampadine smart E27, Confezione da 1",
+    "brand": "Philips Hue",
+    "rating": {
+      "average": 4.7,
+      "count": 349,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31suy7tQVUL._SL500_.jpg",
+    "features": [
+      "LUCE BIANCA CALDA - Illumina la tua casa con le lampadine led smart e crea un'atmosfera calda e accogliente con una luce bianca tenue (2.700 K) di alta qualità, ideale per camere da letto, soggiorni e altre stanze dove desideri rilassarti nella massima comodità",
+      "LAMPADINE WIFI- Regola le lampadine dimmerabili con fluidità dalla massima luminosità fino al 5% per ottenere il livello di illuminazione giusto per qualsiasi cosa tu stia facendo, che tu stia guardando un film sul divano o rilassandoti prima di dormire",
+      "CONTROLLI INTEGRATI - Controlla le tue lampadine multicolore da remoto utilizzando l'app Hue pluripremiata o aggiungi un Hue Bridge per controllarla con il tuo assistente domestico preferito; compatibile con Alexa, Google Assistant e Apple Home",
+      "FACILE DA UTILIZZARE - Basta avvitare le nuove lampadine rgb, scaricare l'app Hue pluripremiata e iniziare a usufruire di tutti i vantaggi dell'illuminazione smart. Niente di più facile!",
+      "FATTE PER DURARE - Realizzate con materiali della massima qualità, queste lampadine colorate led Hue LED sono progettate per durare, con una durata media di 25.000 ore"
     ]
   }
 ]

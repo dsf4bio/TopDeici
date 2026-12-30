@@ -2,12 +2,12 @@
   {
     "asin": "B0C7JYHKK4",
     "category": "distruggidocumenti",
-    "title": "Bonsaii Distruggidocumenti 12 Fogli, 60 Min di Funzionamento Continuo",
-    "brand": "Bonsaii",
+    "title": "Bonsaii Distruggidocumenti 12 Fogli, 60 Min di Funzionamento Continuo | Livello di sicurezza P-4, taglio da 5×12 mm e cestino estraibile da 16 L per uno svuotamento pratico C266-B",
+    "brand": "bonsaii",
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
       "source": "api"
     },
     "rating": {
@@ -40,7 +40,14 @@
         "value": 99.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "266B-NEW-EU",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 1292,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    }
   },
   {
     "asin": "B000WB397I",
@@ -77,12 +84,12 @@
   {
     "asin": "B0DG5LC9DM",
     "category": "distruggidocumenti",
-    "title": "Bonsaii Distruggidocumenti 6 Fogli, Taglio a Frammenti P-4 per Carte",
-    "brand": "Bonsaii",
+    "title": "Bonsaii Distruggidocumenti 6 Fogli, Taglio a Frammenti P-4 per Carte | Distrugge graffette e carte, Cestino 13L, Sicurezza P-4 elevata, Compatto per casa e ufficio, C237-B",
+    "brand": "bonsaii",
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
       "source": "api"
     },
     "rating": {
@@ -118,7 +125,14 @@
         "value": 32.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "C237-B",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 158,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    }
   },
   {
     "asin": "B0GFVLMCTG",
@@ -257,51 +271,6 @@
     ]
   },
   {
-    "asin": "B0967T1S81",
-    "category": "distruggidocumenti",
-    "title": "Fellowes distruggi documenti a frammento LX50, 9 fogli",
-    "brand": "Fellowes",
-    "price": {
-      "value": 72.76,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 673,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31h5qLSQMaL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Rapporto qualità-prezzo",
-        "Dimensioni",
-        "Silenziosità"
-      ],
-      "mixed": [
-        "Durata"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "DISTRUZIONE:Distrugge 9 fogli per volta in frammenti da 4 x 37 mm (livello di sicurezza DIN P-4). Riduce ogni foglio in più di 400 pezzi",
-      "MAGGIORE PROTEZIONE E SICUREZZA: Il blocco di sicurezza evita accensioni incidentali del distruggi documenti, rendendolo sicuro ed ideale anche in ambienti domestici",
-      "SENZA INTERRUZIONI:Funziona ininterrottamente per 5 minuti, prima di un periodo di raffreddamento di 30 minuti, ideale per un uso moderato a casa e in piccoli uffici",
-      "FACILE DA SVUOTARE: Comodo cestino da 17 litri con testata sollevabile",
-      "NON SOLO CARTA: Distrugge anche punti metallici, graffette e carte di credito"
-    ],
-    "priceHistory": [
-      {
-        "value": 72.76,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
     "asin": "B00AF2WZGA",
     "category": "distruggidocumenti",
     "title": "Fellowes distruggi documenti a frammento 60Cs, 10 fogli",
@@ -348,14 +317,59 @@
     ]
   },
   {
+    "asin": "B0967T1S81",
+    "category": "distruggidocumenti",
+    "title": "Fellowes distruggi documenti a frammento LX50, 9 fogli",
+    "brand": "Fellowes",
+    "price": {
+      "value": 72.76,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 673,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31h5qLSQMaL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Rapporto qualità-prezzo",
+        "Dimensioni",
+        "Silenziosità"
+      ],
+      "mixed": [
+        "Durata"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "DISTRUZIONE:Distrugge 9 fogli per volta in frammenti da 4 x 37 mm (livello di sicurezza DIN P-4). Riduce ogni foglio in più di 400 pezzi",
+      "MAGGIORE PROTEZIONE E SICUREZZA: Il blocco di sicurezza evita accensioni incidentali del distruggi documenti, rendendolo sicuro ed ideale anche in ambienti domestici",
+      "SENZA INTERRUZIONI:Funziona ininterrottamente per 5 minuti, prima di un periodo di raffreddamento di 30 minuti, ideale per un uso moderato a casa e in piccoli uffici",
+      "FACILE DA SVUOTARE: Comodo cestino da 17 litri con testata sollevabile",
+      "NON SOLO CARTA: Distrugge anche punti metallici, graffette e carte di credito"
+    ],
+    "priceHistory": [
+      {
+        "value": 72.76,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
     "asin": "B0C6PWGLCB",
     "category": "distruggidocumenti",
-    "title": "Amazon Basics - Distruggidocumenti a Strisce, 8 Fogli",
+    "title": "Amazon Basics Distruggidocumenti a Strisce, 8 Fogli alla Volta, per Documenti A4, CD e Carte di Credito, 4 Modalità, Spia LED, Cestino da 12,8 L, Nero",
     "brand": "Amazon Basics",
     "price": {
       "value": 40.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
       "source": "api"
     },
     "rating": {
@@ -396,7 +410,435 @@
     "listPrice": {
       "value": 42.84,
       "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "S120-D EU",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 119,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
     }
+  },
+  {
+    "asin": "B0BG3GGP7B",
+    "category": "distruggidocumenti",
+    "title": "Fellowes Powershred - Fogli lubrificanti per distruggidocumenti ad alte prestazioni, con olio lubrificante per distruggidocumenti a taglio incrociato e micro-taglio, 15,2 x 21,5 x 0,08 cm, confezione",
+    "brand": "Fellowes",
+    "model": "4015501",
+    "image": "https://m.media-amazon.com/images/I/31OTyfHqXGL._SL500_.jpg",
+    "price": {
+      "value": 32.24,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 213111,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "Manutenzione senza sforzo: basta inserire un foglio di lubrificante nel trituratore come si farebbe con un pezzo di carta",
+      "Ottimizza le prestazioni e la durata della vita: la lubrificazione a intervalli raccomandati massimizza le prestazioni, rallenta l'usura della lama e prolunga la durata del trituratore",
+      "Previene inceppamenti: evita inceppamenti della carta riducendo la polvere statica e l'accumulo",
+      "Applicazione uniforme: assicura che la giusta quantità di olio venga applicata alle lame del trituratore",
+      "Confezione conveniente: ogni confezione contiene 10 fogli di lubrificante"
+    ]
+  },
+  {
+    "asin": "B0013L9DUI",
+    "category": "distruggidocumenti",
+    "title": "Rexel Olio Lubrificante per Distruggidocumenti 1760049, Nero Bianco, 21.3 x 6.6 x 6.6 cm",
+    "brand": "GBC",
+    "model": "1760049",
+    "image": "https://m.media-amazon.com/images/I/31w-oIf-8VL._SL500_.jpg",
+    "price": {
+      "value": 36.52,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 15823,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "Olio per Distruggidocumenti facile da usare per mantenere e prolungare la durata del Distruggidocumenti, Ideale per applicazioni rapide e semplici a grandi Distruggidocumenti",
+      "Semplice applicazione grazie alla bottiglia spremibile e al tappo di facile apertura",
+      "Istruzioni per l'uso: usare approssimativamente una volta per mese, Applicare l'olio in maniera omogenea direttamente nell'apertura della macchina",
+      "Raccomandato per grandi uffici, per Distruggidocumenti Rexel ad ampia imboccatura, non infiammabile",
+      "Contenuto: 1x Rexel Rullo Retraibile ad Inchiostro per Protezione Dati, 473 ml, Dimensioni ( h x larg x prof): 22 x 6.5 x 6.5 cm, Peso: 484 kg, 1760049"
+    ]
+  },
+  {
+    "asin": "B0H4LBQJ8W",
+    "category": "distruggidocumenti",
+    "title": "Distruggidocumenti professionale Autofeed P4 (110 fogli - P4)",
+    "brand": "LMG Germany",
+    "image": "https://m.media-amazon.com/images/I/31dRbFzvljL._SL500_.jpg",
+    "price": {
+      "value": 204.19,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "Parent"
+    ]
+  },
+  {
+    "asin": "B00LSRAX4M",
+    "category": "distruggidocumenti",
+    "title": "Amazon Basics Distruggidocumenti con Taglio Incrociato, 6 Fogli, per Documenti A4 e Carte di Credito, Cestino da 14,4L, Uso Domestico, Compatto, Nero",
+    "brand": "Amazon Basics",
+    "model": "AS662C - EU",
+    "image": "https://m.media-amazon.com/images/I/31YJCEq-ApL._SL500_.jpg",
+    "price": {
+      "value": 32.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 119,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "Tritura fino a 6 fogli alla volta, con funzione distruggi carte di credito (una alla volta)",
+      "Riduce i documenti in pezzi da 5,5 x 47 mm, livello di sicurezza P-3",
+      "Tempo di funzionamento continuo di 2 minuti con un tempo di raffreddamento di 30 minuti; Funzione auto start e inversione di direzione per rimuovere la carta inceppata",
+      "Cestino da 14,4 litri; Protezione termica contro il surriscaldamento e funzione di stop automatico",
+      "Dimensioni distruggi documenti: 30,7 x 19,6 x 38,1 cm (LxWxH)"
+    ]
+  },
+  {
+    "asin": "B01MYF6M0J",
+    "category": "distruggidocumenti",
+    "title": "Aurora AU870MA - Distruggidocumenti ad alta sicurezza da 8 fogli, micro-tagliato, colore: Nero",
+    "brand": "Aurora",
+    "model": "AU870MA",
+    "image": "https://m.media-amazon.com/images/I/31n4NzdBnwL._SL500_.jpg",
+    "price": {
+      "value": 211.82,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "Micro taglio ad alta sicurezza con capacità di 8 fogli; distrugge le carte di credito",
+      "Distrugge carta e carte di credito in piccoli pezzi (5/32 di 15/32\"), livello di sicurezza P-4",
+      "Tempo di funzionamento continuo di 5 minuti; avvio automatico e inversione manuale per eliminare gli inceppamenti della carta",
+      "Cestino della spazzatura da 3,9 galloni; protezione termica con spegnimento automatico e indicatore LED di surriscaldamento",
+      "Coperto da una garanzia limitata Aurora di 1 anno"
+    ]
+  },
+  {
+    "asin": "B01LWWLEET",
+    "category": "distruggidocumenti",
+    "title": "Aurora AU800SD - Distruggidocumenti professionale per carta tagliata a striscia/CD/carta di credito senza cestino, 8 fogli tagliati a striscia, senza cestino, nero",
+    "brand": "Aurora",
+    "model": "AU800SD",
+    "image": "https://m.media-amazon.com/images/I/41KZrCF1dDL._SL500_.jpg",
+    "price": {
+      "value": 162.34,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "Distrugge carte di credito e CD/DVD",
+      "Avvio/arresto automatico. Protezione termica/protezione contro il surriscaldamento",
+      "Rimozione inceppamento (avanti) e manuale per la pulizia degli inceppamenti della carta",
+      "Braccio estensibile per adattarsi alla maggior parte dei cestini della spazzatura (lunghezza massima 38,1 cm o 38,1 cm)",
+      "Capacità della carta: 8 fogli da 20 libbre. carta adesiva"
+    ]
+  },
+  {
+    "asin": "B0GFM94Y7M",
+    "category": "distruggidocumenti",
+    "title": "Bonsaii Distruggidocumenti 100 Fogli Auto-Feed, cestino 16 Litri | Anti-inceppamento, 30 min continuo, Microtaglio P-4, silenzioso, per casa e ufficio, C231-D",
+    "brand": "bonsaii",
+    "model": "100",
+    "image": "https://m.media-amazon.com/images/I/31+iHw7iKiL._SL500_.jpg",
+    "price": {
+      "value": 120.02,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 1920,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "[Alimentazione automatica fino a 100 fogli] Il vassoio automatico può contenere fino a 100 fogli, mentre la fessura di alimentazione manuale consente di distruggere fino a 8 fogli per volta. Per ottenere prestazioni di alimentazione ottimali, inserire nel vassoio automatico carta asciutta, liscia, ben separata e correttamente allineata",
+      "[Distruzione efficiente e funzionamento silenzioso] Con una velocità di distruzione fino a 180 cm al minuto e un livello di rumorosità di circa 60 dB, il distruggidocumenti è adatto per uffici e ambienti di lavoro condivisi. Può funzionare fino a 30 minuti in modalità automatica e fino a 10 minuti in modalità manuale, seguiti da un periodo di raffreddamento di 40 minuti",
+      "[Micro-taglio P-4 per documenti riservati] Distrugge la carta in particelle di 4 × 12 mm conformi al livello di sicurezza P-4, rendendo i documenti difficili da ricostruire. Ideale per lo smaltimento di fatture, estratti conto, documenti aziendali e altri materiali contenenti informazioni riservate",
+      "[Sistema anti-inceppamento e protezione del motore] La funzione di inversione automatica e le protezioni da sovraccarico e surriscaldamento aiutano a ridurre gli inceppamenti e a proteggere il motore. In caso di blocco, utilizzare la funzione di inversione per estrarre la carta prima di ricaricare una quantità inferiore di fogli. Non inserire carta piegata, arricciata, umida o con nastro adesivo, pellicole di plastica, tessuti o carta carbone",
+      "[Cestino estraibile da 16 litri e facile mobilità] Il modello C231-D misura 35,7 × 22,3 × 47,2 cm ed è dotato di ruote piroettanti a 360° per facilitarne lo spostamento. Il cestino estraibile da 16 litri semplifica lo svuotamento. Per evitare che i residui raggiungano il gruppo di taglio, svuotare il cestino regolarmente e leggere il manuale e la guida alla risoluzione dei problemi prima dell’uso"
+    ]
+  },
+  {
+    "asin": "B0C6PRQDTK",
+    "category": "distruggidocumenti",
+    "title": "Amazon Basics Distruggidocumenti con Taglio Incrociato, 8 Fogli, con Finestra Trasparente, per Documenti e Carte di Credito, Cestino da 14L, per Casa e Ufficio, Nero",
+    "brand": "Amazon Basics",
+    "model": "C276-A EU",
+    "image": "https://m.media-amazon.com/images/I/31QbluTUmKL._SL500_.jpg",
+    "price": {
+      "value": 43.17,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 119,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "Il distruggi documenti con taglio incrociato per carta e carte di credito taglia il materiale in pezzi di circa 0,5 x 1,8 cm; soddisfa gli standard del livello di sicurezza P-4",
+      "Distrugge fino a 8 fogli di carta da 75 g/m² alla volta; distrugge carte di credito (una alla volta, ma non adatto per carte di credito in metallo), punti metallici e piccole graffette",
+      "Ciclo di lavoro di 3 minuti, tempo di raffreddamento di 30 minuti; se viene utilizzato oltre il tempo massimo, si spegne automaticamente per evitare il surriscaldamento",
+      "Interruttore di controllo a 4 modalità (auto/accensione, spegnimento, indietro, avanti) e indicatori di stato a LED per accensione, surriscaldamento e sovraccarico; cestino da 14 L facile da svuotare",
+      "Qualità testata: Come parte delle ispezioni sulla qualità di Amazon Basics, testiamo ogni distruggidocumenti prima della spedizione. Ciò significa che potresti trovare alcuni residui di carta del test"
+    ]
+  },
+  {
+    "asin": "B09RBX81XW",
+    "category": "distruggidocumenti",
+    "title": "Fellowes Distruggi documenti a frammento FS-12C, 12 fogli, per casa e piccolo ufficio, uso personale, cestino da 19 litri, distruggidocumenti con blocco di sicurezza, bianco [ESCLUSIVA AMAZON]",
+    "brand": "Fellowes",
+    "model": "5020101",
+    "image": "https://m.media-amazon.com/images/I/41SzpWRHQBL._SL500_.jpg",
+    "price": {
+      "value": 89.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 1484,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "DISTRUZIONE SICURA: il distruggidocumenti a frammento FS-12C può distruggere 12 fogli per volta in frammenti di 4 x 34 mm (DIN P-4), così puoi essere certo che i tuoi documenti riservati siano stati distrutti in modo sicuro",
+      "DISTRUZIONE SENZA INTERRUZIONI: il distruggidocumenti FS-12C distrugge ininterrottamente fino a 20 minuti prima di richiedere un periodo di raffreddamento di 30 minuti, ideale per un uso moderato in ufficio e a casa",
+      "LUNGA DURATA: i distruggidocumenti Fellowes sono costruiti per durare, le potenti lame del distruggidocumenti non solo distruggono i tuoi documenti in pezzi illeggibili, ma possono anche distruggere punti metallici e carte di credito",
+      "FACILE DA SVUOTARE: per lo smaltimento dei frammenti di carta, il distruggidocumenti FS-12C è dotato di un comodo e spazioso cestino da 19 litri con una pratica finestra di visualizzazione",
+      "MAGGIORE PROTEZIONE: Il blocco di sicurezza evita accensioni incidentali del distruggi documenti, rendendolo sicuro ed ideale anche in ambienti domestici"
+    ]
+  },
+  {
+    "asin": "B0GVDNW5QG",
+    "category": "distruggidocumenti",
+    "title": "BONSEN Distruggidocumenti Auto-Feed 100 Fogli, Microtaglio P-4 | 30 min di utilizzo continuo e silenzioso ≤60 dB per casa e ufficio, S9201",
+    "brand": "BONSEN",
+    "image": "https://m.media-amazon.com/images/I/31FProoKlhL._SL500_.jpg",
+    "price": {
+      "value": 149.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 3368,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "[SICUREZZA P-4 & CONFORMITÀ GDPR] Temete che fatture o contratti riservati finiscano nelle mani sbagliate? Il Bonsen S9201 trasforma i vostri documenti privati in microparticelle illeggibili da 4 × 12 mm. Conforme all'elevato livello di sicurezza P-4, garantisce la distruzione dei documenti nel pieno rispetto del GDPR (RGPD) sia a casa che in ufficio",
+      "[DOPPIA ALIMENTAZIONE: AUTOMATICA E MANUALE]Per eliminare la perdita di tempo nel caricare i fogli e le lunghe attese davanti all'apparecchio, questo distruggidocumenti offre la massima flessibilità. L'affidabile modalità Auto-Feed elabora automaticamente fino a 100 fogli di carta in un unico lotto. Per un uso rapido quotidiano, l'alimentazione manuale accetta fino a 8 fogli contemporaneamente",
+      "[30 MINUTI DI CICLO CONTINUO E ANTI-INCEPPAMENTO]Gestite grandi volumi di pratiche in un unico e semplice passaggio. In modalità automatica, l'apparecchio funziona in continuo fino a 30 minuti prima che sia necessario un breve tempo di raffreddamento inferiore a 40 minuti. Grazie alla tecnologia anti-inceppamento con retromarcia automatica, il processo scorre sempre liscio e senza blocchi",
+      "[FUNZIONAMENTO SILENZIOSO ≤60 dB & CAPACITÀ 16L]Rimanete pienamente concentrati sul vostro lavoro, anche durante le sessioni di distruzione più intense. Il dispositivo è progettato per essere particolarmente discreto, con un livello sonoro ottimizzato di ≤60 dB. L'ampio cestino estraibile da 16 litri offre una generosa capacità per ridurre al minimo la frequenza di svuotamento",
+      "[UTILIZZO INTUITIVO & PROTEZIONE TERMICA]Semplificatevi la vita evitando complicate impostazioni quotidiane. L'interruttore a scorrimento a 4 posizioni (FWD/AUTO/OFF/REV) consente un controllo sicuro con un solo gesto. Inoltre, una protezione automatica contro il surriscaldamento arresta l'apparecchio se la temperatura è troppo elevata, garantendo la massima sicurezza"
+    ]
+  },
+  {
+    "asin": "B0F9L5ZC8Q",
+    "category": "distruggidocumenti",
+    "title": "Fellowes FS-9C Distruggidocumenti, Taglio Incrociato, 9 Fogli, P4, Cestino 17L, Blocco di Sicurezza, 31 Fogli/Min, Alta Sicurezza per Casa e Ufficio, Silenzioso, Bianco",
+    "brand": "Fellowes",
+    "model": "100142264",
+    "image": "https://m.media-amazon.com/images/I/31mirbXhPLL._SL500_.jpg",
+    "price": {
+      "value": 54.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 1783,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "DISTRUGGIDOCUMENTI ALTA SICUREZZA - Il distruggidocumenti Fellowes FS-9C a frammento è in grado di distruggere 9 fogli alla volta in minuscoli frammenti di 4 x 37 mm (alta sicurezza DIN P-4), garantendo la distruzione sicura dei documenti riservati.",
+      "CICLO DI LAVORO - Il distruggidocumenti FS-9C funziona ininterrottamente per un massimo di 5 minuti prima di richiedere un periodo di raffreddamento di 30 minuti, soddisfacendo così le esigenze di un uso occasionale in ambito domestico per uso personale.",
+      "DISTRUGGIDOCUMENTI DURATURO - I distruggidocumenti Fellowes sono costruiti per durare, le potenti lame non solo distruggono i documenti rendendoli illeggibili, ma possono anche distruggere graffette, fermagli e carte di credito.",
+      "DISTRUGGI IN SICUREZZA - Quando è in posizione di blocco, il sistema di sicurezza brevettato impedisce l'attivazione accidentale del distruggidocumenti a taglio incrociato Fellowes FS-9C, rendendolo ideale per distruggere in modo sicuro i tuoi documenti in ambiente domestico.",
+      "FACILE SMALTIMENTO DEI RIFIUTI DI CARTA - Per lo smaltimento dei rifiuti di carta dei distruggidocumenti a taglio incrociato, il distruggidocumenti FS-9C è dotato di un ampio cestino da 17 litri con una pratica finestra di ispezione. È sufficiente sollevare la testa del distruggidocumenti e rimuovere i rifiuti."
+    ]
+  },
+  {
+    "asin": "B0GZZWPG5H",
+    "category": "distruggidocumenti",
+    "title": "Bonsaii Distruggidocumenti P4, Tritacarta Taglio a Frammenti 8Fogli, C261-C | 5x14mm, per Casa e Ufficio, 16L, Funzione Avvio/Arresto, Protezione da Surriscaldamento",
+    "brand": "bonsaii",
+    "image": "https://m.media-amazon.com/images/I/41jXt+JiNQL._SL500_.jpg",
+    "price": {
+      "value": 41.79,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 1208,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "[Capacità di 8 Fogli] Distrugge fino a 8 fogli A4 (80 g/m²) alla volta. Elimina senza sforzo punti metallici, graffette e carte di credito. Ideale per l'uso in casa e in ufficio",
+      "[Lame di Alta Qualità] Dotato di lame robuste e durevoli in acciaio strutturato. Offre una funzione di triturazione potenziata per distruggere rapidamente ogni documento riservato",
+      "[Alta Sicurezza P-4] Riduce il documento in microframmenti di 5 x 14 mm. Soddisfa il livello di sicurezza P-4 per proteggere efficacemente i tuoi dati personali dal furto d'identità",
+      "[4 Minuti di Lavoro] Funziona in continuo fino a 4 minuti (max 170 fogli) con 40 min di raffreddamento. Dotato di avvio/arresto automatico, inversione manuale e protezione dal surriscaldamento",
+      "[Ampio Cestino da 16L] Il contenitore da 16 litri può contenere oltre 250 fogli A4, riducendo la frequenza di svuotamento. La pratica finestra trasparente mostra quando il cestino è pieno"
+    ]
+  },
+  {
+    "asin": "B08T1QK944",
+    "category": "distruggidocumenti",
+    "title": "REXEL Optimum Auto Feed+ 90X Distruggidocumenti Auto Taglio Frammento 34 L",
+    "brand": "Rexel",
+    "model": "2020090XEU",
+    "image": "https://m.media-amazon.com/images/I/413b49Y4QvL._SL500_.jpg",
+    "price": {
+      "value": 283.62,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 5625,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "Proteggi i dati riservati con questo distruggidocumenti in grado di distruggere automaticamente fino a 90-99 fg A4 (80-70 gr/mq) e fino a 8 fg (80 gr/mq) manualmente, Ciclo continuo per 20 min",
+      "Dotato di un cestino rimovibile da 34 litri facile da svuotare, questo distruggidocumenti è in grado di distruggere carta A4, carte di credito, graffette e punti metallici",
+      "Sistema anti-inceppamento, raffreddamento della ventola, sensore del livello di riempimento a infrarossi e pannello touch per un uso facile e intuitivo",
+      "Consente di dedicare il 98% in meno di tempo alla distruzione dei documenti rispetto a un distruggidocumenti manuale",
+      "Contiene 1 Distruggidocumenti Automatico con Taglio a Frammento Rexel Optimum Auto Feed+ 90X, capacità 90-99 Fogli (80-70 gr/mq), cestino da 34 litri, dimensioni 365 (l) x 530 (a) x 430 (p)"
+    ]
+  },
+  {
+    "asin": "B0GVDLVL93",
+    "category": "distruggidocumenti",
+    "title": "BONSEN Distruggidocumenti Microframmento 12 Fogli, Silenzioso 60dB, S5211-W | Cestino 21L, Livello di Sicurezza P-4, Tritadocumenti per Casa e Ufficio, Distrugge Carte di Credito, Punti & Graffette",
+    "brand": "BONSEN",
+    "image": "https://m.media-amazon.com/images/I/31poGuFhRmL._SL500_.jpg",
+    "price": {
+      "value": 67.68,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "salesRank": 2110,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "FUNZIONAMENTO EXTRA SILENZIOSO: Questo distruggidocumenti funziona con un livello di rumorosità di soli 60 decibel, creando un ambiente di lavoro confortevole. Non vi disturberà durante le telefonate, le videoconferenze o i momenti trascorsi in famiglia",
+      "ELEVATO LIVELLO DI SICUREZZA P-4: Riduce in modo affidabile i documenti riservati in piccoli frammenti di 5 x 12 mm (Microframmento). Garantisce una protezione ottimale per dati sensibili, fatture, buste paga e estratti conto",
+      "POTENTE E MULTIFUNZIONALE: Distrugge fino a 12 fogli A4 (80 g/m²) alla volta. Lavora senza sforzo anche carte di credito, punti metallici e graffette – eliminando del tutto la seccatura di rimuovere le graffette prima dell'uso",
+      "AMPIO CESTINO DA 21 LITRI: Il capiente cestino da 21 litri contiene centinaia di fogli triturati, riducendo notevolmente la frequenza di svuotamento. Il cestino rimovibile facilita lo svuotamento dei rifiuti",
+      "FUNZIONAMENTO SICURO: La protezione automatica dal surriscaldamento (6 min di lavoro continuo / 30 min di raffreddamento) protegge il motore. La funzione di inversione manuale (REV) risolve immediatamente e in modo sicuro eventuali inceppamenti da sovraccarico di carta"
+    ]
+  },
+  {
+    "asin": "B0H2TLTB38",
+    "category": "distruggidocumenti",
+    "title": "Bonsaii distruggidocumenti automatico 240 fogli, microtaglio P-4, bianco | con 60 min di funzionamento continuo e cestino da 31 L per ufficio e lavoro da casa, C283-A",
+    "brand": "bonsaii",
+    "model": "C283-A WHT",
+    "image": "https://m.media-amazon.com/images/I/31F7JtYh6RL._SL500_.jpg",
+    "price": {
+      "value": 249.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 18,
+      "salesRank": 4160,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "[Distruzione automatica senza ricariche continue] Il distruggidocumenti bianco con alimentazione automatica gestisce fino a 240 fogli in un unico ciclo e funziona fino a 60 minuti consecutivi. Ideale per uffici con grandi volumi di carta, consente di inserire i documenti, avviare e continuare a lavorare",
+      "[Flessibile per la distruzione quotidiana dei documenti] In modalità manuale, il distruggidocumenti tritura fino a 12 fogli alla volta, oltre a carte di credito, graffette e punti metallici. Così puoi distruggere rapidamente e in sicurezza singoli documenti e materiali misti",
+      "[Microtaglio P-4 per dati riservati] Il distruggidocumenti taglia la carta in particelle da 4 x 12 mm. Il livello di sicurezza P-4 protegge in modo affidabile le informazioni sensibili ed è adatto a fatture, contratti, documenti del personale e altri documenti riservati",
+      "[Silenzioso, a risparmio energetico e adatto all’ufficio] Con una rumorosità di soli ≤58 dB, il distruggidocumenti lavora in modo piacevolmente silenzioso. Dopo 10 minuti di inattività passa automaticamente alla modalità risparmio energetico. Il design bianco e moderno si integra perfettamente in uffici luminosi e ambienti home office",
+      "[Più sicurezza e meno interruzioni] Le protezioni contro surriscaldamento, sovraccarico e sportello aperto arrestano automaticamente il funzionamento in caso di problemi. Il cestino da 31 litri con finestra trasparente riduce gli svuotamenti frequenti, mentre le quattro ruote rendono facile lo spostamento"
+    ]
+  },
+  {
+    "asin": "B0GG9ZVCCK",
+    "category": "distruggidocumenti",
+    "title": "Bonsaii Distruggidocumenti 12 Fogli Micro Taglio, Cestino 21 L | Livello di sicurezza DIN P-4, anti inceppamento, protezione termica, ideale per ufficio e casa, C275-B",
+    "brand": "bonsaii",
+    "model": "12 Sheets",
+    "image": "https://m.media-amazon.com/images/I/31aQY3VJbTL._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:54:20.993Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 19,
+      "salesRank": 4742,
+      "checkedAt": "2026-12-30T11:54:20.993Z"
+    },
+    "features": [
+      "[Potente e Versatile] il distruggidocumenti professionale Bonsaii può distruggere fino a 12 fogli A4 in una sola volta, insieme a graffette, carte di credito e punti metallici",
+      "[Sicurezza Elevata] con un livello di protezione P4, riduce i documenti in particelle minuscole di 5x12 mm, prevenendo efficacemente qualsiasi fuga di informazioni",
+      "[Sistema Intelligente Antigrippaggio] Avvio/arresto automatico + inversione manuale risolvono immediatamente gli ingorghi. Protezione termica salvamotore prolunga la durata. Ideale per ufficio intensivo o lavoro da remoto",
+      "[Silenzioso ed Efficiente] il funzionamento continuo fino a 5 minuti consente di risparmiare tempo. Il distruggidocumenti Bonsaii combina bassa rumorosità e alta affidabilità, riducendo al minimo il disturbo per colleghi o vicini",
+      "[Finestra visiva e Contenitore 21L] Cestino capiente da 21 litri con finestra trasparente, controlli facilmente il livello di riempimento e riduci gli svuotamenti"
+    ]
   },
   {
     "asin": "B0DK2VGHWY",

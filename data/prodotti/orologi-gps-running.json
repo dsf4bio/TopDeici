@@ -1,34 +1,5 @@
 [
   {
-    "asin": "B0B46N7QQL",
-    "category": "orologi-gps-running",
-    "title": "Garmin Forerunner 255, 46mm. Smartwatch GPS per la Corsa, Slate Grey",
-    "brand": "Garmin",
-    "rating": {
-      "average": 4.7,
-      "count": 3243,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41Tc3KyRQXL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Precisione",
-        "Rapporto qualità-prezzo",
-        "Durata batteria"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Un orologio digitale",
-      "Adatto allo sport",
-      "Un prodotto della marca Garmin"
-    ]
-  },
-  {
     "asin": "B0C2QCT9KD",
     "category": "orologi-gps-running",
     "title": "Garmin Forerunner 265, Smartwatch per la corsa, 46mm, GPS multi-band",
@@ -72,6 +43,296 @@
       "value": 419.99,
       "checkedAt": "2026-12-30T11:36:36.357Z"
     }
+  },
+  {
+    "asin": "B0F38FCHD2",
+    "category": "orologi-gps-running",
+    "title": "Garmin vívoactive 6, 42mm, Smartwatch GPS, Bone & Lunar Gold",
+    "brand": "Garmin",
+    "price": {
+      "value": 229.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 3350,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31JRb8Q5FDL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Durata batteria",
+        "Rapporto qualità-prezzo",
+        "Facilità d'uso",
+        "Precisione"
+      ],
+      "mixed": [
+        "Funzionalità",
+        "Connettività"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "😎 SMARTWATCH AMOLED 😎 Display AMOLED da 1,2\" ancora più luminoso (2.000 nit) con opzione always-on e protezione Corning Gorilla Glass 3. Elegante lunetta in Alluminio anodizzato e cinturino in silicone da 20mm con tecnologia Quick Release.",
+      "👟 PROFILI SPORT PRECARICATI 👟 Con oltre 80 app precaricate per gli sport all'aperto e indoor, registra qualsiasi tipo di attività, come le passeggiate, la corsa, il ciclismo, il nuoto in piscina, le attività per le persone su sedia a rotelle e molto altro ancora.",
+      "🏆 ALLENAMENTI DI RUNNING 🏆 Raggiungi i tuoi obiettivi nella corsa sfruttando gli allenamenti quotidiani personalizzati che si adattano alle tue prestazioni e alla capacità di recupero. Non solo, puoi utilizzare anche i piani gratuiti Garmin Coach e migliorare la tua tecnica grazie alle dinamiche e alla potenza di corsa monitorate direttamente dallo smartwatch.",
+      "📈 BENEFICI DELL'ALLENAMENTO 📈 Tramite semplici feedback a fine workout, ti aiuta a comprendere gli effetti di ogni allenamento sul corpo e quanto tempo ti occorre per recuperare, in modo da prepararti ad affrontare qualunque sfida.",
+      "☀ MUSICA E GARMIN PAY ☀ Lascia a casa lo smartphone quando esci per i tuoi allenamenti! La memoria interna da 8 Gb ti permette di memorizzare i tuoi brani preferiti e ascoltarli in ogni momento attraverso auricolari Bluetooth. Grazie a Garmin Pay, inoltre, puoi pagare tutti i tuoi acquisti contactless."
+    ],
+    "priceHistory": [
+      {
+        "value": 229.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 299.99,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
+  },
+  {
+    "asin": "B0BXLXR5TC",
+    "category": "orologi-gps-running",
+    "title": "Garmin Instinct 2X, Solar rugged 50mm GPS smartwatch, Flame Red",
+    "brand": "Garmin",
+    "price": {
+      "value": 255.85,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 2137,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41absjxRZtL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Durata batteria",
+        "Praticità",
+        "Rapporto qualità-prezzo"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Lo smartwatch ideato per accompagnarti ovunque",
+      "La sua ampia lente a ricarica solare consente di vivere a lungo le tue passioni",
+      "Integra inoltre funzioni di allenamento evolute, una torcia integrata, la tecnologia GNSS multibanda",
+      "Dotato di sensori di monitoraggio dello stato di salute/benessere"
+    ],
+    "priceHistory": [
+      {
+        "value": 255.85,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
+    "asin": "B0F673RJ66",
+    "category": "orologi-gps-running",
+    "title": "Garmin Instinct 3 - Tactical Edition, 50mm Smartwatch GPS, Black",
+    "brand": "Garmin",
+    "price": {
+      "value": 424.13,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 673,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41mCRgIRKGL._SL500_.jpg",
+    "features": [
+      "ESTREMAMENTE RESISTENTE - Lo smartwatch Instinct 3 – Tactical Edition è stato progettato con una cassa da 50mm in polimero fibrorinforzato e lunetta rinforzata in metallo. È impermeabile fino a 10 ATM ed è stato sottoposto a test per resistenza termica, urti e acqua conformi agli standard militari statunitensi.",
+      "😎 DISPLAY ULTRA-LUMINOSO 😎 Guarda le tue statistiche in modo più chiaro che mai grazie allo straordinario display AMOLED da 1,3\", compatibile con i visori notturni grazie alla modalità NVG che attenua ulteriormente la luminosità e oscura lo schermo.",
+      "🥇 OLTRE 90 APP PRECARICATE 🥇 Puoi praticare ogni tipo di sport e sfruttare i piani gratutiti per la corsa Garmin Coach e le metriche avanzate di allenamento come dinamiche di corsa, VO2 max calcolato in base alla temperatura e alla quota, tempi di recupero, Training Load, Training Status, Training Readiness e molti altri ancora. Inoltre, è stata aggiunta l'app Rucking che ti consente di inserire anche il peso dello zaino trasportato.",
+      "🔦 TORCIA LED 🔦 La torcia LED integrata con intensità variabili e modalità stroboscopiche ti offre una maggiore visibilità all'aperto e fornisce illuminazione in modo pratico quando ne hai bisogno.",
+      "⚫ FUNZIONI TATTICHE, MILITARI E BALISTICHE ⚫ Oltre alla compatibilità con i visori notturni e l'app Rucking, potrai contare anche sulle modalità Stealth e Jumpmaster, sulle funzioni Kill Switch e Proietta Waypoint, sul calcolatore Applied Ballistic e l'app AB Quantum."
+    ],
+    "priceHistory": [
+      {
+        "value": 424.13,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 549.99,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
+  },
+  {
+    "asin": "B0HMRPVYM3",
+    "category": "orologi-gps-running",
+    "title": "Smartwatch con GPS, AI, Torcia, Bussola, Display AMOLED 1,43\" Always-On, Smartwatch Uomo con Chiamate Bluetooth e Notifiche, 120+ Modalità Sportive, Orologio Intelligente Compatibile con Android e IOS",
+    "brand": "Baolubao",
+    "model": "Reloj Inteligente Hombre",
+    "image": "https://m.media-amazon.com/images/I/41wMsNU09lL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:49:49.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 44916,
+      "checkedAt": "2026-12-30T11:49:49.337Z"
+    },
+    "features": [
+      "【Torcia + Bussola】 Questo smartwatch da uomo è dotato di una luce LED con modalità fissa e lampeggiante, ideale per passeggiate notturne, campeggio o situazioni di emergenza. Pensato per gli sport all’aria aperta, include anche una bussola antimagnetica ad alta precisione, resistente alle interferenze ambientali, in grado di fornire una navigazione affidabile e precisa anche in territori sconosciuti",
+      "【Display AMOLED & Cinturino in Metallo】 L’orologio da uomo W90Pro è dotato di un display AMOLED HD da 1,43 pollici con funzione Always-On (AOD), che consente di leggere l’ora in qualsiasi momento senza dover attivare lo schermo. La lunghina è realizzata con placcatura in oro 14K, abbinata a pulsanti e cinturino dello stesso tono dorato, per un look raffinato ed elegante. Il cinturino in acciaio inox è regolabile in lunghezza, garantendo stile e comfort. Un orologio pensato per l’uomo d’affari moderno che cerca eleganza e funzionalità.",
+      "【Orologio Sportivo con GPS ad alta Precisione】 GPS integrato per il tracciamento della posizione in tempo reale e un monitoraggio preciso dell’attività fisica. Il chip sportivo ad alte prestazioni registra il percorso di corsa, ciclismo o escursioni all’aperto, fornendo dati come distanza, velocità e consumo calorico. Ti aiuta a ottimizzare gli allenamenti e raggiungere i tuoi obiettivi di fitness in modo più efficiente.",
+      "【Monitoraggio Salute 24/7】 Questo smartwatch da uomo offre un monitoraggio sanitario in tempo reale, rilevando frequenza cardiaca, ossigeno nel sangue, umore, livelli di stress e qualità del sonno. Questi dati ti aiutano a conoscere meglio il tuo stato di salute, il sonno e i livelli di attività quotidiana. Puoi inoltre visualizzare analisi più dettagliate tramite l’app GloryFit Pro.",
+      "【Chiamate Bluetooth HD e Notifiche delle App Principali】 Questo smartwatch da uomo è dotato di altoparlante stereo Hi-Fi e microfono HD integrato. Una volta connesso allo smartphone, permette di effettuare e ricevere chiamate direttamente dal polso, per un comodo vivavoce. Supporta le notifiche di app come WhatsApp, Facebook, Instagram e X: avvisi affidabili e vibrazioni delicate ti assicurano di non perdere mai un messaggio importante."
+    ]
+  },
+  {
+    "asin": "B0HNBSVPSZ",
+    "category": "orologi-gps-running",
+    "title": "GPS Smartwatch Uomo Militare, 1100 mAh, 1.7\" HD Orologio, 2 Cinturini | Torcia LED, 100+ modalità Sportive, Frequenza Cardiaca/Sonno/SpO2, Impermeabile IP68, Chiamate Bluetooth per iOS Android",
+    "brand": "Haulvean",
+    "model": "ID08",
+    "image": "https://m.media-amazon.com/images/I/51mARX3h1gL._SL500_.jpg",
+    "price": {
+      "value": 139.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:49:49.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "checkedAt": "2026-12-30T11:49:49.337Z"
+    },
+    "features": [
+      "【GPS integrato e Batteria da 1100 mAh】 Questo smartwatch uomo è dotato di GPS integrato per un monitoraggio preciso della posizione e dei percorsi. È dotato di una batteria da 1100 mAh: fino a 30 giorni di utilizzo e 100 giorni in standby. Grazie alla resistenza all'acqua IP68, è ideale per il campeggio, l'escursionismo e le avventure all'aria aperta. Include due cinturini in silicone di colori diversi, adatti a qualsiasi stile e occasione.",
+      "【Schermo touchscreen HD da 1,7\"】 Questo smartwatch batteria lunga durata è dotato di uno schermo AMOLED circolare da 1,7 pollici con una risoluzione di 360 x 360 pixel, che offre colori vivaci e un elevato contrasto per una leggibilità ottimale anche all'aperto. Una torcia LED integrata ti permette di muoverti liberamente al buio, anche di notte.",
+      "【Chiamate Bluetooth e notifiche dei messaggi】 Questo smartwatch rugged è dotato di una funzione di chiamata Bluetooth; questo orologio connesso offre una connessione stabile e un basso consumo energetico. È inoltre dotato di microfono e altoparlante, consentendoti di rispondere ed effettuare chiamate direttamente dal polso. Puoi salvare i tuoi contatti più frequenti e chiamarli con un semplice gesto. L'orologio ti avvisa anche delle chiamate e degli SMS in arrivo, oltre che delle notifiche di numerose app come WhatsApp, Facebook e Instagram. Basta alzare il polso per leggere i messaggi senza tirare fuori il telefono.\"",
+      "【Monitoraggio completo della salute 24 ore su 24】 Questo smartwatch per la salute consente di monitorare costantemente la frequenza cardiaca,sonno, pressione arteriosa e SpO2. Offre inoltre funzionalità di monitoraggio della salute femminile (ciclo mestruale, periodo di ovulazione, gravidanza). Tutti i dati relativi alla salute sono consultabili tramite l'app dedicata, consentendoti di comprendere meglio il tuo stato di salute",
+      "【100＋ modalità sportive】 Questo orologio fitness supporta oltre 100 sport: camminata, corsa, escursionismo e altro ancora. Durante gli allenamenti, registra automaticamente il tempo, il numero di passi, la distanza e le calorie bruciate, e salva le tue ultime sessioni per un facile monitoraggio. Che tu stia facendo la tua passeggiata quotidiana, andando in bicicletta all'aperto o giocando sul campo, segue con precisione ogni tuo movimento."
+    ]
+  },
+  {
+    "asin": "B0HNJDL5LB",
+    "category": "orologi-gps-running",
+    "title": "Blackview Smartwatch Uomo Donna, 1.83\" GPS Smartwatch Militare Fitness con Chiamate Bluetooth Orologio Intelligente 120+ Modalità Sportive/Cardiofrequenzimetro/SpO2/ChatGPT/Torcia per Android iOS",
+    "brand": "Blackview",
+    "model": "R60Pro",
+    "image": "https://m.media-amazon.com/images/I/51yw5Dw8VyL._SL500_.jpg",
+    "price": {
+      "value": 39.98,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:49:49.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 9761,
+      "checkedAt": "2026-12-30T11:49:49.337Z"
+    },
+    "features": [
+      "👍【Quadranti AI e funzionalità GPT】Questo orologio può generare quadranti utilizzando l'intelligenza artificiale, integra l'assistente AI ChatGPT e il controllo vocale, ed è controllabile tramite \"Da Fit\". Il sistema intelligente di domande e risposte AI-GPT comprende istantaneamente le tue esigenze, fornendo risposte immediate e assistenza intelligente. I quadranti AI possono essere generati con una sola frase, il tutto controllato tramite comandi vocali. Gestisci facilmente le attività quotidiane, soddisfa la tua curiosità e goditi la comodità delle mani libere sempre e ovunque",
+      "👍【Navigazione GPS/Torcia integrata】Questo smartwatch sportivo per attività all'aperto è dotato di GPS per camminare, correre, andare in bicicletta, fare trail running ed escursionismo, permettendoti di tracciare i tuoi percorsi. Offre una navigazione in tempo reale precisa e affidabile anche in aree selvagge sconosciute, utilizzando i segnali satellitari GPS per ottenere la tua posizione esatta. Ideale per attività all'aperto o ambienti sconosciuti, ti permette di monitorare la tua posizione in qualsiasi momento. Questo smartwatch offre sia la modalità di illuminazione sempre attiva che la modalità SOS per garantire la tua sicurezza durante le avventure all'aria aperta",
+      "👍【Orologio sportivo resistente di livello militare】Lo smartwatch Blackview è dotato di una cassa in plastica testurizzata e di un quadrante in lega di zinco, con un display TFT HD a basso consumo da 1,83 pollici per immagini nitide e vivide. Questo orologio è resistente agli ambienti più difficili, impermeabile, antipolvere e antiurto (resistente alle cadute), il che lo rende il compagno ideale per le avventure all'aria aperta. È compatibile con la maggior parte degli smartphone Android e iOS presenti sul mercato. Viene fornito con due comodi cinturini delicati sulla pelle (in silicone e tessuto), con lunghezza regolabile",
+      "👍【Effettuare/Ricevere chiamate】Questo smartwatch unisex è dotato di chiamate Bluetooth e assistente vocale. Dopo averlo collegato al telefono, puoi chiamare direttamente dall'orologio per contattare i tuoi familiari sempre e ovunque. L'assistente vocale può anche riattivare il telefono e avviare una conversazione. Supporta inoltre la sincronizzazione dei contatti e della cronologia delle chiamate. Quando il tuo telefono riceve una chiamata o un messaggio (come SMS, email, WhatsApp, Facebook, Instagram, ecc.), lo smartwatch ti avviserà in tempo reale, assicurandoti di non perdere nessuna informazione importante",
+      "👍【Monitoraggio della salute 24 ore su 24】Lo smartwatch Blackview offre anche il monitoraggio della salute in tempo reale, registrando e monitorando i dati relativi alla salute dell'utente, tra cui frequenza cardiaca, ossigenazione del sangue, stress emotivo e monitoraggio del sonno. Questi dati ti aiutano a comprendere il tuo stato di salute, la qualità del sonno e i livelli di attività quotidiana"
+    ]
+  },
+  {
+    "asin": "B09V7V45XP",
+    "category": "orologi-gps-running",
+    "title": "Polar Pacer Orologio Running GPS con FC dal Polso | Ultra leggero, Processore veloce, Allenamenti personalizzati, Controllo musica",
+    "brand": "Polar",
+    "model": "900102174",
+    "image": "https://m.media-amazon.com/images/I/41xZ3jS8nxL._SL500_.jpg",
+    "price": {
+      "value": 129,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:49:49.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 2435,
+      "checkedAt": "2026-12-30T11:49:49.337Z"
+    },
+    "features": [
+      "Polar Pacer è un running watch che offre tutte le funzioni utili per chi vuole iniziare a correre: tempo, andatura, distanza, lap, GPS, monitoraggio della frequenza cardiaca dal polso, funzioni per l'allenamento, sonno e recupero",
+      "Funzioni specifiche per allenamento e recupero: guida personalizzata e feedback con monitoraggio dello sforzo e carico cardiaco nel breve e lungo periodo",
+      "GPS accurato: l'antenna satellitare rileva ogni tratto ed ogni curva del tuo percorso",
+      "Display MIP (memory-in-pixel): lo schermo ad alto contrasto riflette i colori in modo da rilasciare la massima leggibilità dei dati in ogni condizione di luce",
+      "Processore e design: sottile e leggero, offre il massimo comfort, una navigazione intuitiva ed ottimizzata, una ricarica ultra rapida"
+    ]
+  },
+  {
+    "asin": "B0HQJS7N7L",
+    "category": "orologi-gps-running",
+    "title": "GPS Smartwatch Uomo Orologio con Sport: 1,46\" Smart Watch con Chiamate Bluetooth Fitness Tracker Contapassi Bussola Torcia LED Cardiofrequenzimetro Pressione Sonno Impermeabile Orologi per IOS Android",
+    "brand": "Doomixs",
+    "image": "https://m.media-amazon.com/images/I/51PlxcYgoYL._SL500_.jpg",
+    "price": {
+      "value": 53.19,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:49:49.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 17080,
+      "checkedAt": "2026-12-30T11:49:49.337Z"
+    },
+    "features": [
+      "🎖️【Smartwatch GPS con bussola e torcia integrata】Lo orologio uomo è dotato di un chip GPS e di una bussola ad alta precisione, in grado di fornire un tracciamento accurato e in tempo reale del percorso durante tutte le tue avventure all’aria aperta; abbinato all’app GloryFit, è possibile visualizzare le mappe dei percorsi delle città pertinenti. La funzione torcia LED sul lato watches è la scelta ideale per corse notturne, attività all'aperto, emergenze e ambienti con scarsa illuminazione.",
+      "🎖️【Schermo HD & Quadrante Personalizzabile】Lo smartwatch uomo ha uno schermo IPS a colori HD da 1,46\" con risoluzione di 360×360 pixel e funzionamento semplice e fluido, con effetti visivi straordinari. Grazie ai quattro livelli di luminosità regolabili, l’ora e i dati rimangono chiaramente visibili anche in pieno sole. L'orologio offre 100+ quadranti tra cui scegliere, anche personalizzabili con il tuo album, per creare un quadrante esclusivo e rendere l'orologio ancora più personale e unico.",
+      "🎖️【110+ Modalità sportive & Impermeabilità IP68】L'orologio contapassi offre 110+ fitness tracker, soddisfacendo le diverse esigenze di allenamento. È possibile scegliere la modalità appropriata in base allo scenario sportivo, come corsa, ciclismo e escursionismo. I sensori ad alta precisione integrati possono monitorare in tempo reale distanza, passi e consumo calorico. Lo smart band è progettato con impermeabilità IP68, in grado di affrontare facilmente pioggia, sudore e le sfide quotidiane.",
+      "🎖️【Salute & Chiamate Bluetooth, Notifiche】Orologio uomo sportivo è dotato di sensori ad alta sensibilità, in grado di monitorare la frequenza cardiaca, la pressione sanguigna, lo stress emotivo e il sonno, offrendo un rilevamento e un'analisi più accurati del vostro stato di salute. Grazie alla connessione Blu5.3 stabile, è possibile ricevere e effettuare chiamate, oltre a ricevere app notifiche. (Questo prodotto non è un dispositivo medico; i dati sono forniti a titolo puramente indicativo).",
+      "🎖️【Batteria a lunga durata & Multifunzionalità】Orologio militare uomo ha anche una batteria da 580mAh, offre un'autonomia fino a 7 giorni senza preoccupazioni per la ricarica. Orologio digitale supporta Android 5.1, iOS 10.0 e versioni successive. Inoltre, gps tracker offre molte funzionalità pratiche e divertenti, come previsioni meteo, controllo musica/fotocamera, sveglia, registro sportivo, alza la mano per illuminare lo schermo, per la vita quotidiana e per le avventure all'aria aperta."
+    ]
+  },
+  {
+    "asin": "B0B46N7QQL",
+    "category": "orologi-gps-running",
+    "title": "Garmin Forerunner 255, 46mm. Smartwatch GPS per la Corsa, Slate Grey",
+    "brand": "Garmin",
+    "rating": {
+      "average": 4.7,
+      "count": 3243,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41Tc3KyRQXL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Precisione",
+        "Rapporto qualità-prezzo",
+        "Durata batteria"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Un orologio digitale",
+      "Adatto allo sport",
+      "Un prodotto della marca Garmin"
+    ]
   },
   {
     "asin": "B0CT3SGHXL",
@@ -137,56 +398,6 @@
       "🥇 OLTRE 90 APP PRECARICATE 🥇 Puoi praticare ogni tipo di sport e sfruttare i piani gratutiti per la corsa Garmin Coach e le metriche avanzate di allenamento come dinamiche di corsa, VO2 max calcolato in base alla temperatura e alla quota, tempi di recupero, Training Load, Training Status, Training Readiness e molti altri ancora.",
       "❤️ MONITORA LA TUA SALUTE ❤️ Monitora la tua salute 24 ore su 24, 7 giorni su 7. Ascolta e conosci il tuo corpo grazie ai dati sul sonno, il monitoraggio della respirazione, dell'energia con Body Battery, del ciclo mestruale e della gravidanza, dell'idratazione, dello stress e della frequenza cardiaca."
     ]
-  },
-  {
-    "asin": "B0F38FCHD2",
-    "category": "orologi-gps-running",
-    "title": "Garmin vívoactive 6, 42mm, Smartwatch GPS, Bone & Lunar Gold",
-    "brand": "Garmin",
-    "price": {
-      "value": 229.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 3350,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31JRb8Q5FDL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Durata batteria",
-        "Rapporto qualità-prezzo",
-        "Facilità d'uso",
-        "Precisione"
-      ],
-      "mixed": [
-        "Funzionalità",
-        "Connettività"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "😎 SMARTWATCH AMOLED 😎 Display AMOLED da 1,2\" ancora più luminoso (2.000 nit) con opzione always-on e protezione Corning Gorilla Glass 3. Elegante lunetta in Alluminio anodizzato e cinturino in silicone da 20mm con tecnologia Quick Release.",
-      "👟 PROFILI SPORT PRECARICATI 👟 Con oltre 80 app precaricate per gli sport all'aperto e indoor, registra qualsiasi tipo di attività, come le passeggiate, la corsa, il ciclismo, il nuoto in piscina, le attività per le persone su sedia a rotelle e molto altro ancora.",
-      "🏆 ALLENAMENTI DI RUNNING 🏆 Raggiungi i tuoi obiettivi nella corsa sfruttando gli allenamenti quotidiani personalizzati che si adattano alle tue prestazioni e alla capacità di recupero. Non solo, puoi utilizzare anche i piani gratuiti Garmin Coach e migliorare la tua tecnica grazie alle dinamiche e alla potenza di corsa monitorate direttamente dallo smartwatch.",
-      "📈 BENEFICI DELL'ALLENAMENTO 📈 Tramite semplici feedback a fine workout, ti aiuta a comprendere gli effetti di ogni allenamento sul corpo e quanto tempo ti occorre per recuperare, in modo da prepararti ad affrontare qualunque sfida.",
-      "☀ MUSICA E GARMIN PAY ☀ Lascia a casa lo smartphone quando esci per i tuoi allenamenti! La memoria interna da 8 Gb ti permette di memorizzare i tuoi brani preferiti e ascoltarli in ogni momento attraverso auricolari Bluetooth. Grazie a Garmin Pay, inoltre, puoi pagare tutti i tuoi acquisti contactless."
-    ],
-    "priceHistory": [
-      {
-        "value": 229.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 299.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
   },
   {
     "asin": "B0GX9KBZ3S",
@@ -272,84 +483,6 @@
       "Batteria imbattibile: con l'orologio GPS COROS Sports, una singola ricarica dura 38 ore per le attività all'aperto o 31 ore con GPS a doppia frequenza. Provalo per 20 giorni di utilizzo ininterrotto o sei giorni in modalità display sempre attivo.",
       "Precisione GPS millimetrica: un chipset satellitare e una configurazione hardware completamente nuovi rendono l'orologio sportivo PACE Pro il dispositivo GPS più preciso in assoluto, sia nelle strade cittadine che sui sentieri più remoti.",
       "Pianificatore di percorsi di navigazione: crea facilmente percorsi personalizzati con mappe topografiche e paesaggistiche nell'app COROS. Inviali direttamente al tuo COROS PACE Pro Sports Watch per una naviga zione turn-by-turn senza interruzioni che ti mantiene sulla strada giusta ad ogni passo."
-    ]
-  },
-  {
-    "asin": "B0F673RJ66",
-    "category": "orologi-gps-running",
-    "title": "Garmin Instinct 3 - Tactical Edition, 50mm Smartwatch GPS, Black",
-    "brand": "Garmin",
-    "price": {
-      "value": 424.13,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 673,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41mCRgIRKGL._SL500_.jpg",
-    "features": [
-      "ESTREMAMENTE RESISTENTE - Lo smartwatch Instinct 3 – Tactical Edition è stato progettato con una cassa da 50mm in polimero fibrorinforzato e lunetta rinforzata in metallo. È impermeabile fino a 10 ATM ed è stato sottoposto a test per resistenza termica, urti e acqua conformi agli standard militari statunitensi.",
-      "😎 DISPLAY ULTRA-LUMINOSO 😎 Guarda le tue statistiche in modo più chiaro che mai grazie allo straordinario display AMOLED da 1,3\", compatibile con i visori notturni grazie alla modalità NVG che attenua ulteriormente la luminosità e oscura lo schermo.",
-      "🥇 OLTRE 90 APP PRECARICATE 🥇 Puoi praticare ogni tipo di sport e sfruttare i piani gratutiti per la corsa Garmin Coach e le metriche avanzate di allenamento come dinamiche di corsa, VO2 max calcolato in base alla temperatura e alla quota, tempi di recupero, Training Load, Training Status, Training Readiness e molti altri ancora. Inoltre, è stata aggiunta l'app Rucking che ti consente di inserire anche il peso dello zaino trasportato.",
-      "🔦 TORCIA LED 🔦 La torcia LED integrata con intensità variabili e modalità stroboscopiche ti offre una maggiore visibilità all'aperto e fornisce illuminazione in modo pratico quando ne hai bisogno.",
-      "⚫ FUNZIONI TATTICHE, MILITARI E BALISTICHE ⚫ Oltre alla compatibilità con i visori notturni e l'app Rucking, potrai contare anche sulle modalità Stealth e Jumpmaster, sulle funzioni Kill Switch e Proietta Waypoint, sul calcolatore Applied Ballistic e l'app AB Quantum."
-    ],
-    "priceHistory": [
-      {
-        "value": 424.13,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 549.99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
-  },
-  {
-    "asin": "B0BXLXR5TC",
-    "category": "orologi-gps-running",
-    "title": "Garmin Instinct 2X, Solar rugged 50mm GPS smartwatch, Flame Red",
-    "brand": "Garmin",
-    "price": {
-      "value": 255.85,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.5,
-      "count": 2137,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41absjxRZtL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Durata batteria",
-        "Praticità",
-        "Rapporto qualità-prezzo"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Lo smartwatch ideato per accompagnarti ovunque",
-      "La sua ampia lente a ricarica solare consente di vivere a lungo le tue passioni",
-      "Integra inoltre funzioni di allenamento evolute, una torcia integrata, la tecnologia GNSS multibanda",
-      "Dotato di sensori di monitoraggio dello stato di salute/benessere"
-    ],
-    "priceHistory": [
-      {
-        "value": 255.85,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
     ]
   }
 ]

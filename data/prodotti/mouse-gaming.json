@@ -2,12 +2,12 @@
   {
     "asin": "B07GS6ZB7T",
     "category": "mouse-gaming",
-    "title": "Logitech G G502 HERO Mouse Gaming Prestazioni Elevate",
-    "brand": "Logitech",
+    "title": "Logitech G G502 HERO Mouse Gaming Prestazioni Elevate | Sensore HERO 25K, 25.600 DPI, RGB, Pesi Regolabili, 11 Pulsanti Programmabili, Memoria Integrata, PC/Mac/Laptop - Nero",
+    "brand": "Logitech G",
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
       "source": "api"
     },
     "rating": {
@@ -44,6 +44,13 @@
     "listPrice": {
       "value": 59.99,
       "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "910-005471",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 35,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
     }
   },
   {
@@ -90,19 +97,6 @@
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
-  },
-  {
-    "asin": "B07F816PH9",
-    "category": "mouse-gaming",
-    "title": "Razer Mamba Elite - Mouse da gioco cablato, nero",
-    "brand": "Razer",
-    "rating": {
-      "average": 4.7,
-      "count": 8550,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/61YTpIudkeL._AC_SL500_.jpg"
   },
   {
     "asin": "B084W6W9WB",
@@ -154,46 +148,14 @@
     }
   },
   {
-    "asin": "B011HMDZ0Q",
-    "category": "mouse-gaming",
-    "title": "Redragon M602 NEMEANLION Mouse USB da gioco per PC, 7 pulsanti",
-    "brand": "Redragon",
-    "price": {
-      "value": 19.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 26009,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/4189L2UBl9L._SL500_.jpg",
-    "features": [
-      "Regolabile fino a 3000 DPI, 4500 FPS, accelerazione 8G e motore di gioco super veloce",
-      "7 pulsanti e retroilluminazione LED a 7 colori",
-      "Piedini in teflon morbidi e durevoli e corpo sagomato per il massimo controllo del gioco. Costruzione qualità ABS e due pulsanti laterali (default avanti e indietro)",
-      "cavo in fibra intrecciata ad alta resistenza lungo 1,5 m, rotella di scorrimento antiscivolo e retroilluminazione",
-      "Qualità Redragon, garanzia di un anno e servizio clienti di alto livello."
-    ],
-    "priceHistory": [
-      {
-        "value": 19.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
     "asin": "B07CGPZ3ZQ",
     "category": "mouse-gaming",
-    "title": "Logitech G G305 LIGHTSPEED Mouse Gaming Wireless - Nero",
-    "brand": "Logitech",
+    "title": "Logitech G G305 LIGHTSPEED Mouse Gaming Wireless - Nero | Sensore 12K HERO, 12.000 DPI, Design Leggero, 6 Pulsanti Programmabili, Batteria 250 Ore, Memoria Integrata, PC/Laptop",
+    "brand": "Logitech G",
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
       "source": "api"
     },
     "rating": {
@@ -230,6 +192,13 @@
     "listPrice": {
       "value": 59.99,
       "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "910-005283",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 26,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
     }
   },
   {
@@ -278,12 +247,12 @@
   {
     "asin": "B082PZB7J6",
     "category": "mouse-gaming",
-    "title": "Redragon M711W COBRA White Mouse Gaming Bianco",
+    "title": "Redragon M711W COBRA White Mouse Gaming Bianco, Sensore Ottico Pixart P3325 da 10.000 DPI, Illuminazione RGB",
     "brand": "Redragon",
     "price": {
       "value": 50.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
       "source": "api"
     },
     "rating": {
@@ -305,7 +274,13 @@
         "value": 50.72,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "9011965",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    }
   },
   {
     "asin": "B082XQHPCL",
@@ -353,7 +328,7 @@
   {
     "asin": "B08T68T1T6",
     "category": "mouse-gaming",
-    "title": "Redragon M612 Predator RGB Gaming Mouse",
+    "title": "Redragon M612 Predator RGB Gaming Mouse, 8000 DPI Mouse ottico cablato Gamer con 11 pulsanti programmabili e 5 modalità retroilluminate, software supporta tasti fai da te pulsante di fuoco rapido - nero",
     "brand": "Redragon",
     "rating": {
       "average": 4.8,
@@ -372,12 +347,305 @@
     "price": {
       "value": 50.67,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 50.67,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "model": "M612-RGB",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    }
+  },
+  {
+    "asin": "B078PSHR1F",
+    "category": "mouse-gaming",
+    "title": "Redragon NOTHOSAUR M606 GAMING MOUSE",
+    "brand": "Redragon",
+    "model": "M606",
+    "image": "https://m.media-amazon.com/images/I/41yAcoTeobL._SL500_.jpg",
+    "price": {
+      "value": 78.51,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 25168,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    },
+    "features": [
+      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
+      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
+      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
+      "REDRAGON NOTHOSAUR M606 GAMING MOUSE",
+      "REDRAGON NOTHOSAUR M606 GAMING MOUSE"
+    ]
+  },
+  {
+    "asin": "B0FLW29J1G",
+    "category": "mouse-gaming",
+    "title": "Razer DeathAdder Essential Gaming Mouse e Goliathus Soft Gaming Mouse Mat Bundle: Kuromi Edition",
+    "brand": "Razer",
+    "model": "RZ83-03850400-B3M1",
+    "image": "https://m.media-amazon.com/images/I/51I-p2HqrHL._SL500_.jpg",
+    "price": {
+      "value": 139.65,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 130646,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    },
+    "features": [
+      "SENSORE OTTICO DA 6.400 DPI AD ALTA PRECISIONE - Questo mouse offre una regolazione della sensibilità al volo tramite pulsanti DPI dedicati (riprogrammabili) per il gioco e il lavoro creativo",
+      "Rotella di scorrimento gommata per la massima precisione: piccoli urti tattili sul mouse aumentano la presa e consentono uno scorrimento più controllato in situazioni di gioco ad alto rischio",
+      "5 pulsanti programmabili: consentono la rimappatura dei pulsanti e l'assegnazione di funzioni macro complesse tramite Razer Synapse",
+      "Interruttori meccanici durevoli: il mouse DeathAdder Essental supporta fino a 10 milioni di clic, coperto da una garanzia di 2 anni",
+      "SLICK, TAUT WEAVE FOR SPEED GAMEPLAY - Il tappetino Goliathus è progettato per ridurre la necessità di sollevare e riposizionare i topi"
+    ]
+  },
+  {
+    "asin": "B0HGWKWPMD",
+    "category": "mouse-gaming",
+    "title": "ATTACK SHARK F1 AIR Mouse Gaming Wireless 39g 8K PAW3955MAX, Nero Bianco A | Chip Nordic 54L15, 60K DPI, Mouse gaming ultraleggero 39 g, Doppio 8K Hz, 100 mln clic, BT/2,4G/cavo per eSport e gamer pro",
+    "brand": "ATTACK SHARK",
+    "image": "https://m.media-amazon.com/images/I/31ePHsV7+eL._SL500_.jpg",
+    "price": {
+      "value": 75.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 1462,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    },
+    "features": [
+      "Mouse gaming wireless ultraleggero da 39 g: Con soli 39 g ±3 g, il compatto F1 AIR agevola scatti rapidi e sollevamenti facili per mani piccole e medie; la batteria ad alta densità da 250 mAh offre fino a 720 ore a 1000 Hz in condizioni controllate",
+      "Nordic 54L15 & PAW3955MAX: Elaborazione di fascia alta e tracciamento preciso fino a 60.000 DPI, regolazione a passi di 1 DPI, 850 IPS e accelerazione di 75 G per movimenti rapidi e microregolazioni",
+      "20.000 FPS & LOD a 5 livelli: La modalità HUNTING SHARK porta la scansione statica ad almeno 20.000 FPS; le distanze 0,7 / 0,9 / 1,2 / 1,4 / 1,6 mm affinano il controllo su diversi mousepad",
+      "Connessione tri-mode & doppio polling 8000 Hz: Passa tra wireless 2,4 GHz, Bluetooth 5.2 e USB-C cablato; via cavo e 2,4 GHz raggiunge 8000 Hz e 0,168 ms di latenza con il ricevitore SHARK 8K incluso",
+      "Switch ottici da 100 mln & rotella TTC Gold: I microswitch ottici offrono clic nitidi e uniformi per il gaming competitivo, mentre l’encoder TTC Gold garantisce uno scorrimento preciso e tattile"
+    ]
+  },
+  {
+    "asin": "B07W5JKPJX",
+    "category": "mouse-gaming",
+    "title": "Logitech G PRO X SUPERLIGHT Mouse Gaming Wireless | Sensore HERO 44K, 25.600 DPI, Ultraleggero con 63g, Progettato ‎per eSport, 5 Pulsanti Programmabili, PC/Mac/Laptop - Nero",
+    "brand": "Logitech G",
+    "model": "910-005881",
+    "image": "https://m.media-amazon.com/images/I/31Ub3hpjHWL._SL500_.jpg",
+    "price": {
+      "value": 150.14,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 6172,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    },
+    "features": [
+      "Realizzato con e per i gamer professionisti, il mouse Logitech G è progettato con i migliori professionisti di eSport con un obiettivo: offrire il più alto livello di prestazioni per vincere",
+      "Design ultraleggero con un peso inferiore a 63 grammi grazie ad un'attenta riprogettazione che ha permesso una riduzione del peso di quasi il 25% rispetto al mouse wireless PRO standard",
+      "LIGHTSPEED Wireless: con prestazioni USB wireless di livello professionale, LIGHTSPEED offre una connessione stabile e ultraveloce da 1 ms, senza fastidiosi fili",
+      "Sensore HERO 44K: il mouse gaming è dotato del sensore da gaming HERO di ultima generazione; ancora più preciso, performante ed efficiente, supera i 400 fps e offre un tracciamento da 25600 DPI",
+      "Disponibile in 2 colori: il mouse gaming wireless Logitech G PRO X SUPERLIGHT è disponibile in bianco e nero"
+    ]
+  },
+  {
+    "asin": "B0BT4VRZGV",
+    "category": "mouse-gaming",
+    "title": "Razer Basilisk V3 X HyperSpeed - Mouse wireless da gaming personalizzabile (9 comandi personalizzabili, HyperSpeed Wireless e BT, Sensore ottico avanzato 5G da 18K, Tecnologia Chroma RGB) Nero",
+    "brand": "Razer",
+    "model": "RZ01-04870100-R3G1",
+    "image": "https://m.media-amazon.com/images/I/31lZPsdb8SL._SL500_.jpg",
+    "price": {
+      "value": 49.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 174,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    },
+    "features": [
+      "Forma ergonomica e iconica con 9 comandi personalizzabili per una maneggevolezza e un controllo mai visti Scelta da milioni di giocatori, la forma distintiva del mouse sostiene perfettamente la tua mano in varie prese, con tasti facili da raggiungere per una combinazione infinita di comandi e macro",
+      "Razer HyperSpeed Wireless (2,4 GHz) e Bluetooth per una latenza ultra bassa o un'autonomia prolungata Sfrutta prestazioni fluide, a bassa latenza e più veloci di altre tecnologie wireless o passa al Bluetooth per giocare più ore Semplifica il tuo setup grazie al supporto per più dispositivi",
+      "Fino a 285 ore di autonomia per prestazioni prolungate Con fino a 535* ore in Bluetooth e 285 ore con Razer HyperSpeed Wireless, questo mouse è progettato per durare più a lungo, così puoi continuare a combattere *Può variare in base all'uso",
+      "Sensore ottico avanzato 5G Razer da 18K per una precisione perfetta Personalizza il mouse in base al tuo stile di gioco, con un nuovo e ampio set di impostazioni per la sensibilità Sfrutta una mira responsiva e precisa al pixel, con un sensore ultra affidabile che tiene perfettamente traccia dei tuoi movimenti senza perderne neanche uno",
+      "Switch meccanici per mouse Razer di 2a generazione per una maggiore precisione e più clic di durata Con i nuovi punti di contatto placcati in oro, gli switch si usurano meno e hanno una maggiore durata, fino a 60 milioni di clic: goditi un'esecuzione precisa e omogenea"
+    ]
+  },
+  {
+    "asin": "B07W5JKP66",
+    "category": "mouse-gaming",
+    "title": "Logitech G PRO X SUPERLIGHT 2 - mouse gaming wireless - Nero | Pro-Grade 60 g, 5 pulsanti programmabili, sensore 44.000 DPI, 8 kHz, ricarica USB-C, per PC/Mac",
+    "brand": "Logitech G",
+    "model": "910-006631",
+    "image": "https://m.media-amazon.com/images/I/21bbBCGR+tL._SL500_.jpg",
+    "price": {
+      "value": 103,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 234,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    },
+    "features": [
+      "Il nostro mouse gaming wireless per vincere campionati, è ora ancora migliore: aggiornamento a 8 kHz, ricarica USB-C, 95 ore di batteria e compatibilità con POWERPLAY in appena 60 g",
+      "Mouse wireless per gaming: un'icona del gaming professionistico, ora più veloce e preciso; è stato progettato in collaborazione con i migliori giocatori di esport del mondo e creato per vincere",
+      "Il sensore ottico più avanzato nel gaming: HERO 2 con tracciamento di oltre 888 IPS, fino a 44.000 DPI, calibrazione precisa del sensore senza smoothing, accelerazione o filtraggio con questo mouse per gaming",
+      "Precisione professionale: gli switch ibridi LIGHTFORCE forniscono precisione e affidabilità di livello professionale con clic tattile",
+      "Nota: statistiche della serie PRO basate sui dati 2024 di prosettings.net"
+    ]
+  },
+  {
+    "asin": "B07W7MJ46M",
+    "category": "mouse-gaming",
+    "title": "Logitech G G502 X PLUS Wireless Gaming Mouse - Nero | Sensore 44K, 13 controlli, LIGHTSPEED, LIGHTSYNC RGB, 130 ore di batteria, USB-C, mouse wireless per PC, Mac, desktop, laptop",
+    "brand": "Logitech G",
+    "model": "910-006163",
+    "image": "https://m.media-amazon.com/images/I/31Vl5r7CwCL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 170,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    },
+    "features": [
+      "Un’icona reinventata: partendo dall'eredità leggendaria del design di G502, il mouse wireless G502 X PLUS per desktop o laptop è stato ripensato con le più recenti tecnologie gaming",
+      "Tracciamento ad alta precisione: prova una precisione submicrometrica con il sensore gaming HERO 44K, che offre assenza totale di smoothing, filtraggio e accelerazione per un'affidabilità senza compromessi",
+      "Connettività professionale: la tecnologia LIGHTSPEED offre una reattività di livello professionale superiore a quella delle generazioni precedenti, per un'esperienza di gioco wireless affidabile e ricaricabile",
+      "Controlli programmabili: personalizzazione totale a portata di mano grazie a 13 controlli programmabili posizionati strategicamente sulla superficie ergonomica per un accesso immediato",
+      "Illuminazione RGB adattiva: questo mouse gaming dispone di illuminazione LIGHTSYNC RGB personalizzabile su 8 LED con 16,8 milioni di colori che si adattano durante il gioco e contribuiscono a preservare la batteria grazie al rilevamento dell'attività"
+    ]
+  },
+  {
+    "asin": "B0D2BJTX1L",
+    "category": "mouse-gaming",
+    "title": "HyperX Pulsefire Haste 2 Core, Mouse Gaming Wireless, 2,4 GHz, RGB, Nero | Per Gamer e Pro Player, 6 Tasti Programmabili, 12000 DPI, fino a 20 Milioni di Clic, Batteria fino a 100 Ore",
+    "brand": "HyperX",
+    "model": "8R2E6AA",
+    "image": "https://m.media-amazon.com/images/I/31DL0itJvgL._SL500_.jpg",
+    "price": {
+      "value": 29.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 3130,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    },
+    "features": [
+      "CONNESSIONE: la connettività wireless a 2,4 GHz offre una comunicazione a bassa latenza; utilizza il dongle USB-A per passare alla modalità Bluetooth 5.2 e collegarlo ai dispositivi compatibili",
+      "TECNOLOGIA: l'illuminazione RGB a LED, i 6 tasti programmabili, e i pulsanti TTC Gold garantiti fino a 20 milioni di clic lo rendono il mouse ottimale per ogni tipologia di gamer",
+      "SENSIBILITA': risposta stabile e immediata grazie al sensore ottico a 12000 DPI che permette di raggiungere una precisione accurata del puntatore e studiato per cogliere ogni movimento del polso",
+      "COMPATIBILITA': il mouse Pulsefire Haste 2 Core è adatto per PC, PS5, PS4, Xbox Series X|S e Xbox One, oltre ad essere compatibile con il software HyperX NGENUITY",
+      "DESIGN: il mouse è dotato della familiare forma simmetrica e di una struttura di soli 70 grammi; i pattini a basso attrito permettono al mouse di scivolare alla perfezione sui tappetini in tessuto"
+    ]
+  },
+  {
+    "asin": "B0FCMHJBMW",
+    "category": "mouse-gaming",
+    "title": "Acer Mouse Gaming Cablato per PC, Sensore da 12800 DPI | 8 Pulsanti Programmabili Tasti Laterali, Pulsante di Fuoco Programmabile con Macro, RGB Personalizzabile, per MOBA/FPS",
+    "brand": "Acer",
+    "model": "OMW317",
+    "image": "https://m.media-amazon.com/images/I/41895SSIbJL._SL500_.jpg",
+    "price": {
+      "value": 27.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:13.446Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 575,
+      "checkedAt": "2026-12-30T11:55:13.446Z"
+    },
+    "features": [
+      "【Sensore ad alte prestazioni】Il mouse offre un'impressionante frequenza di polling di 1000 Hz. Può comunicare con il computer 1000 volte al secondo, garantendo un tracciamento estremamente reattivo. Con un'accelerazione di 20 G, può adattarsi rapidamente ai movimenti rapidi, garantendo un controllo del cursore fluido e preciso anche durante sessioni di gioco intense o lavori di grafica frenetici.",
+      "【Livello DPI regolabile】È dotato di 4 livelli DPI predefiniti: 1200, 2400 (l'impostazione predefinita adatta all'uso generale), 3200 e 6400. Ma la personalizzazione non finisce qui. Tramite il software driver dedicato, è possibile adattare il DPI alle proprie esigenze specifiche, con un supporto massimo di 12800 DPI.",
+      "【Personalizzazione potente】È possibile personalizzare ogni pulsante del mouse in base alle proprie abitudini. Per i giocatori, questo potrebbe consentire di assegnare macro complesse a pulsanti specifici per azioni rapide nei giochi. Inoltre, è possibile scegliere tra 12 diversi effetti di luce RGB a respirazione ciclica. I pulsanti avanti e indietro sono posizionati per una facile navigazione e il pulsante di fuoco rapido è progettato per azioni di fuoco rapido, migliorando la tua esperienza di gioco.",
+      "【Design ergonomico】 Presenta una forma comoda che si adatta alla mano. I lati e la parte inferiore sono dotati di cuscinetti in silicone antiscivolo, garantendo una presa sicura durante il gioco intenso o quando le mani sudano. Inoltre, il design cablato offre una connessione più stabile, eliminando il rischio di ritardi o disconnessioni dovuti a interferenze di segnale.",
+      "【Ampia compatibilità】 Compatibile con Windows 11/10/8/7 per l'utilizzo programmabile e Mac OS per l'utilizzo normale. Adatto a desktop, laptop, PC, MacBook Pro 2011-2015, MacBook Air 2011-2017, Mac mini 2011-2014, iMac 2011-2015 e altri dispositivi."
+    ]
+  },
+  {
+    "asin": "B07F816PH9",
+    "category": "mouse-gaming",
+    "title": "Razer Mamba Elite - Mouse da gioco cablato, nero",
+    "brand": "Razer",
+    "rating": {
+      "average": 4.7,
+      "count": 8550,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/61YTpIudkeL._AC_SL500_.jpg"
+  },
+  {
+    "asin": "B011HMDZ0Q",
+    "category": "mouse-gaming",
+    "title": "Redragon M602 NEMEANLION Mouse USB da gioco per PC, 7 pulsanti",
+    "brand": "Redragon",
+    "price": {
+      "value": 19.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 26009,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/4189L2UBl9L._SL500_.jpg",
+    "features": [
+      "Regolabile fino a 3000 DPI, 4500 FPS, accelerazione 8G e motore di gioco super veloce",
+      "7 pulsanti e retroilluminazione LED a 7 colori",
+      "Piedini in teflon morbidi e durevoli e corpo sagomato per il massimo controllo del gioco. Costruzione qualità ABS e due pulsanti laterali (default avanti e indietro)",
+      "cavo in fibra intrecciata ad alta resistenza lungo 1,5 m, rotella di scorrimento antiscivolo e retroilluminazione",
+      "Qualità Redragon, garanzia di un anno e servizio clienti di alto livello."
+    ],
+    "priceHistory": [
+      {
+        "value": 19.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]

@@ -2,12 +2,12 @@
   {
     "asin": "B00R2Q15F4",
     "category": "massaggiatori",
-    "title": "DONNERBERG® L'Originale Massaggiatore Cervicale E Spalle Shiatsu Con",
-    "brand": "DONNERBERG",
+    "title": "DONNERBERG® L'Originale Massaggiatore Cervicale E Spalle Shiatsu Con Calore | Massaggio Profondo, Vibrazione E Calore A Infrarossi, Testato Da TÜV, 7 Anni Di Garanzia Sul Motore, Beige",
+    "brand": "Donnerberg",
     "price": {
       "value": 199,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
       "source": "api"
     },
     "rating": {
@@ -42,7 +42,14 @@
         "value": 199,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "NM089",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 27614,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    }
   },
   {
     "asin": "B00BOYA2M2",
@@ -74,30 +81,6 @@
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
-  },
-  {
-    "asin": "B07R9Z94CL",
-    "category": "massaggiatori",
-    "title": "RENPHO Massaggiatore Gambe a Compressione d’Aria per il Massaggio e Il",
-    "brand": "RENPHO",
-    "rating": {
-      "average": 4.4,
-      "count": 19819,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/71363+1xcPL._AC_SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Rilassante",
-        "Funzionalità",
-        "Rapporto qualità-prezzo",
-        "Facilità d'uso"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
   },
   {
     "asin": "B08CY2T1YC",
@@ -141,6 +124,359 @@
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
+  },
+  {
+    "asin": "B0DW7ZVQM3",
+    "category": "massaggiatori",
+    "title": "FIT KING Pressoterapia per Casa, Massaggiatore Gambe",
+    "brand": "FIT KING",
+    "price": {
+      "value": 110.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 794,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41qkcR6Y7oL._SL500_.jpg",
+    "features": [
+      "[Sistema Professionale di Massaggio a Compressione]: Il massaggiatore FT-012A utilizza una tecnologia dinamica ad aria compressa per creare un massaggio rigenerante, simulando il piacevole effetto del massaggio manuale. Offre un rilassamento muscolare profondo ma delicato, senza il disagio o i dolori causati dai massaggiatori meccanici tradizionali.",
+      "[Massaggio Avanzato 360° per Gambe]: 4 potenti camere d'aria avvolgono piedi, polpacci e cosce per una terapia compressiva completa - dalle dita dei piedi alle cosce! Migliora la circolazione, riduce il gonfiore, scioglie le tensioni muscolari e accelera il recupero post-allenamento. Ideale contro gambe pesanti e vene varicose.",
+      "[Intensità Regolabile]: 3 programmi di massaggio + 3 livelli di intensità (Debole/Medio/Forte). Personalizza la pressione per un massaggio rilassante o profondo. Spegnimento automatico dopo 20 minuti (sicuro per anziani). Consultare il medico in caso di gravi patologie circolatorie.",
+      "[Taglia Regolabile + 2 Estensioni]: Adatto a tutti! Include 2 cinturini estensibili (fino a 72 cm di polpaccio e 102 cm di coscia). Perfetto per condivisione familiare.",
+      "[A Chi è Indicato?]: Sportivi: Recupero muscolare rapido; Lavoratori d'ufficio/autisti: Allevia rigidità da sedentarietà; Anziani: Contrasta ritenzione idrica; Problemi circolatori: Aiuta contro gambe senza riposo, formicolii."
+    ],
+    "priceHistory": [
+      {
+        "value": 110.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
+    "asin": "B0FPVXRL4V",
+    "category": "massaggiatori",
+    "title": "ALLJOY Massaggiatore Cervicale con Calore, 3D Shiatsu Collo Schiena Spalla | Regalo Uomo e Donna, Alleviare il Dolore Muscolare, 8 Testine, 3 Velocità, Rotazione Bidirezionale, in Pelle PU, Auto 15min",
+    "brand": "ALLJOY",
+    "model": "CAMA2101-IT-TEST",
+    "image": "https://m.media-amazon.com/images/I/41O+Yz6lQ-L._SL500_.jpg",
+    "price": {
+      "value": 45.12,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 7945,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "Massaggiatore a Impasto Profondo 3D: Gli 8 nodi di massaggio flessibili simulano la tecnica e la forza del massaggio manuale e coprono una parte del corpo più ampia; Rotazione interna ed esterna, shiatsu su e giù, commutazione in senso orario e antiorario e 3 opzioni di velocità, ti fanno sentire come le mani di un vero massaggiatore, regalandoti un'esperienza di massaggio più profonda",
+      "Terapia Termica Lenitiva: Il massaggiatore cervicale è progettato con la funzione di riscaldamento lenitivo opzionale; Il calore delicato aiuta ad alleviare il dolore muscolare e favorisce la circolazione sanguigna; Aumenta il comfort del massaggio, permettendoti di rilassarti rapidamente e ripristinare l'energia; Il timer intelligente da 15 minuti e il sistema di protezione dal surriscaldamento garantiscono la tua sicurezza anche se dimentichi di spegnere il massaggiatore",
+      "Design Ergonomico a Forma di U: Il design a forma di U del massaggiatore shiatsu si adatta ai contorni del corpo e il manico in pelle PU è lungo e confortevole; È possibile regolare la forza e la forma del massaggiatore del rachide cervicale in base alle proprie esigenze; Massaggia efficacemente collo, spalle, schiena, vita, gambe, polpacci e altre parti del corpo",
+      "Facile da Pulire e Portatile: Il massaggiatore schiena è realizzato in tessuto traspirante e pelle PU di alta qualità; La rete che copre i nodi massaggianti è morbida, delicata sulla pelle e resistente all'usura, può essere smontata per la pulizia; E la pelle PU può essere semplicemente pulita con un asciugamano; Con la nostra delicata custodia, è facile da trasportare e può essere utilizzata a casa, in ufficio, in viaggio o in altri luoghi",
+      "Regalo Perfetto:Alljoy massaggiatore è un fantastico regalo di festa o di compleanno, può consentire alla tua famiglia e ai tuoi amici di godersi il massaggio in qualsiasi momento, portando loro salute e comfort; Ed è facile da usare e comodo da trasportare, è un regalo perfetto per mamma papà donne uomo nonno nonna coppia"
+    ]
+  },
+  {
+    "asin": "B0FMHXSSHZ",
+    "category": "massaggiatori",
+    "title": "Massaggiatore Cervicale e Spalle con Calore – Shiatsu, Design Antirumore, Tessuto Traspirante, Pelle Sintetica Ecologica, Funzione Riscaldante, Portatile per Casa, Ufficio e Auto",
+    "brand": "Generico",
+    "model": "001",
+    "image": "https://m.media-amazon.com/images/I/41IA-qa1YxL._SL500_.jpg",
+    "price": {
+      "value": 29.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 10134,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "1. MASSAGGIO SHIATSU RILASSANTE – Testine rotanti multidirezionali che imitano la pressione delle mani di un massaggiatore professionista, ideali per alleviare dolori e rigidità a collo, spalle, schiena e gambe.",
+      "2. FUNZIONE CALORE TERAPEUTICO – Il calore integrato favorisce la circolazione sanguigna e amplifica l’effetto rilassante, ideale per muscoli contratti e tensioni accumulate.",
+      "3. MATERIALI DI ALTA QUALITÀ – Tessuto a rete traspirante per freschezza e pelle sintetica ecologica, morbida e resistente, facile da pulire e sicura per la pelle.",
+      "4. DESIGN ANTIRUMORE – Silenzioso e discreto, perfetto da usare in ufficio, a casa o in viaggio senza disturbare chi ti circonda.",
+      "5. VERSATILE E PORTATILE – Alimentazione da rete e cavo per auto inclusi, per goderti un massaggio ovunque: in casa, in ufficio o durante lunghi viaggi."
+    ]
+  },
+  {
+    "asin": "B0HJ4N8HDG",
+    "category": "massaggiatori",
+    "title": "Easezen Massaggiatore Cervicale Shiatsu Senza Fili con Calore, Guida Vocale | Massaggiatore per collo, spalle, schiena e vita, 4 Modalità di Massaggio, 2 Livelli di Calore (40-45 °C), 0.8KG",
+    "brand": "EaseZen",
+    "model": "EZ-N11-B",
+    "image": "https://m.media-amazon.com/images/I/41IYskKHuoL._SL500_.jpg",
+    "price": {
+      "value": 74.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 17182,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "Senza fili e ultraportatile – 0,8 kg: questo massaggiatore cervicale senza fili e ricaricabile conquista per il suo design compatto e leggero, con un peso di soli 0,8 kg. Facile da trasportare, questo massaggiatore cervicale può essere utilizzato a casa, in ufficio o in viaggio. Senza cavi ingombranti durante l’uso, permette di godersi un massaggio alla nuca, al collo e alle spalle dopo una lunga giornata di lavoro, un viaggio o molte ore trascorse davanti allo schermo.",
+      "4 MODALITÀ DI MASSAGGIO PER UN RILASSAMENTO PERSONALIZZATO: Questo massaggiatore per collo e spalle offre 4 modalità di massaggio: Pulse, Energize, Relax e Deep Kneading. Da impulsi delicati a movimenti di impastamento più intensi, ognuno può scegliere la modalità più adatta alle proprie preferenze. Questo massaggiatore per collo e cervicale aiuta a rilassare i muscoli affaticati dopo un lungo periodo in posizione seduta, il lavoro al computer o un uso prolungato dello smartphone. Ideale per godersi un momento di relax ogni giorno.",
+      "RISCALDAMENTO AL GRAFENE POTENZIATO: Dotato di un sistema di riscaldamento al grafene potenziato, questo massaggiatore cervicale riscaldante offre 2 livelli di temperatura regolabili: 40 °C e 45 °C. Il piacevole calore accompagna il massaggio per favorire il rilassamento muscolare della nuca, del collo e delle spalle. Particolarmente apprezzabile nelle giornate fredde, dopo il lavoro o durante un momento di riposo sul divano, questo massaggiatore termico offre un’esperienza di relax confortevole sia a casa che in ufficio.",
+      "CINGHIA REGOLABILE E AVVISO VOCALE: Grazie alla sua cinghia regolabile, questo massaggiatore cervicale si adatta facilmente e consente un utilizzo a mani libere, senza dover tenere costantemente in mano il dispositivo. Il suo avviso vocale indica la modalità di massaggio attualmente selezionata per un utilizzo semplice e intuitivo. Potrete così godervi il vostro massaggio mentre leggete, lavorate da casa o vi rilassate. Un pratico massaggiatore per prendersi cura del collo e delle spalle ogni giorno.",
+      "ELEGANTE CONFEZIONE REGALO E ASSISTENZA CLIENTI 24 ORE SU 24: Consegnato in un’elegante confezione regalo, questo massaggiatore cervicale è una splendida idea regalo sia per le donne che per gli uomini. Pratico e piacevole da usare, è perfetto per fare un regalo a mamma, papà, al proprio partner, alla famiglia o agli amici. Un’idea regalo ideale per Natale, la Festa della Mamma, la Festa del Papà, un compleanno o un anniversario di matrimonio. Il nostro servizio clienti professionale è disponibile 24 ore su 24."
+    ]
+  },
+  {
+    "asin": "B0GVS5J1T8",
+    "category": "massaggiatori",
+    "title": "ALLJOY Massaggiatore cervicale Shiatsu con calore, 8 nodi massaggianti e 2 livelli di calore, cuscino elettrico per schiena per spalle e collo, allevia la tensione, regalo per uomini e donne",
+    "brand": "ALLJOY",
+    "model": "HK-AJNSM2501-BLK-DE",
+    "image": "https://m.media-amazon.com/images/I/41CLxQhCqbL._SL500_.jpg",
+    "price": {
+      "value": 54.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 48142,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "8 testine massaggianti Shiatsu 3D e 3 livelli di intensità: il massaggiatore per il collo ALLJOY con calore dispone di 8 testine rotanti 3D che simulano movimenti professionali di impasto Shiatsu. Le testine massaggianti ruotano in senso orario e antiorario e cambiano automaticamente la direzione, per una sensazione di massaggio intensa e naturale. Con 3 livelli di intensità, da delicato a forte, scioglie in modo mirato la tensione muscolare nella zona del collo, delle spalle e della schiena e garantisce un notevole relax dopo una lunga giornata di lavoro.",
+      "Funzione termica benefica per un ulteriore rilassamento: la funzione termica commutabile raggiunge fino a 45 °C e supporta il rilassamento muscolare grazie al piacevole calore profondo. Il calore favorisce la circolazione sanguigna e rende il massaggiatore particolarmente adatto per tensioni al collo, dolori alle spalle e affaticamento della schiena. Perfetto nelle giornate fredde o dopo lo sport.",
+      "Massaggio per tutto il corpo per diverse aree del corpo: grazie al design ergonomico a U, il massaggiatore è adatto per collo, spalle, schiena, vita, gambe, cosce e polpacci. Sia dopo lo sport, il lungo lavoro in ufficio o lo sforzo fisico, il massaggiatore Shiatsu offre un massaggio mirato per tutta la famiglia.",
+      "Pelle PU di alta qualità e rivestimento facile da pulire: il massaggiatore è realizzato in pelle PU di alta qualità e tessuto a rete traspirante. La pelle PU è facile da pulire con un panno umido, igienica e durevole per l'uso quotidiano. In questo modo il massaggiatore rimane sempre pulito e fresco.",
+      "Protezione di sicurezza intelligente e utilizzo flessibile: il massaggiatore per collo e schiena è certificato CE e dotato di uno spegnimento automatico intelligente. Si spegne automaticamente dopo 20 minuti di massaggio o 15 minuti con funzione di calore simultanea e dispone di una protezione integrata contro il surriscaldamento. Nella confezione sono inclusi un adattatore di alimentazione e un adattatore per auto, in modo che il massaggiatore possa essere utilizzato in modo flessibile a casa, in ufficio o in auto. Ideale come regalo per uomini e donne, per genitori, partner o amici."
+    ]
+  },
+  {
+    "asin": "B0DYJ5M8F6",
+    "category": "massaggiatori",
+    "title": "Brelley Massaggiatore per Cervicale, Massaggiatore Collo e Spalla | Massaggio Termico 3D, Massaggiatore Cervicale per Alleviare il Dolore Muscolare, in Pelle PU, Regalo per Donne e Uomini",
+    "brand": "Brelley",
+    "model": "JHR2",
+    "image": "https://m.media-amazon.com/images/I/41lHCSyYxEL._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 352,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "Brelley Massaggiatore per Cervicale: questo massaggiatore cervicale combina la termoterapia con un massaggio impastante intensivo (2 testine, 8 rulli impastanti) per alleviare la tensione e l'affaticamento muscolare. Realizzato in tessuto traspirante e antipolvere e in resistente pelle PU per un uso duraturo. Ideale per alleviare il dolore e rilassarsi.",
+      "Tre Livelli di Intensità: il massaggiatore per la schiena offre 3 intensità regolabili per un profondo rilassamento muscolare. Ideale per spalle, schiena, cosce e polpacci: agisce come le mani umane per alleviare dolore e affaticamento. Godetevi il comfort personale ovunque.",
+      "Design con Rotazione Bidirezionale: il massaggiatore per spalle offre una rotazione reversibile per un rilassamento personalizzato. Il suo design ergonomico e leggero consente un utilizzo confortevole ovunque: a casa, in ufficio, in auto o in viaggio. Grazie al funzionamento con un solo pulsante, la tensione del collo viene alleviata senza sforzo.",
+      "Sicuro e Pratico: il massaggiatore elettrico per il collo Brelley è dotato di protezione dal surriscaldamento e di spegnimento automatico dopo 15 minuti, per un divertimento senza pensieri. Include alimentatore e adattatore per auto: ideale per casa e in viaggio. La massima sicurezza incontra il comfort!",
+      "Il Regalo Perfetto per il Benessere: dispositivo per massaggi dal design accattivante, ideale come regalo per i propri cari. Che si tratti di un compleanno, di una festività o di un'occasione speciale, un gesto significativo di cura e promozione del benessere."
+    ]
+  },
+  {
+    "asin": "B0H9LZMK94",
+    "category": "massaggiatori",
+    "title": "cotsoco Massaggiatore Cervicale con Funzione Riscaldamento,16 Testine | Shiatsu Massaggiatore Schiena e Collo,3 Velocità Regolabili, Utilizzabile in Casa, Ufficio o Auto, Regalo per Uomo Donna,Nero",
+    "brand": "cotsoco",
+    "model": "M861A",
+    "image": "https://m.media-amazon.com/images/I/41Vq771TR6L._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 3465,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "【Massaggiatore Cervicale con 16 Testine 3D e Massaggio Imprastante】 Il massaggiatore schiena e collo con 16 nodi massaggianti e movimento bidirezionale simula la tecnica shiatsu. Questo massaggiatore muscolare allevia efficacemente dolori e tensioni a collo, spalle, schiena, lombari, gambe e piedi, regalando un relax profondo in tutta comodità.",
+      "【Funzione Riscaldamento con Terapia a Luce Rossa】 La tecnologia di riscaldamento integrata del massaggiatore cervicale allevia le tensioni muscolari croniche e promuove la circolazione sanguigna. Il calore costante potenzia l'efficacia del massaggio, offrendo un sollievo immediato e duraturo.",
+      "【3 Velocità Regolabili e Doppia Direzione di Rotazione】 Personalizza la tua esperienza con tre livelli di intensità e la scelta tra rotazione oraria o antioraria. Il massaggiatore collo si adatta alle tue esigenze, massaggiando ogni punto di pressione con precisione professionale.",
+      "【Spegnimento Automatico e Sicurezza Garantita】 Per una protezione ottimale, il massaggiatore cervicale si disattiva automaticamente dopo 15 minuti. Ideale per prevenire affaticamento muscolare e garantire un utilizzo sicuro in ogni situazione.",
+      "【Doppio Alimentatore, Regalo Ideale】 Dotato di cavo per presa domestica e adattatore auto, questo massaggiatore è ideale per casa, ufficio e viaggi. Un pensiero premuroso per feste, compleanni e occasioni speciali: il regalo ideale per chi cerca benessere e relax."
+    ]
+  },
+  {
+    "asin": "B0F53MKHBT",
+    "category": "massaggiatori",
+    "title": "KNQZE® Massaggiatore cervicale senza fili, Massaggiatore schiena e collo ricaricabile, Massaggiatore shiatsu 4D con impastamento profondo, Riscaldamento al grafene potenziato, Regalo festa della mamma",
+    "brand": "KNQZE",
+    "model": "KNB1 EU",
+    "image": "https://m.media-amazon.com/images/I/417EbnkdVxL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 2888,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "🧣【𝙈𝙖𝙨𝙨𝙖𝙜𝙜𝙞𝙤 𝙘𝙚𝙧𝙫𝙞𝙘𝙖𝙡𝙚 𝙘𝙤𝙡𝙡𝙤 𝙚 𝙨𝙥𝙖𝙡𝙡𝙚 𝙥𝙚𝙧𝙨𝙤𝙣𝙖𝙡𝙞𝙯𝙯𝙖𝙩𝙤】Il massaggiatore cervicale KNQZE integra tecnologia 4D che replica il massaggio manuale professionale. Con 2 modalità di massaggio e 2 livelli di calore regolabili, questo massaggiatore schiena e collo crea una terapia personalizzata per sciogliere le tensioni muscolari. L'ergonomia avanzata si adatta perfettamente alla curva cervicale.",
+      "🧣【𝙏𝙚𝙘𝙣𝙤𝙡𝙤𝙜𝙞𝙖 𝙩𝙚𝙧𝙢𝙞𝙘𝙖 𝙖𝙫𝙖𝙣𝙯𝙖𝙩𝙖】Il massaggiatore cervicale KNQZE utilizza lastre riscaldanti in grafene che emettono raggi infrarossi lunghi (4-20μm) clinicamente testati. Questa innovazione del massaggiatore schiena e collo stimola la microcircolazione, ossigena i tessuti e riduce gli edemi. Lo strato in silicone medicale mantiene una temperatura costante di 42°C ±2° durante l'uso.",
+      "🧣【𝘿𝙚𝙨𝙞𝙜𝙣 𝙚𝙧𝙜𝙤𝙣𝙤𝙢𝙞𝙘𝙤 𝙝𝙖𝙣𝙙𝙨-𝙛𝙧𝙚𝙚】Grazie alle cinghie regolabili e al sistema di aggancio posteriore, il massaggiatore collo cervicale KNQZE 2026 garantisce libertà di movimento. Utilizzatelo mentre lavorate, guidate o praticate sport - il cuscino cervicale massaggiante rimane stabile grazie alla struttura anatomica brevettata che massaggia punti strategici.",
+      "🧣【𝘽𝙖𝙩𝙩𝙚𝙧𝙞𝙖 𝙖𝙙 𝙖𝙡𝙩𝙖 𝙖𝙪𝙩𝙤𝙣𝙤𝙢𝙞𝙖】Questo massaggiatore cervicale è dotato di una batteria integrata di grande capacità da 2500 mAh, che richiede circa 3,5 ore per essere ricaricata. Dotato di una linea di ricarica di tipo C, una carica completa può fornire circa 60-90 minuti di massaggio rilassante. Se si utilizza il massaggiatore shiatsu per 10 minuti al giorno, può durare fino a una settimana con una sola carica.",
+      "🎁【𝙍𝙚𝙜𝙖𝙡𝙤 𝙗𝙚𝙣𝙚𝙨𝙨𝙚𝙧𝙚 𝙥𝙧𝙚𝙢𝙞𝙪𝙢】Questo massaggiatore schiena e collo è un regalo perfetto per compleanni, feste della mamma, feste del papà, Ringraziamento e Natale, per uomini, donne, mamme e papà. Il massaggiatore schiena e collo è coperto da una garanzia di 1 anno. Sostituzione gratuita per qualsiasi danno entro 1 anno."
+    ]
+  },
+  {
+    "asin": "B0GVYRWDPK",
+    "category": "massaggiatori",
+    "title": "Massaggiatore Cervicale con Shiatsu e Calore, 3D Massaggiatore 3 Modalità, Cablata Massaggiatore Schiena e Collo, Massaggio Cervicale per Auto, Casa, Ufficio,Per Uomini e Donne",
+    "brand": "BioAura",
+    "model": "CHM-508",
+    "image": "https://m.media-amazon.com/images/I/41aDV6KjcsL._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 6449,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "【Massaggiatore Schiena e Collo】Questo massaggiatore cervicale per schiena e collo è progettato per alleviare il dolore; è dotato di 16 punti di massaggio di diverse dimensioni che simulano la sensazione di un massaggio manuale e offrono un rilassamento dei tessuti più profondo. Offre un massaggio bidirezionale con tre livelli di intensità, che aiuta ad alleviare l’affaticamento di collo, spalle, schiena, zona lombare, gambe e piedi, alleviando al contempo la tensione muscolare. È ideale per chi lavora seduto per lunghe ore, per chi guida su lunghe distanze e per chiunque desideri alleviare l’affaticamento muscolare.",
+      "【Calore Lenitivo e Sicurezza Integrata】Massaggiatore cervicale goditi un comfort superiore grazie alla funzione di riscaldamento attivabile con un semplice tocco. Perfetto per le giornate fredde o dopo lunghe ore di lavoro. Include un timer intelligente con spegnimento automatico dopo 15 minuti di programma, garantendo un utilizzo estremamente sicuro anche se ti rilassi fino ad addormentarti.",
+      "【Controllo Semplice e Personalizzato】Massaggiatore collo Il pannello intuitivo a 4 tasti ti permette di avere il pieno controllo della tua esperienza di benessere. Puoi gestire facilmente l'accensione, l'attivazione del calore, cambiare la direzione del massaggio e regolare i livelli di intensità. Trova sempre la configurazione perfetta in base alle tue esigenze muscolari del momento.",
+      "【Versatilità per Casa, Ufficio e Viaggio】Massaggiatore per cervicale con calore non rinunciare al tuo benessere ovunque ti trovi. Questo cuscino massaggiante include sia un alimentatore domestico che un adattatore per auto. È il compagno perfetto per rilassarsi nel comfort del salotto, durante le pause alla scrivania, o per i passeggeri durante i lunghi viaggi in macchina.",
+      "【Materiali Premium e Idea Regalo Ideale】Massaggiatore schiena e collo realizzato con un'elegante combinazione di pelle PU e resistente ABS, risulta delicato sulla pelle, traspirante e facilissimo da pulire con un panno umido. Grazie al suo design raffinato e alla pratica scatola a colori inclusa, rappresenta un regalo perfetto e premuroso per la famiglia, gli amici o i colleghi. Anche un ottimo regalo per Halloween, Natale, Capodanno e altre festività."
+    ]
+  },
+  {
+    "asin": "B08NX6K3X8",
+    "category": "massaggiatori",
+    "title": "TAKRINK Massaggiatore Cervicale Shiatsu 16 Testine 3 Velocità Regolabili | 16 Testine Shiatsu, 3 Velocità, Direzione Regolabile, Spegnimento 15 min, per Collo Spalle Schiena Casa Ufficio Come Regalo",
+    "brand": "TAKRINK",
+    "model": "HT-505",
+    "image": "https://m.media-amazon.com/images/I/41amhEmu0JL._SL500_.jpg",
+    "price": {
+      "value": 38.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 4020,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "16 Testine Shiatsu per Collo e Spalle – Le testine massaggianti eseguono movimenti rotatori per massaggiare collo e spalle. Il design avvolgente aiuta a mantenere il massaggiatore nella posizione desiderata, mentre le fasce consentono di regolare manualmente il contatto e la pressione in base alle proprie preferenze",
+      "3 Velocità – Scegli tra velocità lenta, media e veloce tramite il relativo pulsante. La velocità modifica il movimento delle testine, mentre la pressione percepita può essere regolata modificando la posizione del massaggiatore e la trazione sulle fasce. Iniziare dalla velocità più bassa e regolare gradualmente",
+      "Rotazione Bidirezionale e Controlli Semplici – Le testine possono ruotare in entrambe le direzioni. Durante il massaggio, premere il pulsante DR per cambiare il senso di rotazione. I comandi integrati consentono di accendere e spegnere il dispositivo e di selezionare facilmente velocità e direzione",
+      "Spegnimento Automatico dopo 15 Minuti – Il massaggiatore si arresta automaticamente dopo 15 minuti: è il normale termine del ciclo e non indica un malfunzionamento. Oltre a collo e spalle, può essere utilizzato su gambe, piedi e zona lombare/vita seguendo le indicazioni del manuale",
+      "Alimentazione Cablata DC 12 V – Il massaggiatore funziona tramite alimentazione cablata e deve rimanere collegato alla corrente durante l'utilizzo. Collegare correttamente il dispositivo all'alimentatore compatibile prima dell'accensione. Non è un dispositivo ricaricabile o cordless"
+    ]
+  },
+  {
+    "asin": "B0HF3P4TCB",
+    "category": "massaggiatori",
+    "title": "Massaggiatore cervicale senza fili, cuscino riscaldante per il collo con | Cuscino riscaldante per il collo, con luce rossa, 660 e 850 nm, contro dolore e rigidità, regalo per papà e mamma",
+    "brand": "Libershine",
+    "model": "WY-RFHJ-BW",
+    "image": "https://m.media-amazon.com/images/I/41NG9aJSOkL._SL500_.jpg",
+    "price": {
+      "value": 30.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 5766,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "Triplo potere benessere per il tuo corpo: il nostro massaggiatore cervicale con calore combina tre terapie efficaci per il massimo relax: calore delicato, vibrazioni potenti e luce rossa rigenerante Con 3 livelli di temperatura (45/55/65 °C), 3 intensità di massaggio e due lunghezze d'onda di luce rossa (660 nm e 850 nm), penetra in profondità nei muscoli per alleviare la tensione al collo, alle spalle e alla schiena. Che sia dopo una lunga giornata di lavoro o una sessione sportiva intensa, questo massaggiatore per il collo allevia la fatica e ti dona nuova energia.",
+      "Libertà senza fili ovunque, in qualsiasi momento: goditi un massaggio rilassante al collo senza fastidiosi cavi. Il nostro massaggiatore cervicale wireless ha una batteria ricaricabile da 3000 mAh che fornisce fino a 2 ore di funzionamento. Il design compatto e portatile lo rende il compagno ideale per ufficio, viaggi o casa. Sia che siate seduti alla scrivania, guidando in auto o rilassandovi sul divano, con questo cuscino termico per il collo potrete coccolarvi sempre e ovunque.",
+      "Comfort ergonomico per qualsiasi corporatura: il scaldacollo ergonomicamente sagomato in morbido velluto di cristallo traspirante si adatta perfettamente al collo e alle spalle. Con una lunghezza di 85 cm, è regolabile per quasi tutte le dimensioni del corpo e fornisce un calore lenitivo e un massaggio non solo per il collo, ma anche per spalle, schiena, gambe e braccia. Il cuscinetto termico è così comodo che quasi non lo noti: rimane solo la piacevole sensazione di relax.",
+      "Facile da usare per un divertimento immediato: niente più impostazioni complicate! Tutte le funzioni del nostro massaggiatore elettrico per il collo possono essere controllate con un telecomando intuitivo: basta premere un pulsante per passare da una modalità all'altra o accendere e spegnere il dispositivo. Si consiglia di utilizzarlo per 20-30 minuti al giorno per rilassare corpo e mente e alleviare lo stress della giornata. Il relax non è mai stato così facile!",
+      "Regalo perfetto per ogni occasione: che sia per un compleanno, la festa della mamma, la festa del papà o come piccolo regalo ogni tanto - il nostro cuscino termico per il collo è il regalo ideale per chi ama farsi coccolare È adatto per professionisti, viaggiatori, atleti o chiunque soffra di tensione al collo e alle spalle Con le sue caratteristiche di alta qualità e versatilità, saprà portare gioia e diventare un fedele compagno per molti momenti di relax."
+    ]
+  },
+  {
+    "asin": "B0HMZJFXZT",
+    "category": "massaggiatori",
+    "title": "COMFIER Massaggiatore Cervicale Shiatsu 3D Senza Fili con Calore | Pelle PU, 3 Modalità di Massaggio per Collo, Spalle e Schiena, Design con Rotazione Bidirezionale, Regalo per Mamma e Papà",
+    "brand": "COMFIER",
+    "model": "CF-6505-NE",
+    "image": "https://m.media-amazon.com/images/I/41EaBDdSAoL._SL500_.jpg",
+    "price": {
+      "value": 39.89,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:56.059Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 5237,
+      "checkedAt": "2026-12-30T11:53:56.059Z"
+    },
+    "features": [
+      "【Senza fili e flessibile】 Il massaggiatore cervicale senza fili COMFIER è dotato di una potente batteria da 2200 mAh. Dopo sole 4 ore di ricarica tramite USB-C, offre fino a 60 minuti di massaggio piacevole ed efficace. Con un peso di soli 1,3 kg, è leggero e facile da utilizzare ovunque: a casa, in ufficio o in viaggio.",
+      "【Massaggio Shiatsu 4D con calore rilassante】 Dotato di innovative testine massaggianti 4D e 3 livelli di intensità regolabili, questo massaggiatore cervicale elettrico offre un massaggio delicato, preciso e piacevole per collo, spalle e parte superiore della schiena. La funzione calore delicato regala una piacevole sensazione di relax. (Indicatore rosso quando il calore è attivo, indicatore verde quando il calore è disattivato).",
+      "【Design ergonomico per il relax di tutto il corpo】 Grazie alla sua struttura ergonomica, questo massaggiatore schiena e collo con calore si adatta comodamente a diverse zone del corpo, tra cui collo, spalle, schiena, vita e polpacci. Il rivestimento di alta qualità in pelle PU delicata sulla pelle e rete traspirante è piacevole da indossare e facile da pulire.",
+      "【Facile da usare e funzionamento silenzioso】 I comandi intuitivi di questo massaggiatore cervicale consentono di cambiare facilmente la direzione e l'intensità del massaggio. Rispetto a molti dispositivi tradizionali, è dotato di un motore estremamente silenzioso, per un'esperienza rilassante senza disturbi mentre lavori, guardi la TV, leggi o ti riposi.",
+      "【Sicurezza intelligente e regalo ideale】 Grazie allo spegnimento automatico dopo 10 minuti e alla protezione integrata contro il surriscaldamento, questo massaggiatore Shiatsu offre un utilizzo sicuro e affidabile. È un regalo pratico e premuroso per familiari, amici e per chiunque desideri concedersi momenti di relax."
+    ]
+  },
+  {
+    "asin": "B07R9Z94CL",
+    "category": "massaggiatori",
+    "title": "RENPHO Massaggiatore Gambe a Compressione d’Aria per il Massaggio e Il",
+    "brand": "RENPHO",
+    "rating": {
+      "average": 4.4,
+      "count": 19819,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/71363+1xcPL._AC_SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Rilassante",
+        "Funzionalità",
+        "Rapporto qualità-prezzo",
+        "Facilità d'uso"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    }
   },
   {
     "asin": "B08CY3JB9L",
@@ -242,38 +578,6 @@
       "【Funzione di calore lenitivo】: la macchina di massaggio dei piedi Nekteck è dotata di una funzione di riscaldamento a infrarossi per alleviare i muscoli tesi e stressati. Il calore che apporta è sicuro per la pelle ed è molto confortante, soprattutto quando fa freddo Può essere acceso o disattivato manualmente",
       "【Nodi del ginocchio profondo】: i rulli da massaggio per i piedi imitano le tecniche di massaggio e i movimenti di un massaggiatore professionista poiché offrono una pressione efficace sulle piante dei piedi che allevierà notevolmente il dolore ai piedi e le tensioni muscolari dopo una giornata di lavoro faticosa",
       "Copriscarpe rimovibile: le maniche dei piedi sono traspiranti e rimovibili per la pulizia e il lavaggio per i piedi igienici Puoi lavarlo tutte le volte che desideri per evitare sporco e odori; non ha telecomando. Non adatto alle persone molto sensibili alla pressione e all'impasto"
-    ]
-  },
-  {
-    "asin": "B0DW7ZVQM3",
-    "category": "massaggiatori",
-    "title": "FIT KING Pressoterapia per Casa, Massaggiatore Gambe",
-    "brand": "FIT KING",
-    "price": {
-      "value": 110.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.5,
-      "count": 794,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41qkcR6Y7oL._SL500_.jpg",
-    "features": [
-      "[Sistema Professionale di Massaggio a Compressione]: Il massaggiatore FT-012A utilizza una tecnologia dinamica ad aria compressa per creare un massaggio rigenerante, simulando il piacevole effetto del massaggio manuale. Offre un rilassamento muscolare profondo ma delicato, senza il disagio o i dolori causati dai massaggiatori meccanici tradizionali.",
-      "[Massaggio Avanzato 360° per Gambe]: 4 potenti camere d'aria avvolgono piedi, polpacci e cosce per una terapia compressiva completa - dalle dita dei piedi alle cosce! Migliora la circolazione, riduce il gonfiore, scioglie le tensioni muscolari e accelera il recupero post-allenamento. Ideale contro gambe pesanti e vene varicose.",
-      "[Intensità Regolabile]: 3 programmi di massaggio + 3 livelli di intensità (Debole/Medio/Forte). Personalizza la pressione per un massaggio rilassante o profondo. Spegnimento automatico dopo 20 minuti (sicuro per anziani). Consultare il medico in caso di gravi patologie circolatorie.",
-      "[Taglia Regolabile + 2 Estensioni]: Adatto a tutti! Include 2 cinturini estensibili (fino a 72 cm di polpaccio e 102 cm di coscia). Perfetto per condivisione familiare.",
-      "[A Chi è Indicato?]: Sportivi: Recupero muscolare rapido; Lavoratori d'ufficio/autisti: Allevia rigidità da sedentarietà; Anziani: Contrasta ritenzione idrica; Problemi circolatori: Aiuta contro gambe senza riposo, formicolii."
-    ],
-    "priceHistory": [
-      {
-        "value": 110.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
     ]
   },
   {

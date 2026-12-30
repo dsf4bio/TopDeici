@@ -32,6 +32,53 @@
     ]
   },
   {
+    "asin": "B0CHMPJB3Y",
+    "category": "rasoi-elettrici",
+    "title": "Philips rasoio elettrico serie 3000",
+    "brand": "Philips",
+    "price": {
+      "value": 85.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 6692,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/51RTj4iTloL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Rapporto qualità-prezzo",
+        "Praticità",
+        "Facilità d'uso"
+      ],
+      "mixed": [
+        "Durata batteria",
+        "Idratazione",
+        "Comfort"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Rasatura confortevole: il modello Philips serie 3000 con tecnologia SkinProtect offre una rasatura confortevole e precisa grazie alle lame autoaffilanti PowerCut, alle testine Pivot & Flex 5D e all'utilizzo Wet & Dry",
+      "Progettato per durare a lungo: con una durata delle lame in acciaio autoaffilanti di 2 anni, il rasoio sarà come nuovo ogni giorno, per ogni tipo di barba",
+      "Rasatura veloce e pulita: le 27 lame autoaffilanti PowerCut tagliano fino a 55.000 volte al minuto appena sopra la superficie della pelle per una rasatura perfetta e uniforme, ogni volta",
+      "Rasatura precisa: il nostro rasoio elettrico è dotato di una testina girevole in 5 direzioni che segue ogni linea del viso, tagliando e rifinendo i peli appena sopra la superficie della pelle per una rasatura pulita e confortevole",
+      "Rasatura su pelle asciutta o bagnata: con il rasoio elettrico Philips serie 3000 puoi scegliere di raderti sotto la doccia o a secco e non ti sfuggirà mai di mano grazie all'impugnatura ergonomica"
+    ],
+    "priceHistory": [
+      {
+        "value": 85.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
     "asin": "B098K41CVJ",
     "category": "rasoi-elettrici",
     "title": "Braun Serie 9 Pro + Rasoio Elettrico Barba, Powercase",
@@ -80,73 +127,6 @@
       "value": 659.99,
       "checkedAt": "2026-12-30T11:36:36.357Z"
     }
-  },
-  {
-    "asin": "B0CHMPJB3Y",
-    "category": "rasoi-elettrici",
-    "title": "Philips rasoio elettrico serie 3000",
-    "brand": "Philips",
-    "price": {
-      "value": 85.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.5,
-      "count": 6692,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/51RTj4iTloL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Rapporto qualità-prezzo",
-        "Praticità",
-        "Facilità d'uso"
-      ],
-      "mixed": [
-        "Durata batteria",
-        "Idratazione",
-        "Comfort"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Rasatura confortevole: il modello Philips serie 3000 con tecnologia SkinProtect offre una rasatura confortevole e precisa grazie alle lame autoaffilanti PowerCut, alle testine Pivot & Flex 5D e all'utilizzo Wet & Dry",
-      "Progettato per durare a lungo: con una durata delle lame in acciaio autoaffilanti di 2 anni, il rasoio sarà come nuovo ogni giorno, per ogni tipo di barba",
-      "Rasatura veloce e pulita: le 27 lame autoaffilanti PowerCut tagliano fino a 55.000 volte al minuto appena sopra la superficie della pelle per una rasatura perfetta e uniforme, ogni volta",
-      "Rasatura precisa: il nostro rasoio elettrico è dotato di una testina girevole in 5 direzioni che segue ogni linea del viso, tagliando e rifinendo i peli appena sopra la superficie della pelle per una rasatura pulita e confortevole",
-      "Rasatura su pelle asciutta o bagnata: con il rasoio elettrico Philips serie 3000 puoi scegliere di raderti sotto la doccia o a secco e non ti sfuggirà mai di mano grazie all'impugnatura ergonomica"
-    ],
-    "priceHistory": [
-      {
-        "value": 85.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
-    "asin": "B07FKHDH1Y",
-    "category": "rasoi-elettrici",
-    "title": "Philips Shaver Serie 9000 Prestige",
-    "brand": "Philips",
-    "rating": {
-      "average": 4.6,
-      "count": 1909,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41vz2t2iZDL._SL500_.jpg",
-    "features": [
-      "Lame NanoTech Dual Precision: 72 lame autoaffilanti rafforzate con nanoparticelle per durare a lungo",
-      "Sistema di sospensioni ad elevato controllo: previene lo stiramento della pelle e il fastidio",
-      "Motore digitale top-spin: motore avanzato che assicura massima efficienza",
-      "La batteria agli ioni di litio si carica in 3 ore (QuickCharge: 18 min) e dura fino a 60 min",
-      "Contiene: rasoio elettrico Philips Series 9000 Wet & Dry, styler barba, custodia elegante, pad di ricarica wireless Qi, cavo per la ricarica e un manuale utente"
-    ]
   },
   {
     "asin": "B07ZQH4VSD",
@@ -230,12 +210,12 @@
   {
     "asin": "B0BWKBKD9S",
     "category": "rasoi-elettrici",
-    "title": "Philips Shaver Series 7000 - Rasoio elettrico da uomo",
-    "brand": "Philips",
+    "title": "Philips Serie 7000 Wet & Dry Rasoio elettrico uomo - tecnologia SkinIQ, lame autoaffilanti SteelPrecision, rifinitore a scomparsa, custodia da viaggio, supporto di ricarica, nero cromato, S7887/35",
+    "brand": "PHILIPS",
     "price": {
       "value": 98.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
       "source": "api"
     },
     "rating": {
@@ -276,6 +256,13 @@
     "listPrice": {
       "value": 199.99,
       "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "S7887/35",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 1347,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
     }
   },
   {
@@ -324,13 +311,13 @@
   {
     "asin": "B0CHMN5BJS",
     "category": "rasoi-elettrici",
-    "title": "Philips rasoio elettrico serie 3000x - Rasoio elettrico Wet & Dry per",
-    "brand": "Philips",
+    "title": "Philips rasoio elettrico serie 3000x - Rasoio elettrico Wet & Dry per uomo colore Deep Black, con tecnologia SkinProtect, rifinitore a scomparsa, rasoio ergonomico per uomo (modello X3001/00)",
+    "brand": "PHILIPS",
     "image": "https://m.media-amazon.com/images/I/41DlHA8I2BL._SL500_.jpg",
     "price": {
       "value": 47.36,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
       "source": "api"
     },
     "rating": {
@@ -370,6 +357,13 @@
     "listPrice": {
       "value": 49.99,
       "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "X3001/00",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 410,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
     }
   },
   {
@@ -408,6 +402,404 @@
         "value": 29.88,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0FLJY5Y3Z",
+    "category": "rasoi-elettrici",
+    "title": "Rasoi per uomini calvi, rasoio elettrico 7D 7DWet/Dry Shaving Professional Grooming Kit per balder rasoio ricaricabile per cuoio capelluto/viso/barba rasatura ravvicinata",
+    "brand": "pehyrium",
+    "model": "FK8801",
+    "image": "https://m.media-amazon.com/images/I/51o1cTYUqWL._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 145666,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "Rasoi magnetici rimovibili: il rasoio elettrico magnetico 7D presenta un nuovo design magnetico, il design ergonomico consente di sentire facilmente la vestibilità della macchina e della testina del rasoio per una rasatura rapida. L'intera lama può essere rimossa in un secondo dopo la rasatura, consentendo di pulire i peli stagnanti e conservarli facilmente.",
+      "Rasatura liscia: i rasoi per uomini calvi possono essere utilizzati per la rasatura bagnata o asciutta (impermeabile IPX6), con o senza crema da barba. Il rasoio è dotato di una lama premium e di un design a testa flottante per renderlo più vicino alla pelle ridurre la trazione dei capelli, evitare irritazioni e ottenere una rasatura liscia. Grazie al suo design ergonomico, puoi facilmente sentire quanto bene la macchina si adatta alla tua mano, riducendo l'affaticamento della mano anche durante sessioni di rasatura più lunghe.",
+      "【Impermeabile IPX6】: il rasoio elettrico ha un grado di impermeabilità IPX6 con tecnologia impermeabile bagnato/asciutto che consente di tagliare i capelli anche quando si asciugano i capelli o si fa la doccia. In entrambi i casi, ti consente di goderti una rasatura asciutta confortevole o una rasatura bagnata rinfrescante senza preoccuparti di danni causati dall'acqua o dall'umidità sul dispositivo.",
+      "Display a LED e blocco da viaggio: questo rasoio elettrico da uomo con display a LED rende facile sapere esattamente quale percentuale di carica della batteria hai con avvisi di batteria scarica e impostazioni di blocco del viaggio. che impedisce l'apertura accidentale durante il viaggio. Puoi facilmente accendere o spegnere il blocco da viaggio entro 3 secondi. (Nota: adattatore di alimentazione non incluso.\")",
+      "Il regalo perfetto per gli uomini calvi: il design magnetico consente la rimozione istantanea della testina del rasoio dopo la rasatura, facilitando una pulizia efficiente dei peli residui e la pulizia del rasoio. Il design squisito e l'uso semplice rendono questo prodotto un'ottima scelta per regali, sia per tuo padre, marito o fidanzato, i nostri rasoi per uomini calvi sono il regalo premuroso e pratico per compleanni, festa del papà o vacanze. Un rasoio calvo che offre davvero!"
+    ]
+  },
+  {
+    "asin": "B0HH9QCQYL",
+    "category": "rasoi-elettrici",
+    "title": "Braun Serie 5 Sport Rasoio Elettrico Barba, 2 Accessori, N1500S Nero | Regolabarba Uomo Impermeabile, Ricaricabile, Accessorio Rifinitore Barba, 50 Min di Utilizzo",
+    "brand": "Braun",
+    "model": "52-N1500sF1",
+    "image": "https://m.media-amazon.com/images/I/41lykeCYigL._SL500_.jpg",
+    "price": {
+      "value": 59.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 433,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "Rasatura facile e veloce: il rasoio elettrico barba Series 5 di Braun offre una rasatura facile e veloce, delicata sulla pelle",
+      "3 lame flessibili: 3 lame flessibili si adattano per seguire comodamente i contorni del viso",
+      "Modalità di rasatura: il rasoio elettrico uomo Braun Series 5 ha 2 modalità di rasatura. Turbo per una rasatura più veloce e Standard per l'equilibrio ottimale tra velocità e delicatezza",
+      "Kit di Rasatura Completo: porta la tua routine di rasatura al livello successivo con l'accessorio Rifinitore di Barba",
+      "Prodotto in Germania, costruito per durare anni: Il rasoio uomo è 100% impermeabile l'uso a secco e sotto l'acqua. Batteria Li-Ion, fino a 50 minuti di utilizzo e ricarica rapida di 5 minuti per una rasatura"
+    ]
+  },
+  {
+    "asin": "B0DCFP3Z14",
+    "category": "rasoi-elettrici",
+    "title": "Philips OneBlade 360 Autentico Regolabarba e rasoio elettrico, 2x 360 lame, 3x pettine per barba (1, 3, 5 mm), QP2724/31",
+    "brand": "PHILIPS",
+    "model": "QP2724/31",
+    "image": "https://m.media-amazon.com/images/I/51lQazOMKBL._SL500_.jpg",
+    "price": {
+      "value": 34.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 21,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "Tecnologia OneBlade: la lama dai movimenti estremamente rapidi (12.000 al minuto) è efficace anche sui peli più lunghi. Il doppio sistema di protezione, costituito da un rivestimento scorrevole e punte arrotondate, rende la rasatura più semplice e confortevole",
+      "Innovativa lama 360: può flettersi in tutte le direzioni per consentire un contatto e un controllo costanti sulla pelle, rifinire e radere facilmente anche le zone più difficili da raggiungere con meno passate e maggiore¹",
+      "Progettato per tagliare la barba, non la pelle: rifinisci la barba a una lunghezza uniforme con i 3 pettini per barba ispida (1, 3, 5 mm). Crea contorni perfetti grazie alla lama a doppia direzione di taglio e radi facilmente i peli di qualsiasi lunghezza",
+      "Rasoio elettrico impermeabile al 100% per una rasatura semplice ovunque: utilizzabile su pelle asciutta o bagnata e sotto la doccia; la batteria NiMH da 45 minuti e l'impugnatura compatta lo rendono il compagno di viaggio perfetto",
+      "Non si smussa facilmente: lama in acciaio inossidabile che dura fino a 4 mesi, per mantenere una sensazione di freschezza; sulla lama compare un'icona di rimozione quando è il momento di sostituirla"
+    ]
+  },
+  {
+    "asin": "B0DQWLG36G",
+    "category": "rasoi-elettrici",
+    "title": "Braun Rasoio Elettrico Barba e Capelli Serie 7, Accessori AIO7545 Grigio | Rifinitore All-in-One 12in1, Lama Problade, Rasoio Elettrico Corpo Uomo, Peli Naso, Custodia, Impermeabile Ricaricabile",
+    "brand": "Braun",
+    "model": "AIO7545",
+    "image": "https://m.media-amazon.com/images/I/41Pj7Fo5iIL._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 166,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "RASATURA E RIFINITURA PROFESSIONALI ALL-IN-ONE. VISO E CORPO: regolabarba 12in1 Braun per la rasatura dalla testa ai piedi. Strumenti selezionati per la rifinitura della barba, delle orecchie e del naso, il taglio dei capelli e la rasatura del corpo",
+      "MASSIMA PRECISIONE: Ottieni uno styling senza sforzo con la lama ProBlade ultra affilata a vita e la massima efficienza per qualsiasi barba grazie alla Tecnologia Autosense",
+      "VERSATILITÀ ILLIMITATA: Ottieni linee perfette e una rasatura pulita con la testina PrecisionShave. Rasoio elettrico barba e capelli con 14 lunghezze di taglio da 3 a 21 mm",
+      "DELICATO SULLA PELLE SENSIBILE: con la tecnologia SkinGuard, progettata per la massima sicurezza e comfort anche sulle aree sensibili del corpo",
+      "COSTRUITO PER DURARE: 100% impermeabile con impugnatura AquaGrip per il massimo controllo anche sotto la doccia. Batteria Li-Ion di lunga durata, fino a 120 minuti di autonomia senza cavo"
+    ]
+  },
+  {
+    "asin": "B0F9X65B1D",
+    "category": "rasoi-elettrici",
+    "title": "Braun Serie 5 Rasoio Elettrico Barba, 1 Accessorio, 52-B1600s, Blu | Regolabarba Uomo, 1 Accessorio, Rasoio Barba Impermeabile, Ricaricabile, 50 Min di Utilizzo",
+    "brand": "Braun",
+    "model": "52-B1600s",
+    "image": "https://m.media-amazon.com/images/I/41LVQ22IFjL._SL500_.jpg",
+    "price": {
+      "value": 74.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 674,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "Rasatura facile e veloce: il rasoio elettrico barba Series 5 di Braun offre una rasatura facile e veloce, delicata sulla pelle",
+      "3 lame flessibili: 3 lame flessibili si adattano per seguire comodamente i contorni del viso",
+      "Modalità di rasatura: il rasoio elettrico uomo Braun Series 5 ha 2 modalità di rasatura; turbo per una rasatura più veloce e Standard per l'equilibrio ottimale tra velocità e delicatezza",
+      "Kitdi Rasatura Completo: porta la tua routine di rasatura al livello successivo con l'accessorio rifinitore corpo",
+      "Prodotto in Germania, costruito per durare anni: Il rasoio uomo è 100% impermeabile l'uso a secco e sotto l'acqua; batteria Li-Ion, fino a 50 minuti di utilizzo e ricarica rapida di 5 minuti per una rasatura"
+    ]
+  },
+  {
+    "asin": "B095H9X4K3",
+    "category": "rasoi-elettrici",
+    "title": "Philips S5466/18 - Rasoio Elettrico Serie 5000, Pelle Bagnata e Asciutta, Lame Auto-Affilanti ComfortTech, Testine per Contorno Viso a 360°, Display LED, Rifinitore ad Aggancio",
+    "brand": "PHILIPS",
+    "model": "S5466/18",
+    "image": "https://m.media-amazon.com/images/I/414KxeZ36UL._SL500_.jpg",
+    "price": {
+      "value": 61.01,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 4261,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "Dal marchio di rasoi elettrici #1¹: goditi una rasatura pulita e confortevole; Con 27 lame autoaffilanti e 55.000 azioni di taglio al minuto, taglia ogni pelo in modo efficace",
+      "Rasoio elettrico Philips per un comfort ottimale della pelle: le testine completamente flessibili ruotano di 360 gradi per seguire i contorni del viso per una rasatura precisa e confortevole",
+      "Puoi usarlo anche come regolabarba con un rifinitore a scatto per una perfetta rifinitura di baffi e basette",
+      "Puoi pulire facilmente il rasoio in un batter d'occhio: basta premere il pulsante One-Touch per aprire la testina del rasoio, risciacquare e riutilizzare",
+      "Rasoio elettrico da uomo impermeabile al 100% costruito per durare più a lungo: 1 ora di carica completa per 50 minuti di autonomia, 5 minuti di ricarica rapida che fornisce una batteria sufficiente per 1 rasatura completa e 2 anni di durata delle lame autoaffilanti in modo da poter godere della massima affidabilità ogni giorno"
+    ]
+  },
+  {
+    "asin": "B0CVXRZ4QV",
+    "category": "rasoi-elettrici",
+    "title": "Philips Serie 5000X Rasoio elettrico da uomo - Wet & Dry, sistema rotante con tecnologia SkinProtect, lame autoaffilanti PowerCut, testine Flex a 360°, cappuccio protettivo, blu, X5004/00",
+    "brand": "PHILIPS",
+    "model": "X5004/00",
+    "image": "https://m.media-amazon.com/images/I/414aZl6LMxL._SL500_.jpg",
+    "price": {
+      "value": 62.23,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 5261,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "Dal marchio di rasoi elettrici n. 1¹: questo rasoio Philips da uomo utilizza la tecnologia SkinProtect per contribuire a ridurre le irritazioni della pelle, rendendolo una scelta ideale per una rasatura precisa e confortevole ogni giorno",
+      "Rasatura precisa e uniforme: le 27 lame autoaffilanti PowerCut effettuano fino a 56.000 movimenti di taglio al minuto; progettate per durare a lungo e coperte da una garanzia fino a 5 anni³",
+      "Scorre più delicatamente: il rivestimento protettivo SkinGlide, con 100.000 microsfere per cm², migliora la scorrevolezza del 20%², contribuendo a ridurre l’attrito anche sulla pelle sensibile",
+      "Rasoio elettrico da uomo che segue i contorni del viso per un maggiore comfort: le testine flessibili a 360° seguono i contorni del viso mantenendo un contatto costante con la pelle, per una rasatura accurata e confortevole",
+      "Sistema Wet & Dry: scegli una rasatura pratica su pelle asciutta o rinfrescante su pelle bagnata con gel o schiuma, anche sotto la doccia; l'apertura con un solo tocco consente di risciacquare la testina facilmente sotto l’acqua"
+    ]
+  },
+  {
+    "asin": "B0CFY8H4ST",
+    "category": "rasoi-elettrici",
+    "title": "Philips Serie 5000 Rasoio elettrico da uomo - Wet & Dry, sistema rotante con tecnologia SkinIQ, lame SteelPrecision, rifinitore a scomparsa, supporto di ricarica, custodia morbida, carbone, S5887/13",
+    "brand": "PHILIPS",
+    "model": "S5887/13",
+    "image": "https://m.media-amazon.com/images/I/41CM5xtwZqL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 1856,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "Tecnologia SkinIQ per una rasatura precisa e confortevole: questo rasoio elettrico Philips rileva i movimenti e si adatta durante la rasatura per contribuire a ridurre l’attrito e migliorare il comfort della pelle, anche con una barba di 3 giorni",
+      "Taglia più peli a ogni passata³: le 45 lame autoaffilanti SteelPrecision eseguono fino a 90.000 azioni di taglio al minuto; progettate per durare nel tempo e supportate da una garanzia fino a 5 anni²",
+      "Rasoio elettrico da uomo progettato per la massima definizione: le testine di precisione sono dotate di canali che guidano i peli nella giusta posizione, per un taglio ottimale e un risultato uniforme",
+      "Si adatta alla densità della barba: il sensore PowerAdapt rileva la densità dei peli 250 volte al secondo e adatta automaticamente la potenza per una rasatura accurata e senza sforzo",
+      "Segue i contorni del viso per un maggiore comfort: le testine flessibili a 360° seguono i contorni del viso mantenendo un contatto costante con la pelle, per una rasatura accurata e confortevole"
+    ]
+  },
+  {
+    "asin": "B09WYQV4KN",
+    "category": "rasoi-elettrici",
+    "title": "CITHOT Rasoio Elettrico Barba Con 3D Testine Rotanti IPX7 Impermeabile Uomo Con Display LCD Rasatura a Secco o con Schiuma Precisione Senza Fili (Blu)",
+    "brand": "CITHOT",
+    "model": "RS8336",
+    "image": "https://m.media-amazon.com/images/I/51Vq7MC9AML._SL500_.jpg",
+    "price": {
+      "value": 31.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 2761,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "Display Intelligente - Il rasoio elettrico barba dotato di comodo schermo LED per visualizzare in modo molto intuitivo la percentuale di batteria durante l’utilizzo e la ricarica. Inoltre, il rasoio elettrico è dotato di icona di avviso batteria scarica, blocco tasto e promemoria di pulizia.",
+      "Rasatura Precisa & Confortevole -Il rasoio elettrico barba hanno 3 Gruppi di lame rotanti multidirezionali 3D con movimento flex & float che seguono senza difficoltà le forme del viso e del collo per una rasatura ravvicinata. Cura della tua pelle mentre ti radi in modo più efficiente. Design con doppio anello in grado di catturare più peli in una sola passata.",
+      "Rifinitore di Precisione - Ideale per delineare i contorni di barba, baffi e basette. Rifinitore con design a pop-up per un più pratico utilizzo. Il rasoio anche può essere utilizzato in combinazione con la schiuma o il gel per maggiore delicatezza sulla pell.",
+      "Ricarica Veloce - Grazie alla batteria durevole, il rasoio elettrico barba si ricarica completamente in 1.5-2h e consente un utilizzo senza fili prolungato fino a 90-120min.",
+      "Facile Pulizia & Manutenzione - Grazie al design impermeabile che consente di lavare il rasoio elettrico barba direttamente con l'acqua. L’icona avviso di lavaggio fa da promemoria quando vi sono troppi residui all'interno della testina."
+    ]
+  },
+  {
+    "asin": "B0CFY7R1GX",
+    "category": "rasoi-elettrici",
+    "title": "Rasoio elettrico Philips serie 5000 - Rasoio elettrico da uomo Wet & Dry in blu metallizzato con rifinitore di precisione e custodia da viaggio morbida (modello S5465/18)",
+    "brand": "PHILIPS",
+    "model": "S5465/18",
+    "image": "https://m.media-amazon.com/images/I/51r+R88w4-L._SL500_.jpg",
+    "price": {
+      "value": 81.28,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 2624,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "Dal marchio di rasoi elettrici #1¹: goditi una rasatura pulita e confortevole; Con 27 lame autoaffilanti e 55.000 azioni di taglio al minuto, taglia ogni pelo in modo efficace",
+      "Rasoio elettrico Philips per un comfort ottimale della pelle: le testine completamente flessibili ruotano di 360 gradi per seguire i contorni del viso per una rasatura precisa e confortevole",
+      "Puoi usarlo anche come regolabarba con un rifinitore a scatto per una perfetta rifinitura di baffi e basette",
+      "Puoi pulire facilmente il rasoio in un batter d'occhio: basta premere il pulsante One-Touch per aprire la testina del rasoio, risciacquare e riutilizzare",
+      "Rasoio elettrico da uomo impermeabile al 100% costruito per durare più a lungo: 1 ora di carica completa per 50 minuti di autonomia, 5 minuti di ricarica rapida che fornisce una batteria sufficiente per 1 rasatura completa e 2 anni di durata delle lame autoaffilanti in modo da poter godere della massima affidabilità ogni giorno"
+    ]
+  },
+  {
+    "asin": "B0DQWPZVY3",
+    "category": "rasoi-elettrici",
+    "title": "Braun Serie 5 Regolabarba Uomo, 5 Strumenti Styling, Bt5525, Grigio | Rasoio Elettrico Barba con Lama Ultra Affilata, 120 Min di Autonomia, Impermeabile, Selettore di Precisione con 40 Lunghezze",
+    "brand": "Braun",
+    "model": "7500435244947",
+    "image": "https://m.media-amazon.com/images/I/416o+cgLzDL._SL500_.jpg",
+    "price": {
+      "value": 49.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 1383,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "STILE AVANZATO E MASSIMA PRECISIONE: Il regolabarba uomo Braun Series 5 offre un controllo impeccabile dello stile a portata di mano",
+      "RISULTATI IN UNA SOLA PASSATA: la lama ultra affilata del rasoio elettrico barba ti aiuta a catturare anche i peli più ostinati e a regolare la tua barba in modo uniforme",
+      "MASSIMA PRECISIONE E 100% CONTROLLO: mantieni il pieno controllo ad ogni rifinitura grazie al blocco PrecisionLock e al selettore di precisione con 40 impostazioni di lunghezza a intervalli di 0,5 mm",
+      "ACCESSORI DI ALTA QUALITÀ: regola, rifinisce e rade con strumenti di styling progettati per ottenere linee perfette e rifiniture uniformi",
+      "COSTRUITO PER DURARE: tagliacapelli uomo 100% impermeabile con batteria Li-Ion di lunga durata e fino a 120 minuti di utilizzo senza fili"
+    ]
+  },
+  {
+    "asin": "B0FHQ5KSLW",
+    "category": "rasoi-elettrici",
+    "title": "Kensen Rasoio Elettrico Barba Wet & Dry Regolabarba Uomo 4D Rasoio Barba | 120 Min Utilizzo Rasoio A Lamina Senza Fili 100% Impermeabile Mini Rasoio Elettrico Portatile Ottimo per I Viaggi",
+    "brand": "kensen",
+    "model": "KTXD51-0QA",
+    "image": "https://m.media-amazon.com/images/I/41mgF6iKmfL._SL500_.jpg",
+    "price": {
+      "value": 44.37,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 1405,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "【Autonomia di 120 minuti】Solo 1,5 ore di ricarica rapida tramite USB-C garantiscono fino a 120 minuti di utilizzo senza fili – addio alle ricariche troppo frequenti. Il display LED intelligente segnala lo stato di carica e di pulizia. Incluso un panno lucidante di alta qualità per rimuovere le impronte e mantenere il rasoio elettrico uomo sempre come nuovo.",
+      "【Rasatura a secco e a umido & completamente impermeabile】Kensen regola barba elettrico uomo è 100% impermeabile, ideale per la rasatura sotto la doccia o con la schiuma da barba, offrendo un comfort superiore. Perfetto sia a casa che in viaggio. 💡 Suggerimento professionale: a causa della particolare struttura del rasoio a lamina, possono rimanere piccoli residui di peli dopo l’uso. Una pulizia regolare assicura prestazioni ottimali e prolunga la durata del dispositivo.",
+      "【Rasatura ad alta velocità senza trazione】Dotato di un motore ad alta velocità da 10.000 giri/min, Kensen regolabarba uomo rade facilmente sia la barba folta che quella sottile, riducendo al minimo la trazione e l’irritazione della pelle, per una rasatura più fluida e confortevole.Compatto ma potente, questo mini rasoio elettrico portatile combina la praticità di un rasoio da viaggio con le prestazioni di un rasoio a lamina professionale, ideale per un look pulito ogni volta.",
+      "【Innovazione a 4 lame flottanti】Kensen rasoio elettrico barba è dotato di quattro testine di taglio (barba lunga, corta, pettine e precisione). Il design avanzato si adatta perfettamente ai contorni del viso, raddoppia l’efficienza di rasatura e riduce il numero di passaggi, offrendo un’esperienza di rasatura più rapida, profonda e delicata.",
+      "【Ideale per viaggi e regalo uomo】Dal design elegante e moderno, Kensen rasoio barba elettrico è pensato per uomini dinamici: perfetto per ritocchi rapidi in ufficio o in viaggio. Dispone di blocco da viaggio integrato – tenendo premuto il pulsante di accensione per 3 secondi si evita l’attivazione accidentale. Foil Shaver è confezionato in un’elegante scatola regalo a incisione laser, è una scelta raffinata e pratica per ogni occasione."
+    ]
+  },
+  {
+    "asin": "B0DQVFFXN2",
+    "category": "rasoi-elettrici",
+    "title": "Braun Serie 3 Rasoio Elettrico Barba Proskin, 3040s Nero e Blu Notte | Regolabarba Uomo Impermeabile, Ricaricabile, Rifinitore di Precisione, Accessori Inclusi, Idea Regalo",
+    "brand": "Braun",
+    "model": "3040s",
+    "image": "https://m.media-amazon.com/images/I/412N5ADZnGL._SL500_.jpg",
+    "price": {
+      "value": 65.69,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 3744,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "3 elementi di rasatura sensibili alla pressione per efficienza e comfort sulla pelle",
+      "Lo speciale sistema Micro Comb cattura più peli a ogni passata (rispetto a Braun Series 3; testato su barbe di 3 giorni)",
+      "2 batterie ricaricabili Ni-MH a lunga durata",
+      "Rasoio elettrico Wet&Dry per l’utilizzo sotto l’acqua, con schiuma o gel; impermeabile fino a 5 metri",
+      "Rasoio elettrico senza fili di lunga durata; progettato e prodotto in Germania da Braun"
+    ]
+  },
+  {
+    "asin": "B0CBK995CW",
+    "category": "rasoi-elettrici",
+    "title": "King C. Gillette Rasoio Elettrico Barba Pro, Regolabarba Uomo, Selettore di Precisione, Cura Barba Uomo, 40 Impostazioni di Lunghezza, Lame Rasoio Affilate, Pettini Regolatori, Testine Lavabili",
+    "brand": "King C. Gillette",
+    "model": "8700216108805",
+    "image": "https://m.media-amazon.com/images/I/516LCswpUkL._SL500_.jpg",
+    "price": {
+      "value": 34.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:07.904Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 282,
+      "checkedAt": "2026-12-30T11:53:07.904Z"
+    },
+    "features": [
+      "Regolabarba uomo PRO King C. Gillette con selettore di precisione dotato di 40 impostazioni di lunghezza",
+      "Lame affilate di lunga durata",
+      "80 minuti di rasatura con una ricarica completa",
+      "Pulizia facile sotto l’acqua, completamente lavabile",
+      "1 rasoio elettrico barba uomo, 2 pettini regolatori di lunghezza, 1 pennello per realizzare lo stile che desideri"
+    ]
+  },
+  {
+    "asin": "B07FKHDH1Y",
+    "category": "rasoi-elettrici",
+    "title": "Philips Shaver Serie 9000 Prestige",
+    "brand": "Philips",
+    "rating": {
+      "average": 4.6,
+      "count": 1909,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41vz2t2iZDL._SL500_.jpg",
+    "features": [
+      "Lame NanoTech Dual Precision: 72 lame autoaffilanti rafforzate con nanoparticelle per durare a lungo",
+      "Sistema di sospensioni ad elevato controllo: previene lo stiramento della pelle e il fastidio",
+      "Motore digitale top-spin: motore avanzato che assicura massima efficienza",
+      "La batteria agli ioni di litio si carica in 3 ore (QuickCharge: 18 min) e dura fino a 60 min",
+      "Contiene: rasoio elettrico Philips Series 9000 Wet & Dry, styler barba, custodia elegante, pad di ricarica wireless Qi, cavo per la ricarica e un manuale utente"
     ]
   }
 ]

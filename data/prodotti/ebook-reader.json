@@ -1,38 +1,5 @@
 [
   {
-    "asin": "B0CFPWLGF2",
-    "category": "ebook-reader",
-    "title": "Amazon Kindle Paperwhite 16GB (modello 2024)",
-    "brand": "Amazon",
-    "rating": {
-      "average": 4.7,
-      "count": 26257,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41DHiH6l0rL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Velocità",
-        "Rapporto qualità-prezzo",
-        "Durata batteria",
-        "Praticità"
-      ],
-      "mixed": [
-        "Prestazioni"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Kindle Paperwhite: schermo Paperwhite da 7\" con contrasto elevato e cambi di pagina rapidi.",
-      "Ideale per i viaggi: il design ultrasottile e lo schermo antiriflesso più grande, assicurano una facile lettura in qualsiasi momento e ovunque.",
-      "Immergiti nella lettura: sul tuo Kindle non avrai distrazioni da social media, notifiche o altre app.",
-      "Autonomia della batteria anche per romanzi più lunghi: una singola ricarica con il caricabatterie USB-C dura fino a 12 settimane.",
-      "Leggi con qualsiasi condizione di luce: regola la tonalità del colore dello schermo, da bianco ad ambra, per leggere comodamente sia al buio che in piena luce solare."
-    ]
-  },
-  {
     "asin": "B0CZXYV8GT",
     "category": "ebook-reader",
     "title": "Kobo Clara BW / eReader / Display antiriflesso HD in bianco e nero E",
@@ -121,76 +88,6 @@
         "value": 299.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B0CZXX465Z",
-    "category": "ebook-reader",
-    "title": "Kobo Libra Colour / eReader / Display antiriflesso a colori E Ink",
-    "brand": "Kobo",
-    "rating": {
-      "average": 4.6,
-      "count": 2612,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41v9A7EkAPL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Praticità",
-        "Estetica",
-        "Comfort"
-      ],
-      "mixed": [
-        "Schermo",
-        "Leggibilità",
-        "Rapporto qualità-prezzo"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "7\" E Ink Kaleido 3 color anti-glare display",
-      "Annota i tuoi eBook e prendi appunti pieni di colori grazie alla compatibilità con Kobo Stylus 2* (*Kobo Stylus 2 venduta separatamente, non inclusa.)",
-      "ComfortLight PRO con cui regolare la luminosità e la temperatura del colore per ridurre la luce blu",
-      "Design ergonomico con pratici pulsanti per voltare pagina",
-      "Ottieni parti di ricambio e guide per la riparazione fai da te per contribuire a prolungare la durata del dispositivo"
-    ]
-  },
-  {
-    "asin": "B0G4SHH6YH",
-    "category": "ebook-reader",
-    "title": "Amazon Kindle da 16 GB (ultimo modello)",
-    "brand": "Amazon",
-    "rating": {
-      "average": 4.6,
-      "count": 787,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31bAzAGEAAL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Leggerezza",
-        "Dimensioni",
-        "Praticità",
-        "Estetica"
-      ],
-      "mixed": [
-        "Rapporto qualità-prezzo",
-        "Colore",
-        "Durata batteria"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Il tuo Kindle, riprogettato: ora più sottile, leggero e veloce. Colore uniforme fino ai bordi e un elegante schermo frontale nitido, da 6”. I libri si aprono il 30% più velocemente rispetto al Kindle precedente.",
-      "Fino a 6 settimane con una singola ricarica: lo schermo consuma energia solo quando giri pagina o usi la luce frontale.",
-      "Non affatica gli occhi: leggi comodamente alla luce diretta del sole o di notte, grazie allo schermo antiriflesso, ad alto contrasto e con luminosità regolabile.",
-      "Progettato per durare, con batteria sostituibile: quando sarà il momento, ti basterà aprire il pannello posteriore per sostituire rapidamente la batteria. Riposiziona il pannello e continua a leggere.",
-      "Una pausa dai social: niente notifiche, e-mail o social media. Solo tu e un libro in cui perderti."
     ]
   },
   {
@@ -316,6 +213,109 @@
         "value": 299.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0CFPWLGF2",
+    "category": "ebook-reader",
+    "title": "Amazon Kindle Paperwhite 16GB (modello 2024)",
+    "brand": "Amazon",
+    "rating": {
+      "average": 4.7,
+      "count": 26257,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41DHiH6l0rL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Velocità",
+        "Rapporto qualità-prezzo",
+        "Durata batteria",
+        "Praticità"
+      ],
+      "mixed": [
+        "Prestazioni"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Kindle Paperwhite: schermo Paperwhite da 7\" con contrasto elevato e cambi di pagina rapidi.",
+      "Ideale per i viaggi: il design ultrasottile e lo schermo antiriflesso più grande, assicurano una facile lettura in qualsiasi momento e ovunque.",
+      "Immergiti nella lettura: sul tuo Kindle non avrai distrazioni da social media, notifiche o altre app.",
+      "Autonomia della batteria anche per romanzi più lunghi: una singola ricarica con il caricabatterie USB-C dura fino a 12 settimane.",
+      "Leggi con qualsiasi condizione di luce: regola la tonalità del colore dello schermo, da bianco ad ambra, per leggere comodamente sia al buio che in piena luce solare."
+    ]
+  },
+  {
+    "asin": "B0CZXX465Z",
+    "category": "ebook-reader",
+    "title": "Kobo Libra Colour / eReader / Display antiriflesso a colori E Ink",
+    "brand": "Kobo",
+    "rating": {
+      "average": 4.6,
+      "count": 2612,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41v9A7EkAPL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Praticità",
+        "Estetica",
+        "Comfort"
+      ],
+      "mixed": [
+        "Schermo",
+        "Leggibilità",
+        "Rapporto qualità-prezzo"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "7\" E Ink Kaleido 3 color anti-glare display",
+      "Annota i tuoi eBook e prendi appunti pieni di colori grazie alla compatibilità con Kobo Stylus 2* (*Kobo Stylus 2 venduta separatamente, non inclusa.)",
+      "ComfortLight PRO con cui regolare la luminosità e la temperatura del colore per ridurre la luce blu",
+      "Design ergonomico con pratici pulsanti per voltare pagina",
+      "Ottieni parti di ricambio e guide per la riparazione fai da te per contribuire a prolungare la durata del dispositivo"
+    ]
+  },
+  {
+    "asin": "B0G4SHH6YH",
+    "category": "ebook-reader",
+    "title": "Amazon Kindle da 16 GB (ultimo modello)",
+    "brand": "Amazon",
+    "rating": {
+      "average": 4.6,
+      "count": 787,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31bAzAGEAAL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Leggerezza",
+        "Dimensioni",
+        "Praticità",
+        "Estetica"
+      ],
+      "mixed": [
+        "Rapporto qualità-prezzo",
+        "Colore",
+        "Durata batteria"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Il tuo Kindle, riprogettato: ora più sottile, leggero e veloce. Colore uniforme fino ai bordi e un elegante schermo frontale nitido, da 6”. I libri si aprono il 30% più velocemente rispetto al Kindle precedente.",
+      "Fino a 6 settimane con una singola ricarica: lo schermo consuma energia solo quando giri pagina o usi la luce frontale.",
+      "Non affatica gli occhi: leggi comodamente alla luce diretta del sole o di notte, grazie allo schermo antiriflesso, ad alto contrasto e con luminosità regolabile.",
+      "Progettato per durare, con batteria sostituibile: quando sarà il momento, ti basterà aprire il pannello posteriore per sostituire rapidamente la batteria. Riposiziona il pannello e continua a leggere.",
+      "Una pausa dai social: niente notifiche, e-mail o social media. Solo tu e un libro in cui perderti."
     ]
   }
 ]

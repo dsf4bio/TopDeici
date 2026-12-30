@@ -47,7 +47,7 @@
   {
     "asin": "B01MYLF6DR",
     "category": "tostapane",
-    "title": "Smeg, Tostapane 2x4 TSF02WHEU, 2 Scomparti per 4 fette",
+    "title": "Smeg, Tostapane 2x4 TSF02WHEU, 2 Scomparti per 4 fette, 6 Livelli di Doratura, Funzione Riscaldamento, Scongelamento e Bagel, Espulsione Automatica del Pane, Cassetto Raccoglibriciole, 1500W, Bianco",
     "brand": "Smeg",
     "rating": {
       "average": 4.7,
@@ -78,7 +78,7 @@
     "price": {
       "value": 205.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
       "source": "api"
     },
     "priceHistory": [
@@ -86,25 +86,14 @@
         "value": 205.6,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B07GCQ39KR",
-    "category": "tostapane",
-    "title": "Tefal Express TT410D 2fetta/e 850W Nero, Acciaio inossidabile tostapane",
-    "brand": "Tefal",
-    "rating": {
-      "average": 4.6,
-      "count": 1052,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31Jh-LNhZRL._SL500_.jpg",
-    "features": [
-      "Vassoio raccogli briciole rimovibile",
-      "Materiale della cassa: acciaio inox",
-      "Tipo di controllo: pulsanti"
-    ]
+    ],
+    "model": "TSF02WHEU",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 50567,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    }
   },
   {
     "asin": "B0CF2RV4MS",
@@ -145,12 +134,12 @@
   {
     "asin": "B09PRNLKZ8",
     "category": "tostapane",
-    "title": "Steinborg Tostapane a Fessura Lunga XXL 4 Fette",
+    "title": "Steinborg Tostapane a Fessura Lunga XXL 4 Fette | Display Digitale Con Conto Alla Rovescia | Tasti Illuminati | 1630 Watt | Inserto per Panino | Funzione Automatica",
     "brand": "Steinborg",
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
       "source": "api"
     },
     "rating": {
@@ -172,7 +161,14 @@
         "value": 49.9,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "2080",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 250536,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    }
   },
   {
     "asin": "B01D0HZALI",
@@ -344,6 +340,453 @@
         "value": 41.54,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B00L5G12DW",
+    "category": "tostapane",
+    "title": "Smeg, Tostapane 2x2 TSF01CREU, 2 Scomparti da 36mm, 6 Livelli di Doratura, Funzione Riscaldamento, Scongelamento e Bagel, Espulsione Automatica del Pane, Cassetto Raccoglibriciole, 950W, Crema",
+    "brand": "Smeg",
+    "model": "TSF01CREU",
+    "image": "https://m.media-amazon.com/images/I/31-Ra47qA2L._SL500_.jpg",
+    "price": {
+      "value": 162,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 7225,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "TOSTAPANE 2X2: Con 2 scomparti da 36 mm per tostare fino a 2 fette di pane a tuo piacimento",
+      "PROGRAMMI PREIMPOSTATI: Funzione riscaldamento per scaldare toast o fette di pane o per continuare la tostatura, scongelamento per scongelare il pane che si desidera tostare immediatamente, bagel per brunire solo un lato del pane senza tostare l’altro",
+      "AMPI SCOMPARTI: La centratura automatica delle fette di pane all’interno degli ampi scomparti permette una doratura perfettamente omogenea",
+      "ESPULSIONE AUTOMATICA: Terminato il tempo selezionato per la tostatura, le fette vengono espulse in modo automatico per poterle estrarre in tutta sicurezza",
+      "PERFORMANCE E STILE: Con il suo mix di tecnologia e di stile un po’ retro, il tostapane Smeg rende ogni momento in cucina più speciale"
+    ]
+  },
+  {
+    "asin": "B00J2IS9U4",
+    "category": "tostapane",
+    "title": "Griglia scaldapane IKTBW21 Kitchen Aid - accessorio opzionale per tostapane Kitchen Aid",
+    "brand": "KitchenAid",
+    "model": "5KTBW22",
+    "image": "https://m.media-amazon.com/images/I/31+3nLTUoUL._SL500_.jpg",
+    "price": {
+      "value": 35.88,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 186328,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "Scalda panini senza forno: si applica al tostapane KitchenAid per riscaldare panini, fette di baguette e altri prodotti da forno con il calore del tostapane",
+      "Compatibile con tostapane KitchenAid 2 e 4 scomparti: funziona con i modelli 5KMT2204E, 5KMT221E, 5KMT4205E e 5KMT421E",
+      "Mantieni i panini caldi fino al servizio: conserva la temperatura dei panini già riscaldati, pronti da servire in tavola al momento giusto",
+      "Manico termoisolato per sicurezza: il manico isolato permette di afferrare e rimuovere l'accessorio in sicurezza anche quando è completamente riscaldato",
+      "Struttura in acciaio inossidabile: materiale resistente alle alte temperature, durevole e facile da pulire con un semplice panno dopo l'uso"
+    ]
+  },
+  {
+    "asin": "B0HFLTZYYQ",
+    "category": "tostapane",
+    "title": "Disney Dash Ariel Storybook - Tostapane per bambini, formaggio per griglia e colazione per bambini, motivo: Sirenetta Disney Princess, cucina, impilabile, regalo principessa, da collezione",
+    "brand": "DASH",
+    "model": "DSB10003",
+    "image": "https://m.media-amazon.com/images/I/419rD2ztOzL._SL500_.jpg",
+    "price": {
+      "value": 81.09,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "Onde con il cibo: questo tostapane a forma di libro delle fate fa panini caldi e caldi con Disney Arielle di The Little Mermaid per i pasti che tutta la famiglia adoreranno",
+      "Costruisci la tua libreria di libri delle fiabe: il design pronto all'uso si assembla con qualsiasi creatore di fiabe Disney, in modo da poter collezionare i tuoi personaggi preferiti e creare una libreria delle fiabe direttamente sul tuo bancone",
+      "Panini su un piatto: collegalo e la spia di controllo ti indicherà quando iniziare a cucinare. Le doppie superfici si riscaldano uniformemente, i panini si tostano in pochi minuti e i panni antiaderenti in ceramica CleanCoating sono veloci da pulire",
+      "Divertimento per le mani piccole: con configurazione in un solo passaggio e blocco sicuro, è un modo divertente e accessibile per cucinare insieme; perfetto per i bambini che imparano la loro strada verso la cucina, sotto la supervisione di un adulto",
+      "Un regalo che vale la pena: un incantevole regalo da cucina Disney per i fan delle sirene, compleanni e vacanze. Stampa ricette dolci e salate, dal formaggio alla griglia e ai toast francesi, con guida di ricette (lingua italiana non garantita)"
+    ]
+  },
+  {
+    "asin": "B0F24W127D",
+    "category": "tostapane",
+    "title": "NUENSS-ROR Borsa da trasporto per tostapane Bella 2 Slice Slim con foglio | Borsa portatile da viaggio per tostapane Bella, impermeabile e resistente al calore, per 2 fette di pane",
+    "brand": "NUENSS-ROR",
+    "model": "2 Slice Slim Toaster Bag",
+    "image": "https://m.media-amazon.com/images/I/41pr8AXywFL._SL500_.jpg",
+    "price": {
+      "value": 42.11,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "Modelli di tostapane compatibili: la borsa per il trasporto di tostapane sottile a 2 fette su misura per Bella 2 Slice Slim Toaster (modello: 35165-063A/35117/35164-063A/35163-063A) e altri modelli di tostapane a 2 fette. Misura 39,9 cm (L), 10,4 cm (W) e 19,8 cm (H).",
+      "Difesa a doppio strato: esterno in nylon 1680D resistente + fodera interna in alluminio di alta qualità, impermeabile, resistente al calore, antipolvere, antigraffio, antistatico, borsa per il trasporto del tostapane per prolungare la durata del tostapane.",
+      "Design eccezionale: la nostra borsa per tostapane è dotata di robusti manici in nylon 620D per un facile trasporto, e include una comoda tasca separata con cerniera per riporre accessori, come cavo di alimentazione, spazzola per la pulizia e piccola clip. (Tostapane non incluso e venduto separatamente!!! ).",
+      "Pulito in pochi secondi: è costruito con fodera interna in alluminio facile da pulire per rendere la pulizia questa borsa da viaggio Bella 2 fette sottile tostapane un gioco da ragazzi, qualsiasi liquido casuale/grasso e sporco schizzi si pulisce facilmente con un panno umido.",
+      "Borsa portatile per tostapane: il modo più efficiente per portare il tuo tostapane Bella 2 slice in viaggio o per riporlo a casa. La sua leggerezza ti dà la libertà di mostrare le tue abilità culinarie durante viaggi in camper, escursioni, feste sul portellone posteriore, campeggio, picnic e altri eventi."
+    ]
+  },
+  {
+    "asin": "B07CZJ3N4S",
+    "category": "tostapane",
+    "title": "Russell Hobbs Texture Plus 22591-70, Bollitore In Plastica Di Alta Qualità, 1,7 Litri, 2400 W, Nero & 22601-56 Tostapane, 850 W, Strato Esterno In Plastica, 2 Scomparti, Nero",
+    "brand": "Russell Hobbs",
+    "model": "22591-70",
+    "image": "https://m.media-amazon.com/images/I/31gbPmeBsOL._SL500_.jpg",
+    "price": {
+      "value": 56.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 153667,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "Product 1: Finiture in plastica nera di alta qualità, dettagli lucidi e in acciaio inox",
+      "Product 1: Indicazione del livello di acqua per 1/2/3 tazze",
+      "Product 1: Porta ad ebollizione 1 tazza di acqua in 50 secondi",
+      "Product 1: Risparmia fino al 70% di energia",
+      "Product 2: Funzioni per scongelare, riscaldare e annullare la tostatura con indicatori luminosi"
+    ]
+  },
+  {
+    "asin": "B07TWNFCC8",
+    "category": "tostapane",
+    "title": "De'Longhi CTLAP2203.BK Tostapane con Pinze, Controllo Progressivo del Grado di Tostatura, Indicatori Luminosi, Cassetto Raccoglibriciole, Piedini Antiscivolo, Potenza 550 Watt, Plastica, Nero",
+    "brand": "De'Longhi",
+    "model": "CTLAP2203.BK",
+    "image": "https://m.media-amazon.com/images/I/31xdfIguRLL._SL500_.jpg",
+    "price": {
+      "value": 33.64,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 631,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "OTTIMO PER OGNI UTILIZZO: Il tostapane 2 fette con pinze De’Longhi preparerà in pochi minuti sandwich e toast farciti con diversi tipi di pane; Godetevi a casa una deliziosa colazione con toast, pane tagliato, fette di sandwich, waffle e molto altro ancora; Ottimo anche come scalda panini e scalda brioches",
+      "DESIGN ELEGANTE: design elegante, resistente e anti impronta; Le sue finiture si adatteranno alla vostra cucina; La base del tostapane è dotato di piedini antiscivolo, per garantire una ottima stabilità; Compatto e salvaspazio; Struttura robusta e affidabile; Puo’ essere posizionato in ogni angolo della cucina senza ingombrare",
+      "3 FUNZIONI: il tostapane possiede tre funzioni diverse dotate di indicatore luminoso; Cancella: il processo di tostatura di arresta e interrompe la cottura in ogni istante; Riscalda: per scaldare toast già fatti; Scongela: per tostare il pane congelato senza bruciarlo; Dotato di leva di espulsione manuale, spia pronto all’uso e spia di accensione",
+      "6 GRADAZIONI DI TOSTATURA: il tostapane è dotato di controllo elettronico progressivo del grado di tostatura; Potete scegliere fra 6 diverse gradazioni di tostatura, che si adattano a tutte le vostre necessità e tipi di pane; Selezionate la gradazione di tostatura in ogni momento; Una doratura ottimale su entrambi i lati",
+      "SISTEMA DI PINZE ESTRAIBILI: il tostapane possiede 2 pratiche pinze estraibili, per semplificare la manipolazione e l’estrazione del pane una volta terminata la tostatura o per tostare omogeneamente il pancarrè"
+    ]
+  },
+  {
+    "asin": "B0DQLJVQQ1",
+    "category": "tostapane",
+    "title": "Imetec GranToast – Tostapane 2 fette XL con pinze | Pinze apribili per toast farciti | 7 livelli doratura | Display LED | Griglia scalda brioche | Timer digitale",
+    "brand": "Imetec",
+    "model": "7505",
+    "image": "https://m.media-amazon.com/images/I/417bImrTkbL._SL500_.jpg",
+    "price": {
+      "value": 52.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 1118,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "TOAST EXTRA FARCITI SENZA SFORZI: Le fessure extra-large e le pinze apribili ti permettono di preparare toast extra-farciti senza schiacciarli, per un risultato sempre croccante e gustoso.",
+      "TOAST CROCCANTI E DORATI: Scegli tra 7 livelli di doratura per personalizzare la tostatura di ogni fetta, dal pane più sottile alle fette di pane in cassetta più spesse.",
+      "RISCALDA TUTTO CIÒ CHE VUOI: Non solo toast! Scalda brioches, focacce e pizzette in pochi istanti, senza accendere il forno.",
+      "PULIZIA RAPIDA E SENZA FATICA: Le pinze in acciaio inox con fondo chiuso raccolgono il formaggio e insieme al cassetto raccoglibriciole, rendono la pulizia un gioco da ragazzi.",
+      "DESIGN MODERNO E FUNZIONALE: Un tostapane che unisce estetica e praticità, perfetto per ogni cucina."
+    ]
+  },
+  {
+    "asin": "B007HMTKU0",
+    "category": "tostapane",
+    "title": "SEVERIN Tostapane 4 Fette Fessure Lunghe, 1400W, Acciaio Inox - AT 2509 | Tostatura Uniforme (4 Fette). Funzione Scongelamento, Griglia Scaldapanini e Vassoio Raccoglibriciole, 39,7 x 15,7 x 18,5 cm",
+    "brand": "Severin",
+    "model": "AT 2509",
+    "image": "https://m.media-amazon.com/images/I/41BJnDHBSHL._SL500_.jpg",
+    "price": {
+      "value": 41.56,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 6194,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "TOSTATURA UNIFORME: i 2 ampi vani di tostatura a fessura lunga permettono di tostare contemporaneamente fino a 4 fette di pane; il dispositivo di centratura automatico posiziona il pane per una doratura uniforme su entrambi i lati",
+      "GRIGLIA SCALDAPANINI INTEGRATA: include un accessorio griglia scaldapanini integrato che si solleva sopra le fessure; adatto per scaldare o rendere croccanti panini, brioche, croissant o altri prodotti da forno che non entrano negli slot",
+      "FUNZIONI SCONGELAMENTO E RISCALDAMENTO: dotato di tasti funzione separati (con spia luminosa) per diverse esigenze; la funzione scongelamento tosta il pane congelato, mentre la funzione riscaldamento scalda il pane già tostato senza dorarlo ulteriormente",
+      "CORPO TERMOISOLANTE E SICUREZZA: il corpo a doppia parete in acciaio inossidabile è termoisolante e riduce il calore sulla superficie esterna; il tasto di arresto separato (con spia) permette di interrompere la cottura in qualsiasi momento",
+      "PULIZIA FACILE E VASSOIO RACCOGLIBRICIOLE: la manutenzione è semplice grazie al pratico vassoio raccoglibriciole estraibile, che raccoglie i residui della tostatura; il corpo in acciaio inox si pulisce facilmente con un panno umido"
+    ]
+  },
+  {
+    "asin": "B01N9XBDTI",
+    "category": "tostapane",
+    "title": "Philips Daily Collection Tostapane 2 Fette, 8 Impostazioni, 830W, Nero | Toaster con scalda brioche integrato, funzione scongelamento, leva di sollevamento, spegnimento automatico (HD2581/90)",
+    "brand": "PHILIPS",
+    "model": "HD2581/90",
+    "image": "https://m.media-amazon.com/images/I/31W3MqCMQgL._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 1568,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "TOAST CROCCANTI E DORATI: Tostapane Philips Daily Collection per pane perfettamente tostato ogni giorno - 2 fessure per fette spesse o sottili per risultati perfetti con qualsiasi formato di pane",
+      "IMPOSTAZIONI PER TUTTI I GUSTI: 8 impostazioni per tutte le esigenze",
+      "TOAST CALDI IN POCHI SECONDI: Con la funzione di riscaldamento il pane è pronto in un attimo - La funzione di scongelamento consente di tostare il pane congelato in un'unica operazione",
+      "UTILIZZO SICURO: il pulsante di arresto interrompe la tostatura in qualsiasi momento e lo spegnimento automatico protegge dai cortocircuiti",
+      "FACILE DA PULIRE: il vassoio raccoglibriciole rimovibile si svuota e si pulisce facilmente - Il coperchio antipolvere mantiene le fessure pulite tra un utilizzo e l'altro"
+    ]
+  },
+  {
+    "asin": "B0DBM4K5V9",
+    "category": "tostapane",
+    "title": "Ariete 155 Tostapane Positano, 810W, 2 fette, 6 livelli di doratura, Vassoio raccogli briciole, Funzione defrost, Espulsione automatica, Con pinze, Bianco e Giallo",
+    "brand": "Ariete",
+    "model": "Ariete__00C01551PAR",
+    "image": "https://m.media-amazon.com/images/I/51CKj19A0yL._SL500_.jpg",
+    "price": {
+      "value": 38.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 2592,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "Stile mediterraneo: ispirati ai colori di Capri e Positano con finiture curate e raffinate;",
+      "6 livelli di doratura: potrai scegliere il livello di tostatura del pane che più ti piace, semplicemente regolando l’apposita manopola; in pochi attimi avrai fette di pane tostate e dorate al punto giusto;",
+      "2 fette contemporaneamente: il Tostapane Capri ha 2 slot per il pane per dorare in modo indipendente le fette di pane nei 6 livelli di tostatura;",
+      "Vassoio raccogli briciole: il vassoio rimovibile assicura una facile pulizia e il vano raccoglicavo inferiore permette di riporlo in spazi ridotti;",
+      "Espulsione automatica: una volta raggiunto il grado di tostatura impostato, la fetta di pane viene automaticamente espulsa dal tostapane e sarà pronta per preparare il tuo toast preferito;"
+    ]
+  },
+  {
+    "asin": "B06XH2VYJ4",
+    "category": "tostapane",
+    "title": "Ariete Tostapane Vintage 4 Fette 156, Tostiera con 6 Livelli di Tostatura, Espulsione Automatica, Funzione Defrost, Vassoio Raccoglibriciole Estraibile, Corpo in Acciaio Inox, 1600W, Verde",
+    "brand": "Ariete",
+    "model": "156",
+    "image": "https://m.media-amazon.com/images/I/41mi1ajeiJL._SL500_.jpg",
+    "price": {
+      "value": 55.43,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 1893,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "6 GRADI DI TOSTATURA: potrai scegliere il livello di tostatura del pane che più ti piace, semplicemente regolando l’apposita manopola; in pochi attimi avrai fette di pane tostate e dorate al punto giusto",
+      "4 FETTE CONTEMPORANEAMENTE: il Tostapane elettrico Vintage ha 4 slot per il pane con comandi separati a coppia per dorare in modo indipendente le fette di pane nei 6 livelli di tostatura",
+      "VASSOIO RACCOGLI BRICIOLE: il vassoio rimovibile assicura una facile pulizia e il vano raccoglicavo inferiore permette di riporlo in spazi ridotti",
+      "ESPULSIONE AUTOMATICA: una volta raggiunto il grado di tostatura impostato, la fetta di pane viene automaticamente espulsa dal tostapane e sarà pronta per preparare il tuo toast preferito",
+      "LINEA VINTAGE ARIETE: con questo tosta pane Ariete Vintage porta nella tua cucina un tocco di stile retrò, grazie alle linee morbide, ai colori delicati e alle finiture preziose"
+    ]
+  },
+  {
+    "asin": "B0CF2QKJXW",
+    "category": "tostapane",
+    "title": "Bosch TAT3M123 Tostapane Compatto, 950 Watt, Spegnimento Automatico, Rosso | Tostapane Compatto, Tostatura Uniforme, Espulsione Automatica, Vassoio RaccogliBriciole, Funzione Scongelamento Riscaldamento",
+    "brand": "Bosch",
+    "model": "TAT3M123",
+    "image": "https://m.media-amazon.com/images/I/3194JOpT9XL._SL500_.jpg",
+    "price": {
+      "value": 29.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 13591,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "Design senza tempo: aggiungi un tocco di design alla tua cucina e assicurati un utilizzo duraturo con il tostapane compatto MyMoment di Bosch, dal design satinato e con finiture lucide",
+      "Funzione Defrost e riscaldamento: con le impostazioni di scongelamento e riscaldamento otterrai sempre pane e dolci caldi come appena sfornati, per iniziare bene la giornata con una buona colazione",
+      "Evita di scottarti: grazie al sistema di sollevamento High Lift, il pane viene sollevato talmente in alto che sarà impossibile scottarti",
+      "La pulizia non è mai stata così facile: grazie alla sua posizione frontale, il vassoio raccoglibriciole può essere estratto facilmente e la pulizia diventa semplice e veloce",
+      "Include: 1 x Bosch TAT3M123 Tostapane Compatto MyMoment, 7 Gradi di Tostatura, Funzione Defrost, Griglia Scaldapane, Sistema High Lift, Vassoio Raccoglibriciole e Spegnimento Automatico"
+    ]
+  },
+  {
+    "asin": "B0CGVCPB5N",
+    "category": "tostapane",
+    "title": "Tognana Iridea, Tostapane con doppia pinza e raccoglibriciole, verde salvia",
+    "brand": "Tognana",
+    "model": "D2DTN01IRVEA",
+    "image": "https://m.media-amazon.com/images/I/31MRWlKZgFL._SL500_.jpg",
+    "price": {
+      "value": 29.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 12797,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "Corpo in materiale plastico cool-touch",
+      "7 livelli di doratura",
+      "4 funzioni: cottura, scongelamento, riscaldamento e spegnimento automatico",
+      "Vassoio raccoglibriciole",
+      "Pinze in acciaio inox"
+    ]
+  },
+  {
+    "asin": "B01J5FFW9Y",
+    "category": "tostapane",
+    "title": "Philips Viva Collection Tostapane 2 Fette, 7 Impostazioni, 950W, Inox/Nero | Toaster con griglia scaldapanini, alloggiamenti ampi, scongelamento e vassoio raccoglibriciole rimovibile (HD2637/90)",
+    "brand": "PHILIPS",
+    "model": "HD2637/90",
+    "image": "https://m.media-amazon.com/images/I/31lhopWsTmL._SL500_.jpg",
+    "price": {
+      "value": 53.01,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 1568,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "TOAST CROCCANTI E DORATI: il Tostapane Philips Viva Collection offre risultati perfetti con fette sottili, spesse o tagliate a mano - Alloggiamenti più ampi del 10%*",
+      "FACILE DA CONTROLLARE: 7 impostazioni di doratura per tostare il pane proprio come piace a te",
+      "TOAST CALDI IN POCHI SECONDI: Con la funzione di riscaldamento il pane è pronto in un attimo - La funzione di scongelamento consente di tostare il pane congelato in un'unica operazione",
+      "EXTRA SICURO: la funzione di spegnimento automatico protegge il dispositivo da eventuali cortocircuiti",
+      "FACILE DA PULIRE: il vassoio raccoglibriciole rimovibile si svuota e si pulisce facilmente - Il coperchio antipolvere mantiene le fessure pulite tra un utilizzo e l'altro"
+    ]
+  },
+  {
+    "asin": "B0GS9ZMT17",
+    "category": "tostapane",
+    "title": "Fab by Kitchen in the Box Tostapane in Acciaio Inox 800W con Funzione Scongelamento, Regolazione Della Temperatura a 7 Livelli, Vassoio Raccogli Briciole Rimovibile, 2 Ampie Fessure（Nero）",
+    "brand": "Kitchen in the box",
+    "model": "TA01",
+    "image": "https://m.media-amazon.com/images/I/41SrxbREEHL._SL500_.jpg",
+    "price": {
+      "value": 33.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "salesRank": 5009,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "Materiale in acciaio inox: Realizzato in acciaio inox di alta qualità, questo tostapane è resistente all'usura quotidiana e garantisce una lunga durata, la struttura metallica è stabile e sicura, donando alla cucina un tocco moderno ed elegante",
+      "Design compatto: Tostapane dalle dimensioni compatto (28,5×18,4 ×17,6 cm) per risparmiare spazio sul piano di lavoro, dotato di portacavo integrato nella base per riporre il cavo in modo ordinato e mantenere la cucina pulita e organizzata",
+      "7 livelli di tostatura regolabili: Questo tostapane con 7 livelli di tostatura consente un controllo preciso della doratura, puoi scegliere liberamente in base alle tue preferenze, dalla leggera croccantezza alla tostatura più intensa e aromatica, soddisfacendo facilmente ogni esigenza di gusto",
+      "800W di potenza: Il tostapane da 800W si riscalda rapidamente e tosta in modo efficiente, per una colazione veloce,il funzionamento è semplice: inserisci il pane, seleziona il livello, premi il leva e il tostapane completa automaticamente la tostatura",
+      "Pulizia facile e veloce: Vassoio raccoglibriciole rimovibile sul retro: basta estrarlo e svuotarlo per rimuovere i residui in un attimo,superficie liscia che non trattiene lo sporco: si pulisce con un semplice colpo di panno, rendendo la manutenzione quotidiana semplice e senza fatica"
+    ]
+  },
+  {
+    "asin": "B01B0YRRLY",
+    "category": "tostapane",
+    "title": "Russell Hobbs Tostapane Textures+ 2 Fette, Fessure Extra-Larghe, 22601-56 | Per pane spesso, pinza inclusa, 6 doratura regolabile, scongelamento, riscaldamento e griglia scaldapanini",
+    "brand": "Russell Hobbs",
+    "model": "22601-56",
+    "image": "https://m.media-amazon.com/images/I/31vUexpnnSL._SL500_.jpg",
+    "price": {
+      "value": 32.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:31.175Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 18,
+      "salesRank": 9156,
+      "checkedAt": "2026-12-30T11:48:31.175Z"
+    },
+    "features": [
+      "Finiture nere in plastica con dettagli in acciaio inox; ampie fessure, adatte per la cottura di tutti i tipi di pane;",
+      "Funzioni per scongelare, riscaldare e annullare la tostatura con indicatori luminosi; controlli per regolare la tostatura",
+      "Vassoio raccogli-briciole estraibile; griglia per scaldare panini e brioche; include pinza per rimuovere il pane",
+      "Potenza: 850 Watt"
+    ]
+  },
+  {
+    "asin": "B07GCQ39KR",
+    "category": "tostapane",
+    "title": "Tefal Express TT410D 2fetta/e 850W Nero, Acciaio inossidabile tostapane",
+    "brand": "Tefal",
+    "rating": {
+      "average": 4.6,
+      "count": 1052,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31Jh-LNhZRL._SL500_.jpg",
+    "features": [
+      "Vassoio raccogli briciole rimovibile",
+      "Materiale della cassa: acciaio inox",
+      "Tipo di controllo: pulsanti"
     ]
   }
 ]

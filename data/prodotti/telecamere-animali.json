@@ -176,39 +176,6 @@
     ]
   },
   {
-    "asin": "B0C4P1MF8V",
-    "category": "telecamere-animali",
-    "title": "EBO SE Robot Mobile Telecamera Animali,Ricarica auto,Visio",
-    "brand": "Enabot",
-    "image": "https://m.media-amazon.com/images/I/41YPE4ELhrL._SL500_.jpg",
-    "rating": {
-      "average": 4.4,
-      "count": 1093,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Facilità d'uso",
-        "Qualità video",
-        "Adatto per animali"
-      ],
-      "mixed": [
-        "Funzionalità",
-        "Rapporto qualità-prezzo"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Il tuo animale è solo a casa – come restare davvero presente? EBO SE percorre la tua casa su comando, trova il tuo gatto o cane e trasmette video HD 1080P in diretta sul tuo smartphone. Parla attraverso EBO – il tuo animale sente la tua voce anche in ufficio. Compagno visibile e aperto.",
-      "Devo ricaricare EBO SE manualmente ogni sera? No. EBO SE rileva la batteria scarica e torna automaticamente alla stazione di ricarica. Alla prossima apertura dell'app è pronto – senza alcun intervento manuale.",
-      "Dove vengono salvati i video – vanno nel cloud? Nessun cloud obbligatorio. I video vengono salvati in locale sulla scheda SD. Nessun abbonamento, nessun costo mensile. I tuoi file video restano sul dispositivo – storage locale, senza cloud. Scheda SD espandibile fino a 256 GB.",
-      "Posso usarlo per monitorare un anziano a casa da solo? Sì. EBO SE è usato da molte famiglie per sorvegliare anziani in casa, oltre che per gli animali. Puoi guidarlo da remoto, parlare in tempo reale e ricevere notifiche di movimento. Un modo pratico per restare vicini anche a distanza.",
-      "EBO SE funziona a casa nostra – abbiamo i tappeti? EBO SE si muove su pavimenti duri, piastrelle e tappeti a pelo corto. Importante: tappeti a pelo alto oltre 6 mm e soglie oltre 6 mm fermeranno il robot. Verifica il tipo di pavimento prima dell'acquisto. Controllo tramite App ROLA (iOS & Android, Wi-Fi 2,4 GHz & 5 GHz)."
-    ]
-  },
-  {
     "asin": "B0BLCMKQDW",
     "category": "telecamere-animali",
     "title": "PetTec Cam Free – Telecamera Wi-Fi a batteria per cani e g",
@@ -247,13 +214,13 @@
   {
     "asin": "B0H4M672NY",
     "category": "telecamere-animali",
-    "title": "Surfola Telecamera per interni 2K, telecamera per animali",
+    "title": "Surfola Telecamera per interni 2K, telecamera per animali domestici con rilevamento del movimento, telecamera di sicurezza domestica Wi-Fi CCTV con visione notturna, funziona con Alexa/Google, senza",
     "brand": "Surfola",
     "image": "https://m.media-amazon.com/images/I/41y3yI7hBNL._SL500_.jpg",
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
       "source": "api"
     },
     "rating": {
@@ -274,7 +241,14 @@
         "value": 29.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "WS03",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 34093,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    }
   },
   {
     "asin": "B0GF2WZ1BF",
@@ -320,6 +294,464 @@
       "value": 119.99,
       "checkedAt": "2026-12-30T11:36:36.357Z"
     }
+  },
+  {
+    "asin": "B0BWCVYFLC",
+    "category": "telecamere-animali",
+    "title": "Tapo C210P2 2K 3MP Telecamera WiFi Interno Videocamera Sorveglianza, 2pz | Per Bambini e Animali, Visione Notturna, Notifiche Movimento in Tempo Reale, Alexa e Google Assistant, microSD fino a 512GB",
+    "brand": "Tapo",
+    "model": "1770500114",
+    "image": "https://m.media-amazon.com/images/I/41TtOcLTSgL._SL500_.jpg",
+    "price": {
+      "value": 49.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 332,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "Video ad alta definizione 2K (3MP): registra tutti i dettagli con una definizione cristallina da 3 MP",
+      "Pan/Tilt: gamma orizzontale di 360º",
+      "Visione notturna avanzata: fornisce una distanza visiva fino a 30 piedi",
+      "Rilevamento del movimento e notifiche: ti avvisa tramite l'app Tapo quando la fotocamera rileva un movimento",
+      "Allarme sonoro e luminoso: attiva effetti luminosi e sonori per spaventare i visitatori indesiderati"
+    ]
+  },
+  {
+    "asin": "B0CDCL6FLC",
+    "category": "telecamere-animali",
+    "title": "Tapo C220 2K 4MP Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ | Telecamera per Bambini/Animali, Panoramica e Inclinazione, Visione Notturna, Alexa, Google Assistant, MicroSD fino a 512GB",
+    "brand": "Tapo",
+    "model": "Tapo C220",
+    "image": "https://m.media-amazon.com/images/I/319pb7yxqsL._SL500_.jpg",
+    "price": {
+      "value": 29.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 706,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "Registrazione video di alta qualità: Cattura ogni dettaglio con una nitidezza eccezionale nella risoluzione QHD 2.5K 4MP",
+      "Ampia gamma di movimento: goditi una gamma completa di 360º in orizzontale e 114º in verticale per panoramica e inclinazione, che ti consentono di coprire più aree.",
+      "Visione notturna migliorata: vedi chiaramente anche in condizioni di scarsa illuminazione con visione notturna avanzata che offre visibilità fino a 30 piedi.",
+      "Rilevamento e notifiche intelligenti dell'intelligenza artificiale: approfitta della tecnologia intelligente dell'intelligenza artificiale che rileva gli eventi rilevanti e ti invia notifiche istantanee",
+      "Allarme sonoro e luminoso: spaventa i visitatori indesiderati utilizzando un allarme sonoro e luminoso che attiva effetti che attirano l'attenzione."
+    ]
+  },
+  {
+    "asin": "B0HJ8RTZTW",
+    "category": "telecamere-animali",
+    "title": "AOQEE Telecamera di sorveglianza WiFi da interno 2,4/5 GHz, 3 MP | Telecamere di sorveglianza domestica WiFi 360° per cani/animali domestici, monitoraggio automatico, modalità privata",
+    "brand": "AOQEE",
+    "model": "G5",
+    "image": "https://m.media-amazon.com/images/I/41DASxP1aXL._SL500_.jpg",
+    "price": {
+      "value": 40.87,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "WiFi Dual Band 2,4/5 GHz per una connessione stabile: a differenza della maggior parte che supportano solo 2,4 GHz, questa telecamera di sorveglianza wifi interna è compatibile con entrambi. Il 5 GHz offre una maggiore velocità e meno interferenze; quella da 2,4 GHz, maggiore portata e migliore penetrazione. Installazione senza attrezzi, ideale per bambini, soggiorno, ufficio o qualsiasi angolo della casa, garantendo una trasmissione fluida e stabile in qualsiasi ambiente.",
+      "2K Ultra HD e visione notturna senza disturbi: queste telecamere di sorveglianza domestica WiFi per interni offrono immagini 2K con obiettivo 3MP, più nitida di 1080p. Di giorno, colori vivaci e dettagli precisi. Di notte, le 4 luci a infrarossi invisibili da 940 nm si attivano automaticamente, offrendo immagini chiare anche al buio completo, senza disturbare il bambino o gli animali domestici. Ogni dettaglio, giorno e notte, a portata di vista. Nota: funziona solo con cavo di alimentazione.",
+      "Visione panoramica a 360° e monitoraggio intelligente: questa telecamera di sorveglianza wifi interno per cani consente di controllare la rotazione orizzontale di 355° e verticale di 59° dall'app, coprendo l'intera stanza senza punti ciechi. Con tracciamento automatico, rileva e segue i movimenti di persone o animali domestici, assicurando che ogni azione sia sotto sorveglianza. Con la confezione da 2 telecamere, ottieni una sorveglianza completa di tutta la tua casa e tieni il pieno controllo ovunque ti trovi.",
+      "Rilevamento intelligente e allarme in tempo reale: questa telecamera di sorveglianza interna WiFi offre un algoritmo di rilevamento umano che identifica con precisione i movimenti delle persone, riducendo falsi allarmi dovuti a cambiamenti di luce o insetti. Dall'app, personalizza le aree di rilevamento per concentrarsi sulle aree chiave, evitando notifiche inutili. In caso di qualsiasi anomalia, invia un avviso push al tuo cellulare, tenendolo informato immediatamente.",
+      "Archiviazione locale e privacy: questa telecamera di sorveglianza interna include archiviazione integrata senza costi aggiuntivi con riproduzione di clip di movimento degli ultimi 2 giorni e archiviazione delle immagini degli ultimi 7 giorni. Supporta scheda TF fino a 128 GB (non inclusa) e archiviazione cloud opzionale. Scegli di registrare solo movimento o 24/7 e riprodurre le registrazioni in qualsiasi momento. Dall'app, attiva la mascheratura o spegne l'obiettivo con un tocco per proteggere la tua privacy. Tutto sotto controllo per goderti la tua casa in tranquillità."
+    ]
+  },
+  {
+    "asin": "B0GH1BNXQH",
+    "category": "telecamere-animali",
+    "title": "Tapo C615F KIT 2K 3MP Telecamera WiFi Esterno Solare con Faro 360° PTZ | Per Cancello e Vialetto, Faro Integrato, AI Persone/Animali/Veicoli, Tracking 360°, Batteria 140 Giorni, Notte a Colori",
+    "brand": "Tapo",
+    "model": "Tapo C615F KIT",
+    "image": "https://m.media-amazon.com/images/I/41piSbbVRoL._SL500_.jpg",
+    "price": {
+      "value": 116.18,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 93538,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "𝐏𝐫𝐨𝐢𝐞𝐭𝐭𝐨𝐫𝐞 𝐞 𝐭𝐞𝐥𝐞𝐜𝐚𝐦𝐞𝐫𝐚 𝐭𝐮𝐭𝐭𝐨 𝐢𝐧 𝐮𝐧𝐨: dotato di un proiettore da 800 lumen che illumina la tua proprietà, mantenendo il tuo spazio luminoso e i tuoi vicini indisturbati.",
+      "𝐈𝐥𝐥𝐮𝐦𝐢𝐧𝐚𝐳𝐢𝐨𝐧𝐞 𝐢𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐭𝐞 𝐩𝐞𝐫𝐬𝐨𝐧𝐚𝐥𝐢𝐳𝐳𝐚𝐛𝐢𝐥𝐞: regola l'angolazione e la luminosità del proiettore per illuminare l'area di monitoraggio. Attiva il proiettore con il movimento o controllalo manualmente.",
+      "𝐀𝐥𝐢𝐦𝐞𝐧𝐭𝐚𝐳𝐢𝐨𝐧𝐞 𝐢𝐧𝐢𝐧𝐭𝐞𝐫𝐫𝐨𝐭𝐭𝐚: alimenta la telecamera con il pannello solare Tapo con angolazione regolabile, eliminando i problemi di batteria grazie all'installazione flessibile.",
+      "𝐒𝐞𝐧𝐳𝐚 𝐟𝐢𝐥𝐢, 𝐢𝐧𝐬𝐭𝐚𝐥𝐥𝐚𝐛𝐢𝐥𝐞 𝐩𝐫𝐚𝐭𝐢𝐜𝐚𝐦𝐞𝐧𝐭𝐞 𝐨𝐯𝐮𝐧𝐪𝐮𝐞: elimina la necessità di prese di corrente e consente un posizionamento flessibile. Aggiungi sicurezza alla tua casa, ovunque e in qualsiasi momento.",
+      "𝐕𝐢𝐬𝐮𝐚𝐥𝐢𝐳𝐳𝐚𝐳𝐢𝐨𝐧𝐞 𝟐𝐊 𝟑𝐌𝐏 𝐬𝐮𝐩𝐞𝐫𝐢𝐨𝐫𝐞: cattura ogni dettaglio con una risoluzione 2K cristallina, con algoritmi avanzati che garantiscono un'esposizione perfetta giorno e notte."
+    ]
+  },
+  {
+    "asin": "B0HC6SC2DF",
+    "category": "telecamere-animali",
+    "title": "aosu T2 Pro Telecamera Sicurezza Esterna 3K Solare Dual Cam 5MP | PTZ 360°, grandangolo 170°, zoom 8X, rilevamento AI e auto-tracking, visione notturna a colori, rilevamento persone e animali",
+    "brand": "aosu",
+    "model": "C9P21",
+    "image": "https://m.media-amazon.com/images/I/41K+ap980WL._SL500_.jpg",
+    "price": {
+      "value": 199.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 156672,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "Copertura Completa con Tecnologia Dual Cam: Dì addio ai punti ciechi grazie al nostro innovativo sistema a doppia lente. Questa telecamera wifi esterno senza fili combina un obiettivo grandangolare fisso da 170° con una telecamera PTZ a 360°. Controlla il tuo cortile o vialetto da più direzioni senza installare più telecamere.",
+      "Tecnologia Lock-Capture per Catturare Tutta la StoriL'IA integrata rileva persone, veicoli e animali, quindi passa automaticamente alla telecamera PTZ per fare zoom e tracciare i movimenti. Da \"qualcuno è entrato nel giardino\" a \"chi era e dove è andato\", l'intero evento viene registrato in un unico clip continuo. Tocca ovunque nella vista panoramica nell'app AOSU e la telecamera PTZ si sposterà immediatamente e farà lo zoom su quel punto.",
+      "Doppio 3K + Visione Notturna a Colori, Vicino o Lontano: Due lenti 3K catturano immagini ultra nitide con zoom ibrido fino a 8×, mantenendo volti e targhe leggibili anche a distanza. La visione notturna a colori con IR potenziato assicura dettagli utilizzabili 24/7, soprattutto quando le prove sono fondamentali.",
+      "Luci, Sirene e Comunicazione Vocale Insieme: Ogni telecamera wifi esterno può attivare indipendentemente luci, sirene e la funzione di comunicazione bidirezionale, rispondendo così alle attività su più lati contemporaneamente. Personalizza le linee del recinto, le zone del vialetto e gli avvisi di sosta, così la T2 Pro può avvertire in anticipo, parlare e scoraggiare attività indesiderate, anche quando non sei a casa.",
+      "Installazione Senza Fili in 3 Fasi e Alimentazione Solare per Una Sicurezza Tutto L'Anno: Monta la telecamera solare in pochi minuti senza cavi o forature dei muri. Il pannello solare ad alta efficienza e la batteria da 9200 mAh mantengono questa telecamera di sicurezza esterna in funzione giorno dopo giorno, mentre la resistenza alle intemperie IP65 la rende pronta per sole, pioggia, calore e neve."
+    ]
+  },
+  {
+    "asin": "B0FC2VKWYK",
+    "category": "telecamere-animali",
+    "title": "GNCC 2K 3MP Telecamera Wi-Fi Interno 2.4/5GHz Visione Notturna(Pack da 2) | Telecamera per Cani/Gatti/Animali, SD/Cloud, Audio Bidirezionale, Rilevamento/Tracciamento di Movimento, Allarme, 360° PTZ",
+    "brand": "GNCC",
+    "model": "P5W-2 Pieces",
+    "image": "https://m.media-amazon.com/images/I/41-S9Zp+BYL._SL500_.jpg",
+    "price": {
+      "value": 34.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 48,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "[QUALITA 2K & COPERTURA a 360° ] GNCC 2K telecamera WiFi interno garantisce visibilità ad alta risoluzione 2K, fornendo maggiori dettagli e chiarezza, In caso di mancanza di luce, GNCC Telecamera Wi-Fi Interno attiva automaticamente la visione notturna a infrarossi, consentendoti di vedere tutto chiaramente al buio. GNCC Videocamera Sorveglianza Interno Wifi è progettata con una rotazione orizzontale di 355° e verticale di 60° per una copertura completa di 360°",
+      "[VISUALIZZA MULTI-DISPOSITIVO & 24/7 MONITORAGGIO] È possibile visualizzare contemporaneamente sullo schermo del telefono fino a quattro telecamera WiFi interno, consentendoti di conoscere la situazione in ogni angolo della tua casa in qualsiasi momento.Collegandosi ai cavi domestici, questa Telecamera WiFi Interne può monitorare aree importanti della nostra casa 24 ore su 24, 7 giorni su 7.Basta cliccare sull'opzione \"Chiudi telecamera\" nell'APP per abilitare la modalità \"Non disturbare\".",
+      "[RILEVAMENTO DEL MOVIMENTO AI E NOTIFICA IMMEDIATA] Quando viene rilevato un movimento, GNCC telecamera WiFi interno cattura e traccia automaticamente il movimento, registra video in diretta e invia notifiche. Allo stesso tempo, dopo aver rilevato suoni anomali, corpi umani, animali domestici e oggetti (prova gratuita di 14 giorni di rilevamento intelligente AI), GNCC Videocamera Sorveglianza Interno Wifi invierà avvisi istantanei tramite l'APP \"Osaio\"",
+      "【Controllo Vocale e Baby Monitor】Ideale come baby monitor, la nostra telecamera wifi interno è compatibile con assistenti intelligenti diffusi, rendendo semplice tenere d'occhio i bambini o gli animali domestici.Abbiamo anche la possibilità di condividere video con familiari e amici, condividendo con loro i momenti importanti catturati sullo schermo di sorveglianza",
+      "[Opzioni di archiviazione flessibili] La registrazione cloud illimitata 24 ore su 24, 7 giorni su 7 ti consente di rivedere i momenti importanti in qualsiasi momento (abbonamento richiesto). Le schede SD supportano fino a 128 GB di registrazione, puoi trasferire i momenti importanti su telefoni cellulari e computer e puoi anche visualizzarli nell'app in qualsiasi momento."
+    ]
+  },
+  {
+    "asin": "B0DDJCPQPQ",
+    "category": "telecamere-animali",
+    "title": "Enabot ROLA Mini FamilyBot – Robot Telecamera Animali 2K, 25 Giorni Batteria, Senza Stazione Ricarica, Visione Notturna, Rilevamento Movimento – Gatti e Cani",
+    "brand": "Enabot EBO",
+    "model": "ROLA Mini",
+    "image": "https://m.media-amazon.com/images/I/41bHExqk5HL._SL500_.jpg",
+    "price": {
+      "value": 149,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 17457,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "Voglio una telecamera per animali senza cavi né posizione fissa – è possibile? Sì. ROLA Mini funziona fino a 25 giorni con una sola carica – senza base di ricarica, senza cavi. Posizionalo dove il tuo animale trascorre più tempo. Telecamera 2K QHD, controllata via app. Ricarica in secondi tramite Clip Snap-on.",
+      "Il mio animale rovescia tutto – il robot resiste? Sì. ROLA Mini è progettato per gestire i rovesciamenti causati dagli animali vivaci. La custodia robusta lo protegge. Il meccanismo di auto-raddrizzamento gli permette di continuare a funzionare dopo una caduta.",
+      "ROLA Mini riesce davvero a superare tappeti e cavi? Sì. Il sistema a cingoli di ROLA Mini supera ostacoli fino a 10 mm, pendenze fino a 15°, tappeti, cavi di ricarica e tappetini da yoga. Rumore: 55 dB – più silenzioso di una normale conversazione.",
+      "Posso usarlo per avere un occhio in più su un familiare anziano che vive solo? Sì. ROLA Mini è utilizzato da famiglie italiane per animali domestici ma anche per tenere sotto controllo un familiare anziano che vive solo: nessun cavo, nessuna posizione fissa – lo posizioni vicino alla persona e lo controlli da remoto con un semplice tocco sull’app.",
+      "Possono guardare più membri della famiglia contemporaneamente? Sì – fino a 5 membri della famiglia possono accedere a ROLA Mini tramite l’App ROLA. Controllo tramite App ROLA (iOS & Android). Senza abbonamento per le funzioni base: video live, avvisi di movimento, storage locale."
+    ]
+  },
+  {
+    "asin": "B0H9YL4LVL",
+    "category": "telecamere-animali",
+    "title": "Enabot EBO SE 2 Robot 2K Telecamera Animali,Robot compagno per la casa | Mobilità in casa, Telecamera 2K, Audio bidirezionale, Visione notturna, Memoria locale, Ricarica auto, Regalo a distanza",
+    "brand": "Enabot EBO",
+    "model": "EBO SE 2",
+    "image": "https://m.media-amazon.com/images/I/41Z7N3lBFeL._SL500_.jpg",
+    "price": {
+      "value": 169,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 7295,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "Fotocamera 2K cristallina come un diamante - Cattura i momenti di gioco o gli occhi della famiglia. La prospettiva rana e i filtri rendono le foto divisibili. Condividi istantaneamente tramite l'app.",
+      "Audio bidirezionale in tempo reale: parla come se fossi nella stanza Regala conforto al tuo animale domestico o registra con i tuoi cari Riduzione del rumore AI per conversazioni chiare.",
+      "Installa ovunque: scivola sotto i divani (9 cm di altezza) e sui tappeti (6 mm). L'eliminazione intelligente degli ostacoli aiuta a evitare di colpire e rimanere incastrati nella maggior parte dei casi.",
+      "Ritorno automatico - In caso di batteria scarica, generalmente torna da solo alla stazione di ricarica e rimane pronto all'uso quando ne hai bisogno.",
+      "Divertente per gli animali domestici e protezione per la casa: i suoni e i movimenti interattivi intrattengono il tuo animale domestico garantendo al contempo una protezione completa, ovunque tu sia."
+    ]
+  },
+  {
+    "asin": "B0F8LGB7VR",
+    "category": "telecamere-animali",
+    "title": "Furbo Mini 360° Telecamera per Animali & App [Abbonamento per Attivarla] | Telecamera Animali 2K QHD, Visione Notturna a Colori, Audio Bidirezionale & Avvisi – Lancia Croccantini, Mini Telecamera 360°",
+    "brand": "Furbo",
+    "model": "Furbo Mini 360º",
+    "image": "https://m.media-amazon.com/images/I/41ATsDUro1L._SL500_.jpg",
+    "price": {
+      "value": 49,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 9253,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "ABBONAMENTO RICHIESTO PER SBLOCCARE – Questa telecamera per animali arriva bloccata e richiede un piano Furbo Nanny a pagamento per l'attivazione, acquistato durante la configurazione dell'app (impegno minimo di 3 mesi). Dopo 3 mesi puoi disdire in qualsiasi momento e mantenere le funzioni standard a vita: video in diretta, lancio croccantini, avvisi di abbaio e miagolio e audio bidirezionale.",
+      "VISTA ROTANTE A 360° & TRACCIAMENTO AUTOMATICO DELL'ANIMALE – Ruota l'intera stanza in vista dal vivo 2K QHD e usa lo zoom 8x per controllare il cane o il gatto giorno e notte con la visione notturna a colori. Con l'abbonamento Furbo Nanny, il tracciamento automatico segue il tuo animale, così questa telecamera da interno compatta lo mantiene inquadrato.",
+      "LANCIO CROCCANTINI INTERATTIVO – Metà distributore di croccantini, metà gioco. Lancia croccantini secchi tramite l'app per premiare il tuo animale e alleviare l'ansia da separazione mentre sei fuori. La mini telecamera contiene fino a 10 piccoli croccantini e si posa con discrezione su una mensola – le funzioni di una grande telecamera nel Furbo più piccolo.",
+      "AUDIO BIDIREZIONALE IN TEMPO REALE, AVVISI DI ABBAIO & MIAGOLIO – Ascolta il tuo animale e parlagli tramite un audio bidirezionale chiaro. Questo monitor intelligente invia notifiche push istantanee al telefono quando rileva abbai, ululati, lamenti o miagolii, così puoi calmarlo con la tua voce ovunque tu sia.",
+      "CALM MY PET AUTOMATICO – Quando l'abbonamento Furbo Nanny sente abbai o miagolii continui, calma automaticamente il tuo animale con suoni della natura rilassanti, musica o la tua voce registrata, poi lo premia con un croccantino una volta che si tranquillizza. Conforto a mani libere contro l'ansia da separazione, anche quando non stai guardando l'app."
+    ]
+  },
+  {
+    "asin": "B09HSSCN2M",
+    "category": "telecamere-animali",
+    "title": "Enabot EBO SE Telecamera per Animali Domestici in Movimento 1080P, connettività Wi-Fi, Visione Notturna, Auto-Crociera, Auto-Ricarica, rilevazione del Movimento, Audio a 2 Vie",
+    "brand": "enabot",
+    "model": "OB02745",
+    "image": "https://m.media-amazon.com/images/I/31QeggvGdXL._SL500_.jpg",
+    "price": {
+      "value": 89,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 20737,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "EBO SE registra e cattura ogni momento meraviglioso di bambini e animali domestici",
+      "Un'ora di carica completa, monitoraggio in movimento continuo per 3 ore. Quando la batteria è troppo scarica o la fotocamera non è in uso, troverà automaticamente il dock di ricarica",
+      "Scheda SD da 16 GB incorporata, che può memorizzare video e immagini, supporta il recupero della scheda e il salvataggio dei dati nella scheda su altri dispositivi. Scheda SD di memoria più grande da acquistare separatamente. La memoria massima supportata è di 256 GB",
+      "L'app EBO non ha alcun accesso per raggiungere le informazioni dell'utente e tutti i dati verranno archiviati su una scheda SD estensibile sulla fotocamera. Apprezziamo profondamente la sicurezza e la privacy degli utenti"
+    ]
+  },
+  {
+    "asin": "B0G3WKLSYZ",
+    "category": "telecamere-animali",
+    "title": "ARENTI 2K/3MP Telecamera per Cani 360° , Lancia Croccantini dall'App | Telecamera Animali , Visione Notturna a Colori, Audio Bidirezionale & Avviso Abbaio",
+    "brand": "ARENTI",
+    "model": "Pet Feeder",
+    "image": "https://m.media-amazon.com/images/I/317ToCAKJ2L._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 37341,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "【Rilevamento Intelligente】Questo distributore automatico di cibo per animali con telecamera supporta il rilevamento del movimento, il rilevamento umano e del suono. Quando rileva movimenti o suoni, invia una notifica di allarme sul tuo dispositivo mobile, avvisandoti di controllare. Inoltre, attraverso la funzione di rilevamento umano, può aiutarti a distinguere tra persone e cani. Puoi anche impostare aree personalizzate come zone pericolose e, se il tuo animale domestico entra in queste aree, riceverai una notifica, in modo da poterlo guidare lontano dalle zone pericolose.",
+      "【Comandi Vocali Rapidi & Distribuzione di Cibo con un Clic】Nella pagina di anteprima, cliccando su \"Chiamata con un clic\" è possibile riprodurre un suono. Puoi anche selezionare un messaggio vocale o registrare quello desiderato facendo clic su \"Impostazioni vocali\" nella pagina di anteprima. In secondo luogo, dopo aver acconsociato l'apparecchio, puoi lanciare il cibo manualmente o in modo automatico attraverso l'app e impostare l'orario e la frequenza della distribuzione del cibo facendo clic su \"Impostazioni della distribuzione programmata\" nell'app.",
+      "【Risoluzione 2K/3MP & Visione Notturna a Colori】Questo distributore automatico di cibo per gatti o cani con telecamera è dotato di una telecamera ad alta definizione 2K/3MP con una visuale di 355°, consentendo di visualizzare chiaramente ogni movimento del vostro animale domestico da qualsiasi luogo e in qualsiasi momento, per prendersene cura. Inoltre, la funzione di visione notturna a colori vi permette di catturare i movimenti del vostro animale anche in condizioni di scarsa luminosità o durante la notte",
+      "【Audio Bidirezionale & Wi-Fi 2,4GHz/5GHz】Supporta il WiFi 2,4GHz o 5GHz, è possibile utilizzare l'app Arenti per visualizzare le immagini di sorveglianza e disporre di un microfono e altoparlanti incorporati che vi consentono di rimanere in contatto con il vostro animale domestico e interagire in tempo reale, aiutando a mitigare il loro stress da separazione",
+      "【Accesso dal Browser Web, Condivisione Facile e Archiviazione non Interrotte 24 ore su 24】Questa telecamera può essere accessibile via browser web e applicazione, permette di monitorare contemporaneamente più telecamere e consente di condividere facilmente le immagini in tempo reale tra i membri della famiglia. Puoi guardare facilmente fino a 4 video in tempo reale. Puoi archiviare i video su una scheda SD (massimo 256 GB, non inclusa) e su un cloud crittografato, e supporta anche l'archiviazione su NVR (Network Video Recorder)."
+    ]
+  },
+  {
+    "asin": "B0DMRYF137",
+    "category": "telecamere-animali",
+    "title": "BoyKeep Telecamera per animali domestici 2K con app per telefono, telecamere di sicurezza per interni, rilevamento e tracciamento del movimento, audio a 2 vie, WiFi 5G/2,4 GHz/Bluetooth 12 secondi di",
+    "brand": "BoyKeep",
+    "model": "K30",
+    "image": "https://m.media-amazon.com/images/I/41Bi4f3xdGL._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 50910,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "Telecamera per cani 2K 3MP, telecamere WiFi a 360° con app, telecamera di sicurezza interna wireless per bambini, gatti, cuccioli, videosorveglianza, audio bidirezionale, visione notturna, monitoraggio del movimento, 5G/2,4 GHz K30"
+    ]
+  },
+  {
+    "asin": "B0DXKYHS7G",
+    "category": "telecamere-animali",
+    "title": "youkey S320 Telecamera di sicurezza magnetica senza fili 2.5K QHD con WiFi Dual Band 6, memoria integrata da 8 GB, visione notturna a colori, rilevamento di animali umani, IP65, senza costi mensili",
+    "brand": "youkey",
+    "model": "S320",
+    "image": "https://m.media-amazon.com/images/I/31Ihe1v3K6L._SL500_.jpg",
+    "price": {
+      "value": 69,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 58817,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "Nessun costo nascosto o abbonamento: youkey S320 è una vera soluzione di sicurezza plug-and-play con zero canoni mensili e senza abbonamenti a sorpresa. La nostra app, youkey Life, è ufficialmente verificata su Google Play Store e Apple App Store, garantendo un'esperienza utente sicura e trasparente. Quello che vedi è esattamente quello che ottieni - niente di più, niente di inaspettato.",
+      "Configurazione senza fili da 1 minuto: agganciare la base magnetica su qualsiasi superficie mentale, regolare l'angolo in pochi secondi, connettersi tramite WiFi dual-band (2,4 GHz/5 GHz) e l'installazione della telecamera esterna è fatta, senza bisogno di fori o cablaggi.",
+      "Rilevamento e archiviazione AI senza abbonamento – Goditi una sicurezza affidabile con lo storage eMMC da 8 GB integrato e l'intelligenza artificiale NeuraMind On-Device Smart che differenzia persone e animali domestici. Ricevi avvisi istantanei e precisi senza costi ricorrenti o costi cloud (nessuna scheda SD necessaria).",
+      "Funziona in interni ed esterni: con un FOV largo 150°, la fotocamera wireless youkey S320 copre efficacemente stanze, cortili, vialetti e punti di ingresso, ideale per interni ed esterni. Classificato a IP65 con protezione da fulmini e sovratensioni, può resistere a condizioni meteorologiche difficili. (Temperatura di funzionamento: da -15,6 °C a 50 °C)",
+      "Imaging migliorato - youkey S320 è progettato con un sensore QHD da 2,5 K, ampia apertura F1.6 e faretti. Con oltre 10 anni di esperienza di ottimizzazione delle immagini, combiniamo hardware superiore e elaborazione intelligente delle immagini per offrire una chiarezza naturale e colori realistici 24/7."
+    ]
+  },
+  {
+    "asin": "B0H2VKYSXT",
+    "category": "telecamere-animali",
+    "title": "Enabot EBO Mini Robot Telecamera Animali: Coding e Mobilità in Casa (EBO Mini)",
+    "brand": "Enabot EBO",
+    "model": "EBO Mini",
+    "image": "https://m.media-amazon.com/images/I/41846-DaSiL._SL500_.jpg",
+    "price": {
+      "value": 199.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 24111,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "Assistenza e compagnia a distanza: Sii presente anche quando sei via. Guida EBO Mini dal telefono per condividere momenti con famiglia e animali, oppure prova un coding semplice per attività divertenti in casa.",
+      "Mobilità in tutta la casa per tranquillità: Guida EBO Mini per trovare dove si nascondono i tuoi animali. Esplora stanza per stanza e ottieni una visibilità completa della casa, senza punti ciechi.",
+      "Video 2K HD e visione notturna: Apri l’app e guarda cosa fanno i tuoi animali in qualsiasi momento. Dai controlli diurni alle esplorazioni notturne negli angoli bui, vedi tutto chiaramente in video 2K nitido.",
+      "Audio bidirezionale per una connessione in tempo reale: Ascolta e parla con chi è a casa, ovunque tu sia. Interagisci con la famiglia o rassicura i tuoi animali quando avvertono la tua mancanza.",
+      "Ricarica automatica, sempre pronto: Niente più batteria scarica. Quando l’energia è bassa, EBO Mini torna automaticamente alla base di ricarica, così è sempre pronto per il prossimo controllo."
+    ]
+  },
+  {
+    "asin": "B09FFBN6W7",
+    "category": "telecamere-animali",
+    "title": "Petcube Cam - Telecamera di sicurezza Wi-Fi per animali domestici con app per telefono, monitor per animali domestici con audio e video a 2 vie, visione notturna, video HD 1080p e avvisi intelligenti",
+    "brand": "Petcube",
+    "model": "854592007394",
+    "image": "https://m.media-amazon.com/images/I/413t8cWDi6L._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 49945,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "VIDEO HD VIVID 1080p e VISIONE NOTTURNA 30 piedi: controlla i tuoi animali domestici e la tua casa 24 ore su 24, 7 giorni su 7, goditi una visione grandangolare di 110° e uno zoom 8x di alta qualità. Niente più momenti persi o punti ciechi",
+      "Audio bidirezionale cristallino: allevia l'ansia da separazione del tuo animale domestico chattando con loro e ascoltandolo abbaiare o miagolare indietro! Rafforzare il comportamento positivo con il feedback audio",
+      "Allarme di movimento e suono dal vivo alimentati dall'intelligenza artificiale: ricevi una notifica di qualsiasi attività a casa con avvisi di movimento e suoni istantanei su misura per l'intelligenza artificiale, con avvisi in tempo reale per l'identificazione di persone e animali domestici",
+      "STORIA VIDEO E DOWNLOAD FACILI - Salva e conserva ricordi preziosi con Petcube Care. Riproduci fino a 90 giorni di attività della pet cam e salva i tuoi momenti preferiti, interfaccia web disponibile",
+      "Configurazione in un minuto e crittografia avanzata: scarica l'app Petcube Collegare la videocamera a una presa di corrente e collegarla al WiFi. Compatibile solo con WiFi a 2,4 GHz. Crittografia di alto livello per la riservatezza dei dati"
+    ]
+  },
+  {
+    "asin": "B0DC26YJV3",
+    "category": "telecamere-animali",
+    "title": "Tapo by TP-Link - Telecamera di sicurezza Pan/Tilt per baby monitor, telecamera per animali domestici con rilevamento di movimento, 1080P, audio a 2 vie, visione notturna, archiviazione cloud e scheda",
+    "brand": "Tapo",
+    "model": "Tapo C201",
+    "image": "https://m.media-amazon.com/images/I/31wANs8MyxL._SL500_.jpg",
+    "price": {
+      "value": 174.95,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:27.691Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "checkedAt": "2026-12-30T11:56:27.691Z"
+    },
+    "features": [
+      "【Su, Giù, Tutto Intorno】Questa telecamera IP Pan/Tilt vede tutto in un'intera stanza o passerella con il campo panoramico panoramico a 360° orizzontale e verticale di 114°.",
+      "Rilevamento e notifica istantanea: ricevi notifiche push istantanee quando viene rilevato movimento, persona o bambino che piange, non ci sono costi aggiuntivi per usarlo come monitor della fotocamera del bambino. Discernere dalle notifiche che contano, così saprai se c'è qualcuno.",
+      "Archiviazione locale sicura o cloud: salva filmati continuamente su una scheda microSD da 512 GB (non inclusa) o iscriviti a Tapo Care per l'archiviazione cloud che salva la cronologia video di 30 giorni e offre ulteriori vantaggi come il monitoraggio del movimento, il rilevamento del pianto del bambino e altro ancora. [Prima di acquistare una scheda microSD, controlla le FAQ del sito Web TP-Link per garantire la compatibilità con il tuo dispositivo.]",
+      "Visione notturna fino a 9 m. Non perdere mai nulla che accada, anche di notte grazie al sistema IR integrato su questa telecamera interna che offre una visione notturna di 9 metri.",
+      "Full HD 1080p: cattura ogni dettaglio all'interno della tua casa con video Full HD 1080p cristallini con questa telecamera di sicurezza per interni. Vedi facilmente cosa tiene in mano il tuo bambino o con cui gioca il tuo animale domestico."
+    ]
+  },
+  {
+    "asin": "B0C4P1MF8V",
+    "category": "telecamere-animali",
+    "title": "EBO SE Robot Mobile Telecamera Animali,Ricarica auto,Visio",
+    "brand": "Enabot",
+    "image": "https://m.media-amazon.com/images/I/41YPE4ELhrL._SL500_.jpg",
+    "rating": {
+      "average": 4.4,
+      "count": 1093,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Facilità d'uso",
+        "Qualità video",
+        "Adatto per animali"
+      ],
+      "mixed": [
+        "Funzionalità",
+        "Rapporto qualità-prezzo"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Il tuo animale è solo a casa – come restare davvero presente? EBO SE percorre la tua casa su comando, trova il tuo gatto o cane e trasmette video HD 1080P in diretta sul tuo smartphone. Parla attraverso EBO – il tuo animale sente la tua voce anche in ufficio. Compagno visibile e aperto.",
+      "Devo ricaricare EBO SE manualmente ogni sera? No. EBO SE rileva la batteria scarica e torna automaticamente alla stazione di ricarica. Alla prossima apertura dell'app è pronto – senza alcun intervento manuale.",
+      "Dove vengono salvati i video – vanno nel cloud? Nessun cloud obbligatorio. I video vengono salvati in locale sulla scheda SD. Nessun abbonamento, nessun costo mensile. I tuoi file video restano sul dispositivo – storage locale, senza cloud. Scheda SD espandibile fino a 256 GB.",
+      "Posso usarlo per monitorare un anziano a casa da solo? Sì. EBO SE è usato da molte famiglie per sorvegliare anziani in casa, oltre che per gli animali. Puoi guidarlo da remoto, parlare in tempo reale e ricevere notifiche di movimento. Un modo pratico per restare vicini anche a distanza.",
+      "EBO SE funziona a casa nostra – abbiamo i tappeti? EBO SE si muove su pavimenti duri, piastrelle e tappeti a pelo corto. Importante: tappeti a pelo alto oltre 6 mm e soglie oltre 6 mm fermeranno il robot. Verifica il tipo di pavimento prima dell'acquisto. Controllo tramite App ROLA (iOS & Android, Wi-Fi 2,4 GHz & 5 GHz)."
+    ]
   },
   {
     "asin": "B0GK6Q6SCH",

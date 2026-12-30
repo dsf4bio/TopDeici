@@ -2,7 +2,7 @@
   {
     "asin": "B08FF6DJNP",
     "category": "monitor-gaming",
-    "title": "BenQ MOBIUZ EX2510 - Monitor da gaming IPS da 24,5\", 144 Hz, HDRi",
+    "title": "BenQ MOBIUZ EX2510 - Monitor da gaming IPS da 24,5\", 144 Hz, HDRi, 1080P, 1 ms, FreeSync Premium",
     "brand": "BenQ",
     "rating": {
       "average": 4.8,
@@ -21,7 +21,7 @@
     "price": {
       "value": 1199.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
       "source": "api"
     },
     "priceHistory": [
@@ -29,7 +29,13 @@
         "value": 1199.17,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "EX2510",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    }
   },
   {
     "asin": "B0829S7178",
@@ -61,39 +67,6 @@
         "value": 571.41,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B07DTGXKK7",
-    "category": "monitor-gaming",
-    "title": "AOC Monitor Italia AOC C27G1 Monitor Gaming Curvo da 27\"",
-    "brand": "AOC",
-    "rating": {
-      "average": 4.6,
-      "count": 3157,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/513fYeTLg-L._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Estetica",
-        "Rapporto qualità-prezzo",
-        "Stabilità"
-      ],
-      "mixed": [
-        "Qualità dell'immagine",
-        "Funzionalità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Monitor gaming con display da 27 pollici Curvo, pannello VA, Full HD con refresh a 144Hz RT 1 msec",
-      "Ampia connettività: 1 Porta D-SUB, 2 porte HDMI, 1 porta Display",
-      "Dotato della tecnologia FreeSync per eliminare il tearing e gli scatti delle immagini e il ritardo di input",
-      "Elegante Design, cornice framless e colore Nero - Rosso; base Regolabile in Altezza",
-      "Tecnologia Flicker free e Anti-Blue Light, che riduce l'affaticamento della vista per una visione più confortevole"
     ]
   },
   {
@@ -203,39 +176,6 @@
     ]
   },
   {
-    "asin": "B0F2KBZ7WQ",
-    "category": "monitor-gaming",
-    "title": "Alienware 27 Monitor Gaming - AW2725DM, QHD (2560x1440), 180Hz, Fast IPS",
-    "brand": "Alienware",
-    "rating": {
-      "average": 4.7,
-      "count": 506,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41iCqRguBzL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Qualità dell'immagine",
-        "Colori",
-        "Regolabilità",
-        "Rapporto qualità-prezzo"
-      ],
-      "mixed": [
-        "Luminosità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "PRESTAZIONI DA GAMING ESTREME: Gioca al massimo grazie a un refresh rate di 180Hz e tempo di risposta di 1ms (GTG) per immagini fluide e reattive senza lag.",
-      "RISOLUZIONE QHD NITIDA: Schermo da 27” QHD (2560 x 1440) con tecnologia Fast IPS per colori brillanti, immagini dettagliate e angoli di visione ampi.",
-      "SINCRONIZZAZIONE TRIPLA: AMD FreeSync, NVIDIA G-Sync Compatible e VESA AdaptiveSync assicurano gameplay senza tearing o stuttering, su PC e console.",
-      "HDR COINVOLGENTE: Certificazione VESA DisplayHDR 400 e copertura del 95% DCI-P3 per un’eccezionale resa cromatica e contrasto realistico.",
-      "REGOLAZIONI COMPLETE: Regola altezza, inclinazione, rotazione e orientamento. Ampia connettività: 1x DP 1.4, 2x HDMI 2.1, 3x USB 3.2."
-    ]
-  },
-  {
     "asin": "B0CT5P2DS9",
     "category": "monitor-gaming",
     "title": "BenQ GW2790E Eye-Care Monitor Gaming 27 Pollici, IPS, 100Hz",
@@ -315,13 +255,13 @@
   {
     "asin": "B09T99RXPR",
     "category": "monitor-gaming",
-    "title": "ASUS TUF GAMING VG27VQ3B, Monitor Gaming Curvo da 27” FHD, Nero",
+    "title": "ASUS TUF GAMING VG27VQ3B, Monitor Gaming Curvo da 27” FHD, Nero | 180Hz ELMB SYNC, FreeSync, Tempo di Risposta 1ms, 90% DCI-P3, DisplayWidget Center",
     "brand": "ASUS",
     "image": "https://m.media-amazon.com/images/I/41wKniGNSvL._SL500_.jpg",
     "price": {
       "value": 159,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
       "source": "api"
     },
     "rating": {
@@ -342,6 +282,538 @@
         "value": 159,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ],
+    "model": "90LM0A90-B01170",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 23041,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    }
+  },
+  {
+    "asin": "B0BSH31JGN",
+    "category": "monitor-gaming",
+    "title": "ASUS TUF GAMING VG249Q5A, Monitor Gaming Serie 5 da 23,8\" FHD, Nero | Fast IPS (1920x1080), 0,3 Response Time, 200Hz, G-SYNC, AMD FreeSync Premium ed ELMB SYNC, DisplayWidget Center, Gaming AI",
+    "brand": "ASUS",
+    "model": "90LM0C60-B01171",
+    "image": "https://m.media-amazon.com/images/I/41C5yDx6k9L._SL500_.jpg",
+    "price": {
+      "value": 104.36,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 5045,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Monitor da gioco da 23,8 pollici Full HD Fast IPS (1920x1080) con frequenza di aggiornamento di 200 Hz e tempo di risposta di 0,3 ms (min), progettato per giocatori professionisti e gameplay coinvolgente",
+      "La tecnologia ASUS Extreme Low Motion Blur Sync (ELMB Sync) consente a ELMB e VRR, unite a FreeSync Premium e G-SYNC di lavorare contemporaneamente per eliminare ghosting e tearing, ottenendo così una grafica di gioco nitida con frame rate elevati",
+      "DisplayWidget Center consente un facile accesso all'OSD e di regolare facilmente le impostazioni del monitor con il semplice utilizzo del mouse",
+      "La tecnologia TUF Gaming A.I, grazie alle sue funzionalità basate sull'Intelligenza Artificiale, permette di migliorare l'esperienza di gioco degli utenti",
+      "Connettività estesa, grazie alla DisplayPort 1.4, alle due HDMI 2.0 e al Jack Audio; è inoltre dotato di due altoparlanti"
+    ]
+  },
+  {
+    "asin": "B0HCDLB2P5",
+    "category": "monitor-gaming",
+    "title": "Alienware 34 Monitor Gaming - AW3426DW, WQHD (3440x1440), 280Hz, QD OLED | 0.03ms, NVIDIA G-SYNC Compatible, AMD FreeSync Premium Pro, 21:9 1800R Curvo, HDR True Black 500, USB-C, 3 Anni di Garanzia",
+    "brand": "Alienware",
+    "model": "AW3426DW",
+    "image": "https://m.media-amazon.com/images/I/41R0Qmwnp7L._SL500_.jpg",
+    "price": {
+      "value": 847.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 12399,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "LA VISIONE ULTRAWIDE INCONTRA LA TECNOLOGIA QD-OLED DI NUOVA GENERAZIONE: Scopri la brillantezza della tecnologia QD-OLED Penta Tandem con un display ultrawide 21:9, curva 1800R e luminosità di picco di 1300 nit.",
+      "NITIDEZZA IMMEDIATA: La frequenza di refresh di 280 Hz e il tempo di risposta 0,03 ms eliminano la sfocatura, garantendo movimenti fluidi.",
+      "SINCRONIZZAZIONE PERFETTA: Compatibili con NVIDIA G-SYNC, le tecnologie AMD FreeSync Premium Pro e VESA AdaptiveSync migliorano il gaming con una grafica uniforme.",
+      "VANTAGGIO COMPETITIVO: La modalità eSport con un'area di visualizzazione di 24,5 pollici ti offre tutta flessibilità necessaria per le sfide ad alta velocità.",
+      "INTEGRITÀ DEL DISPLAY A LUNGA DURATA: Un algoritmo AI anti-burn-in ottimizzato abbinato a un foglio di grafite anti-burn-in protegge lo schermo da burn-in indesiderati ed è coperto da una garanzia di 3 anni."
+    ]
+  },
+  {
+    "asin": "B0999L6CNL",
+    "category": "monitor-gaming",
+    "title": "ASUS VY279HG2, Eye Care Gaming Monitor da 27\" FHD IPS (1920 x 1080), Nero | 144Hz, 1ms(MPRT), SmoothMotion, AMD FreeSync, Tecnologia Eye Care Plus, Filtro Blue Light, Flicker Free, DisplayWidget Center",
+    "brand": "ASUS",
+    "model": "VY279HG2",
+    "image": "https://m.media-amazon.com/images/I/515wx1ClE2L._SL500_.jpg",
+    "price": {
+      "value": 104,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 1253,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Monitor Gaming da 27\" con risoluzione FHD IPS (1920x1080) e dotato di un design senza cornice con un ampio angolo di visione da 178°",
+      "La tecnologia SmoothMotion, l'MPRT di 1 ms e la frequenza di aggiornamento di 144Hz garantiscono una riproduzione video nitida e fluida dei video, ideale per un utilizzo quotidiano",
+      "La tecnologia Eye Care Plus include la modalità Color Augmentation, per distinguere meglio i colori, e Rest Reminder, per aiutare a gestire il tempo trascorso sullo schermo",
+      "L'ASUS DisplayWidget Center consente agli utenti di modificare facilmente le impostazioni del monitor attraverso un'interfaccia intuitiva",
+      "L'ampia connettività comprende la porta HDMI 1.4, e la VGA, oltre al jack per gli auricolari; il monitor, inoltre, ha un design ergonomico ed ed è compatibile con il montaggio VESA"
+    ]
+  },
+  {
+    "asin": "B0FLF6D1WL",
+    "category": "monitor-gaming",
+    "title": "MSI MAG 272F X24 Monitor Gaming 27\" FHD (1920×1080), Rapid IPS, 240 Hz | 0,5 ms, HDR Ready, AMD FreeSync Premium, AI Vision, Eye Care, HDMI 2.0b, DisplayPort 1.2a, Design frameless, VESA, Nero",
+    "brand": "msi",
+    "model": "9S6-3CE51T-011",
+    "image": "https://m.media-amazon.com/images/I/51LoedAbRCL._SL500_.jpg",
+    "price": {
+      "value": 140.17,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 408,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Qualità Rapid IPS e design frameless – I monitor MSI offrono colori intensi e angoli di visione da 178°. Il design senza cornici riduce i bordi tra più schermi per un’esperienza di gioco più immersiva",
+      "27” FHD Rapid IPS a 240 Hz – Pannello ad alta definizione 1920×1080 (16:9) con refresh rate a 240 Hz per movimenti ultra fluidi. Il tempo di risposta di 0,5 ms (GtG, min.) è ideale per il gaming competitivo e gli eSport",
+      "Ampia gamma colori – Fino a 1,07 miliardi di colori (8 bit + FRC) con sRGB 122% per alta precisione. Tecnologie Anti-Flicker e Less Blue Light riducono sfarfallio e luce blu per un maggiore comfort visivo",
+      "Contrasto dinamico e AI Vision – Il pannello Rapid IPS offre un contrasto nativo 1000:1 e supporta il Dynamic Contrast 100M:1. La tecnologia MSI AI Vision ottimizza automaticamente luminosità e colori, migliorando i dettagli nelle aree scure",
+      "Connettività HDMI CEC – Supporta interfacce per console e laptop con DisplayPort 1.2a (FHD @240 Hz) e HDMI 2.0b (FHD @240 Hz) con supporto CEC. Il retro del monitor integra un pratico joystick a 5 vie per una gestione semplice e intuitiva"
+    ]
+  },
+  {
+    "asin": "B0F9YXHXRH",
+    "category": "monitor-gaming",
+    "title": "ASUS TUF GAMING VG27AQL5A, Monitor Gaming da 27\" QHD Fast IPS, Nero | (2560x1440), 0,3ms GTG Response Time, 210Hz, ELMB SYNC, Altoparlanti, DisplayPort, HDMI e USB-C, DisplayWidget, Gaming AI",
+    "brand": "ASUS",
+    "model": "90LM0BM0-B01371",
+    "image": "https://m.media-amazon.com/images/I/41zmloAqmEL._SL500_.jpg",
+    "price": {
+      "value": 196.71,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 849,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Monitor da gioco da 27 pollici Quad HD (2560x1440) con frequenza di aggiornamento di 210 Hz (OC), progettato per giocatori professionisti e gameplay coinvolgente",
+      "La tecnologia ASUS Extreme Low Motion Blur Sync (ELMB SYNC) consente agli ELMB e alle tecnologie con VRR di lavorare contemporaneamente per eliminare ghosting e tearing, ottenendo così una grafica di gioco nitida con frame rate elevati",
+      "DisplayWidget Center consente di regolare facilmente le impostazioni del monitor con il semplice utilizzo del mouse",
+      "La tecnologia TUF Gaming A.I, dotata di funzionalità AI, permette di rendere migliore l'esperienza di gioco degli utenti",
+      "Connettività estesa, grazie alla DisplayPort 1.4, alle due porte HDMI 2.0, al Jack Audio e all'Hub USB con porta USB-C; è inoltre dotato di due altoparlanti"
+    ]
+  },
+  {
+    "asin": "B0FWCTSGL9",
+    "category": "monitor-gaming",
+    "title": "MSI MAG 275FA E20 Monitor Gaming 27\" FHD 1920x1080, IPS, 200 Hz, 0,5 ms | HDR Ready, Adaptive Sync, Eye Care, AI Vision, HDMI 2.0b, DP 1.2a, senza cornice, compatibile VESA",
+    "brand": "msi",
+    "model": "4711377402385",
+    "image": "https://m.media-amazon.com/images/I/51T94XgAsmL._SL500_.jpg",
+    "price": {
+      "value": 158.63,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 594,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Qualità d’Immagine Rapid IPS e Gaming Senza Cornice – I monitor con pannello Rapid IPS MSI offrono colori intensi e supportano angoli di visione ampi 178°; il design frameless riduce le linee della cornice tra i monitor",
+      "27\" FHD, 200 Hz Rapid IPS – Pannello Rapid IPS 1920x1080 (16:9) con refresh rate di 200 Hz per movimenti fluidi e tracking preciso; tempo di risposta 0,5 ms (GtG, Min.) ideale per eventi eSport",
+      "Ampio Gamut Colore – Il MAG 275F E20 supporta fino a 1,07 miliardi di colori (8-bit + FRC) con 115% sRGB per un’elevata accuratezza cromatica; include Anti-Flicker e Less Blue Light per ridurre lo sfarfallio e limitare l’emissione di luce blu",
+      "Contrasto Dinamico e AI Vision – Il pannello Rapid IPS offre un contrasto nativo 1000:1 e supporta il contrasto dinamico 100.000.000:1; la tecnologia MSI AI Vision, un smart black tuner, migliora i dettagli nelle aree scure e ottimizza luminosità e colori",
+      "Connettività HDMI CEC – Le opzioni di collegamento per console e laptop includono DisplayPort 1.2a (FHD@200 Hz) e HDMI 2.0b (FHD@200 Hz) CEC; il retro del monitor è dotato di un joystick a 5 vie per la navigazione"
+    ]
+  },
+  {
+    "asin": "B0DM6CJM41",
+    "category": "monitor-gaming",
+    "title": "Acer Nitro KG272UGbmiipfx Monitor Gaming 27\", Display WQHD IPS 120 Hz, 1ms VRB, AdaptiveSync, Luminosità 250 nits, HDMI 2.0, DP 1.2, Speaker Integrati, Cavo HDMI Incluso, Nero, KG 27'' QHD",
+    "brand": "Acer",
+    "model": "KG272U Gbmiipfx",
+    "image": "https://m.media-amazon.com/images/I/51xeGd8m6pL._SL500_.jpg",
+    "price": {
+      "value": 119.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 545,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "✅ RISOLUZIONE WQHD (2560x1440): date vita ai vostri spettacoli e film preferiti. Sperimentate dettagli più nitidi e colori più precisi con il monitor 27 pollici con risoluzione WQHD",
+      "✅ FREQUENZA DI AGGIORNAMENTO A 120 HZ: i monitor gaming da 27\" a 120 Hz riducono efficacemente l'affaticamento degli occhi e lo sfarfallio, offrendo un'esperienza visiva fluida",
+      "✅ TECNOLOGIA IN-PLANE-SWITCHING: il monitor con pannello IPS (In-Plane Switching) offre visibilità da più angolazioni e colori vividi",
+      "✅ TEMPO DI RISPOSTA DI 1MS (VRB): anche quando l'azione si fa frenetica, il Visual Response Boost di 1 ms garantisce immagini chiare e prive di sfocature",
+      "✅ ZEROFRAME PRO: migliorate il divertimento e la visibilità del monitor pc con il design ZeroFrame Pro"
+    ]
+  },
+  {
+    "asin": "B0H37LKT3Y",
+    "category": "monitor-gaming",
+    "title": "LG Monitor 27U411B 27\" IPS Full HD 144Hz per lavoro, studio e gaming | 1ms MBR, colori accurati sRGB 99%, schermo antiriflesso, Flicker Safe e Reader Mode per il comfort visivo",
+    "brand": "LG",
+    "model": "27U411B-B.AEU",
+    "image": "https://m.media-amazon.com/images/I/41idsa1yvxL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 247,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Display IPS Full HD 27\" per immagini nitide e colori accurati: schermo da 27 pollici con risoluzione 1920x1080 e tecnologia IPS per una resa cromatica fedele e ampi angoli di visione",
+      "144Hz per una visione fluida e reattiva: frequenza di aggiornamento fino a 144Hz per immagini più scorrevoli e maggiore comfort durante lavoro, video e gaming",
+      "1ms MBR per ridurre il motion blur: tempo di risposta con Motion Blur Reduction per scene più nitide e maggiore precisione nelle azioni veloci",
+      "HDR10 e sRGB 99% per colori più realistici: maggiore contrasto e riproduzione cromatica accurata per immagini più vive e dettagliate",
+      "FreeSync Premium per un’esperienza più stabile: riduce tearing e stuttering sincronizzando il monitor con la scheda grafica per un gameplay più fluido"
+    ]
+  },
+  {
+    "asin": "B0H45G5VK3",
+    "category": "monitor-gaming",
+    "title": "LG Monitor 24U411B 2026, 24\" Full HD IPS 144Hz FreeSync Premium | Colori accurati con HDR10, sRGB 99% e immagini fluide a 144Hz, ideale per lavoro, studio, streaming e gaming",
+    "brand": "LG",
+    "model": "24U411B-B.AEU",
+    "image": "https://m.media-amazon.com/images/I/41VTPm6MowL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 448,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "MONITOR 24\" FHD IPS: immergiti in colori brillanti e immagini nitide da qualsiasi angolo di visione con lo schermo Full HD (1920x1080), ideale per lavoro, studio e contenuti multimediali.",
+      "HDR 10 E sRGB 99%: goditi colori vividi e realistici con la copertura al 99% dello spazio colore sRGB e la compatibilità HDR 10.",
+      "REFRESH RATE 144HZ: il refresh rate a 144Hz rende più fluidi scrolling, video e applicazioni quotidiane, offrendo maggiore reattività anche nel gaming.",
+      "FLUIDITÀ SENZA INTERRUZIONI: AMD FreeSync Premium contribuisce a ridurre tearing e scatti dell'immagine durante l'utilizzo con schede video compatibili.",
+      "MASSIMA PRODUTTIVITÀ CON LG SWITCH APP: dividi lo schermo fino a 6 sezioni, organizza facilmente le finestre e gestisci più sorgenti contemporaneamente grazie alle modalità di visualizzazione affiancata o in finestra, ideali per il multitasking quotidiano."
+    ]
+  },
+  {
+    "asin": "B0G5Q8ZZL9",
+    "category": "monitor-gaming",
+    "title": "msi MAG 256FA E20 Monitor Gaming 24,5\" 1920x1080 FHD Rapid IPS, 200 Hz | 0,5 ms, HDR Ready, AMD FreeSync Premium, Eye Care, AI Vision, HDMI 2.0b, DP 1.2a, senza cornice, compatibile VESA",
+    "brand": "msi",
+    "model": "4711377398015",
+    "image": "https://m.media-amazon.com/images/I/51W6gK7SaEL._SL500_.jpg",
+    "price": {
+      "value": 121.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 1921,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Qualità d’Immagine Rapid IPS e Gaming Senza Cornice – I monitor con pannello Rapid IPS MSI offrono colori intensi e supportano angoli di visione ampi 178°; il design frameless riduce le linee della cornice tra i monitor",
+      "24,5\" Full HD, 200 Hz Rapid IPS – Pannello Rapid IPS 1920x1080 (16:9) con refresh rate di 200 Hz per movimenti fluidi e tracking preciso; tempo di risposta 0,5 ms (GtG, Min.) ideale per eventi eSport",
+      "Ampio Gamut Colore – Il MAG 256FA E20 supporta fino a 1,07 miliardi di colori (8-bit + FRC) con 99% sRGB per un’elevata accuratezza cromatica; include Anti-Flicker e Less Blue Light per ridurre lo sfarfallio e limitare l’emissione di luce blu",
+      "Contrasto Dinamico e AI Vision – Il pannello Rapid IPS offre un contrasto nativo 1000:1 e supporta il contrasto dinamico 100.000.000:1; la tecnologia MSI AI Vision, un smart black tuner, migliora i dettagli nelle aree scure e ottimizza luminosità e color",
+      "Connettività HDMI CEC – Le opzioni di collegamento per console e laptop includono DisplayPort 1.2a (FHD@200 Hz) e HDMI 2.0b (FHD@200 Hz) CEC; il retro del monitor è dotato di un joystick a 5 vie per la navigazione"
+    ]
+  },
+  {
+    "asin": "B0F9Z1SS65",
+    "category": "monitor-gaming",
+    "title": "ASUS TUF GAMING VG249Q5R, Monitor Gaming da 23,8\" FHD Fast IPS, Nero | (1920x1080), 0,3ms GTG Response Time, 200Hz, ELMB, Altoparlanti, DisplayPort e HDMI, DisplayWidget Center, AI Visual",
+    "brand": "ASUS",
+    "model": "90LM0BT0-B01E71",
+    "image": "https://m.media-amazon.com/images/I/41spSwEF3cL._SL500_.jpg",
+    "price": {
+      "value": 115.94,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 3537,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Monitor da gioco Full HD (1920x1080) da 23,8 pollici con frequenza di aggiornamento di 200 Hz, progettato per giocatori professionisti e gameplay coinvolgente",
+      "La tecnologia ASUS Extreme Low Motion Blur (ELMB) consente agli ELMB e alle tecnologie con VRR di lavorare contemporaneamente per eliminare ghosting e tearing, ottenendo così una grafica di gioco nitida con frame rate elevati",
+      "DisplayWidget Center consente di regolare facilmente le impostazioni del monitor con il semplice utilizzo del mouse",
+      "La tecnologia TUF Gaming A.I, dotata di funzionalità AI, permette di rendere migliore l'esperienza di gioco degli utenti",
+      "Connettività estesa, grazie alla DisplayPort 1.4, alle due porte HDMI 2.0 e al Jack Audio; è inoltre dotato di due altoparlanti"
+    ]
+  },
+  {
+    "asin": "B0GSH2S75J",
+    "category": "monitor-gaming",
+    "title": "Lenovo LOQ 24-10 Monitor Gaming 24\" 200Hz, 0.5 ms, IPS FHD (1920x1080) AMD FreeSync Premium, DP 1.4, 2x HDMI 2.1, VESA 100x100 - Ideale per Esport, FPS e Console",
+    "brand": "Lenovo",
+    "model": "68F1GACBIT",
+    "image": "https://m.media-amazon.com/images/I/415+e-Jf+DL._SL500_.jpg",
+    "price": {
+      "value": 99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 1380,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "👾 Gioca, trasmetti, crea e lascia il segno: Gioca, trasmetti, crea e conquista la lega più grande con Lenovo LOQ 24‑10: il suo display IPS da 23,8'' con risoluzione FHD (1920 × 1080), formato 16:9 e cornici NearEdgeless su 3 lati ti offre un’esperienza straordinaria e realistica che apre un mondo di gaming, video e creazione di contenuti.",
+      "Movimenti fluidi in tempo reale: L’incredibile frequenza di aggiornamento rapida a 200Hz e il tempo di risposta 0,5 ms MPRT ti offrono un vantaggio nel gioco ed eliminano ghosting, stuttering e distorsioni, garantendo un’immagine fluida, vivida e profonda mentre ti godi scene ad alta velocità nei tuoi giochi o nei tuoi video in streaming.",
+      "Più connettività, creatività e un passo avanti: Il monitor Lenovo LOQ 24‑10 diventa il tuo compagno ideale per l’uso quotidiano grazie a 2x HDMI 2.1 (TMDS) e 1x DP 1.4 (segnale video), che ti permettono di collegare contemporaneamente la tua console, le cuffie e gli accessori mentre giochi.",
+      "Libera la potenza dei colori: Puoi vivere un’esperienza cromatica intensa grazie al display WLED con una copertura sRGB del 99% + HDR10 e un’area sRGB fino al 118%, che offre tonalità più ricche, realistiche e profonde, rendendo il tuo gioco ancora più immersivo.",
+      "Sincronizzazione oltre i limiti: AMD FreeSync Premium elimina tearing e flickering durante il gioco, mentre il supporto VESA Adaptive Sync regola ogni fotogramma per garantire un’elevata fluidità e precisione, permettendoti di essere sempre un passo avanti ai tuoi avversari."
+    ]
+  },
+  {
+    "asin": "B0HDTHGZGW",
+    "category": "monitor-gaming",
+    "title": "ASUS Eye Care Gaming Monitor VY249HG2-23,8\" Full HD (1920x1080) IPS, 144Hz, 1ms MPRT, AMD FreeSync, Frameless, Eye Care Plus, antibatterico, HDMI/VGA, VESA, garanzia di 3 anni, nero",
+    "brand": "ASUS",
+    "model": "VY249HG2",
+    "image": "https://m.media-amazon.com/images/I/51pkyOwRwmL._SL500_.jpg",
+    "price": {
+      "value": 101.22,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 8216,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Display IPS senza cornice Full HD (1920x1080) da 23,8\" con ampi angoli di visione di 178°, 16,7 milioni di colori e rivestimento antiriflesso per immagini nitide e uniformi da qualsiasi angolazione.",
+      "La frequenza di aggiornamento SmoothMotion a 144 Hz e il tempo di risposta MPRT di 1 ms offrono un movimento senza sbavature, senza strappi e sfocature - 2,5 volte più veloce dei monitor standard a 60 Hz - ideale per giochi casual, video e lavoro quotidiano.",
+      "AMD FreeSync (48-144Hz tramite HDMI) con ASUS ComfortRate elimina lo strappo dello schermo e la balbuzie riducendo lo sfarfallio della luminosità ad alte frequenze di aggiornamento per un gameplay confortevole e fluido.",
+      "Eye Care Plus: certificazione TÜV Rheinland Flicker-Free e Low Blue Light, oltre a Color Augmentation, Rest Reminder, Reading Strips e un trattamento antibatterico ionico-argento (ISO 22196) che inibisce la crescita batterica fino al 99,9% sul midframe e sui tasti di scelta rapida.",
+      "Modalità GamePlus, QuickFit e SPLENDID; ASUS DisplayWidget Center (Windows/MacOS); HDMI v1.4 + VGA + jack per auricolari; 100 x 100 mm VESA montabile a parete; blocco Kensington; garanzia del produttore di 3 anni."
+    ]
+  },
+  {
+    "asin": "B0DD3YLTXY",
+    "category": "monitor-gaming",
+    "title": "LC-Power LC-M24-FHD-165-C-V2 Monitor Gaming Curvo 24 Pollici, FHD 1920x1080, VA Schermo, 1ms 165Hz 1500R, Adaptive-Sync, Inclinazione Regolabile, HDMI 2.0/DP 1.4 VESA 100x100 per PC laptop PS5 e altro",
+    "brand": "LC-Power",
+    "model": "LC-POWER",
+    "image": "https://m.media-amazon.com/images/I/51PJZ-T7yUL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 2537,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Il monitor curvo LC-Power da 24 pollici offre una risoluzione FHD (1920 x 1080 pixel) e una frequenza di aggiornamento 165 Hz, garantendo immagini nitide, video fluidi e scene dinamiche prive di scatti.",
+      "Il display curvo 1500R avvolge lo sguardo per un’esperienza più immersiva e realistica. In più, la tecnologia Low Blue Light e la funzione Flicker-Free proteggono la vista, garantendo comfort anche nelle lunghe sessioni di gioco o lavoro.",
+      "Dotato di HDR-Ready, FreeSync e Overdrive, riduce sfocature, strappi e ritardi; la compatibilità G-SYNC e il tempo di risposta di 1 ms (MPRT) assicurano un gameplay fluido e preciso.",
+      "Monitor 24 pollici di nuova generazione con una luminosità di 300 (±20) cd/m², supporto per il formato 16:9 e copertura sRGB al 99,9%, per colori più ricchi e dettagli più nitidi.",
+      "Il monitor pc 24 pollici supporta un’inclinazione di +15°/-5°, è compatibile con VESA 100 x 100 mm e offre una connettività completa con 2 x HDMI 2.0, 2 x DisplayPort 1.4 e uscita audio, assicurando massima flessibilità e comfort."
+    ]
+  },
+  {
+    "asin": "B0BRL8B5L5",
+    "category": "monitor-gaming",
+    "title": "Samsung Monitor Gaming Odyssey G5 (C34G55), Curvo (1000R), 34\", 3440x1440 (Ultra WQHD), 21:9, HDR10, VA, 165 Hz, 1 ms, FreeSync Premium, HDMI, Display Port, PBP, Flicker Free",
+    "brand": "Samsung",
+    "model": "LC34G55TWWPXEN",
+    "image": "https://m.media-amazon.com/images/I/41d8jWj1xBL._SL500_.jpg",
+    "price": {
+      "value": 239,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "salesRank": 2034,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "Samsung Monitor Gaming Odyssey G5, 34\", Curvo (1000R)",
+      "3440x1440 (Ultra WQHD), Pannello VA, 21:9, HDR10",
+      "Refresh Rate 165 Hz, Response Time 1 ms (MPRT), FreeSync Premium",
+      "Flicker Free, Eye Saver Mode",
+      "1 HDMI, 1 Display Port"
+    ]
+  },
+  {
+    "asin": "B0C28PRD8V",
+    "category": "monitor-gaming",
+    "title": "Acer Nitro XV271UM3bmiiprfx, Monitor Gaming PC 27\", Display IPS WQHD, 180 Hz, 0,5 ms, FreeSync Premium, HDMI 2.0, DP 1.2, ZeroFrame, Speaker Integrati, Regolazione in altezza, Cavi DP, HDMI Inclusi",
+    "brand": "Acer",
+    "model": "UM.HX1EE.302",
+    "image": "https://m.media-amazon.com/images/I/516uV0lvh-L._SL500_.jpg",
+    "price": {
+      "value": 149,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 18,
+      "salesRank": 1610,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "✅ RISOLUZIONE WQHD (2560x1440): i giochi sono più coinvolgenti e le funzionalità nascoste più evidenti con il monitor 27 pollici con risoluzione WQHD",
+      "✅ FREQUENZA DI AGGIORNAMENTO A 180 HZ: con il monitor gaming da 27\" avrete l'esperienza di una visione ultra-fluida con un rendering dei fotogrammi più veloce e un minore ritardo di input grazie a una rapida frequenza di aggiornamento di 180 Hz",
+      "✅ AMD FREESYNC PREMIUM: la tecnologia AMD FreeSync Premium permette un gioco fluido e riduce il tearing del monitor pc. Le immagini di gioco sono rese fluide e scorrevoli",
+      "✅ 1 MS (VRB): godetevi un gioco più chiaro e coinvolgente senza sfocature grazie al rapido tempo di risposta di 1 ms Visual Response Boost",
+      "✅ SUPPORTO HDR10: lo schemo pc gaming da 27 pollici, ha immagini più realistiche e naturali con un rapporto di contrasto e a una combinazione di colori più ampia grazie all'HDR"
+    ]
+  },
+  {
+    "asin": "B0CZ3L35FV",
+    "category": "monitor-gaming",
+    "title": "LG UltraGear 27GS60QC Monitor Gaming 27\" QHD (2560x1440) 180Hz Curvo | 1ms, AMD FreeSync Premium, HDR10 e gameplay fluido e coinvolgente grazie al design curvo",
+    "brand": "LG",
+    "model": "27GS60QC-B",
+    "image": "https://m.media-amazon.com/images/I/417K8m5+7rL._SL500_.jpg",
+    "price": {
+      "value": 164.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:34.787Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 19,
+      "salesRank": 286,
+      "checkedAt": "2026-12-30T11:55:34.787Z"
+    },
+    "features": [
+      "REFRESH RATE 180HZ: visualizza più velocemente il frame successivo, per un'esperienza di gioco più fluida e una maggiore competitività sugli avversari.",
+      "TEMPO DI RISPOSTA 1MS: agevola la fluidità del gioco con sfocature ed effetto ghosting ridotti, per assicurarti un vantaggio competitivo rispetto agli avversari.",
+      "DISPLAY 27\" CURVO 1440p: la curvatura da 1000R assicura un'esperienza visiva coinvolgente, per sessioni di gioco ancora più intense ed immersive.",
+      "AMD FREESYNC E ADAPTIVESYNC: gioca con la massima fluidità anche nelle azioni più concitate, con effetti di tearing e stuttering ridotti.",
+      "FUNZIONI GAMING: potenzia la tua esperienza di gioco grazie a Black Stabilizer, Dynamic Action Sync, Crosshair e il contatore di FPS."
+    ]
+  },
+  {
+    "asin": "B07DTGXKK7",
+    "category": "monitor-gaming",
+    "title": "AOC Monitor Italia AOC C27G1 Monitor Gaming Curvo da 27\"",
+    "brand": "AOC",
+    "rating": {
+      "average": 4.6,
+      "count": 3157,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/513fYeTLg-L._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Estetica",
+        "Rapporto qualità-prezzo",
+        "Stabilità"
+      ],
+      "mixed": [
+        "Qualità dell'immagine",
+        "Funzionalità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Monitor gaming con display da 27 pollici Curvo, pannello VA, Full HD con refresh a 144Hz RT 1 msec",
+      "Ampia connettività: 1 Porta D-SUB, 2 porte HDMI, 1 porta Display",
+      "Dotato della tecnologia FreeSync per eliminare il tearing e gli scatti delle immagini e il ritardo di input",
+      "Elegante Design, cornice framless e colore Nero - Rosso; base Regolabile in Altezza",
+      "Tecnologia Flicker free e Anti-Blue Light, che riduce l'affaticamento della vista per una visione più confortevole"
+    ]
+  },
+  {
+    "asin": "B0F2KBZ7WQ",
+    "category": "monitor-gaming",
+    "title": "Alienware 27 Monitor Gaming - AW2725DM, QHD (2560x1440), 180Hz, Fast IPS",
+    "brand": "Alienware",
+    "rating": {
+      "average": 4.7,
+      "count": 506,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41iCqRguBzL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Qualità dell'immagine",
+        "Colori",
+        "Regolabilità",
+        "Rapporto qualità-prezzo"
+      ],
+      "mixed": [
+        "Luminosità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "PRESTAZIONI DA GAMING ESTREME: Gioca al massimo grazie a un refresh rate di 180Hz e tempo di risposta di 1ms (GTG) per immagini fluide e reattive senza lag.",
+      "RISOLUZIONE QHD NITIDA: Schermo da 27” QHD (2560 x 1440) con tecnologia Fast IPS per colori brillanti, immagini dettagliate e angoli di visione ampi.",
+      "SINCRONIZZAZIONE TRIPLA: AMD FreeSync, NVIDIA G-Sync Compatible e VESA AdaptiveSync assicurano gameplay senza tearing o stuttering, su PC e console.",
+      "HDR COINVOLGENTE: Certificazione VESA DisplayHDR 400 e copertura del 95% DCI-P3 per un’eccezionale resa cromatica e contrasto realistico.",
+      "REGOLAZIONI COMPLETE: Regola altezza, inclinazione, rotazione e orientamento. Ampia connettività: 1x DP 1.4, 2x HDMI 2.1, 3x USB 3.2."
     ]
   }
 ]

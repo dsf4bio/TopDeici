@@ -1,25 +1,5 @@
 [
   {
-    "asin": "B0DRFPNJKY",
-    "category": "smartphone",
-    "title": "Xiaomi Poco X7 5G Smartphone 12GB RAM 512GB ROM",
-    "brand": "Xiaomi",
-    "rating": {
-      "average": 4.7,
-      "count": 1140,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/3120LfwiXML._SL500_.jpg",
-    "features": [
-      "Display curvo CrystalRes 1.5K AMOLED, con certificazione HDR10+, frequenza di aggiornamento di 120Hz, campionamento istantaneo del tocco a 2560Hz e risoluzione super touch 16x, per immergersi nella grafica e ottenere migliori prestazioni nei giochi FPS.",
-      "POCO X7 ha fino a 12GB di RAM e 512GB di storage, con possibilità di espandere la memoria fino a 24GB di RAM, consentendo di gestire più app e attività con facilità.",
-      "POCO X7 è dotato di una robusta batteria da 5110 mAh (tip) con ricarica turbo da 45W, che consente agli utenti di godere di un'intera giornata di utilizzo.",
-      "50 MP main camera with OIS, 8 MP ultra wide-angle, 2 MP macro camera.",
-      "IP68 dust and water resistance, Dimensity 7300-Ultra Processor."
-    ]
-  },
-  {
     "asin": "B0D37SWBYQ",
     "category": "smartphone",
     "title": "Samsung Galaxy A55 5G, Smartphone Android 14",
@@ -108,80 +88,6 @@
     ]
   },
   {
-    "asin": "B0DSMWQTXH",
-    "category": "smartphone",
-    "title": "XIAOMI POCO X7 Pro - Smartphone de 12+512GB",
-    "brand": "XIAOMI",
-    "rating": {
-      "average": 4.6,
-      "count": 2717,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41JFM+YXKnL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Prestazioni",
-        "Rapporto qualità-prezzo",
-        "Velocità",
-        "Estetica"
-      ],
-      "mixed": [
-        "Durata batteria",
-        "Qualità fotografica"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "POCO X7 Pro features a stunning 6.67 120Hz CrystalRes 1.5K AMOLED display, which offers a maximum brightness of 3200 nits and an instant touch sampling rate of 2560Hz.",
-      "POCO X7 Pro comes with the latest Xiaomi HyperOS 2 which, along with the advanced hardware platform, delivers a faster, smarter and smoother user experience.",
-      "POCO X7 Pro is the first to implement the flagship Dimensity 8400-Ultra processor, making it a leading competitor with an AnTuTu score of 1,704,330¹ in its price segment. With an All-Big-Core design, the advanced 4nm SoC achieves a 50%¹ increase in AI performance.",
-      "POCO X7 Pro is equipped with a 6000mAh battery (typical). The 90W overcharge only takes 42 minutes to reach 100% charge. In addition to the charging speed, the battery life is also impressive.",
-      "POCO X7 Pro marks a breakthrough in camera technology, featuring a superior 50MP main camera with OIS, 8MP ultra wide angle and a great camera."
-    ]
-  },
-  {
-    "asin": "B0F3F8YXF1",
-    "category": "smartphone",
-    "title": "Samsung A566 GALAXY A56 ENTERPRISE EDITION (6.7'' - 8/128GB) GRAPHITE",
-    "brand": "Samsung",
-    "price": {
-      "value": 360,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.7,
-      "count": 646,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31GWsXbG6XL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Rapporto qualità-prezzo",
-        "Affidabilità",
-        "Durata batteria",
-        "Prestazioni"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Samsung",
-      "2 anni"
-    ],
-    "priceHistory": [
-      {
-        "value": 360,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
     "asin": "B088K8QMPB",
     "category": "smartphone",
     "title": "Xiaomi Redmi Note 11S Smartphone, 6GB RAM 128GB ROM",
@@ -227,36 +133,43 @@
     ]
   },
   {
-    "asin": "B0FQFJRZNZ",
+    "asin": "B0F3F8YXF1",
     "category": "smartphone",
-    "title": "Apple iPhone 17 256 GB: display 6,3\" con ProMotion, chip A19",
-    "brand": "Apple",
+    "title": "Samsung A566 GALAXY A56 ENTERPRISE EDITION (6.7'' - 8/128GB) GRAPHITE",
+    "brand": "Samsung",
+    "price": {
+      "value": 360,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
     "rating": {
-      "average": 4.6,
-      "count": 1514,
+      "average": 4.7,
+      "count": 646,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/31Ci0aKc3LL._SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/31GWsXbG6XL._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
-        "Estetica",
-        "Prestazioni",
-        "Affidabilità"
+        "Affidabilità",
+        "Durata batteria",
+        "Prestazioni"
       ],
-      "mixed": [
-        "Durata batteria"
-      ],
+      "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
     },
     "features": [
-      "NATO PER PIACERE, FATTO PER DURARE — iPhone 17 è disponibile in cinque splendidi colori, ha un display da 6,3\" più luminoso e la parte frontale in Ceramic Shield 2, tre volte più resistente ai graffi.",
-      "DISPLAY DA 6,3\" CON PROMOTION: PIÙ LUMINOSO E BRILLANTE — Con la tecnologia ProMotion fino a 120Hz tutto scorre alla grande, e 3000 nit di luminosità di picco garantiscono un contrasto migliore all’aperto. E il display ha il 33% di riflessi in meno.",
-      "FOTO STREPITOSE — Foto ad altissima risoluzione per impostazione predefinita, grazie al sistema a doppia fotocamera Fusion da 48MP con zoom 2x di qualità ottica e ultra-grandangolo Fusion da 48MP.",
-      "FOTOCAMERA FRONTALE CENTER STAGE DA 18MP — Ancora più modi per trovare l’inquadratura giusta. Selfie di gruppo più facili, video con Acquisizione doppia per riprendere in simultanea te e la scena che hai davanti. E molto altro.",
-      "CHIP A19: UN CAMPIONE CHE SA DOSARE LE ENERGIE — Con una GPU 5‑core, il Neural Engine migliorato scatena Apple Intelligence, i giochi più evoluti e tutto quel che fai sul tuo iPhone."
+      "Samsung",
+      "2 anni"
+    ],
+    "priceHistory": [
+      {
+        "value": 360,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
     ]
   },
   {
@@ -307,39 +220,6 @@
     }
   },
   {
-    "asin": "B0GQVBFD3Z",
-    "category": "smartphone",
-    "title": "Apple iPhone 17e 256 GB: display Super Retina XDR da 6,1'', chip A19",
-    "brand": "Apple",
-    "rating": {
-      "average": 4.8,
-      "count": 319,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31UowuM-+rL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Rapporto qualità-prezzo",
-        "Estetica",
-        "Prestazioni",
-        "Affidabilità"
-      ],
-      "mixed": [
-        "Dimensioni"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "COGLI L’OTTIMO - iPhone 17e ha molte delle fantastiche funzioni di iPhone 17, ma a un prezzo più contenuto.",
-      "DESIGN RESISTENTE. SCHERMO SPETTACOLARE - Favoloso display Super Retina XDR da 6,1\". Parte frontale in Ceramic Shield 2, tre volte più resistente ai graffi rispetto ad iPhone 16e. Con la porta USB C puoi ricaricare, collegare i dispositivi Apple e anche una vasta gamma di accessori.",
-      "UN GIORNO INTERO DI AUTONOMIA - Manda messaggi, naviga online, guarda film e serie TV per ore e ore.",
-      "RICARICA WIRELESS VELOCE MAGSAFE. BASTA UN CLIC - iPhone 17e consente la ricarica wireless fino a 15W, contro i 7,5W di iPhone 16e. Quindi, quando devi ridare vita alla batteria, puoi farlo in modo semplice, comodo e rapido.",
-      "CHIP A19. VA FORTE E VA TANTO - Con il chip A19 tutto quello che fai è fluido e rapido, oggi come domani. Ti dà potenza pura per i giochi AAA, lo streaming 4K e tanto altro."
-    ]
-  },
-  {
     "asin": "B0GPDTSN41",
     "category": "smartphone",
     "title": "Samsung Galaxy S26 256GB Cobalt Violet",
@@ -378,6 +258,450 @@
         "value": 706.79,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0HTJPZ163",
+    "category": "smartphone",
+    "title": "Blackview FORT 2 Rugged Smartphone, 10.7mm NFC Cellulari Resistente Nero | 24(6+18) GB+128GB/2TB Ultra-leggero 245g Telefono Indistruttibile, 6,56\" HD+, IP69K Impermeabile, 16MP, OTG/3Anni Garanzia",
+    "brand": "Blackview",
+    "model": "FORT 2",
+    "image": "https://m.media-amazon.com/images/I/51eee1XJq7L._SL500_.jpg",
+    "price": {
+      "value": 259.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 85759,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "【Ultrasottile 10,7 mm e ultraleggero 245 g – Comfort ogni giorno】 Il Blackview FORT 2 rugged phone combina protezione e praticità in un design sottile. Con uno spessore di soli 10,7 mm e un peso di 245 g, è comodo da tenere in mano, facile da utilizzare con una sola mano e pratico da riporre in tasca o nello zaino. Il design bicolore Midnight Black e Infinity White, l'anello metallico intorno alla fotocamera posteriore e la superficie antiscivolo gli conferiscono un aspetto moderno. Ideale per chi cerca un rugged phone resistente senza rinunciare alla comodità quotidiana.",
+      "【IP68/IP69K e MIL-STD-810H – Protezione affidabile all'aperto】 Pioggia, polvere, urti accidentali e condizioni di lavoro impegnative: il telefono rugged Blackview FORT 2 è certificato IP68/IP69K e MIL-STD-810H. È progettato per resistere a cadute da un'altezza fino a 1,5 m e all'immersione in acqua fino a 1,5 m per 30 minuti, offrendo anche una protezione completa dalla polvere. Perfetto per campeggio, escursioni, cantieri, magazzini e attività outdoor. Uno smartphone resistente per affrontare situazioni in cui i telefoni tradizionali possono mostrare i propri limiti.",
+      "【Android 16 e processore Octa-Core – Tutto ciò che serve ogni giorno】 Il rugged smartphone Blackview integra Android 16 e un processore octa-core per gestire comodamente le attività quotidiane: messaggi, navigazione web, video e passaggio tra diverse applicazioni. Doke OS 5.0 arricchisce l'esperienza con un'interfaccia pratica e miglioramenti nella gestione del sistema, nelle interazioni e nelle funzioni della fotocamera. Una combinazione pensata per chi desidera uno smartphone robusto, adatto sia al lavoro che alla vita di tutti i giorni.",
+      "【24GB RAM (6GB + 18GB di espansione) e 128GB ROM – Spazio per tutto ciò che conta】 Il Blackview FORT 2 robusto smartphone dispone di 6GB di RAM fisica, espandibile virtualmente con altri 18GB per raggiungere fino a 24GB di RAM complessivi. I 128GB di memoria interna offrono spazio per applicazioni, foto, video e documenti, mentre lo slot per scheda TF supporta un'espansione fino a 2TB. Dai file di lavoro ai ricordi di viaggio, puoi avere i tuoi contenuti sempre con te. La memoria estesa offre maggiore flessibilità nell'utilizzo di più applicazioni.",
+      "【Display HD+ da 6,56 pollici e tasto personalizzabile】 Il display HD+ da 6,56 pollici con luminosità di 450 nit offre una visualizzazione confortevole di messaggi, mappe, video e applicazioni. Il tasto di scelta rapida personalizzabile permette di attivare rapidamente funzioni utili come torcia, screenshot, modalità SOS e fotocamera subacquea. Basta una pressione breve o prolungata per richiamare la funzione desiderata, senza perdere tempo nei menu. Una soluzione pratica per chi lavora all'aperto o ama le attività outdoor."
+    ]
+  },
+  {
+    "asin": "B0HN7N2PMG",
+    "category": "smartphone",
+    "title": "realme P4 Lite Smartphone Batteria 6600mAh, 6,8\" HD+ a 120Hz Display, AI Gaming Partner, Fino a 12GB RAM e 64GB ROM, Dual SIM e microSD Slot, Ricarica 15W, ArmorShell, Android 16 Cellulare, Viola",
+    "brand": "realme",
+    "model": "RMX5378",
+    "image": "https://m.media-amazon.com/images/I/419VmhUGObL._SL500_.jpg",
+    "price": {
+      "value": 139.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 882,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "[BATTERIA TITAN DA 6600mAh E RICARICA INVERSA]: Lo smartphone realme P4 Lite 4G offre una batteria Titan da 6600mAh, con 1600 cicli di ricarica secondo i dati di laboratorio realme. Questo cellulare Android supporta la ricarica USB-C fino a 15W e la ricarica inversa cablata da 6W per alimentare dispositivi compatibili. Pensato per accompagnarti tra chiamate, messaggi e contenuti quotidiani. L’autonomia varia in base all’utilizzo.",
+      "[DISPLAY 120Hz E MODALITÀ AUDIO AL 300%]: Il realme P4 Lite è uno smartphone con display 120Hz da 6,8 pollici HD+ LCD, con frequenza adattiva a 60/90/120Hz. La modalità ad alta luminosità raggiunge 900 nit tipici; DC Dimming e comfort visivo offrono opzioni per la lettura. Questo cellulare multimediale include la modalità Ultra Volume fino al 300% per la riproduzione audio, utile quando ascolti contenuti in ambienti rumorosi. Il cellulare offre un'esperienza visiva e audio adatta all'uso quotidiano.",
+      "[RAM DINAMICA FINO A 12GB, 128GB ROM E RAFFREDDAMENTO]: Il realme P4 Lite combina 4GB di RAM fisica con fino a 8GB di RAM virtuale ricavati dalla ROM, per un totale massimo di 12GB. Questo smartphone con 128GB di ROM integra il processore octa-core UNISOC T7250 e un sistema di raffreddamento in grafite che aiuta a dissipare il calore. Il cellulare con memoria espandibile supporta microSD fino a 2TB. La scheda si acquista separatamente.",
+      "[NEXT AI E PRO EDITING STUDIO]: Il realme P4 Lite è uno smartphone Android con realme UI su Android 16 e strumenti NEXT AI. In Pro Editing Studio, AI Eraser rimuove persone e oggetti indesiderati, AI Clear Face migliora la nitidezza dei volti e AI Image Matting ritaglia i soggetti per creare adesivi. Questo cellulare offre strumenti di editing AI per personalizzare facilmente le immagini.",
+      "[ARMORSHELL, IP64 E WET HAND TOUCH 2.0]: Il realme P4 Lite unisce la protezione ArmorShell alla resistenza IP64 contro polvere e schizzi. Wet Hand Touch 2.0 facilita l’uso del touchscreen con mani bagnate. Questo smartphone Dual SIM ospita due nano-SIM e una microSD contemporaneamente. Il cellulare realme integra lo sblocco con impronta laterale e un jack da 3,5mm, in un corpo di circa 8,38mm di spessore e 208g di peso."
+    ]
+  },
+  {
+    "asin": "B0GZ33JH8P",
+    "category": "smartphone",
+    "title": "realme C71 Smartphone 256GB con Batteria 6000mAh e Ricarica 45W, Verde | Telefono Cellulare Sbloccato Fino a 12GB RAM e 120Hz Display, Cellulari Android Dual SIM con Impronta Digitale Laterale, NFC",
+    "brand": "realme",
+    "model": "C71",
+    "image": "https://m.media-amazon.com/images/I/41+0-e7fr0L._SL500_.jpg",
+    "price": {
+      "value": 166,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 1743,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "【Ricarica 45W e batteria da 6000 mAh】Scopri una velocità di ricarica rivoluzionaria con la tecnologia di ricarica da 45W, che alimenta rapidamente la batteria da 6000 mAh di questo smartphone sbloccato. Di' addio ai lunghi tempi di ricarica e dai il benvenuto a una batteria con una durata prolungata per streaming, gaming e navigazione che durano tutto il giorno. Questo smartphone dual SIM è progettato per gli utenti che necessitano di potenza e velocità senza compromessi.",
+      "【Display immersivo a 120 Hz con touch ultra reattivo】Goditi un'esperienza visiva estremamente fluida sull'ampio display HD+ da 6,67 pollici. Con una frequenza di aggiornamento di 120 Hz e un'elevata frequenza di campionamento del tocco di 240 Hz, ogni scorrimento, scorrimento e tocco è incredibilmente reattivo, rendendolo ideale per il gaming mobile e la riproduzione di video vibranti. Il design elegante e sottile garantisce il comfort durante l'uso prolungato.",
+      "【Prestazioni potenti con 12GB di RAM + 256 GB di ROM】Questo smartphone Android offre prestazioni robuste con di 4 GB di RAM di base e 8 GB di RAM espandibile, abbinati a 256 GB di memoria interna, offrendo prestazioni elevate. Gestisci il multitasking quotidiano, archivia migliaia di foto e app e goditi un funzionamento fluido senza rallentamenti. Il potente processore octa-core garantisce un'esperienza utente fluida per tutte le tue esigenze.",
+      "【Sistema fotografico AI da 50 MP per foto cristalline】Cattura i momenti della vita con dettagli straordinari grazie all'avanzata fotocamera principale da 50 MP. Questo sistema fotografico per smartphone è progettato per scattare foto nitide e vivaci. Il sensore di sfarfallio aggiuntivo migliora la qualità dell'immagine in condizioni di luce artificiale. La fotocamera frontale è perfetta per selfie nitidi e videochiamate fluide.",
+      "【Sensore di impronte digitali laterale, NFC e protezione completa】Sblocca il tuo telefono in modo istantaneo e sicuro con il comodo sensore di impronte digitali laterale. Questo smartphone resistente è dotato anche di NFC integrato per comodi pagamenti contactless. Il tuo acquisto include una custodia protettiva e altro ancora, rendendo questo telefono Android sbloccato pronto all'uso fin da subito, combinando sicurezza, praticità e valore."
+    ]
+  },
+  {
+    "asin": "B0H4H6PYWC",
+    "category": "smartphone",
+    "title": "REDMI Note 17 5G, Smartphone 6+256GB, Sky Teal, Batteria da 7700 mAh | Snapdragon® 4 Gen 4, Ricarica Turbo 45W, Display AMOLED FHD+ 6,99\" Protezione Occhi, Xiaomi HyperOS, IP65, Fotocamera 50MP",
+    "brand": "Xiaomi",
+    "model": "Note 17 5G",
+    "image": "https://m.media-amazon.com/images/I/41fmfUUu5YL._SL500_.jpg",
+    "price": {
+      "value": 279,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 174,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "【Batteria Silicio-Carbonio da 7700mAh】 Elevata densità energetica e contenuto di silicio per una batteria sottile, leggera e potente, con certificazione TÜV SÜD 5 Stelle Per Le Prestazioni Della Batteria",
+      "【Ampio Display OLED da 6,99\"】 Vivi immagini immersive con colori vivaci, contrasto intenso e un’esperienza visiva più ampia sullo straordinario display OLED da 6,99\"",
+      "【Resistenza a Polvere e Acqua IP65】 Protezione Da Schizzi E Liquidi Nell’Uso Quotidiano. La tecnologia Wet Touch 2.0 garantisce un tocco reattivo anche con mani bagnate o unte",
+      "【Struttura Resistente】 Con Corning Gorilla Glass 7i, lo schermo resiste a urti e graffi quotidiani, per una maggiore tranquillità ovunque tu vada",
+      "【Fotocamera Principale Ultra-Nitida da 50MP】 Cattura ogni dettaglio con la fotocamera da 50MP, per immagini nitide, vivaci e realistiche in qualsiasi scenario"
+    ]
+  },
+  {
+    "asin": "B0GKFTSVNN",
+    "category": "smartphone",
+    "title": "Motorola moto g57 con 3 anni di garanzia 5G smartphone 8GB 256GB 50MP PANTONE Regatta",
+    "brand": "Motorola",
+    "model": "XT2537-2",
+    "image": "https://m.media-amazon.com/images/I/41s2FlJTgfL._SL500_.jpg",
+    "price": {
+      "value": 249.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 503,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "Approfitta di un anno extra di garanzia e vivi la tua esperienza in totale serenità, con la sicurezza di essere sempre protetto. Esplora senza paura grazie alla resistenza certificata Military Standard, a prestazioni contro le cadute fino a 3 volte migliori con Gorilla Glass 7i e alla resistenza all’acqua IP64.",
+      "Fotocamera Sony LYTIA 600 da 50 MP con moto ai. Scatta foto più nitide e vivaci senza sforzo, di giorno e di notte.",
+      "Processore super efficiente Snapdragon 6s Gen 4. Affronta la giornata con prestazioni più veloci, fino a 24 GB di RAM con RAM Boost e 256 GB di memoria interna.",
+      "Display ultra-luminoso e audio immersivo. Vedi chiaramente anche sotto la luce del sole su uno schermo FHD+ da 6,72” e goditi un suono avvolgente con gli altoparlanti stereo Dolby Atmos.",
+      "Energia per tutto il giorno in pochi minuti di ricarica. Ottieni fino al 90% di carica in meno di un’ora grazie alla ricarica rapidissima TurboPower da 30 W."
+    ]
+  },
+  {
+    "asin": "B0GFTP9F34",
+    "category": "smartphone",
+    "title": "realme P4 Lite Smartphone 4+128GB, Purple | Batteria Titan 6600mAh, Ricarica Rapida 15W e Ricarica Inversa 6W, Display HD LCD 6,8 pollici, frequenza 120Hz, IP64",
+    "brand": "realme",
+    "model": "RMX5378",
+    "image": "https://m.media-amazon.com/images/I/414xRCqFwrL._SL500_.jpg",
+    "price": {
+      "value": 155.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 6923,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "Display Ultra Fluido Il realme P4 Lite 4G Smartphone è dotato di un display LCD ultra fluido da 6,8 pollici a 120 Hz, garantendo scorrimento fluido e immagini chiare per navigazione quotidiana, streaming video e giochi leggeri, per un’esperienza visiva confortevole e immersiva.",
+      "Batteria ad Alta Autonomia Giornaliera Dotato di una batteria ad alta capacità da 6600 mAh con autonomia per tutta la giornata, supporta un utilizzo prolungato e riduce l’ansia di scarica. Soddisfa perfettamente il fabbisogno energetico per l’uso interno ed esterno quotidiano con prestazioni stabili e durature.",
+      "Fotocamera Posteriore ad Alta Definizione Il realme P4 Lite 4G Smartphone monta una fotocamera posteriore HD da 8 MP, in grado di scattare foto chiare e dettagliate in qualsiasi scenario quotidiano. Cattura perfettamente i momenti di vita e di viaggio, soddisfacendo tutte le esigenze di ripresa quotidiana.",
+      "Processore 4G Stabile ed Efficiente Alimentato dal chip 4G Unisoc T7250, offre prestazioni fluide e a basso consumo energetico. Gestisce senza sforzo app quotidiane, social e multitasking leggero, garantendo un funzionamento senza rallentamenti e una connessione di rete stabile.",
+      "Protezione IP64 e Funzionalità Pratiche Il realme P4 Lite 4G Smartphone dispone di certificazione IP64 resistente alla polvere e agli schizzi per una maggiore durabilità quotidiana. Supporta lo slot doppia SIM, permettendo di separare numeri personali e lavorativi per un utilizzo più comodo e flessibile."
+    ]
+  },
+  {
+    "asin": "B0HHMTBT1D",
+    "category": "smartphone",
+    "title": "OUKITEL C26 Android 16 Smartphone Offerta - 4GB+128GB 5150mAh Dual SIM,Nero | Android 16,batteria 5150mAh,6.63 Pollici 90Hz,fotocamera 13MP+5MP,4GB+128GB/1TB,Telefono Cellulare In Offerta,2 Anni Garanzia",
+    "brand": "OUKITEL",
+    "model": "C26",
+    "image": "https://m.media-amazon.com/images/I/413mjmx5C3L._SL500_.jpg",
+    "price": {
+      "value": 119.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 17285,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "【Android 16 e processore octa-core】OUKITEL C26 utilizza Android 16 con supporto OTA e il processore Unisoc T615 a otto core, con frequenza fino a 1,8GHz. Questo smartphone Android 16 gestisce chiamate, messaggi, navigazione, social network e contenuti multimediali nelle attività quotidiane.",
+      "【Display da 6,63 pollici a 90Hz】Lo schermo con risoluzione 576 × 1280 offre spazio per video, pagine web e messaggi, mentre la frequenza di aggiornamento a 90Hz rende più fluido lo scorrimento. Un cellulare con display 90Hz pratico per comunicazione e intrattenimento quotidiano.",
+      "【4GB RAM fisica e 128GB】I 4GB di RAM fisica possono essere affiancati da 12GB virtuali, fino a 16GB complessivi. La memoria interna da 128GB offre spazio per app, foto e documenti; con una scheda microSD fino a 1TB, venduta separatamente, questo smartphone 128GB può essere ulteriormente ampliato.",
+      "【Batteria da 5150mAh】La batteria da 5150mAh accompagna chiamate, navigazione e riproduzione multimediale durante la giornata, in base alle modalità d'uso. La ricarica USB-C da 10W e la ricarica inversa cablata aggiungono praticità a questo smartphone con batteria 5150mAh.",
+      "【Fotocamere e impronta laterale】La fotocamera posteriore da 13MP con autofocus e flash LED è adatta agli scatti quotidiani, mentre la fotocamera frontale da 5MP supporta selfie e videochiamate. Il lettore di impronte laterale consente uno sblocco pratico."
+    ]
+  },
+  {
+    "asin": "B0H6XTP3WL",
+    "category": "smartphone",
+    "title": "POCO X8, Smartphone 8+256GB, Nero, Batteria 8340mAh, HyperCharge 67W | 3500 nits Sunlight Display AMOLED 6,83\" 1.5K per Protezione Occhi, Snapdragon® 6s Gen 4, Fotocamera OIS 50MP,Xiaomi HyperOS 3",
+    "brand": "Xiaomi",
+    "model": "X8",
+    "image": "https://m.media-amazon.com/images/I/41WMpXfuVHL._SL500_.jpg",
+    "price": {
+      "value": 329.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 465,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "【Batteria Al Silicio-Carbonio da 8340mAh】Batteria da 8340mAh per oltre 2 giorni di autonomia, così puoi contare su energia affidabile e utilizzare lo smartphone senza interruzioni",
+      "【Display AMOLED Ultra-Luminoso da 6,83\" 1,5K】Risoluzione 1,5K, colori vividi, neri profondi e dettagli nitidi. Il touch sampling istantaneo fino a 3200Hz offre un controllo ultra-reattivo, ideale per il gaming",
+      "【Piattaforma Mobile Snapdragon 6s Gen 4】Processo a 4nm e architettura octa-core ad alte prestazioni per un’esperienza fluida nell’uso quotidiano, nel gaming e nell’intrattenimento",
+      "【Ritratti Realistici】Gli algoritmi avanzati di imaging AI migliorano nitidezza e dettagli, catturando ogni volto con texture naturali, colori accurati e un realismo straordinario",
+      "【67W HyperCharge – Potenza Quando Serve】La ricarica HyperCharge da 67W offre una ricarica rapida, contribuendo a preservare la salute della batteria nel lungo periodo, per essere sempre pronti all’uso"
+    ]
+  },
+  {
+    "asin": "B0HGY48PK8",
+    "category": "smartphone",
+    "title": "POCO C95 Pro, Smartphone 8+256GB, Nero, Batteria 7500mAh,Ricarica Turbo 45W | Display Immersivo da 6,9\" 120Hz, Potente Helio G91-Ultra, Doppia Fotocamera AI da 50 MP, HyperOS 3, 1 Anno Extra di Garanzia",
+    "brand": "Xiaomi",
+    "model": "C95 Pro",
+    "image": "https://m.media-amazon.com/images/I/41SYcGlI-7L._SL500_.jpg",
+    "price": {
+      "value": 239.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 2194,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "【Batteria ad Alta Capacità da 7500 mAh】Offre fino a 2 giorni di autonomia con una singola carica. Affidati a una batteria stabile e performante per affrontare la giornata senza preoccupazioni",
+      "【Ricarica Turbo da 45 W】35 minuti di ricarica per un'intera giornata di autonomia. La batteria mantiene oltre l'80% della capacità originale anche dopo 1.000 cicli completi di ricarica",
+      "【Ampio Display Immersivo da 6,9\"】L'ampio display da 6,9\" con elevata nitidezza offre un'esperienza visiva coinvolgente, ideale per gaming, streaming e navigazione",
+      "【Potente MediaTek Helio G91-Ultra】Grazie al processore octa-core MediaTek Helio G91-Ultra e fino a 16 GB di RAM espandibile, POCO C95 Pro offre prestazioni fluide e reattive per le attività quotidiane, il gaming e l'intrattenimento",
+      "【Sistema a Doppia Fotocamera AI da 50 MP】La fotocamera principale da 50 MP cattura dettagli nitidi, colori vivaci e immagini ricche di definizione, per scatti sempre più realistici"
+    ]
+  },
+  {
+    "asin": "B0GMJD6ND3",
+    "category": "smartphone",
+    "title": "Samsung Galaxy A57 5G, 128GB, Awesome Navy [Versione Italiana] | 3 anni di Garanzia, Smartphone sottile, Cerchia e Cerca, Gomma Oggetto, Volto Migliore, Tripla Camera, IP68, 5.000 mAh",
+    "brand": "Samsung",
+    "model": "SM-A576BDBBEUE",
+    "image": "https://m.media-amazon.com/images/I/417-DJ7vKXL._SL500_.jpg",
+    "price": {
+      "value": 399.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 381,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "GARANZIA PRODUTTORE PER 3 ANNI: Non è necessaria nessuna attivazione, oltre ai 2 anni di garanzia produttore, hai a disposizione +1 anno extra di garanzia",
+      "DESIGN SOTTILE E IMMERSIVO: Scopri il nuovo smartphone Galaxy A57, con uno spessore di soli 6,9 mm per una presa confortevole ed elegante; Lo straordinario display Super AMOLED Plus FHD+ da 6,7\" ha cornici più sottili, per un'esperienza coinvolgente ¹ ² ³",
+      "FUNZIONI INTELLIGENTI: Galaxy A57 5G semplifica la tua giornata con funzionalità intelligenti; Cerchia e Cerca,⁴ Trascrizione Vocale, Gomma Oggetto,⁵ Ritaglio Automatico e Volto Migliore⁶ ti supportano nelle attività quotidiane e migliorano le tue foto⁵",
+      "TRIPLA FOTOCAMERA: Scatta foto luminose e nitide con una fotocamera grandangolare OIS da 50 MP, una ultra-grandangolare da 12 MP e una macro da 5 MP; con il Super HDR della fotocamera anteriore da 12 MP, i filmati sono più dinamici che mai⁵",
+      "BATTERIA E RESISTENZA: Grazie alla batteria da 5000 mAh⁷ e alla resistenza IP68 all'acqua e alla polvere,⁸ Galaxy A57 5G è con te in tutte le tue avventure;⁹ e per non fermarti mai, la Ricarica Ultra Rapida 2.0 ti riporta al 60% in soli 30 minuti"
+    ]
+  },
+  {
+    "asin": "B0HN1JSPSJ",
+    "category": "smartphone",
+    "title": "OUKITEL C69 Smartphone - 7,2 Pollici 120Hz, Batteria 6000mAh Cellulare in offerta, fino a 16GB RAM+128GB ROM/1TB, Fotocamera 64MP, Android 15 Octa-Core, Dual SIM 4G Telefono",
+    "brand": "OUKITEL",
+    "model": "C69",
+    "image": "https://m.media-amazon.com/images/I/51f735eScPL._SL500_.jpg",
+    "price": {
+      "value": 129.97,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 9645,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "【Display da 7,2 pollici a 120Hz】L’ampio schermo HD+ da 720 × 1560 offre più spazio per video, lettura e navigazione, mentre la frequenza di aggiornamento a 120Hz rende lo scorrimento più fluido. Uno smartphone con grande schermo pensato per i contenuti e le attività quotidiane.",
+      "【Batteria da 6000mAh e ricarica da 18W】La batteria è pensata per accompagnare chiamate, messaggi, streaming e navigazione durante la giornata. Questo smartphone con batteria da 6000mAh supporta anche la ricarica inversa per alimentare accessori compatibili quando serve.",
+      "【Fotocamera principale da 64MP】La fotocamera posteriore da 64MP con autofocus registra video fino a 1080p, mentre la fotocamera frontale da 8MP è utile per selfie e videochiamate. Un cellulare con fotocamera 64MP per conservare i momenti di ogni giorno.",
+      "【Fino a 16GB RAM e 128GB ROM】I 4GB di RAM fisica possono essere affiancati da 12GB di memoria virtuale, fino a 16GB complessivi. Questo smartphone da 128GB supporta inoltre una scheda TF fino a 1TB, venduta separatamente, per ampliare lo spazio disponibile.",
+      "【Android 15 e processore octa-core】OUKITEL C69 combina Android 15 e il processore Unisoc T615 fino a 1,8GHz per gestire applicazioni, social, video e navigazione. Uno smartphone Android 15 pratico per comunicazione e intrattenimento quotidiano."
+    ]
+  },
+  {
+    "asin": "B0GV4D2G6L",
+    "category": "smartphone",
+    "title": "realme C100 5G Smartphone 256GB ROM, Batteria Titan 6600mAh e Ricarica Rapida 45W, Telefono Cellulare con 144Hz Ultra Brillante, Android 16 Cellulari Resistenza agli Urti Militare, Ricarica Inverso",
+    "brand": "realme",
+    "model": "RMX5258",
+    "image": "https://m.media-amazon.com/images/I/41uNubyA9ZL._SL500_.jpg",
+    "price": {
+      "value": 198.54,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:06.824Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 1778,
+      "checkedAt": "2026-12-30T11:43:06.824Z"
+    },
+    "features": [
+      "Batteria Titan da 6600 mAh e ricarica rapida da 45 W. Dimentica il caricabatterie. L'enorme batteria Titan da 6600 mAh di questo smartphone ti offre 18,3 ore di video online, 135,7 ore di musica o 17,2 ore di navigazione con una singola carica. Alla fine della giornata, ti rimane ancora il 50% di autonomia. Con la ricarica rapida da 45 W, 5 minuti di ricarica sono sufficienti per 1,5 ore di navigazione o 1,6 ore di video. Questo smartphone – un vero telefono cellulare per tutti i giorni – ridefinisce l'autonomia. Grazie alla tecnologia Smartphone 5G, goditi connessioni ultra veloci.",
+      "❤️【Carica inversa 6,5W & Risparmio energetico tramite IA】Condividi la tua energia senza preoccupazioni. Questo realme Smartphone ha una ricarica inversa da 6,5 W per ricaricare gli auricolari, lo smartwatch o anche il telefono cellulare di un amico. Fornisce oltre 9 carichi completi per gli auricolari e più di 10 per un orologio collegato. L'IA risparmia energia ottimizzando i processi in background, equivalenti a 400 mAh aggiuntivi per carica – questo rappresenta 3,1 ore in più di chiamate e 8,2 ore in più di musica.",
+      "❤️【Resistenza militare, IP64 e pulizia dell'altoparlante con il suono】Progettato per durare: questo smartphone offre una resistenza agli urti di grado militare e una certificazione IP64 contro la polvere e gli spruzzi. Utilizzabile sotto la pioggia o con le mani bagnate (compatibile con mani bagnate e guanti). La funzione Speaker Cleaner espelle acqua e polvere attraverso vibrazioni sonore per un suono sempre chiaro. Uno smartphone robusto per l'uso quotidiano, che svolge perfettamente il suo ruolo di telefono cellulare affidabile.",
+      "【Schermo 144Hz Ultra Luminoso & Protezione per gli occhi】Goditi un'esperienza visiva fluida e confortevole con lo schermo 144Hz che offre movimenti ultra nitidi. La luminosità ultra elevata garantisce una leggibilità anche in pieno sole. La gradazione DC senza sfarfallio riduce l'affaticamento degli occhi, mentre la modalità di sonno blocca la luce blu dannosa per dormire meglio. Perfetto per lunghe sessioni di lettura, giochi o video senza affaticare gli occhi. Uno smartphone 5G che eccelle anche in uso intensivo.",
+      "【Modalità IA esterna e NetPilot per le prestazioni all'aperto】La modalità esterna assistita dall'IA potenzia questo smartphone quando ne hai bisogno: luminosità fino a 900 nit, accelerazione della rete e volume al 300% per non perdere nulla. L'IA NetPilot migliora il segnale fino al 100% – nelle zone 5G deboli: +141% nella velocità di upload, +24% nella velocità di download. Il sistema di raffreddamento VC Ultra da 5300 mm² riduce la temperatura fino a 2°C e migliora la fluidità in gioco del 25,6%."
+    ]
+  },
+  {
+    "asin": "B0DRFPNJKY",
+    "category": "smartphone",
+    "title": "Xiaomi Poco X7 5G Smartphone 12GB RAM 512GB ROM",
+    "brand": "Xiaomi",
+    "rating": {
+      "average": 4.7,
+      "count": 1140,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/3120LfwiXML._SL500_.jpg",
+    "features": [
+      "Display curvo CrystalRes 1.5K AMOLED, con certificazione HDR10+, frequenza di aggiornamento di 120Hz, campionamento istantaneo del tocco a 2560Hz e risoluzione super touch 16x, per immergersi nella grafica e ottenere migliori prestazioni nei giochi FPS.",
+      "POCO X7 ha fino a 12GB di RAM e 512GB di storage, con possibilità di espandere la memoria fino a 24GB di RAM, consentendo di gestire più app e attività con facilità.",
+      "POCO X7 è dotato di una robusta batteria da 5110 mAh (tip) con ricarica turbo da 45W, che consente agli utenti di godere di un'intera giornata di utilizzo.",
+      "50 MP main camera with OIS, 8 MP ultra wide-angle, 2 MP macro camera.",
+      "IP68 dust and water resistance, Dimensity 7300-Ultra Processor."
+    ]
+  },
+  {
+    "asin": "B0DSMWQTXH",
+    "category": "smartphone",
+    "title": "XIAOMI POCO X7 Pro - Smartphone de 12+512GB",
+    "brand": "XIAOMI",
+    "rating": {
+      "average": 4.6,
+      "count": 2717,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41JFM+YXKnL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Prestazioni",
+        "Rapporto qualità-prezzo",
+        "Velocità",
+        "Estetica"
+      ],
+      "mixed": [
+        "Durata batteria",
+        "Qualità fotografica"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "POCO X7 Pro features a stunning 6.67 120Hz CrystalRes 1.5K AMOLED display, which offers a maximum brightness of 3200 nits and an instant touch sampling rate of 2560Hz.",
+      "POCO X7 Pro comes with the latest Xiaomi HyperOS 2 which, along with the advanced hardware platform, delivers a faster, smarter and smoother user experience.",
+      "POCO X7 Pro is the first to implement the flagship Dimensity 8400-Ultra processor, making it a leading competitor with an AnTuTu score of 1,704,330¹ in its price segment. With an All-Big-Core design, the advanced 4nm SoC achieves a 50%¹ increase in AI performance.",
+      "POCO X7 Pro is equipped with a 6000mAh battery (typical). The 90W overcharge only takes 42 minutes to reach 100% charge. In addition to the charging speed, the battery life is also impressive.",
+      "POCO X7 Pro marks a breakthrough in camera technology, featuring a superior 50MP main camera with OIS, 8MP ultra wide angle and a great camera."
+    ]
+  },
+  {
+    "asin": "B0FQFJRZNZ",
+    "category": "smartphone",
+    "title": "Apple iPhone 17 256 GB: display 6,3\" con ProMotion, chip A19",
+    "brand": "Apple",
+    "rating": {
+      "average": 4.6,
+      "count": 1514,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31Ci0aKc3LL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Rapporto qualità-prezzo",
+        "Estetica",
+        "Prestazioni",
+        "Affidabilità"
+      ],
+      "mixed": [
+        "Durata batteria"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "NATO PER PIACERE, FATTO PER DURARE — iPhone 17 è disponibile in cinque splendidi colori, ha un display da 6,3\" più luminoso e la parte frontale in Ceramic Shield 2, tre volte più resistente ai graffi.",
+      "DISPLAY DA 6,3\" CON PROMOTION: PIÙ LUMINOSO E BRILLANTE — Con la tecnologia ProMotion fino a 120Hz tutto scorre alla grande, e 3000 nit di luminosità di picco garantiscono un contrasto migliore all’aperto. E il display ha il 33% di riflessi in meno.",
+      "FOTO STREPITOSE — Foto ad altissima risoluzione per impostazione predefinita, grazie al sistema a doppia fotocamera Fusion da 48MP con zoom 2x di qualità ottica e ultra-grandangolo Fusion da 48MP.",
+      "FOTOCAMERA FRONTALE CENTER STAGE DA 18MP — Ancora più modi per trovare l’inquadratura giusta. Selfie di gruppo più facili, video con Acquisizione doppia per riprendere in simultanea te e la scena che hai davanti. E molto altro.",
+      "CHIP A19: UN CAMPIONE CHE SA DOSARE LE ENERGIE — Con una GPU 5‑core, il Neural Engine migliorato scatena Apple Intelligence, i giochi più evoluti e tutto quel che fai sul tuo iPhone."
+    ]
+  },
+  {
+    "asin": "B0GQVBFD3Z",
+    "category": "smartphone",
+    "title": "Apple iPhone 17e 256 GB: display Super Retina XDR da 6,1'', chip A19",
+    "brand": "Apple",
+    "rating": {
+      "average": 4.8,
+      "count": 319,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31UowuM-+rL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Rapporto qualità-prezzo",
+        "Estetica",
+        "Prestazioni",
+        "Affidabilità"
+      ],
+      "mixed": [
+        "Dimensioni"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "COGLI L’OTTIMO - iPhone 17e ha molte delle fantastiche funzioni di iPhone 17, ma a un prezzo più contenuto.",
+      "DESIGN RESISTENTE. SCHERMO SPETTACOLARE - Favoloso display Super Retina XDR da 6,1\". Parte frontale in Ceramic Shield 2, tre volte più resistente ai graffi rispetto ad iPhone 16e. Con la porta USB C puoi ricaricare, collegare i dispositivi Apple e anche una vasta gamma di accessori.",
+      "UN GIORNO INTERO DI AUTONOMIA - Manda messaggi, naviga online, guarda film e serie TV per ore e ore.",
+      "RICARICA WIRELESS VELOCE MAGSAFE. BASTA UN CLIC - iPhone 17e consente la ricarica wireless fino a 15W, contro i 7,5W di iPhone 16e. Quindi, quando devi ridare vita alla batteria, puoi farlo in modo semplice, comodo e rapido.",
+      "CHIP A19. VA FORTE E VA TANTO - Con il chip A19 tutto quello che fai è fluido e rapido, oggi come domani. Ti dà potenza pura per i giochi AAA, lo streaming 4K e tanto altro."
     ]
   }
 ]

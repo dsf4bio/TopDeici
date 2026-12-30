@@ -32,26 +32,6 @@
     ]
   },
   {
-    "asin": "B072XFFQ4K",
-    "category": "monitor",
-    "title": "BenQ GW2780 monitor piatto per PC 68,6 cm (27\") Full HD LED Nero",
-    "brand": "BenQ",
-    "rating": {
-      "average": 4.7,
-      "count": 4107,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41f1y0Lx--L._SL500_.jpg",
-    "features": [
-      "Benq GW2780 Dimensioni schermo: 68,6 cm (27\")",
-      "Risoluzione schermo: 1920 x 1080 pixel",
-      "Tipo HD: Full HD",
-      "Tecnologia di visualizzazione: LED. Schermo: LCD. Tempo di risposta: 5 ms",
-      "Formato immagine: 16:9"
-    ]
-  },
-  {
     "asin": "B08SWLW1J8",
     "category": "monitor",
     "title": "Samsung Monitor CF39 (C27F396), Curvo (1800R), 27\"",
@@ -129,49 +109,6 @@
     ]
   },
   {
-    "asin": "B0886LBL8R",
-    "category": "monitor",
-    "title": "ASUS Proart Display Pa278Qv Professional Monitor, 27\" Ips",
-    "brand": "ASUS",
-    "price": {
-      "value": 259.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.7,
-      "count": 1822,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41xWktsiLzL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Rapporto qualità-prezzo",
-        "Qualità video",
-        "Colori",
-        "Funzionalità"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Il pannello IPS da 27” con un rapporto di 16:9 e design senza cornice rende questo monitor un’opera d’arte adatta a creare altre opere d’arte",
-      "Calibrato e testato in fabbrica, viene verificato da Calman per garantire una precisione del colore assoluta (ΔE < 2) offrendo una visione accurata e precisa",
-      "Offre una gamma colori 100% sRGB e 100% Rec. 709 assicurando che ogni dettaglio delle vostre foto sia puro, chiaro e soprattutto realistico",
-      "I preset ProArt offrono diverse modalità per una rapida regolazione della gamma colori, che si tratti di color grading o foto/video editing il monitor sarà sempre al tuo fianco per migliorare il tuo lavoro",
-      "Sfrutta le molteplici possibilità di connessione, DisplayPort 1.2, Mini DisplayPort, DVI-D, HDMI (v 1.4) e hub USB integrato supportano al meglio il tuo lavoro"
-    ],
-    "priceHistory": [
-      {
-        "value": 259.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
     "asin": "B07CPCHSV5",
     "category": "monitor",
     "title": "HP - PC 27f Monitor 27” FHD 1920 x 1080 a 60 Hz, IPS, Antiriflesso",
@@ -210,6 +147,49 @@
     "priceHistory": [
       {
         "value": 299,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
+    "asin": "B0886LBL8R",
+    "category": "monitor",
+    "title": "ASUS Proart Display Pa278Qv Professional Monitor, 27\" Ips",
+    "brand": "ASUS",
+    "price": {
+      "value": 259.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 1822,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41xWktsiLzL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Rapporto qualità-prezzo",
+        "Qualità video",
+        "Colori",
+        "Funzionalità"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Il pannello IPS da 27” con un rapporto di 16:9 e design senza cornice rende questo monitor un’opera d’arte adatta a creare altre opere d’arte",
+      "Calibrato e testato in fabbrica, viene verificato da Calman per garantire una precisione del colore assoluta (ΔE < 2) offrendo una visione accurata e precisa",
+      "Offre una gamma colori 100% sRGB e 100% Rec. 709 assicurando che ogni dettaglio delle vostre foto sia puro, chiaro e soprattutto realistico",
+      "I preset ProArt offrono diverse modalità per una rapida regolazione della gamma colori, che si tratti di color grading o foto/video editing il monitor sarà sempre al tuo fianco per migliorare il tuo lavoro",
+      "Sfrutta le molteplici possibilità di connessione, DisplayPort 1.2, Mini DisplayPort, DVI-D, HDMI (v 1.4) e hub USB integrato supportano al meglio il tuo lavoro"
+    ],
+    "priceHistory": [
+      {
+        "value": 259.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
@@ -396,5 +376,447 @@
       "value": 109,
       "checkedAt": "2026-12-30T11:36:36.357Z"
     }
+  },
+  {
+    "asin": "B0DT4DN6C8",
+    "category": "monitor",
+    "title": "cocopar USB-C Portable Monitor - 15,6 pollici 1080P FHD HDR Zero Frame USB-C Computer Display con doppio Type-C Mini HDMI per Laptop PC Mac Surface Xbox PS4/5, con Smart Cover",
+    "brand": "cocopar",
+    "model": "Y156FH7S",
+    "image": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
+    "price": {
+      "value": 109.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 9433,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Monitor portatile per computer portatili: Cocopar è il monitor portatile ideale per Macbook, Surface Pro, Surface Laptop, Lenovo Laptop, HP Laptop, Dell Laptop, ASUS Laptop, ecc. Questo secondo monitor per laptop supporta la modalità Extend e Mirror, garantendo efficienza per riunioni, lavoro da casa e presentazioni",
+      "Monitor USB-C Plug and Play: Il monitor portatile per laptop Cocopar offre 2 porte USB-C complete e una porta mini HDMI, è compatibile con la maggior parte dei laptop, PC, PS4 e Xbox. È necessario un solo cavo USB-C per l'alimentazione e il display e supporta la ricarica inversa con passaggio di energia. NOTA: il dispositivo deve supportare thunderbolt 3/4/5 o USB 3/4 Tipo C DP ALT-MODE",
+      "Monitor portatile FHD montabile su VESA: Dotato di risoluzione 1080P, 60 HZ, 85% di gamma cromatica, angolo di visione FULL di 178°, HDR e schermo Super Clear IPS di grado A a bassa luce blu, questo schermo portatile Cocopar da 15,6 pollici per laptop con due fori VESA può essere facilmente e stabilmente montato su un supporto per la modalità orizzontale e verticale per un'elevata produttività",
+      "Portatile e leggero: Il monitor da viaggio Cocopar per laptop è il compagno ideale per tutti i viaggi di lavoro e per l'ufficio a casa. Misura solo 4 mm (0,2 pollici) nel punto più sottile e pesa 670 g (1,47 libbre). Dotato di una custodia Smart Stand, questo monitor da viaggio è ben protetto e flessibile per essere utilizzato ovunque sia necessario un secondo schermo per il laptop",
+      "ACQUISTARE CON FIDUCIA: Il monitor portatile per computer Cocopar viene fornito con il miglior servizio clienti. Per qualsiasi problema di qualità entro 2 anni, sostituiremo il monitor, non lo ripareremo. Fare clic su Aggiungi al carrello ora e ottenere il vostro schermo portatile completamente privo di rischio"
+    ]
+  },
+  {
+    "asin": "B0FRSQ1VQB",
+    "category": "monitor",
+    "title": "cocopar Secondo Schermo 16 Pollice 2,5K QHD 144Hz 85% sRGB Monitor Portatile per Laptop MacBook Surface PC Xbox PS5, Monitor da Viaggio con Altoparlanti HDMI USB-C, Supporto VESA con Kickstand",
+    "brand": "cocopar",
+    "model": "Y16QLH",
+    "image": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
+    "price": {
+      "value": 179.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 9433,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Monitor portatile 2,5K da 16 pollici, formato 16:10: Il monitor portatile Cocopar offre una risoluzione di 2560 × 1600 pixel per testi nitidi, immagini dettagliate e colori vivaci; il formato 16:10 offre più spazio in verticale per documenti, navigazione e attività creative; compatibile con console come PS5 e Xbox, è ideale per lavorare, guardare contenuti in streaming e giocare anche fuori casa",
+      "Ultrasottile e leggero, ideale in viaggio: Con un peso di circa 680 g e uno spessore di appena 5 mm nel punto più sottile, questo monitor portatile da 16 pollici è facile da trasportare; la custodia protettiva in tessuto inclusa aiuta a proteggerlo durante gli spostamenti; una soluzione pratica per chi studia, lavora da remoto o desidera un secondo schermo per il proprio portatile",
+      "Monitor gaming portatile a 144 Hz, colori brillanti: La frequenza di aggiornamento di 144 Hz rende le immagini in movimento più fluide, per giochi e contenuti dinamici; la luminosità di 470 nit, la gamma cromatica pari al 110% sRGB, il supporto HDR e il rapporto di contrasto di 1200:1 offrono immagini luminose e ricche di dettagli per gaming, video e attività creative",
+      "Monitor portatile USB-C con connessione plug and play: Dotato di 2 porte USB-C con supporto video e alimentazione e di 1 porta HDMI, si collega a MacBook, Surface e portatili HP, Dell e ASUS compatibili; un solo cavo USB-C può trasmettere video e alimentazione, senza driver; è necessaria una porta USB-C con DP Alt Mode o Thunderbolt 3, 4 o 5 e potenza sufficiente; su Mac mini e Mac Studio, utilizzare una porta posteriore compatibile con l’uscita video",
+      "Scocca in metallo, supporto regolabile e altoparlanti integrati: La struttura interamente in metallo abbina solidità e finiture curate; il supporto integrato, regolabile da 0° a 90°, permette di scegliere l’inclinazione più comoda; i 2 fori di fissaggio VESA consentono il montaggio su supporti compatibili, in orizzontale o in verticale; i 2 altoparlanti integrati da 1,5 W ciascuno riproducono l’audio di giochi, video e videochiamate"
+    ]
+  },
+  {
+    "asin": "B0DHVN8RFR",
+    "category": "monitor",
+    "title": "cocopar Monitor Portatile 15.6 Pollici Migliorato Viaggio 1080P con Altoparlante, Standard HDMI USB-C Monitor Esterno per Laptop MacBook Surface PC Xbox PS5 con supporto integrato e VESA Montabile",
+    "brand": "cocopar",
+    "model": "Y156FH7LH",
+    "image": "https://m.media-amazon.com/images/I/41tpQ34Cp1L._SL500_.jpg",
+    "price": {
+      "value": 129.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 9433,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Monitor portatile per laptop: l'estensore di schermo per laptop cocopar è il monitor portatile ideale per Macbook, Surface Pro, Surface Laptop, laptop Lenovo, HP, Dell, ASUS e altri. Questo secondo monitor per laptop supporta le modalità estesa e mirror, offrendo efficienza per riunioni, smart working e presentazioni",
+      "Monitor USB-C Plug and Play: il monitor portatile cocopar dispone di 2 porte USB-C complete e di una porta HDMI a dimensione intera, ed è compatibile con la maggior parte dei laptop, PC, PS4/5 e Xbox. È sufficiente un singolo cavo USB-C per l'alimentazione e il display, supportando inoltre la ricarica inversa Power Pass-Through. NOTA: il tuo dispositivo deve supportare Thunderbolt 3.0/4.0 o USB 3.1 Type C DP ALT-MODE",
+      "Monitor FHD portatile con supporto VESA: dotato di risoluzione 1080P, 60Hz, gamma cromatica dell'85%, angolo di visione completo di 178°, HDR e schermo IPS di grado A ultra nitido a bassa emissione di luce blu. Questo schermo portatile cocopar da 15,6 pollici per laptop ha uno spessore di soli 4 mm nel punto più sottile e un peso di 680 g",
+      "SUPPORTO REGOLABILE E MONTAGGIO VESA: il monitor portatile per computer cocopar è facile da configurare. Grazie al supporto integrato regolabile a 90°, puoi impostare posizione e angolo in modo individuale. Inoltre, i 2 fori VESA consentono un fissaggio stabile a supporti compatibili per un uso efficiente dello spazio. Personalizza il tuo spazio di lavoro per una maggiore produttività",
+      "ACQUISTA IN TUTTA SICUREZZA: il monitor portatile per computer cocopar include il miglior servizio clienti. Per qualsiasi problema di qualità entro 2 anni, sostituiremo il monitor invece di ripararlo. Clicca su \"Aggiungi al carrello\" ora e ottieni il tuo schermo portatile completamente senza rischi"
+    ]
+  },
+  {
+    "asin": "B0G3VD8VNH",
+    "category": "monitor",
+    "title": "cocopar Secondo Schermo 15,6 Pollice 1080P FHD 60Hz 90% sRGB Monitor Portatile per Laptop MacBook Surface PC Xbox PS5, Monitor Tattile con Altoparlanti HDMI USB-C, Supporto VESA con Touchscreen",
+    "brand": "cocopar",
+    "model": "Y156FH7LS(T)",
+    "image": "https://m.media-amazon.com/images/I/41dw1YzCSwL._SL500_.jpg",
+    "price": {
+      "value": 169.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 9433,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Monitor touchscreen portatile per macOS e Windows: Interagisci con il computer in modo intuitivo grazie ai comandi touch; scorri con un dito, ingrandisci con il gesto di pizzicare e trascina file ed elementi sullo schermo; il supporto delle gesture su Windows e macOS rende il monitor Cocopar un pratico secondo schermo touch per lavorare, studiare e gestire le attività quotidiane",
+      "Vetro temperato resistente e tocco scorrevole: La superficie in vetro temperato offre una piacevole sensazione al tatto, un’elevata resistenza ai graffi e una pulizia semplice; le dita scorrono in modo fluido sullo schermo, per un’interazione comoda durante la navigazione e il lavoro; una finitura curata, pensata per l’utilizzo quotidiano anche in viaggio",
+      "Un solo cavo USB-C per video, alimentazione e touch: Collega il monitor portatile al computer con un unico cavo USB-C per ampliare lo spazio di lavoro e utilizzare le funzioni touch, senza installare driver; per il funzionamento con un solo cavo, il computer deve disporre di una porta Thunderbolt 3, 4 o 5 oppure USB-C con DisplayPort Alt Mode, trasferimento dati e alimentazione sufficiente",
+      "Schermo IPS Full HD da 15,6 pollici: Il pannello IPS con risoluzione 1920 × 1080, copertura del 90% sRGB e luminosità di 270 nit offre immagini nitide e colori naturali; gli angoli di visione di 178° consentono una visione confortevole da diverse posizioni; le 2 porte USB-C e la porta HDMI standard permettono di collegare computer e console compatibili, queste ultime per il gioco senza funzioni touch",
+      "Struttura in metallo, supporto integrato e accessori inclusi: La scocca in metallo offre solidità e favorisce la dissipazione del calore; il supporto posteriore regolabile permette di scegliere un’inclinazione comoda sulla scrivania; la confezione comprende custodia protettiva, alimentatore e cavi HDMI e USB-C, per allestire facilmente una postazione a doppio schermo a casa, in ufficio o in viaggio"
+    ]
+  },
+  {
+    "asin": "B0CN383GJY",
+    "category": "monitor",
+    "title": "cocopar Monitor portatile da 18,5 pollici - 1080P 100Hz 120% sRGB Gaming Monitor USB-C HDMI Grande schermo portatile per laptop, MacBook, Surface PC, Xbox PS4/5, monitor da viaggio con altoparlante",
+    "brand": "cocopar",
+    "model": "M185FHLS",
+    "image": "https://m.media-amazon.com/images/I/51MFh4wQXcL._SL500_.jpg",
+    "price": {
+      "value": 189.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 9433,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Display Ultra Portatile da 18,5'': Il monitor portatile Cocopar è dotato di uno schermo IPS Full HD 1080P da 18,5 pollici che migliora l’esperienza visiva con immagini nitide e colori vividi. Con un peso di soli 2,5 libbre e uno spessore minimo di 0,27 pollici, entra facilmente nello zaino ed è perfetto per viaggi, lavoro e utilizzo in mobilità. Il design ultrasottile e con cornici ridotte lo rende ideale come secondo schermo ovunque",
+      "Prestazioni Ideali per Gaming e Lavoro: Con refresh rate di 100Hz, luminosità fino a 320 nits e copertura colore 125% sRGB, questo monitor offre immagini fluide e colori accurati. Lo schermo opaco riduce i riflessi e le tecnologie flicker-free e low blue light proteggono gli occhi. Gli altoparlanti integrati migliorano l’esperienza per giochi, film e lavoro creativo.",
+      "Prestazioni Ideali per Gaming e Lavoro: Con refresh rate di 100Hz, luminosità fino a 320 nits e copertura colore 125% sRGB, questo monitor offre immagini fluide e colori accurati. Lo schermo opaco riduce i riflessi e le tecnologie flicker-free e low blue light proteggono gli occhi. Gli altoparlanti integrati migliorano l’esperienza per giochi, film e lavoro creativo.",
+      "Supporto Regolabile e Compatibilità VESA: Il monitor è dotato di kickstand integrato regolabile fino a 180°, permettendo di scegliere l’angolo di visualizzazione ideale. I quattro fori VESA consentono il montaggio su supporti compatibili per ottimizzare lo spazio sulla scrivania.",
+      "Perfetto Ovunque: Ideale per lavoro da remoto, viaggi di lavoro, riunioni online, gaming e creazione di contenuti. Il monitor portatile Cocopar offre la comodità di un doppio schermo ovunque tu sia."
+    ]
+  },
+  {
+    "asin": "B0G3VXRW1W",
+    "category": "monitor",
+    "title": "cocopar Secondo Schermo 18.5 Pollice 2,5K QHD 120Hz 120% sRGB Monitor Portatile per Laptop MacBook Surface PC Xbox PS5, Monitor da Viaggio con Altoparlanti HDMI USB-C, Supporto VESA con Kickstand",
+    "brand": "cocopar",
+    "model": "Y185QLH",
+    "image": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
+    "price": {
+      "value": 299.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 9433,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "cocopar Monitor portatile 2K da 18,5 pollici"
+    ]
+  },
+  {
+    "asin": "B015P6ITQ0",
+    "category": "monitor",
+    "title": "Dell SE2216H Monitor",
+    "brand": "Dell",
+    "model": "SE2216H",
+    "image": "https://m.media-amazon.com/images/I/51oLfodzziL._SL500_.jpg",
+    "price": {
+      "value": 180,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Monitor LCD da 21.5 pollici con risoluzione massima 1920 x 1080 pixel e formato 16:9",
+      "Tempo di risposta: 12 ms",
+      "Connettività: HDMI",
+      "Design elegante con performance impressionanti",
+      "Affidabile e facile da usare"
+    ]
+  },
+  {
+    "asin": "B08FF6DJNP",
+    "category": "monitor",
+    "title": "BenQ MOBIUZ EX2510 - Monitor da gaming IPS da 24,5\", 144 Hz, HDRi, 1080P, 1 ms, FreeSync Premium",
+    "brand": "BenQ",
+    "model": "EX2510",
+    "image": "https://m.media-amazon.com/images/I/41VLO+t5ZkL._SL500_.jpg",
+    "price": {
+      "value": 1199.17,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Display da 24,5 pollici: 144 Hz frequenza di aggiornamento 1 ms MPRT IPS monitor da gioco con risoluzione Full HD 1920 x 1080 e FreeSync Premium per un gameplay fluido",
+      "Ottimizzazione delle immagini: la tecnologia HDRi BenQ, il sintonizzatore luminoso e l'eQualizer nero aiutano a ottimizzare la qualità delle immagini per una migliore esperienza di gioco",
+      "Suono superiore: con due altoparlanti integrati da 2,5 W e chip DSP, sintonizzazione precisa di treVolo con tre modalità audio personalizzate",
+      "Comodità: con navigatore a 5 vie, mappatura scenario e OSD per un facile controllo, regolazione in altezza/inclinazione e Eye-Care per una migliore esperienza",
+      "Connettività: fornisce connettività HDMI e DP"
+    ]
+  },
+  {
+    "asin": "B0CX9CT3ZF",
+    "category": "monitor",
+    "title": "PHILIPS Monitor 24E1N1100A 24 pollici 1920x1080, FHD, 120Hz, IPS Panel, 4ms GtG, Speakers, (HDMI1x 1.4) Nero",
+    "brand": "PHILIPS",
+    "model": "24E1N1100A/00",
+    "image": "https://m.media-amazon.com/images/I/317qQpMmgbL._SL500_.jpg",
+    "price": {
+      "value": 78.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 111,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "24 inch Monitor"
+    ]
+  },
+  {
+    "asin": "B0H37LKT3Y",
+    "category": "monitor",
+    "title": "LG Monitor 27U411B 27\" IPS Full HD 144Hz per lavoro, studio e gaming | 1ms MBR, colori accurati sRGB 99%, schermo antiriflesso, Flicker Safe e Reader Mode per il comfort visivo",
+    "brand": "LG",
+    "model": "27U411B-B.AEU",
+    "image": "https://m.media-amazon.com/images/I/41idsa1yvxL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 247,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Display IPS Full HD 27\" per immagini nitide e colori accurati: schermo da 27 pollici con risoluzione 1920x1080 e tecnologia IPS per una resa cromatica fedele e ampi angoli di visione",
+      "144Hz per una visione fluida e reattiva: frequenza di aggiornamento fino a 144Hz per immagini più scorrevoli e maggiore comfort durante lavoro, video e gaming",
+      "1ms MBR per ridurre il motion blur: tempo di risposta con Motion Blur Reduction per scene più nitide e maggiore precisione nelle azioni veloci",
+      "HDR10 e sRGB 99% per colori più realistici: maggiore contrasto e riproduzione cromatica accurata per immagini più vive e dettagliate",
+      "FreeSync Premium per un’esperienza più stabile: riduce tearing e stuttering sincronizzando il monitor con la scheda grafica per un gameplay più fluido"
+    ]
+  },
+  {
+    "asin": "B0H45G5VK3",
+    "category": "monitor",
+    "title": "LG Monitor 24U411B 2026, 24\" Full HD IPS 144Hz FreeSync Premium | Colori accurati con HDR10, sRGB 99% e immagini fluide a 144Hz, ideale per lavoro, studio, streaming e gaming",
+    "brand": "LG",
+    "model": "24U411B-B.AEU",
+    "image": "https://m.media-amazon.com/images/I/41VTPm6MowL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 448,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "MONITOR 24\" FHD IPS: immergiti in colori brillanti e immagini nitide da qualsiasi angolo di visione con lo schermo Full HD (1920x1080), ideale per lavoro, studio e contenuti multimediali.",
+      "HDR 10 E sRGB 99%: goditi colori vividi e realistici con la copertura al 99% dello spazio colore sRGB e la compatibilità HDR 10.",
+      "REFRESH RATE 144HZ: il refresh rate a 144Hz rende più fluidi scrolling, video e applicazioni quotidiane, offrendo maggiore reattività anche nel gaming.",
+      "FLUIDITÀ SENZA INTERRUZIONI: AMD FreeSync Premium contribuisce a ridurre tearing e scatti dell'immagine durante l'utilizzo con schede video compatibili.",
+      "MASSIMA PRODUTTIVITÀ CON LG SWITCH APP: dividi lo schermo fino a 6 sezioni, organizza facilmente le finestre e gestisci più sorgenti contemporaneamente grazie alle modalità di visualizzazione affiancata o in finestra, ideali per il multitasking quotidiano."
+    ]
+  },
+  {
+    "asin": "B0CX9CVS9Q",
+    "category": "monitor",
+    "title": "PHILIPS Monitor 27E1N1100A 27 pollici 1920x1080, FHD, 120Hz, IPS Panel, 4ms GtG, Speakers, (HDMI1x 1.4) Nero",
+    "brand": "PHILIPS",
+    "model": "27E1N1100A/00",
+    "image": "https://m.media-amazon.com/images/I/317qQpMmgbL._SL500_.jpg",
+    "price": {
+      "value": 89,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 111,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Le tecnologie Flicker Free e Low Blue Light riducono l'affaticamento degli occhi aumentando il comfort visivo",
+      "Goditi l'eccellente qualità dell'immagine con la risoluzione FHD e gli ampi angoli di visione del potente pannello IPS",
+      "La sincronizzazione adattiva delle immagini (FreeSync) consente immagini senza strisce",
+      "Pannello IPS ad alto contrasto, display opaco, uscita cuffie, supporto a parete compatibile con Vesa 100 x 100, supporto rimovibile, cornice sottile",
+      "Luminosità/contrasto 250 cd/m², 1.300:1, connessioni 1 x HDMI 1.4, 1 x D-SUB, 2x altoparlanti da 2 W"
+    ]
+  },
+  {
+    "asin": "B0CP7R6KDQ",
+    "category": "monitor",
+    "title": "Amazon Basics Monitor IPS da 27\", FHD 1080p 1920 x 1080, Massimo 100 Hz, Compatibile con VESA, Altoparlanti Integrati, per Casa e Ufficio, Nero",
+    "brand": "Amazon Basics",
+    "model": "C27M2020EU",
+    "image": "https://m.media-amazon.com/images/I/41mH0cKXe5L._SL500_.jpg",
+    "price": {
+      "value": 89,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 338,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "IMPORTANTE: Rimuovere la pellicola protettiva (con il codice data) dalla superficie del pannello prima dell'uso. Questa pellicola protegge dai graffi causati dalla spedizione.",
+      "Monitor digitale IPS da 27 pollici per ufficio e intrattenimento",
+      "Immagini e grafica ad alta definizione 1080P chiare e di alta qualità",
+      "Gli altoparlanti integrati offrono prestazioni audio pulite e chiare",
+      "Ulteriori specifiche includono compatibilità VESA e max 100Hz"
+    ]
+  },
+  {
+    "asin": "B0DXL2KV86",
+    "category": "monitor",
+    "title": "PHILIPS Monitor per PC 24E2N1100LB - 24 FHD - VA - 1 ms - 100 Hz - Sincronizzazione adattiva",
+    "brand": "PHILIPS",
+    "model": "24E2N1100LB",
+    "image": "https://m.media-amazon.com/images/I/41zmFk1TllL._SL500_.jpg",
+    "price": {
+      "value": 73.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 2003,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Risposta rapida di 1 ms (MPRT) per immagini nitide e un gameplay fluido",
+      "Frequenze di aggiornamento di 100 Hz per immagini estremamente fluide",
+      "Azione fluida e senza sforzo grazie alla tecnologia Adaptive-Sync",
+      "Azione fluida e senza sforzo grazie alla tecnologia Adaptive-Sync",
+      "Il display VA offre immagini fantastiche con un ampio angolo di visione"
+    ]
+  },
+  {
+    "asin": "B0FLF6D1WL",
+    "category": "monitor",
+    "title": "MSI MAG 272F X24 Monitor Gaming 27\" FHD (1920×1080), Rapid IPS, 240 Hz | 0,5 ms, HDR Ready, AMD FreeSync Premium, AI Vision, Eye Care, HDMI 2.0b, DisplayPort 1.2a, Design frameless, VESA, Nero",
+    "brand": "msi",
+    "model": "9S6-3CE51T-011",
+    "image": "https://m.media-amazon.com/images/I/51LoedAbRCL._SL500_.jpg",
+    "price": {
+      "value": 140.17,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 408,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Qualità Rapid IPS e design frameless – I monitor MSI offrono colori intensi e angoli di visione da 178°. Il design senza cornici riduce i bordi tra più schermi per un’esperienza di gioco più immersiva",
+      "27” FHD Rapid IPS a 240 Hz – Pannello ad alta definizione 1920×1080 (16:9) con refresh rate a 240 Hz per movimenti ultra fluidi. Il tempo di risposta di 0,5 ms (GtG, min.) è ideale per il gaming competitivo e gli eSport",
+      "Ampia gamma colori – Fino a 1,07 miliardi di colori (8 bit + FRC) con sRGB 122% per alta precisione. Tecnologie Anti-Flicker e Less Blue Light riducono sfarfallio e luce blu per un maggiore comfort visivo",
+      "Contrasto dinamico e AI Vision – Il pannello Rapid IPS offre un contrasto nativo 1000:1 e supporta il Dynamic Contrast 100M:1. La tecnologia MSI AI Vision ottimizza automaticamente luminosità e colori, migliorando i dettagli nelle aree scure",
+      "Connettività HDMI CEC – Supporta interfacce per console e laptop con DisplayPort 1.2a (FHD @240 Hz) e HDMI 2.0b (FHD @240 Hz) con supporto CEC. Il retro del monitor integra un pratico joystick a 5 vie per una gestione semplice e intuitiva"
+    ]
+  },
+  {
+    "asin": "B0F1YWFNBT",
+    "category": "monitor",
+    "title": "AOC 24B31H - Monitor Full HD da 24 pollici, 120 Hz, sincronizzazione adattiva dell'immagine 1920x1080, 1x D-Sub, 1x HDMI 1.4 nero, 24 inch FHD IPS, 100 Hz, No Altoparlanti",
+    "brand": "AOC",
+    "model": "24B31H",
+    "image": "https://m.media-amazon.com/images/I/41r0BAmfpHL._SL500_.jpg",
+    "price": {
+      "value": 73.98,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:42.789Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 1396,
+      "checkedAt": "2026-12-30T11:44:42.789Z"
+    },
+    "features": [
+      "Frequenze di aggiornamento di 120 Hz per immagini estremamente fluide e brillanti",
+      "Sincronizza la frequenza di aggiornamento del display con la scheda grafica per eliminare lo strappo e lo stuttering dello schermo.",
+      "Riduce lo sfarfallio dello schermo per ridurre al minimo l'affaticamento degli occhi durante l'uso prolungato.",
+      "Riduce le emissioni di luce blu per diminuire l'affaticamento degli occhi e migliorare il comfort.",
+      "Risposta rapida di 1 ms (MPRT) per immagini nitide e un gameplay fluido"
+    ]
+  },
+  {
+    "asin": "B072XFFQ4K",
+    "category": "monitor",
+    "title": "BenQ GW2780 monitor piatto per PC 68,6 cm (27\") Full HD LED Nero",
+    "brand": "BenQ",
+    "rating": {
+      "average": 4.7,
+      "count": 4107,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41f1y0Lx--L._SL500_.jpg",
+    "features": [
+      "Benq GW2780 Dimensioni schermo: 68,6 cm (27\")",
+      "Risoluzione schermo: 1920 x 1080 pixel",
+      "Tipo HD: Full HD",
+      "Tecnologia di visualizzazione: LED. Schermo: LCD. Tempo di risposta: 5 ms",
+      "Formato immagine: 16:9"
+    ]
   }
 ]

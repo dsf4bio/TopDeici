@@ -1,47 +1,14 @@
 [
   {
-    "asin": "B07KG54BVK",
-    "category": "streaming-tv",
-    "title": "Google Chromecast per Televisione, Grigio Antracite, Dai I",
-    "brand": "Google",
-    "image": "https://m.media-amazon.com/images/I/316oVBmSkmL._SL500_.jpg",
-    "rating": {
-      "average": 4.6,
-      "count": 7700,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Facilità d'installazione",
-        "Praticità",
-        "Facilità d'uso"
-      ],
-      "mixed": [
-        "Connettività"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Tutto in un solo posto. Guarda film, programmi, dirette TV, YouTube e foto in streaming alla TV da tutti i dispositivi della famiglia",
-      "Trasmetti in streaming dal tuo telefono alla TV. Basta un attimo. Collega Chromecast alla presa di corrente e alla porta HDMI della tua TV per trasmettere in streaming i tuoi contenuti preferiti direttamente dal telefono con un tocco. Guarda le serie, ascolta le playlist e altro ancora. Durante lo streaming, puoi continuare a utilizzare il telefono come fai di solito",
-      "Guarda programmi TV, film, video, brani, giochi, sport e altro ancora da oltre 2000 app come YouTube, YouTube TV, Netflix, Disney+, DAZN e HBO NOW",
-      "Trasmetti i contenuti del tuo laptop o telefono Android con Chrome. Visualizza lo schermo del tuo dispositivo sulla TV. Puoi vedere alla TV tutti i contenuti che vedi sul telefono",
-      "Alcuni fornitori di contenuti richiedono di sottoscrivere un abbonamento"
-    ]
-  },
-  {
     "asin": "B0GSQQSNMS",
     "category": "streaming-tv",
-    "title": "STRONG LEAP-NOVA-X 4K UHD TV Stick, Google TV, Android 14",
-    "brand": "STRONG",
+    "title": "STRONG LEAP-NOVA-X TV Stick 4K UHD, Android 14, 32GB Memoria | Dolby Vision/Audio, Wi-Fi 6, HDR10+, Controllo Vocale, Chromecast Integrato, Streaming Oltre 5000 App",
+    "brand": "Strong",
     "image": "https://m.media-amazon.com/images/I/41M0uHjE3UL._SL500_.jpg",
     "price": {
       "value": 97.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:44:07.849Z",
       "source": "api"
     },
     "rating": {
@@ -76,40 +43,25 @@
         "value": 97.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B07M9BKHNZ",
-    "category": "streaming-tv",
-    "title": "Google Chromecast - Trasmetti sulla tua TV in HD, Android",
-    "brand": "Google",
-    "image": "https://m.media-amazon.com/images/I/511nxwgmXgL._AC_SL500_.jpg",
-    "rating": {
-      "average": 4.4,
-      "count": 21041,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Facilità d'uso"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
+    ],
+    "model": "LEAP-NOVA X",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 2114,
+      "checkedAt": "2026-12-30T11:44:07.849Z"
     }
   },
   {
     "asin": "B0F8Q1SD52",
     "category": "streaming-tv",
-    "title": "Xiaomi Mi TV Box S 3rd Gen, 2GB RAM + 32GB ROM, Wi-FI 6, S",
+    "title": "Xiaomi Mi TV Box S 3rd Gen, 2GB RAM + 32GB ROM, Wi-FI 6, Streaming 4K Ultra HD, Bluetooth, Soporta Google TV, Nero",
     "brand": "Xiaomi",
     "image": "https://m.media-amazon.com/images/I/31PzY6-nmAL._SL500_.jpg",
     "price": {
       "value": 109.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:44:07.849Z",
       "source": "api"
     },
     "rating": {
@@ -141,7 +93,14 @@
         "value": 109.9,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "1aae86d4-2188-4780-a9b8-4ec5bc1bca35",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 9994,
+      "checkedAt": "2026-12-30T11:44:07.849Z"
+    }
   },
   {
     "asin": "B09BZWZS6S",
@@ -186,40 +145,6 @@
         "value": 229.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B0DBM2QF8F",
-    "category": "streaming-tv",
-    "title": "Google TV Streamer (4K) - Intrattenimento in streaming in",
-    "brand": "Google",
-    "image": "https://m.media-amazon.com/images/I/21YbuVKHnKL._SL500_.jpg",
-    "rating": {
-      "average": 4.4,
-      "count": 2239,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Prestazioni",
-        "Velocità",
-        "Qualità video",
-        "Interfaccia"
-      ],
-      "mixed": [
-        "Rapporto qualità-prezzo",
-        "Stabilità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Con Google TV Streamer (4K) puoi accedere al tuo intrattenimento preferito in modo semplice, veloce e personalizzato. Il più avanzato dispositivo di streaming di Google fornisce prestazioni rapide, navigazione reattiva e consigli su misura.",
-      "Prestazioni velocissime e consigli personalizzati.",
-      "Fino a 4K HDR con Dolby Vision per immagini realistiche e massima nitidezza di dettaglio.",
-      "Ritrova i film e i programmi di tutte le tue piattaforme in un unico posto.",
-      "Un processore più veloce del 22% e il doppio della memoria per uno streaming affidabile."
     ]
   },
   {
@@ -300,13 +225,13 @@
   {
     "asin": "B0GFDR9M2P",
     "category": "streaming-tv",
-    "title": "Thomson Go Cast 152 Dongle Streaming, 4K UHD Google TV, Co",
+    "title": "Thomson Go Cast 152 Dongle Streaming, 4K UHD Google TV, Controllo Vocale, Google Cast, Dolby Atmos, Dolby Digital+, HDR10, Portatile, 2 GB RAM, 32 GB Memoria – Bianco",
     "brand": "Thomson",
     "image": "https://m.media-amazon.com/images/I/41kPvSE+cLL._SL500_.jpg",
     "price": {
       "value": 73.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:44:07.849Z",
       "source": "api"
     },
     "rating": {
@@ -331,6 +256,13 @@
     "listPrice": {
       "value": 79.9,
       "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "152 Go Cast",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 5115,
+      "checkedAt": "2026-12-30T11:44:07.849Z"
     }
   },
   {
@@ -363,6 +295,256 @@
         "value": 219,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0F7ZFWVTC",
+    "category": "streaming-tv",
+    "title": "Amazon Fire TV Stick 4K Plus | Streaming 4K cinematografico, Dolby Vision/Atmos, TV in diretta gratis, Trova serie TV più velocemente con Alexa+",
+    "brand": "Amazon",
+    "model": "PA38CA",
+    "image": "https://m.media-amazon.com/images/I/31vHh0YX3hL._SL500_.jpg",
+    "price": {
+      "value": 84.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:07.849Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 7,
+      "checkedAt": "2026-12-30T11:44:07.849Z"
+    },
+    "features": [
+      "Streaming 4K all'avanguardia: arricchisci il tuo intrattenimento e goditi migliori prestazioni di streaming con l'ultima generazione del nostro dispositivo Fire TV 4K più venduto.",
+      "L’esperienza Fire TV più recente (2026): il nostro più grande aggiornamento di Fire TV introduce un design nuovo e moderno che ti porta rapidamente ai tuoi contenuti di intrattenimento. Sfoglia categorie di contenuti dedicate, aggiungi più app ai preferiti e ricevi consigli personalizzati da Alexa+. Meno tempo a scorrere, più tempo a guardare.",
+      "Supporto Wi-Fi 6: goditi una riproduzione in streaming 4K fluida, anche quando ci sono più dispositivi connessi al router.",
+      "Consigli più intelligenti con Alexa+: Trovare quello che ti piace ora è facilissimo. Premi il pulsante del telecomando vocale e parla in modo naturale per trovare cosa guardare tra le tue app, gestire la tua Casa Intelligente o approfondire praticamente qualsiasi argomento.",
+      "Vivi il cinema a casa tua: immagini brillanti in qualità 4K Ultra HD, con supporto per il formato Dolby Vision, HDR10+ e l’avvolgente audio Dolby Atmos."
+    ]
+  },
+  {
+    "asin": "B0DXXYS4BJ",
+    "category": "streaming-tv",
+    "title": "Roku Streaming Stick HD 2025 - Dispositivo di streaming HD per TV con telecomando Roku Voice, TV gratuita e in diretta",
+    "brand": "Roku, Inc",
+    "model": "3840R",
+    "image": "https://m.media-amazon.com/images/I/41e-agPzh7L._SL500_.jpg",
+    "price": {
+      "value": 54.63,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:07.849Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 61984,
+      "checkedAt": "2026-12-30T11:44:07.849Z"
+    },
+    "features": [
+      "Streaming HD semplificato: con la piattaforma di streaming TV numero 1 in America, esplorare app popolari, oltre a tonnellate di film, spettacoli e TV in diretta gratuiti è tanto semplice quanto divertente. *In base alle ore di streaming — Hypothesis Group",
+      "Compatto senza compromessi: il design elegante del Roku Streaming Stick non blocca le porte HDMI vicine e funziona anche solo dalla TV, si collega alla parte posteriore e rimane fuori dalla vista. Nessuna presa a muro, nessun cavo aggiuntivo, nessun ingombro.",
+      "Niente più telecomandi da giocoleria: accendi la TV, regola il volume e controlla il tuo dispositivo Roku con un solo telecomando. Usa la tua voce per cercare rapidamente, riprodurre intrattenimento e altro ancora.",
+      "Porta con te la tua TV preferita: grazie al design portatile di questo lettore, puoi portare la tua TV ovunque tu sia, senza collegarti al dispositivo di qualcun altro.",
+      "Tutte le migliori app: Non chiedere mai \"Dov'è questo streaming?\" di nuovo. Ora tutte le migliori app sono in un unico posto, quindi puoi sempre riprodurre in streaming i tuoi programmi preferiti, film e altro ancora."
+    ]
+  },
+  {
+    "asin": "B075XLWML4",
+    "category": "streaming-tv",
+    "title": "Roku Streaming Stick+ Media Player 3810R 4K Uhd (2017) Importati",
+    "brand": "Roku, Inc",
+    "model": "3810R",
+    "image": "https://m.media-amazon.com/images/I/31VvhUJtmhL._SL500_.jpg",
+    "price": {
+      "value": 157.68,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:07.849Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 851747,
+      "checkedAt": "2026-12-30T11:44:07.849Z"
+    },
+    "features": [
+      "Non compatibile con bbc iplayer, voce telecomando modello",
+      "Portatile e forte",
+      "Hd, 4k, hdr",
+      "Nota: La scelta dell'editore - 2019/2020 è lo stesso articolo"
+    ]
+  },
+  {
+    "asin": "B0DJGCX6Q2",
+    "category": "streaming-tv",
+    "title": "Amazon Fire TV Stick HD (ultimo modello) | Streaming HD veloce, Configurazione facile, TV in diretta gratis, Trova serie TV più velocemente con Alexa+",
+    "brand": "Amazon",
+    "model": "PA38CA",
+    "image": "https://m.media-amazon.com/images/I/31ex6L7as-L._SL500_.jpg",
+    "price": {
+      "value": 64.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:07.849Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 3,
+      "checkedAt": "2026-12-30T11:44:07.849Z"
+    },
+    "features": [
+      "Potenzia la tua TV in un batter d’occhio: Fire TV Stick HD è il nostro dispositivo per lo streaming in HD più veloce di sempre, con una navigazione semplificata che ti porta direttamente ai tuoi film, serie TV e TV in diretta. Porta il tuo intrattenimento sempre con te grazie al nuovo design ultra-portatile. E guarda i contenuti prendere vita con immagini nitide in Full HD e supporto Wi-Fi 6.",
+      "L’esperienza Fire TV più recente (2026): il nostro più grande aggiornamento di Fire TV introduce un design nuovo e moderno che ti porta rapidamente ai tuoi contenuti di intrattenimento. Sfoglia categorie di contenuti dedicate, aggiungi più app ai preferiti e ricevi consigli personalizzati da Alexa+. Meno tempo a scorrere, più tempo a guardare.",
+      "Tutte le tue app in un unico posto: Prime Video, Netflix, YouTube, Disney+, Raiplay, Mediaset Infinity, Timvision, Apple TV, HBO Max, ExpressVPN, Proton VPN e migliaia di altre. È facile trovare cosa guardare tra centinaia di migliaia di film ed episodi TV, inclusi oltre migliaia di episodi di contenuti gratuiti con pubblicità. Potrebbero essere applicati costi di abbonamento.",
+      "Il nostro lettore multimediale più portatile: sottile e leggero, senza ingombri extra. Si collega direttamente alla porta HDMI della TV senza bloccare le altre porte.",
+      "Più facile che mai da configurare: grazie all’alimentazione diretta, il dispositivo è alimentato dalla tua TV con il cavo USB-C incluso, senza bisogno di un adattatore da parete."
+    ]
+  },
+  {
+    "asin": "B0GXK795C7",
+    "category": "streaming-tv",
+    "title": "XIAOMI Mi TV Stick 2K Nero",
+    "brand": "Xiaomi",
+    "model": "OB7GL1M",
+    "image": "https://m.media-amazon.com/images/I/316AwmEMnML._SL500_.jpg",
+    "price": {
+      "value": 69.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:07.849Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 1385,
+      "checkedAt": "2026-12-30T11:44:07.849Z"
+    },
+    "features": [
+      "Czterordzeniowy chip 12nm ze skokiem wydajności.",
+      "Sistema aggiornato e ambiente rinnovato (l'ultimo Google TV/Android 14.0)",
+      "Dodaj obsługę dekodowania AVI z 38% skokiem wydajności",
+      "Ożyw swój telewizor zawsze i wszędzie!",
+      "Ultra przenośna konstrukcja, przenośna i lekka."
+    ]
+  },
+  {
+    "asin": "B0HQNPGNG8",
+    "category": "streaming-tv",
+    "title": "Android TV Stick 14, 4GB RAM 32GB ROM, 4K 60fps, Wi-Fi 6, BT 5.0, Quad-Core | Questa TV Stick unisce H.265, USB 2.0, telecomando Bluetooth/IR e prolunga HDMI per i tuoi film e giochi su grande schermo.",
+    "brand": "SUKOTOP",
+    "model": "MiniQ1",
+    "image": "https://m.media-amazon.com/images/I/41VzNeo1HaL._SL500_.jpg",
+    "price": {
+      "value": 53.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:07.849Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 16769,
+      "checkedAt": "2026-12-30T11:44:07.849Z"
+    },
+    "features": [
+      "【Android 14 e 64-bit Quad-Core】I giocatori occasionali possono utilizzare questo stick TV per giochi Android compatibili su uno schermo HDMI. Combina Android 14 a un processore RK3518 Quad-Core 64-bit Cortex-A53 e a una GPU Mali-450 MP2. Gli aggiornamenti OTA vengono effettuati online quando disponibili.",
+      "【4GB/32GB & USB 2.0】 Per le famiglie che raggruppano applicazioni e video personali sulla TV, questa chiavetta TV dispone di 4 GB RAM e 32 GB ROM. L'USB 2.0 di questa chiavetta Android TV ospita una chiavetta USB, un mouse o una tastiera compatibili per leggere i file riconosciuti, sfogliare le applicazioni e digitare testo.",
+      "【4K HDMI & H.265 Decoding】 Questo stick TV Android offre un'uscita HDMI che supporta 4K UHD fino a 60fps e decodifica H.265. Per gli appassionati di cinema che proiettano un film a casa, questa chiave TV si collega a un televisore o proiettore compatibile. Le capacità dello schermo, il file sorgente e l'applicazione determinano la risoluzione e la cadenza disponibili.",
+      "WiFi 6 Dual Band e BT 5.0: i viaggiatori che cercano dispositivi per lo streaming per TV possono collegare questo lettore a una rete disponibile in WiFi 6 Dual-Band 2.4GHz/5GHz. Il Bluetooth 5.0 consente di associare accessori wireless compatibili, ad esempio un auricolare, per un ascolto personale su un televisore HDMI adatto durante il loro soggiorno.",
+      "【HDMI Extender & Type-C 5V/2A】Per gli occupanti di un piccolo soggiorno, la prolunga HDMI aiuta a posizionare questa chiavetta Android dietro lo schermo; il suo formato libera spazio di fronte a un case classico. La confezione contiene la chiavetta TV, un telecomando bimodale Bluetooth/IR, una prolunga HDMI, un cavo USB e un foglietto illustrativo. Ingresso Type-C: 5V/2A."
+    ]
+  },
+  {
+    "asin": "B07KG54BVK",
+    "category": "streaming-tv",
+    "title": "Google Chromecast per Televisione, Grigio Antracite, Dai I",
+    "brand": "Google",
+    "image": "https://m.media-amazon.com/images/I/316oVBmSkmL._SL500_.jpg",
+    "rating": {
+      "average": 4.6,
+      "count": 7700,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Facilità d'installazione",
+        "Praticità",
+        "Facilità d'uso"
+      ],
+      "mixed": [
+        "Connettività"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Tutto in un solo posto. Guarda film, programmi, dirette TV, YouTube e foto in streaming alla TV da tutti i dispositivi della famiglia",
+      "Trasmetti in streaming dal tuo telefono alla TV. Basta un attimo. Collega Chromecast alla presa di corrente e alla porta HDMI della tua TV per trasmettere in streaming i tuoi contenuti preferiti direttamente dal telefono con un tocco. Guarda le serie, ascolta le playlist e altro ancora. Durante lo streaming, puoi continuare a utilizzare il telefono come fai di solito",
+      "Guarda programmi TV, film, video, brani, giochi, sport e altro ancora da oltre 2000 app come YouTube, YouTube TV, Netflix, Disney+, DAZN e HBO NOW",
+      "Trasmetti i contenuti del tuo laptop o telefono Android con Chrome. Visualizza lo schermo del tuo dispositivo sulla TV. Puoi vedere alla TV tutti i contenuti che vedi sul telefono",
+      "Alcuni fornitori di contenuti richiedono di sottoscrivere un abbonamento"
+    ]
+  },
+  {
+    "asin": "B07M9BKHNZ",
+    "category": "streaming-tv",
+    "title": "Google Chromecast - Trasmetti sulla tua TV in HD, Android",
+    "brand": "Google",
+    "image": "https://m.media-amazon.com/images/I/511nxwgmXgL._AC_SL500_.jpg",
+    "rating": {
+      "average": 4.4,
+      "count": 21041,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Facilità d'uso"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    }
+  },
+  {
+    "asin": "B0DBM2QF8F",
+    "category": "streaming-tv",
+    "title": "Google TV Streamer (4K) - Intrattenimento in streaming in",
+    "brand": "Google",
+    "image": "https://m.media-amazon.com/images/I/21YbuVKHnKL._SL500_.jpg",
+    "rating": {
+      "average": 4.4,
+      "count": 2239,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Prestazioni",
+        "Velocità",
+        "Qualità video",
+        "Interfaccia"
+      ],
+      "mixed": [
+        "Rapporto qualità-prezzo",
+        "Stabilità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Con Google TV Streamer (4K) puoi accedere al tuo intrattenimento preferito in modo semplice, veloce e personalizzato. Il più avanzato dispositivo di streaming di Google fornisce prestazioni rapide, navigazione reattiva e consigli su misura.",
+      "Prestazioni velocissime e consigli personalizzati.",
+      "Fino a 4K HDR con Dolby Vision per immagini realistiche e massima nitidezza di dettaglio.",
+      "Ritrova i film e i programmi di tutte le tue piattaforme in un unico posto.",
+      "Un processore più veloce del 22% e il doppio della memoria per uno streaming affidabile."
     ]
   }
 ]

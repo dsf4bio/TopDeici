@@ -1,18 +1,5 @@
 [
   {
-    "asin": "B07JZ2H5KN",
-    "category": "valigette-utensili",
-    "title": "Prostormer Home Tool Kit di Riparazione",
-    "brand": "Prostormer",
-    "rating": {
-      "average": 4.7,
-      "count": 3776,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/81C7BVzDesL._AC_SL500_.jpg"
-  },
-  {
     "asin": "B096VDVGCN",
     "category": "valigette-utensili",
     "title": "Makita E-10883 Set utensili manuali e inserti 221 pz",
@@ -40,6 +27,38 @@
     "priceHistory": [
       {
         "value": 128.09,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
+    "asin": "B0DGGCSHNP",
+    "category": "valigette-utensili",
+    "title": "Bosch Set di utensili manuali avanzati da 64 pezzi (kit versatile, mat",
+    "brand": "Bosch",
+    "image": "https://m.media-amazon.com/images/I/310XT0CERBL._SL500_.jpg",
+    "rating": {
+      "average": 4.8,
+      "count": 1198,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "features": [
+      "Ideale per riparazioni domestiche, progetti di bricolage e lavori pesanti, questo kit offre il necessario per portare a termine il lavoro in modo efficiente",
+      "Lunga durata, grazie ai materiali di alta qualità e alla lavorazione accurata",
+      "Robusto set di utensili con design ergonomico",
+      "Facile da trasportare e riporre, grazie alla resistente valigetta",
+      "Dotazione: pinze combinate da 180 mm, cricchetto da 1/4\", avvitatore a cricchetto, avvitatore a cricchetto con manico a T, 4 avvitatori di precisione, martello a granchio da 340 g / 12 oz, metro da 5 m / 16 ft, pinza per matita, livella a bolla d'aria da 25 cm, seghetto da 150 mm, 4 lame per seghetto da 24 TPI, 6 chiavi combinate, matita per il contrassegno dei fori profondi, 6 fili multicolore, 20 punte da 25 mm, 2 aste di prolunga, 2 adattatori per punte, 10 bussole, custodia"
+    ],
+    "price": {
+      "value": 118.79,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 118.79,
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
@@ -90,38 +109,6 @@
       "value": 118.91,
       "checkedAt": "2026-12-30T11:36:36.357Z"
     }
-  },
-  {
-    "asin": "B0DGGCSHNP",
-    "category": "valigette-utensili",
-    "title": "Bosch Set di utensili manuali avanzati da 64 pezzi (kit versatile, mat",
-    "brand": "Bosch",
-    "image": "https://m.media-amazon.com/images/I/310XT0CERBL._SL500_.jpg",
-    "rating": {
-      "average": 4.8,
-      "count": 1198,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "features": [
-      "Ideale per riparazioni domestiche, progetti di bricolage e lavori pesanti, questo kit offre il necessario per portare a termine il lavoro in modo efficiente",
-      "Lunga durata, grazie ai materiali di alta qualità e alla lavorazione accurata",
-      "Robusto set di utensili con design ergonomico",
-      "Facile da trasportare e riporre, grazie alla resistente valigetta",
-      "Dotazione: pinze combinate da 180 mm, cricchetto da 1/4\", avvitatore a cricchetto, avvitatore a cricchetto con manico a T, 4 avvitatori di precisione, martello a granchio da 340 g / 12 oz, metro da 5 m / 16 ft, pinza per matita, livella a bolla d'aria da 25 cm, seghetto da 150 mm, 4 lame per seghetto da 24 TPI, 6 chiavi combinate, matita per il contrassegno dei fori profondi, 6 fili multicolore, 20 punte da 25 mm, 2 aste di prolunga, 2 adattatori per punte, 10 bussole, custodia"
-    ],
-    "price": {
-      "value": 118.79,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "priceHistory": [
-      {
-        "value": 118.79,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
   },
   {
     "asin": "B00DEGW6D6",
@@ -212,12 +199,12 @@
   {
     "asin": "B01M8G4JVD",
     "category": "valigette-utensili",
-    "title": "Brüder Mannesmann M29084 - Cassetta degli attrezzi con 87 pezzi",
-    "brand": "Brüder Mannesmann",
+    "title": "Brüder Mannesmann M29084 - Cassetta degli attrezzi con 87 pezzi | Set di pinze, martello da fabbro e livella a bolla in valigetta di plastica a 2 livelli, per montaggio mobili e bicicletta",
+    "brand": "Mannesmann",
     "price": {
       "value": 53.91,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:52:20.017Z",
       "source": "api"
     },
     "rating": {
@@ -250,7 +237,14 @@
         "value": 53.91,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "M29084",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 2971,
+      "checkedAt": "2026-12-30T11:52:20.017Z"
+    }
   },
   {
     "asin": "B08D69T1BP",
@@ -298,12 +292,12 @@
   {
     "asin": "B0BQB4MKD5",
     "category": "valigette-utensili",
-    "title": "DEKO Cassetta Attrezzi Completa con Trapano Avvitatore Batteria 8V",
+    "title": "DEKO Cassetta Attrezzi Completa con Trapano Avvitatore Batteria 8V, 126 Pezzi Valigetta con Set Completo di Punte",
     "brand": "DEKO",
     "price": {
       "value": 52.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:52:20.017Z",
       "source": "api"
     },
     "rating": {
@@ -339,7 +333,14 @@
         "value": 52.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "DKMT126",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 778,
+      "checkedAt": "2026-12-30T11:52:20.017Z"
+    }
   },
   {
     "asin": "B01KG2EP8Y",
@@ -383,5 +384,152 @@
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
+  },
+  {
+    "asin": "B0FX9YPNT9",
+    "category": "valigette-utensili",
+    "title": "LEHMANN Valigetta Attrezzi Completa 88 Pezzi in C-RV, Robusta Cassetta Attrezzi in Alluminio con Maniglia, Set Utensili Universale con Impugnatura in Gomma, per Fai-da-te, Officina, Garage e Casa",
+    "brand": "LEHMANN",
+    "model": "LTOTC-8813",
+    "image": "https://m.media-amazon.com/images/I/51tMUlGzf0L._SL500_.jpg",
+    "price": {
+      "value": 64.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:20.017Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 7360,
+      "checkedAt": "2026-12-30T11:52:20.017Z"
+    },
+    "features": [
+      "88 utensili sempre a portata di mano: Set attrezzi da lavoro per riparazioni, fai-da-te e lavori in officina. Include chiavi combinate, bussole, pinze, cacciaviti, martello, cutter, metro e molti altri strumenti indispensabili.",
+      "Durata e affidabilità: Utensili robusti in acciaio al cromo-vanadio e acciaio al carbonio per la massima resistenza all’usura, alla corrosione e alla deformazione.",
+      "Comodità e precisione durante l’uso: Le impugnature antiscivolo in gomma e plastica garantiscono una presa sicura e confortevole, mentre le punte magnetiche dei cacciaviti facilitano il posizionamento preciso delle viti.",
+      "Valigetta stabile e sicura: La struttura metallica con angoli rinforzati protegge gli utensili da urti e danni. Una cinghia in pelle stabilizza i vassoi interni e i piedini antiscivolo assicurano stabilità durante l’uso.",
+      "Compatta e facile da trasportare: Le dimensioni pratiche (37 × 13,5 × 29,5 cm) e i soli 5 kg di peso rendono il set facile da riporre e trasportare – ideale per officina, garage, auto o lavori domestici."
+    ]
+  },
+  {
+    "asin": "B07V4TFJC9",
+    "category": "valigette-utensili",
+    "title": "Amazon Basics Set di Attrezzi per Manutenzione Domestica e Fai da Te, con Valigetta Portatile, Cacciavite, Pinze, Chiave, Confezione da 131 Pezzi",
+    "brand": "Amazon Basics",
+    "model": "DS-JYAMZ0002",
+    "image": "https://m.media-amazon.com/images/I/41h7oUa9WxL._SL500_.jpg",
+    "price": {
+      "value": 33.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:20.017Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 2261,
+      "checkedAt": "2026-12-30T11:52:20.017Z"
+    },
+    "features": [
+      "Set di 131 utensili per riparazioni domestiche comuni e progetti manuali della vita quotidiana; include 16 chiavi a brugola, 6 chiavi a tubo, 4 cacciaviti di precisione, martello americano da 8 once (226 g), pinza a becco lungo da 6” (15,2 cm), e molto altro ancora",
+      "Set realizzato in lega d’acciaio trattata termicamente e placcata al cromo, per eccezionale durata e resistenza alla corrosione",
+      "Le impugnature antiscivolo in plastica garantiscono comfort e controllo potenziati",
+      "La valigetta realizzata a soffiaggio permette di sistemare gli attrezzi e trasportarli comodamente",
+      "Dimensioni: 38,3 x 27,4 x 7,6 cm"
+    ]
+  },
+  {
+    "asin": "B08P1VZPBQ",
+    "category": "valigette-utensili",
+    "title": "Meister Valigetta attrezzi vuota - 460x320x140 mm - Scomparti individuali - 15 tasche, elastici - Portata 15 kg - Valigia alluminio robusta/Cassetta/Organizer / 9095070",
+    "brand": "Meister",
+    "model": "9095070",
+    "image": "https://m.media-amazon.com/images/I/41EQG5LlvDL._SL500_.jpg",
+    "price": {
+      "value": 46.12,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:20.017Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 2396,
+      "checkedAt": "2026-12-30T11:52:20.017Z"
+    },
+    "features": [
+      "FLESSIBILE NELL'USO: Per la conservazione ordinata di attrezzi, strumenti di misura o piccoli oggetti | Per conservare l'attrezzatura fotografica o dispositivi elettronici | Ideale per riporre avvitatori a batteria e altro",
+      "MOLTO SPAZIO: 15 tasche per attrezzi e 6 scomparti offrono spazio per l’attrezzatura domestica | Pareti divisorie rimovibili per divisione flessibile | Velcro ed elastici garantiscono tenuta sicura per piccoli oggetti",
+      "VALIGIA PRATICA: In alluminio con angoli arrotondati e rinforzati | Maniglia comoda per trasporto facile | Inserto intermedio integrato per riporre attrezzi in modo compatto | Imbottitura protettiva nel vano principale",
+      "DETTAGLI DEL PRODOTTO: Dimensioni: 460 x 320 x 140 mm | Numero di scomparti: 15 + 6 | Peso a vuoto: 2,8 kg | Materiale: alluminio | Capacità di carico (max.): 15 kg"
+    ]
+  },
+  {
+    "asin": "B0GX9GMY7D",
+    "category": "valigette-utensili",
+    "title": "Enventor Kit di Attrezzi 128 Pezzi, Cassetta degli Attrezzi per Fai da Te | Set di utensili per la casa con valigetta porta attrezzi, ideale per hobbisti e proprietari",
+    "brand": "Enventor",
+    "model": "SGRD014",
+    "image": "https://m.media-amazon.com/images/I/51Q25vRgijL._SL500_.jpg",
+    "price": {
+      "value": 35.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:20.017Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 7829,
+      "checkedAt": "2026-12-30T11:52:20.017Z"
+    },
+    "features": [
+      "【Kit di attrezzi versatile】Il kit di attrezzi manuali Enventor da 128 pezzi è adatto alla maggior parte delle piccole riparazioni e dei lavori di fai da te di base. È ideale per proprietari di casa, appassionati di bricolage e hobbisti e permette di svolgere attività quotidiane come riparare mobili, installare elettrodomestici e realizzare lavori di decorazione domestica.",
+      "【Set completo di utensili di base】Il set comprende un'ampia selezione di utensili manuali pratici per le esigenze quotidiane di riparazione e manutenzione: bussole metriche da 1/4\" (7/8/9/10 mm), chiave regolabile, martello da carpentiere, pinza a becchi lunghi, metro a nastro da 3 m, livella a bolla, nastro isolante, set di cacciaviti di precisione, impugnatura per cacciavite, cacciavite Phillips, cacciavite a taglio, chiave a cricchetto, chiavi a brugola, set di punte per cacciavite, nastro PTFE, assortimento di viti per legno e barra di prolunga magnetica.",
+      "【Design confortevole】Le impugnature realizzate con una combinazione di TPR e ABS offrono una presa ergonomica e confortevole. Favoriscono una presa sicura e un controllo preciso degli utensili, mentre la forma confortevole contribuisce a ridurre l'affaticamento durante l'uso.",
+      "【Qualità e durata】Questo kit di attrezzi è realizzato in acciaio di alta qualità e sottoposto a trattamento termico per migliorarne la resistenza e la durata. La finitura cromata offre una buona resistenza alla corrosione e alla ruggine, garantendo un utilizzo affidabile anche in condizioni impegnative.",
+      "【Un'idea regalo pratica】Il compatto kit di attrezzi manuali Enventor da 128 pezzi comprende una varietà di utensili essenziali per l'uso quotidiano in casa. Per la Festa del Papà, Natale, Capodanno o altre occasioni, questo pratico set di attrezzi è un'idea regalo utile e pensata."
+    ]
+  },
+  {
+    "asin": "B0FQTS8ZSH",
+    "category": "valigette-utensili",
+    "title": "Enventor Cassetta Attrezzi Completa 280 Pezzi, Blu | Set Attrezzi da Lavoro con Set, Valigetta Attrezzi Completa Riparazioni e Progetti Domestici Generali",
+    "brand": "Enventor",
+    "model": "SGRD009",
+    "image": "https://m.media-amazon.com/images/I/41PJWL-71VL._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:20.017Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 2604,
+      "checkedAt": "2026-12-30T11:52:20.017Z"
+    },
+    "features": [
+      "【Set di Attrezzi per la Casa di Alta Qualità】 Questo set di attrezzi è realizzato in acciaio di alta qualità e rifinito con una cromatura trattata termicamente. La costruzione in acciaio offre resistenza e durata, mentre la finitura cromata migliora l'estetica e aumenta la resistenza degli utensili alla ruggine. Queste caratteristiche rendono gli strumenti in grado di sopportare compiti difficili e garantiscono durata e prestazioni durature.",
+      "【Ampia Gamma di Strumenti Essenziali】 Questo set completo copre tutti gli strumenti essenziali necessari per le attività domestiche generali, inclusi cacciaviti, pinze, livella a siluro, chiavi inglesi, sega, metro a nastro, martello e molto altro. Che tu stia riparando mobili, assemblando nuovi oggetti o eseguendo la manutenzione ordinaria, questo set di strumenti ha lo strumento giusto per il lavoro.",
+      "【Facile da Trasportare e da Organizzare】Il set di attrezzi viene fornito con una cassetta degli attrezzi robusta e ben progettata, che offre una comoda conservazione e organizzazione per tutti gli attrezzi. La cassetta degli attrezzi è dotata di scomparti che mantengono gli utensili ben organizzati, facili da raggiungere e protetti da danni o perdite. Il suo design compatto e leggero consente di portare con sé gli attrezzi ovunque si vada. Suggerimenti utili: Per evitare fuoriuscite, aprire sempre la scatola con il logo “Enventor” rivolto verso l'alto.",
+      "【Facile da Usare e Design Ergonomico】 Con particolare attenzione al comfort e alla funzionalità dell'utente, questo set di strumenti garantisce una presa sicura e confortevole, riducendo l'affaticamento della mano per migliorare l'efficienza. La combinazione di materiali TPR e ABS sulle impugnature migliora la presa, fornendo un migliore controllo e precisione. Di' addio al disagio e goditi un'esperienza più ergonomica e intuitiva con questo set di strumenti progettato con cura.",
+      "【Ottima Scelta Regalo】 Questo set di strumenti è un'ottima scelta regalo per gli appassionati di fai-da-te, i proprietari di case o chiunque abbia bisogno di un set affidabile di strumenti. Con la sua ampia selezione, la costruzione di alta qualità e la comoda scatola portaoggetti, è un regalo premuroso e pratico che sarà apprezzato dai destinatari di tutti i livelli."
+    ]
+  },
+  {
+    "asin": "B07JZ2H5KN",
+    "category": "valigette-utensili",
+    "title": "Prostormer Home Tool Kit di Riparazione",
+    "brand": "Prostormer",
+    "rating": {
+      "average": 4.7,
+      "count": 3776,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/81C7BVzDesL._AC_SL500_.jpg"
   }
 ]

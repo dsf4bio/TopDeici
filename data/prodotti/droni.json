@@ -1,74 +1,5 @@
 [
   {
-    "asin": "B0DJ1H6KCP",
-    "category": "droni",
-    "title": "DJI Flip (RC-N3), drone con fotocamera UHD 4K per adulti",
-    "brand": "DJI",
-    "image": "https://m.media-amazon.com/images/I/61QcCTjCeyL._AC_SL500_.jpg",
-    "rating": {
-      "average": 4.7,
-      "count": 2444,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Prestazioni",
-        "Qualità video",
-        "Rapporto qualità-prezzo",
-        "Velocità di volo"
-      ],
-      "mixed": [],
-      "negative": [
-        "Resistenza al vento"
-      ],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
-  },
-  {
-    "asin": "B07FVZFFXD",
-    "category": "droni",
-    "title": "DJI Air 3S Combo Fly More (RC 2 con schermo), drone 4K",
-    "brand": "DJI",
-    "image": "https://m.media-amazon.com/images/I/41usgOywFPL._SL500_.jpg",
-    "price": {
-      "value": 1599,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.7,
-      "count": 1364,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Qualità video",
-        "Prestazioni",
-        "Affidabilità",
-        "Durata batteria"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Fotocamera ottimizzata per immagini di viaggio - La fotocamera principale con CMOS da 1\" di Air 3S offre immagini mozzafiato ricche di dettagli in scenari a bassa luminosità come tramonti o paesaggi notturni.",
-      "Cattura immagini con dettagli vibranti - Registra video cinematografici in 4K/60fps HDR fino a 14 stop di gamma dinamica [4] per osservare la bellezza delle nuvole e l'alba e il tramonto nei minimi dettagli.",
-      "Modalità Panorami liberi - Crea scatti panoramici perfetti unendo più immagini. I panorami grandangolari offrono un raggio di selezione più ampio, i panorami con teleobiettivo medio offrono immagini con più dettagli e meno distorsione.",
-      "Riprese notturne in sicurezza - LiDAR frontale e sensori addizionali consentono il rilevamento omnidirezionale degli ostacoli in notturna, permettendo al drone di aggirare gli edifici durante il volo. [1]",
-      "Ritorno automatico intelligente di nuova generazione - Algoritmi aggiornati e potenti permettono a Air 3S di selezionare in modo intelligente il percorso RTH ottimale per tornare velocemente al punto di partenza, anche in aree con segnale GPS debole. [6]"
-    ],
-    "priceHistory": [
-      {
-        "value": 1599,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
     "asin": "B0CFF4RYDM",
     "category": "droni",
     "title": "DJI Mini 4 Pro Fly More Combo con DJI RC 2 (radiocomando c",
@@ -109,6 +40,49 @@
     "priceHistory": [
       {
         "value": 940.52,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
+    "asin": "B07FVZFFXD",
+    "category": "droni",
+    "title": "DJI Air 3S Combo Fly More (RC 2 con schermo), drone 4K",
+    "brand": "DJI",
+    "image": "https://m.media-amazon.com/images/I/41usgOywFPL._SL500_.jpg",
+    "price": {
+      "value": 1599,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 1364,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Qualità video",
+        "Prestazioni",
+        "Affidabilità",
+        "Durata batteria"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Fotocamera ottimizzata per immagini di viaggio - La fotocamera principale con CMOS da 1\" di Air 3S offre immagini mozzafiato ricche di dettagli in scenari a bassa luminosità come tramonti o paesaggi notturni.",
+      "Cattura immagini con dettagli vibranti - Registra video cinematografici in 4K/60fps HDR fino a 14 stop di gamma dinamica [4] per osservare la bellezza delle nuvole e l'alba e il tramonto nei minimi dettagli.",
+      "Modalità Panorami liberi - Crea scatti panoramici perfetti unendo più immagini. I panorami grandangolari offrono un raggio di selezione più ampio, i panorami con teleobiettivo medio offrono immagini con più dettagli e meno distorsione.",
+      "Riprese notturne in sicurezza - LiDAR frontale e sensori addizionali consentono il rilevamento omnidirezionale degli ostacoli in notturna, permettendo al drone di aggirare gli edifici durante il volo. [1]",
+      "Ritorno automatico intelligente di nuova generazione - Algoritmi aggiornati e potenti permettono a Air 3S di selezionare in modo intelligente il percorso RTH ottimale per tornare velocemente al punto di partenza, anche in aree con segnale GPS debole. [6]"
+    ],
+    "priceHistory": [
+      {
+        "value": 1599,
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
@@ -200,6 +174,316 @@
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
+  },
+  {
+    "asin": "B0FJ1S18HF",
+    "category": "droni",
+    "title": "DJI Neo 2 (drone singolo), drone 4K leggero con fotocamera",
+    "brand": "DJI",
+    "image": "https://m.media-amazon.com/images/I/31tMJ8yb-QL._SL500_.jpg",
+    "price": {
+      "value": 221.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 12575,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Facilità d'uso",
+        "Controllo in volo",
+        "Qualità video",
+        "Rapporto qualità-prezzo"
+      ],
+      "mixed": [
+        "Affidabilità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Design leggero e portatile - Con un peso di soli 151 g [9] e certificazione C0, questo drone compatto è dotato di paraeliche a copertura totale per un trasporto e un volo più sicuri e senza preoccupazioni.",
+      "Decollo e atterraggio dal palmo [1], controllo con gesti [2] - Goditi la semplicità del decollo e dell’atterraggio dal palmo della mano, oltre a controlli gestuali intuitivi per un utilizzo a mani libere e un’esperienza di volo senza interruzioni.",
+      "Tracciamento fluido e affidabile - ActiveTrack [3] mantiene il soggetto sempre a fuoco, mentre Apple Watch consente di visualizzare la trasmissione in diretta, controllare lo stato di volo o utilizzare il controllo vocale per regolare il tracciamento [17].",
+      "Cattura facilmente i tuoi momenti con SelfieShot - Scatta ricordi memorabili in modo semplice con SelfieShot, che consente selfie rapidi e comodi in qualsiasi momento con un semplice tocco.",
+      "Sicurezza a 360° e volo flessibile - Vola con sicurezza grazie al rilevamento ostacoli omnidirezionale [8] e goditi un volo versatile [13] per avventure aeree più sicure e dinamiche."
+    ],
+    "priceHistory": [
+      {
+        "value": 221.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 239,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    }
+  },
+  {
+    "asin": "B0H9MCS4CJ",
+    "category": "droni",
+    "title": "Drone con 4K Camera EIS 2 Telecamere, Droni con GPS per Adulti, Versione Aggiornata 2027 Telecomando con Schermo LCD da 4,5″ FPV Video, Ritorno Automatico Follow Me Lunga Distanza Volo a Punto Fisso",
+    "brand": "Sewsunny",
+    "image": "https://m.media-amazon.com/images/I/41vz7WoV2ML._SL500_.jpg",
+    "price": {
+      "value": 199.89,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:23.508Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 4100,
+      "checkedAt": "2026-12-30T11:44:23.508Z"
+    },
+    "features": [
+      "【NUOVO E MIGLIORATO 2027 – TELECOMANDO CON SCHERMO LCD PIÙ LUMINOSO E NITIDO E TRASMISSIONE FPV A LUNGA DISTANZA DI 1 KM】Dotato di uno schermo LCD recentemente aggiornato con luminosità e nitidezza migliorate del 50% rispetto alla versione 2026, offre immagini più nitide, visioni più vivide e un’esperienza visiva più chiara. Il telecomando con schermo garantisce una trasmissione stabile e senza ritardi delle immagini UHD fino a 1 km/3280 piedi, realizzando l’esperienza FPV immersiva “Shoot What You See” (riprendi ciò che vedi) , si tratta di un drone FPV con fotocamera perfettamente adatto a piloti principianti, vlogger di viaggio e creatori di contenuti all’aperto.",
+      "【FOTOCAMERA 4K UHD CON REGOLAZIONE ELETTRICA DELL’INCLINAZIONE A 90°】 Dotato di una nitida fotocamera ad alta definizione 4K, questo quadricottero radiocomandato cattura foto paesaggistiche nitide e video cinematografici fluidi. È possibile inclinare elettricamente la fotocamera di 90° da remoto senza regolazioni manuali, per realizzare riprese aeree da più angolazioni. Uno slot per scheda SD integrato nel telecomando supporta l’archiviazione locale di grandi quantità di filmati, senza dover attendere il trasferimento dei file. Un drone ideale per principianti e adulti per escursioni, viaggi su strada e creazioni all’aperto.",
+      "【DOPPIO POSIZIONAMENTO GPS E FLUSSO OTTICO CON MULTIPLE MODALITÀ DI VOLO INTELLIGENTI】 Il doppio sistema di posizionamento GPS + flusso ottico consente al drone di librarsi in modo stabile sia in ambienti interni che all’aperto. Tre funzioni di ritorno automatico (batteria scarica, perdita di segnale, ritorno con un solo tasto) prevengono efficacemente la perdita del drone. Supporta inoltre le principali modalità di volo intelligenti: Follow Me, Point of Interest Circle Fly e Waypoint Flight, offrendo ai principianti un controllo di volo sicuro, divertente e senza l’uso delle mani.",
+      "【MOTORI BRUSHLESS AD ALTA EFFICIENZA E BATTERIA DI VOLO MODULARE】 I motori brushless di alta qualità riducono il rumore di funzionamento e aumentano la resistenza al vento, garantendo riprese ultra-stabili in ambienti esterni ventosi. La batteria ricaricabile modulare, sostituibile in tutta sicurezza, offre fino a 30 minuti di autonomia di volo, consentendoti di immortalare paesaggi ancora più meravigliosi senza frequenti interruzioni di alimentazione.",
+      "【TELAIO PIEGHEVOLE ULTRALEGGERO SOTTO I 250 G, SENZA REGISTRAZIONE FAA】 Con un peso di soli 205 g, ben al di sotto della soglia di 250 g stabilita dalla FAA, questo mini drone pieghevole non richiede la complicata registrazione ufficiale nella maggior parte delle regioni. I bracci pieghevoli del drone consentono di risparmiare spazio e di riporlo facilmente negli zaini per il campeggio, le escursioni e i viaggi. Il corpo leggero riduce inoltre il rischio di danni da urto durante i voli quotidiani. Dotato di una borsa da trasporto, questo drone con fotocamera 4K per adulti è perfetto come drone per principianti."
+    ]
+  },
+  {
+    "asin": "B0HK44XW5N",
+    "category": "droni",
+    "title": "Drone GPS con telecamera 4K per adulti, quadricottero RC pieghevole con radiocomando con schermo HD da 4,5\", motore senza spazzole, ritorno automatico, drone FPV 5G, Seguimi, batteria Type-C, <249 g",
+    "brand": "Deeptoysrc",
+    "image": "https://m.media-amazon.com/images/I/41wDAWOeZnL._SL500_.jpg",
+    "price": {
+      "value": 129.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:23.508Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 7003,
+      "checkedAt": "2026-12-30T11:44:23.508Z"
+    },
+    "features": [
+      "Radiocomando con schermo, senza bisogno di smartphone: Questo drone è fornito con un radiocomando da 4,5 pollici con schermo integrato, per una connessione semplice e comoda. Non serve collegare lo smartphone né scaricare app: puoi pilotare e vedere le riprese in tempo reale direttamente dal radiocomando. Senza disturbi da chiamate, messaggi o notifiche, vivi un’esperienza di volo immersiva. Il design all-in-one riduce anche la dipendenza dai dispositivi mobili.",
+      "Telecamera 4K UHD con trasmissione FPV: Questo drone 4K ha un obiettivo regolabile a 90°, per modificare liberamente l’angolo di ripresa durante il volo. Grazie alla trasmissione video FPV in diretta, ottieni una prospettiva di volo chiara e intuitiva. Supporta anche il mantenimento della quota e un volo stabile. È adatto non solo per le riprese aeree, ma anche per ispezionare zone difficili da raggiungere: tetti, pareti esterne, canali di scolo.",
+      "Ritorno automatico GPS per voli sicuri: Utilizzabile sia in interno che in esterno, si adatta a diversi scenari di volo. All’aperto, in modalità GPS, offre tre modalità di ritorno a casa: ritorno con un solo tasto, ritorno per batteria scarica, ritorno automatico in caso di perdita di segnale. Riduce il rischio di perdita e ti permette di volare in tranquillità. In interno passa alla modalità flusso ottico per un volo stabile e un posizionamento preciso.",
+      "Drone all-in-one per principianti: Dotato di motori senza spazzole, più efficienti, silenziosi e longevi. Include molte funzioni: decollo/atterraggio con un tasto, modalità senza testa, ritorno automatico, volo con tocco, punto di interesse, volo a waypoint, 3 velocità e scatto con gesti. Perfetto per principianti che vogliono imparare funzioni avanzate, è anche un bel regalo per famiglia, amici e appassionati di droni.",
+      "Drone pieghevole ultra leggero da 220 g: Pesa solo 220 g, questo mini drone da viaggio è ben sotto la soglia dei 249 g, senza registrazione complicata. Il quadricottero RC pieghevole ha una batteria modulare rimovibile ricaricabile, garantendo fino a 25 minuti di volo singoli. Puoi registrare tanti bellissimi momenti aerei durante i tuoi viaggi."
+    ]
+  },
+  {
+    "asin": "B01DKR2Z5C",
+    "category": "droni",
+    "title": "DJI Phantom 4 Drone con fotocamera/telecamera",
+    "brand": "DJI",
+    "model": "DJIP4",
+    "image": "https://m.media-amazon.com/images/I/31iKgICMsYL._SL500_.jpg",
+    "price": {
+      "value": 707,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:23.508Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "checkedAt": "2026-12-30T11:44:23.508Z"
+    },
+    "features": [
+      "Drone Phantom 4 Quadcopter",
+      "Con fotocamera",
+      "Per catturare immagini da iPhone e iPad",
+      "Risoluzione 12 megapixel"
+    ]
+  },
+  {
+    "asin": "B00YGYECFA",
+    "category": "droni",
+    "title": "RC QUADRICOTTERO - DRONE WLTOYS V666 5.8 Ghz FPV - TELECAMERA HD - MONITOR TEMPO REALE",
+    "brand": "WLTOYS",
+    "image": "https://m.media-amazon.com/images/I/51lTUs8b-7L._SL500_.jpg",
+    "price": {
+      "value": 248,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:23.508Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "checkedAt": "2026-12-30T11:44:23.508Z"
+    },
+    "features": [
+      "V666 FPV con MONITOR TEMPO REALE telecamera HD (1280 x 720) e fotocamera Top della gamma WLTOYS, il drone che tutti vorrebbero avere.",
+      "'Dati tecnici: Dimensioni: Lunghezza 525 mm – Larghezza 525 mm altezza 105 mm RADIOCOMANDO: proporzionale 2,4 Ghz con supporto monitor 4,3 LCD a colori PORTATA: 150 metri giroscopio: 6 assi modalita': FPV visione in tempo reale con frequenza video 5.8 Ghz BATTERIA: 7,4 V 1200 mAh Li-Po TEMPO DI VOLO: circa 10 minuti Tempo di ricarica: circa 1,5 H FUNZIONI: su/giù, sinistra/destra, avanti/indietro, gira",
+      "In confezione riceverete: Drone Radiocomando Monitor 4,3 per sistema FPV Supporto antivibrazione per telecamera 1 Batteria LIPO Caricabatteria telecamera HD micro SD 4 GB 4 eliche di scorta Manuale istruzioni",
+      "Sistema FPV (visione in tempo reale) attraverso un monitor da 4,3 LCD a colori che si installa direttamente sul telecomando. la frequenza video a 5,8 GHz consente senza nessun disturbo di segnale e di Immagine una portata di 150 metri. Grazie al supporto antivibrazioneposta sulla telecamera in alta risoluzione e al nuovissimo sistema di stabilità di volo di 6 assi (FSS) i vostri video e le foto aeree saranno perfette. Una micro SD da 4 GB è in dotazione. Esclusiva la funzionalità del telecomando del V666 che permette tramite un tasto di passare a MODE2 (acceleratore sulla sinistra) in MODE1 (acceleratore sulla destra).",
+      "Le protezioni del V666 proteggono tutto il corpo del drone e grazie alle sue dimensioni e le luci di navigazioni sarà sempre ben visibile da qualunque distanza. Capace di effettuare, oltre alle normali funzioni di volo standard (avanti, indietro, su, girare a destra, a sinistra) anche: – loop e tonneau sul posto a 360 sia in avanti/indietro che laterale. – rotazione – volo in sospensione statica e voli traslati. Tramite il telecomando poi si possono impostare ben 4 velocità per personalizzare al meglio la propria esperienza di volo."
+    ]
+  },
+  {
+    "asin": "B08JYDZ75X",
+    "category": "droni",
+    "title": "KEXIN Micro SD 64 GB, Schede Micro SD 64GB Set da 3 Scheda di Memoria, Scheda SD 64GB MicroSDXC, C10, U1, A1 Micro SD Card per Telefono Android, Switch, Gopro, Telecamera, Drone",
+    "brand": "KEXIN",
+    "model": "TF-64G-U1",
+    "image": "https://m.media-amazon.com/images/I/41+2PxY4WNL._SL500_.jpg",
+    "price": {
+      "value": 37.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:23.508Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 803,
+      "checkedAt": "2026-12-30T11:44:23.508Z"
+    },
+    "features": [
+      "Alta Velocità Scheda Micro SD: L'interfaccia microsdxc supportate dalla scheda UHS-I, velocità classe U1. Trasferimento velocità di lettura fino a 85MB/s, scrittura 30 MB/s velocità, il formato exFAT.",
+      "Ampiamente Applicazione Scheda di Memoria: Tra cui smartphone, tablet, droni, tablet android, tablet pc, action cameras, nintendo switch, dslr e 4K o videocamera full HD.",
+      "Scheda di memoria Micro SDXC da 3 Confezioni, in grado di registrare diverse ore di video, foto e musica ad alta definizione.Confezione da 3 tf card ideali da utilizzare in diversi dispositivi per catturare il tuo momento eccellente.",
+      "Costruito per Durare Affidabilità: Shock scheda di memoria la prova è anche prova dell'acqua, prova di temperatura, a prova di X-Ray e prova magnetica.",
+      "3 schede Micro SD + 1 adattatore. Tutte le schede micro SD sono in fase di test prima della spedizione. Se hai qualche problema con la nostra scheda micro SD, non esitare a inviarci prima un'e-mail."
+    ]
+  },
+  {
+    "asin": "B0GJCSPTRF",
+    "category": "droni",
+    "title": "GIGASTONE V30 - Scheda di memoria Micro SD da 64 GB, registrazione video 4K, sorveglianza, telecamera di sicurezza, dash cam, drone, scheda di memoria microSDXC da 95 MB/s UHS-I classe 10, con",
+    "brand": "Gigastone",
+    "model": "B0GJCSPTRF",
+    "image": "https://m.media-amazon.com/images/I/41LgDdBew1L._SL500_.jpg",
+    "price": {
+      "value": 37.98,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:23.508Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 3558,
+      "checkedAt": "2026-12-30T11:44:23.508Z"
+    },
+    "features": [
+      "[4K Ultra HD] Velocità di lettura/scrittura fino a 95/40 MB/s, ideale per la visualizzazione e la registrazione video in 4K Ultra HD.",
+      "[Compatibilità] Compatibile con fotocamere, telecamere di sicurezza, action camera, videocamere, computer portatili, tablet, PC e smartphone.",
+      "[Resistenza] Impermeabile, antiurto, resistente alle temperature estreme e ai raggi X.",
+      "[Supporto] Garanzia limitata Gigastone di 5 anni."
+    ]
+  },
+  {
+    "asin": "B0HLWJTM1L",
+    "category": "droni",
+    "title": "Alta resistenza: scheda micro SD EDYAN da 128 GB, 100 MB/s, A1 V30 | Telecamera di sorveglianza, telecamera di sicurezza, dash cam, drone, video, microSDXC U3 C10, con adattatore SD",
+    "brand": "EDYAN",
+    "model": "EDY-MSD-128-6-1PK",
+    "image": "https://m.media-amazon.com/images/I/41gldoKHJcL._SL500_.jpg",
+    "price": {
+      "value": 58.13,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:23.508Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "checkedAt": "2026-12-30T11:44:23.508Z"
+    },
+    "features": [
+      "Contenuto della confezione: include 1 scheda Micro SD, 1 adattatore SD e 1 mini custodia per una pratica soluzione all-in-one.",
+      "Fino a 100/50 MB/s: progettato per la registrazione continua e il trasferimento dati affidabile, offrendo prestazioni fluide per la sorveglianza quotidiana e la registrazione video. Le velocità effettive possono variare a seconda del dispositivo e dell'ambiente operativo.",
+      "Ampia compatibilità: compatibile con telecamere di sorveglianza, telecamere di sicurezza, dash cam, drone, insta360, smartphone Android, tablet e altri dispositivi che supportano schede microSDXC.",
+      "Protezione durevole: impermeabile, antiurto, resistente alle temperature e ai raggi X per prestazioni affidabili in ambienti esigenti.",
+      "【 3 ANNI DI GARANZIA 】 Costruito per una conservazione quotidiana affidabile e coperto dalla garanzia limitata di 3 anni di EDYAN per una maggiore tranquillità."
+    ]
+  },
+  {
+    "asin": "B000HEBVWK",
+    "category": "droni",
+    "title": "PELI 1400 Valigia Protettiva per Telecamera, Lenti, Droni e Apparecchi Delicati, IP67 Impermeabile e a Prova di Polvere, Capacità di 9L, Prodotto in Germania, Con inserto in Schiuma, Colore Nero",
+    "brand": "PELI",
+    "model": "1400-000-110E",
+    "image": "https://m.media-amazon.com/images/I/41wHl0aDDaL._SL500_.jpg",
+    "price": {
+      "value": 192.4,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:23.508Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 153323,
+      "checkedAt": "2026-12-30T11:44:23.508Z"
+    },
+    "features": [
+      "Dimensioni esterne: 34,75 x 29,49 x 14,61 cm, Dimensioni interne: 30,15 x 22,78 x 13,08 cm, Profondità coperchio: 3 cm, Profondità fondo: 10,16 cm, Volume interno: 9L, Peso (vuoto): 1,80 kg",
+      "Impermeabile, a prova di urti e a tenuta di polvere. Certificazioni: IP67 / MIL C-4150J / Def Stan 81-41 / STANAG 4280",
+      "Chiusure a due vie di facile apertura, Guarnizione o-ring, Valvola di compensazione automatica della pressione",
+      "Nucleo a celle aperte con un solido design a parete per realizzare una custodia da trasporto robusta ma leggera. Ferramenta in acciaio inossidabile. Stackable design.",
+      "Temperatura di esercizio tra -40 ⁰C e 99 ⁰C, Flottabilità: 9,10 kg"
+    ]
+  },
+  {
+    "asin": "B0GH6817NW",
+    "category": "droni",
+    "title": "【Progettata per Drone】GIGASTONE Micro SD 128GB, 4K Drone Pro, MicroSDXC per Telecamera di Sicurezza, DJI e Action Camera, Video 4K, UHS-I U3 A1 V30, 100MB/s, con Adattatore",
+    "brand": "Gigastone",
+    "model": "804272781915",
+    "image": "https://m.media-amazon.com/images/I/41mqGE10QzL._SL500_.jpg",
+    "price": {
+      "value": 49.98,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:44:23.508Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 29429,
+      "checkedAt": "2026-12-30T11:44:23.508Z"
+    },
+    "features": [
+      "[Conveniente] 1 scheda Micro SD, 1 adattatore da Micro SD a SD, 1 mini custodia",
+      "[Ultra HD]: Lettura/Scrittura fino a 100/50 MB/s. Display/registrazione video 4K Ultra HD",
+      "[Compatibilità] Archiviazione per laptop, PC, fotocamera, e-reader. File, video, drone, action cam",
+      "[Ambiente] Impermeabile, antiurto, resistente alle temperature e ai raggi X",
+      "[Supporto] Garanzia limitata Gigastone di 5 anni"
+    ]
+  },
+  {
+    "asin": "B0DJ1H6KCP",
+    "category": "droni",
+    "title": "DJI Flip (RC-N3), drone con fotocamera UHD 4K per adulti",
+    "brand": "DJI",
+    "image": "https://m.media-amazon.com/images/I/61QcCTjCeyL._AC_SL500_.jpg",
+    "rating": {
+      "average": 4.7,
+      "count": 2444,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Prestazioni",
+        "Qualità video",
+        "Rapporto qualità-prezzo",
+        "Velocità di volo"
+      ],
+      "mixed": [],
+      "negative": [
+        "Resistenza al vento"
+      ],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    }
   },
   {
     "asin": "B0H7R54KTX",
@@ -309,54 +593,5 @@
       "Diverse modalità di controllo, divertimento versatile - Fai volare Neo senza radiocomando, con i comandi vocali (inglese/cinese), usando l'app mobile oppure il radiocomando. Tante opzioni per far volare chiunque!",
       "Video ultra stabilizzati in 4K [8] - Nelle escursioni, in kayak, la tecnologia di stabilizzazione DJI, insieme alla resistenza al vento di livello e all'UHD 4K, ti garantiranno filmati fluidi e di alta qualità."
     ]
-  },
-  {
-    "asin": "B0FJ1S18HF",
-    "category": "droni",
-    "title": "DJI Neo 2 (drone singolo), drone 4K leggero con fotocamera",
-    "brand": "DJI",
-    "image": "https://m.media-amazon.com/images/I/31tMJ8yb-QL._SL500_.jpg",
-    "price": {
-      "value": 221.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.5,
-      "count": 12575,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Facilità d'uso",
-        "Controllo in volo",
-        "Qualità video",
-        "Rapporto qualità-prezzo"
-      ],
-      "mixed": [
-        "Affidabilità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Design leggero e portatile - Con un peso di soli 151 g [9] e certificazione C0, questo drone compatto è dotato di paraeliche a copertura totale per un trasporto e un volo più sicuri e senza preoccupazioni.",
-      "Decollo e atterraggio dal palmo [1], controllo con gesti [2] - Goditi la semplicità del decollo e dell’atterraggio dal palmo della mano, oltre a controlli gestuali intuitivi per un utilizzo a mani libere e un’esperienza di volo senza interruzioni.",
-      "Tracciamento fluido e affidabile - ActiveTrack [3] mantiene il soggetto sempre a fuoco, mentre Apple Watch consente di visualizzare la trasmissione in diretta, controllare lo stato di volo o utilizzare il controllo vocale per regolare il tracciamento [17].",
-      "Cattura facilmente i tuoi momenti con SelfieShot - Scatta ricordi memorabili in modo semplice con SelfieShot, che consente selfie rapidi e comodi in qualsiasi momento con un semplice tocco.",
-      "Sicurezza a 360° e volo flessibile - Vola con sicurezza grazie al rilevamento ostacoli omnidirezionale [8] e goditi un volo versatile [13] per avventure aeree più sicure e dinamiche."
-    ],
-    "priceHistory": [
-      {
-        "value": 221.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 239,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
   }
 ]

@@ -45,13 +45,13 @@
   {
     "asin": "B00G5YOVZA",
     "category": "macchine-caffe-capsule",
-    "title": "Nespresso Inissia EN80.B Macchina per Caffè Espresso, Blac",
+    "title": "Nespresso Inissia EN80.B Macchina per Caffè Espresso, Black",
     "brand": "Nespresso",
     "image": "https://m.media-amazon.com/images/I/31opC+SR-OL._SL500_.jpg",
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
       "source": "api"
     },
     "rating": {
@@ -83,7 +83,14 @@
         "value": 79.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "D40-ME-BK-NE4",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 35,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    }
   },
   {
     "asin": "B01IBOHDUQ",
@@ -254,37 +261,6 @@
     ]
   },
   {
-    "asin": "B0G36BS9YH",
-    "category": "macchine-caffe-capsule",
-    "title": "De'Longhi Nespresso Essenza Mini - Macchina da Caffè, Sist",
-    "brand": "De'Longhi",
-    "image": "https://m.media-amazon.com/images/I/41h0OgGOxoL._SL500_.jpg",
-    "rating": {
-      "average": 4.5,
-      "count": 7679,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Dimensioni",
-        "Facilità d'uso",
-        "Funzionalità",
-        "Qualità del caffè"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "ELEVATE PRESTAZIONI: Pompa ad alta pressione da 19 bar e sistema di riscaldamento rapido in meno di 30 secondi; inserimento facile, perforazione automatica e preparazione di capsule di caffè",
-      "DIMENSIONI COMPATTE: La macchina Essenza Mini combina un design elegante e compatto con facilità d'uso per preparare un espresso perfetto; facile da posizionare in qualsiasi cucina o casa",
-      "FACILE DA USARE: personalizza la tua esperienza di caffè con 2 pulsanti selezionabili dedicati al caffè : Espresso (40 ml) e Lungo (110 ml), che ti consentono di adattare ogni ricetta ai tuoi gusti.",
-      "RISPARMIARE ENERGIA: Modalità ecologica dopo 2 minuti e spegnimento automatico dopo 9 minuti di inattività per risparmiare energia",
-      "VARIETÀ DI CAFFÈ: Nespresso offre un'ampia varietà di caffè per soddisfare tutti i gusti in qualsiasi momento della giornata"
-    ]
-  },
-  {
     "asin": "B0DFWH1QM5",
     "category": "macchine-caffe-capsule",
     "title": "Bosch - Macchina da caffè Tassimo Style Friendly, fino a 7",
@@ -314,6 +290,351 @@
         "value": 53.51,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B09YMPFMJD",
+    "category": "macchine-caffe-capsule",
+    "title": "Nescafé Dolce Gusto Caffè Cortado Espresso Macchiato 5 Confezioni, Cortado Espresso Macchiato Decaffeinato 1 Confezione (96 Capsule)",
+    "brand": "Nescafé Dolce Gusto",
+    "image": "https://m.media-amazon.com/images/I/41Fbh3THG6L._SL500_.jpg",
+    "price": {
+      "value": 35.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 63899,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "Confezione assortita di Cortado Espresso Macchiato e Cortado Espresso Macchiato Deca, per rendere speciale ogni tua pausa",
+      "6 confezioni da 16 capsule di caffè: 96 capsule totali",
+      "5 confezioni di Caffè Cortado Espresso Macchiato (80 capsule); 1 confezione di Caffè Cortado Espresso Macchiato Deca (16 capsule)",
+      "Capsule originali per macchina per caffè espresso e altre bevande Nescafé Dolce Gusto",
+      "Capsule compatibili con macchina per caffè espresso e altre bevande Nescafé Dolce Gusto"
+    ]
+  },
+  {
+    "asin": "B0DS1NLNL6",
+    "category": "macchine-caffe-capsule",
+    "title": "Anitor Borsa Caffettiera Mini Nero | Borsa da viaggio per macchina da caffè monodose con spallacci imbottiti, include più borse",
+    "brand": "Anitor",
+    "image": "https://m.media-amazon.com/images/I/41SqK-RttFL._SL500_.jpg",
+    "price": {
+      "value": 53.79,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    }
+  },
+  {
+    "asin": "B0HJG5RM5Y",
+    "category": "macchine-caffe-capsule",
+    "title": "Macchina da Caffè Espresso Elettrica Portatile, 20 Bar 3 In 1 Macchina Caffè Portatile, 5 Minuti Auto-Riscaldamento, con USB-C, Compatibile con Piccole Grandi Capsule, per campeggio, Camper, ufficio",
+    "brand": "Yospinber",
+    "model": "KF-JN-02",
+    "image": "https://m.media-amazon.com/images/I/41P0V7sCGOL._SL500_.jpg",
+    "price": {
+      "value": 59.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 126874,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "【Autopanasciante ed estrazione automatica】 Questa macchina da caffè portatile da viaggio è dotata di una funzione di autopanasciamento. Riscalda 50 ml di acqua a 86-92 °C in 5 minuti per preparare un espresso. Una pressione di 20 bar assicura un'estrazione perfetta delle capsule NS/del caffè macinato e garantisce un aroma ottimale. Il risultato: un espresso corposo e morbido, paragonabile a quello ottenuto con le macchine professionali da ufficio!",
+      "【Macchina da caffè portatile 3 in 1】Compatibile con caffè macinato e capsule, la macchina da caffè da campeggio è stata testata con centinaia di modelli per garantire un utilizzo semplice. La macchina per caffè espresso portatile è come una caffetteria mobile dove è possibile gustare un delizioso caffè in qualsiasi momento e ovunque. Questa macchina per caffè espresso è un vero piacere per gli amanti del caffè.",
+      "【Sicura, resistente e dotata di batteria ricaricabile】 La macchina da caffè portatile è realizzata in acciaio inossidabile di qualità alimentare, con isolamento anti-perdita e sistema anti-ebollizione a secco. La mini macchina per caffè espresso è dotata di una batteria da 7500 mAh che può essere ricaricata in auto o tramite USB. Il LED rosso si accende durante la ricarica, il LED verde si accende una volta completata la ricarica. (Si prega di ricaricarla completamente prima primo utilizzo).",
+      "【Compatta e portatile】 La macchina per caffè espresso automatica pesa solo 700 g. Ha all'incirca le dimensioni di una bottiglia d'acqua ed è quindi facile da riporre e trasportare. La macchina per caffè espresso elettrica supporta sia la preparazione con acqua fredda che con acqua calda, consentendo di gustare diversi tipi di caffè.",
+      "【Il compagno di viaggio perfetto】 La macchina da caffè portatile è l'ideale per gli amanti dell'espresso aromatico. Goditi il tuo espresso in viaggio con facilità, anche senza macchina per caffè espresso: basta un tocco, ovunque ti trovi. Un regalo fantastico per amici o familiari che amano il campeggio e i viaggi, ma anche l'espresso."
+    ]
+  },
+  {
+    "asin": "B07MZYR3TY",
+    "category": "macchine-caffe-capsule",
+    "title": "NESCAFÉ DOLCE GUSTO Espresso Napoli Caffè 96 Capsule | Caffè espresso forte, intensità 13. Caffè torrefatto e macinato. 96 Capsule Compatibili Nescafé Dolce Gusto",
+    "brand": "Nescafé Dolce Gusto",
+    "model": "12400132",
+    "image": "https://m.media-amazon.com/images/I/41lKnH+YthL._SL500_.jpg",
+    "price": {
+      "value": 25.68,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 34,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "Caffè Espresso Napoli da gustare in tazza corta, intensità 13/13",
+      "Miscela ispirata alla tradizione italiana del caffè, caffè torrefatto e macinato",
+      "Capsule originali per macchine NESCAFÉ DOLCE GUSTO",
+      "Capsule compatibili con macchina per caffè espresso e altre bevande NESCAFÉ DOLCE GUSTO",
+      "6 confezioni da 16 capsule: 96 capsule totali"
+    ]
+  },
+  {
+    "asin": "B00C7N1QRO",
+    "category": "macchine-caffe-capsule",
+    "title": "NESCAFÉ DOLCE GUSTO Espresso Intenso Caffè 96 Capsule | Caffè espresso intenso, tostatura media, intensità 7. Caffè torrefatto e macinato. 96 Capsule Compatibili Nescafé Dolce Gusto",
+    "brand": "Nescafé Dolce Gusto",
+    "model": "12045471",
+    "image": "https://m.media-amazon.com/images/I/41IvuxeCuoL._SL500_.jpg",
+    "price": {
+      "value": 25.14,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 198,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "Caffè intenso dalla tostatura medio-scura da gustare in tazza corta",
+      "Caffè Espresso Intenso 7/13 con equilibrata miscela di Robusta e Arabica fruttata",
+      "Capsule originali per macchine NESCAFÉ DOLCE GUSTO",
+      "Capsule compatibili con macchina per caffè espresso e altre bevande NESCAFÉ DOLCE GUSTO",
+      "6 confezioni da 16 capsule: 96 capsule totali"
+    ]
+  },
+  {
+    "asin": "B0BXYK15H2",
+    "category": "macchine-caffe-capsule",
+    "title": "Nespresso MACCHINA INISSIA E 100 CAPSULE – Inissia EN80B Macchina Caffè di De’Longhi con 100 Capsule Caffè Selezione Ispirazione Italiana, Riciclabile, Linea Original",
+    "brand": "Nespresso",
+    "model": "1017-zkoee-4001",
+    "image": "https://m.media-amazon.com/images/I/5133gvFjWFL._SL500_.jpg",
+    "price": {
+      "value": 94.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 35,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "Macchina per Caffè con sistema Nespresso Original Line e pompa ad alta pressione (19 bar)",
+      "2 lunghezze in tazza programmabili in base alla quantità di caffè che preferisci: Espresso e Lungo",
+      "Serbatoio dell’acqua removibile da 0,7l",
+      "Selezione da 100 capsule Nespresso: 20 capsule di Arpeggio, Roma e Livanto, Ristretto e 10 capsule di Venezia e Napoli",
+      "La Selezione Ispirazione Italiana è un viaggio fra le note aromatiche del caffè italiano. Utilizzando e mixando combinazioni di tostatura scura e chiara con caffè di diversa intensità (da 6 a 13 su 13)"
+    ]
+  },
+  {
+    "asin": "B0CMD922SQ",
+    "category": "macchine-caffe-capsule",
+    "title": "NESCAFÉ DOLCE GUSTO De'Longhi Genio S, Macchina per Caffè Espresso e Altre bevande in capsula, Automatica, Antracite",
+    "brand": "Nescafé Dolce Gusto",
+    "model": "EDG226.A",
+    "image": "https://m.media-amazon.com/images/I/41htYW8n3yL._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 86,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "Macchina automatica per capsule di caffé espresso e altre bevande Nescafé Dolce Gusto, pratica e moderna",
+      "Goditi un'ampia varietà di ottimi caffè e altre bevande proprio come al bar, con Genio S",
+      "In pochi semplici gesti selezioni la lunghezza della bevanda e con la funzione XL potrai prolungare il tuo piacere con una tazza extra large (fino a 300 ml)",
+      "Hot&Cold + Selezione della temperatura: con un solo gesto puoi scegliere se erogare bevande calde o fredde, selezionando più livelli di temperatura: fredda, bassa, media, alta",
+      "Serbatoio removibile da 0,8 l: ti permette di ridurre la frequenza di ricarica e assicura una pulizia semplice e rapida"
+    ]
+  },
+  {
+    "asin": "B0BNJ55523",
+    "category": "macchine-caffe-capsule",
+    "title": "Lavazza, A Modo Mio Macchina per Caffè Tiny, Nera | con 64 Capsule Qualità Rossa, In Plastica Riciclata, 0.6 Litri, 1450 W, 220-240 V, 50/60 Hz",
+    "brand": "Lavazza",
+    "model": "18001630",
+    "image": "https://m.media-amazon.com/images/I/41ahyi9-QrL._SL500_.jpg",
+    "price": {
+      "value": 89.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 265,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "MACCHINA DA CAFFÈ TINY E CAPSULE QUALITÀ ROSSA: La confezione include la macchina per caffè A Modo Mio Tiny e 64 capsule Qualità Rossa",
+      "TINY: La prima macchina Lavazza A Modo Mio realizzata con plastica riciclata. È bella, compatta e pratica: un singolo bottone può essere usato per preparare il caffè, accendere e spegnere la macchina",
+      "A MODO MIO QUALITÀ ROSSA: Queste capsule Lavazza sono realizzate con caffè Arabica e Robusta proveniente dal Sud America e dall'Africa, attraverso una tostatura media. Presentano note aromatiche di cioccolato e frutta secca e un'intensità 10/13",
+      "GUSTO E PRATICITÀ: Lavazza A Modo Mio Tiny è il miglior modo di iniziare la tua giornata. Questa selezione Lavazza è ideale per gustare un vero espresso italiano",
+      "LAVAZZA: Il Gruppo Lavazza opera in ogni settore dell'industria del caffè, offrendo prodotti di alta qualità, ottenuti attraverso un modello sostenibile basato su innovazione, passione e competenza"
+    ]
+  },
+  {
+    "asin": "B08XBVR59H",
+    "category": "macchine-caffe-capsule",
+    "title": "NESCAFÉ DOLCE GUSTO Krups GENIO S PLUS, Macchina per Caffè Espresso e Altre Bevande in capsula, Automatica, Nero",
+    "brand": "KRUPS",
+    "model": "KP3408",
+    "image": "https://m.media-amazon.com/images/I/41ol1V6nvCL._SL500_.jpg",
+    "price": {
+      "value": 79,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 1000,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "Macchina automatica per capsule di caffé espresso e altre bevande Nescafé Dolce Gusto, semplice e pratica da utilizzare. Genio S Plus ti permette di preparare in pochi secondi un espresso ancora più corposo e intenso",
+      "Espresso Boost: una pre-infusione all'interno della capsula permetterà di ottenere un caffè intenso in tazza corta ad un'estrazione concentrata",
+      "In pochi semplici gesti selezioni la lunghezza della bevanda e con la funzione XL potrai prolungare il tuo piacere con una tazza extra large (fino a 300 ml)",
+      "Hot&Cold + Selezione della temperatura: con un solo gesto puoi scegliere se erogare bevande calde o fredde, dal cappuccino al caffè freddo",
+      "Serbatoio amovibile da 0,8 l: ti permette di ridurre la frequenza di ricarica e assicura una pulizia semplice e rapida"
+    ]
+  },
+  {
+    "asin": "B08XWKZFRW",
+    "category": "macchine-caffe-capsule",
+    "title": "Krups Nescafé Dolce Gusto - Macchina da caffè a capsule Piccolo XS, rosso, macchina da caffè ultracompatta, multibevande, intuitiva, pressione 15 bar, modalità eco, KP1A3510",
+    "brand": "Nescafé Dolce Gusto",
+    "model": "KP1A3510",
+    "image": "https://m.media-amazon.com/images/I/31SryA7rLnL._SL500_.jpg",
+    "price": {
+      "value": 53.6,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 2357,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "Compattezza e colore: 14 cm di larghezza, 28 cm di altezza, 27 cm di profondità.",
+      "3 posizioni del portatazze: per tazze piccole, tazze grandi e tazze da viaggio.",
+      "Porta capsule intuitivo: accende la macchina non appena viene azionata (preriscaldamento rapido 30 secondi) e può essere pulito in lavastoviglie.",
+      "15 bar di pressione: per tutte le bevande, dall'espresso alle bevande al latte, fredde o calde.",
+      "Serbatoio trasparente e rimovibile: 0,8 l, di facile accesso con coperchio completamente rimovibile per una facile manutenzione e riempimento."
+    ]
+  },
+  {
+    "asin": "B0H58P437Y",
+    "category": "macchine-caffe-capsule",
+    "title": "Warriors1 Macchina da Caffè 5 in 1 per Nespresso OL, Dolce Gusto, Lavazza | A Modo Mio, FAP Espresso Point, Macinato | 20 bar, 0,82 L, Senza Leva, 1400 W, Doppio NTC, Volume e Temperatura Regolabili",
+    "brand": "CAPXSNOB",
+    "model": "SV835L",
+    "image": "https://m.media-amazon.com/images/I/41mlFrpZ3yL._SL500_.jpg",
+    "price": {
+      "value": 129.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 1776,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "【WARRIORS1 5 IN 1, PIÙ SCELTA】: La macchina da caffè compatta Warriors1 (28,5 × 13,7 × 27,5 cm; P × L × A) è compatibile con capsule per Nespresso Original, Dolce Gusto, Lavazza A Modo Mio e Lavazza Espresso Point in formato FAP, oltre al caffè macinato. Prepara ristretto, espresso o lungo; con le capsule per bevande e latte adatte consente anche di realizzare cappuccino, latte macchiato, caffellatte e cioccolata calda. Un'unica macchina per gusti diversi a casa e in ufficio",
+      "【AUTO LEVERLESS SYSTEM】: Warriors1 utilizza un meccanismo di chiusura motorizzato che chiude e blocca l'adattatore di erogazione installato senza la tradizionale leva manuale. Inserisci la capsula nell'adattatore corretto, posiziona l'adattatore nella macchina e seleziona il volume desiderato. La preparazione avviene in due passaggi chiari, senza abbassare una leva rigida né ruotare manualmente un sistema di bloccaggio",
+      "【VERSIONE MIGLIORATA: TEMPERATURA PIÙ STABILE E CIRCUITO MEGLIO CONTROLLATO】: La potenza aumenta da 1100 a 1400 W per offrire una maggiore riserva termica quando cresce il flusso d'acqua. Due sensori NTC controllano separatamente il thermoblock e la temperatura all'uscita, consentendo alla regolazione di reagire più rapidamente alle variazioni. La pompa eroga fino a 20 bar e la nuova elettrovalvola gestisce con maggiore precisione il circuito a fine erogazione, aiutando a controllare la pressione residua e il rischio di gocciolamento. Pronta in circa 35 secondi",
+      "【TEMPERATURA, VOLUME E SPAZIO PER OGNI RICETTA】: Seleziona 87, 92 o 96 °C e programma il tempo di erogazione da 10 a 180 secondi per adattare la quantità alla capsula, al caffè macinato e alla bevanda. Il vassoio raccogligocce regolabile su due livelli avvicina le tazzine espresso all'uscita e aiuta a limitare gli schizzi. Rimuovendolo, rimane spazio per tazze e bicchieri alti fino a 15 cm, pratici per caffè lungo, caffellatte, latte macchiato e bevande preparate con due capsule",
+      "【MANUTENZIONE GUIDATA E CENTRO ASSISTENZA IN ITALIA】: Il serbatoio estraibile da 0,82 L e il vassoio removibile facilitano il riempimento e la pulizia. Dopo circa 200 erogazioni, le tre spie verdi lampeggiano insieme per richiedere la decalcificazione: è un avviso di manutenzione, non un guasto. Il programma di decalcificazione completa la procedura e azzera l'avviso. Lo spegnimento automatico dopo 9 minuti riduce il consumo in standby. Warriors1 è coperta dalla garanzia ufficiale CAPXSNOB e supportata dal nostro centro di assistenza europeo con sede in Italia"
+    ]
+  },
+  {
+    "asin": "B0DKJMQM76",
+    "category": "macchine-caffe-capsule",
+    "title": "Magician1 Mini Macchina da Caffè Cialde 5in1 per Nespresso Originali, Dolce Gusto, Lavazza A Modo Mio, ESE 44 Cialde e Caffè Macinato, 20 Bar, 1450W, Display LED, Acqua Regolabili 7 Livelli",
+    "brand": "CAPXSNOB",
+    "model": "ST-542S",
+    "image": "https://m.media-amazon.com/images/I/41iG+VtYlkL._SL500_.jpg",
+    "price": {
+      "value": 138.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:48:50.320Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 1858,
+      "checkedAt": "2026-12-30T11:48:50.320Z"
+    },
+    "features": [
+      "【VERSATILITÀ 5 IN 1 ED ESPANDIBILITÀ】: La macchina da caffè Magician1 Mini include 5 adattatori compatibili con capsule Nespresso Original, Dolce Gusto e Lavazza A Modo Mio, cialde E.S.E. da 44 mm e caffè macinato. È inoltre possibile acquistare separatamente adattatori compatibili con i sistemi Lavazza Blue, Caffitaly/Caffissimo e Bialetti. Prepara diverse bevande, dall’espresso alle bevande tipo cappuccino, utilizzando un solo apparecchio compatto e salvaspazio",
+      "【 POMPA DI UN MARCHIO ITALIANO DA 20 BAR ED EROGAZIONE CALDA E FREDDA】: Dotata di una pompa di un marchio italiano da 20 bar e di un sistema di riscaldamento da 1450 W, Magician1 Mini contribuisce a ottenere un’estrazione uniforme e una crema corposa, in base al tipo di capsula o caffè utilizzato. Il sistema si riscalda in circa 25 secondi. La macchina supporta inoltre l’erogazione con acqua calda e senza riscaldamento, ideale per preparare bevande fredde o caffè con ghiaccio",
+      "【CONTROLLO AVANZATO E MEMORIA INTELLIGENTE】: Regola la temperatura dell’acqua da 85 °C a 97 °C e scegli tra 7 livelli di volume. Per una maggiore precisione, puoi modificare il tempo di erogazione di ciascun livello: tieni premuto il pulsante per 5 secondi, imposta il tempo desiderato, ad esempio da 17 a 15 secondi, e l’impostazione verrà salvata automaticamente dopo 3 secondi. Il display LED retroilluminato mostra temperatura, volume e tempo di erogazione",
+      "【DESIGN COMPATTO E MATERIALI SENZA BPA】: Con dimensioni di 27,4 × 14,4 × 28,5 cm e un serbatoio dell’acqua rimovibile da 0,6 L, Magician1 Mini è ideale per cucine con spazio limitato, uffici o camper. I componenti testati destinati al contatto con acqua e caffè sono realizzati con materiali senza BPA. È consigliabile utilizzare tazze con altezza e diametro massimi di 8 cm; verificare le dimensioni della tazza prima dell’uso",
+      "【EFFICIENZA ENERGETICA E ASSISTENZA LOCALE IN ITALIA】: Dopo 9 minuti di inattività, la macchina entra automaticamente in modalità standby per contribuire a ridurre i consumi energetici. Il serbatoio dell’acqua, il vassoio raccogligocce e gli adattatori rimovibili facilitano la pulizia quotidiana. CAPXSNOB dispone di un team dedicato di assistenza clienti e post-vendita in Italia, a disposizione per fornire istruzioni sull’utilizzo del prodotto, assistenza tecnica e supporto post-vendita"
+    ]
+  },
+  {
+    "asin": "B0G36BS9YH",
+    "category": "macchine-caffe-capsule",
+    "title": "De'Longhi Nespresso Essenza Mini - Macchina da Caffè, Sist",
+    "brand": "De'Longhi",
+    "image": "https://m.media-amazon.com/images/I/41h0OgGOxoL._SL500_.jpg",
+    "rating": {
+      "average": 4.5,
+      "count": 7679,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Dimensioni",
+        "Facilità d'uso",
+        "Funzionalità",
+        "Qualità del caffè"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "ELEVATE PRESTAZIONI: Pompa ad alta pressione da 19 bar e sistema di riscaldamento rapido in meno di 30 secondi; inserimento facile, perforazione automatica e preparazione di capsule di caffè",
+      "DIMENSIONI COMPATTE: La macchina Essenza Mini combina un design elegante e compatto con facilità d'uso per preparare un espresso perfetto; facile da posizionare in qualsiasi cucina o casa",
+      "FACILE DA USARE: personalizza la tua esperienza di caffè con 2 pulsanti selezionabili dedicati al caffè : Espresso (40 ml) e Lungo (110 ml), che ti consentono di adattare ogni ricetta ai tuoi gusti.",
+      "RISPARMIARE ENERGIA: Modalità ecologica dopo 2 minuti e spegnimento automatico dopo 9 minuti di inattività per risparmiare energia",
+      "VARIETÀ DI CAFFÈ: Nespresso offre un'ampia varietà di caffè per soddisfare tutti i gusti in qualsiasi momento della giornata"
     ]
   }
 ]

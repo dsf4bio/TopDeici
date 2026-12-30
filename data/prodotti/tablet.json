@@ -79,38 +79,48 @@
     ]
   },
   {
-    "asin": "B0CSJ3HCP4",
+    "asin": "B09NP1FCKB",
     "category": "tablet",
-    "title": "Samsung Galaxy Tab A9+ X210 11.0 WiFi 8 GB RAM 128 GB Tablet - Argento",
+    "title": "Samsung Galaxy Tab A8 Tablet Android 10.5 Pollici Wi-Fi RAM 4 GB 64 GB",
     "brand": "Samsung",
+    "price": {
+      "value": 244.4,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
     "rating": {
       "average": 4.6,
-      "count": 9219,
+      "count": 4851,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/31Ti3Uv5TGL._SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41LR4iA0u3L._SL500_.jpg",
     "opinions": {
       "positive": [
         "Rapporto qualità-prezzo",
         "Funzionalità",
-        "Velocità",
-        "Schermo"
+        "Qualità dello schermo",
+        "Velocità"
       ],
       "mixed": [
-        "Durata batteria"
+        "Durata batteria",
+        "Affidabilità"
       ],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
     },
     "features": [
-      "COMPRESSE",
-      "Samsung"
+      "Dai film epici ai contenuti guida per i tuoi hobby, il tablet Galaxy Tab A8 ti dà accesso a nuovi mondi, grazie a una visione migliorata e più ampia",
+      "Estetica giocosa con un tocco di stile: Galaxy Tab A8 ha un animo vivace e un aspetto giovanile",
+      "Realizzato per offrirti un’immersione totale anche quando sei in movimento, il tablet PC Galaxy Tab A8 apre un universo coinvolgente di contenuti, giochi e attività che i giovani amano",
+      "Dotato di processore Octa-core abbinato a un massimo di 4 GB di RAM e 128 GB di memoria interna¹, il tablet Galaxy Tab A8 è sempre pronto ad affrontare le sfide di ogni giorno senza consumare la velocità o la batteria",
+      "Con Samsung TV Plus, Galaxy Tab A8 offre contenuti TV gratuiti e istantanei sempre e ovunque. Goditi migliaia di ore di notizie, sport, film, una varietà di contenuti per bambini e altro ancora"
     ],
     "priceHistory": [
       {
-        "value": 299,
-        "at": "2026-12-30T10:54:18.824Z"
+        "value": 244.4,
+        "at": "2026-12-30T11:36:36.357Z"
       }
     ]
   },
@@ -163,72 +173,6 @@
     }
   },
   {
-    "asin": "B09NP1FCKB",
-    "category": "tablet",
-    "title": "Samsung Galaxy Tab A8 Tablet Android 10.5 Pollici Wi-Fi RAM 4 GB 64 GB",
-    "brand": "Samsung",
-    "price": {
-      "value": 244.4,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 4851,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41LR4iA0u3L._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Rapporto qualità-prezzo",
-        "Funzionalità",
-        "Qualità dello schermo",
-        "Velocità"
-      ],
-      "mixed": [
-        "Durata batteria",
-        "Affidabilità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Dai film epici ai contenuti guida per i tuoi hobby, il tablet Galaxy Tab A8 ti dà accesso a nuovi mondi, grazie a una visione migliorata e più ampia",
-      "Estetica giocosa con un tocco di stile: Galaxy Tab A8 ha un animo vivace e un aspetto giovanile",
-      "Realizzato per offrirti un’immersione totale anche quando sei in movimento, il tablet PC Galaxy Tab A8 apre un universo coinvolgente di contenuti, giochi e attività che i giovani amano",
-      "Dotato di processore Octa-core abbinato a un massimo di 4 GB di RAM e 128 GB di memoria interna¹, il tablet Galaxy Tab A8 è sempre pronto ad affrontare le sfide di ogni giorno senza consumare la velocità o la batteria",
-      "Con Samsung TV Plus, Galaxy Tab A8 offre contenuti TV gratuiti e istantanei sempre e ovunque. Goditi migliaia di ore di notizie, sport, film, una varietà di contenuti per bambini e altro ancora"
-    ],
-    "priceHistory": [
-      {
-        "value": 244.4,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
-    "asin": "B0F1FR57K5",
-    "category": "tablet",
-    "title": "XIAOMI Pad 7 Tablet, 11,2-Zoll, 8+256GB, 3,2K 144Hz Display",
-    "brand": "XIAOMI",
-    "rating": {
-      "average": 4.9,
-      "count": 257,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/414weB8I6QL._SL500_.jpg",
-    "features": [
-      "Display cristallino 3.2K 144Hz + Vivid HDR: tablet ultra ad alta risoluzione con immagine nitida, luminosità di picco di 800 nit e display fluido a 144 Hz per un'esperienza visiva impressionante",
-      "Processore di punta Snapdragon 7+ Gen 3: piattaforma mobile 4nm avanzata per massime prestazioni, ideale per giochi, multitasking e applicazioni impegnative",
-      "Xiaomi HyperAI: tecnologia AI intelligente per prestazioni ottimizzate, maggiore efficienza e un'esperienza utente senza interruzioni alimentata da Xiaomi HyperOS",
-      "Esperienza simile a un desktop + modalità workstation: produttività di nuovo livello con multitasking senza interruzioni e operazioni ottimizzate per flussi di lavoro professionali",
-      "Audio potente: Audio immersivo con quattro altoparlanti high-end – perfetto per film, musica e gaming"
-    ]
-  },
-  {
     "asin": "B0CKVJF3Q6",
     "category": "tablet",
     "title": "Xiaomi Redmi Pad Se 8 GB/256 GB 11´´ Tablet One Size",
@@ -270,26 +214,6 @@
     ]
   },
   {
-    "asin": "B0FF9NVPQ7",
-    "category": "tablet",
-    "title": "XIAOMI Redmi Pad 2 Tablet 8GB+256GB, Display 11\" 2.5K 90Hz",
-    "brand": "XIAOMI",
-    "rating": {
-      "average": 4.7,
-      "count": 430,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/4120d45UY0L._SL500_.jpg",
-    "features": [
-      "Display trasparente da 11\" 2,5K",
-      "Display cristallino da 11 pollici 2,5 K. Il Redmi Pad 2 dispone di un display da 11 pollici con risoluzione 2,5 K che offre immagini mozzafiato. Il display supporta 1,07 miliardi di colori e presenta contenuti con colori ricchi, vivaci e ad alta precisione nei dettagli, ideale per un'esperienza di intrattenimento coinvolgente e l'uso quotidiano.",
-      "Frequenza di aggiornamento fluida AdaptiveSync da 90 Hz",
-      "Grande batteria da 9000 mAh. Il Redmi Pad 2 dispone di una grande batteria da 9000 mAh, progettata per una resistenza imbattibile. Ideale per lunghe sessioni di gioco o la prossima maratona seriale.",
-      "Memoria espandibile fino a 2 TB Grazie allo spazio di archiviazione espandibile fino a 2 TB, è possibile memorizzare facilmente quasi centinaia di film HD, abbondante spazio per i tuoi contenuti preferiti."
-    ]
-  },
-  {
     "asin": "B07919MP9M",
     "category": "tablet",
     "title": "Samsung Galaxy Tab A SM-T580 tablet 32 GB Nero",
@@ -319,6 +243,345 @@
         "value": 395,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B0F19C7TYL",
+    "category": "tablet",
+    "title": "Samsung Galaxy Tab S10 FE, 3 anni di garanzia, Wifi, RAM 8GB, 128GB | Android Tablet, Display 10.9\" LCD, 8.000 mAh, S Pen, Android 15, IP68, Gray [Versione italiana]",
+    "brand": "Samsung",
+    "model": "S10 FE",
+    "image": "https://m.media-amazon.com/images/I/31kA8R9E4KL._SL500_.jpg",
+    "price": {
+      "value": 549,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:45:21.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 1541,
+      "checkedAt": "2026-12-30T11:45:21.337Z"
+    },
+    "features": [
+      "Design iconico: sprigiona la tua creatività e lasciati ispirare dagli eleganti Galaxy Tab S10 FE e Galaxy Tab S10 FE+ potenziati dall'AI con S Pen inclusa, I colori chiari dei dettagli donano un tocco di freschezza",
+      "Cerchia e cerca con Google: cerca un'immagine, un video o un testo sul tuo schermo, Cerchia, evidenzia, scarabocchia o tocca per indivduare ciò che ti interessa senza bisogno di fare screenshot ² ³ ⁴ ⁵",
+      "Pronti all'avventura: sogna in grande con Galaxy Tab S10 FE da 10.9\" o scegli Tab S10 FE+ da 13.1\", con lo schermo più grande della serie Galaxy Tab FE, Con la protezione IP68 da acqua e polvere sono pronti per le tue avventure all'aperto ¹ ⁶ ⁷ ⁸",
+      "Prestazioni: crea, studia e gioca con il processore Exynos 1580, Sperimenta l'innovazione potenziata dall'AI con feature produttive e multitasking fluido, Ampia memoria per tutto ciò che ami con una microSD fino a 2TB ⁹ ¹⁰",
+      "Smart Features: tocca il tasto Galaxy AI per accedere al tuo mondo AI, Personalizzalo con il tuo assistente AI per un aiuto ancora più efficiente, Scrivi le tue domande di matematica con S Pen e Risolvi Operazione le risolverà ¹¹ ¹² ¹³ ¹⁴"
+    ]
+  },
+  {
+    "asin": "B0CDKHG5KT",
+    "category": "tablet",
+    "title": "Xiaomi Tablet Pad 6 11\" 6 GB RAM 128 GB Blu",
+    "brand": "Xiaomi",
+    "model": "23043RP34G",
+    "image": "https://m.media-amazon.com/images/I/41NNIA-1QFL._SL500_.jpg",
+    "price": {
+      "value": 356.49,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:45:21.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "checkedAt": "2026-12-30T11:45:21.337Z"
+    },
+    "features": [
+      "Tablet Xiaomi Pad 6 11\" 6 GB RAM 128 GB Blu"
+    ]
+  },
+  {
+    "asin": "B0HMJ4JDJX",
+    "category": "tablet",
+    "title": "ZIOVO Tablet 10 Pollici Android 15, 30GB RAM+64GB ROM(TF 2TB), 5G WiFi Tablets, IWAWA/Octa-Core/Widevine L1/Face ID/Parentale Controllo/6000 mAh/BT 5.0, Tablet con Eva Caso - Verde",
+    "brand": "ZIOVO",
+    "image": "https://m.media-amazon.com/images/I/51DWgFnVh3L._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:45:21.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 2695,
+      "checkedAt": "2026-12-30T11:45:21.337Z"
+    },
+    "features": [
+      "🔥【Android 15 + Octa-Core Processore】Tablet Z138 è dotato di Android 15 e di un potente processore octa-core T310 che funziona fino a 2,0 Hz, per un'esperienza più intelligente e veloce e un miglior controllo della privacy.sono possibili attività intelligenti come dialoghi in tempo reale,traduzione in tempo reale, creazione di grafici e riconoscimento delle immagini.Che si tratti della creazione di applicazioni per l'ufficio o dell'intrattenimento audio/video,la potenza di calcolo supportata dall'intelligenza artificiale rende ogni operazione più veloce.",
+      "🔥【30GB RAM + 64GB ROM/2TB TF】 Tablet Android 15 non supporta l'inserimento di una scheda SIM, ma dispone di uno slot per schede SD.Dispone di 30 GB di RAM (8 GB di memoria fisica+22 GB di memoria espandibile)+64 GB di memoria,espandibile fino a 2TB, offrendo così ampio spazio per modificare e archiviare file di lavoro e di studio per un multitasking veloce e senza ritardi. Batteria ad alta densità da 6000 mAh e tecnologia di ottimizzazione energetica Android 15 per una lunga durata della batteria, adatta all'uso in viaggio.",
+      "🔥【10 Pollici Schermo+ WiFi 5G + Widevine L1】Tablet 10 pollici è dotato di uno schermo IPS ad alta definizione con una risoluzione di 1280x800, che offre immagini nitide e vivide. È compatibile con il Wi-Fi dual band 2.4GHz/5GHz e il Bluetooth 5.0, che garantiscono velocità di connessione più stabili e una minore latenza. Con GMS e Widevine L1, il tablet consente il download sicuro di migliaia di applicazioni e una riproduzione HD fluida su piattaforme popolari come YouTube e Amazon Prime Video. (Nota: questo tablet non è compatibile con Netflix HD).",
+      "🔥【Doppia Fotocamera + Riconoscimento Facciale】Tablet per bambini è dotato di una fotocamera posteriore da 8MP+5MP, che facilitano lo scatto di foto quotidiane e offrono videochiamate nitide e naturali. Supporta lo sblocco tramite riconoscimento facciale per un accesso al sistema rapido, sicuro e comodo. La duplicazione dello schermo wireless integrata consente di proiettare facilmente lo schermo del tablet su un televisore o un proiettore. Include anche una versatile porta Type-C e un ingresso per cuffie da 3.5 mm, per soddisfare le tue diverse esigenze.",
+      "🔥【Doppio Altoparlante + Modalità Comfort Visivo】Android 15 Tablet è dotato di doppi altoparlanti di alta qualità che offrono un suono stereo avvolgente per guardare film o giocare. L'ampio schermo da 10 pollici supporta anche la modalità Comfort visivo intelligente, che riduce efficacemente l'affaticamento degli occhi filtrando la luce blu e regolando in modo adattivo la temperatura del colore."
+    ]
+  },
+  {
+    "asin": "B0FCM85YXY",
+    "category": "tablet",
+    "title": "Lenovo Idea Tab Tablet 11\" 2.5K (2560x1600) 90Hz IPS, 8GB RAM, 256GB, WiFi, Lenovo Tab Pen Inclusa, MediaTek Dimensity 6300, Android 15, Ideale per Studio, Appunti e Intrattenimento",
+    "brand": "Lenovo",
+    "model": "ZAFR0780IT",
+    "image": "https://m.media-amazon.com/images/I/41dBJ4CMqpL._SL500_.jpg",
+    "price": {
+      "value": 279,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:45:21.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 92,
+      "checkedAt": "2026-12-30T11:45:21.337Z"
+    },
+    "features": [
+      "Scoprite un metodo semplificato per la ricerca su tablet con Circle to Search di Google. È sufficiente premere a lungo il pulsante Home e disegnare un cerchio su ciò che si desidera cercare usando il dito o la Lenovo Tab Pen",
+      "Catturate ogni dettaglio con il display da 11” da 2,5K, la frequenza di aggiornamento di 90Hz e i quattro altoparlanti Dolby Atmos, sia che tu stia studiando o che ti stia rilassando potrai goderti immagini e suoni immersivi come non mai",
+      "Studia, fai ricerche e prendi appunti sempre e ovunque con il processore octa-core MediaTek Dimendity 6300 e fino al 70% di potenza in più rispetto ai modelli precedenti",
+      "Concentrati sullo studio: Sfrutta gli strumenti di scrittura AI per completare i testi, riscrivere o riassumere e l'opzione One Vision per la visualizzazione multipla dei tuoi documenti.",
+      "Gemini AI al tuo servizio: Studia in modo più efficiente e migliora il tuo apprendimento con le soluzioni integrate di Google progettate per ottimizzare la tua esperienza di studio"
+    ]
+  },
+  {
+    "asin": "B0HL3CZVWM",
+    "category": "tablet",
+    "title": "Gleeso Tablet 10 pollici Android 16, Face ID, OTG, 24GB+64GB+1TB Espansione | 1280 * 800 IPS, 6000mAh, WiFi 6, BT5.4, Doppia Fotocamera 5MP+8MP, Widevine L1(Nero)",
+    "brand": "Gleeso",
+    "model": "10.1 inch Tablet",
+    "image": "https://m.media-amazon.com/images/I/51PGqt8iLvL._SL500_.jpg",
+    "price": {
+      "value": 81.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:45:21.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 1625,
+      "checkedAt": "2026-12-30T11:45:21.337Z"
+    },
+    "features": [
+      "🚀[Sistema operativo Android 16 di ultima generazione]Questo tablet è dotato del sistema operativo Android 16 di ultima generazione e di un processore a cinque core, che non solo genera meno calore e consuma meno energia, ma garantisce anche prestazioni più fluide e veloci, migliorando in modo significativo l'efficienza e la praticità del dispositivo. Il sistema operativo Android 16 offre inoltre una maggiore protezione della privacy e sicurezza.",
+      "💾[24 (3+21) GB di RAM + 64 GB di memoria + espansione fino a 1 TB] Il tablet è dotato di 24 (3+21) GB di RAM e 64 GB di memoria interna e supporta l’espansione tramite scheda TF fino a 1 TB (scheda Micro SD/TF venduta separatamente). Funziona in modo più fluido e veloce, consentendoti di archiviare grandi quantità di dati, file e contenuti multimediali. Scarica e archivia liberamente i tuoi contenuti preferiti e dì addio al fastidio di rimanere senza memoria.",
+      "🎬[Display HD immersivo da 10 pollici] Questo tablet da 10 pollici è dotato di uno schermo IPS HD con una risoluzione di 800x1280, che offre immagini vivide e brillanti, rendendolo ideale per guardare film, seguire corsi online e giocare. Il tablet dispone inoltre di una modalità “Eye Care” per ridurre l'affaticamento degli occhi durante l'uso prolungato, garantendo un'esperienza visiva confortevole.",
+      "📸[Doppia fotocamera e audio potenziato] Questo tablet Android è dotato di una fotocamera frontale da 5MP e di una fotocamera posteriore da 8MP con autofocus (e flash), che ti consentono di immortalare momenti nitidi e chiari. Scatta selfie straordinari, goditi videochiamate dai colori vivaci e registra i momenti più preziosi. I due altoparlanti da 8 Ω/1,2 W offrono un suono avvolgente, rendendolo perfetto per guardare film, ascoltare musica o effettuare videochiamate. Il tablet supporta anche la funzionalità a schermo diviso, garantendo un funzionamento fluido e senza intoppi!",
+      "🔋[Batteria a lunga durata da 6000 mAh] Questo tablet con sistema operativo Android 16 è dotato di una potente batteria da 6000 mAh, che garantisce ore di lettura, navigazione e riproduzione video senza interruzioni. Il suo design leggero lo rende ideale da portare con sé, sia per lavoro che per svago. Il design a basso consumo energetico assicura prestazioni affidabili per tutta la giornata."
+    ]
+  },
+  {
+    "asin": "B0GXHVTYQW",
+    "category": "tablet",
+    "title": "Gleeso Tablet 10 pollici Octa-Core, Tablet Android 20GB+64GB+1TB TF, Face ID/OTG, Tablet Android 10 Pollici con Display IPS e Widevine L1, 5000 mAh / 5G /WiFi 6/ BT 5.3/ 8MP+5MP - Nero",
+    "brand": "Gleeso",
+    "model": "10.1 inch Tablet",
+    "image": "https://m.media-amazon.com/images/I/41m6pV6g3tL._SL500_.jpg",
+    "price": {
+      "value": 72.19,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:45:21.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 1071,
+      "checkedAt": "2026-12-30T11:45:21.337Z"
+    },
+    "features": [
+      "Prestazioni fluide al passo con la tua giornata: il tablet da 10 pollici, dotato di un processore octa-core e 20 (3+17) GB di RAM, il C10 funziona in modo fluido sia che tu stia passando da un'app all'altra, visualizzando contenuti o navigando online. Con 64 GB di memoria integrata e il supporto per una scheda microSD fino a 1 TB, avrai spazio in abbondanza per foto, video, musica e documenti: così tutto ciò di cui hai bisogno sarà sempre a portata di mano.",
+      "Rimani connesso e immortala i tuoi ricordi più cari: il tablet C10 da 10 pollici, dotato di una fotocamera posteriore da 8 MP con autofocus e flash e di una fotocamera frontale da 5 MP, ti permette di scattare foto nitide e partecipare facilmente alle videochiamate. I due altoparlanti integrati offrono un suono cristallino, mentre il Wi-Fi 6 e il Bluetooth 5.3 garantiscono una connessione stabile per scaricare contenuti o restare in contatto con i tuoi cari.",
+      "Il tuo Centro di Intrattenimento, Schermo HD: questo tablet è dotato di Widevine L1, così potrai goderti i tuoi programmi preferiti in alta definizione su diverse piattaforme. La batteria a lunga durata da 5000 mAh garantisce fino a 6 ore di autonomia, rendendolo perfetto per le serate cinema o per intrattenere i bambini durante gli spostamenti. Grazie alle numerose app preinstallate, soddisfa tutte le tue esigenze in fatto di applicazioni.",
+      "Uno Schermo Nitido e Brillante per Ogni Momento in Famiglia: il nostro tablet offre un'esperienza visiva straordinaria grazie allo schermo HD da 10,1 pollici del modello C10, con una risoluzione nitida di 800×1280 che dà vita a video, libri e siti web. Il suo design compatto e leggero lo rende perfetto per l'uso in casa, che si tratti di aiutare i bambini a fare i compiti in cucina, guardare un film tutti insieme in salotto o partecipare a una videochiamata dallo studio.",
+      "Doppia Fotocamera e Audio Potenziato: questo tablet Android immortala ogni momento con nitidezza grazie alla fotocamera frontale da 5 MP e a quella posteriore da 8 MP con autofocus (e flash). Scatta fantastici selfie, effettua videochiamate dai colori vivaci e cattura i momenti più preziosi. I due altoparlanti da 8 Ω/1,2 W offrono un suono avvolgente per film, musica e videochiamate. Il tablet supporta anche la funzionalità schermo diviso. E goditi un'esperienza fluida!"
+    ]
+  },
+  {
+    "asin": "B0FXXJGTFF",
+    "category": "tablet",
+    "title": "Samsung Galaxy Tab A11+, WiFi, 6GB RAM, 128GB | Tablet Android, Design compatto, 8.7\" 90Hz Display, Silver [versione Italiana]",
+    "brand": "Samsung",
+    "model": "SM-X230NZSREUE",
+    "image": "https://m.media-amazon.com/images/I/31hV3RNZWLL._SL500_.jpg",
+    "price": {
+      "value": 249,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:45:21.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 133,
+      "checkedAt": "2026-12-30T11:45:21.337Z"
+    },
+    "features": [
+      "MODERNO, ELEGANTE, POTENTE: Il Galaxy Tab A11+ vanta una CPU e una GPU potenziate per prestazioni sempre ottimali; Che sia per lavoro o per svago, potrai godere di un utilizzo senza interruzioni; Con design premium, sottile e pulito¹ ² ³",
+      "PARLA CON GEMINI LIVE: Condividi la tua fotocamera con Gemini per ottenere aiuto su ciò che vedi; Tenendo premuto il pulsante laterale puoi condividere lo schermo o la fotocamera con Google Gemini e ottenere le risposte di cui hai bisogno⁴",
+      "CONNESSIONI CHIARE: Ottimizza il tuo intrattenimento con il display fluido e l'elevata frequenza di aggiornamento a 90Hz; Ottieni videochiamate più nitide con la fotocamera frontale da 5MP e apprezza ogni sorriso con dettagli realistici¹⁴ ¹⁵ ¹⁶ ¹⁷",
+      "UN'ESPERIENZA IMMERSIVA: Galaxy Tab A11+ è dotato di altoparlanti Quad ingegnerizzati da Dolby; Goditi il tuo intrattenimento preferito con il suono 3D o collega le cuffie cablate al jack audio da 3,5 mm e goditi i tuoi contenuti¹⁸ ¹⁹"
+    ]
+  },
+  {
+    "asin": "B0HJZ9G421",
+    "category": "tablet",
+    "title": "SUAAT 2027 Tablet Android 17 con Gemini AI 3.8, Octa-Core, 64 GB + 4 TB TF, IPS HD, 8000 mAh, Widevine L1, GMS, GPS, Tablet 2-in-1 in metallo-Nero",
+    "brand": "SUAAT",
+    "model": "S10",
+    "image": "https://m.media-amazon.com/images/I/51obzuNDn3L._SL500_.jpg",
+    "price": {
+      "value": 119.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:45:21.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 945,
+      "checkedAt": "2026-12-30T11:45:21.337Z"
+    },
+    "features": [
+      "👣【Android 17 & Gemini AI 3.8】Il tuo assistente intelligente per l’efficienza: grazie al rivoluzionario sistema operativo Android 17 e alla versione Gemini AI 3.8 profondamente integrata, questo tablet è in grado di comprendere e anticipare in modo intelligente le tue esigenze. Con semplici comandi vocali, potrete facilmente riassumere documenti lunghi, tradurre in tempo reale o creare contenuti creativi. Si trasformerà da dispositivo passivo ad assistente proattivo, ottimizzando il vostro flusso di lavoro, migliorando l’efficienza nell’apprendimento e aprendo nuove possibilità per la creatività e la produttività.",
+      "👣【Batteria da 8000 mAh · Autonomia per tutta la giornata】Rispetto alla maggior parte delle batterie dei tablet presenti sul mercato, il tablet S10 presenta un notevole miglioramento in termini di capacità: 8000 mAh. La batteria ad alta capacità garantisce un’autonomia eccezionale, consentendoti di lavorare, viaggiare, divertirti e guardare le tue serie TV per tutta la giornata senza dover ricaricare frequentemente il dispositivo. Rimani sempre connesso in modo efficiente, ovunque ti trovi. Una singola ricarica garantisce diverse ore di navigazione ininterrotta.",
+      "👣【Corpo in metallo: elegante e resistente】Rispetto alla maggior parte delle batterie dei tablet presenti sul mercato, il corpo in metallo del tablet S10 presenta un elevato coefficiente di conducibilità termica, in grado di convogliare rapidamente il calore del chip verso la superficie del dispositivo, evitando così l’accumulo di calore e il throttling in condizioni di carico elevato.",
+      "👣【64 GB di spazio di archiviazione + espansione fino a 4 TB】Questo tablet da 10,1 pollici è dotato di 30 GB di memoria (8 GB + 22 GB) e 64 GB di spazio di archiviazione. La capacità di archiviazione può essere estesa fino a 2 TB tramite scheda TF, spazio più che sufficiente per conservare tutte le tue foto, i tuoi video e i tuoi file preferiti.",
+      "👣【Schermo diviso + Bluetooth 5.1】Grazie alla funzione multi-finestra, è possibile visualizzare contemporaneamente più applicazioni, aumentando così l’efficienza lavorativa. È possibile registrare facilmente i contenuti delle riunioni per poi riprodurli e condividerli in un secondo momento. Il supporto per lo schermo diviso e le finestre fluttuanti garantisce che non vi sfugga nessuna notifica importante mentre studiate, leggete o lavorate. Il Bluetooth 5.1 offre una copertura più ampia, velocità di trasmissione più elevate e garantisce una connessione stabile con cuffie, tastiere e altri dispositivi."
+    ]
+  },
+  {
+    "asin": "B0GWM25V8X",
+    "category": "tablet",
+    "title": "SANNUO Tablet, 10 Pollici Android 15 Tablet, Processeur Octa-Core Ultra, 30GB RAM 128GB ROM (2TB Espandibili), Schermo HD IPS, Wi-Fi 5G Rapide, Widevine L1, 6000mAh, 13MP+5MP, Custodia inclusa-Nero",
+    "brand": "SANNUO",
+    "model": "KT107",
+    "image": "https://m.media-amazon.com/images/I/41k09ponVrL._SL500_.jpg",
+    "price": {
+      "value": 84.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:45:21.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 343,
+      "checkedAt": "2026-12-30T11:45:21.337Z"
+    },
+    "features": [
+      "🚀【Sistema Android 15 + Processore Octa-core】Questo tablet è dotato dell'ultimo sistema operativo Android 15, che introduce controlli della privacy avanzati e offre un'esperienza d'uso fluida, sicura e altamente personalizzabile. Grazie al processore Octa-core, è possibile eseguire più applicazioni contemporaneamente senza rallentamenti. Unendo sicurezza, prestazioni elevate e un'esperienza visiva immersiva, questo dispositivo rimane sempre veloce, organizzato e protetto. È la scelta ideale per il lavoro, lo studio e l'intrattenimento quotidiano.",
+      "🎬【Schermo Eye-Care + Doppia Fotocamera HD】Questo tablet è dotato di uno schermo HD da 10 pollici (risoluzione 1280 x 800) con una frequenza di aggiornamento di 120Hz, che offre immagini nitide, colori vivaci e dettagli ricchi, rendendolo perfetto per la lettura, lo studio e i contenuti multimediali. La fotocamera posteriore da 13 MP permette di catturare foto e video splendidi, mentre la fotocamera frontale da 5 MP con messa a fuoco automatica rapida garantisce videochiamate di alta qualità. Progettato per lezioni online e videoconferenze, è la scelta ideale per immortalare momenti preziosi e mantenere una comunicazione sempre chiara.",
+      "📱【Memoria enorme+Certificazione GMS】Questo tablet è dotato di 30 GB di RAM (8 GB di memoria fisica + 22 GB di memoria virtuale) per un multitasking fluido e dispone di 128 GB di memoria interna, espandibile fino a 2 TB tramite scheda microSD. Potrai salvare facilmente migliaia di applicazioni, foto in alta definizione e documenti di lavoro, garantendo la sicurezza dei tuoi dati grazie a una comoda funzione di backup. Il tablet è certificato GMS, offrendo il pieno accesso al Play Store e a tutti i servizi Google. Grazie al suo ampio spazio di archiviazione, è compatibile con qualsiasi applicazione tu desideri scaricare.",
+      "🔋【Wi-Fi 5G Rapida+Autonomia Estesa】Questo tablet supporta il Wi-Fi 5G, migliorando la velocità e la stabilità della connessione per soddisfare le esigenze di corsi online e riunioni a distanza, offrendo al contempo un'esperienza di gioco e intrattenimento immersiva. Inoltre, è dotato di una batteria ad alta capacità da 6000mAh e di un sistema efficiente che assicura un utilizzo ininterrotto per tutto il giorno. La funzione di ricarica rapida consente di ripristinare velocemente la carica completa, riducendo al minimo i tempi di attesa e migliorando la produttività.",
+      "📸【Design ultra-portatile e versatilità】 Questa tavoletta vanta un design sottile e leggero, facile da impugnare e dall'eccellente portabilità, rendendola perfetta per il lavoro da remoto, l'intrattenimento all'aperto, le lezioni online o le videoconferenze. È il dispositivo versatile ideale per soddisfare ogni tua esigenza, che si tratti di studio, lavoro o tempo libero. Ogni tablet include una custodia protettiva originale dedicata, che offre una protezione completa contro graffi e urti quotidiani: la scelta ideale per i tuoi spostamenti tutti i giorni, i viaggi d'affari o le avventure all'aria aperta."
+    ]
+  },
+  {
+    "asin": "B0HJZL2R19",
+    "category": "tablet",
+    "title": "Tablet 10 Pollici Android 17 Gemini AI, 30 GB RAM + 64 GB ROM Espandibile a 2 TB,Octa-Core, Schermo HD 1280×800, Widevine L1, Wi-Fi 6,BT 5.1,Batteria 6000 mAh,Tastiera, Mouse e Custodia - Viola chiaro",
+    "brand": "SKYEGG",
+    "model": "K13",
+    "image": "https://m.media-amazon.com/images/I/51ThO9JnqHL._SL500_.jpg",
+    "price": {
+      "value": 109.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:45:21.337Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 1077,
+      "checkedAt": "2026-12-30T11:45:21.337Z"
+    },
+    "features": [
+      "1️⃣【Android 17 + Gemini AI + Processore Octa-Core】Il tablet K13 integra Android 17, con miglioramenti in termini di privacy, sicurezza e gestione del sistema per offrire un'esperienza più attuale e confortevole. Compatibile con Gemini AI nelle applicazioni compatibili e dotato di processore Allwinner A537 Octa-Core fino a 1,8 GHz, questo tablet Android 17 offre prestazioni fluide per studiare, lavorare, navigare, guardare video e svolgere le attività quotidiane.",
+      "2️⃣【30 GB RAM + 64 GB ROM + espandibile fino a 2 TB】Questo tablet da 10 pollici combina 8 GB di RAM fisica con 22 GB di espansione virtuale, raggiungendo fino a 30 GB per un multitasking più fluido. Include 64 GB di memoria interna e supporta schede microSD fino a 2 TB, offrendo spazio sufficiente per app, documenti, foto, video e file di studio o lavoro.",
+      "3️⃣【Schermo IPS HD da 10,1\" + Widevine L1】Lo schermo IPS da 10,1 pollici con risoluzione 1280 × 800 offre immagini nitide e confortevoli per la lettura, le lezioni online, la navigazione e l'intrattenimento quotidiano. Grazie alla compatibilità con Widevine L1, il tablet consente di riprodurre contenuti in alta definizione su piattaforme di streaming compatibili, offrendo un'esperienza audiovisiva più completa.",
+      "4️⃣【Wi-Fi 6 + Bluetooth 5.1 + Proiezione Wireless】La compatibilità con Wi-Fi 6 offre una connessione rapida e stabile per navigare, effettuare videochiamate, studiare online o guardare contenuti in streaming. Il Bluetooth 5.1 semplifica il collegamento con cuffie, altoparlanti e altri dispositivi compatibili, mentre la proiezione wireless consente di condividere lo schermo con TV compatibili. Inoltre, integra una fotocamera posteriore da 8 MP e una frontale da 2 MP per videochiamate e uso quotidiano.",
+      "5️⃣【Batteria da 6000 mAh + Tastiera + Mouse + Custodia】La batteria da 6000 mAh è progettata per accompagnare l'uso quotidiano a casa, durante le lezioni, in viaggio o nelle attività leggere. Questo tablet con tastiera include anche mouse wireless e custodia protettiva, formando un set pratico per scrivere, studiare, consultare documenti, navigare o svolgere attività di base senza dover acquistare gli accessori separatamente."
+    ]
+  },
+  {
+    "asin": "B0CSJ3HCP4",
+    "category": "tablet",
+    "title": "Samsung Galaxy Tab A9+ X210 11.0 WiFi 8 GB RAM 128 GB Tablet - Argento",
+    "brand": "Samsung",
+    "rating": {
+      "average": 4.6,
+      "count": 9219,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31Ti3Uv5TGL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Rapporto qualità-prezzo",
+        "Funzionalità",
+        "Velocità",
+        "Schermo"
+      ],
+      "mixed": [
+        "Durata batteria"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "COMPRESSE",
+      "Samsung"
+    ],
+    "priceHistory": [
+      {
+        "value": 299,
+        "at": "2026-12-30T10:54:18.824Z"
+      }
+    ]
+  },
+  {
+    "asin": "B0F1FR57K5",
+    "category": "tablet",
+    "title": "XIAOMI Pad 7 Tablet, 11,2-Zoll, 8+256GB, 3,2K 144Hz Display",
+    "brand": "XIAOMI",
+    "rating": {
+      "average": 4.9,
+      "count": 257,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/414weB8I6QL._SL500_.jpg",
+    "features": [
+      "Display cristallino 3.2K 144Hz + Vivid HDR: tablet ultra ad alta risoluzione con immagine nitida, luminosità di picco di 800 nit e display fluido a 144 Hz per un'esperienza visiva impressionante",
+      "Processore di punta Snapdragon 7+ Gen 3: piattaforma mobile 4nm avanzata per massime prestazioni, ideale per giochi, multitasking e applicazioni impegnative",
+      "Xiaomi HyperAI: tecnologia AI intelligente per prestazioni ottimizzate, maggiore efficienza e un'esperienza utente senza interruzioni alimentata da Xiaomi HyperOS",
+      "Esperienza simile a un desktop + modalità workstation: produttività di nuovo livello con multitasking senza interruzioni e operazioni ottimizzate per flussi di lavoro professionali",
+      "Audio potente: Audio immersivo con quattro altoparlanti high-end – perfetto per film, musica e gaming"
+    ]
+  },
+  {
+    "asin": "B0FF9NVPQ7",
+    "category": "tablet",
+    "title": "XIAOMI Redmi Pad 2 Tablet 8GB+256GB, Display 11\" 2.5K 90Hz",
+    "brand": "XIAOMI",
+    "rating": {
+      "average": 4.7,
+      "count": 430,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/4120d45UY0L._SL500_.jpg",
+    "features": [
+      "Display trasparente da 11\" 2,5K",
+      "Display cristallino da 11 pollici 2,5 K. Il Redmi Pad 2 dispone di un display da 11 pollici con risoluzione 2,5 K che offre immagini mozzafiato. Il display supporta 1,07 miliardi di colori e presenta contenuti con colori ricchi, vivaci e ad alta precisione nei dettagli, ideale per un'esperienza di intrattenimento coinvolgente e l'uso quotidiano.",
+      "Frequenza di aggiornamento fluida AdaptiveSync da 90 Hz",
+      "Grande batteria da 9000 mAh. Il Redmi Pad 2 dispone di una grande batteria da 9000 mAh, progettata per una resistenza imbattibile. Ideale per lunghe sessioni di gioco o la prossima maratona seriale.",
+      "Memoria espandibile fino a 2 TB Grazie allo spazio di archiviazione espandibile fino a 2 TB, è possibile memorizzare facilmente quasi centinaia di film HD, abbondante spazio per i tuoi contenuti preferiti."
     ]
   },
   {

@@ -1,50 +1,5 @@
 [
   {
-    "asin": "B0DB5YQV6Y",
-    "category": "sedie-gaming",
-    "title": "DIABLO Sedia Gaming Tessuto X-Horn 2.0 / Braccioli 3D Regolabili",
-    "brand": "DIABLO",
-    "price": {
-      "value": 279.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.7,
-      "count": 2016,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41jo5GwpqJL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Comfort",
-        "Estetica",
-        "Facilità di montaggio",
-        "Rapporto qualità-prezzo"
-      ],
-      "mixed": [
-        "Reclinabilità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "SUPPORTO ERGONOMICO - La sedia da gaming Diablo X-Horn 2.0 offre una postura ergonomica grazie al cuscino lombare e al poggiatesta con funzione di memoria, ideale per il gioco o come mobile da ufficio.",
-      "BRACCIOLI 3D - I braccioli Armtech Hybrid con regolazione a tre vie e il meccanismo Tilttech Gear consentono di regolare l'altezza e l'inclinazione dello schienale in base alle proprie esigenze, perfetti per una sedie gaming per PC da giocatore.",
-      "MATERIALI DI ALTA QUALITÀ - Il tessuto traspirante Munich Suede di Elastron, uno strato aggiuntivo di schiuma HR nella seduta e una solida base in metallo garantiscono durata e comfort. Questa sedie da gaming in tessuto è ideale per qualsiasi sessione di gioco o come sedia da ufficio da 150 kg.",
-      "RUOTE GIRANTI - Le ruote in gomma PFC 360 assicurano un funzionamento silenzioso e proteggono il pavimento dai graffi, consentendo di muoversi liberamente. Questo rende Diablo X-Horn 2.0 un'eccellente sedia gaming in tessuto.",
-      "MASSIMO COMFORT - La sedia gaming Diablo consente la regolazione in altezza del sedile, la funzione Tilttech Swing e la reclinazione dello schienale fino a 140°, rendendo piacevole ogni sessione di gioco o di lavoro in ufficio, soprattutto per gli utenti PC gamer."
-    ],
-    "priceHistory": [
-      {
-        "value": 279.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
     "asin": "B0FSZQTSTJ",
     "category": "sedie-gaming",
     "title": "AutoFull M6 Ultra 2.0 Sedia Gaming con supporto lombare dinamico",
@@ -86,6 +41,51 @@
     "priceHistory": [
       {
         "value": 599.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
+    "asin": "B0DB5YQV6Y",
+    "category": "sedie-gaming",
+    "title": "DIABLO Sedia Gaming Tessuto X-Horn 2.0 / Braccioli 3D Regolabili",
+    "brand": "DIABLO",
+    "price": {
+      "value": 279.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.7,
+      "count": 2016,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41jo5GwpqJL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Comfort",
+        "Estetica",
+        "Facilità di montaggio",
+        "Rapporto qualità-prezzo"
+      ],
+      "mixed": [
+        "Reclinabilità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "SUPPORTO ERGONOMICO - La sedia da gaming Diablo X-Horn 2.0 offre una postura ergonomica grazie al cuscino lombare e al poggiatesta con funzione di memoria, ideale per il gioco o come mobile da ufficio.",
+      "BRACCIOLI 3D - I braccioli Armtech Hybrid con regolazione a tre vie e il meccanismo Tilttech Gear consentono di regolare l'altezza e l'inclinazione dello schienale in base alle proprie esigenze, perfetti per una sedie gaming per PC da giocatore.",
+      "MATERIALI DI ALTA QUALITÀ - Il tessuto traspirante Munich Suede di Elastron, uno strato aggiuntivo di schiuma HR nella seduta e una solida base in metallo garantiscono durata e comfort. Questa sedie da gaming in tessuto è ideale per qualsiasi sessione di gioco o come sedia da ufficio da 150 kg.",
+      "RUOTE GIRANTI - Le ruote in gomma PFC 360 assicurano un funzionamento silenzioso e proteggono il pavimento dai graffi, consentendo di muoversi liberamente. Questo rende Diablo X-Horn 2.0 un'eccellente sedia gaming in tessuto.",
+      "MASSIMO COMFORT - La sedia gaming Diablo consente la regolazione in altezza del sedile, la funzione Tilttech Swing e la reclinazione dello schienale fino a 140°, rendendo piacevole ogni sessione di gioco o di lavoro in ufficio, soprattutto per gli utenti PC gamer."
+    ],
+    "priceHistory": [
+      {
+        "value": 279.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
@@ -134,66 +134,6 @@
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
-  },
-  {
-    "asin": "B0C48Z3GG9",
-    "category": "sedie-gaming",
-    "title": "Ferghana Sedia da Gaming Ergonomica",
-    "brand": "Ferghana",
-    "rating": {
-      "average": 4.5,
-      "count": 1019,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31FZ6W3MiKL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Estetica",
-        "Comfort",
-        "Facilità di montaggio",
-        "Robustezza"
-      ],
-      "mixed": [
-        "Qualità del materiale"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "【Sedia da Gaming Ergonomica】La Sedia Gaming Ergonomica Fergana presenta uno schienale curvo, poggiatesta e cuscino vita. Adattarsi alla curvatura spinale, proteggere la colonna vertebrale e la parte bassa della schiena e ridurre l'affaticamento causato dalla seduta prolungata. Il cuscino vita ha anche una funzione di massaggio.",
-      "【Sedia da Ufficio Multifunzionale】 Una sedia da gaming rotante a 360 ° con uno schienale che può essere inclinato indietro 90° a 135°. L'altezza può essere regolata di 10 centimetri. La comoda gaming chair è perfetta per giocare, lavorare e fare un pisolino.",
-      "【Comoda Sedia per Computer】Morbida pelle PU è traspirante e facile da pulire. La spugna complessiva è molto elastica e non facilmente deformabile, rendendo la Sedie Gamer più comoda da sedersi. La robusta sedia girevole può sopportare un peso di 113 chilogrammi.",
-      "【Durabilità】La Sedia da Gaming è dotata di una base in acciaio ispessito ad alta resistenza per garantire la sicurezza e la durata della sedia. Le ruote universali durevoli sono silenziose, garantendo un uso confortevole della sedia.",
-      "【Installazione e Servizio Post-Vendita】 La Gaming Chair viene fornita con istruzioni dettagliate di installazione. Alcune parti sono preinstallate per risparmiare tempo di montaggio. Le sedie Gamer Fergana forniscono ai nostri clienti una garanzia di un anno e un servizio clienti a vita. Se avete domande, non esitate a contattarci."
-    ]
-  },
-  {
-    "asin": "B083SXT7Q6",
-    "category": "sedie-gaming",
-    "title": "Oversteel - ULTIMET Sedia da gaming professionale in similpelle",
-    "brand": "Oversteel",
-    "rating": {
-      "average": 4.4,
-      "count": 13714,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/61ZnncH3KEL._AC_SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Comfort",
-        "Facilità di montaggio",
-        "Rapporto qualità-prezzo",
-        "Estetica"
-      ],
-      "mixed": [],
-      "negative": [
-        "Durata",
-        "Stabilità"
-      ],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
   },
   {
     "asin": "B0BBPRZHRX",
@@ -368,6 +308,548 @@
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
+  },
+  {
+    "asin": "B07Z9HGY72",
+    "category": "sedie-gaming",
+    "title": "DIABLO X-Horn 2.0 Sedia da Gaming Gamer Poltrona da Ufficio Scrivania Girevole Braccioli 3D Design Ergonomico Supporto Lombare Meccanismo di Inclinazione Nero Normal (L)",
+    "brand": "DIABLO",
+    "model": "5902560336993",
+    "image": "https://m.media-amazon.com/images/I/31R49g0d3gL._SL500_.jpg",
+    "price": {
+      "value": 184.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 36105,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "X-Horn 2.0 - La nostra robusta sedia da gioco promette un'esperienza di seduta unica durante le ore di sessioni di gioco o il lavoro a lungo termine sul PC. La costruzione ergonomica della sedia offre un eccellente supporto per la testa e l'intera colonna vertebrale. Ideale per l'uso in casa o in ufficio per diverse ore.",
+      "Molto confortevole - Il compito dell'X-Horn è aumentare notevolmente il comfort di seduta. Lo schienale con funzione di inclinazione può essere inclinato fino a circa 160 °. I comodi braccioli possono essere regolati in 3 direzioni (verticalmente, orizzontalmente e ruotabili da sinistra a destra) e possono essere impostati individualmente in base alle proprie esigenze.",
+      "Colonna vertebrale sana - La sedia ha una forma ergonomica e costringe il corpo a sedersi in una posizione seduta dritta e corretta e previene potenziali mal di testa e mal di schiena. I cuscini regolabili in memory schiuma per la testa e la regione lombare si adattano perfettamente al corpo e riducono l'affaticamento fisico.",
+      "Stabilita e durata - Il robusto telaio in metallo e la base stabile rendono la sedia durevole. Le ruote in gomma assicurano movimenti fluidi senza graffiare il pavimento. La pistone a gas antideflagrante (classe di sicurezza 4) può essere caricata fino a 150 kg. Regolabile in altezza e ruotabile liberamente di 360 °.",
+      "Lavorazione di alta qualità - La sedia da ufficio è rifinita con cura fin nei minimi dettagli. I materiali utilizzati sono di altissima qualità. Il rivestimento in finta pelle HDS è piacevole al tatto ed è impermeabile e facile da pulire. La schiuma fredda di alta qualità garantisce elasticità e comfort di seduta eccezionale. Dimensioni consigliate per la sedia: fino a 180 cm."
+    ]
+  },
+  {
+    "asin": "B086X9X3RJ",
+    "category": "sedie-gaming",
+    "title": "DIABLO Sedia Gaming Ergonomica X-One 2.0 | Poltrona Gaming con Braccioli Regolabili, Supporto Lombare, Funzione di Inclinazione | Sedia Gamer, Gaming Chair 136 kg | Normal (L) | Nero",
+    "brand": "DIABLO",
+    "model": "X-One L",
+    "image": "https://m.media-amazon.com/images/I/413doxEvkTL._SL500_.jpg",
+    "price": {
+      "value": 179.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 49481,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "ERGONOMIA DI ALTO LIVELLO - La sedia gaming Diablo X-One 2.0 offre supporto ergonomico con poggiatesta sagomato e cuscino lombare, proteggendo la colonna vertebrale e garantendo comfort durante lunghi periodi di seduta. Sedia da gaming ergonomica di dimensioni L raccomandata per persone tra 150-180 cm.",
+      "BRACCIOLI REGOLABILI - La sedia da gaming è dotata di braccioli Armtech Vertical SoftTouch regolabili in altezza, che garantiscono un adattamento perfetto, supportando braccia e polsi, migliorando il comfort e l'ergonomia.",
+      "ECOPELLE HDS RESISTENTE - La sedia da gaming presenta una tappezzeria in ecopelle di IV generazione HDS, che offre alta resistenza all'usura e un aspetto eccellente per molti anni. Cuciture robuste mantengono il materiale teso e durevole.",
+      "STRUTTURA SOLIDA - La sedia da ufficio ergonomica ha una base a cinque razze resistente e un sollevatore di classe 4 con sistema Air Damper, che garantiscono stabilità e sicurezza, anche durante l'uso intenso. Portata fino a 136 kg.",
+      "SCHIENALE RECLINABILE - La sedia ufficio ergonomica lombare ha uno schienale reclinabile fino a 140°, permettendo di lavorare, giocare e rilassarsi in diverse posizioni. Lo schienale può essere bloccato in qualsiasi punto per il massimo comfort."
+    ]
+  },
+  {
+    "asin": "B0HMRCQHGD",
+    "category": "sedie-gaming",
+    "title": "ELABEST X100 Sedia da Gaming Ergonomica in Rete Blu Bianca con Poggiapiedi | Supporto Lombare 3D, Reclinabile 120°, Braccioli 5D Pieghevoli, Poggiatesta Regolabile, Stile Tech per Casa e Postazione PC",
+    "brand": "ELABEST",
+    "model": "X100",
+    "image": "https://m.media-amazon.com/images/I/51UJJzW2VXL._SL500_.jpg",
+    "price": {
+      "value": 357.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 21305,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "【Estetica Moderna e Massime Prestazioni Ergonomiche】 Progettata per postazioni gaming moderne, studi tecnologici e smart working intensivo. Integra supporto lombare dinamico 3D e poggiatesta regolabile per lunghe sessioni davanti allo schermo. Con inclinazione a 120°, poggiapiedi estraibile e braccioli 5D ribaltabili, offre comfort assoluto",
+      "【Soluzione Ortopedica per il Mal di Schiena】 Il sistema di sostegno vertebrale attivo 3D si regola in profondità (±4 cm), altezza (±5 cm) e inclinazione (15°). Riempie con precisione la curva della schiena per garantire un allineamento posturale ottimale, contrastando efficacemente gli effetti della sedentarietà",
+      "【Braccioli 5D Pieghevoli a 90°】 Gestisci lo spazio in modo efficiente grazie ai braccioli 5D configurabili (altezza, larghezza, profondità, rotazione) e ribaltabili. Consentono di risparmiare il 30% di ingombro, permettendo alla struttura di scorrere sotto la scrivania. Perfetta per stanze piccole e open space",
+      "【Inclinazione 90-120° con Poggiapiedi】 Comfort personalizzato per ogni attività. La reclinazione bloccabile in 3 posizioni (90°-110°-120°) e il poggiapiedi retrattile da 46 cm offrono il massimo relax durante la lettura o il riposo. Svolge anche un'eccellente funzione come sedia da gaming nelle pause",
+      "【Regolazione Personalizzata (1,55 m – 1,95 m)】 Il poggiatesta 3D si regola in altezza (5,8 cm), inclinazione (45°) e profondità (75°) per alleviare la tensione cervicale. L'altezza del sedile si adatta da 46,5 a 58,5 cm (dagli studenti ai dirigenti); se necessiti di una configurazione più bassa o più alta, contatta il nostro servizio clienti"
+    ]
+  },
+  {
+    "asin": "B0FCF292WP",
+    "category": "sedie-gaming",
+    "title": "Yaheetech Sedia Gaming Ergonomica Massaggiante Schienale Reclinabile Grigio | Poltrona Gamer in Finta Pelle, con Ruote e Braccioli, Poggiapiedi, Poggiatesta, Supporto Lombare,Portata 150 kg",
+    "brand": "Yaheetech",
+    "model": "/",
+    "image": "https://m.media-amazon.com/images/I/410OjqjLW4L._SL500_.jpg",
+    "price": {
+      "value": 109.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 4105,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "Cuscino Lombare Massaggiante e Poggiapiedi Estraibile: Il cuscino lombare USB con 3 livelli aiuta ad alleviare l'affaticamento della schiena, con spegnimento automatico dopo 1 ora. Il poggiapiedi imbottito rende questa sedia gaming ideale per distendere le gambe e rilassarsi",
+      "Base Stabile per Sedia Gaming: L'ampia base a stella in metallo da 72 cm supporta fino a 150 kg. Il cilindro a gas testato da SGS regola l'altezza in sicurezza, mentre le 5 rotelle in poliuretano scorrono fluide e silenziose, ideali per il tuo setup da gaming",
+      "Regolazione Ergonomica per il Gioco: Reclina, inclina o alza la tua sedia gaming ergonomica fino a trovare la posizione ideale. Lo schienale regolabile da 90° a 135°, il sedile da 48 a 57,5 cm e i cuscini adattabili offrono comfort ergonomico per ogni stile di gioco, sia per sessioni intense sia per pause di relax",
+      "Comfort Traspirante e Struttura Robusta: Il rivestimento in similcuoio ventilato e la schiuma ad alta resilienza aiutano a mantenere forma e supporto. Il telaio rinforzato in metallo e compensato offre stabilità e resistenza, ideale per l'uso quotidiano, dal gaming al computer fino all'home office",
+      "Supporto Sincronizzato con la Tua Postura: Inizia la giornata seduto in posizione dritta per lavorare, poi reclina la poltrona da gaming per una pausa di gioco. I braccioli sincronizzati si muovono con lo schienale e il sedile, restando stabili e offrendo supporto mentre cambi posizione"
+    ]
+  },
+  {
+    "asin": "B0D8C1LSJV",
+    "category": "sedie-gaming",
+    "title": "Anda Seat Luna Black/Red | Sedia Gamer con Cuscini Cervicale e Lombare, Ergonomic Chair Rivestimento PVC, Poltrona Gaming Professionale Nera e Rossa",
+    "brand": "Anda Seat",
+    "model": "AD18-48-BR-PV",
+    "image": "https://m.media-amazon.com/images/I/31lJvhoLYbL._SL500_.jpg",
+    "price": {
+      "value": 249.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 100554,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "ERGONOMIA E SEDUTA AMPIA - La sedia gaming Luna di ANDA SEAT è stata ridisegnata per offrire un comfort ottimale anche nelle sessioni più lunghe. Le ali laterali del sedile, più piatte e larghe (53 cm di base seduta), garantiscono libertà di movimento senza costrizioni. Una poltrona gaming pensata per chi cerca una postazione comoda davanti al PC, alla console o alla scrivania da lavoro, con un design che unisce estetica racing e praticità quotidiana.",
+      "SCHIENALE RECLINABILE 90°-160° PER OGNI MODALITÀ - Questa sedia gaming ergonomica si adatta a ogni esigenza grazie all'ampia inclinazione dello schienale: 90° per studio e lavoro, 100° per giocare, 120° per leggere, 140° per guardare video e 160° per un vero relax. Lo schienale alto di 82 cm sostiene tutta la colonna vertebrale, rendendo la Luna una sedia da gaming ergonomica perfetta anche come sedia da scrivania per uso prolungato.",
+      "CUSCINI CERVICALE E LOMBARE - In dotazione due cuscini removibili in velour con imbottitura in schiuma ad alta densità: il poggiatesta sostiene il collo nella zona cervicale, mentre il cuscino lombare segue la curvatura naturale della schiena. Una gaming chair perfetta per la postura ora dopo ora, ideale come sedia ergonomica per chi alterna gaming, smart working e studio.",
+      "RIVESTIMENTO IN PVC PREMIUM RESISTENTE A GRAFFI E MACCHIE - Le sedie gaming Luna utilizzano una pelle PVC di alta qualità, facile da pulire con un semplice panno umido, resistente a graffi e macchie quotidiane. I dettagli con texture effetto fibra di carbonio e gli inserti a contrasto donano un look racing inconfondibile. Una sedia gaming nera con inserti rossi pensata per durare nel tempo, mantenendo l'aspetto originale anche con un utilizzo intensivo.",
+      "ANDA SEAT - QUALITÀ E AFFIDABILITÀ - I prodotti ANDA SEAT nascono dall'esperienza del marchio nella progettazione di sedute: ergonomia studiata, materiali selezionati e finiture curate in ogni dettaglio. Sedute professionali pensate per accompagnare gamer, streamer e professionisti dello smart working in ogni sessione, con tutto il comfort e lo stile racing che ti aspetti da un brand di alto livello."
+    ]
+  },
+  {
+    "asin": "B09LC5Q6XN",
+    "category": "sedie-gaming",
+    "title": "Secretlab Sedia da Gaming TITAN Evo XL Dark Knight - Pelle ibrida, Nero | Ergonomica, Supporto Lombare, Reclinabile, Cuscino Magnetico, Taglia Grande (fino a 180 kg), Braccioli 4D",
+    "brand": "Secretlab",
+    "model": "M08-E24PU-BATMN1X",
+    "image": "https://m.media-amazon.com/images/I/31QL18Eoa1L._SL500_.jpg",
+    "price": {
+      "value": 779,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 1290813,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "COMODITÀ PER TUTTO IL GIORNO DURANTE LAVORO E GIOCO - Sedia da PC in schiuma a freddo per una posizione ideale, è provvista di cuscino magnetico per la testa in memory foam che può essere vastamente regolato e si fissa sullo schienale fornendo un maggiore sostegno del collo e alleviando la pressione"
+    ]
+  },
+  {
+    "asin": "B0DCG1NC2W",
+    "category": "sedie-gaming",
+    "title": "Dowinx Sedie Gaming,Ergonomica Ufficio,Gatto - Nero | Pelle PU, portata 150 kg, poggiapiedi, braccioli e schienale regolabili",
+    "brand": "Dowinx",
+    "model": "Chat - Noir",
+    "image": "https://m.media-amazon.com/images/I/51-ViUsqZ0L._SL500_.jpg",
+    "price": {
+      "value": 189.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 215381,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "【Tema Gatto】La sedia da gaming a tema gatto nero (Halloween) presenta un design accattivante che valorizza l'estetica di qualsiasi ambiente. Il suo design grazioso e la forma ergonomica garantiscono una seduta confortevole durante le lunghe sessioni di gioco. La sedia è realizzata con una robusta struttura in metallo e una solida base in nylon per la massima stabilità e durata.",
+      "【Braccioli regolabili】Progettati per allinearsi perfettamente ai gomiti. Le regolazioni in altezza e rotazione consentono una configurazione personalizzata. Lo schienale è reclinabile fino a 145° e i braccioli si regolano in sincronia per garantire una postura corretta e un'esperienza di gioco rilassante.",
+      "【Materiali di alta qualità】La sedia da gaming Dowinx \"White Cat\" è realizzata con materiali pregiati per assicurare il massimo comfort. Il cuscino della seduta, spesso 11 cm, offre un supporto ottimale adattandosi alle forme del corpo. Il rivestimento in tessuto morbido (fleece) ed ecopelle (PU) è piacevole al tatto e resistente. Con una portata fino a 150 kg, la sedia risulta robusta e stabile.",
+      "【Ergonomia】Grazie al design ergonomico e all'imbottitura ad alta resilienza, la sedia da gaming Dowinx è la scelta ideale per i videogiocatori. Dotata di un grazioso supporto lombare, offre il comfort e il sostegno necessari, sia durante lunghe sessioni di gioco che durante intense ore di lavoro al computer.",
+      "【Montaggio e assistenza】La confezione include un manuale di istruzioni dettagliato e gli attrezzi necessari per il montaggio. Un servizio clienti attivo 24 ore su 24, 7 giorni su 7, garantisce un'esperienza d'acquisto ottimale. Offriamo un servizio di sostituzione entro un mese e una garanzia di qualità di 3 anni sui pezzi di ricambio."
+    ]
+  },
+  {
+    "asin": "B0GC5MT1SJ",
+    "category": "sedie-gaming",
+    "title": "Sedia da gaming GTPLAYER ampia con molle insacchettate, ergonomica, per PC, regolabile e girevole, con poggiapiedi, in ecopelle, 180 kg, marrone",
+    "brand": "GTPLAYER",
+    "model": "GT216",
+    "image": "https://m.media-amazon.com/images/I/41gaI8t9zdL._SL500_.jpg",
+    "price": {
+      "value": 144.39,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 79283,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "Funzioni più potenti: questa sedia da ufficio combina numerose funzionalità di alta qualità, tra cui molle insacchettate integrate per il supporto lombare, braccioli regolabili in altezza, seduta extra large, imbottitura spessa e seduta generosa. Disponibile in ecopelle o tessuto, dispone di un poggiapiedi integrato, seduta elastica e schienale regolabile con un angolo di inclinazione da 90 a 150° per il massimo comfort.",
+      "Materiali di rivestimento di alta qualità: questa sedia da ufficio ergonomica convince per il suo motivo a croce moderno e minimalista sullo schienale ed è disponibile in due varianti di materiale: ecopelle resistente o tessuto traspirante. Entrambi i materiali sono durevoli, facili da pulire e si integrano armoniosamente in qualsiasi home office, ufficio o postazione da gaming.",
+      "Comfort di seduta simile a un divano: la sedia da ufficio è dotata di un supporto lombare a molle insacchettate che assicura elasticità e traspirabilità anche in caso di seduta prolungata. La seduta allargata non ha pareti laterali strette, mentre il design avvolgente dello schienale offre una sensazione di seduta piacevole e sicura. Grazie al poggiapiedi regolabile, puoi sederti in qualsiasi posizione, quasi come su un divano.",
+      "Costruzione robusta e durevole: questa sedia da ufficio robusta è realizzata con componenti di alta qualità, tra cui un pistone a gas di classe 4 certificato SGS e una base in metallo certificata BIFMA. Testata accuratamente, è progettata per una lunga durata di vita quotidiana.",
+      "Servizio clienti affidabile: la tua soddisfazione è la nostra priorità. La sedia da ufficio moderna è fornita con tutti gli accessori e gli strumenti di montaggio ed può essere montata facilmente in 20-30 minuti. Se hai domande o dubbi, il nostro servizio clienti è sempre a tua disposizione. Certificato FSC: gli elementi in legno di questa sedia da ufficio Big & All sono realizzati in legno certificato FSC e provengono da foreste gestite in modo responsabile."
+    ]
+  },
+  {
+    "asin": "B0G1SS961R",
+    "category": "sedie-gaming",
+    "title": "Soberine Sedia da Gaming Massaggiante, Sedia da Ufficio con Poggiatesta, Poggiapiedi e Cuscino Lombare, 360° Girevole, Regolabile in Altezza, Poltrona Gaming per Computer, Ufficio (Nero)",
+    "brand": "Soberine",
+    "model": "615816",
+    "image": "https://m.media-amazon.com/images/I/31EqhJpXttL._SL500_.jpg",
+    "price": {
+      "value": 108.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 30397,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "Comfort Traspirante e Rilassante: Schiuma resiliente e similcuoio traforata mantengono freschezza e sostegno. Questa sedia gaming offre schienale e seduta ampi, poggiatesta regolabile, poggiapiedi imbottito e cuscino lombare USB per relax durante gaming, lavoro o studio",
+      "Relax e Comfort Personalizzato: Poltrona gaming ergonomica con schienale e seduta ampi, poggiatesta removibile e poggiapiedi imbottito. Braccioli sincronizzati e cuscino lombare USB massaggiante riducono tensione in sessioni di gioco o lavoro concentrato",
+      "Seduta a Molle Indipendenti: Dotata di 24 molle insacchettate, la poltrona gaming reclinabile si adatta alla postura distribuendo il peso in modo uniforme e riducendo pressione. Comfort reattivo durante lunghe sessioni di gioco, lavoro o studio",
+      "Stile e Versatilità: Seduta racing in similcuoio trapuntato e linee fluide creano un look elegante. Ideale come sedia gaming reclinabile per camera, studio, dormitorio o home office, offre sostegno durante gaming, editing video o studio prolungato",
+      "Movimento Luido: Cinque ruote in poliuretano scorrono senza graffiare pavimento. Seduta regolabile 47–56,5 cm adatta a scrivanie o postazioni diverse, rendendo questa poltrona gaming alta schiena pratica e comoda per lavoro, studio o gioco"
+    ]
+  },
+  {
+    "asin": "B0H8P78NGL",
+    "category": "sedie-gaming",
+    "title": "Waleaf Sedia Gaming Ergonomica con Poggiapiedi, Sedia da Gaming in Pelle, con Cuscino Lombare e Poggiatesta, Altezza Regolabile e Rotante 360°, per Adulti e Ragazzi, Nero",
+    "brand": "Waleaf",
+    "model": "WZ-CATTP-BLK-EU",
+    "image": "https://m.media-amazon.com/images/I/41ZoYF2RPEL._SL500_.jpg",
+    "price": {
+      "value": 159.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 56978,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "Sedia da gaming in pelle PU: la sedia da gaming è realizzata in morbida pelle PU, con cuciture squisite e caratteristiche traspiranti e confortevoli. Imbottito con spugna ad alta densità, offre un buon effetto di supporto. Base a 5 stelle rinforzata, robusta e durevole. Ruote in gomma, lisce e silenziose. Ideale per ragazze, donne e adolescenti e adatto per un peso massimo di 140 kg.",
+      "Funzioni regolabili: la sedia da gioco regolabile è molto pratica: è possibile regolare l'altezza della seduta di 10 cm e lo schienale va da 90° a 145° – tutto molto semplice! A differenza di altri sedili, la nostra sedia da gaming dispone di braccioli mobili che si adattano automaticamente allo schienale e al sedile, offrendo così un'esperienza confortevole.",
+      "Poggiatesta e poggiapiedi: la sedia da gaming ergonomica è dotata di un poggiatesta rimovibile in morbido cotone, che sostiene con precisione spalle e collo. Il poggiapiedi retrattile offre una posizione e un'esperienza di seduta confortevoli, sia che tu stia giocando o lavorando. La spessa imbottitura in spugna ad alta densità consente di sedersi a lungo senza stancarsi.",
+      "Bellissime decorazioni: la nostra sedia da gioco presenta graziose orecchie di gatto, un cuscino lombare a forma di zampa di gatto e un logo ricamato a testa di gatto sul retro della sedia, carina, attraente, pratica. Le orecchie da gatto sono inoltre rimovibili, ideali per la regolazione individuale.",
+      "Montaggio semplice: La nostra sedia da gioco è molto facile da montare: nella confezione troverai tutte le parti di montaggio, gli strumenti necessari e istruzioni dettagliate passo per passo. Offriamo un servizio clienti 24/7, un servizio di cambio di 30 giorni e una garanzia di un anno sulle parti per garantire un acquisto senza problemi."
+    ]
+  },
+  {
+    "asin": "B0F6N1SKYB",
+    "category": "sedie-gaming",
+    "title": "SONGMICS Sedia Gaming, Ergonomica, Seduta con Molle, Poggiapiedi | Sedia da Ufficio Scrivania, Braccioli con Meccanismo Sincronizzato, Nero Inchiostro, Collezione CATHY OBG079B01",
+    "brand": "SONGMICS",
+    "model": "OBG079B01",
+    "image": "https://m.media-amazon.com/images/I/418yAj8310L._SL500_.jpg",
+    "price": {
+      "value": 119.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 1222,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "Seduta con molle: Le molle uniformemente distribuite, combinate con la morbida gommapiuma ad alta resilienza e densità, offrono un eccellente comfort di seduta e alleviano l'affaticamento durante i lunghi periodi di seduta",
+      "Materiali selezionati: La superficie in tessuto di poliestere di questa sedia da gaming è traspirante e consente una seduta fresca durante il gioco",
+      "Design ergonomico: Schienale regolabile tra 90° e 135°, braccioli con meccanismo sincronizzato, cuscino lombare e poggiatesta in gommapiuma morbida, poggiapiedi estensibile - tutto questo offre un supporto ottimale",
+      "Capacità di carico: La base a stella in metallo supporta un carico fino a 150 kg; la sedia da ufficio è dotata di un pistone a gas",
+      "Facile da montare: Grazie alle istruzioni chiare e alle parti etichettate, potrai assemblare questa sedia da gaming in 15-30 minuti"
+    ]
+  },
+  {
+    "asin": "B0HPN89VH2",
+    "category": "sedie-gaming",
+    "title": "SONGMICS Sedia Gaming, Inclinabile 90-135°, Nero Inchiostro | Sedia Ergonomica Posturale, Seduta Ampia, Supporto Lombare Indipendente, Portata 150 kg, Modern, Collezione CATHY OBG096B101",
+    "brand": "SONGMICS",
+    "model": "OBG096B101",
+    "image": "https://m.media-amazon.com/images/I/51Q4pF3kKUL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 692,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "Seduta Larga da 53 cm: Imbottita con Spugna ad Alta Densità che Non Cede nel Tempo, Offre un Sostegno Confortevole per Glutei e Cosce durante Lunghe Ore alla Scrivania o alla Postazione da Gaming",
+      "Base Metallica e Struttura Rinforzata: La Piastra in Acciaio Spesso e le 5 Razze in Metallo Offrono Stabilità con Portata di 150 kg, Resistendo a Usura e Sbalzi di Temperatura",
+      "Schienale Ergonomico Reclinabile 90-135°: Segue i Movimenti del Corpo con Braccioli Sincronizzati, Mentre Cuscino Poggiatesta e Supporto Lombare Proteggono la Schiena dal Lavoro al Relax",
+      "Rivestimento in PVC Antimacchia: Il Pregiato Materiale Nero Inchiostro Resiste a Macchie e Polvere, Pulendosi Facilmente con un Panno Umido, con Dettagli Curati per la Tua Stanza da Gaming",
+      "Assemblaggio Veloce in 20 Minuti: Ogni Componente è Siglato Chiaramente per Consentire una Configurazione Semplice a una Sola Persona, Ideale per Ufficio o Sessioni al Computer"
+    ]
+  },
+  {
+    "asin": "B0F7Y936FC",
+    "category": "sedie-gaming",
+    "title": "FENIXSHOP24 HLD-920 Sedia/Poltrona Gaming Ergonomica Nero/Grigio | Reclinabile, Poggiapiedi, Poggiatesta, Supporto Lombare, Braccioli X Gamer, Ruote Girevoli",
+    "brand": "FENIXSHOP24",
+    "model": "HLD-920",
+    "image": "https://m.media-amazon.com/images/I/31OrDE+3O3L._SL500_.jpg",
+    "price": {
+      "value": 48.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 2541,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "Comfort inimitabile: Questa sedia ergonomica con meccanismo di inclinazione dispone di supporto lombare, poggiapiedi, poggiatesta e ruote silenziose in nylon. Il cuscino lombare offre sostegno alla zona dell'anca durante la seduta. Il poggiapiedi pieghevole la rende anche più comoda quando ci si sdraia",
+      "Cuscino lombare e poggiatesta: La sedia da gaming è dotata di un poggiatesta e di un cuscino lombare regolabile in altezza, per un sostegno adattabile alla schiena e al collo durante le lunghe sessioni",
+      "Poggiapiedi pieghevole: Le nostre sedie da gioco ergonomiche sono dotate di un poggiapiedi estraibile, pensato per far riposare le gambe dopo una lunga seduta. Una volta estratto, basta capovolgere il poggiapiedi per un piacevole momento di relax",
+      "Regolazione flessibile: Lo schienale di questa sedia gaming può essere regolato da 90° a 125°, mentre l'altezza è regolabile tra 48 e 57,5 cm per mantenere il corpo in una posizione confortevole durante le sessioni di gioco, lavoro o relax",
+      "Dettagli importanti: Il sedile, lo schienale e il supporto lombare sono imbottiti in schiuma ad alta densità che non si deforma facilmente. Che si tratti di lavoro o di intrattenimento, questo schienale ergonomico segue le curve del corpo per offrire supporto a lungo"
+    ]
+  },
+  {
+    "asin": "B0H98XJ2Z2",
+    "category": "sedie-gaming",
+    "title": "BLEKER Sedia da Gaming Nero-Arancione con Poggiapiedi Estraibile | Rivestimento in Pelle Sintetica, Pistone a Gas di Prima Classe, Cuscino Poggiatesta e Supporto Lombare",
+    "brand": "BLEKER",
+    "model": "WSE8156",
+    "image": "https://m.media-amazon.com/images/I/41MJTRBBKqL._SL500_.jpg",
+    "price": {
+      "value": 72.5,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 1464,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "Design ergonomico e confortevole: La sedia da gaming è progettata per offrire comfort ed ergonomia durante lunghe sessioni di gioco, lavoro o studio",
+      "Materiali di qualità e design moderno: Grazie al suo design moderno e ai materiali di qualità, garantisce una seduta stabile e confortevole",
+      "Dimensioni compatte: 74X25X59 cm, adatta a diversi spazi di lavoro e gaming",
+      "Struttura robusta in legno: La struttura della seduta è realizzata in legno con imbottitura in poliuretano ad alta densità e rivestimento in pelle sintetica resistente e facile da pulire",
+      "Regolazione dell'altezza: Dotata di un pistone a gas di prima classe che consente una regolazione dell'altezza semplice e sicura per adattarsi alle tue esigenze"
+    ]
+  },
+  {
+    "asin": "B0BZSX3C7V",
+    "category": "sedie-gaming",
+    "title": "SISA BY GL – Sedia Gaming Ergonomica Reclinabile fino a 135°, con Poggiapiedi, Supporto Lombare e Poggiatesta, Rotazione 360°, Pistone a Gas, Pelle Sintetica Nera – Sedia Gaming Bianco/Nera",
+    "brand": "SISA BY GL",
+    "model": "RACING OMEGA",
+    "image": "https://m.media-amazon.com/images/I/41DNOE+qyeL._SL500_.jpg",
+    "price": {
+      "value": 74.98,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 3410,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "🎮 [SEDIA GAMING ERGONOMICA PROFESSIONALE] Progettata per gamer e professionisti, questa sedia da gaming ergonomica garantisce comfort e postura corretta grazie a supporto lombare, poggiatesta imbottito e schienale avvolgente. Il design moderno si integra perfettamente con qualsiasi setup da gaming o scrivania da ufficio.",
+      "🪑 [SEDUTA COMODA E RIVESTIMENTO RESISTENTE] La sedia gaming professionale è rivestita in ecopelle PU di alta qualità, morbida, facile da pulire e resistente all’usura quotidiana. L’imbottitura in gommapiuma ad alta densità offre comfort e sostegno ideali per lunghe sessioni di gioco o studio.",
+      "💪 [SCHIENALE RECLINABILE E POGGIAPIEDI ESTRAIBILE] La sedia gamer è progettata per offrire massimo comfort: lo schienale si reclina fino a 135° e il poggiapiedi estraibile permette di distendere completamente le gambe. Perfetta come sedia scrivania gaming o poltrona da ufficio, unisce relax e sostegno posturale.",
+      "🤩 [ROBUSTA E SICURA] Realizzata con struttura in metallo rinforzato e base a stella, questa poltrona gaming ergonomica garantisce stabilità e lunga durata. Dotata di pistone a gas, ruota a 360° e supporta fino a 120 kg, offrendo comfort e sicurezza in ogni movimento.",
+      "[PER GIOCO, LAVORO E RELAX] Perfetta per gamer, studenti e professionisti, la sedia gaming ergonomica assicura comfort, supporto lombare e postura corretta per lunghe ore di utilizzo. Ideale come sedia da ufficio, poltrona da gaming o sedia da cameretta, unisce design moderno, versatilità"
+    ]
+  },
+  {
+    "asin": "B0BKSMG1FF",
+    "category": "sedie-gaming",
+    "title": "Dowinx Sedia Gaming Gamer Ergonomica, Sedia da Ufficio Regolabile in Tessuto Nero con Cuscino a Molle, Supporto per Testa e Poggiapiedi, Grigio chiaro - Nero/Standard",
+    "brand": "Dowinx",
+    "model": "LS-6658",
+    "image": "https://m.media-amazon.com/images/I/41Fn72E1baL._SL500_.jpg",
+    "price": {
+      "value": 139.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 3715,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "Design ergonomico: Studiata per chi trascorre molte ore seduto, questa poltrona da gaming integra un cavo USB sul bracciolo, compatibile con PC, auto, alimentatori e power bank per ricaricare i dispositivi senza interrompere lavoro o gioco. Lo stile vintage in pelle si adatta perfettamente a qualsiasi ambiente.",
+      "Rete Traspirante: Il rivestimento esterno è in tessuto a rete ad alta traspirabilità, con eccellente dissipazione del calore. Anche d'estate non avrete la spiacevole sensazione di appiccicosità. Il materiale elastico sostiene il corpo in modo uniforme, favorendo concentrazione ed efficienza.",
+      "Struttura Rinforzata: Sistema di fissaggio dello schienale aggiornato con piastre in acciaio, in grado di sostenere carichi oltre 136 kg. Le viti a disposizione triangolare aumentano notevolmente la stabilità complessiva, garantendo sicurezza e durata nel tempo.",
+      "Inclinabile con Poggiapiedi: Lo schienale si inclina liberamente da 90° a 135°, perfetto per giocare, lavorare o rilassarsi. Cuscino lombare e poggiatesta inclusi alleviano velocemente l'affaticamento e riducono la tensione sulla schiena bassa durante sedute prolungate.",
+      "Montaggio Semplice: La confezione include tutti i componenti necessari e istruzioni dettagliate illustrate, per completare l'assemblaggio in pochi passaggi anche senza esperienza pregressa."
+    ]
+  },
+  {
+    "asin": "B0C9QXLDG7",
+    "category": "sedie-gaming",
+    "title": "Devoko Sedia da Gaming Massaggiante con Poggiapiedi Telescopico, Sedia Gamer con Cuscino Lombare & Poggiatesta, Ergonomico Sedie da Ufficio Schienale Regolabile 90-135°, Portata 150 kg (Nero)",
+    "brand": "Devoko",
+    "model": "MND-0169",
+    "image": "https://m.media-amazon.com/images/I/41EJj6oYPRL._SL500_.jpg",
+    "price": {
+      "value": 109.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "salesRank": 2669,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "【Funzione Massaggio】Vi sentite stanchi dopo aver giocato a lungo? Non preoccupatevi! Devoko sedia da gaming massaggiante offre un supporto lombare regolabile con una funzione di massaggio vibrante che genera più di 20.000 vibrazioni al minuto, stimolando esternamente i muscoli lombari tesi e alleviando completamente la fatica e il mal di schiena causati dalla sedentarietà.",
+      "【Seduta Extra Large】La sedia da gioco offre una seduta straordinariamente ampia di 54 x 48 cm con una superficie in pelle PU resistente all'usura, traspirante e facile da pulire, riducendo al minimo l'accumulo di calore, per garantire un'esperienza di seduta estremamente confortevole. Il cuscino di seduta è realizzato in schiuma ad alta densità, morbida e confortevole, che non si deforma e si adatta perfettamente alla forma del corpo, fornire un supporto continuo.",
+      "【Adatta a Qualsiasi Posizione】La sedia da gioco è progettata in modo ergonomico con altezza regolabile (fino a 10 cm) e schienale (da 90° a 135°), ed è dotata di un poggiapiedi retrattile. Il poggiatesta e il supporto lombare sono entrambi regolabili e rimovibili. I braccioli imbottiti possono essere regolati con precisione. In questo modo è possibile trovare la posizione di seduta perfetta e continuare a giocare e lavorare in modo produttivo.",
+      "【Base Metallica Aggiornata】La sedia da gioco è dotata di una base metallica aggiornata per utilizzi pesanti, che la rende molto più stabile e resistente rispetto alle basi in plastica comuni sul mercato, ed è in grado di sopportare facilmente pesi fino a 150 kg. Le solide gambe in metallo sono dotate di cinque rotelle in poliuretano, che consentono alla sedia di muoversi in modo fluido e silenzioso sul pavimento senza graffiarlo.",
+      "【30 Restituzione Gratuita】 Le viti singole sono preconfigurate con il numero giusto, quindi la sedia può essere montata in meno di 15 minuti. Tutti i nostri prodotti sono coperti da una politica di reso entro 30 giorni. Offriamo una sostituzione gratuita di 2 anni per parti difettose o guaste. Se avete qualche problema, vi preghiamo di contattarci tramite Amazon."
+    ]
+  },
+  {
+    "asin": "B0D9HJ4FNL",
+    "category": "sedie-gaming",
+    "title": "WOLTU Sedia Gaming,Computer con Cuscino Lombare Massaggiante,Grigio | Ergonomica Girevole Ampia Imbottita,Carico 150 Kg,Maglia",
+    "brand": "WOLTU",
+    "model": "GS08gr-UK",
+    "image": "https://m.media-amazon.com/images/I/31vaQuBFzqL._SL500_.jpg",
+    "price": {
+      "value": 114.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:55:26.722Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 18,
+      "salesRank": 2148,
+      "checkedAt": "2026-12-30T11:55:26.722Z"
+    },
+    "features": [
+      "SUPPORTO LOMBARE MASSAGGIANTE: Sedia da gioco con cuscino lombare massaggiante (cavo USB), cuscino per testa e sedile ampio imbottito senza alette laterali – allevia efficacemente la stanchezza al collo e alla schiena dopo lunghe sessioni di gioco o lavoro, offrendo un comodo scarico della pressione lombare",
+      "SEDUTA IN TESSUTO ELASTICO E TRASPIRANTE: Rivestita con tessuto a rete resistente e traspirante, combinata con spugna ad alta densità e molle insacchettate individuali – offre buona circolazione dell'aria, regolazione della temperatura e comfort rinfrescante, evitando la sensazione di soffocamento in estate calda",
+      "DESIGN ERGONOMICO: Progettata per tutti i tipi di corpo, con cuscini regolabili per testa e lomba, schienale alto a curvatura vertebrale, sedile girevole a 360° regolabile in altezza, schienale reclinabile (90°-145°), braccioli collegati e poggiapiedi retrattile – supporta corpo in ogni posizione",
+      "STRUTTURA ROBUSTA E STABILE: Struttura interna in metallo, alzata a gas e base ampia in metallo, superata test SGS e BIFMA – resistente alle deformazioni e alle rotture, con maggiore durata e stabilità, capacità di carico fino a 150 kg",
+      "FACILE MONTAGGIO: Fornita con istruzioni illustrate, accessori e strumenti necessari per un montaggio rapido e semplice – nota: rimuovere il tappo di protezione dell'alzata a gas prima del montaggio"
+    ]
+  },
+  {
+    "asin": "B0C48Z3GG9",
+    "category": "sedie-gaming",
+    "title": "Ferghana Sedia da Gaming Ergonomica",
+    "brand": "Ferghana",
+    "rating": {
+      "average": 4.5,
+      "count": 1019,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31FZ6W3MiKL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Estetica",
+        "Comfort",
+        "Facilità di montaggio",
+        "Robustezza"
+      ],
+      "mixed": [
+        "Qualità del materiale"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "【Sedia da Gaming Ergonomica】La Sedia Gaming Ergonomica Fergana presenta uno schienale curvo, poggiatesta e cuscino vita. Adattarsi alla curvatura spinale, proteggere la colonna vertebrale e la parte bassa della schiena e ridurre l'affaticamento causato dalla seduta prolungata. Il cuscino vita ha anche una funzione di massaggio.",
+      "【Sedia da Ufficio Multifunzionale】 Una sedia da gaming rotante a 360 ° con uno schienale che può essere inclinato indietro 90° a 135°. L'altezza può essere regolata di 10 centimetri. La comoda gaming chair è perfetta per giocare, lavorare e fare un pisolino.",
+      "【Comoda Sedia per Computer】Morbida pelle PU è traspirante e facile da pulire. La spugna complessiva è molto elastica e non facilmente deformabile, rendendo la Sedie Gamer più comoda da sedersi. La robusta sedia girevole può sopportare un peso di 113 chilogrammi.",
+      "【Durabilità】La Sedia da Gaming è dotata di una base in acciaio ispessito ad alta resistenza per garantire la sicurezza e la durata della sedia. Le ruote universali durevoli sono silenziose, garantendo un uso confortevole della sedia.",
+      "【Installazione e Servizio Post-Vendita】 La Gaming Chair viene fornita con istruzioni dettagliate di installazione. Alcune parti sono preinstallate per risparmiare tempo di montaggio. Le sedie Gamer Fergana forniscono ai nostri clienti una garanzia di un anno e un servizio clienti a vita. Se avete domande, non esitate a contattarci."
+    ]
+  },
+  {
+    "asin": "B083SXT7Q6",
+    "category": "sedie-gaming",
+    "title": "Oversteel - ULTIMET Sedia da gaming professionale in similpelle",
+    "brand": "Oversteel",
+    "rating": {
+      "average": 4.4,
+      "count": 13714,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/61ZnncH3KEL._AC_SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Comfort",
+        "Facilità di montaggio",
+        "Rapporto qualità-prezzo",
+        "Estetica"
+      ],
+      "mixed": [],
+      "negative": [
+        "Durata",
+        "Stabilità"
+      ],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    }
   },
   {
     "asin": "B0G4D12S14",

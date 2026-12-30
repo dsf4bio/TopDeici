@@ -7,7 +7,7 @@
     "price": {
       "value": 600,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
       "source": "api"
     },
     "rating": {
@@ -29,7 +29,14 @@
         "value": 600,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "15301001",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 273850,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    }
   },
   {
     "asin": "B00GYUN5ZM",
@@ -195,37 +202,6 @@
         "value": 89,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B0FTZN1YYZ",
-    "category": "barbecue",
-    "title": "Weber Barbecue a carbone Compact Kettle 47 cm",
-    "brand": "Weber",
-    "rating": {
-      "average": 4.7,
-      "count": 440,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31M5KwrTHSL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Rapporto qualità-prezzo",
-        "Facilità d'uso",
-        "Funzionalità",
-        "Capienza"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Barbecue classico: il barbecue a carbone Weber Compact Kettle offre l'autentico gusto della brace in un design compatto e leggero, ottimo per le grigliate all'aperto e i pasti in famiglia",
-      "Prestazioni elevate: il braciere e il coperchio in acciaio smaltato trattengono il calore per temperature costanti, avvicinando il cibo alla brace per una rosolatura intensa e risultati ricchi di gusto",
-      "Cottura uniforme: la griglia di cottura in acciaio placcato distribuisce il calore sulla superficie di cottura da 1548 cm², offrendo spazio per cucinare per 4-6 persone",
-      "Controllo preciso: Le valvole di aerazione in alluminio consentono di regolare e gestire facilmente la temperatura interna senza mai dover sollevare il coperchio",
-      "Manutenzione semplice: le ruote resistenti, le maniglie termoisolanti, il ripiano inferiore, il raccogli-cenere e il gancio porta-coperchio rendono lo spostamento e la pulizia molto pratici"
     ]
   },
   {
@@ -398,6 +374,459 @@
         "value": 67.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B09YY72LSV",
+    "category": "barbecue",
+    "title": "Blackstone 4146 - Piastra per barbecue con balsamo in ghisa, colore: Bianco",
+    "brand": "Blackstone",
+    "model": "4146",
+    "image": "https://m.media-amazon.com/images/I/41BtZ2SVFSL._SL500_.jpg",
+    "price": {
+      "value": 41.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 61968,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "Formula grill 2 in 1. Stagione e protezione. Ingredienti: miscela proprietaria di riduzione dell'olio di palma, cera d'api, olio di palma, olio di colza, olio di soia. Peso netto: 433,7 g. Prodotto negli Stati Uniti"
+    ]
+  },
+  {
+    "asin": "B0CB8NZMSN",
+    "category": "barbecue",
+    "title": "Whaleme 50 padelle antigoccia per barbecue, compatibili con Weber 6415, accessori per barbecue Weber Spirit, Genesis, Traveler, serie Q, usa e getta, in pellicola di alluminio usa e getta",
+    "brand": "Whaleme",
+    "model": "6415",
+    "image": "https://m.media-amazon.com/images/I/519KZZA3PtL._SL500_.jpg",
+    "price": {
+      "value": 54.51,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "Nessuna pulizia disordinata: la vaschetta antigoccia può essere inserita nella griglia Weber e raccogliere il grasso, appositamente progettata per raccogliere gocce di cibo e succhi di frutta, in modo da poter godere di un'esperienza di cottura pulita e priva di sostanze nocive. Monouso e riciclabile, non richiede pulizia, basta buttarlo via quando hai finito",
+      "Progettato per la maggior parte dei barbecue Weber: i nostri inserti antigoccia in alluminio sono accuratamente progettati per barbecue a gas Weber Q, Spirit, Genesis II/Genesis II LX serie 200 e 300",
+      "Durevole: realizzato in resistente foglio di alluminio riciclabile al 100% e per uso alimentare. Queste vaschette antigoccia per barbecue Weber mantengono il vostro barbecue Weber pulito con facilità e dire addio al disordine",
+      "Multifunzione: i rivestimenti antigoccia usa e getta non solo ti aiutano a tenerti lontano dal grasso residuo, ma sono anche ottimi per preparare i pasti o tenere il cibo fino a quando non sei pronto a cucinare sulla griglia. Ideale per barbecue, barbecue, spiaggia, campeggio, picnic, feste e molto altro ancora. Sono la tua prima soluzione per la preparazione dei pasti, per conservare alimenti, cucinare, cuocere, conservare e molto altro ancora",
+      "Accessori indispensabili con griglia: le pentole antigoccia in alluminio sono perfette per il forno o il barbecue. È possibile gestire temperature scottanti senza deformarsi o sciogliersi. Il design impilabile consente di risparmiare spazio prezioso sullo scaffale della vostra cucina"
+    ]
+  },
+  {
+    "asin": "B07DVM8KFK",
+    "category": "barbecue",
+    "title": "Qulimetal # 304 prodotti 7639 2PK barbecue in acciaio INOX (17.3 x 11.8 x 0.5) di ricambio per Weber Spirit 300 Series Spirit 700 Genesis Silver B C Genesis Gold B C Platinum B C",
+    "brand": "QuliMetal",
+    "image": "https://m.media-amazon.com/images/I/51S5gSaURQL._SL500_.jpg",
+    "price": {
+      "value": 103.46,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 48482,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "【Adatto per Griglie Weber Spirit 300 Series】 Le griglie Spirit 300 si adattano a Weber Spirit E310, Spirit E315, Spirit E320, Spirit E330, Spirit E335, Spirit S310, Spirit S315, Spirit S320, Spirit S330, Spirit S335. Adatto anche per Weber Genesis Silver B, Weber Genesis Silver C, Weber Genesis Gold B, Weber Genesis Gold C (2002+), Spirit 700, Weber 900, Genesis I - IV, Genesis 1000 - 3500, Genesis Platinum I e II, Genesis Platinum B/C (2000 - 2010). Non compatibile con Genesis Silver A",
+      "【Compatibile con i grill Weber Spirit II 300 Series】Le griglie GS4 Spirit II 300 sono compatibili con Weber Spirit II E-310, Spirit II E-320, Spirit II E-330, Spirit II S-310, Spirit II S-320, Spirit II S-330. Sostituzione per pezzo originale Weber # 7638, 7525, 7527, 65619, 65906. Adatto anche per i grill a pellet Weber Smokefire EX4 EX6 (Griglie Weber Smokefire EX4 EX6).Non adatto per i grill della serie Spirit 300 (modello anno 2025)",
+      "【Compatibile con le griglie Weber Spirit Serie 400 (anno modello 2025)】Le griglie per Spirit 400 sono compatibili con Weber Spirit Serie 400 (2025), Spirit E-425 (2025), Spirit E-435 (2025), Spirit S-425 (2025), Spirit EP-425 (2025), Spirit EX-425 (2025)",
+      "Dimensioni: progettata come ricambio diretto per griglie Weber Spirit, ogni griglia misura 44,2 x 29,7 cm, mentre la dimensione combinata per due pezzi è di 44,2 x 59,4 cm, garantendo una perfetta aderenza per griglie Weber Spirit 300, griglie Weber Spirit E-310 e griglie Weber Genesis Silver B. La confezione include due griglie in acciaio inox resistenti per un aggiornamento completo",
+      "【Acciaio inossidabile 304 di qualità premium per la massima durabilità】Realizzati con acciaio inossidabile alimentare SUS304 resistente, queste griglie Weber Spirit 300 sono non magnetiche, resistenti alla ruggine e altamente resistenti al calore, ideali per la grigliatura a lungo termine. A differenza delle griglie standard, queste sono costruite per resistere a scheggiature, deformazioni e corrosione"
+    ]
+  },
+  {
+    "asin": "B00XA47C1I",
+    "category": "barbecue",
+    "title": "BBQ-TORO Set di spiedo per Grill Tondo Weber (57 cm) e Molti Altri Modelli, rosticceria, spiedo per Grill a Carbone di Legna e Grill a Gas, spiedo Elettrico, Barbecue",
+    "brand": "BBQ-TORO",
+    "image": "https://m.media-amazon.com/images/I/41pLSx6miyL._SL500_.jpg",
+    "price": {
+      "value": 69.95,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 72248,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "MONTAGGIO SEMPLICE | il set per spiedini può essere montato al vostro grill senza grande dispendio di energie",
+      "UNIVERSALE | adatto ai grill tondi di Ø 57 cm di Weber e di molte altre marche. Adatto per grill a carbone di legna e grill a gas.",
+      "POTENTI PRESTAZIONI | grill per rosticceria che può contenere fino a 10 kg di cibo con 2-3 U/min a 4 Watt //motore con alloggiamento in acciaio inox (220V - 240V) con presa schuko e cavo di 4 m di lunghezza // girarrosto in acciaio inox di 60 cm di lunghezza a 4 bordi",
+      "CONSEGNA | 1 x corpo del grill, 1 x girarrosto, 2 x aghi per la carne, 1 x motore, 1 x sostegno",
+      "Prodotto di marca BBQ-Toro"
+    ]
+  },
+  {
+    "asin": "B00HDE118G",
+    "category": "barbecue",
+    "title": "Petromax Atago – Allrounder nella griglia – Uso come barbecue, forno o fornello o braciere.",
+    "brand": "Petromax",
+    "model": "atago",
+    "image": "https://m.media-amazon.com/images/I/41eipDIJutL._SL500_.jpg",
+    "price": {
+      "value": 179.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "Acciaio inossidabile.",
+      "42 x 42 x 28 cm.",
+      "6, 1 kg."
+    ]
+  },
+  {
+    "asin": "B08C9ZZTPB",
+    "category": "barbecue",
+    "title": "MasterCook - Barbecue A Carbonella Friend Con Doppia Griglia E Regolazione Cestello, BBQ Carbonella Con Coperchio, Termometro, Ripiani Pieghevoli, Barbecue A Carbone Professionale In Acciaio",
+    "brand": "Brigros",
+    "model": "HUIE12015VT1",
+    "image": "https://m.media-amazon.com/images/I/41fyT56QiBL._SL500_.jpg",
+    "price": {
+      "value": 159.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 1955,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "DESIGN - Il barbecue da giardino Friend combina eleganza e funzionalità per un’esperienza di cottura superiore. Grazie al suo coperchio con cerniera e maniglia ergonomica, è perfetto per trattenere il calore e garantire una cottura uniforme. Con il suo look professionale, questo barbecue a carbonella grande è ideale per qualsiasi ambiente esterno, dal giardino al terrazzo",
+      "MATERIALI - Costruito con una solida struttura in acciaio verniciato a polvere, questo BBQ a carbonella è resistente alle alte temperature e alle intemperie. La griglia a carbonella in acciaio cromato assicura una distribuzione omogenea del calore, perfetta per ottenere grigliate croccanti fuori e succose dentro",
+      "DIMENSIONI - Con le sue misure di 112x66x125 cm e un peso di 24 kg, questo barbecue carbonella con coperchio è stabile e spazioso. L’ampia superficie di cottura comprende una griglia principale da 60x44 cm e una griglia rialzata da 60x12 cm per mantenere caldi gli alimenti senza cuocerli troppo",
+      "CARATTERISTICHE - Il bbq carbonella XXL è dotato di un termometro integrato per monitorare la temperatura, una manovella per regolare l’altezza del carbone e un pratico cassetto raccogli cenere estraibile. I due ripiani laterali pieghevoli offrono spazio extra per utensili e ingredienti, mentre il ripiano inferiore garantisce un ulteriore supporto",
+      "QUALITÀ - Questo barbecue da esterno giardino è progettato per durare nel tempo, offrendo prestazioni eccellenti grigliata dopo grigliata. L’apribottiglie integrato aggiunge un tocco di praticità, mentre le due ruote da 15 cm permettono di spostarlo facilmente ovunque serva"
+    ]
+  },
+  {
+    "asin": "B0GY58M9Z9",
+    "category": "barbecue",
+    "title": "HOMAVO Barbecue a carbone con coperchio e copertura, Grill 2 in 1 compatto per balcone, Termometro integrato, Griglia mantenimento, Protezione esterno e facile da riporre",
+    "brand": "HOMAVO",
+    "model": "BBQ2-2026",
+    "image": "https://m.media-amazon.com/images/I/41OWo1V+TAL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 1711,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "DESIGN 2 IN 1 VERSATILE：Questo barbecue a carbone può essere utilizzato sia come grill da terra sia come versione da tavolo adattandosi facilmente a balconi giardini o campeggio.",
+      "CONTROLLO DELLA TEMPERATURA INTUITIVO：Il termometro integrato le prese d’aria regolabili e il contenitore del carbone regolabile permettono una gestione semplice della cottura Nota capacità massima circa 1 kg di carbone non eccedere.",
+      "SUPERFICIE DI COTTURA FUNZIONALE：La griglia principale con area di mantenimento caldo consente di cucinare e servire più pietanze mantenendole alla giusta temperatura.",
+      "FACILE DA PULIRE E RESISTENTE：Le griglie e il cassetto cenere estraibile permettono una pulizia rapida dopo ogni utilizzo mentre la struttura trattata aiuta a resistere all’uso esterno.",
+      "PRATICO DA SPOSTARE E UTILIZZARE：Grazie alle ruote e al peso contenuto si sposta facilmente disponibile con o senza copertura protettiva per adattarsi alle diverse esigenze."
+    ]
+  },
+  {
+    "asin": "B0C69KGB9V",
+    "category": "barbecue",
+    "title": "BRICOZONE Barbecue A Carbone In Acciaio Con Termometro Integrato Griglia Regolabile In Altezza Ripiano Laterale Pieghevole Ruote E Cassetto Cenere Ampia Superficie Di Cottura Per Giardino E Terrazzo",
+    "brand": "Bricozone",
+    "model": "36142BZ",
+    "image": "https://m.media-amazon.com/images/I/4102ZjFAWvL._SL500_.jpg",
+    "price": {
+      "value": 119,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 3216,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "STRUTTURA ROBUSTA E DURATURA: Realizzato in acciaio con verniciatura a polvere resistente alla corrosione; progettato per garantire lunga durata anche all'esterno; stabilità elevata durante l'uso",
+      "CONTROLLO PRECISO DELLA COTTURA: Termometro integrato nel coperchio per monitorare la temperatura; prese d'aria regolabili per gestire il flusso di calore; griglia regolabile in altezza per adattare l'intensità di cottura",
+      "AMPIA SUPERFICIE DI GRIGLIATA: Griglia principale da 56 x 41,5 cm per più pietanze contemporaneamente; griglia superiore da 53,9 x 24,1 cm per mantenere in caldo o cuocere lentamente; adatto per famiglie e ospiti",
+      "PRATICITÀ E COMFORT D'USO: Ripiano laterale pieghevole per utensili e ingredienti; ganci porta posate integrati per avere tutto a portata di mano; apribottiglie incorporato per maggiore comodità durante l'utilizzo",
+      "FACILE DA SPOSTARE E PULIRE: Ruote da 6 pollici e maniglie in acciaio inox per un trasporto semplice; cassetto raccogli cenere estraibile per una pulizia veloce; dimensioni compatte 106 x 46 x 114 cm adatte a giardino e terrazzo"
+    ]
+  },
+  {
+    "asin": "B0GVJHQZW6",
+    "category": "barbecue",
+    "title": "Amig - Barbecue a carbone - 94 x 51 x 93 cm - Nero - Realizzato in Acciaio - per giardino e patio con uso familiare e riunioni, con montaggio semplice, pulizia comoda e qualità costante. Mod. DRAKEN",
+    "brand": "Amig",
+    "model": "DRAKEN",
+    "image": "https://m.media-amazon.com/images/I/41kSihQaDpL._SL500_.jpg",
+    "price": {
+      "value": 104.42,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 2604,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "DESIGN PRATICO: La barbecue a carbone è dotata di un paravento integrato e di gambe stabili, offrendo un'esperienza di cottura sicura e confortevole all'aperto.",
+      "AMPIO SPAZIO: Offre una superficie di cottura di 73,5 x 46 cm, ideale per preparare più alimenti contemporaneamente, perfetta per riunioni familiari e con amici.",
+      "STOCCAGGIO AGGIUNTIVO: Include un ripiano inferiore che consente di riporre utensili e alimenti, facilitando l'accesso a tutto il necessario durante la cottura.",
+      "MONTAGGIO FACILE: Progettata per un montaggio semplice, questa barbecue include istruzioni chiare che garantiscono un'installazione senza complicazioni, risparmiando tempo e fatica.",
+      "MANUTENZIONE SEMPLICE: La finitura in acciaio con rivestimento a polvere facilita la pulizia e la manutenzione, assicurando una durata prolungata e resistenza alla corrosione."
+    ]
+  },
+  {
+    "asin": "B0GY525YT8",
+    "category": "barbecue",
+    "title": "HOMAVO Barbecue a carbone con coperchio, Grill 2 in 1 da terra e tavolo, Compatto per balcone e giardino, Termometro integrato, Griglia mantenimento caldo, Facile da spostare",
+    "brand": "HOMAVO",
+    "model": "BBQ1-2026",
+    "image": "https://m.media-amazon.com/images/I/41v75Bp5vEL._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 1711,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "DESIGN 2 IN 1 VERSATILE: Questo barbecue a carbone può essere utilizzato sia come grill da terra sia come versione da tavolo adattandosi facilmente a balconi giardini o campeggio",
+      "CONTROLLO DELLA TEMPERATURA INTUITIVO: Il termometro integrato le prese d'aria regolabili e il contenitore del carbone regolabile permettono una gestione semplice della cottura Nota capacità massima circa 1 kg di carbone non eccedere",
+      "SUPERFICIE DI COTTURA FUNZIONALE: La griglia principale con area di mantenimento caldo consente di cucinare e servire più pietanze mantenendole alla giusta temperatura",
+      "FACILE DA PULIRE E RESISTENTE: Le griglie e il cassetto cenere estraibile permettono una pulizia rapida dopo ogni utilizzo mentre la struttura trattata aiuta a resistere all'uso esterno",
+      "PRATICO DA SPOSTARE E UTILIZZARE: Grazie alle ruote e al peso contenuto si sposta facilmente disponibile con o senza copertura protettiva per adattarsi alle diverse esigenze"
+    ]
+  },
+  {
+    "asin": "B0F66WCGCN",
+    "category": "barbecue",
+    "title": "TEENO Barbecue A Carbonella,Barbecue Da Esterno Con Coperchio, Cassetto Della Cenere, Termometro, Ruote Di Trasporto,Guanti Antiscottatura,Barbecue Carbonella Con Ripiani Laterali,105.5x85x118 Cm",
+    "brand": "TEENO",
+    "model": "SCB-23-NEW-BL1",
+    "image": "https://m.media-amazon.com/images/I/41H0nkueGRL._SL500_.jpg",
+    "price": {
+      "value": 139.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 4853,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "Sistema di monitoraggio della temperatura: barbecue a carbone TEENO Il termometro ha una scala accurata, che consente una facile lettura della temperatura senza aprire il coperchio della griglia. È possibile controllare il livello di ossigeno all'interno regolando la valvola dell'aria e il coperchio del camino, il che rende possibile accelerare o rallentare il processo di cottura",
+      "Mobilità Flessibile: Questo grande barbecue a carbonella in ghisa è dotato di robuste gambe in metallo e 2 ruote in plastica durevole, garantendo la sua stabilità e rendendolo facile da trasportare in qualsiasi punto del giardino, cortile o balcone. È anche comodo spostare il barbecue al chiuso in caso di pioggia improvvisa",
+      "Caratteristiche pratiche: questo barbecue di grandi dimensioni ha varie caratteristiche pratiche, tra cui 4 prese d'aria regolabili per garantire una buona circolazione dell'aria, un posacenere con manico per una facile rimozione, un robusto supporto nella parte anteriore per riporre pentole e un piccolo ripiano laterale. Nella parte inferiore del barbecue c'è anche un ampio ripiano per riporre sacchi di carbone o altri oggetti. Inoltre, offriamo anche una pinza e un paio di guanti per",
+      "MATERIALI DI ALTA QUALITÀ E DESIGN - Questo barbecue a carbone con coperchio è realizzato in acciaio inossidabile, robusto e durevole, resistente alle alte temperature. Il suo design ergonomico rende l'uso più confortevole La forma del recipiente è progettata con un coperchio facile da aprire e chiudere, accompagnato da un ripiano. L'estetica industriale, unita a una finitura nera, crea un barbecue semplice, di alta qualità e pratico che soddisfa il gusto del pubblico",
+      "VERSATILE: Questa griglia a carbone di grandi dimensioni con coperchio è la scelta ideale per aree barbecue in giardino, cortile o su un balcone. Perfetta per riunioni con gli amici, permettendoti di godere di bei momenti insieme condividendo piatti fatti in casa"
+    ]
+  },
+  {
+    "asin": "B0GY55BHJ3",
+    "category": "barbecue",
+    "title": "Meridiana Barbecue a Gas Professionale XXL Con 5 Fuochi Multifunzione | Barbecue con Bruciatore Laterale, Coperchio, Termometro, Griglia In Acciaio e griglia Ghisa, Ruote, Struttura In Acciaio",
+    "brand": "Meridiana",
+    "model": "Gas5123",
+    "image": "https://m.media-amazon.com/images/I/412Wf+S1JyL._SL500_.jpg",
+    "price": {
+      "value": 254,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 1109,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "PROFESSIONALE: Potenza totale13 KW con 4 bruciatori principali e con 1 bruciatore laterale. Bbq con 5 bruciatori in acciaio inox ad alte prestazioni. Ogni bruciatore del barbeque è indipendente.",
+      "AREA COTTURA XXL (61,5x37,5 cm): Bbq a gas progettato per grandi eventi e famiglie numerose. Bruciatore a gas con Griglia extra-large per grandi quantità (fino a 31 hamburger contemporaneamente)",
+      "ACCENSIONE E SICUREZZA: Addio accendini, accensione piezoelettrica tramite manopola. Avvio immediato e sicuro al primo click. La tecnologia a gas offre calore costante, eliminando le lunghe attese.",
+      "COPERCHIO E TERMOMETRO: Coperchio in acciaio inox a doppia camera isola il calore come un forno.Termometro per temperatura interna, puoi mantenere i cibi in caldo grazie alla griglia superiore inclusa",
+      "STRUTTURA: In acciaio inossidabile, piastra in ghisa include un mobiletto sotto a due ante per alloggiare la bombola e gli utensili, due ampi ripiani laterali fisse. Le 4 ruote rinforzate 2 con freno."
+    ]
+  },
+  {
+    "asin": "B00IKFD1OY",
+    "category": "barbecue",
+    "title": "Sochef Piùsaporillo Barbecue, Sistema di Cottura a Pietra Lavica, Nero, 52x122x103 cm",
+    "brand": "sochef",
+    "model": "G20513",
+    "image": "https://m.media-amazon.com/images/I/411bsxkMB8L._SL500_.jpg",
+    "price": {
+      "value": 186.92,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 2788,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "Sistema di cottura a Pietra Lavica (in dotazione)",
+      "Facilmente trasportabile, è fornito di un ripiano laterale pieghevole, un porta bombola coperto e un cestello frontale portaoggetti. Dispone di un fornello laterale e due bruciatori in acciaio inossidabile",
+      "Potenza: 10 kW; area di cottura: 50,6 x 36,6 cm; cottura con pietra lavica",
+      "Fornello laterale da 3 kW; 1 ripiano laterale pieghevole; coperchio con indicatore di temperatura",
+      "Cestello frontale portaoggetti; porta bombola coperto"
+    ]
+  },
+  {
+    "asin": "B0DGZV3ZCM",
+    "category": "barbecue",
+    "title": "Livoo - Barbecue a carbone DOC328-48,5x28,8 cm di cottura, 5 livelli di cottura, acciaio verniciato, griglia in acciaio cromato",
+    "brand": "LIVOO",
+    "model": "DOC328",
+    "image": "https://m.media-amazon.com/images/I/31OJ+SS4+WL._SL500_.jpg",
+    "price": {
+      "value": 55.82,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 1360,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "Spazio: con una generosa superficie di cottura di 48,5 x 28,8 cm, questo barbecue a carbone ti consente di preparare pasti per tutta la tua famiglia o gli amici in pochissimo tempo. ROBUSTESSE: la sua griglia in acciaio cromato garantisce un'eccellente conduttività termica, garantendo grigliate gustose e perfettamente cotte ad ogni utilizzo.",
+      "DURABILITÀ: la struttura in acciaio verniciato offre protezione contro le intemperie e il calore, garantendo un barbecue forte e resistente per molte stagioni.",
+      "COMFORT: grazie all'altezza di cottura regolabile su 5 livelli, variando da 70 cm a 84 cm, puoi adattare la posizione della griglia in base alle tue preferenze e alle tue esigenze di cottura.",
+      "PRATICITÀ: La tavoletta laterale da 20,5 x 26 cm offre spazio aggiuntivo per riporre utensili, marinate e ingredienti, facilitando così la preparazione dei vostri pasti.",
+      "MOBILITÀ: Dotato di un piano inferiore di 55 x 33 cm e di 2 ruote dentate, questo barbecue è facile da spostare, sia nel tuo giardino che sulla terrazza."
+    ]
+  },
+  {
+    "asin": "B0GY5MDWT3",
+    "category": "barbecue",
+    "title": "Meridiana Barbecue a Carbonella XXL | Termometro, griglia per barbecue in Acciaio Inox, Cestello Regolabile, Ripiani Pieghevoli, Barbecue carbonella da Giardino",
+    "brand": "Meridiana",
+    "model": "Carb321",
+    "image": "https://m.media-amazon.com/images/I/41-KRgVX2KL._SL500_.jpg",
+    "price": {
+      "value": 139,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 1608,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "CONTROLLO CALORE: La griglia barbecue carbonella ha Il vassoio regolabile con termometro barbecue, ti permette di avvicinare o allontanare la griglia. Puoi avere scottatura rapida o una cottura lenta.",
+      "GRIGLIA INOX: La griglia barbecue è una griglia acciaio inox. Il coperchio con termometro integrato aiuta a monitorare la temperatura interna senza aprirlo, riducendo le dispersioni di calore.",
+      "USO FAMILIARE: Il barbecue carbonella è Pensato per chi cerca un barbecue a carbonella da esterno pratico per pranzi e cene. La struttura grande facilitano la preparazione per più persone.",
+      "SPAZIO ORDINATO: Il barbecue a carbone ha il ripiano laterale pieghevole e la base inferiore portaoggetti.Il barbecue a carboni ha anche ganci integrati che aiutano a lasciare libera l’area di lavoro.",
+      "PULIZIA E MOVIMENTO: Il bbq carbonella ha il cassetto cenere estraibile, le ruote integrate rendono facile lo spostarlo del barbeque rendendo il barbecue portatile."
+    ]
+  },
+  {
+    "asin": "B0GVYYJZHP",
+    "category": "barbecue",
+    "title": "Barbecue A Carbonella In Acciaio Nero Con Ripiani Laterali E Ruote Griglia 48,5x29 Cm Altezza Regolabile Paravento Braciere Smaltato Per Giardino Terrazzo",
+    "brand": "MASTERCOOK",
+    "model": "KYYH28020A",
+    "image": "https://m.media-amazon.com/images/I/41oXiJVuugL._SL500_.jpg",
+    "price": {
+      "value": 44.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:33.396Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "salesRank": 2491,
+      "checkedAt": "2026-12-30T11:52:33.396Z"
+    },
+    "features": [
+      "FUNZIONALITÀ - Barbecue a carbonella progettato per garantire una cottura uniforme e controllata grazie all’altezza regolabile della griglia da 72 a 84,5 cm ideale per gestire al meglio diversi tipi di alimenti durante le grigliate",
+      "MATERIALI - Struttura realizzata in acciaio nero verniciato a polvere resistente alle alte temperature e agli agenti esterni con braciere in porcellana smaltata e paravento smaltato per una maggiore durata nel tempo",
+      "DIMENSIONI - Dimensioni compatte 83,5x46x86 cm perfette per spazi esterni come giardini e terrazzi con griglia di cottura 48,5x29 cm ideale per cucinare per più persone in modo pratico e organizzato",
+      "CARATTERISTICHE - Dotato di due pratici ripiani laterali per appoggiare utensili e ingredienti vano contenitore inferiore per accessori e ruote in plastica che facilitano lo spostamento del barbecue in totale comodità",
+      "MASTERCOOK - Il barbecue Charlie rientra a far parte del catalogo MasterCook, creato per farti godere al meglio le grigliate all'aria aperta in compagnia di amici o famigliari"
+    ]
+  },
+  {
+    "asin": "B0FTZN1YYZ",
+    "category": "barbecue",
+    "title": "Weber Barbecue a carbone Compact Kettle 47 cm",
+    "brand": "Weber",
+    "rating": {
+      "average": 4.7,
+      "count": 440,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31M5KwrTHSL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Rapporto qualità-prezzo",
+        "Facilità d'uso",
+        "Funzionalità",
+        "Capienza"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Barbecue classico: il barbecue a carbone Weber Compact Kettle offre l'autentico gusto della brace in un design compatto e leggero, ottimo per le grigliate all'aperto e i pasti in famiglia",
+      "Prestazioni elevate: il braciere e il coperchio in acciaio smaltato trattengono il calore per temperature costanti, avvicinando il cibo alla brace per una rosolatura intensa e risultati ricchi di gusto",
+      "Cottura uniforme: la griglia di cottura in acciaio placcato distribuisce il calore sulla superficie di cottura da 1548 cm², offrendo spazio per cucinare per 4-6 persone",
+      "Controllo preciso: Le valvole di aerazione in alluminio consentono di regolare e gestire facilmente la temperatura interna senza mai dover sollevare il coperchio",
+      "Manutenzione semplice: le ruote resistenti, le maniglie termoisolanti, il ripiano inferiore, il raccogli-cenere e il gancio porta-coperchio rendono lo spostamento e la pulizia molto pratici"
     ]
   }
 ]

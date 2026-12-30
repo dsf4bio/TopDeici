@@ -1,5 +1,104 @@
 [
   {
+    "asin": "B00KWZQQ6K",
+    "category": "seggioloni",
+    "title": "hauck Seggiolone Pappa in Legno Alpha+ - Seggiolone Evolut",
+    "brand": "hauck",
+    "image": "https://m.media-amazon.com/images/I/41OpkDcLe5L._SL500_.jpg",
+    "price": {
+      "value": 105.96,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 17387,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Rapporto qualità-prezzo",
+        "Facilità di montaggio",
+        "Comfort",
+        "Robustezza"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Seggiolone evolutivo dai 6 mesi: seduta e poggiapiedi si regolano in altezza in 8 posizioni, così il seggiolone segue la crescita del tuo bambino e regge fino a 90 kg",
+      "Legno di faggio: il seggiolone stabile accompagna il tuo bambino ogni giorno a tavola. L'Alpha+ è realizzato in legno di faggio certificato FSC e altri materiali controllati",
+      "Tutto incluso per la sicurezza: imbracatura a 5 punti, cintura spartigambe e barra di sicurezza sono già inclusi e la struttura antiribaltamento con pattini dà stabilità",
+      "A tavola con la famiglia: con la barra a 70 cm di altezza, l'Alpha+ entra sotto quasi ogni tavolo, così il tuo bambino siede subito all'altezza di tutta la famiglia",
+      "Ampliabile con accessori: con sdraietta neonato, riduttore, vassoio pappa o vassoio gioco hauck, l'Alpha+ si usa fin dalla nascita o diventa un angolo gioco"
+    ],
+    "priceHistory": [
+      {
+        "value": 105.96,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
+    "asin": "B07GDVLMT5",
+    "category": "seggioloni",
+    "title": "Kinderkraft YUMMY Seggiolone Pappa, Rialzo da Sedia, Regolabile, Pieghevole, Alzase Bambini da 6 Mesi fino a 3 Anni, Rosa",
+    "brand": "kk Kinderkraft",
+    "image": "https://m.media-amazon.com/images/I/31EDSgld6hL._SL500_.jpg",
+    "price": {
+      "value": 79.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 13742,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Rapporto qualità-prezzo",
+        "Comfort",
+        "Estetica",
+        "Robustezza"
+      ],
+      "mixed": [
+        "Ingombro"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Multifunzioni: YUMMY è un seggiolone da pappa, progettato per bambini che stanno a sedere da soli (da circa 6 mesi) fino a 15 kg (circa 3 anni); grazie alla struttura pieghevole e alle dimensioni compatte, il seggiolone è molto facile da riporre in casa; puoi anche portarlo con te in vacanza",
+      "Regolabile: ha fino a 7 livelli di altezza, quindi puoi adattarlo alle dimensioni di tavoli diversi; lo schienale può essere inclinato in 3 estensioni (consente una posizione semiseduta), e il poggiapiedi regolabile permette di adattare il seggiolone al bambino; il doppio vassoio ha 3 livelli di regolazione (distanza dal bambino), può essere fissato alle gambe posteriori",
+      "Sicuro: Dotato di cinture di sicurezza a 5-punti regolabili con le protezioni facili da pulire; ha una struttura stabile ed è conforme alla normativa EN 14988: 2017 che definisce i requisiti di sicurezza per i seggioloni",
+      "Pratico: Il seggiolone si richiude facile e può essere riposto in posizione verticale; il rivestimento in ecopelle è sfoderabile e facile da pulire – basta pulirlo con un panno umido; è resistente allo sporco; la struttura è realizzata in metallo solido; le gambe hanno le ruote rivestite in gomma che non danneggiano il pavimento quando il seggiolone viene spostato",
+      "Accessori: Dispone inoltre di un doppio vassoio regolabile che facilita il posizionamento del bambino sul seggiolone"
+    ],
+    "priceHistory": [
+      {
+        "value": 79.9,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 84.9,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "KKKYUMMPNK0000",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 881,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
+    }
+  },
+  {
     "asin": "B0053QJBQA",
     "category": "seggioloni",
     "title": "Stokke Tripp Trapp® - Seggiolone Evolutivo in Legno - Natu",
@@ -49,120 +148,105 @@
     }
   },
   {
-    "asin": "B00KWZQQ6K",
+    "asin": "B0F24LQS29",
     "category": "seggioloni",
-    "title": "hauck Seggiolone Pappa in Legno Alpha+ - Seggiolone Evolut",
-    "brand": "hauck",
-    "image": "https://m.media-amazon.com/images/I/41OpkDcLe5L._SL500_.jpg",
+    "title": "PEG Prima Pappa Follow Me Seggiolone Pappa Neonati Reclinabile, Funzione Sdraietta, 4 ruote, Pieghevole e Ultracompatto, per Bambini da 0 a 3 Anni (0-15 kg), Astral",
+    "brand": "Peg Perego",
+    "image": "https://m.media-amazon.com/images/I/31U2+QyLafL._SL500_.jpg",
     "price": {
-      "value": 105.96,
+      "value": 132,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
       "source": "api"
     },
     "rating": {
       "average": 4.6,
-      "count": 17387,
+      "count": 2573,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
     "opinions": {
       "positive": [
-        "Rapporto qualità-prezzo",
-        "Facilità di montaggio",
-        "Comfort",
-        "Robustezza"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Seggiolone evolutivo dai 6 mesi: seduta e poggiapiedi si regolano in altezza in 8 posizioni, così il seggiolone segue la crescita del tuo bambino e regge fino a 90 kg",
-      "Legno di faggio: il seggiolone stabile accompagna il tuo bambino ogni giorno a tavola. L'Alpha+ è realizzato in legno di faggio certificato FSC e altri materiali controllati",
-      "Tutto incluso per la sicurezza: imbracatura a 5 punti, cintura spartigambe e barra di sicurezza sono già inclusi e la struttura antiribaltamento con pattini dà stabilità",
-      "A tavola con la famiglia: con la barra a 70 cm di altezza, l'Alpha+ entra sotto quasi ogni tavolo, così il tuo bambino siede subito all'altezza di tutta la famiglia",
-      "Ampliabile con accessori: con sdraietta neonato, riduttore, vassoio pappa o vassoio gioco hauck, l'Alpha+ si usa fin dalla nascita o diventa un angolo gioco"
-    ],
-    "priceHistory": [
-      {
-        "value": 105.96,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
-    "asin": "B0GFFVZZ8H",
-    "category": "seggioloni",
-    "title": "Chicco Polly Easy Seggiolone Pappa Evolutivo per Bambini d",
-    "brand": "Chicco",
-    "image": "https://m.media-amazon.com/images/I/51CmRfcoFBL._AC_SL500_.jpg",
-    "rating": {
-      "average": 4.7,
-      "count": 1214,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Comfort",
-        "Robustezza",
-        "Estetica",
-        "Praticità"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
-  },
-  {
-    "asin": "B07GDVLMT5",
-    "category": "seggioloni",
-    "title": "Kinderkraft YUMMY Seggiolone Pappa, Rialzo da Sedia, Regol",
-    "brand": "Kinderkraft",
-    "image": "https://m.media-amazon.com/images/I/31EDSgld6hL._SL500_.jpg",
-    "price": {
-      "value": 79.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 13742,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Rapporto qualità-prezzo",
         "Comfort",
         "Estetica",
-        "Robustezza"
+        "Rapporto qualità-prezzo",
+        "Facile da pulire"
       ],
       "mixed": [
-        "Ingombro"
+        "Manovrabilità"
       ],
-      "negative": [],
+      "negative": [
+        "Affidabilità"
+      ],
       "checkedAt": "2026-11-25T08:56:51+00:00"
     },
     "features": [
-      "Multifunzioni: YUMMY è un seggiolone da pappa, progettato per bambini che stanno a sedere da soli (da circa 6 mesi) fino a 15 kg (circa 3 anni); grazie alla struttura pieghevole e alle dimensioni compatte, il seggiolone è molto facile da riporre in casa; puoi anche portarlo con te in vacanza",
-      "Regolabile: ha fino a 7 livelli di altezza, quindi puoi adattarlo alle dimensioni di tavoli diversi; lo schienale può essere inclinato in 3 estensioni (consente una posizione semiseduta), e il poggiapiedi regolabile permette di adattare il seggiolone al bambino; il doppio vassoio ha 3 livelli di regolazione (distanza dal bambino), può essere fissato alle gambe posteriori",
-      "Sicuro: Dotato di cinture di sicurezza a 5-punti regolabili con le protezioni facili da pulire; ha una struttura stabile ed è conforme alla normativa EN 14988: 2017 che definisce i requisiti di sicurezza per i seggioloni",
-      "Pratico: Il seggiolone si richiude facile e può essere riposto in posizione verticale; il rivestimento in ecopelle è sfoderabile e facile da pulire – basta pulirlo con un panno umido; è resistente allo sporco; la struttura è realizzata in metallo solido; le gambe hanno le ruote rivestite in gomma che non danneggiano il pavimento quando il seggiolone viene spostato",
-      "Accessori: Dispone inoltre di un doppio vassoio regolabile che facilita il posizionamento del bambino sul seggiolone"
+      "PAPPA O RELAX: il seggiolone Prima Pappa follow me è omologato dalla nascita fino a 3 anni (0-15 kg) per essere utilizzato anche come comoda sdraietta.",
+      "FOLLOW-ME: con le sue 4 ruote antigraffio con freno, Prima Pappa follow me ti segue ovunque con facilità.",
+      "COMFORT RECLINE: da seggiolone a sdraietta in una semplice mossa.",
+      "SEDUTA REGOLABILE: regolazione in altezza in 7 posizioni. Schienale reclinabile e pedanetta poggiapiedi regolabile.",
+      "PIEGHEVOLE E ULTRACOMPATTO: chiusura pratica e ultracompatta che permette al seggiolone di stare in piedi da solo."
     ],
     "priceHistory": [
       {
-        "value": 79.9,
+        "value": 132,
         "at": "2026-12-30T11:36:36.357Z"
       }
     ],
     "listPrice": {
-      "value": 84.9,
+      "value": 160,
       "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "IH01000000BL06",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 1429,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
     }
+  },
+  {
+    "asin": "B08NCMC9FV",
+    "category": "seggioloni",
+    "title": "KIDIZ® 3 in 1 Seggiolone Seggiolone per bambini con barra",
+    "brand": "KIDIZ",
+    "image": "https://m.media-amazon.com/images/I/41fRjE+N3hL._SL500_.jpg",
+    "price": {
+      "value": 122.8,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 2441,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Estetica",
+        "Comfort",
+        "Robustezza",
+        "Rapporto qualità-prezzo"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "𝐒𝐄𝐆𝐆𝐈𝐎𝐋𝐎𝐍𝐄 𝟑 𝐈𝐍 𝟏: DA 0 MESI - Lettino: 0 - 12 mesi, Seggiolone: 1 -3 anni, Seggiolone: 3 - 6 anni. Con questo seggiolone, anche i neonati possono partecipare ai pasti. Quando il bambino cresce, si piega il piano d'appoggio verso l'alto e si può utilizzare il seggiolone fino a circa 3 anni e non appena i due vassoi vengono rimossi, la sedia può essere utilizzata come sedia per bambini.",
+      "𝐂𝐎𝐌𝐏𝐑𝐄𝐒𝐀 𝐁𝐀𝐑𝐑𝐀 𝐃𝐈 𝐆𝐈𝐎𝐂𝐎: la barra di gioco rimovibile favorisce le abilità motorie del vostro bambino in tenera età. Lo schienale può essere regolato in 5 diverse posizioni fino alla posizione sdraiata per i bambini.",
+      "𝐃𝐎𝐏𝐏𝐈𝐎 𝐕𝐀𝐒𝐒𝐎𝐈𝐎 𝐑𝐄𝐆𝐎𝐋𝐀𝐁𝐈𝐋𝐄: la regolazione del vassoio permette di impostare la giusta distanza dal bambino e di adattarlo all'età e alle dimensioni del bambino. Coperchio del vassoio senza BPA lavabile in lavastoviglie per una pulizia rapida e accurata.",
+      "𝐒𝐀𝐋𝐕𝐀 𝐒𝐏𝐀𝐙𝐈𝐎: il seggiolone è facile da riporre grazie al suo formato compatto e pieghevole.",
+      "𝐒𝐈𝐂𝐔𝐑𝐄𝐙𝐙𝐀: l'imbracatura di sicurezza a 5 punti può mantenere il bambino in una posizione stabile e sicura."
+    ],
+    "priceHistory": [
+      {
+        "value": 122.8,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
   },
   {
     "asin": "B0BBGGMMY5",
@@ -283,98 +367,297 @@
     ]
   },
   {
-    "asin": "B0F24LQS29",
+    "asin": "B09QKT29SH",
     "category": "seggioloni",
-    "title": "PEG Prima Pappa Follow Me Seggiolone Pappa Neonati Reclina",
-    "brand": "PEG",
-    "image": "https://m.media-amazon.com/images/I/31U2+QyLafL._SL500_.jpg",
+    "title": "Bebeconfort Meely Seggiolone Pappa Evolutivo 2 in 1, 0–15 kg, Dark Grey | Seggiolone Portatile Convertibile in Sedia Bambini, 6 Mesi–3 Anni, Leggero (3.3 Kg), Poggiapiedi e Vassoio, Facile da Pulire",
+    "brand": "Bebeconfort",
+    "model": "2712551210",
+    "image": "https://m.media-amazon.com/images/I/31gDEIrT3AL._SL500_.jpg",
     "price": {
-      "value": 132,
+      "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
       "source": "api"
     },
-    "rating": {
-      "average": 4.6,
-      "count": 2573,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Comfort",
-        "Estetica",
-        "Rapporto qualità-prezzo",
-        "Facile da pulire"
-      ],
-      "mixed": [
-        "Manovrabilità"
-      ],
-      "negative": [
-        "Affidabilità"
-      ],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 620,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
     },
     "features": [
-      "PAPPA O RELAX: il seggiolone Prima Pappa follow me è omologato dalla nascita fino a 3 anni (0-15 kg) per essere utilizzato anche come comoda sdraietta.",
-      "FOLLOW-ME: con le sue 4 ruote antigraffio con freno, Prima Pappa follow me ti segue ovunque con facilità.",
-      "COMFORT RECLINE: da seggiolone a sdraietta in una semplice mossa.",
-      "SEDUTA REGOLABILE: regolazione in altezza in 7 posizioni. Schienale reclinabile e pedanetta poggiapiedi regolabile.",
-      "PIEGHEVOLE E ULTRACOMPATTO: chiusura pratica e ultracompatta che permette al seggiolone di stare in piedi da solo."
-    ],
-    "priceHistory": [
-      {
-        "value": 132,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 160,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
+      "SEGGIOLONE PER BAMBINI EVOLUTIVO: Meely è un pratico seggiolone portatile e mutifunzione ( 58 x 58 x 86,5 cm) che si trasforma in una sedia per bambini (48 x 44,5 x 53 cm) - adatto da 6 mesi a 3 anni (max. 15 kg)",
+      "SEGGIOLONE LEGGERO E COMPATTO: il peso ridotto di soli 3,3 kg, il facile montaggio/smontaggio e le sue dimensioni compatte fanno di questo seggiolone bimbo il seggiolone da viaggio ideale facile da spostare e portare con sé per i pasti fuori casa",
+      "FACILE DA REGOLARE: il vassoio e il poggiapiedi sono regolabili in 2 posizioni per adattarsi alla crescita del bambino e sono amovibili - puoi agganciare il vassoio allo schienale del seggiolone",
+      "FACILE DA PULIRE: il design essenziale ed i materiali impermeabili del seggiolone Meely ti permettono di pulirlo semplicemente con un panno umido - per una pulizia pratica e veloce tra un pasto e l'altro",
+      "SICUREZZA E COMFORT: la cintura regolabile a 5 punti, lo spartigambe e il poggiapiedi offrono un ulteriore sostegno per impedire che il bambino scivoli - la seduta è dotata di uno schienale alto per sostenere al meglio la schiena del bambino"
+    ]
   },
   {
-    "asin": "B08NCMC9FV",
+    "asin": "B07GDN22TF",
     "category": "seggioloni",
-    "title": "KIDIZ® 3 in 1 Seggiolone Seggiolone per bambini con barra",
-    "brand": "KIDIZ",
-    "image": "https://m.media-amazon.com/images/I/41fRjE+N3hL._SL500_.jpg",
+    "title": "Kk Kinderkraft Seggiolone Pappa Yummy, Regolabile, Pieghevole, Ripiano Smontabile, per Bambini, 6 Mesi - 3 Anni, Grigio, 103 x 59 x 83 cm",
+    "brand": "kk Kinderkraft",
+    "model": "KKKYUMMGRY0000",
+    "image": "https://m.media-amazon.com/images/I/31JubLk4n3L._SL500_.jpg",
     "price": {
-      "value": 122.8,
+      "value": 84.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
       "source": "api"
     },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 881,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
+    },
+    "features": [
+      "MULTIFUNZIONI: YUMMY è un seggiolone da pappa, progettato per bambini che stanno a sedere da soli (da circa 6 mesi) fino a 15 kg (circa 3 anni); grazie alla struttura pieghevole e alle dimensioni compatte, il seggiolone è molto facile da riporre in casa; puoi anche portarlo con te in vacanza",
+      "REGOLABILE: ha fino a 7 livelli di altezza, quindi puoi adattarlo alle dimensioni di tavoli diversi; lo schienale può essere inclinato in 3 estensioni (consente una posizione semiseduta), e il poggiapiedi regolabile permette di adattare il seggiolone al bambino; il doppio vassoio ha 3 livelli di regolazione (distanza dal bambino), può essere fissato alle gambe posteriori",
+      "SICURO: Dotato di cinture di sicurezza a 5-punti regolabili con le protezioni facili da pulire; ha una struttura stabile ed è conforme alla normativa EN 14988: 2017 che definisce i requisiti di sicurezza per i seggioloni",
+      "PRATICO: Il seggiolone si richiude facile e può essere riposto in posizione verticale; il rivestimento in ecopelle è sfoderabile e facile da pulire – basta pulirlo con un panno umido; è resistente allo sporco; la struttura è realizzata in metallo solido; le gambe hanno le ruote rivestite in gomma che non danneggiano il pavimento quando il seggiolone viene spostato",
+      "ACCESSORI: Dispone inoltre di un doppio vassoio regolabile che facilita il posizionamento del bambino sul seggiolone"
+    ]
+  },
+  {
+    "asin": "B0DDPTDQFV",
+    "category": "seggioloni",
+    "title": "Kinderkraft DINNLY Seggiolone Pappa, Rialzo da Sedia, Vassoio Regolabile, per Bambini da 6 Mesi fino 5 Anni, Grigio chiaro",
+    "brand": "kk Kinderkraft",
+    "model": "KHDINN00LGR0000",
+    "image": "https://m.media-amazon.com/images/I/31+o-lIIrqL._SL500_.jpg",
+    "price": {
+      "value": 54.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 1184,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
+    },
+    "features": [
+      "✅ FACILE RIPIEGHAMENTO: Il seggiolone da pappa DINNLY si apre e chiude rapidamente, il che lo rende una scelta ideale per gli spazi ridotti. Lo assembli senza usare attrezzi.",
+      "✅ POGGIAPIEDI: DINNLY supporta lo sviluppo sano del tuo piccoletto durante i pasti. La seduta confortevole e il supporto per le gambe garantiscono una posizione seduta comoda, particolarmente importante per il bambino in crescita.",
+      "✅ COMODO INSERTO: Il seggiolone da pappa DINNLY da Kinderkraft è un ottimo aiuto nello svezzamento di tuo figlio. È dotato di un inserto facile da pulire, il che facilita mantenere pulizia e igiene dopo ogni pasto.",
+      "✅ SICUREZZA: Il seggiolone garantisce la sicurezza del bambino grazie ai materiali di alta qualità, una struttura stabile e cinture di sicurezza a 5 punti.",
+      "✅ IL SEGGIOLONE CRESCE INSIEME AL BAMBINO: DINNLY è un mobile che può essere trasformato in una sedia per un bambino più grande. È un’ottima soluzione per genitori che cercano soluzioni semplici, che risparmiano spazio e rappresentano un investimento duraturo."
+    ]
+  },
+  {
+    "asin": "B0GK23CWRW",
+    "category": "seggioloni",
+    "title": "MS BabyWorld – Seggiolone pappa BELLY e SPOON – Convertibile in rialzo e in sedia | 3 in 1 | Seggiolone pieghevole con seduta imbottita | Portatile, stabile e sicuro | Gambe antiscivolo (Spoon Gris)",
+    "brand": "ms",
+    "model": "2065",
+    "image": "https://m.media-amazon.com/images/I/41UQ7YjlRlL._SL500_.jpg",
+    "price": {
+      "value": 34.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 2019,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
+    },
+    "features": [
+      "🍽️ 3 IN 1: SEGGIOLONE, SEDIA E RIALZO: Progettato per accompagnare la crescita del bambino. Funziona come seggiolone, si trasforma in sedia e può anche essere utilizzato come pratico rialzo per sedersi a tavola.",
+      "🧳 COMPATTO E LEGGERO: si piega facilmente per facilitarne il trasporto e lo stoccaggio. Ideale per l'uso sia a casa che in viaggio.",
+      "📏 COMPLETAMENTE REGOLABILE: il vassoio può essere regolato in 3 diverse posizioni e il seggiolone può essere regolato in 3 diverse altezze, adattandosi a ogni fase di sviluppo del bambino.",
+      "🔒 SICURO E STABILE: Include un'imbracatura a 5 punti per un supporto ottimale e cuscinetti antiscivolo che garantiscono stabilità su tutti i tipi di superficie.",
+      "🪑 SEDILE IMBOTTITO INTEGRATO: Comfort garantito grazie al suo sedile imbottito morbido e facile da pulire. Ideale per lunghi pasti o momenti di gioco."
+    ]
+  },
+  {
+    "asin": "B08HMMTQZB",
+    "category": "seggioloni",
+    "title": "Kinderkraft Seggiolone Pappa SIENNA, Rialzo da Sedia, Vassoio Rimovibile, Seduta Ampia, Comodo Poggiapiedi, per Bambini da 6 Mesi Fino 4 Anni, Rosa",
+    "brand": "kk Kinderkraft",
+    "model": "KKKSIENPNK0000",
+    "image": "https://m.media-amazon.com/images/I/41uJ+v3L3SL._SL500_.jpg",
+    "price": {
+      "value": 49.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 2731,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
+    },
+    "features": [
+      "✅ SIENNA È UN PRODOTTO 2 IN 1 – da un seggiolone da pappa (6-36 mesi, max 15 kg) si trasforma in un seggiolone per un bimbo più grande (24-60 mesi, peso max 20 kg). È multifunzioni, quindi si può usare molto più a lungo rispetto a un classico seggiolone.",
+      "✅ FACILE DA PULIRE – ha un vassoio staccabile che è molto facile da pulire. Anche per la seduta, stessa cosa – è sufficiente pulire lo sporco con un panno umido. Il comfort del bambino è rassicurato da un poggiapiedi staccabile.",
+      "✅ CONFORTEVOLE: la comoda e ampia seduta è dotata di cinture di sicurezza a 5-punti che possono essere tolte e lavate. Sono regolabili, e rendono più facile adattare il seggiolone all'altezza del bambino. SIENNA è dotata di un inserto, realizzato in tessuto sfoderabile.",
+      "✅ SOLIDO: le gambe del seggiolone sono realizzate in solido legno massello di faggio. Sono rifinite con delle punte antiscivolo che aumentano la stabilità del prodotto. L'intera struttura è molto resistente.",
+      "✅ TRANSPORTABILE: lo schienale ha un manico speciale per lo spostamento da un luogo all'altro, la struttura è leggera (4,7 kg). Inoltre, il seggiolone può essere facilmente spostato dalla cucina al soggiorno e viceversa."
+    ]
+  },
+  {
+    "asin": "B0DSQ1YRPH",
+    "category": "seggioloni",
+    "title": "Kinderkraft BINCI Seggiolone Pappa, leggero e pieghevole, con vassoio, poggiapiedi e cinture a 5 punti, perfetto per piccoli spazi e viaggi, Gray",
+    "brand": "kk Kinderkraft",
+    "model": "KHBINC00GRY0000",
+    "image": "https://m.media-amazon.com/images/I/41cU7JnDmXL._SL500_.jpg",
+    "price": {
+      "value": 53.81,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 1126,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
+    },
+    "features": [
+      "COMPATTO E PIEGHEVOLE: Si piega in pochi secondi – anche con il vassoio montato. Salvaspazio e sempre pronto all’uso.",
+      "LEGGERO E TRASPORTABILE: Pesa solo 5 kg – facile da spostare anche con il bambino in braccio.",
+      "VASSOIO REGOLABILE CON PORTABICCHIERE: Tre livelli per adattarsi alla crescita del bambino.",
+      "SICURO E STABILE: Poggiapiedi per il comfort e cintura a 5 punti per la massima sicurezza.",
+      "FACILE DA PULIRE E RAFFINATO: Superfici lisce e cuciture discrete per una manutenzione semplice e uno stile moderno."
+    ]
+  },
+  {
+    "asin": "B0H82G99RH",
+    "category": "seggioloni",
+    "title": "LIONELO Matt Seggiolone Pappa Evolutivo 3 in 1 Pieghevole fino a 110 kg | Da 6 Mesi, Seduta e Poggiapiedi Regolabili, Vassoio Lavabile in Lavastoviglie, Cinture a 5 Punti, Cuscino Morbido",
+    "brand": "lionelo",
+    "model": "LO-MATT",
+    "image": "https://m.media-amazon.com/images/I/41U1FpEIOhL._SL500_.jpg",
+    "price": {
+      "value": 79.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 2412,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
+    },
+    "features": [
+      "CRESCE CON IL BAMBINO: Il seggiolone Lionelo Matt è una scelta per anni. La struttura regolabile 3 in 1 accompagna il bambino dai primi pasti fino all’età scolare, mentre la portata massima fino a 110 kg consente l’uso anche agli adulti",
+      "CHIUSURA PIATTA: Dopo il pasto, il seggiolone per bambini può essere piegato in piano. Da chiuso occupa poco spazio, quindi può essere riposto dietro una porta o spostato dove serve",
+      "REGOLAZIONE FACILE: Questo seggiolone regolabile aiuta ad adattare la posizione del bambino alla sua altezza e al tavolo. Seduta e poggiapiedi hanno 4 livelli regolabili con una mano, senza attrezzi, per un uso quotidiano pratico",
+      "COMFORT E SICUREZZA: L’ampia seduta offre comodità durante i pasti. Il seggiolone 5 in 1 è dotato di inserto morbido e cintura a 5 punti, che aiutano a mantenere il bambino in una posizione corretta e stabile",
+      "FACILE DA PULIRE: L’inserto in PU della seduta si pulisce facilmente. Il seggiolone ha anche un vassoio con copertura rimovibile lavabile in lavastoviglie. Le superfici lisce aiutano a rimuovere rapidamente lo sporco dopo i pasti"
+    ]
+  },
+  {
+    "asin": "B0DVSV2N96",
+    "category": "seggioloni",
+    "title": "Bebeconfort Meely Plus Seggiolone Pappa Reclinabile 2 in 1, Tinted Graphite | Seggiolone Portatile, Leggero (4 Kg), 6 Mesi–3 Anni, Reclinabile, Cuscino Imbottito, Poggiapiedi e Vassoio Regolabili",
+    "brand": "Bebeconfort",
+    "model": "BABY_PRODUCT",
+    "image": "https://m.media-amazon.com/images/I/31gYJyN83cL._SL500_.jpg",
+    "price": {
+      "value": 49.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 2354,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
+    },
+    "features": [
+      "SEGGIOLONE PAPPA EVOLUTIVO: Meely Plus è un pratico seggiolone portatile e mutifunzione che si trasforma in una sedia per bambini - adatto da 6 mesi a 3 anni (max. 15 kg)",
+      "IMBOTTITITURA SEGGIOLONE: con morbidi cuscini imbottiti, questo seggiolone reclinabile è il luogo sicuro per i pasti o per il tempo libero del tuo bambino - basterà un panno umido per pulire la fodera in pelle vegana impermeabile",
+      "SEGGIOLONE LEGGERO E COMPATTO: il peso ridotto di soli 4 kg e le sue dimensioni compatte fanno di questo seggiolone bimbo il seggiolino pappa ideale facile da spostare e portare con sé per i pasti fuori casa",
+      "POGGIAPIEDI E VASSOIO REGOLABILI: grazie alle 2 posizioni regolabili del poggiapiedi e alle 3 posizioni del vassoio amovibile, il tuo bambino avrà sempre tutto lo spazio per crescere",
+      "SEGGIOLONE RECLINABILE CON UNA MANO: lo schienale regolabile del seggiolone Meely Plus offre 2 comode posizioni reclinate regolabili con una sola mano"
+    ]
+  },
+  {
+    "asin": "B0GWPS1441",
+    "category": "seggioloni",
+    "title": "Bonnlo Seggiolone Evolutivo per Bambini 6 Mesi-3 Anni (Max 15kg), Seggiolone Pieghevole per Pappa con Vassoio e Poggiapiedi Regolabile, Seduta Ausiliaria per Neonati Bianco crema/Grigio (Grigio)",
+    "brand": "Bonnlo",
+    "image": "https://m.media-amazon.com/images/I/31eG0V4PmqL._SL500_.jpg",
+    "price": {
+      "value": 65.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 3131,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
+    },
+    "features": [
+      "PULIZIA FACILE：Il doppio vassoio in plastica e la fodera in PVC grigio/abricot sono facilmente lavabili con un panno umido, resistenti alle macchie di cibo e ai liquidi. Il vassoio regolabile in 3 posizioni può essere smontato rapidamente per una pulizia profonda, garantendo un'igiene ottimale per il bambino.",
+      "LEGGERA (5,6 KG) & PIEGHEVOLE IN UN SOL GESTO：Grazie al suo design ergonomico, questo seggiolone si piega facilmente con un solo movimento grazie alla funzione di piegatura rapida, passando da 50×75×92 cm a una dimensione compatta (52×25×40 cm) per un ripostiglio comodo. Il suo peso leggero permette di spostarla senza sforzo, perfetta per i viaggi o per riporla tra i pasti.",
+      "EVOLUTIVA PER LA CRESCITA DEL BAMBINO：Dotata di 7 regolazioni di altezza e 3 posizioni di schienale reclinabile, si adatta perfettamente alle esigenze del bambino dalla nascita fino all'infanzia. Che sia per mangiare, dormire o giocare, accompagna ogni fase del suo sviluppo.",
+      "SICUREZZA CERTIFICATA：Realizzata in tubo di acciaio e plastica resistente, supera i test statunitensi, europei e britannici, garantendo una struttura solida e stabile. Le 4 ruote universali (incluse) permettono uno spostamento sicuro, mentre la progettazione robusta evita qualsiasi rischio di ribaltamento.",
+      "COMFORT OTTIMALE：La fodera in PVC morbida (grigio/abricot) offre un supporto delicato e traspirante per il corpo del bambino. Il doppio vassoio regolabile in 3 posizioni e il poggiapiedi adatto permettono al bambino di mangiare in una posizione rilassata, assicurando allo stesso tempo una postura sana."
+    ]
+  },
+  {
+    "asin": "B08Q15MTSV",
+    "category": "seggioloni",
+    "title": "Kinderkraft Seggiolone Pappa in Legno ENOCK, Evolutivo, Multifunzionale, Sedia Ergonomica, Altezza Regolabile, Facile da Pulire, dai 6 Mesi ai 10 Anni, Grigio Pieno",
+    "brand": "kk Kinderkraft",
+    "model": "KKKENOCGRYF000",
+    "image": "https://m.media-amazon.com/images/I/41z3GHHY4fL._SL500_.jpg",
+    "price": {
+      "value": 84.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:56:59.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 242,
+      "checkedAt": "2026-12-30T11:56:59.923Z"
+    },
+    "features": [
+      "✅ FUNZIONALITÀ: è un seggiolone pappa e una sedia per bambini più grandi in uno. Per bambini da 6 mesi fino a 10 anni! Peso massimo del bambino nel seggiolone pappa: 15 kg, mentre nella sedia per bambini più grandi: 35 kg. Può essere usato come sedia da scrivania. Si abbina bene ai diversi tavoli da cucina.",
+      "✅ SICUREZZA: Cinture di sicurezza a 3 punti nel seggiolone alto (possibilità di smontaggio), struttura solida – per la fabbricazione è stato utilizzato il legno massiccio di faggio e un compensato resistente. Barra di sicurezza nella sedia per bambini più grandi.",
+      "✅ ERGONOMIA: Ha una pedana regolabile. Il seggiolone è dotato di uno schienale sagomato e anche di un’ampia regolazione dell’altezza della seduta – 5 livelli dello schienale nel caso della sedia per bambini più grandi. È facile adattarlo al bambino.",
+      "✅ MATERIALI: il legno massiccio di faggio aumenta la resistenza dell’intera struttura e rende intramontabile il seggiolone ENOCK. Il cuscino è stato fabbricato in poliestere facile da lavare e in ovatta (imbottitura).",
+      "✅ ACCESSORI: vassoio è rimovibile grazie a ciò è più facile mantenerlo pulito e mettere il bambino nel seggiolone. Una barra aggiuntiva che può essere usata al posto del vassoio."
+    ]
+  },
+  {
+    "asin": "B0GFFVZZ8H",
+    "category": "seggioloni",
+    "title": "Chicco Polly Easy Seggiolone Pappa Evolutivo per Bambini d",
+    "brand": "Chicco",
+    "image": "https://m.media-amazon.com/images/I/51CmRfcoFBL._AC_SL500_.jpg",
     "rating": {
-      "average": 4.6,
-      "count": 2441,
+      "average": 4.7,
+      "count": 1214,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
     "opinions": {
       "positive": [
-        "Estetica",
         "Comfort",
         "Robustezza",
-        "Rapporto qualità-prezzo"
+        "Estetica",
+        "Praticità"
       ],
       "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "𝐒𝐄𝐆𝐆𝐈𝐎𝐋𝐎𝐍𝐄 𝟑 𝐈𝐍 𝟏: DA 0 MESI - Lettino: 0 - 12 mesi, Seggiolone: 1 -3 anni, Seggiolone: 3 - 6 anni. Con questo seggiolone, anche i neonati possono partecipare ai pasti. Quando il bambino cresce, si piega il piano d'appoggio verso l'alto e si può utilizzare il seggiolone fino a circa 3 anni e non appena i due vassoi vengono rimossi, la sedia può essere utilizzata come sedia per bambini.",
-      "𝐂𝐎𝐌𝐏𝐑𝐄𝐒𝐀 𝐁𝐀𝐑𝐑𝐀 𝐃𝐈 𝐆𝐈𝐎𝐂𝐎: la barra di gioco rimovibile favorisce le abilità motorie del vostro bambino in tenera età. Lo schienale può essere regolato in 5 diverse posizioni fino alla posizione sdraiata per i bambini.",
-      "𝐃𝐎𝐏𝐏𝐈𝐎 𝐕𝐀𝐒𝐒𝐎𝐈𝐎 𝐑𝐄𝐆𝐎𝐋𝐀𝐁𝐈𝐋𝐄: la regolazione del vassoio permette di impostare la giusta distanza dal bambino e di adattarlo all'età e alle dimensioni del bambino. Coperchio del vassoio senza BPA lavabile in lavastoviglie per una pulizia rapida e accurata.",
-      "𝐒𝐀𝐋𝐕𝐀 𝐒𝐏𝐀𝐙𝐈𝐎: il seggiolone è facile da riporre grazie al suo formato compatto e pieghevole.",
-      "𝐒𝐈𝐂𝐔𝐑𝐄𝐙𝐙𝐀: l'imbracatura di sicurezza a 5 punti può mantenere il bambino in una posizione stabile e sicura."
-    ],
-    "priceHistory": [
-      {
-        "value": 122.8,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
+    }
   },
   {
     "asin": "B0H5K56JCZ",

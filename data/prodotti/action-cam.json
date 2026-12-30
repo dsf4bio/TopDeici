@@ -49,40 +49,14 @@
     }
   },
   {
-    "asin": "B0DZCBYCNY",
-    "category": "action-cam",
-    "title": "Insta360 X5 - Videocamera 8K 360, sensori da 1/1.28\"",
-    "brand": "Insta360",
-    "image": "https://m.media-amazon.com/images/I/61m2oUob8NL._AC_SL500_.jpg",
-    "rating": {
-      "average": 4.7,
-      "count": 2568,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Qualità video",
-        "Funzionalità",
-        "Durata batteria",
-        "Estetica"
-      ],
-      "mixed": [
-        "Rapporto qualità-prezzo"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    }
-  },
-  {
     "asin": "B0D1YH4B2R",
     "category": "action-cam",
-    "title": "DJI Osmo Action 5 Pro Combo Standard, action cam 4K per uso quotidiano",
+    "title": "DJI Osmo Action 5 Pro Combo Standard, action cam 4K per uso quotidiano | Sensore 1/1.3\", video 4K/120fps, tracciamento soggetto, stabilizzazione, 2 touchscreen OLED, impermeabile, sport e vlog",
     "brand": "DJI",
     "price": {
       "value": 291,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
       "source": "api"
     },
     "rating": {
@@ -121,17 +95,24 @@
     "listPrice": {
       "value": 349,
       "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "6941565981066",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 3784,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
     }
   },
   {
     "asin": "B0CKML3W6R",
     "category": "action-cam",
-    "title": "Insta360 Ace Pro - Action Camera impermeabile, obiettivo Leica, 4K120fps",
+    "title": "Insta360 Ace Pro - Action cam 4K Co-coprogettata con Leica | Videocamera impermeabile magnetica, sensore da 1/1.3\", riduzione del rumore, 4K120fps, schermo orientabile da 2,4\"",
     "brand": "Insta360",
     "price": {
       "value": 209,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
       "source": "api"
     },
     "rating": {
@@ -168,50 +149,14 @@
     "listPrice": {
       "value": 329.99,
       "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "CINSAAJA",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 3349,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
     }
-  },
-  {
-    "asin": "B0DHD6SFJB",
-    "category": "action-cam",
-    "title": "Insta360 Ace Pro 2 Nero Notte - Action cam 8K coprogettata con Leica",
-    "brand": "Insta360",
-    "price": {
-      "value": 379,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.6,
-      "count": 935,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31EXXWZaS6L._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Qualità video",
-        "Funzionalità",
-        "Controllo manuale",
-        "Estetica"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "NUOVO SENSORE 1/1.3\" E OBIETTIVO 8K LEICA SUMMARIT: Imaging impareggiabile con 13,5 stop di gamma dinamica e dimensione dei pixel equivalente a 2,4 μm. L'ottica leggendaria Leica incontra l'innovazione di Insta360 per stabilire un nuovo standard di qualità d'immagine in una action cam.",
-      "DOPPIO CHIP IA: La prima action cam con un chip Pro Imaging dedicato per la riduzione del rumore e l'elaborazione delle immagini, oltre a un chip IA da 5nm per prestazioni potenti. Offre il 100% di potenza di calcolo in più rispetto a Ace Pro.",
-      "SUPERBA IN BASSA LUCE: La modalità PureVideo ridefinisce le riprese in condizioni di scarsa luminosità in una action cam, ora supportata fino a 4K 60fps, mentre la riduzione del rumore d'immagine IA garantisce dettagli nitidi in qualsiasi modalità.",
-      "NUOVA COVER ANTIVENTO PER AUDIO DI ALTO LIVELLO: L'hardware innovativo incontra algoritmi avanzati. La nuova Cover Antivento riduce al minimo il rumore del vento nei momenti più intensi, pronta a essere applicata o rimossa secondo necessità.",
-      "VIDEO ACTIVE HDR 4K 60FPS E PROFILI COLORE: L'Active HDR, ora fino in 4K 60fps, sblocca una gamma dinamica potente, migliorando luci e ombre in ogni avventura. I profili colore esclusivi Leica donano alle tue riprese un'estetica cromatica unica, aggiungendo un tocco di eleganza ai tuoi video."
-    ],
-    "priceHistory": [
-      {
-        "value": 379,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
   },
   {
     "asin": "B0CF3VVTLG",
@@ -255,6 +200,49 @@
     "priceHistory": [
       {
         "value": 349,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
+    "asin": "B0DHD6SFJB",
+    "category": "action-cam",
+    "title": "Insta360 Ace Pro 2 Nero Notte - Action cam 8K coprogettata con Leica",
+    "brand": "Insta360",
+    "price": {
+      "value": 379,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.6,
+      "count": 935,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31EXXWZaS6L._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Qualità video",
+        "Funzionalità",
+        "Controllo manuale",
+        "Estetica"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "NUOVO SENSORE 1/1.3\" E OBIETTIVO 8K LEICA SUMMARIT: Imaging impareggiabile con 13,5 stop di gamma dinamica e dimensione dei pixel equivalente a 2,4 μm. L'ottica leggendaria Leica incontra l'innovazione di Insta360 per stabilire un nuovo standard di qualità d'immagine in una action cam.",
+      "DOPPIO CHIP IA: La prima action cam con un chip Pro Imaging dedicato per la riduzione del rumore e l'elaborazione delle immagini, oltre a un chip IA da 5nm per prestazioni potenti. Offre il 100% di potenza di calcolo in più rispetto a Ace Pro.",
+      "SUPERBA IN BASSA LUCE: La modalità PureVideo ridefinisce le riprese in condizioni di scarsa luminosità in una action cam, ora supportata fino a 4K 60fps, mentre la riduzione del rumore d'immagine IA garantisce dettagli nitidi in qualsiasi modalità.",
+      "NUOVA COVER ANTIVENTO PER AUDIO DI ALTO LIVELLO: L'hardware innovativo incontra algoritmi avanzati. La nuova Cover Antivento riduce al minimo il rumore del vento nei momenti più intensi, pronta a essere applicata o rimossa secondo necessità.",
+      "VIDEO ACTIVE HDR 4K 60FPS E PROFILI COLORE: L'Active HDR, ora fino in 4K 60fps, sblocca una gamma dinamica potente, migliorando luci e ombre in ogni avventura. I profili colore esclusivi Leica donano alle tue riprese un'estetica cromatica unica, aggiungendo un tocco di eleganza ai tuoi video."
+    ],
+    "priceHistory": [
+      {
+        "value": 379,
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
@@ -334,6 +322,517 @@
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
+  },
+  {
+    "asin": "B0CXSCP4ZX",
+    "category": "action-cam",
+    "title": "Quad Lock Testa 360 - Leva corta nera, per aviazione, marina, action cam e kit di costruzione, compatibile con bracci e basi 360, QLP-360-SLBK",
+    "brand": "Quad Lock",
+    "model": "QLP-360-SLBK",
+    "image": "https://m.media-amazon.com/images/I/31NHGfp0emL._SL500_.jpg",
+    "price": {
+      "value": 27.46,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 67294,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "Veloce da installare e staccare lo smartphone per un facile accesso",
+      "Blocco brevettato a doppia fase per un supporto sicuro dello smartphone",
+      "Il capo del braccio può essere fissato a qualsiasi braccio o base Quad Lock 360 con incrementi di 10°",
+      "Installa il tuo smartphone in orientamento verticale o orizzontale",
+      "Compatibile con tutte le custodie Quad Lock e gli adattatori universali e tutti i prodotti compatibili con Quad Lock 360 (venduti separatamente)"
+    ]
+  },
+  {
+    "asin": "B0DS2B3P2B",
+    "category": "action-cam",
+    "title": "DJI Osmo Action 4 Combo Essential, action cam 4K/120fps | Sensore 1/1.3”, immagini con scarsa illuminazione, colori 10 bit e D-Log M, batteria 1770 mAh",
+    "brand": "DJI",
+    "model": "6937224107922",
+    "image": "https://m.media-amazon.com/images/I/41fH89b5SwL._SL500_.jpg",
+    "price": {
+      "value": 229,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 1208,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "Sensore da 1/1.3” e straordinarie immagini anche di notte - Un sensore più grande significa una migliore qualità per riprese in 4K perfette, indipendentemente dallo scenario. Efficace soppressione del rumore in ambienti scarsamente illuminati.",
+      "Prestazioni cromatiche a 10 bit e D-Log M - Rendono il post-editing fluido e prevengono la perdita di nitidezza e dettagli. Ciò semplifica ulteriormente la gradazione del colore e la post-produzione durante la modifica di filmati della vlog camera 4K.",
+      "Resistente al congelamento e autonomia estesa - Rendi l'utilizzo della macchina fotografica subacquea un gioco da ragazzi in ambienti estremi. Resistenza al freddo fino a -20°C. Operazioni intuitive. Registra fino a 150 minuti anche a basse temperature. 2,5 ore in molte impostazioni.",
+      "4K/120fps e FOV di 155º - Garantisce filmati sportivi ad alta risoluzione in 4K con un ampio FOV, che ti coinvolgeranno e ti permetteranno di sperimentare la prospettiva in prima persona. Dalle onde epiche alle tue abilità sullo skateboard, questa action camera offre affascinanti riprese in slow motion.",
+      "Sgancio rapido magnetico e video verticali nativi - Semplifica la modifica della posizione della tua action camera e la prospettiva di registrazione. Crea fantastici contenuti pronti per i social e filmati sportivi pronti per essere condivisi in un attimo."
+    ]
+  },
+  {
+    "asin": "B0HN4J94JV",
+    "category": "action-cam",
+    "title": "AKASO Action Cam 4K 20MP, Fotocamera Subacquea Dual Screen | Touch Screen 2\", EIS, Schermo Frontale 1,4\", WiFi, Zoom Digitale, Telecomando, Microfono Esterno, Modalità Immersione",
+    "brand": "AKASO",
+    "model": "Brave 4 Pro",
+    "image": "https://m.media-amazon.com/images/I/51FWH-we3SL._SL500_.jpg",
+    "price": {
+      "value": 119.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 218335,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "Video 4K E Foto Da 20MP – AKASO Brave 4 Pro Action Cam 4K registra video fino a 4K/30FPS e scatta foto da 20MP. La tecnologia WDR aiuta a bilanciare le aree chiare e scure, mentre lo zoom digitale consente di avvicinare i soggetti durante le riprese. Ideale per viaggi, avventure e attività all'aperto.",
+      "Doppio Schermo Con Touch Screen – Dotata di uno schermo posteriore touchscreen a colori da 2 pollici e di uno schermo frontale a colori da 1,4 pollici, questa Action Cam permette di controllare facilmente l'inquadratura, visualizzare le riprese e realizzare selfie e vlog. Ideale per chi desidera maggiore praticità durante le riprese.",
+      "Stabilizzazione EIS E Riprese Creative – La stabilizzazione elettronica EIS aiuta a ridurre le vibrazioni durante le riprese in movimento. Supporta registrazione in loop, time lapse, slow motion, fast motion e rilevamento del movimento. Le modalità fotografiche includono scatto continuo, autoscatto, time lapse e lunga esposizione.",
+      "Fotocamera Subacquea Con Modalità Immersione – La modalità immersione è pensata per le riprese sott'acqua, rendendo questa Action Cam adatta a snorkeling, vacanze al mare e attività acquatiche. Per l'utilizzo subacqueo, impiegare una custodia impermeabile compatibile e rispettarne i limiti di profondità.",
+      "Telecomando, Microfono Esterno E Funzioni Versatili – Supporta il controllo remoto e un microfono esterno compatibile per una maggiore flessibilità durante le riprese. L'attacco filettato da 1/4\" facilita il montaggio su supporti compatibili. Include modalità dash cam, registrazione in loop e funzione RTC per conservare le informazioni temporali in caso di interruzione dell'alimentazione."
+    ]
+  },
+  {
+    "asin": "B0GHNF3H69",
+    "category": "action-cam",
+    "title": "Insta360 Ace Pro 2 Pack Ultimate - Action cam impermeabile 8K progettata con Leica, sensore da 1/1,3\", doppio chip IA, alte prestazioni in scarsa luce, schermo direzionale e editing IA",
+    "brand": "Insta360",
+    "model": "AP2-2B-U-NSD",
+    "image": "https://m.media-amazon.com/images/I/41c+cxo7FPL._SL500_.jpg",
+    "price": {
+      "value": 655,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 57406,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "Tascabile: struttura compatta e resistente, pratica da portare ovunque, per fotografia di strada, viaggi e avventure quotidiane.",
+      "Facile da usare per i meno esperti: touchscreen reattivo e comandi intuitivi per inquadrare e filmare in un attimo, con impostazioni manuali disponibili per chi cerca più controllo. Perfetta sia per i principianti che per i creator esperti.",
+      "Pronta all’azione e ricarica rapida: impermeabile fino a 12 metri senza custodia e resistente a ogni avventura. La batteria supporta la ricarica rapida PD, raggiunge l’80% in soli 18 minuti*, così passi meno tempo ad aspettare e più tempo a riprendere. *Test eseguiti in laboratorio a 25 °C, con videocamera spenta e caricabatterie USB-C da 30 W certificato PPS PD3.0. I tempi di ricarica possono variare in base alle condizioni.",
+      "Robusta e pronta all’uso: design resistente e impermeabile, pensato per i viaggi e l’uso quotidiano all’aperto, capace di affrontare intemperie e azioni in movimento con affidabilità.",
+      "Immagini di vita quotidiana più belle: qualità fotografica e video più nitidi rispetto a uno smartphone comune, con il campo visivo ultragrandangolare da 157° per riprese più fluide e ampie. Con profili colore Leica, modalità Ritratto e supporto Live Photo, è più potente ma anche portatile, ti segue ovunque."
+    ]
+  },
+  {
+    "asin": "B0C7PZMGV2",
+    "category": "action-cam",
+    "title": "AKASO Brave 4 Pro Action Cam 4K 40M Fotocamera Subacquea con microSDXC 64GB | Videocamera 20MP WiFi, Grandangolare 170°, EIS, Touch Screen, Zoom 5×, 2 Batterie da 1350mAh e Kit Accessori",
+    "brand": "AKASO",
+    "model": "SYYA0013-GY-U3",
+    "image": "https://m.media-amazon.com/images/I/51Hn0ggsFdL._SL500_.jpg",
+    "price": {
+      "value": 124.79,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 49081,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "【Professionale 4K Ultra HD Action Cam】Con AKASO Brave 4 Pro fotocamera subacquea, è possibile registrare video 4K / 30fps, 2.7K / 30fps, 1080P / 60fps. Con immagini da 20 megapixel e un obiettivo super grandangolare 6G fisheye da 170°, puoi registrare e condividere il tuo mondo in una risoluzione fantastica.",
+      "【Super Stabilizzazione Dell'immagine＆ 40M Impermeabile 】 Con la stabilizzazione elettronica dell'immagine (EIS) integrata nella Brave 4 Pro Action cam waterproof, è possibile prevedere il movimento e correggere le oscillazioni della fotocamera per realizzare filmati incredibilmente fluidi. Questa fotocamera subacquea è dotata di una custodia impermeabile migliorata e può immergersi fino a 40M di profondità per catturare tutti i dettagli delle tue avventure.",
+      "【Doppio Schermo & Touch Screen】Con l'innovativo design degli schermi a doppio colore, è possibile cambiare la cornice e le viste di monitoraggio tra la parte posteriore e anteriore. In particolare, il vivido schermo frontale può soddisfare le vostre esigenze di selfies.Il touchscreen IPS da 2 pollici visualizza tutto in modo chiaro e luminoso. È possibile cambiare facilmente le impostazioni, cambiare la modalità di ripresa, visualizzare l'anteprima e riprodurre il filmato.",
+      "【Controllo Remoto Senza Fili da 2.4G】Monta il telecomando sul tuo polso e installa l'action camera sul tuo casco o in un posto dove non può essere toccata. È conveniente registrare il momento meraviglioso. La portata del telecomando è di 10 metri.Il telecomando può essere solo a prova di spruzzi e non può essere usato per le immersioni.",
+      "【Standby a Lungo Termine & Accessori Multipli】Questa fotocamera subacquea viene fornita anche con 2 batterie ricaricabili da 1350 mAh.Non preoccuparti più del tempo di registrazione di questa fotocamera sportiva. Viene fornito con una varietà di accessori gratuiti, adatti alla maggior parte delle fotocamere sportive. Può essere installato in caschi, biciclette, polsi, ecc."
+    ]
+  },
+  {
+    "asin": "B0HQC259XB",
+    "category": "action-cam",
+    "title": "4K Mini Action Cam, WiFi Body Cam Magnetica con SD Scheda 64GB, Schermo da 1,47\" POV Camera Small Wearable Videocamera per Moto, Animali, Bici, Vlogging",
+    "brand": "CAMWORLD",
+    "model": "AC27",
+    "image": "https://m.media-amazon.com/images/I/41gRECdoAoL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 190157,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "【Video 4K Ultra HD e Grandangolo da 150°】Registra le tue avventure in 4K a 30 fps grazie all'obiettivo grandangolare da 150°, ideale per riprese in prima persona (POV), viaggi, ciclismo, motociclismo e attività all'aperto. Il microfono integrato registra anche l'audio. (Nota: la fotocamera non supporta la stabilizzazione EIS né altre funzioni anti-shake.)",
+      "【Schermo HD da 1,47\" per la Riproduzione Istantanea】Visualizza i video direttamente sullo schermo integrato, senza collegare lo smartphone. Puoi controllare le riprese, rivedere i video e gestire facilmente i file anche quando sei in movimento.",
+      "【Registrazione Orizzontale e Verticale】Scegli direttamente dal menu della fotocamera il formato orizzontale 16:9 o verticale 9:16. Crea video adatti a TikTok, Instagram e YouTube. (La risoluzione 4K è disponibile solo nel formato 16:9.)",
+      "【WiFi, Controllo tramite App e Scheda da 64 GB】Collega la mini action cam al tuo smartphone iOS o Android tramite l'app Viipulse per utilizzare le funzioni di controllo remoto supportate, visualizzare le immagini in tempo reale e scaricare i video. La scheda di memoria da 64 GB inclusa ti permette di iniziare subito a registrare. Supportato anche il trasferimento USB-C OTG con dispositivi compatibili, inclusi iPhone 15 e modelli successivi, utilizzando un collegamento adeguato.",
+      "【Supporto Magnetico per Riprese a Mani Libere】Con un peso di soli 44 g, questa Small Wearable Bodycam è leggera e facile da trasportare. Il sistema magnetico e gli accessori inclusi consentono di fissarla a indumenti, borse e altre superfici compatibili. Ideale per bici, moto, viaggi e attività quotidiane. Per una tenuta ottimale, assicurati che la copertura magnetica posteriore sia fissata correttamente."
+    ]
+  },
+  {
+    "asin": "B0FX2SWXKL",
+    "category": "action-cam",
+    "title": "AKASO EK7000 Action Cam 4K 30FPS, Fotocamera Subacquea WiFi 20MP | Con EIS, Custodia Impermeabile fino a 30 m, Telecomando, Zoom 4× e Supporto per Microfono Esterno",
+    "brand": "AKASO",
+    "model": "EK7000",
+    "image": "https://m.media-amazon.com/images/I/41vR7DqPG1L._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 2188,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "Action camera 4K Ultra HD. Registra video professionali in 4K a 30 fps e video in 2,7K a 30 fps, con foto da 20 MP a una velocità di 30 fotogrammi al secondo per immagini incredibili, che è 4 volte la risoluzione delle telecamere HD tradizionali.",
+      "Telecamera sportiva con telecomando da polso wireless. Con un telecomando da polso 2,4G, puoi catturare il mondo in un modo completamente nuovo. Controlla la fotocamera, inquadra gli scatti o registra video in modo pratico. (IL TELECOMANDO NON È IMPERMEABILE)",
+      "Durata della batteria più lunga. La action camera AKASO EK7000 è dotata di 2 batterie ricaricabili da 1050 mAh. Ogni batteria può registrare fino a 90 minuti. Non preoccuparti più del tempo di registrazione per questa action camera.",
+      "Wi-Fi Integrato, Condivisione Facile – Scarica l’app AKASO GO sul tuo smartphone o tablet e collegala alla action cam per scaricare e condividere foto e video. Il segnale Wi-Fi raggiunge fino a 10 metri. Questa versione non dispone di una porta HDMI.",
+      "Fotocamera impermeabile fino a 98 piedi. La AKASO EK7000 è progettata per resistere a ambienti estremi, insieme a un resistente custodia impermeabile. Con gli accessori inclusi, trasformala per attività indoor e outdoor."
+    ]
+  },
+  {
+    "asin": "B0HJ463B77",
+    "category": "action-cam",
+    "title": "Yehtreh 2.7K Mini Body Cam,35g Magnetica Action Cam,Ink | 32GB,Leggero,10+ Accessoires,Ciondolo Magnetico,Telecamera Indossabile,cam Moto,Ciclismo,POV,Outdoor,Trekking,Vlog,Viaggio.",
+    "brand": "Yehtreh",
+    "model": "M200",
+    "image": "https://m.media-amazon.com/images/I/512cUgQJmFL._SL500_.jpg",
+    "price": {
+      "value": 49.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 2235,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "Body Cam 2.7K Ultra HD 130° Multiscenario Questa compatta telecamera indossabile offre riprese panoramiche immersive con pov camera, per ciclismo, vlog e motociclismo; funge da telecamera casco moto, action cam moto, mini action cam, leggera mini body cam, e anche telecamera moto. Supporta risoluzione regolabile, formati MP4/JPEG senza ricodifica su PC e cellulare, e condivisione social a un clic.",
+      "Piastra posteriore magnetica potente Questa body cam magnetica dispone di piastra magnetica integrata aderente saldamente su metallo o supporti magnetici per installazione rapida antiscivolo; dotata di oltre 10 supporti multifunzione, si adatta a caschi, bici e zaini. Ottima come telecamera magnetica petto, telecamera casco moto, pov camera, mini action cam, telecamera moto e action cam, consente l’uso a mano libera per registrare riprese uniche.",
+      "Batteria 3H e Memoria 32GB La mini telecamera con batteria 600mAh registra outdoor 3 ore continue; la telecamera portatile da indossare ha memoria 32GB senza schede extra per archiviare video e foto, lettore doppio incluso per trasferire file su cellulare e pc. È comoda thumb camera, ottima videocamera moto, versatile videocamera per moto, compatta telecamera per casco moto, leggera cam moto e pratica telecamera moto, adatta per corsa, sci, bici, vlog e motociclismo con riprese stabili.",
+      "Telecamera magnetica | Controllo tramite App WiFi Questa body cam si connette al cellulare per riprese remote, anteprima live e riproduzione veloce; palmare e indossabile per riprese a mani libere, si monta come telecamera casco moto e telecamera da casco moto, valida action cam moto, videocamera per bici, action cam subacquea, telecamera subacquea, file MP4/JPEG senza ricodifica per social, ideale per bici, sci.",
+      "Body cam: Cattura istanti meravigliosi con un clic, regalo perfetto Questa compatta action cam moto è adatta a chi ama registrare la vita; ideale per bici, viaggi e vlog. La pratica body cam, anche come telecamera casco moto, è un gadget fantastico per uso personale e un regalo premuroso per papà, fidanzati e amici."
+    ]
+  },
+  {
+    "asin": "B09GFBCTSP",
+    "category": "action-cam",
+    "title": "Surfola Action Cam 4K Subacquea 40M, WiFi Videocamera EIS, Fotocamera per Casco, 170° Grandangolare Time-Lapse, Mic Esterno, Telecomando2.4G, 2x1050mAh Batterie",
+    "brand": "Surfola",
+    "model": "SF230",
+    "image": "https://m.media-amazon.com/images/I/5136WQc+o2L._SL500_.jpg",
+    "price": {
+      "value": 47.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 5856,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "【Risoluzione 4K a 30 Fotogrammi al Secondo】Questa action cam supporta la risoluzione video fino a 4K a 30FPS e una risoluzione fotografica fino a 20 megapixel, permettendoti di catturare ogni momento straordinario con chiarezza, fluidità e alta qualità",
+      "【Batteria da 2x1050 mAh, Riprese Più Lunghe all'aperto】Questa action cam è dotata di due batterie da 1050 mAh, che estendono notevolmente il tempo di ripresa all'aperto. Che tu sia in escursione, in bicicletta o impegnato in sfide sportive, avrai più tempo per catturare ogni istante della tua avventura senza preoccuparti di rimanere senza batteria",
+      "【Custodia Super Impermeabile Fino a 40 M】La action cam SF230 utilizza una custodia impermeabile resistente e aggiornata per proteggere la fotocamera subacquea dall'usura e dalla polvere. L'effetto super impermeabile fino a 40 metri ti consente di affrontare senza paura le sfide della ripresa subacquea. Puoi registrare chiaramente sport acquatici come nuoto, immersioni, surf, vela, ecc., ed esplorare il meraviglioso mondo subacqueo a tuo piacimento",
+      "【Doppi Microfoni e Accessori Migliorati】 Questa action cam è dotata di un sistema a doppio microfono, che può ridurre efficacemente il rumore di fondo mentre cattura i suoni in primo piano, rendendo ogni scatto più reale e vivido. Questa action cam viene fornita con una varietà di accessori (batterie non incluse), che non solo migliorano l'applicabilità della fotocamera subacquea, ma forniscono anche più angoli di ripresa e opzioni angolari",
+      "【Connessione WiFi, Telecomando 2.4G】 Il telecomando wireless 2.4G è comodo per controllare le riprese della action cam. Quando questa action camera è abilitata WiFi, puoi connetterti e controllare la fotocamera subacquea tramite l'applicazione \"IBK CAM\" sul tuo smartphone, comoda per la condivisione su piattaforme di social media. Può essere utilizzato anche come webcam per videochiamate, apprendimento online e conferenze tramite computer"
+    ]
+  },
+  {
+    "asin": "B0DFC3ZK6Q",
+    "category": "action-cam",
+    "title": "Camlance Action Cam 4K60FPS 48MP HD con Scheda SD 64GB,40M Macchina Fotografica Subacquea,Zoom 8x Videocamera,EIS,WiFi,Telecomando,2 * 1350 mAh-POV Senza Mani per Sport Estremi(Accessori Inclusi)",
+    "brand": "Camlance",
+    "model": "Cam-A16",
+    "image": "https://m.media-amazon.com/images/I/51Kv7lMB5NL._SL500_.jpg",
+    "price": {
+      "value": 59.98,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 7772,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "Action Cam 4K con Scheda di Memoria da 64 GB: Nuova action cam subacquea 4K60FPS,videocamera subacquea HD 48MP. Questa action cam moto ha un sensore più potente. 170° Cattura i momenti più emozionanti. Abbiamo dotato questa macchina fotografica subacquea di una scheda di memoria da 64 GB per evitare di doverne acquistare un'altra.",
+      "Fotocamera Subacquea Da 40M: Questa videocamera subacquea è dotata di una custodia impermeabile professionale, che aumenta l'impermeabilità della fotocamera subacquea a 40M. La custodia impermeabile è realizzata con i più recenti materiali resistenti agli urti e alle cadute per proteggere la fotocamera da pioggia, neve e schizzi d'acqua. Ideale per il nuoto, il surf, le immersioni, lo snorkeling e altri sport acquatici.",
+      "Telecamera Sportiva 4K con Riprese Verticali: Camlance action cam stabilizzata non solo è dotata di inquadratura widescreen, ma aggiunge anche l'inquadratura verticale 4K, che consente di catturare immagini verticali per la visualizzazione a schermo intero sul cellulare semplicemente cambiando le impostazioni. Condividete le immagini su varie piattaforme di social media in qualsiasi momento.",
+      "Action Cam Stabilizzata con Zoom 8x: la macchina è dotata di uno zoom 8x che consente di ingrandire e rimpicciolire le immagini a piacimento, permettendo di zoomare e catturare immagini chiare anche a grandi distanze.",
+      "Telecamera Stabilizzata Per Casco con EIS: la protezione anti-shake EIS migliora la stabilità e la fluidità della telecamera per casco moto. Scatta ottime immagini anche quando l'utente o il soggetto si muovono velocemente."
+    ]
+  },
+  {
+    "asin": "B09HGZHXJT",
+    "category": "action-cam",
+    "title": "WOLFANG Action Cam GA100 4K 30FPS, 20MP WiFi PC Camera, Fotocamera per Casco, Subacquea 40M Impermeabile Videocamera, EIS, Telecomando2.4G, Mic Esterno,2x1050mAh Batterie e Accessori di Montaggio",
+    "brand": "WOLFANG",
+    "model": "GA100",
+    "image": "https://m.media-amazon.com/images/I/51gEV-nM7sL._SL500_.jpg",
+    "price": {
+      "value": 58.29,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 67457,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "【Video 4K a 30 fps e foto da 20 MP – Ottima resa in condizioni di luce ottimali】 La WOLFANG GA100 registra video fino a 4K a 30 fps e scatta foto da 20 MP, ideale per viaggi, ciclismo e per l'uso quotidiano all'aperto. Per una maggiore nitidezza dei dettagli e dei colori, si consiglia di utilizzare la fotocamera in pieno giorno e di mantenerla stabile; le riprese in interni o in condizioni di scarsa illuminazione potrebbero presentare più rumore e una minore definizione. La stabilizzazione elettronica dell'immagine (EIS) contribuisce a ridurre le vibrazioni quotidiane, ma non è in grado di eliminarle completamente durante movimenti rapidi o su superfici irregolari.",
+      "【Custodia impermeabile fino a 40 metri – Il corpo macchina non è impermeabile】 La custodia impermeabile inclusa consente l'utilizzo sott'acqua fino a 40 metri di profondità, se installata correttamente e bloccata in posizione. Il corpo macchina non è impermeabile e il telecomando non deve essere immerso. Prima di immergere la fotocamera in acqua, verificare che l'area di tenuta sia pulita, posizionata correttamente e priva di danni; l'audio potrebbe risultare più basso o ovattato quando la fotocamera è sigillata all'interno della custodia.",
+      "【Scheda MicroSD necessaria – Formattarla prima del primo utilizzo】 Per registrare è necessaria una scheda MicroSD, non inclusa nella confezione. Utilizzare una scheda MicroSD U3 con una capacità compresa tra 16 e 64 GB e formattarla nella fotocamera prima della prima registrazione. Se viene visualizzato il messaggio \"Inserire la scheda SD\", formattare nuovamente la scheda nella fotocamera o provare con un'altra scheda compatibile per evitare interruzioni di registrazione o file non salvati.",
+      "【Controllo tramite app Wi-Fi e condivisione istantanea】 Collega la GA100 al tuo smartphone tramite Wi-Fi per visualizzare l'anteprima in tempo reale, regolare le impostazioni della fotocamera e trasferire i video. Scarica e utilizza l'app compatibile indicata nel manuale utente incluso per la tua versione della fotocamera. Il Wi-Fi della fotocamera crea una connessione diretta con il telefono e non fornisce accesso a Internet."
+    ]
+  },
+  {
+    "asin": "B0GS536ZM5",
+    "category": "action-cam",
+    "title": "Mini Action Cam 4K HD, Pocket Body Cam con Grandangolo 130°, Vlog Bodycam | Doppio Display da 1,47\" e 0,85\", Pendente Magnetico, Multifunzione Fotocamera POV per Casco Moto, Viaggi, Ciclismo, Sport",
+    "brand": "zakotu",
+    "model": "MD10 Pro",
+    "image": "https://m.media-amazon.com/images/I/41mKngph5tL._SL500_.jpg",
+    "price": {
+      "value": 59.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 8727,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "POV 4K HD: Questa mini telecamera sportiva supporta registrazioni in HD 4K, permettendo di catturare chiaramente i dettagli delle scene dinamiche e della vita quotidiana. La progettazione POV (punto di vista personale) è particolarmente indicata per attività all’aperto come ciclismo ed escursionismo, consentendoti di registrare facilmente ciò che vedi e senti, conservando immagini autentiche e naturali.",
+      "Obiettivo Grandangolare 130° e doppio display HD: Dotata di obiettivo grandangolare da 130°, questa cam cattura facilmente una visuale più ampia e più dettagli durante ciclismo, trekking e riprese Vlog. Il doppio display anteriore e posteriore rende l’uso più pratico: lo schermo principale HD da 1,47\" consente di visualizzare in tempo reale l’inquadratura e le impostazioni, mentre lo schermo secondario HD da 0,85\" supporta i selfie, facilitando la composizione e rendendo le riprese più libere.",
+      "Obiettivo Grandangolare 130° e Doppio Display HD: Dotata di obiettivo grandangolare da 130°, questa cam cattura facilmente una visuale più ampia e più dettagli durante ciclismo, trekking e riprese Vlog. Il doppio display anteriore e posteriore rende l’uso più pratico: lo schermo principale HD da 1,47\" consente di visualizzare in tempo reale l’inquadratura e le impostazioni, mentre lo schermo secondario HD da 0,85\" supporta i selfie, facilitando la composizione e rendendo le riprese più libere.",
+      "Montabile Ovunque: Questa action camera è dotata di supporto base, cinturino in silicone e ciondolo magnetico, offrendo diversi modi per riprendere da varie angolazioni. Usa il ciondolo magnetico per registrazioni POV dal petto in modo semplice, applica il cinturino in silicone per un utilizzo sicuro a mano o su supporto, oppure posiziona la camera sul supporto base per riprese stabili da scrivania. Perfetta per ciclismo, allenamenti, viaggi, vlogging e registrazione delle avventure quotidiane.",
+      "Registrazione Durante la Ricarica: Questa camera supporta la ricarica rapida Type C, si carica completamente in appena 1.5 ora e offre 180 minuti di registrazione continua. Compatibile con power bank o caricabatterie per motociclette, consente di registrare senza interruzioni durante la ricarica. Per funzionare richiede una scheda micro SD (non inclusa). Il cavo USB C in dotazione si collega alla telecamera sportiva per esportare foto e video."
+    ]
+  },
+  {
+    "asin": "B0GFDP8M6G",
+    "category": "action-cam",
+    "title": "Camlance Mini Action Cam 4K,20 MP Portatile Body Camera,6 Assi Stabilizzata POV Camera,Macchina Fotocamera Subacquea 40M,WiFi Mini Videocamera Magnetica (64 GB e Accessori di Montaggio)",
+    "brand": "Camlance",
+    "model": "N7",
+    "image": "https://m.media-amazon.com/images/I/41+OUXI5tyL._SL500_.jpg",
+    "price": {
+      "value": 89.97,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 9839,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "📹 4K Mini Action Cam – Videocamera POV da 20 MP a mani libere: funzionamento completamente a mani libere. Cattura senza sforzo splendide immagini POV ultra grandangolari in 4K. Questa action camera compatta e portatile è dotata di funzionalità di registrazione 4K Ultra HD. Una volta montata, non richiede ulteriore attenzione, consentendoti di catturare facilmente video POV ultra grandangolari. La clip portatile offre una regolazione multiangolare per un montaggio versatile, consentendoti di cambiare senza sforzo le prospettive di registrazione.",
+      "💯 Suggerimento sulle impostazioni: quando utilizzi la fotocamera per la prima volta, configura le impostazioni nell' App. (Nota: per risparmiare la carica della batteria, il sistema è impostato per spegnersi automaticamente dopo 5 minuti di inattività. Se necessario, puoi modificare questo tempo di spegnimento automatico nelle impostazioni dell'app.)",
+      "📹 1.01 Z (28.9 g) e Mini Camera: la telecamera portatile 4K per vlogging misura solo 5,1 x 2,5 x 2,2 cm e pesa solo 28.9 g. Nonostante le sue dimensioni ridotte, vanta potenti funzionalità e offre prestazioni professionali in un corpo compatto. Portala con te ovunque e cattura ogni momento con dettagli straordinari.",
+      "📹 40M Macchina Fotocamera subacquea: custodia impermeabile fino a 40 m: cattura immagini subacquee mozzafiato in 4K. Perfetta per avventure subacquee spontanee e tutti gli sport acquatici, con comandi di facile accesso.",
+      "📹 Maggiore durata della batteria: la mini fotocamera registra per 90 minuti come fotocamera autonoma in 4K e oltre 270 minuti come fotocamera + Custodia di ricarica. La Action Cam consente di registrare durante la ricarica, soddisfacendo le tue esigenze di registrazioni lunghe senza interruzioni. La fotocamera in miniatura è dotata anche di uno stabilizzatore a 6 assi, che la rende particolarmente adatta per il motociclismo, il ciclismo e altre attività avventurose."
+    ]
+  },
+  {
+    "asin": "B0DHZNK2VN",
+    "category": "action-cam",
+    "title": "AKASO EK7000 Pro Action Cam 4K Fotocamera Subacquea con microSDXC 128GB | 20MP WiFi, Impermeabile Videocamera, EIS, Touch Screen, Angolo Variabile, 2.4G Telecomando e Kit di Accessori",
+    "brand": "AKASO",
+    "model": "SYYA0026-BK-03-U3B",
+    "image": "https://m.media-amazon.com/images/I/516osGK9E9L._SL500_.jpg",
+    "price": {
+      "value": 109.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 7434,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "【AGGIORNAMENTO DELLA SERIE AKASO EK7000】: La action cam AKASO EK7000 Pro offre video 4K/30fps, 2.7K/30fps, 1080P/60fps e foto da 20 MP, consentendo di catturare ogni momento con dettagli nitidi e chiarezza senza pari.",
+      "【DESIGN INTUITIVO DELL'UI】: il touchscreen IPS da 2 pollici mostra tutto in modo chiaro e luminoso. È possibile modificare facilmente le impostazioni, cambiare modalità di registrazione, anteprima e leggere le sequenze.",
+      "【STABILIZZAZIONE ELETTRONICA DELL'IMMAGINE】: la stabilizzazione elettronica dell'immagine (EIS) integrata fornisce video stabili e fluidi. La fotocamera sportiva AKASO EK7000 Pro offre eccellenti riprese di oggetti in rapido movimento.",
+      "【CAMERA IMPERMEABILE FINO A 40 M】: equipaggiata con il corpo impermeabile migliorato, la fotocamera subacquea AKASO EK7000 Pro può essere utilizzata fino a 40 metri di profondità nelle immersioni per catturare tutti i dettagli delle tue avventure subacquee. Ideale per sport acquatici come nuoto, surf, immersioni, snorkeling, ecc.",
+      "【ANGOLO DI VISTA REGOLABILE】 È possibile regolare l'angolo di visione della action cam EK7000 Pro di molto ampio, medio e stretto in base alle proprie esigenze. È più facile colpire qualcuno in contro-immersione. Con un angolo alto, puoi vedere di più."
+    ]
+  },
+  {
+    "asin": "B0HJ1W1XLC",
+    "category": "action-cam",
+    "title": "Frelisty Mini Body Cam Magnetica, 26g Action Cam, Telecamera Indossabile | 1\" Schermo, 16GB Scheda, POV Videocamera, Portatile, Bodycam Piccola da Indossare, Casco Moto, Sport, Vlogging,Trekking,Bici",
+    "brand": "Frelisty",
+    "model": "DM100",
+    "image": "https://m.media-amazon.com/images/I/41rsm+rDEtL._SL500_.jpg",
+    "price": {
+      "value": 37.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "salesRank": 7938,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "1080P HD e Audio Chiaro – Perfetta action camera per Ogni Situazione: Questa mini action cam registra video in Full HD 1080P con audio integrato nitido, ideale come body cam per documentare ciclismo, moto, escursioni o come telecamera per cani e animali domestici. La mini telecamera cattura ogni dettaglio anche in condizioni di scarsa luce, risultando perfetta anche come telecamera di sicurezza personale o bodycam polizia professionale per uso quotidiano",
+      "Fissaggio Magnetico e Clip a 180° – Montaggio Ovunque: Grazie al sistema magnetico e alla clip orientabile a 360°, questa telecamera portatile si aggancia in un istante a caschi, indumenti, visiere, collari per animali o qualsiasi superficie metallica. Usala come action cam moto, telecamera casco moto, telecamera per bici o POV camera per riprese a mani libere – la libertà di montaggio è totale",
+      "120~180 Minuti di Autonomia – Batteria a Lunga Durata: Nonostante le dimensioni compatte, questa mini body cam e telecamera per moto offre fino a 180 minuti di registrazione continua grazie al basso consumo energetico. La batteria di lunga durata la rende ideale per lunghe sessioni di dash cam moto, vlogging, trekking, sport estremi o come telecamera da esterno per la sorveglianza domestica. Supporta la ricarica durante l'uso",
+      "16GB di Memoria Inclusa – Espandibile fino a 128GB: La scheda microSD da 16GB preinstallata permette di iniziare a registrare subito, senza acquisti aggiuntivi. Con supporto fino a 128GB, puoi archiviare ore di video in loop recording senza preoccuparti dello spazio. Ideale come mini telecamera spia o bodycam per forze dell'ordine che necessitano di memoria esterna affidabile e capiente",
+      "Design Ultra Leggero (26g) – Portatile e Discreto telecamera moto: Con un peso di soli 26g e dimensioni da pollice, questa microcamera è talmente piccola e leggera da poter essere portata ovunque: in tasca, sullo zaino, o attaccata al collare del tuo animale. La finitura opaca anti-impronte mantiene l’aspetto sempre pulito. Perfetta come regalo di Natale tecnologico per chi ama viaggiare, fare sport o tenere d’occhio la propria casa con una telecamera nascosta discreta ed efficace"
+    ]
+  },
+  {
+    "asin": "B0FM3X3DW5",
+    "category": "action-cam",
+    "title": "DJI Osmo Action 6 Combo Standard, action cam 8K per l'uso quotidiano | Sensore quadrato da 1/1,1″, apertura variabile da f/2,0 a f/4,0, design resistente al freddo, 4 h di autonomia della batteria",
+    "brand": "DJI",
+    "model": "6937224126060",
+    "image": "https://m.media-amazon.com/images/I/417fxVdagJL._SL500_.jpg",
+    "price": {
+      "value": 421.72,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 18,
+      "salesRank": 3199,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "Cattura ogni scena, di giorno o di notte - L'apertura variabile f/2,0 [1] –f/4,0 si adatta a riprese 4K cristalline in qualsiasi condizione di luce. Ottima per vlog dinamici, sport e scatti creativi con la tua action camera.",
+      "Azione dettagliata in ogni fotogramma - Il nuovissimo sensore quadrato da 1/1,1″ migliora la qualità dell'immagine di questa fotocamera sportiva, offrendo colori vivaci e video fino a 8K [23] per vlogging o avventure subacquee.",
+      "Potenza affidabile in qualsiasi condizione atmosferica - Riprendi fino a 4 ore in condizioni normali, con un design resistente al freddo che continua a funzionare quando le temperature scendono. Una fotocamera 4K costruita per creator e appassionati di sport.",
+      "Audio di livello professionale reso semplice - Si connette a due trasmettitori microfonici DJI [5] per un audio doppio di alta qualità senza ricevitore. Una action camera ideale per sport, vlogging e creazione di contenuti.",
+      "Continua a filmare, non perderti mai un momento - Con 50 GB di archiviazione integrata, riprendi più a lungo senza cambiare schede. La tua fotocamera d'azione 4K è sempre pronta per vlogging, sport o riprese subacquee."
+    ]
+  },
+  {
+    "asin": "B0FNR7PN58",
+    "category": "action-cam",
+    "title": "TIMNUT Action Cam 4K 60FPS Touchscreen, Fotocamera Subacquea 40M WiFi 48MP EIS Stabilizzata, Telecamera Sportiva con Zoom 8X, Telecomando 2.4G, 2 Batterie per Moto Ciclismo",
+    "brand": "TIMNUT",
+    "model": "T-16-PRO",
+    "image": "https://m.media-amazon.com/images/I/512WiW-+leL._SL500_.jpg",
+    "price": {
+      "value": 60.79,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 19,
+      "salesRank": 10342,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "Action Cam 4K 60FPS Touchscreen: Il nuovo modello TIMNUT con touchscreen IPS da 2 pollici aggiornato per un funzionamento più fluido e intuitivo. Registra video 4K a 60fps con foto 48MP e zoom digitale 8X. Lo schermo luminoso ti permette di navigare impostazioni e visualizzare anteprime con facilità. Perfetta per moto, ciclismo e avventure outdoor.",
+      "EIS Stabilizzazione Elettronica: La tecnologia EIS a 6 assi (Gyro) garantisce scatti e video stabili e senza interruzioni. Cattura i momenti importanti con nitidezza cristallina anche durante sport estremi, moto fuoristrada e ciclismo su terreni accidentati. I tuoi video saranno fluidi e professionali in ogni situazione.",
+      "Fotocamera Subacquea 40M: La videocamera subacquea include custodia impermeabile per immersioni fino a 40 metri. Ideale per immersione subacquea, surf, nuoto e tutti gli sport acquatici. Registra le tue avventure sott'acqua in qualità 4K Ultra HD con colori vividi e dettagli nitidi.",
+      "Telecomando 2.4G + Touchscreen: Controlla la fotocamera sportiva comodamente con il telecomando wireless 2.4G per scattare foto e registrare video a distanza. Lo schermo touchscreen IPS da 2 pollici ti permette di navigare menù, cambiare impostazioni e revisionare i filmati in qualsiasi momento, senza bisogno di collegarsi al telefono.",
+      "WiFi + Accessori Completi: Connetti la action cam all'app WiFi (FUN DV) per trasferire foto e video sul telefono e condividerli sui social. Include registrazione loop, slow motion, modalità guida, time-lapse e foto a raffica. La confezione include 2 batterie 1350mAh, caricabatterie, custodia impermeabile, accessori per casco da moto, supporto per bici e telecomando wireless."
+    ]
+  },
+  {
+    "asin": "B0D6V43KDF",
+    "category": "action-cam",
+    "title": "Camlance Action Cam 4K a Doppio Schermo, 48MP WIFI Videocmera con Scheda SD da 64GB,131ft Fotocamera Subacquea, 170° Telecamera Moto con Telecomando, Microfono, 2 Batterie,Accessori Multifunzione.",
+    "brand": "Camlance",
+    "model": "Cam-26-64G",
+    "image": "https://m.media-amazon.com/images/I/51mphyp0E1L._SL500_.jpg",
+    "price": {
+      "value": 75.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:43:54.862Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 20,
+      "salesRank": 13398,
+      "checkedAt": "2026-12-30T11:43:54.862Z"
+    },
+    "features": [
+      "📸Action cam 4K a Doppio Schermo : Camlance action cam è aggiornato a doppio schermo anteriore e posteriore, lo schermo posteriore è aggiornato a 2,0 pollici HD touch screen sensibile, più conveniente per controllare la fotocamera. Lo schermo anteriore è uno schermo HD da 1,3 pollici, un interruttore a chiave, per registrare la bella vita in qualsiasi momento.",
+      "🚴action cam moto 4K con Scheda SD da 64GB: videocamera 4K 60fps e foto HD da 48MP. Questa action cam ha prestazioni del sensore più elevate. 170° Cattura i momenti più emozionanti. Abbiamo dotato questa action cam di una scheda di memoria da 64 GB, in modo da non doverne acquistare un'altra.",
+      "🤽Fotocamera Subacquea Impermeabile a 40M: Videocamera subacquea è dotata di una custodia impermeabile che aumenta il livello di impermeabilità a 40 metri. L'alloggiamento impermeabile è realizzato con materiali di ultima generazione, a prova di urti e cadute, per proteggere la fotocamera da pioggia, neve e spruzzi d'acqua. Ideale per il nuoto, il surf, le immersioni, lo snorkeling e altri video acquatici.",
+      "🎥Telecamera Subacquea 4K con riprese verticali: Camlance Fotocamera subacquea non solo è dotata di inquadratura widescreen, ma aggiunge anche l'inquadratura verticale 4K, che consente di catturare immagini verticali per la visualizzazione a schermo intero sul cellulare semplicemente cambiando le impostazioni. Condividete le immagini su varie piattaforme di social media in qualsiasi momento.",
+      "🎥action cam con Anti-shake (EIS): l'anti-shake EIS migliora la stabilità e la fluidità di una fotocamera subacquea. Scatta ottime foto anche quando l'utente o il soggetto si muovono velocemente."
+    ]
+  },
+  {
+    "asin": "B0DZCBYCNY",
+    "category": "action-cam",
+    "title": "Insta360 X5 - Videocamera 8K 360, sensori da 1/1.28\"",
+    "brand": "Insta360",
+    "image": "https://m.media-amazon.com/images/I/61m2oUob8NL._AC_SL500_.jpg",
+    "rating": {
+      "average": 4.7,
+      "count": 2568,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Qualità video",
+        "Funzionalità",
+        "Durata batteria",
+        "Estetica"
+      ],
+      "mixed": [
+        "Rapporto qualità-prezzo"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    }
   },
   {
     "asin": "B0B9D6FD9R",

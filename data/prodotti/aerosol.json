@@ -2,13 +2,13 @@
   {
     "asin": "B009USP3Q4",
     "category": "aerosol",
-    "title": "Air Liquide Healthcare, NEBULA, Sistema Completo per Aeros",
-    "brand": "Air Liquide",
+    "title": "Air Liquide Healthcare, NEBULA, Sistema Completo per Aerosolterapia | per Adulti e Bambini, Dotato di Rinowash, Nebula Spacer e Maschera Pediatrica, Ideale per tutta la Famiglia, Terapia Completa",
+    "brand": "Air Liquide Healthcare",
     "image": "https://m.media-amazon.com/images/I/41uqiXj8KXL._SL500_.jpg",
     "price": {
       "value": 103.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
       "source": "api"
     },
     "rating": {
@@ -40,7 +40,14 @@
         "value": 103.5,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "401123",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 2823,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    }
   },
   {
     "asin": "B008KWOABK",
@@ -85,39 +92,6 @@
         "value": 55.57,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B006PMXGFS",
-    "category": "aerosol",
-    "title": "Laica NE2003 Aerosol a Pistone, Adatto ad Ogni Medicinale",
-    "brand": "Laica",
-    "image": "https://m.media-amazon.com/images/I/41V8vI2zT2L._SL500_.jpg",
-    "rating": {
-      "average": 4.6,
-      "count": 7698,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "opinions": {
-      "positive": [
-        "Funzionalità",
-        "Rapporto qualità-prezzo",
-        "Facilità d'uso",
-        "Dimensioni"
-      ],
-      "mixed": [
-        "Rumorosità"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Adatto per il trattamento di disturbi polmonari, tracheiti, bronchiti, sinusiti, allergie e raffreddori. Il funzionamento a pistone permette una nebulizzazione ultrarapida e finissima con la maggior parte dei farmaci, anche quelli oleosi come cortisonici, oli essenziali, sospensioni",
-      "Utilizzabile con tutti i medicinali",
-      "Accessori inclusi : 1 nebulizzatore, 1 maschera adulto, 1 maschera pediatrica, 1 forcella nasale, 1 ampolla, 1 tubo aria, 1 boccaglio, 2 filtri, 1 manuale istruzioni",
-      "Caratteristiche tecniche : compressore a pistone. Alimentazione a rete elettrica 230 V - 50 Hz - 150 VA. Nebulizzazione: 0,35 ml/min",
-      "Pressione d’esercizio: circa 0,6 bar. Capacità ampolla: min. 2 ml, max 12 ml. Peso: 1,2 kg. Dimensioni: 20 x 16 x 11,8 cm. Rumorosità a 1 metro: 58 dB"
     ]
   },
   {
@@ -168,13 +142,13 @@
   {
     "asin": "B08N7KJVDS",
     "category": "aerosol",
-    "title": "LAICA NE2014 Nebulizzatore per Aerosolterapia - A Pistone",
+    "title": "LAICA NE2014 Nebulizzatore per Aerosolterapia - A Pistone, con Filtri | Maschere adulto e bambino, ampolla con flusso regolabile, forcella nasale, nebulizza tutti i medicinali per aerosolterapia",
     "brand": "Laica",
     "image": "https://m.media-amazon.com/images/I/41W7gHYjPmL._SL500_.jpg",
     "price": {
       "value": 41.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
       "source": "api"
     },
     "rating": {
@@ -209,18 +183,25 @@
         "value": 41.93,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "NE2014",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 1141,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    }
   },
   {
     "asin": "B093HWGFYT",
     "category": "aerosol",
-    "title": "OMRON X105 Advanced aerosol a compressore all-in-one adult",
+    "title": "OMRON X105 Advanced aerosol a compressore all-in-one adulti/bambini | Aerosol efficace progettato per trattare condizioni respiratorie acute e croniche a casa",
     "brand": "OMRON",
     "image": "https://m.media-amazon.com/images/I/31PpBVa4h8L._SL500_.jpg",
     "price": {
       "value": 92.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
       "source": "api"
     },
     "rating": {
@@ -252,18 +233,25 @@
         "value": 92.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "NE-C105-EO",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 12573,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    }
   },
   {
     "asin": "B00BLISKZW",
     "category": "aerosol",
-    "title": "Beurer IH 21 Aerosol Ad Aria Compressa Con Accessori Compl",
+    "title": "Beurer IH 21 Aerosol Ad Aria Compressa Con Accessori Completi, Nebulizzazione di Farmaci Liquidi per raffreddore, asma e malattie respiratorie, Capacità di nebulizzazione (> 0,20 ml/min)",
     "brand": "Beurer",
     "image": "https://m.media-amazon.com/images/I/31ThscA3WGL._SL500_.jpg",
     "price": {
       "value": 35.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
       "source": "api"
     },
     "rating": {
@@ -294,7 +282,14 @@
         "value": 35.49,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "601.04",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 2653,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    }
   },
   {
     "asin": "B00THNHNE2",
@@ -390,13 +385,13 @@
   {
     "asin": "B008LVM57Q",
     "category": "aerosol",
-    "title": "Air Liquide Healthcare, BIMBONEB, Apparecchio per Aerosolt",
-    "brand": "Air Liquide",
+    "title": "Air Liquide Healthcare, BIMBONEB, Apparecchio per Aerosolterapia Bambini | Dotato di Rinowash e Perfecta, Aerosol per la Terapia Inalatoria, Trattamento Sicuro, Veloce ed Efficace",
+    "brand": "Air Liquide Healthcare",
     "image": "https://m.media-amazon.com/images/I/31sPhlkZdJL._SL500_.jpg",
     "price": {
       "value": 89.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
       "source": "api"
     },
     "rating": {
@@ -430,6 +425,312 @@
         "value": 89.66,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ],
+    "model": "400150",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 12789,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    }
+  },
+  {
+    "asin": "B0HTJHNGPT",
+    "category": "aerosol",
+    "title": "Aerosol Portatile Silenzioso per Adulti e Bambini, Batteria a lunga durata, 3 livelli, display LED, 2 mascherine + boccaglio, per uso domestico e viaggio (Bianco Neve)",
+    "brand": "AOOZTO",
+    "model": "ZS103",
+    "image": "https://m.media-amazon.com/images/I/41+YsOPu5AL._SL500_.jpg",
+    "price": {
+      "value": 25.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 7904,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    },
+    "features": [
+      "Aerosol Tre dispositivi di spruzzo regolabili dotati di schermo digitale a LED nero con cronometro separato: Gear 1 produce uno spruzzo continuo intenso con un conto alla rovescia automatico di 10 minuti sullo schermo, su misura per l'uso quotidiano degli adulti; Il Gear 2 offre un morbido e stabile spray continuo con un conto alla rovescia di 20 minuti ed è ideale per i bambini; Con la modalità spray intermittente e il conto alla rovescia di 5 minuti, Gear 3 è adatto agli utenti di tutte le età per ridurre efficacemente il consumo di liquidi.",
+      "Aerosol Portatile Silenzioso Mini corpo leggero, multi-scene in qualsiasi momento: il corpo è piccolo e leggero, non occupa spazio nella borsa da zaino. Con 2 batterie al litio ricaricabili di grande capacità, si può liberare dai vincoli del cavo di alimentazione fisso, la casa quotidiana, gli spazi di ufficio, i viaggi a lunga distanza sono applicabili, sempre e ovunque per mantenere l'uso quotidiano.",
+      "Aerosol Suono ultrabasso inferiore a 30 dB, facile da pulire, manutenzione quotidiana senza carico: il rumore dell'intera macchina è basso fino a 30 dB, il suono di funzionamento è dolce e silenzioso, l'uso durante l'ufficio di casa e il sonno notturno dei bambini non interferisce, in qualsiasi momento e in qualsiasi luogo. Premere 3 secondi per attivare la modalità di pulizia automatica del chip atomizzato, tutti i componenti possono essere rimossi e il risciacquo è facile e comodo.",
+      "Aerosol Portatile Silenzioso Supporto del lavoro continuo durante la ricarica: dotato di 2 batterie al litio ricaricabili, 800 mA ciascuna, grande capacità; Due batterie di grande capacità con un'interfaccia di ricarica Type-C estremamente versatile per ricaricare i ricaricatori, i computer e gli adattatori a parete. Ma il computer può alimentare l'atomizzatore solo per un breve periodo e richiede anche 3-4 ore di ricarica con la testa di ricarica adatta per ottenere l'effetto di ricarica ottimale.",
+      "Aerosol L'imballaggio include il pacchetto completo di accessori: 1 maschera grande, 1 maschera piccola, 1 aspiratore universale, 800 mA*2 batterie al litio ricaricabili, un cavo di ricarica originale Type-C, 1 scatola a colori e un manuale utente dettagliato. I diversi accessori soddisfano le diverse preferenze di tutti i membri della famiglia e sono adatti per adulti e bambini, senza l'acquisto di pezzi di ricambio aggiuntivi, risparmiando spese e tempi di acquisto aggiuntivi."
+    ]
+  },
+  {
+    "asin": "B0H33D9BGM",
+    "category": "aerosol",
+    "title": "Aerosol portatile silenzioso ricaricabile USB-C adulti-bambini Verde | 3 flussi regolabili, autopulizia, display digitale, filtro 4.2µm, stop auto, 10ml – silenzioso e potente per famiglia",
+    "brand": "BioAura",
+    "model": "MESH-S600C",
+    "image": "https://m.media-amazon.com/images/I/41x+e3VSTVL._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 39048,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    },
+    "features": [
+      "【LEGGERO (85 G) CON SPEGNIMENTO AUTOMATICO】Dimensioni 43×61×121 mm, peso 85 g, entra in qualsiasi borsa. Il chip intelligente interrompe il funzionamento dopo l’uso, previene il surriscaldamento e garantisce massima sicurezza per grandi e piccini."
+    ]
+  },
+  {
+    "asin": "B00HUUAM24",
+    "category": "aerosol",
+    "title": "Flaem, Delphinus, Aerosol Silenzioso per Adulti e Bambini Certificato | per le Basse Vie Respiratorie, con Filtro dell'Aria Professionale, Mascherine Soft-Touch, Maniglia Integrata, Made in Italy",
+    "brand": "Flaem",
+    "model": "DF30P00",
+    "image": "https://m.media-amazon.com/images/I/31n8bIaN8rL._SL500_.jpg",
+    "price": {
+      "value": 60,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 17255,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    },
+    "features": [
+      "AEROSOL SILENZIOSO: Questa macchina aerosol dal design classico è ideale per terapie frequenti. È compatibile con doccia nasale accessorio Rhino Clear",
+      "EFFICIENTE E SILENZIOSO: Grazie all'ampolla RF7 Plus a due velocità con sistema valvolare, questo aerosol è veloce e silenzioso. Il filtraggio dell’aria è ottenuto con un filtro professionale ad alta efficienza",
+      "COMODO E IGIENICO: Delphinus è munito di maniglia per gli spostamenti e di vano con coperchio per gli accessori, igienicamente separato dal vano del cavo che si trova sul retro",
+      "LA CONFEZIONE INCLUDE: 1 ampolla RF7 Dual Speed Plus e 2 mascherine Soft-Touch adulto e pediatriche, prive di ftalati e BPA, caratterizzate da un bordo morbido, per un maggiore comfort.",
+      "MADE IN ITALY: I sistemi di nebulizzazione Flaem sono progettati e realizzati in Italia, attraverso un processo integrato interno e verticale che garantisce un alto livello di integrità e prestazioni di ogni prodotto Flaem"
+    ]
+  },
+  {
+    "asin": "B0DG2DGY93",
+    "category": "aerosol",
+    "title": "Pic Solution AirCube2 Aerosol a Pistone Silezioso, per Trattamento di Aerosol Terapia, Completo di Accessori, Bianco",
+    "brand": "Pic Solution",
+    "model": "58038220000100",
+    "image": "https://m.media-amazon.com/images/I/31+aSaR5dPL._SL500_.jpg",
+    "price": {
+      "value": 43.72,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 102,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    },
+    "features": [
+      "Dispositivo per aerosol terapia",
+      "Veloce, compatto ed ottimo per tutta la famiglia",
+      "Dotato di ampolla che garantisce la rapidità e l’efficacia della terapia",
+      "Accessori inclusi: ampolla nebulizzatrice, maschera adulti, maschera pediatrica, tubo di raccordo, boccaglio, forcella nasale, filtri aria",
+      "Con porta ampolla integrato e maniglia"
+    ]
+  },
+  {
+    "asin": "B0D1VFH131",
+    "category": "aerosol",
+    "title": "Aerosol Portatile Silenzioso, Macchina Aerosol per Adulti e Bambini, Ricaricabile Aerosol Portatile con 2 Maschere e Boccaglio, 2 Modalità Regolabili, Apparecchio Aerosol per Viaggi e Uso Domestico",
+    "brand": "AU YAT",
+    "model": "JM-06801B",
+    "image": "https://m.media-amazon.com/images/I/41EyeJfMxeL._SL500_.jpg",
+    "price": {
+      "value": 31.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 45,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    },
+    "features": [
+      "Funzionamento Silenzioso: Una delle caratteristiche eccezionali del nostro aerosol è il suo funzionamento silenzioso. A differenza di altre macchine, il nostro aerosol portatile silenzioso per adulti e bambini funziona in modo silenzioso, permettendoti di continuare con le tue attività quotidiane o addirittura di usarlo mentre stai lavorando, guardando la TV, dormendo e così via senza alcun disturbo, il che consente un'esperienza più confortevole e priva di stress durante i atomizzazione.",
+      "Design Portatile: Il nostro aerosol portatile pesa solo 86g e misura 3 x 4 x 11 cm, il suo design leggero e compatto lo rende perfetto per l'uso domestico e in viaggio, consentendoti di mantenere la tua routine di atomizzazione ovunque tu vada",
+      "Ricarica USB-C: Un'altra caratteristica fantastica del nostro nebulizzatore è il suo design con ricarica USB-C. Dispone di una batteria ricaricabile integrata che può essere comodamente ricaricata in qualsiasi momento utilizzando il cavo USB fornito. Niente più preoccupazioni di dover sostituire batterie usa e getta o di cercare una presa di corrente durante i viaggi. In movimento, puoi persino ricaricarlo in auto e averlo sempre pronto all'uso quando necessario.",
+      "Facile da Pulire: Anche la pulizia e la manutenzione sono semplicissime con il apparecchio aerosol AU YAT. Il nostro aerosol ultrasouni non ha fastidiose tubature che ti consentono di pulirlo facilmente. I componenti smontabili (maschera, boccaglio e tazza) rendono facile smontare e pulire accuratamente dopo ogni uso, garantendo prestazioni ottimali e igiene.",
+      "Suggerimenti utili: Dopo ogni uso del macchina aerosol, ti consigliamo di pulirlo e pulire i suoi accessori in modo tempestivo."
+    ]
+  },
+  {
+    "asin": "B015YP77V0",
+    "category": "aerosol",
+    "title": "Beurer IH 18 Aerosol ad aria compressa con compressore CC per inalazione e trattamento delle vie respiratorie superiori e inferiori, per adulti e bambini, bianco, set accessori completi da 8 pezzi",
+    "brand": "Beurer",
+    "model": "IH 18",
+    "image": "https://m.media-amazon.com/images/I/41nVfTv+gzL._SL500_.jpg",
+    "price": {
+      "value": 33.49,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 501,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    },
+    "features": [
+      "TORNA A RESPIRARE LIBERAMENTE: l'aerosol Beurer IH 18 è adatto per il trattamento delle vie respiratorie superiori e inferiori e per l'uso in caso di raffreddore, asma o altri disturbi respiratori",
+      "RAPIDO: grazie all'elevata potenza di nebulizzazione di circa 0,4 ml/min, il tempo di inalazione dell'aerosol Beurer IH 18 è breve, quindi in particolare i bambini o le persone malate non devono stare seduti fermi per un tempo troppo lungo. Tempo di inalazione breve e pressione di esercizio di circa 0.8 - 1.45 bar",
+      "EFFICACE: i sintomi più comuni del raffreddore sono naso chiuso e che cola. L'inalazione con aerosol previene i sintomi da raffreddore, purifica le vie respiratorie e può favorire la guarigione",
+      "TECNOLOGIA AD ARIA COMPRESSA: l'aerosol disinfettabile e riutilizzabile funziona nebulizzando i farmaci liquidi, consentendo alle particelle più piccole di penetrare in profondità nelle vie respiratorie",
+      "COMPLETO: il dispositivo per l'inalazione IH 18 di Beurer è completato da un'ampia gamma di accessori: nebulizzatore, boccaglio, maschera per adulti, maschera per bambini, tubo per aria compressa e filtro"
+    ]
+  },
+  {
+    "asin": "B0BVFX88CZ",
+    "category": "aerosol",
+    "title": "Meowyn Aerosol Portatile, USB-C Ricaricabile Ultrasuoni Macchina Aerosol per Adulti e Bambini, Silenzioso, Meno residui, Atomizzazione Efficiente Aerosol per uso domestico e in viaggio",
+    "brand": "Meowyn",
+    "model": "YS35",
+    "image": "https://m.media-amazon.com/images/I/41VsYAQKNDL._SL500_.jpg",
+    "price": {
+      "value": 36.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 158,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    },
+    "features": [
+      "[Ricarica USB-C comoda]: Il dispositivo aerosol è dotato di una batteria ricaricabile integrata (non sostituibile) e può essere utilizzato o ricaricato tramite il cavo USB in dotazione con alimentazione 5V/2A. Una volta caricato, l’aerosol può essere utilizzato comodamente ovunque: a letto, davanti al computer o durante i viaggi, senza bisogno di essere sempre collegato a una presa di corrente.",
+      "[Aerosol a ultrasuoni efficiente]: Questo aerosol portatile utilizza la tecnologia a ultrasuoni per generare una nebulizzazione fine e uniforme, offrendo un’esperienza d’uso confortevole. Il design ottimizzato dell’aerosol aiuta a ridurre i residui di liquido e gli sprechi. Il dispositivo è facile da pulire e pronto per un utilizzo successivo.",
+      "[Aerosol portatile e facile da usare]: Compatto e leggero, questo aerosol è ideale da portare sempre con sé. Può essere facilmente inserito in tasca o in borsa, permettendo un utilizzo pratico in qualsiasi momento. Il funzionamento con un solo pulsante rende l’aerosol semplice e intuitivo, adatto anche ai bambini sotto supervisione.",
+      "[Aerosol silenzioso]: Questo aerosol a ultrasuoni offre un funzionamento silenzioso e confortevole, riducendo al minimo il rumore durante l’utilizzo. Perfetto per l’uso quotidiano senza disturbare il lavoro, il riposo o il sonno dei bambini.",
+      "[Aerosol per tutta la famiglia]: L’aerosol è adatto per adulti e bambini ed è fornito con accessori diversi per adattarsi alle varie esigenze: una mascherina per adulti, una per bambini e un boccaglio, per un utilizzo pratico e versatile."
+    ]
+  },
+  {
+    "asin": "B0GXHG1JTH",
+    "category": "aerosol",
+    "title": "NebuLiva Aerosol Portatile Silenzioso per Adulti e Bambini | Display digitale intelligente, Funzione autopulente, Ricaricabile, Include 2 mascherine e 1 boccaglio",
+    "brand": "NebuLiva",
+    "model": "JM-06801",
+    "image": "https://m.media-amazon.com/images/I/41Xqz1blc6L._SL500_.jpg",
+    "price": {
+      "value": 29.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 189,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    },
+    "features": [
+      "【3,5 μm Nebbia Ultra Fina per un Sollievo Profondo】Questo aerosol per adulti e bambini utilizza una tecnologia avanzata a maglia per produrre particelle di nebbia fini fino a 3,5 μm che raggiungono in profondità le vie respiratorie. Tre modalità intelligenti — Delicata, Potente e Autopulente — soddisfano le esigenze quotidiane di cura di tutta la famiglia.",
+      "【Display Intelligente e Spegnimento Automatico】Il display LED ad alta definizione mostra lo stato di funzionamento in tempo reale a colpo d'occhio. Un sensore intelligente integrato spegne automaticamente l'aerosol quando rileva che il liquido è esaurito, evitando il surriscaldamento a secco per un utilizzo più sicuro.",
+      "【Funzionamento Silenzioso e Pulizia Semplice】Il rumore di funzionamento è inferiore a 25dB, più silenzioso di un sussurro, ideale per l'uso notturno o durante il lavoro. La funzione di autopulizia con un solo tocco mantiene igienico questo aerosol portatile e ne prolunga facilmente la durata.",
+      "【Lunga Durata della Batteria e Ricarica Rapida】Questo aerosol portatile silenzioso pesa solo 100 grammi, leggero e facile da trasportare. Una ricarica completa richiede solo 2 ore e offre 120 minuti di utilizzo continuo, con un'autonomia in standby fino a 30 giorni. Perfetto per la cura quotidiana o da portare in viaggio.",
+      "【Kit Completo, Pronto all'Uso】Il kit include mascherina per adulti, mascherina per bambini, boccaglio, borsa da viaggio, cavo di ricarica USB-C e manuale di istruzioni. Sia per aerosol adulti che per aerosol bambini, basta aprire la confezione e iniziare a usarlo, senza bisogno di acquisti aggiuntivi."
+    ]
+  },
+  {
+    "asin": "B01KWTC5YW",
+    "category": "aerosol",
+    "title": "Beurer IH 26 Aerosol ad Aria Compressa Con Doccia Nasale E Accessori Completi Inclusi, Bianco/Blu, ‎16.6 x 14.8 x 14.1 cm, Tempo di inalazione breve e pressione di esercizio di 0.8 - 1.45 bar",
+    "brand": "Beurer",
+    "model": "IH 26",
+    "image": "https://m.media-amazon.com/images/I/41NeGCSx+iL._SL500_.jpg",
+    "price": {
+      "value": 49.29,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 860,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    },
+    "features": [
+      "NEBULIZZAZIONE RAPIDA ED EFFICACE: Tecnologia ad aria compressa con elevata percentuale di particelle respirabili per arrivare in profondità nelle vie respiratorie",
+      "TEMPI DI INALAZIONE RIDOTTI: Pressione di esercizio 0.8–1.45 bar e potenza costante per un’erogazione stabile e veloce",
+      "COMPLETO DI ACCESSORI: Mascherina adulto e bambino, boccaglio, erogatore nasale, doccia nasale, tubo extra lungo, 10 filtri e custodia per la conservazione",
+      "UTILIZZO FACILE E IGIENICO: Controllo monotasto, LED di stato e componenti rimovibili che possono essere lavati e disinfettati",
+      "ADATTO A TUTTA LA FAMIGLIA: Indicato per raffreddore, asma e disturbi delle vie respiratorie superiori e inferiori, compatibile con tutti i farmaci idonei per aerosol"
+    ]
+  },
+  {
+    "asin": "B0HMQVZ6JN",
+    "category": "aerosol",
+    "title": "XYRON Aerosol Portatile Silenzioso, Macchina Aerosol per Adulti e Bambini | Apparecchio Aerosol Bimbi Neonato Inalatore Nebulizzatore con Display Digitale, 2 Maschere e Boccaglio, Compatto e Leggero",
+    "brand": "XYRON",
+    "model": "JM810",
+    "image": "https://m.media-amazon.com/images/I/41vq8JtUYJL._SL500_.jpg",
+    "price": {
+      "value": 29.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:57:30.258Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 418,
+      "checkedAt": "2026-12-30T11:57:30.258Z"
+    },
+    "features": [
+      "NEBULIZZAZIONE MESH E AZIONE IN PROFONDITÀ: Questo aerosol portatile silenzioso utilizza un'avanzata tecnologia a rete vibrante (Mesh) per generare particelle di aerosol ultrafini (MMAD ≤3 μm), consentendo al farmaco di raggiungere le zone più profonde dei polmoni. Con un tasso di assorbimento del farmaco superiore al 95%, questo apparecchio per aerosolterapia aiuta ad alleviare rapidamente tosse, asma, allergie e altri sintomi respiratori. Offre un'erogazione del farmaco più efficiente e un sollievo più rapido dai disturbi respiratori.",
+      "2 MODALITÀ DI NEBULIZZAZIONE PER TUTTA LA FAMIGLIA: Progettato per soddisfare le esigenze di persone di diverse età, questo aereosol adulto offre due modalità di nebulizzazione regolabili. La modalità ad alta intensità (0,25 ml/min) garantisce una nebulizzazione più rapida, mentre la modalità delicata (0,15 ml/min) produce un flusso di aerosol più leggero e delicato, ideale per bambini e persone sensibili. La funzione di autopulizia favorisce un utilizzo igienico a ogni applicazione e offre una nebulizzazione pratica e affidabile per tutta la famiglia.",
+      "MASCHERE IN SILICONE SENZA BPA PER TUTTA LA FAMIGLIA: Questo aerosol bambini include due maschere per aerosolterapia di diverse dimensioni, realizzate in silicone per uso alimentare e privo di BPA, oltre a un boccaglio per rispondere a diverse esigenze di inalazione. Il silicone morbido, delicato sulla pelle e inodore si adatta delicatamente ai contorni del viso, offrendo una vestibilità confortevole. Questo pratico set completo di accessori rende l'aerosolterapia a casa più semplice e comoda per tutta la famiglia.",
+      "FUNZIONAMENTO ULTRA SILENZIOSO SOTTO I 25 dB: Grazie a un avanzato chip intelligente basato su AI, questo aereosol silenzioso bimbi funziona con un livello di rumorosità inferiore a 25 dB, offrendo un'esperienza di aerosolterapia silenziosa e confortevole, senza rumori fastidiosi. Ideale per le serate tranquille, la routine prima di dormire e i momenti di relax a casa. Il funzionamento a bassa rumorosità contribuisce a creare un ambiente rilassante per adulti e bambini. Goditi una nebulizzazione discreta senza disturbare la routine quotidiana della tua famiglia.",
+      "DISPLAY LED INTELLIGENTE E FACILE UTILIZZO CON UN SOLO PULSANTE: Questo macchina areosol adulto portatile è dotato di un display LED chiaro e facile da leggere, che consente di controllare lo stato di funzionamento del dispositivo a colpo d'occhio. L'interfaccia intuitiva e il pratico design con un solo pulsante rendono l'utilizzo semplice, senza impostazioni complicate. Basta premere un pulsante per avviare la nebulizzazione. Questo apparecchio per aerosolterapia semplifica l'uso quotidiano per adulti, anziani e altri membri della famiglia."
+    ]
+  },
+  {
+    "asin": "B006PMXGFS",
+    "category": "aerosol",
+    "title": "Laica NE2003 Aerosol a Pistone, Adatto ad Ogni Medicinale",
+    "brand": "Laica",
+    "image": "https://m.media-amazon.com/images/I/41V8vI2zT2L._SL500_.jpg",
+    "rating": {
+      "average": 4.6,
+      "count": 7698,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Rapporto qualità-prezzo",
+        "Facilità d'uso",
+        "Dimensioni"
+      ],
+      "mixed": [
+        "Rumorosità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Adatto per il trattamento di disturbi polmonari, tracheiti, bronchiti, sinusiti, allergie e raffreddori. Il funzionamento a pistone permette una nebulizzazione ultrarapida e finissima con la maggior parte dei farmaci, anche quelli oleosi come cortisonici, oli essenziali, sospensioni",
+      "Utilizzabile con tutti i medicinali",
+      "Accessori inclusi : 1 nebulizzatore, 1 maschera adulto, 1 maschera pediatrica, 1 forcella nasale, 1 ampolla, 1 tubo aria, 1 boccaglio, 2 filtri, 1 manuale istruzioni",
+      "Caratteristiche tecniche : compressore a pistone. Alimentazione a rete elettrica 230 V - 50 Hz - 150 VA. Nebulizzazione: 0,35 ml/min",
+      "Pressione d’esercizio: circa 0,6 bar. Capacità ampolla: min. 2 ml, max 12 ml. Peso: 1,2 kg. Dimensioni: 20 x 16 x 11,8 cm. Rumorosità a 1 metro: 58 dB"
     ]
   }
 ]

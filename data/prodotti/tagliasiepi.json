@@ -1,30 +1,30 @@
 [
   {
-    "asin": "B00I8N1ABY",
+    "asin": "B07P8DHJG7",
     "category": "tagliasiepi",
-    "title": "Makita TAGLIASIEPI 18V 52CM (Large)",
+    "title": "Makita TAGLIASIEPI 18V 60CM BL, Nero",
     "brand": "Makita",
+    "price": {
+      "value": 337.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
     "rating": {
-      "average": 4.7,
-      "count": 11122,
+      "average": 4.8,
+      "count": 672,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/31PuXx+cZxL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Prestazioni",
-        "Leggerezza",
-        "Maneggevolezza",
-        "Durata batteria"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
+    "image": "https://m.media-amazon.com/images/I/316Y2Ek7r0L._SL500_.jpg",
     "features": [
-      "Makita Tagliasiepi",
-      "Scelga il Suo veicolo nel selettore per verificarne la compatibilità con il prodotto."
+      "Nessuno"
+    ],
+    "priceHistory": [
+      {
+        "value": 337.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
     ]
   },
   {
@@ -92,42 +92,14 @@
     ]
   },
   {
-    "asin": "B07P8DHJG7",
-    "category": "tagliasiepi",
-    "title": "Makita TAGLIASIEPI 18V 60CM BL, Nero",
-    "brand": "Makita",
-    "price": {
-      "value": 337.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.8,
-      "count": 672,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/316Y2Ek7r0L._SL500_.jpg",
-    "features": [
-      "Nessuno"
-    ],
-    "priceHistory": [
-      {
-        "value": 337.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
     "asin": "B0949SJHQ2",
     "category": "tagliasiepi",
     "title": "CRAFTSMAN CMCHT810B V20* Tagliasiepi senza fili, 50,8 cm (solo utensile)",
-    "brand": "CRAFTSMAN",
+    "brand": "Craftsman",
     "price": {
       "value": 125.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
       "source": "api"
     },
     "rating": {
@@ -148,7 +120,13 @@
         "value": 125.54,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "CMCHT810B",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    }
   },
   {
     "asin": "B083M7N23C",
@@ -180,26 +158,6 @@
         "value": 468.41,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
-  },
-  {
-    "asin": "B07MVLYF7L",
-    "category": "tagliasiepi",
-    "title": "WORX Tagliasiepi senza fili, 20 V, 55,9 cm, WG261",
-    "brand": "WORX",
-    "rating": {
-      "average": 4.6,
-      "count": 6386,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/31bHwOQkL5L._SL500_.jpg",
-    "features": [
-      "Leggero ma potente] perfezione ergonomica: resistente ma comodo da usare e abbastanza lungo per fare un breve lavoro di taglio della siepe.",
-      "Distanza di taglio di 56 cm: lunghezza sufficiente per piani piani e lati lunghi e uniformi. Eppure ancora abbastanza agile da arrotondare gli angoli. Non abbiamo scelto arbitrariamente 22\"- pensiamo che sia giusto",
-      "[GRAB N' GO] La maniglia a D consente di tenerlo da qualsiasi angolazione e tagliare da qualsiasi posizione comoda. Inoltre, ti dà la leva per sollevarlo in alto per le cime di siepi alte, o tenerlo basso per il sottobosco.",
-      "[Taglia due volte più bello] Le lame a doppia azione tagliano una volta, poi catturano il ramo di nuovo sulla via del ritorno, solo per essere sicuri. Per un rivestimento due volte più pulito, due volte più potente, due volte più veloce",
-      "[FAI tutto con la stessa batteria] Fai tutto con Worx PowerShare, l'unica piattaforma di utensili senza fili che utilizza la stessa batteria per alimentare strumenti da 20 V e 40 V."
     ]
   },
   {
@@ -305,6 +263,394 @@
         "value": 154.99,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B000VYNPDE",
+    "category": "tagliasiepi",
+    "title": "Barnel B1000L Tagliasiepi Corpo in Alluminio forgiato Ultraleggero. Lama 230 mm / - L -700 mm",
+    "brand": "Barnel",
+    "model": "B1000L",
+    "image": "https://m.media-amazon.com/images/I/31WIZVr+bcL._SL500_.jpg",
+    "price": {
+      "value": 140.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Corpo in alluminio forgiato ultraleggero. Lame dritte in acciaio al carbonio. [br]Auto lubrificazione vite centrale[br]Bimateriale(gomma-termoplastico)[br]Cromo indurito"
+    ]
+  },
+  {
+    "asin": "B0BTN48HQD",
+    "category": "tagliasiepi",
+    "title": "XHU09Z 18V LXT® Tagliasiepi senza spazzole agli ioni di litio 61 cm, solo strumento",
+    "brand": "Makita",
+    "model": "XHU09Z",
+    "image": "https://m.media-amazon.com/images/I/31xMK+TYnVL._SL500_.jpg",
+    "price": {
+      "value": 781.72,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Nessun gas, emissioni, miscelazione dell'olio o avviamento a strappo",
+      "Alte prestazioni con bassi livelli di rumorosità",
+      "La manutenzione ridotta riduce i costi operativi e riduce al minimo i tempi di fermo",
+      "Makita - Il motore brushless integrato offre fino a 4.000 SPM per un taglio più veloce",
+      "Velocità di taglio fino al 50% più elevate a 4000 SPM*"
+    ]
+  },
+  {
+    "asin": "B0BXZV3C85",
+    "category": "tagliasiepi",
+    "title": "Makita DUH606Z 18V Li-Ion LXT Brushless 60cm Tagliasiepi - Batterie e caricabatterie non inclusi",
+    "brand": "Makita",
+    "model": "DUH606Z",
+    "image": "https://m.media-amazon.com/images/I/21nNNDev-+L._SL500_.jpg",
+    "price": {
+      "value": 182.75,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 9235,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Lama da 600 mm",
+      "Diametro massimo del ramo di 20 mm",
+      "Barra di guida in alluminio",
+      "Interruttore maniglia anteriore",
+      "Indicatore LED"
+    ]
+  },
+  {
+    "asin": "B0G87VR7F5",
+    "category": "tagliasiepi",
+    "title": "Flymo SimpliCut 450 - Tagliasiepi senza fili, 18 V, con batteria e | Mantieni le siepi pulite e ordinate con le lame a doppia azione, taglia rami fino a 12 mm, fino a 60 minuti di autonomia",
+    "brand": "Flymo",
+    "model": "970823501",
+    "image": "https://m.media-amazon.com/images/I/31D9P7s-ZtL._SL500_.jpg",
+    "price": {
+      "value": 136.87,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Tagli precisi e finitura liscia: le lame diamantate a doppia azione da 45 cm con taglio laser garantiscono un taglio uniforme di rami fino a 15 mm senza la necessità di passaggi multipli.",
+      "Dimentica i cavi di alimentazione: taglia le siepi liberamente intorno al tuo giardino senza cavi che ti trattengano.",
+      "Ridotto sforzo, controllo migliorato: progettato per il comfort, il manico ad anello consente di regolare la presa per un migliore controllo e ridurre lo sforzo durante il taglio di bordi dritti o modellare le curve.",
+      "Facile e salvaspazio: un gancio integrato consente di appendere il trimmer saldamente a una parete, mantenendo il capannone o il garage pulito e organizzato.",
+      "Pronto quando lo sei: viene fornito con tutto il necessario per iniziare, tra cui una batteria e un caricabatterie."
+    ]
+  },
+  {
+    "asin": "B01E0PH9U4",
+    "category": "tagliasiepi",
+    "title": "DEWALT DCM563PB-XJ, Tagliasiepi a Batteria Litio Lunghezza lama 55 cm, Impugnatura Ergonomica 18 V 5.0 Ah,",
+    "brand": "DEWALT",
+    "model": "DCM563PB-XJ",
+    "image": "https://m.media-amazon.com/images/I/31-nBq6VKHL._SL500_.jpg",
+    "price": {
+      "value": 202.15,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 84452,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Impugnatura avvolgente per una presa confortevole",
+      "Durata prolungata: fino a 75 minuti di taglio per carica (con una batteria da 5,0 Ah)",
+      "Lame tagliate al laser a doppia azione da 55 cm con distanza di taglio di 19 mm e acciaio temprato per una lunga durata e una nitidezza duratura"
+    ]
+  },
+  {
+    "asin": "B0GFDLN2ZQ",
+    "category": "tagliasiepi",
+    "title": "Tagliasiepi a Batteria con 2x 4000mAh Batterie, Tagliasiepi Elettrico Motore Brushless 600W 28500RPM, Lama 52cm, Taglia Siepi da Giardino a Batteria Professionale",
+    "brand": "RINOXAR",
+    "model": "HT-103",
+    "image": "https://m.media-amazon.com/images/I/51Sx2K6+zzL._SL500_.jpg",
+    "price": {
+      "value": 75.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 1218,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "【Potenza Brushless 600W Robusta】 Con un motore brushless da 600W e 28500 giri/min, questo tagliasiepi a batteria offre una forza di taglio estrema. Taglia rami spessi senza blocchi, aiutandoti a rifinire siepi e cespugli con prestazioni costanti.",
+      "【Autonomia Massima con Doppia Batteria】 Come tagliasiepi completo, questo set include due batterie da 21V 4000mAh per 100 min di lavoro. Ogni taglia siepi da giardino a batteria è pronto all'uso grazie alla ricarica rapida in 3 ore.",
+      "【Lama di Precisione da 52cm】 Ogni tagliasiepi elettrico richiede lame affilate. La lama da 52 cm in acciaio di alta qualità assicura un taglio netto. Rifinisci grandi aree in meno tempo con un risultato professionale e liscio.",
+      "【Doppia Sicurezza per Taglia Siepe】 La sicurezza è fondamentale per ogni taglia siepe. Il funzionamento inizia solo premendo contemporaneamente le impugnature anteriore e posteriore, prevenendo avvii accidentali per la massima protezione.",
+      "【Design Ergonomico per Giardino】 Addio cavi con questo taglia siepe giardino a batteria! Il design bilanciato e l'impugnatura ergonomica riducono l'affaticamento, ideale per la cura quotidiana e la sagomatura delle chiome."
+    ]
+  },
+  {
+    "asin": "B0FB9NW189",
+    "category": "tagliasiepi",
+    "title": "Cecotec Tagliasiepi Elettrico 45cm TitaniumSword 450. 500W, Motore Brushless, Lame in Titanio, Rami fino a 16mm, Lunghezza Taglio fino a 45cm, Impugnatura Rotante, Sistema di Accensione di Sicurezza",
+    "brand": "Cecotec",
+    "model": "A01_EU01_102255",
+    "image": "https://m.media-amazon.com/images/I/315mgev8G+L._SL500_.jpg",
+    "price": {
+      "value": 32.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 735,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Lama da 52 cm, con lunghezza di taglio di 45 cm, progettata per un lavoro rapido e confortevole",
+      "Lame tagliate al laser e rivestite in titanio per maggiore durezza, affilatura duratura e facile pulizia",
+      "Maniglia girevole ergonomica per adattarsi comodamente a qualsiasi attività",
+      "Sistema di sicurezza che consente il funzionamento solo quando più interruttori vengono azionati contemporaneamente.",
+      "Elevata capacità di taglio per rami di grande diametro, garantendo efficienza."
+    ]
+  },
+  {
+    "asin": "B01N1Q5I2H",
+    "category": "tagliasiepi",
+    "title": "Einhell Tagliasiepi elettrico GE-EH 6560 | 650 W | lame in acciaio tagliate al laser e affilate al diamante | ingranaggi metal. | protezione antiurto | con custodia",
+    "brand": "Einhell",
+    "model": "3403330",
+    "image": "https://m.media-amazon.com/images/I/31KGQ0W0ShL._SL500_.jpg",
+    "price": {
+      "value": 71.89,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 1120,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Il 650Watt forte aiuto in giardino con una lunghezza di taglio di 600millimetri e 3.000.Tagli al minuto",
+      "Coltelli in acciaio tagliato al laser e diamantgeschliffenem; ingranaggi in metallo e protezione antiurto; massimo comfort per garantire il impugnatura supplementare ergonomico e impugnatura posteriore girevole",
+      "Flash velocemente abgeschalten: coltello stop sotto un secondo e großflächiger protezione mano supplementare; cavo passacavo per utilizzo",
+      "Con collezionisti, taglio pratico bene integrato",
+      "Consegna inclusa di stabile portapenne per lo stoccaggio e il trasporto e messe in alluminio rab di copertura per l protezione dei coltelli"
+    ]
+  },
+  {
+    "asin": "B0GTQYY22X",
+    "category": "tagliasiepi",
+    "title": "Tagliasiepi a Batteria 53cm con 2 Batterie 4.0Ah, 21V Tagliasiepi Elettrico | Diametro Di Taglio 16mm, Maniglia Ruotabile 180°, Taglia Siepe Giardino per Siepi, Arbusti, Potatura",
+    "brand": "SundpeyPRO",
+    "model": "SP-XLLJY-EU",
+    "image": "https://m.media-amazon.com/images/I/41ceWOmk0eL._SL500_.jpg",
+    "price": {
+      "value": 69.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 3908,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Taglia siepe giardino a batteria: Stanco di passare ore a tagliare il tuo giardino? Il nostro tagliasiepi a batteria ha un robusto motore in ottone con frequenza di taglio alternativa di 2200 giri/min. Abbinato a lame in acciaio 65Mn a doppia azione da 53 cm, taglia rapidamente rami fino a 16 mm. La doppia azione riduce le vibrazioni, garantendo tagli puliti, precisi e minimizzando l'inceppamento. Ideale per siepi, arbusti, rami fini, piante ornamentali e cespugli: un alleato indispensabile per la manutenzione del giardino",
+      "Lunga Autonomia con Doppia Batteria:Questo tagliasiepe a batteria viene fornito con due batterie agli ioni di litio da 4,0 Ah e caricabatterie, utilizzabili in alternanza per tutte le potature del giardino. Il design senza fili rimuove i limiti dei cavi e rende la potatura di siepi e arbusti più agile. Lo schermo LCD indica la carica residua per organizzare meglio i lavori. La tripla protezione integrata difende da sovracorrente 30 A, surriscaldamento 65 °C e sovraccarico 21,25 V, garantendo sicurezza e allungando la durata delle batterie",
+      "Tagliasiepi a batteria leggero con impugnatura rotante a 180° senza fili: l'impugnatura rotante a 180° regola liberamente gli angoli, consentendo un accesso senza sforzo a superfici verticali difficili da raggiungere e angoli elevati senza affaticare il corpo. Con un peso di soli 2,53 kg e un'impugnatura ergonomica antiscivolo, riduce significativamente l'affaticamento durante l'uso prolungato, rendendolo facile da maneggiare anche per i principianti e gli utenti più anziani",
+      "Kit di protezione multi-sicurezza: il taglia siepi elettrico ricaricabile è dotato di doppio interruttore di sicurezza, necessita pressione simultanea di blocco e interruttore di alimentazione per attivarsi, prevenendo l'attivazione accidentale. Durante il funzionamento, impugnatura ausiliaria garantisce presa sicura, mentre la protezione per le mani protegge dai detriti volanti. Il kit comprende protezione della lama, cacciavite e manuale di istruzioni completo, garantendo protezione completa per la sicurezza operativa e di stoccaggio",
+      "Servizio clienti cordiale: SundpeyPRO vanta un team di assistenza clienti dedicato. Se avete domande sul vostro tagliasiepe elettrico o decespugliatori da giardino, non esitate a contattarci. Entro tre anni dall'acquisto, qualora dovessero sorgere problemi di qualità sul tagliasiepe elettrico, avvisateci tempestivamente e provvederemo a organizzare una sostituzione"
+    ]
+  },
+  {
+    "asin": "B08SJ34RGR",
+    "category": "tagliasiepi",
+    "title": "Bosch Tagliasiepi elettrico EasyHedgeCut 45 | 420 W, lunghezza lama 45 cm",
+    "brand": "Bosch",
+    "model": "0600847A05",
+    "image": "https://m.media-amazon.com/images/I/31aDkQjbzoL._SL500_.jpg",
+    "price": {
+      "value": 59.85,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 2536,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Tagliasiepi leggero e ben bilanciato per tagliare piccole siepi",
+      "Motore ad alta velocità da 420 W, per tagli potenti, rapidi e precisi",
+      "Leggerezza, equilibrio e impugnatura ergonomica, per lavorare comodamente in ogni posizione",
+      "Barra da 45 cm e spessore di taglio da 16 mm, per tagli di siepi medio-piccole",
+      "Dotazione: EasyHedgeCut 45, confezione in cartone"
+    ]
+  },
+  {
+    "asin": "B00HRTBJNE",
+    "category": "tagliasiepi",
+    "title": "Einhell Tagliasiepi elettrico GH-EH 4245 | 420 W | lungh. taglio 45 cm | taglio 12 mm | ingranaggi metal. | coprilama alluminio | paramani | protezione della lama",
+    "brand": "Einhell",
+    "model": "3403460",
+    "image": "https://m.media-amazon.com/images/I/31HZJQk-6cL._SL500_.jpg",
+    "price": {
+      "value": 51.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 1120,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Distanza fra i denti: 16 mm",
+      "Doppia impugnatura con interruttore di sicurezza e blocco lama",
+      "Impugnatura supplementare per una migliore maneggevolezza",
+      "Copri lama in alluminio",
+      "Ingranaggi in metallo per prestazioni durevoli"
+    ]
+  },
+  {
+    "asin": "B077YBRVY4",
+    "category": "tagliasiepi",
+    "title": "Bosch Tagliasiepi telescopico a batteria UniversalHedgePole 18 | Batteria, caricabatteria, sistema da 18 Volt, 2,5 Ah",
+    "brand": "Bosch",
+    "model": "06008B3000",
+    "image": "https://m.media-amazon.com/images/I/41dyW6IcoxL._SL500_.jpg",
+    "price": {
+      "value": 124.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 1910,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Il tagliasiepi telescopico a batteria UniversalHedgePole 18 è ottimo per tagliare siepi alte e di larghezza elevata",
+      "Lavoro senza interruzioni e taglio pulito, grazie al sistema elettronico Anti-Blocking",
+      "Ottimale autonomia della batteria e massimo sfruttamento dell’energia, grazie alla tecnologia Syneon Chip Bosch",
+      "Dotazione: UniversalHedgePole 18, batteria 2.5 A, caricabatteria da 1 ora, confezione in cartone"
+    ]
+  },
+  {
+    "asin": "B08W8LD89H",
+    "category": "tagliasiepi",
+    "title": "Einhell Tagliasiepi telescopico a batteria GC-HH 18/45 Li T-Solo | PXC | Impugnatura principale girevole | Ingranaggio in metallo | Testa motore inclinabile in 7 posizioni | Senza batteria",
+    "brand": "Einhell",
+    "model": "3410585",
+    "image": "https://m.media-amazon.com/images/I/21YHUO4MNqL._SL500_.jpg",
+    "price": {
+      "value": 79.4,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:52:12.413Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 274,
+      "checkedAt": "2026-12-30T11:52:12.413Z"
+    },
+    "features": [
+      "Il tagliasiepi a bastone a batteria Einhell fa parte della serie flessibile e potente Power X-Change di Einhell.",
+      "Le lame del tagliasiepi a stelo sono realizzate in acciaio tagliato al laser e diamantato; la lunghezza di taglio massima è di 410 mm con una velocità massima di 1.400 tagli al minuto.",
+      "La testa del motore è inclinabile in 7 posizioni e, grazie all’impugnatura principale girevole, garantisce un utilizzo flessibile.",
+      "Il robusto ingranaggio metallico del tagliasiepi a bastone a batteria Einhell è progettato per garantire lunga durata."
+    ]
+  },
+  {
+    "asin": "B00I8N1ABY",
+    "category": "tagliasiepi",
+    "title": "Makita TAGLIASIEPI 18V 52CM (Large)",
+    "brand": "Makita",
+    "rating": {
+      "average": 4.7,
+      "count": 11122,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31PuXx+cZxL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Prestazioni",
+        "Leggerezza",
+        "Maneggevolezza",
+        "Durata batteria"
+      ],
+      "mixed": [],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Makita Tagliasiepi",
+      "Scelga il Suo veicolo nel selettore per verificarne la compatibilità con il prodotto."
+    ]
+  },
+  {
+    "asin": "B07MVLYF7L",
+    "category": "tagliasiepi",
+    "title": "WORX Tagliasiepi senza fili, 20 V, 55,9 cm, WG261",
+    "brand": "WORX",
+    "rating": {
+      "average": 4.6,
+      "count": 6386,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/31bHwOQkL5L._SL500_.jpg",
+    "features": [
+      "Leggero ma potente] perfezione ergonomica: resistente ma comodo da usare e abbastanza lungo per fare un breve lavoro di taglio della siepe.",
+      "Distanza di taglio di 56 cm: lunghezza sufficiente per piani piani e lati lunghi e uniformi. Eppure ancora abbastanza agile da arrotondare gli angoli. Non abbiamo scelto arbitrariamente 22\"- pensiamo che sia giusto",
+      "[GRAB N' GO] La maniglia a D consente di tenerlo da qualsiasi angolazione e tagliare da qualsiasi posizione comoda. Inoltre, ti dà la leva per sollevarlo in alto per le cime di siepi alte, o tenerlo basso per il sottobosco.",
+      "[Taglia due volte più bello] Le lame a doppia azione tagliano una volta, poi catturano il ramo di nuovo sulla via del ritorno, solo per essere sicuri. Per un rivestimento due volte più pulito, due volte più potente, due volte più veloce",
+      "[FAI tutto con la stessa batteria] Fai tutto con Worx PowerShare, l'unica piattaforma di utensili senza fili che utilizza la stessa batteria per alimentare strumenti da 20 V e 40 V."
     ]
   }
 ]

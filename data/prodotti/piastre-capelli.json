@@ -1,61 +1,5 @@
 [
   {
-    "asin": "B00MCSW8X0",
-    "category": "piastre-capelli",
-    "title": "Remington piastra per capelli, larga, ideale capelli lunghi e folti",
-    "brand": "Remington",
-    "rating": {
-      "average": 4.6,
-      "count": 31744,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/51LySK+LKFL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Rapporto qualità-prezzo",
-        "Funzionalità",
-        "Durata"
-      ],
-      "mixed": [],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Remington S5525 Piastra per capelli Caldo Nero",
-      "REMINGTON"
-    ]
-  },
-  {
-    "asin": "B07GGFXKJ2",
-    "category": "piastre-capelli",
-    "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm",
-    "brand": "ghd",
-    "rating": {
-      "average": 4.7,
-      "count": 7669,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "image": "https://m.media-amazon.com/images/I/41dVaUaASoL._SL500_.jpg",
-    "opinions": {
-      "positive": [
-        "Efficacia",
-        "Facilità d'uso",
-        "Riscaldamento"
-      ],
-      "mixed": [
-        "Rapporto qualità-prezzo",
-        "Durata"
-      ],
-      "negative": [],
-      "checkedAt": "2026-11-25T08:56:51+00:00"
-    },
-    "features": [
-      "Piastra lisciante intelligente con tecnologia Ultra-zone che mantiene la temperatura di styling ottimale per risultati impeccabili."
-    ]
-  },
-  {
     "asin": "B09GKY436P",
     "category": "piastre-capelli",
     "title": "REMINGTON SHINE THERAPY - Piastra per capelli",
@@ -170,12 +114,12 @@
   {
     "asin": "B09RN8Q4CW",
     "category": "piastre-capelli",
-    "title": "Remington Piastra Capelli Keratin Therapy Pro, Sensore, S8593",
+    "title": "Remington Piastra Capelli Keratin Therapy Pro, Sensore, S8593 | Piastra con ceramica e cheratina, sensore Heat Protection, 5 temperature da 160 a 230 °C.",
     "brand": "Remington",
     "price": {
       "value": 41.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
       "source": "api"
     },
     "rating": {
@@ -208,7 +152,14 @@
         "value": 41.8,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "S8593",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 6,
+      "salesRank": 866,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    }
   },
   {
     "asin": "B09RN9SZ71",
@@ -252,6 +203,116 @@
         "at": "2026-12-30T11:36:36.357Z"
       }
     ]
+  },
+  {
+    "asin": "B01KLXFBFE",
+    "category": "piastre-capelli",
+    "title": "Remington Piastra Capelli PROluxe, OPTIheat, S9100 | Piastra PROluxe con OPTIheat, ceramica Slide, piastre da 110 mm e 9 temperature da 150 a 230 °C.",
+    "brand": "Remington",
+    "price": {
+      "value": 47.74,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 10317,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/517bTyEBVkL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Riscaldamento rapido",
+        "Rapporto qualità-prezzo"
+      ],
+      "mixed": [
+        "Adattabilità"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Tecnologia Smart Opti Heat per una temperatura costante e mirata per la levigatura in un solo passaggio. Piastre flessibili XL da 110 mm.",
+      "Rivestimento in ceramica Slide per una scorrevolezza 8 volte più morbida e il 20% di capelli più lisci in una sola passata.",
+      "9 livelli di temperatura (da 150 a 230 °C) e riscaldamento ultrarapido (15 secondi). Funzione Pro + 185 °C.",
+      "Sicurezza con blocco della temperatura, piastre e spegnimento automatico dopo 60 minuti. Schermo digitale",
+      "Custodia resistente al calore inclusa"
+    ],
+    "priceHistory": [
+      {
+        "value": 47.74,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 99,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "S9100",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 19,
+      "salesRank": 4113,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    }
+  },
+  {
+    "asin": "B0CCYPKJHL",
+    "category": "piastre-capelli",
+    "title": "ghd original, Piastra per Capelli Professionale in Ceramica Single Zone | Lamelle con Rivestimento Glossy per un Finish Luminoso, Cavo di 2.7 m, Per lo Styling Quotidiano",
+    "brand": "ghd",
+    "price": {
+      "value": 139.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.5,
+      "count": 9891,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "image": "https://m.media-amazon.com/images/I/41EnhDjMeGL._SL500_.jpg",
+    "opinions": {
+      "positive": [
+        "Funzionalità",
+        "Morbidezza",
+        "Facilità d'uso",
+        "Riscaldamento rapido"
+      ],
+      "mixed": [
+        "Rapporto qualità-prezzo",
+        "Durata"
+      ],
+      "negative": [],
+      "checkedAt": "2026-11-25T08:56:51+00:00"
+    },
+    "features": [
+      "Scopri l'iconica piastra ghd Original: la sua Tecnologia Single Zone garantisce distribuzione uniforme del calore per offrirti protezione dai danni e morbidezza, con rivestimento glossy per un finish luminoso da salone.",
+      "Fusto arrotondato per creare facilmente onde naturali o ricci definiti, e lamelle basculanti per uno styling veloce",
+      "Usa ghd Original sui capelli asciutti. Attendi il riscaldamento (30 secondi) e procedi con lo styling. Per onde, ruota leggermente il polso a metà passaggio."
+    ],
+    "priceHistory": [
+      {
+        "value": 139.99,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ],
+    "listPrice": {
+      "value": 219,
+      "checkedAt": "2026-12-30T11:36:36.357Z"
+    },
+    "model": "99350113464",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 12,
+      "salesRank": 513,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    }
   },
   {
     "asin": "B072MSQDQG",
@@ -300,77 +361,495 @@
     }
   },
   {
-    "asin": "B01KLXFBFE",
+    "asin": "B0D6NTSP35",
     "category": "piastre-capelli",
-    "title": "Remington Piastra Capelli PROluxe, OPTIheat, S9100",
-    "brand": "Remington",
+    "title": "WRORUNER Plus Size Silicone Heat Proof Mat per piastre per capelli | Tappetino portatile per arricciacapelli, per parrucchieri da viaggio, 30,5 cm x 22,9 cm",
+    "brand": "WRORUNER",
+    "model": "WR003",
+    "image": "https://m.media-amazon.com/images/I/41mZEELI+OL._SL500_.jpg",
     "price": {
-      "value": 47.74,
+      "value": 26.03,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
       "source": "api"
     },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "salesRank": 262324,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "Dimensioni perfette: tappetino in silicone da 30,5 x 22,9 cm per strumenti per capelli, abbastanza per più strumenti caldi; più spesso e meglio isolato, è il partner finale del tuo strumento termico",
+      "Tappetino resistente al calore: questo tappetino termico per arricciacapelli è realizzato in silicone sicuro e resistente al calore, il materiale in silicone di alta qualità lo rende durevole, resistente al calore fino a 250 ℃, niente più danni ai piani di lavoro e ai mobili e protegge la tua famiglia o i tuoi bambini",
+      "Multifunzione: 2 modi come piastra per capelli e piastra arricciacapelli e custodia, facile da tenere e riporre strumenti per lo styling dei capelli caldi per un trasporto sicuro senza aspettare che si raffreddi, uscire sempre e ovunque",
+      "Design pratico: questo tappetino per utensili caldi è flessibile e ha una trama ondulata antiscivolo su entrambi i lati progettata per fornire presa e trazione antiscivolo e progettato con foro per appendere per risparmiare spazio",
+      "Facile da riporre e trasportare: la nostra copertura per ferro arricciacapelli si avvolge facilmente intorno ai tuoi strumenti per lo styling dei capelli per riporre in modo sicuro nel cassetto, nel bagaglio o nell'organizer da toeletta; ideale per casa, lavoro, viaggi, palestra e parrucchieri"
+    ]
+  },
+  {
+    "asin": "B0H6PT4K2D",
+    "category": "piastre-capelli",
+    "title": "Mini piastra per capelli senza fili, batteria da 5000 mAh, 2 in 1, per arricciare e lisciare, mini piastra da viaggio per borsa, piccola piastra senza cavo per tutti i tipi di capelli, riduce",
+    "brand": "CIGAA",
+    "model": "A043",
+    "image": "https://m.media-amazon.com/images/I/41TYkYRNoPL._SL500_.jpg",
+    "price": {
+      "value": 81.92,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "Funzione 2 in 1: la nostra mini piastra senza fili combina spazzola arricciacapelli e piastra lisciante. Capelli lisci o ricci voluminosi in pochi minuti, grazie al design rotondo antiscivolo, perfetto per le mani piccole. Leggero come un profumo da 100 ml, non affatica la mano, ideale per i viaggi. Senza aria calda per un volume duraturo e meno crespo (nota: non spazzola ad aria calda, non per capelli bagnati)",
+      "Ultra portatile e leggera per viaggiare: la mini piastra per capelli da viaggio pesa solo 388 g, leggera come una piccola bottiglia di acqua, 50 ml di lozione e un rossetto. Grazie alle dimensioni compatte (25,5 × 7,5 cm), il ferro piatto senza fili si adatta a quasi qualsiasi borsa, valigia o tasca. Ricaricabile tramite power bank/laptop, non è necessaria alcuna presa di corrente. Ideale per viaggi, lavoro, dormitori, appassionati di moda e principianti. Ottima idea regalo per amiche e colleghi",
+      "3 temperature regolabili: questa piastra per capelli 2 in 1 offre un controllo completo con 3 temperature regolabili (riscaldamento rapido di 30 secondi) per tutti i tipi di capelli: per capelli sottili o danneggiati, si consiglia 140 °C / 160 °C, 180 °C per capelli normali e 200 °C per capelli spessi o ricci per uno styling ottimale. Ergebnisse Ergebnisse bei minimresistenza al calore",
+      "Batteria ultra potente: questa piastra per capelli senza fili per tutti i tipi di capelli è dotata di una nuova batteria ultra forte da 5000 mAh e una semplice ricarica USB-C, per una vera durata e un uso quotidiano ovunque. Il tempo di ricarica è di 2 ore, il tempo di utilizzo è di 60 minuti, abbastanza per 10-12 applicazioni di styling (5-10 minuti ciascuna). Spegnimento automatico dopo 60 minuti, così non dovrai più preoccuparti di lasciare il dispositivo acceso accidentalmente",
+      "Stile lucido senza crespo: la piastra per capelli piccola combatte i danni e l'effetto crespo con la tecnologia avanzata agli ioni, dona milioni di ioni negativi per sigillare efficacemente le cuticole dei capelli, per una lucentezza duratura e una morbidezza liscia senza statica. Un'acconciatura curata e lucida lascia un'impressione professionale, pulita, ordinata e simpatica"
+    ]
+  },
+  {
+    "asin": "B00VYLJ4H4",
+    "category": "piastre-capelli",
+    "title": "Bellissima Imetec B9 300 – Piastra per capelli ceramica 150-230°C | Styling liscio o mosso | Sistema riscaldamento rapido | Rivestimento in ceramica",
+    "brand": "BELLISSIMA",
+    "model": "11144X",
+    "image": "https://m.media-amazon.com/images/I/41nQFrM08nL._SL500_.jpg",
+    "price": {
+      "value": 34,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 113,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "La piastra per capelli lisci o mossi in una sola passata, per tutti i tipi di capelli; ottima per capelli opachi e spenti",
+      "Regolazione elettronica della temperatura da 150°C a 230°C; 5 livelli di temperatura",
+      "Rivestimento in ceramica delle piastre \"Silk Effect\": per una distribuzione omogenea del calore e la adeguata protezione dei capelli",
+      "Piastre oscillanti che si adattano automaticamente alla ciocca per un risultato definito in una sola passata",
+      "Speciale design arrotondato per facilitare e definire lo styling mosso"
+    ]
+  },
+  {
+    "asin": "B005EFZUO2",
+    "category": "piastre-capelli",
+    "title": "Remington Piastra per capelli Ceramic Straight - 4 Protezioni - Rivestimento antistatico in tormalina ceramica, Distribuzione uniforme del calore, Carica statica inferiore e Lucentezza setosa, S3500",
+    "brand": "Remington",
+    "model": "S 3500",
+    "image": "https://m.media-amazon.com/images/I/41hXvs+Qt0L._SL500_.jpg",
+    "price": {
+      "value": 26.7,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 972,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "Rivestimento in Ceramica e Tormalina con Protezione 4x – Il rivestimento antistatico in ceramica e tormalina offre 4 volte più protezione per uno styling più uniforme, meno effetto statico e una brillantezza setosa con scorrimento fluido (Rispetto al rivestimento ceramico standard Remington)",
+      "Distribuzione Uniforme del Calore per Risultati Lisci – Il rivestimento avanzato aiuta a distribuire il calore uniformemente sulle piastre, riducendo l’elettricità statica e lasciando i capelli lisci, setosi e luminosi dopo ogni utilizzo",
+      "Piastre Sottili Flottanti per Styling Preciso – Piastre sottili flottanti da 110 mm applicano una pressione uniforme sui capelli per una stiratura controllata dalla radice alle punte",
+      "Controllo Personalizzato della Temperatura con Riscaldamento Rapido – Ghiera di controllo facile da usare con 8 impostazioni di temperatura (150–230°C) per capelli da fini a spessi, riscaldamento rapido in soli 15 secondi e indicatore LED pronto all’uso",
+      "Design Sicuro e Ideale per i Viaggi – Include blocco piastre per una facile conservazione, custodia resistente al calore, spegnimento automatico dopo 60 minuti, voltaggio universale e cavo girevole per un utilizzo flessibile a casa o in viaggio"
+    ]
+  },
+  {
+    "asin": "B09ZJ9QXZY",
+    "category": "piastre-capelli",
+    "title": "Bellissima Imetec Creativity – Piastra per capelli ceramica e tormalina | Rivestimento in ceramica e tormalina | Temperatura 150-230°C | Riscaldamento rapido | Styling liscio o mosso",
+    "brand": "BELLISSIMA",
+    "model": "11849",
+    "image": "https://m.media-amazon.com/images/I/41-Sb12WCZL._SL500_.jpg",
+    "price": {
+      "value": 38.34,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 113,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "Rivestimento in ceramica e tormalina: offre scorrevolezza e distribuzione uniforme del calore I cristalli di tormalina emettono naturalmente ioni favorendo la riduzione dell'effetto crespo ed esaltando la luminosità dei capelli",
+      "Regolazione elettronica della temperatura a 5 livelli: 150-170-190-210-230 °C, per rispettare tutti i tipi di capelli",
+      "Piastre oscillanti con misure 25 x 110 mm: si adattano automaticamente alla ciocca per un liscio ottimo",
+      "Design arrotondato: profilo piastre arrotondato per facilitare e definire lo styling mosso",
+      "Cavo professionale girevole lungo da 2,5 m per realizzare lo styling con la ottima libertà di movimento"
+    ]
+  },
+  {
+    "asin": "B073ZG6J9N",
+    "category": "piastre-capelli",
+    "title": "Remington Piastra Capelli Keratin Protect, 150-230 °C, S8540 | Piastre in ceramica con cheratina e olio di mandorle, 9 temperature da 150 a 230 °C e display digitale.",
+    "brand": "Remington",
+    "model": "S 8540",
+    "image": "https://m.media-amazon.com/images/I/51WwrGAzQrL._SL500_.jpg",
+    "price": {
+      "value": 30.3,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 7,
+      "salesRank": 901,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "CERAMICA KERATIN PROTECT – Rivestimento con cheratina e olio di mandorle per favorire uno scorrimento regolare.",
+      "9 TEMPERATURE – Regolazione digitale del calore da 150 a 230 °C per adattare la piega a capelli di diverso spessore.",
+      "PIASTRE PER LISCIARE – Elementi progettati per accompagnare le ciocche dalla radice alle punte e creare un liscio ordinato.",
+      "STYLING CONTROLLATO – Display per tenere sotto controllo l'impostazione selezionata durante l'utilizzo.",
+      "FINITURA DISCIPLINATA – La combinazione di rivestimento e calore regolabile aiuta a ottenere una chioma dall'aspetto più morbido."
+    ]
+  },
+  {
+    "asin": "B00MCSW8VC",
+    "category": "piastre-capelli",
+    "title": "Remington: Piastra per capelli - Tecnologia a Triplo Ione: meno effetto crespo e carica statica -Rivestimento in Ceramica ultra, Tormalina, display LCD, 150-230°C, funzione aumento temperatura, S7710",
+    "brand": "Remington",
+    "model": "S 7710",
+    "image": "https://m.media-amazon.com/images/I/511AXHTHUwL._SL500_.jpg",
+    "price": {
+      "value": 26.67,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 8,
+      "salesRank": 4171,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "Tecnologia Ionica Tripla per Risultati Senza Crespo – Il sistema ionico triplo riduce l'effetto crespo e l'elettricità statica per capelli lisci e luminosi. Un leggero suono del generatore ionico durante l'uso è normale.",
+      "Piastre in Ceramica Ultra Tourmaline Avanzata – Rivestimento premium in ceramica Ultra Tourmaline per uno scorrimento fluido e senza crespo durante lo styling, aiutando a proteggere i capelli e garantire risultati uniformi a ogni passata.",
+      "Styling Rapido con Piastre Flottanti Extra Lunghe – Piastre flottanti extra lunghe da 110 mm applicano una pressione uniforme per uno styling più rapido e risultati lisci, ideali per capelli lunghi o spessi.",
+      "Controllo Preciso della Temperatura con Memoria e Turbo Boost – Display digitale con 9 impostazioni di temperatura da 150–230°C, funzione memoria, turbo boost e blocco della temperatura per uno styling controllato e personalizzato.",
+      "Pronta in 15 Secondi con Funzioni di Sicurezza per i Viaggi – Riscaldamento rapido in 15 secondi, spegnimento automatico, voltaggio universale, cavo girevole e custodia resistente al calore rendono questa piastra ideale per casa o viaggio."
+    ]
+  },
+  {
+    "asin": "B0HR8RDPTC",
+    "category": "piastre-capelli",
+    "title": "Faszin Piastra per Capelli Professionale Extra Larga 42mm,Corvino | Titanio, per Capelli Spessi, Lunghi e Afro, Lisci in 1 Passata, 11 Temperature 130-230°C, 180°C in 30s, Ioni Negativi",
+    "brand": "Faszin",
+    "image": "https://m.media-amazon.com/images/I/41gVrVF3TvL._SL500_.jpg",
+    "price": {
+      "value": 99.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 213,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "【PIASTRE LARGHE PER CAPELLI LUNGHI E FOLTI】Le piastre extra-larghe da 42x110 mm offrono un'area di riscaldamento superiore dell'85% rispetto al modello standard da 25x100 mm, ideali per lavorare facilmente su lunghezze e volumi importanti. Nota: per la frangia o i capelli corti, consigliamo di scegliere il modello da 30 mm. (Utilizzare solo su capelli asciutti)",
+      "【TITANIO E SISTEMA FLOTTANTE 3D】La superficie in titanio è più liscia del 150% rispetto alla ceramica. Il sistema flottante 3D e la tecnologia HeatSyncX distribuiscono il calore in modo uniforme, offrendo una scorrevolezza che riduce al minimo il rischio di impigliare i capelli",
+      "【RISCALDAMENTO MCH IN 30S E 11 TEMPERATURE】Questa piastra lisciante con riscaldatore MCH e tecnologia HeatShotZ raggiunge i 180°C in 30 secondi. Il display LCD offre 11 livelli (da 130°C a 230°C) per permettere di regolare la temperatura in base alla propria struttura capillare, dai capelli più sottili a quelli più spessi",
+      "【10 MILIONI DI IONI NEGATIVI ANTI-CRESPO】L'emettitore ionico rilascia 10 milioni di ioni negativi per neutralizzare l'elettricità statica. Aumenta la lucentezza dei capelli del 23% e la morbidezza del 28%, assicurando una piega disciplinata che dura fino a 48 ore (24-36 ore sui capelli molto spessi o afro)",
+      "【SICURA, PRATICA E DA VIAGGIO】Dotata di doppio voltaggio universale (100-240V) per l'uso in viaggio, spegnimento automatico dopo 30 minuti e un cavo girevole a 360° da 2,2 m che garantisce totale libertà di movimento durante lo styling"
+    ]
+  },
+  {
+    "asin": "B0CCYPDLCQ",
+    "category": "piastre-capelli",
+    "title": "ghd gold, Piastra Capelli Professionale per Piega Liscia e Mossa, Nero | 65% più Luminosità, Tecnologia Dual-Zone con Sensori Termici per un Calore Costante, Finish da Salone, Cavo Girevole 2.7 m",
+    "brand": "ghd",
+    "model": "99350148928",
+    "image": "https://m.media-amazon.com/images/I/416il0Ix94L._SL500_.jpg",
+    "price": {
+      "value": 169.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 10,
+      "salesRank": 120,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "ghd Gold Styler è la piastra capelli professionale con fusto arrotondato per creare ricci definiti, onde naturali e beach waves, con tecnologia Dual-Zone dotata di sensori termici per mantenere la temperatura di styling a 185 °C.",
+      "Lamelle lisce, sagomate e basculanti che scorrono facilmente attraverso i capelli, per uno styling veloce e lucente",
+      "Usa solo su capelli asciutti. Attendi il riscaldamento (25 secondi) e passa lentamente dalla radice alle punte. Per onde, ruota la piastra a metà lunghezza."
+    ]
+  },
+  {
+    "asin": "B0C8BBDZWP",
+    "category": "piastre-capelli",
+    "title": "Bellissima Imetec XL Ion – Piastra per capelli larga 150-230°C | Piastre larghe con ionizzatore | Rivestimento ceramica e cheratina | 5 temperature | Cavo 1,8 m",
+    "brand": "BELLISSIMA",
+    "model": "11878",
+    "image": "https://m.media-amazon.com/images/I/41d6q8CjkhL._SL500_.jpg",
+    "price": {
+      "value": 49,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 11,
+      "salesRank": 1156,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "Piastra formato XL adatta a capelli lunghi, folti e crespi; piastre large 110x45 mm, l’ampia superficie stirante permette una stiratura veloce e ottima anche sui capelli difficili",
+      "Ion Care Technology: aiuta a mantenere l’idratazione dei capelli e ridurre l’effetto crespo per un liscio dalla straordinaria luminosità e morbidezza",
+      "Rivestimento in Ceramica Diamond & Cheratina: favorisce la protezione dal calore, permette un'ottima scorrevolezza e dona luminosità e vitalità ad ogni passata",
+      "5 temperature regolabili in base al tipo di capello: 150° C, 170° C, 185° C, 210° C, 230° C per ottenere lo styling desiderato nel rispetto dei capelli",
+      "Tecnologia Thermo Control: mantiene il calore costante e uniforme per un risultato ottimale della passata su tutta la ciocca rispettando i capelli"
+    ]
+  },
+  {
+    "asin": "B0GF88L97R",
+    "category": "piastre-capelli",
+    "title": "Dekuri Piastra Capelli Larga 42mm, Ceramica ad Acqua, PTC Veloce,Ciclamino | Liscio perfetto per chiome spesse e lunghe, calore costante fino a 230°C, schermo LED, scorrimento anti-strappo, cavo 360°",
+    "brand": "Dekuri",
+    "image": "https://m.media-amazon.com/images/I/41hSqj+oNYL._SL500_.jpg",
+    "price": {
+      "value": 29.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 13,
+      "salesRank": 9251,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "1 case of 30 Packs, 30 Count Total"
+    ]
+  },
+  {
+    "asin": "B09QQZC8ZX",
+    "category": "piastre-capelli",
+    "title": "Philips piastra per capelli Serie 5000, tecnologia ThermoShield, Ionic Care, piastre con rivestimento in ceramica infuso con olio di argan, azzurro, modello BHS520/00",
+    "brand": "PHILIPS",
+    "model": "BHS520/00",
+    "image": "https://m.media-amazon.com/images/I/41MIk8di1WL._SL500_.jpg",
+    "price": {
+      "value": 49.98,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 14,
+      "salesRank": 1998,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "La tecnologia ThermoShield protegge i capelli dai danni causati dal calore durante lo styling. Il sensore intelligente regola la temperatura per uno styling uniforme dalla radice alle punte",
+      "Styling rapido, facile e confortevole: le piastre lisce della piastra per capelli Philips Serie 5000 scorrono facilmente per una stiratura fino al 50% più veloce¹",
+      "Delicatezza e styling impeccabile a ogni passata grazie a piastre più scorrevoli del 35%² con tecnologia flessibile sviluppata appositamente dagli ingegneri Philips",
+      "Dona ai tuoi capelli una dose extra di brillantezza con la nostra tecnologia Ionic Care 2x: goditi capelli lisci, luminosi e senza effetto crespo",
+      "Il set include: 1 piastra per capelli Philips Serie 5000 con filo, 1 tappetino avvolgibile termoresistente"
+    ]
+  },
+  {
+    "asin": "B0DK5BNQJZ",
+    "category": "piastre-capelli",
+    "title": "Bellissima Imetec Creativity Infrared – Piastra per capelli 130-230°C | Tecnologia raggi infrarossi | 4 elementi riscaldanti | Rivestimento ION Ceramic | 11 temperature regolabili",
+    "brand": "BELLISSIMA",
+    "model": "11948",
+    "image": "https://m.media-amazon.com/images/I/41Lj8OyYCAL._SL500_.jpg",
+    "price": {
+      "value": 66.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 15,
+      "salesRank": 1325,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "Tecnologia a raggi infrarossi: favorisce la penetrazione del calore nel rispetto del capello",
+      "4 Plates System: 4 elementi riscaldanti da 12x90 mm per una doppia efficacia di stiratura; il primo set di piastre modella e il secondo fissa lo styling",
+      "Controllo intelligente del calore: risultato perfetto a temperature più basse, capelli protetti dai danni del calore eccessivo",
+      "Rivestimento Ion Ceramic: capelli luminosi, compatti e senza effetto crespo",
+      "Piastre flessibili che si adattano perfettamente alla ciocca esercitando la pressione ottimale per scorrere con facilità"
+    ]
+  },
+  {
+    "asin": "B0CCYSB19S",
+    "category": "piastre-capelli",
+    "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm, Bianco | Styler Intelligente con Predictive Technology, 75% di luminosità in più, Protezione del Colore, Per Tutti i Tipi di Capelli",
+    "brand": "ghd",
+    "model": "99350171502",
+    "image": "https://m.media-amazon.com/images/I/31kaCIRo46L._SL500_.jpg",
+    "price": {
+      "value": 199.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 16,
+      "salesRank": 132,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "ghd Platinum+ Styler è la piastra per capelli intelligente, caratterizzata dalla tecnologia ultra-zone che riconosce le esigenze dei tuoi capelli per un'acconciatura impeccabile, personalizzata e che dura più a lungo",
+      "Capelli più forti e lucenti grazie alla temperatura costante di 185°C e al calore distribuito uniformemente",
+      "Il sistema a due braccia unico e il fusto arrotondato permettono di creare facilmente tutti i tipi di styling, dal liscio, alle onde morbide o ricci definiti"
+    ]
+  },
+  {
+    "asin": "B0H34MJSJR",
+    "category": "piastre-capelli",
+    "title": "BaByliss Midnight Shine Piastra Capelli - Per Stirare O Ricciare | Ceramiche-Titanio, Lastre di Styling Extra-Lunghe, 13 Livelli di Calore (170–235°C), Riscaldamento Rapido, Anti-Frizz, ST590E",
+    "brand": "BaByliss",
+    "model": "ST590E",
+    "image": "https://m.media-amazon.com/images/I/31VUvkjK-iL._SL500_.jpg",
+    "price": {
+      "value": 37.9,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 17,
+      "salesRank": 10379,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "STYLING LISCIO E LUMINOSO – Le piastre in titanio‑ceramica con finitura gloss scorrono facilmente sui capelli, garantendo una lisciatura duratura, brillante e senza effetto crespo.",
+      "PIASTRE PIÙ LUNGHE PER RISULTATI PIÙ RAPIDI – Le piastre extra lunghe permettono di lavorare su ciocche più ampie in una sola passata, rendendo lo styling più veloce ed efficiente per tutti i capelli.",
+      "RISCALDAMENTO PROFESSIONALE – Il sistema Advanced Ceramics assicura riscaldamento rapido e temperatura costante su ogni sezione per risultati uniformi e affidabili a ogni utilizzo.",
+      "CONTROLLO PRECISO DELLA TEMPERATURA – 13 impostazioni da 170°C a 235°C per adattare il calore a ogni tipo di capello, da fine a spesso, per uno styling efficace e delicato.",
+      "PRONTA PER SALONE E VIAGGIO – Include tappetino termico, cavo girevole professionale da 3 m e design resistente, ideale per uno styling pratico a casa o in viaggio."
+    ]
+  },
+  {
+    "asin": "B08NKXBJX1",
+    "category": "piastre-capelli",
+    "title": "Bellissima Imetec GT20 400 – Piastra onde per capelli 160-200°C | Per onde larghe e strette | Rivestimento in ceramica | Temperatura regolabile 160°C-200°C",
+    "brand": "BELLISSIMA",
+    "model": "11738",
+    "image": "https://m.media-amazon.com/images/I/41JV819taFL._SL500_.jpg",
+    "price": {
+      "value": 39.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 18,
+      "salesRank": 197,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "Piastra a onde 2 in 1: reversibile con doppio profilo per ottenere due stili di onde",
+      "Rivestimento in ceramica per capelli protetti e luminosi",
+      "Thermo Control: regolazione elettronica della temperatura da 160°C a 200°C (3 livelli)",
+      "Basta un click per ruotare la piastra e variare lo stile"
+    ]
+  },
+  {
+    "asin": "B015O6A68K",
+    "category": "piastre-capelli",
+    "title": "Bellissima Imetec B9 400 – Piastra per capelli ceramica e cheratina | Styling liscio o mosso | Rivestimento in ceramica e cheratina | Piastre arrotondate",
+    "brand": "BELLISSIMA",
+    "model": "11249",
+    "image": "https://m.media-amazon.com/images/I/4156ka1plPL._SL500_.jpg",
+    "price": {
+      "value": 54.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:53:29.618Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 20,
+      "salesRank": 113,
+      "checkedAt": "2026-12-30T11:53:29.618Z"
+    },
+    "features": [
+      "La piastra per capelli lisci o mossi in una sola passata, per tutti i tipi di capelli; ottima per capelli stressati e fragili",
+      "Il rivestimenti in ceramica e cheratina dona ai capelli vitalità intensa e protezione, per capelli luminosi",
+      "Regolazione digitale della temperatura da 150°C a 230°C; 9 livelli di temperatura",
+      "Il sistema di piastre oscillanti permette di adattare in modo ottimale i capelli alla piastra durante la piega, per un risultato definito ad ogni passata"
+    ]
+  },
+  {
+    "asin": "B00MCSW8X0",
+    "category": "piastre-capelli",
+    "title": "Remington piastra per capelli, larga, ideale capelli lunghi e folti",
+    "brand": "Remington",
     "rating": {
-      "average": 4.5,
-      "count": 10317,
+      "average": 4.6,
+      "count": 31744,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/517bTyEBVkL._SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51LySK+LKFL._SL500_.jpg",
     "opinions": {
       "positive": [
+        "Rapporto qualità-prezzo",
         "Funzionalità",
-        "Riscaldamento rapido",
-        "Rapporto qualità-prezzo"
+        "Durata"
       ],
-      "mixed": [
-        "Adattabilità"
-      ],
+      "mixed": [],
       "negative": [],
       "checkedAt": "2026-11-25T08:56:51+00:00"
     },
     "features": [
-      "Tecnologia Smart Opti Heat per una temperatura costante e mirata per la levigatura in un solo passaggio. Piastre flessibili XL da 110 mm.",
-      "Rivestimento in ceramica Slide per una scorrevolezza 8 volte più morbida e il 20% di capelli più lisci in una sola passata.",
-      "9 livelli di temperatura (da 150 a 230 °C) e riscaldamento ultrarapido (15 secondi). Funzione Pro + 185 °C.",
-      "Sicurezza con blocco della temperatura, piastre e spegnimento automatico dopo 60 minuti. Schermo digitale",
-      "Custodia resistente al calore inclusa"
-    ],
-    "priceHistory": [
-      {
-        "value": 47.74,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 99,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
+      "Remington S5525 Piastra per capelli Caldo Nero",
+      "REMINGTON"
+    ]
   },
   {
-    "asin": "B0CCYPKJHL",
+    "asin": "B07GGFXKJ2",
     "category": "piastre-capelli",
-    "title": "ghd original, Piastra per Capelli Professionale in Ceramica Single Zone",
+    "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm",
     "brand": "ghd",
-    "price": {
-      "value": 139.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
     "rating": {
-      "average": 4.5,
-      "count": 9891,
+      "average": 4.7,
+      "count": 7669,
       "checkedAt": "2026-12-19T10:44:32+00:00",
       "source": "manual"
     },
-    "image": "https://m.media-amazon.com/images/I/41EnhDjMeGL._SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41dVaUaASoL._SL500_.jpg",
     "opinions": {
       "positive": [
-        "Funzionalità",
-        "Morbidezza",
+        "Efficacia",
         "Facilità d'uso",
-        "Riscaldamento rapido"
+        "Riscaldamento"
       ],
       "mixed": [
         "Rapporto qualità-prezzo",
@@ -380,19 +859,7 @@
       "checkedAt": "2026-11-25T08:56:51+00:00"
     },
     "features": [
-      "Scopri l'iconica piastra ghd Original: la sua Tecnologia Single Zone garantisce distribuzione uniforme del calore per offrirti protezione dai danni e morbidezza, con rivestimento glossy per un finish luminoso da salone.",
-      "Fusto arrotondato per creare facilmente onde naturali o ricci definiti, e lamelle basculanti per uno styling veloce",
-      "Usa ghd Original sui capelli asciutti. Attendi il riscaldamento (30 secondi) e procedi con lo styling. Per onde, ruota leggermente il polso a metà passaggio."
-    ],
-    "priceHistory": [
-      {
-        "value": 139.99,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ],
-    "listPrice": {
-      "value": 219,
-      "checkedAt": "2026-12-30T11:36:36.357Z"
-    }
+      "Piastra lisciante intelligente con tecnologia Ultra-zone che mantiene la temperatura di styling ottimale per risultati impeccabili."
+    ]
   }
 ]

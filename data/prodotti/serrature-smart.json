@@ -2,8 +2,8 @@
   {
     "asin": "B0DN1SZCTL",
     "category": "serrature-smart",
-    "title": "Nuki Smart Lock Ultra, serratura elettronica con Bluetooth",
-    "brand": "Nuki",
+    "title": "Nuki Smart Lock Ultra, serratura elettronica, Matter, Wi-Fi e Bluetooth | Cilindro universale incluso, montaggio facile senza forare, smartphone come chiave, accesso remoto, Apple Home, Google Home",
+    "brand": "NUKI",
     "image": "https://m.media-amazon.com/images/I/31Di+OAg3NL._SL500_.jpg",
     "rating": {
       "average": 4.6,
@@ -35,7 +35,7 @@
     "price": {
       "value": 449.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "checkedAt": "2026-12-30T11:47:10.923Z",
       "source": "api"
     },
     "priceHistory": [
@@ -43,7 +43,14 @@
         "value": 449.93,
         "at": "2026-12-30T11:36:36.357Z"
       }
-    ]
+    ],
+    "model": "221145",
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 64958,
+      "checkedAt": "2026-12-30T11:47:10.923Z"
+    }
   },
   {
     "asin": "B0F2HM2P6F",
@@ -136,26 +143,6 @@
     }
   },
   {
-    "asin": "B0BMQ3B3SC",
-    "category": "serrature-smart",
-    "title": "Veise Chiavistello per tastiera con impronte digitali nero",
-    "brand": "Veise",
-    "image": "https://m.media-amazon.com/images/I/41g+7lgsBDL._SL500_.jpg",
-    "rating": {
-      "average": 4.4,
-      "count": 4797,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "features": [
-      "Sblocco delle impronte digitali: identifica la tua impronta digitale entro 0,3 secondi, sblocca la porta entro 1 secondo. Il tasso di riconoscimento biometrico delle impronte digitali è del 99,99%.",
-      "[4 in 1] Sblocco: 20 impronte digitali+20 password+2 chiavi di riserva per uso familiare+password monouso per i visitatori temporanei, la password monouso verrà automaticamente eliminata dopo l'uso.",
-      "Blocco di sicurezza: \"Smart Door locking\" - La serratura della porta si blocca automaticamente in 10-99 secondi; Premere e tenere premuto qualsiasi tasto per 2 secondi per \"One touch Lock\"; manopola girevole blocco/sblocco in 1 secondo dall'interno.",
-      "Facile da installare: un cacciavite può completare l'installazione in pochi minuti, adatto a tutte le porte standard americane per mancini e destrorsi. Certificazione standard ANSI Grado 3, sicuro e durevole;",
-      "Garanzia di qualità: Veise offre almeno 1 anno di garanzia e supporto telefonico online a vita dal lunedì al venerdì dalle 9:00 alle 17:00 EST e servizio e-mail post-vendita 24/7."
-    ]
-  },
-  {
     "asin": "B082D4QM2V",
     "category": "serrature-smart",
     "title": "WELOCK PCBWIFIBOX Serratura Smart con WiFi e Password, RFI",
@@ -237,38 +224,6 @@
     ]
   },
   {
-    "asin": "B084LCQ751",
-    "category": "serrature-smart",
-    "title": "Nuki 220.519 Combo 2.0 (Smart Lock Elettronica Porta Blocc",
-    "brand": "Nuki",
-    "image": "https://m.media-amazon.com/images/I/31-fb-DYS7L._SL500_.jpg",
-    "price": {
-      "value": 232.57,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:36:36.357Z",
-      "source": "api"
-    },
-    "rating": {
-      "average": 4.4,
-      "count": 1852,
-      "checkedAt": "2026-12-19T10:44:32+00:00",
-      "source": "manual"
-    },
-    "features": [
-      "Ti risparmiate ancora con la chiave fisica? Già sentito da Nuki? In futuro il Nuki Smart Lock assume la tua gestione della porta, apre e blocca la porta tramite smartphone o automaticamente. Personalizzabile come le vostre esigenze.",
-      "Gadget intelligente per i tipi di Smart – Ancora una volta pianificata una sessione di calcio e arrivate a casa troppo tardi per aprire la porta ai vostri amici? Nessun problema, con il Nuki Combo aprirete comodamente la porta dei vostri amici, anche se non siete a casa.",
-      "Una combinazione che ti piacerà. Controlla e gestisci il tuo Nuki Smart Lock comodamente da remoto con Nuki Combo 2. 0, composto da Nuki Smart Lock 2. 0 e bridge",
-      "Facile da spostare: in meno di 3 minuti lo Smart Lock viene montato sul vostro lucchetto esistente – senza viti o viti e può essere rimosso completamente senza lasciare residui.",
-      "Copertura di installazione – Verificare se Nuki si adatta davvero alla vostra porta. Rispondi ad alcune domande per verificare se è possibile montare il Nuki Smart Lock sul vostro lucchetto esistente sotto nuki. io/a quadretti"
-    ],
-    "priceHistory": [
-      {
-        "value": 232.57,
-        "at": "2026-12-30T11:36:36.357Z"
-      }
-    ]
-  },
-  {
     "asin": "B0FLCHY1KL",
     "category": "serrature-smart",
     "title": "WELOCK U81 Smart Lock Ultra,Serratura Smart Impronta Digit",
@@ -301,6 +256,38 @@
     ]
   },
   {
+    "asin": "B084LCQ751",
+    "category": "serrature-smart",
+    "title": "Nuki 220.519 Combo 2.0 (Smart Lock Elettronica Porta Blocc",
+    "brand": "Nuki",
+    "image": "https://m.media-amazon.com/images/I/31-fb-DYS7L._SL500_.jpg",
+    "price": {
+      "value": 232.57,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:36:36.357Z",
+      "source": "api"
+    },
+    "rating": {
+      "average": 4.4,
+      "count": 1852,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "features": [
+      "Ti risparmiate ancora con la chiave fisica? Già sentito da Nuki? In futuro il Nuki Smart Lock assume la tua gestione della porta, apre e blocca la porta tramite smartphone o automaticamente. Personalizzabile come le vostre esigenze.",
+      "Gadget intelligente per i tipi di Smart – Ancora una volta pianificata una sessione di calcio e arrivate a casa troppo tardi per aprire la porta ai vostri amici? Nessun problema, con il Nuki Combo aprirete comodamente la porta dei vostri amici, anche se non siete a casa.",
+      "Una combinazione che ti piacerà. Controlla e gestisci il tuo Nuki Smart Lock comodamente da remoto con Nuki Combo 2. 0, composto da Nuki Smart Lock 2. 0 e bridge",
+      "Facile da spostare: in meno di 3 minuti lo Smart Lock viene montato sul vostro lucchetto esistente – senza viti o viti e può essere rimosso completamente senza lasciare residui.",
+      "Copertura di installazione – Verificare se Nuki si adatta davvero alla vostra porta. Rispondi ad alcune domande per verificare se è possibile montare il Nuki Smart Lock sul vostro lucchetto esistente sotto nuki. io/a quadretti"
+    ],
+    "priceHistory": [
+      {
+        "value": 232.57,
+        "at": "2026-12-30T11:36:36.357Z"
+      }
+    ]
+  },
+  {
     "asin": "B08XQVGF9Z",
     "category": "serrature-smart",
     "title": "Homematic IP Smart Home Türschlossantrieb, elektronisches",
@@ -326,6 +313,105 @@
         "value": 104.52,
         "at": "2026-12-30T11:36:36.357Z"
       }
+    ]
+  },
+  {
+    "asin": "B09Z12511S",
+    "category": "serrature-smart",
+    "title": "Kwikset Halifax 991 - Maniglia per porta con funzione chiave e serratura a cilindro singolo, con SmartKey e Microban, nichel satinato",
+    "brand": "Kwikset",
+    "model": "99910-067",
+    "image": "https://m.media-amazon.com/images/I/21cwlhazB0L._SL500_.jpg",
+    "price": {
+      "value": 60.54,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:47:10.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "checkedAt": "2026-12-30T11:47:10.923Z"
+    },
+    "features": [
+      "Stile di design e sicurezza superiore con questo prodotto della serie Kwikset Signature",
+      "Per l'uso su porte esterne dove è necessario un ingresso con serratura e sicurezza",
+      "Con tecnologia di sicurezza SmartKey che protegge dalle moderne tecniche di intrusione e consente la sostituzione della serratura in pochi secondi",
+      "La tecnologia di chiusura di sicurezza SmartKey è compatibile con il profilo chiave Kwikset (KW1) o le opzioni di profilo chiave (SC1)",
+      "La serratura dispone di 2 piastre intercambiabili: angoli arrotondati e angoli rettangolari"
+    ]
+  },
+  {
+    "asin": "B0FTGRFQ8N",
+    "category": "serrature-smart",
+    "title": "Kwikset Serratura a chiavistello 660, nero opaco rotondo esterno con chiave anteriore porta di ingresso, resistente al pick resistant SmartKey Rekey Security, singolo cilindro Dead Bolt",
+    "brand": "Kwikset",
+    "model": "96600-882",
+    "image": "https://m.media-amazon.com/images/I/31nGmVtNTML._SL500_.jpg",
+    "price": {
+      "value": 48.29,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:47:10.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "checkedAt": "2026-12-30T11:47:10.923Z"
+    },
+    "features": [
+      "Chiave: da utilizzare su porte che richiedono un alto livello di sicurezza, girare il blocco interno del pezzo, chiusura esterna utilizzando una chiave. Consigliato per porte rivolte verso l'esterno",
+      "SICUREZZA SMARTKEY: la tecnologia SmartKey Security di Kwikset protegge dalle tecniche avanzate di rodaggio e consente di ri-chiave il lucchetto in pochi secondi",
+      "Facile da installare: fai da te, si installa in pochi minuti con un solo cacciavite, se alla porta manca un foro di supporto sul fondo della maniglia avrai bisogno di un trapano, istruzioni fornite",
+      "Adatto per porte standard: si adatta a porte di dimensioni standard da 2,5 a 1 cm a 2,5-1,9 cm di spessore, il fermo si adatta a 5-1 cm o 2-1,9 cm facendo scorrere il perno di regolazione durante l'installazione",
+      "Chiusura regolabile: con una semplice rotazione durante l'installazione, il fermo può essere regolato a 5-1 cm o 5-1,9 cm per adattarsi a tutte le porte standard"
+    ]
+  },
+  {
+    "asin": "B0DZCJCKHV",
+    "category": "serrature-smart",
+    "title": "SwitchBot WiFi Smart Lock Ultra Con Tastierino Touchscreen, Serratura Smart Con Impronte Digitali, Serratura Elettronica Con Batteria Ricaricabile, Adatta A Porte Europee, Matter/Alexa/Google",
+    "brand": "SwitchBot",
+    "model": "W5600000",
+    "image": "https://m.media-amazon.com/images/I/41nJQDiNFYL._SL500_.jpg",
+    "price": {
+      "value": 199.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:47:10.923Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 2559,
+      "checkedAt": "2026-12-30T11:47:10.923Z"
+    },
+    "features": [
+      "Ultra veloce, silenziosa e intelligente: SwitchBot Lock Ultra apre la porta in soli 1,75 secondi grazie al motore di nuova generazione. Prima dell’installazione, verificare che la serratura sia compatibile, che il chiavistello giri facilmente a mano e che la porta si chiuda correttamente; se la serratura richiede troppa forza o la porta non è allineata, regolare la serratura o l’incontro prima dell’uso. Risultati possono variare in base all’ambiente di utilizzo e alle condizioni della porta.",
+      "Sblocca la tua porta come vuoi, grazie a 18 diverse opzioni Abbinato all’Hub Mini compatibile con Matter e al nuovo Tastiera Tattile, SwitchBot Lock Ultra ti offre fino a 18 opzioni di sblocco: impronta digitale, codice di accesso, scheda NFC, comandi vocali, controllo remoto tramite app, sblocco automatico e tanto altro. Compatibile con Apple Home tramite Matter: controlla la porta direttamente da iPhone, Apple Watch o iPad.",
+      "Triplo sistema di alimentazione per la massima tranquillità SwitchBot Lock Ultra è dotato di una batteria principale ricaricabile e di una batteria di emergenza, per garantire sempre uno sblocco della porta senza intoppi. Durante la ricarica della batteria principale, quella di backup si attiva automaticamente. E se entrambe si scaricano, entra in funzione la tecnologia Micro-Electric Unlock, che utilizza la minima energia residua, evitando di restare bloccati fuori. Per prestazioni ottimali, ricarica il dispositivo non appena ricevi l'avviso di batteria scarica.",
+      "Design sottile e perfettamente integrato, compatibile con ancora più serrature SwitchBot Lock Ultra è dotato di una struttura interamente in metallo più sottile del 50%, con un sistema di rilascio rapido magnetico e un anello di montaggio perfettamente aderente, per un’installazione a filo senza bisogno di attrezzi né fori. Si applica facilmente senza danneggiare la serratura esistente. Include tre rivestimenti effetto legno per integrarsi perfettamente con lo stile della casa. Il kit accessori opzionale (venduto separatamente) supporta il 99% dei tipi di serratura non standard.",
+      "Funzioni di sicurezza avanzate Aggiornamenti in tempo reale sullo stato della porta e della serratura, con avvisi in caso di porta non chiusa correttamente. Il sistema di blocco magnetico automatico garantisce la corretta chiusura della porta in base al suo stato, per una maggiore sicurezza. Le impronte digitali vengono archiviate localmente per una migliore protezione dei dati. In qualsiasi momento è possibile controllare tramite l'app i registri del dispositivo per monitorare le aperture e chiusure della porta, con dettagli su modalità e utenti."
+    ]
+  },
+  {
+    "asin": "B0BMQ3B3SC",
+    "category": "serrature-smart",
+    "title": "Veise Chiavistello per tastiera con impronte digitali nero",
+    "brand": "Veise",
+    "image": "https://m.media-amazon.com/images/I/41g+7lgsBDL._SL500_.jpg",
+    "rating": {
+      "average": 4.4,
+      "count": 4797,
+      "checkedAt": "2026-12-19T10:44:32+00:00",
+      "source": "manual"
+    },
+    "features": [
+      "Sblocco delle impronte digitali: identifica la tua impronta digitale entro 0,3 secondi, sblocca la porta entro 1 secondo. Il tasso di riconoscimento biometrico delle impronte digitali è del 99,99%.",
+      "[4 in 1] Sblocco: 20 impronte digitali+20 password+2 chiavi di riserva per uso familiare+password monouso per i visitatori temporanei, la password monouso verrà automaticamente eliminata dopo l'uso.",
+      "Blocco di sicurezza: \"Smart Door locking\" - La serratura della porta si blocca automaticamente in 10-99 secondi; Premere e tenere premuto qualsiasi tasto per 2 secondi per \"One touch Lock\"; manopola girevole blocco/sblocco in 1 secondo dall'interno.",
+      "Facile da installare: un cacciavite può completare l'installazione in pochi minuti, adatto a tutte le porte standard americane per mancini e destrorsi. Certificazione standard ANSI Grado 3, sicuro e durevole;",
+      "Garanzia di qualità: Veise offre almeno 1 anno di garanzia e supporto telefonico online a vita dal lunedì al venerdì dalle 9:00 alle 17:00 EST e servizio e-mail post-vendita 24/7."
     ]
   }
 ]
