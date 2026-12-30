@@ -168,12 +168,23 @@ async function call(path: string, body: Record<string, unknown>): Promise<Record
     }
     if (!res.ok) throw new Error(`${path}: HTTP ${res.status} ${(await res.text()).slice(0, 300)}`);
     await sleep(1100); // circa 1 richiesta al secondo
-    return (await res.json()) as Record<string, unknown>;
+    const json = (await res.json()) as Record<string, unknown>;
+    if (process.env.AMAZON_CREATORS_DEBUG === "true") debugDump(json);
+    return json;
   }
 }
 
-/** true se Amazon sta restituendo stelle e recensioni (dopo almeno una chiamata). */
-export const reviewsAvailable = () => reviewResourcesAllowed;
+/** Diagnostica: stampa nei log le parti della risposta che servono per controllare la lettura dei dati. */
+function debugDump(json: Record<string, unknown>) {
+  const raw = pick(json, "itemsResult.items") ?? pick(json, "searchResult.items");
+  const items = Array.isArray(raw) ? raw : [];
+  if (!items.length) console.log("[debug] risposta senza prodotti:", JSON.stringify(json).slice(0, 1500));
+  for (const it of items) {
+    const part = (k: string) => JSON.stringify(pick(it, k) ?? null);
+    console.log(`[debug] ${part("asin")} offersV2=${part("offersV2").slice(0, 1200)}`);
+    console.log(`[debug]   browseNodeInfo=${part("browseNodeInfo").slice(0, 600)} customerReviews=${part("customerReviews").slice(0, 300)}`);
+  }
+}
 
 function itemsOf(json: Record<string, unknown>): ApiItem[] {
   const raw = pick(json, "searchResult.items") ?? pick(json, "itemsResult.items") ?? pick(json, "items");

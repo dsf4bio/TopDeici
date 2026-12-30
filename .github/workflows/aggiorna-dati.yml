@@ -25,6 +25,11 @@ on:
         default: aggiorna
         type: choice
         options: [aggiorna, popola]
+      debug:
+        description: "Stampa nei log le risposte di Amazon (per controlli)"
+        required: false
+        default: false
+        type: boolean
       categorie:
         description: "Solo queste categorie (slug separati da spazio). Vuoto = tutte le pubblicate. in-attesa = tutte quelle in attesa (solo con popola)"
         required: false
@@ -55,6 +60,7 @@ jobs:
           AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
           AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
           AMAZON_CREATORS_VERSION: ${{ secrets.AMAZON_CREATORS_VERSION }}
+          AMAZON_CREATORS_DEBUG: ${{ github.event.inputs.debug || 'false' }}
       - run: npm run dati:verifica
       - name: Commit dei dati aggiornati
         run: |

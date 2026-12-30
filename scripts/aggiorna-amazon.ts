@@ -9,7 +9,7 @@
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { getItems, reviewsAvailable } from "../src/lib/amazon/creators-api";
+import { getItems } from "../src/lib/amazon/creators-api";
 import { DATA_DIR, getCategories } from "../src/lib/catalog";
 import { EXCLUSION_LABELS, rankCategory } from "../src/lib/ranking";
 import type { Product } from "../src/lib/types";
@@ -26,6 +26,7 @@ function addToHistory(history: Product["priceHistory"], value: number, at: strin
 const categories = getCategories().filter((c) => only.length === 0 || only.includes(c.slug));
 const now = new Date().toISOString();
 let touched = 0;
+let withReviews = 0;
 
 async function main() {
 for (const category of categories) {
@@ -50,6 +51,7 @@ for (const category of categories) {
     // Stelle e recensioni, solo se arrivano davvero dalle API: sostituiscono quelle rilevate a mano.
     if (item.starRating !== undefined && item.reviewCount !== undefined) {
       p.rating = { average: item.starRating, count: item.reviewCount, checkedAt: now, source: "api" };
+      withReviews++;
     }
     if (p.amazon) p.amazon = { ...p.amazon, salesRank: item.salesRank ?? p.amazon.salesRank, checkedAt: now };
     if (item.price !== undefined && item.available !== false) {
@@ -77,7 +79,11 @@ for (const category of categories) {
 }
 
 console.log(`Aggiornati ${touched} prodotti.`);
-console.log(reviewsAvailable() ? "Stelle e recensioni ricevute dalle API." : "Stelle e recensioni NON disponibili dalle API: restano quelle inserite a mano.");
+console.log(
+  withReviews
+    ? `Stelle e recensioni ricevute dalle API per ${withReviews} prodotti.`
+    : "Stelle e recensioni NON ricevute dalle API: restano quelle inserite a mano.",
+);
 }
 
 main().catch((e) => {
