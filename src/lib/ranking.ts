@@ -35,7 +35,12 @@ function isStale(iso: string | undefined, now: Date, maxAgeDays: number): boolea
   return now.getTime() - time > maxAgeDays * DAY_MS;
 }
 
-export function rankCategory(products: Product[], category: Pick<Category, "minReviews">, now = new Date()): RankingResult {
+export function rankCategory(
+  products: Product[],
+  category: Pick<Category, "minReviews">,
+  now = new Date(),
+  { requireVerifiedRating = RANKING.requireVerifiedRating }: { requireVerifiedRating?: boolean } = {},
+): RankingResult {
   const excluded: RankingResult["excluded"] = [];
   const exclude = (product: Product, reason: ExclusionReason) => excluded.push({ product, reason });
   const maxAge = RANKING.maxDataAgeDays;
@@ -47,6 +52,7 @@ export function rankCategory(products: Product[], category: Pick<Category, "minR
   for (const p of products) {
     const editorialOnly = !p.rating && !p.amazon && p.editorialRank !== undefined;
     if (p.active === false) exclude(p, "inattivo");
+    else if (requireVerifiedRating && !p.rating) exclude(p, "valutazione-mancante");
     else if (!p.price && !editorialOnly) exclude(p, "prezzo-mancante");
     else if (p.price && p.price.value < RANKING.minPrice) exclude(p, "prezzo-basso");
     else if (p.price && !editorialOnly && isStale(p.price.checkedAt, now, maxAge)) exclude(p, "dati-scaduti");

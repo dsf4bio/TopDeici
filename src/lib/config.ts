@@ -18,6 +18,11 @@ export const RANKING = {
   minPrice: 25,
   /** Valutazione media minima (inclusa). */
   minRating: 4.4,
+  /**
+   * true: entrano in classifica solo prodotti con stelle e numero di recensioni verificati (dalle API o dalla redazione),
+   * come promette il sito. I soli segnali delle API ("almeno 4 stelle", senza numero di recensioni) non bastano.
+   */
+  requireVerifiedRating: true,
   /** Recensioni minime: più di 100. */
   minReviewsFloor: 101,
   /** Soglia relativa: almeno questa frazione della mediana delle recensioni dei candidati. */

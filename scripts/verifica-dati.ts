@@ -41,10 +41,9 @@ for (const c of getPendingCategories()) {
   try {
     const products = getProducts(c.slug);
     if (products.length === 0) continue;
-    const ranked = rankCategory(products, c).ranked;
-    const verified = ranked.filter((p) => p.rating).length;
+    const verified = rankCategory(products, c).ranked.length; // di default servono stelle e recensioni verificate
     pendingRows.push(
-      `${c.slug.padEnd(34)} ${String(verified).padStart(2)} con stelle e recensioni verificate su ${ranked.length} in classifica` +
+      `${c.slug.padEnd(34)} ${String(verified).padStart(2)} idonei con stelle e recensioni verificate, ${products.length} candidati da verificare` +
         (verified >= RANKING.size ? "  → PRONTA DA PUBBLICARE (spostare la riga in EXTRA)" : ""),
     );
   } catch (e) {
