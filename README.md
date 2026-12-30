@@ -1,6 +1,6 @@
 # TopDieci.click
 
-Portale di classifiche dei 10 migliori prodotti Amazon.it per categoria: 10 aree, 100 categorie, criteri pubblici e
+Portale di classifiche dei 10 migliori prodotti Amazon.it per categoria: 13 aree, quasi 150 categorie, criteri pubblici e
 nessun dato inventato.
 
 Stack: **Next.js 15 (App Router) + React 19 + TypeScript**, CSS con design system proprio (nessuna libreria UI),
@@ -37,8 +37,9 @@ src/
     globals.css              design system "Banco di prova"
   components/                componenti riutilizzabili (schede, tabella, breadcrumb, ricerca…)
   content/
-    macro.ts                 le 10 aree
-    categorie.ts             le 100 categorie (una riga ciascuna) con le caratteristiche da confrontare
+    macro.ts                 le 13 aree
+    categorie.ts             le categorie (una riga ciascuna) con le caratteristiche da confrontare
+    categorie-nuove.ts       categorie aggiunte dopo, e quelle pronte ma in attesa di prodotti (IN_ATTESA)
     guide/                   guide editoriali complete (oggi: friggitrici, robot aspirapolvere, cuffie)
     evidenza.ts              categorie in evidenza in homepage
   lib/
@@ -51,15 +52,15 @@ src/
 data/prodotti/<slug>.json    i prodotti di ogni categoria (inizialmente vuoto)
 scripts/                     import CSV, aggiornamento da Amazon, verifica dati
 templates/                   modello CSV per l'import
-.github/workflows/           aggiornamento quotidiano dei dati
+.github/workflows/           aggiornamento dei prezzi due volte al giorno
 ```
 
 ## Come funziona la classifica
 
 Tutto in `src/lib/ranking.ts`, parametri in `src/lib/config.ts`, spiegazione pubblica in `/metodologia`.
 
-1. **Requisiti minimi**: prezzo ≥ 25 €, valutazione **> 4,5**, dati verificati negli ultimi 45 giorni, recensioni ≥
-   max(50, 20% della mediana dei candidati) oppure soglia fissa per categoria (`minReviews` in `categorie.ts`).
+1. **Requisiti minimi**: prezzo ≥ 25 €, valutazione **≥ 4,4**, più di 100 recensioni (o soglia fissa per categoria,
+   `minReviews` in `categorie.ts`), dati verificati negli ultimi 90 giorni.
 2. **Media bayesiana**: le valutazioni con poche recensioni vengono avvicinate alla media della categoria.
 3. **Punteggio 0–100**: 55% valutazione corretta, 30% volume recensioni (scala logaritmica), 15% giudizio editoriale
    (`editorialScore` 0–1 nel file prodotto).
@@ -91,38 +92,34 @@ npm run dati:verifica                          # stato di tutte le categorie
 Ogni riga deve avere `verificato_il`: è la data in cui hai letto prezzo, stelle e recensioni su Amazon.it. Le righe
 aggiornano per ASIN; i campi vuoti non cancellano quelli esistenti. Se c'è un errore, nessun file viene modificato.
 
-### 0. Riempire tutte le classifiche in automatico (consigliato)
+### 0. Cercare nuovi prodotti in automatico
 
-`npm run dati:popola` cerca su Amazon.it i prodotti di tutte le 100 categorie (prezzo da 25 €, almeno 4 stelle,
-disponibili), li ordina e salva i candidati in `data/prodotti/`. Gira ogni giorno con GitHub Actions
-(workflow "Aggiorna classifiche Amazon"): servono solo i tre secret della Creators API. Le parole chiave e il reparto
-Amazon di ogni categoria sono in `src/content/categorie.ts` (`SEARCH`).
+`npm run dati:popola -- <slug>` cerca su Amazon.it i prodotti di una categoria (prezzo da 25 €, almeno 4 stelle,
+disponibili), li ordina e salva i candidati in `data/prodotti/`. Non gira da solo: si lancia a mano da GitHub Actions
+(workflow "Aggiorna classifiche Amazon", modo `popola`). Le parole chiave e il reparto Amazon di ogni categoria sono in
+`src/content/categorie.ts` (`SEARCH`) e `src/content/categorie-nuove.ts` (`EXTRA_SEARCH`).
 
-Nota: le API Amazon non forniscono il numero di recensioni né la media esatta delle stelle. Il filtro più severo
-disponibile è "almeno 4 stelle"; l'ordine usa la ricerca Amazon per recensioni e la classifica vendite. Per applicare la
-soglia di 4,5 stelle a un prodotto, inserisci stelle e recensioni con l'import CSV: hanno la precedenza.
+Stelle e recensioni: lo script chiede ad Amazon il campo `customerReviews`. Se l'account lo riceve vengono salvate con
+fonte `api`; altrimenti valgono quelle inserite con l'import CSV.
 
 ### 2. Aggiornamento automatico da Amazon (immagini, prezzi, disponibilità)
 
 PA-API 5 è stata ritirata nel 2026: il client usa la **Creators API** (OAuth 2.0).
 
-1. In Associates Central → Creators API crea le credenziali.
-2. Imposta `AMAZON_CREATORS_CLIENT_ID`, `AMAZON_CREATORS_CLIENT_SECRET`, `AMAZON_CREATORS_TOKEN_URL`
-   (URL del token della tua regione).
-3. `npm run dati:aggiorna` (o `npm run dati:aggiorna -- monitor` per una sola categoria).
+1. In Associates Central → Creators API crea le credenziali e annota la versione (3.2 per l'Europa).
+2. Imposta `AMAZON_CREATORS_CLIENT_ID`, `AMAZON_CREATORS_CLIENT_SECRET` e `AMAZON_CREATORS_VERSION`: l'indirizzo del
+   token e il formato della richiesta si scelgono da soli in base alla versione.
+3. `npm run dati:aggiorna` (o `npm run dati:aggiorna -- monitor tv` per alcune categorie).
 
-**Da verificare al primo collegamento** (`src/lib/amazon/creators-api.ts`): percorso di GetItems, nomi delle risorse
-OffersV2 e forma della risposta. Autenticazione, host, intestazioni e campi della richiesta seguono la documentazione
-pubblica di Amazon; la lettura della risposta è difensiva e lascia vuoto ciò che non trova.
-
-Il workflow `.github/workflows/aggiorna-dati.yml` lo esegue ogni giorno e fa commit dei dati: Vercel ripubblica il sito.
-Servono i secret del repository con gli stessi nomi.
+Il workflow `.github/workflows/aggiorna-dati.yml` lo esegue due volte al giorno e fa commit dei dati: Vercel ripubblica
+il sito. Servono i secret del repository con gli stessi nomi.
 
 ## Regole Amazon già applicate
 
 - Il prezzo si mostra **solo se arriva dalle API ed è più recente di 24 ore**, con data e ora; altrimenti
-  "Prezzo aggiornato su Amazon.it". Le pagine si rigenerano ogni ora (`REVALIDATE_SECONDS`), così i prezzi scaduti
-  spariscono da soli.
+  "Prezzo aggiornato su Amazon.it". Le pagine sono in cache sui server di Vercel e condivise da tutti i visitatori;
+  si rigenerano al massimo ogni ora (`REVALIDATE_SECONDS`) e il limite dei prezzi tiene conto di quell'ora, così
+  nemmeno una copia in cache mostra un prezzo più vecchio di 24 ore.
 - Le immagini sono caricate direttamente dai server Amazon, senza copie né ottimizzazioni sul nostro dominio.
 - Link con `rel="sponsored nofollow"`, dichiarazione "In qualità di Affiliato Amazon…" nel footer e in `/affiliazione`.
 - I dati strutturati non usano `AggregateRating` (Google non lo accetta per valutazioni di siti terzi).

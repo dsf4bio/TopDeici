@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { SearchEntry } from "@/lib/catalog";
 
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "").replace(/[^a-z0-9 ]/g, " ");
@@ -22,8 +22,13 @@ function score(entry: SearchEntry, terms: string[]): number {
   return total + (entry.ready ? 1 : 0);
 }
 
-export function SearchResults({ index, initial }: { index: SearchEntry[]; initial: string }) {
-  const [q, setQ] = useState(initial);
+export function SearchResults({ index }: { index: SearchEntry[] }) {
+  const [q, setQ] = useState("");
+  // La pagina è statica: il testo cercato arriva dall'indirizzo (?q=...) e si legge dopo il caricamento.
+  useEffect(() => {
+    const initial = new URLSearchParams(window.location.search).get("q")?.slice(0, 80);
+    if (initial) setQ(initial);
+  }, []);
   const results = useMemo(() => {
     const terms = norm(q).split(" ").filter((t) => t.length > 1);
     if (!terms.length) return [];

@@ -4,7 +4,7 @@ import { CATEGORIES } from "@/content/categorie";
 import { MACRO_CATEGORIES } from "@/content/macro";
 import { GUIDES } from "@/content/guide";
 import { FEATURED } from "@/content/evidenza";
-import { RANKING } from "./config";
+import { RANKING, REVALIDATE_SECONDS } from "./config";
 import { rankCategory } from "./ranking";
 import { dealOf, type Deal } from "./insights";
 import type { Category, Product, RankedProduct, RankingResult } from "./types";
@@ -36,16 +36,19 @@ export function getProducts(slug: string): Product[] {
   return data as Product[];
 }
 
-const cache = new Map<string, RankingResult>();
+// Cache in memoria condivisa da tutte le richieste dello stesso server. I file prodotto cambiano solo con un
+// nuovo deploy, ma la classifica dipende anche dalla data (dati scaduti dopo 90 giorni): per questo la cache
+// scade insieme alle pagine, così una pagina rigenerata non usa mai una classifica calcolata giorni prima.
+const cache = new Map<string, { result: RankingResult; at: number }>();
+const CACHE_MS = REVALIDATE_SECONDS * 1000;
 
 export function getRanking(slug: string): RankingResult {
   const category = getCategory(slug);
   if (!category) throw new Error(`Categoria sconosciuta: ${slug}`);
-  let result = cache.get(slug);
-  if (!result) {
-    result = rankCategory(getProducts(slug), category);
-    cache.set(slug, result);
-  }
+  const hit = cache.get(slug);
+  if (hit && Date.now() - hit.at < CACHE_MS) return hit.result;
+  const result = rankCategory(getProducts(slug), category);
+  cache.set(slug, { result, at: Date.now() });
   return result;
 }
 

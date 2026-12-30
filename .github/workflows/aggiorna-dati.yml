@@ -1,4 +1,4 @@
-# Aggiorna ogni giorno prezzi e disponibilità dei prodotti in classifica tramite Amazon Creators API,
+# Aggiorna due volte al giorno prezzi e disponibilità dei prodotti in classifica tramite Amazon Creators API,
 # poi fa il commit dei dati: Vercel ripubblica il sito da solo.
 #
 # Prima volta: in GitHub, Settings > Secrets and variables > Actions > New repository secret, crea
@@ -6,14 +6,16 @@
 # poi in Actions > "Aggiorna classifiche Amazon" premi "Run workflow" (meglio prima su una sola categoria).
 #
 # Modalità:
-#   aggiorna (predefinita, anche quella giornaliera): prezzo, disponibilità, immagini dei prodotti già scelti
+#   aggiorna (predefinita, anche quella automatica): prezzo, disponibilità, immagini dei prodotti già scelti
 #   popola: cerca nuovi prodotti su Amazon e rifà gli elenchi. Solo a mano, categoria per categoria.
 
 name: Aggiorna classifiche Amazon
 
 on:
   schedule:
-    - cron: "17 4 * * *" # ogni giorno alle 04:17 UTC
+    # Due volte al giorno: i prezzi si mostrano solo se hanno meno di 24 ore, così anche se un aggiornamento
+    # non riesce i prezzi restano visibili fino al successivo. Ogni aggiornamento ripubblica il sito e svuota la cache.
+    - cron: "17 4,16 * * *" # alle 04:17 e alle 16:17 UTC
   workflow_dispatch:
     inputs:
       modo:

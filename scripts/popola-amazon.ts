@@ -1,7 +1,7 @@
 // Riempie (e rinnova) le classifiche di tutte le categorie con prodotti reali presi da Amazon.it
 // tramite Creators API. Nessun dato viene inventato: tutto ciò che si salva arriva dalla risposta di Amazon.
 //
-//   npm run dati:popola                     tutte le 100 categorie (circa 7 minuti)
+//   npm run dati:popola                     tutte le categorie (circa 10 minuti)
 //   npm run dati:popola -- friggitrici-ad-aria monitor   solo alcune categorie
 //
 // Per ogni categoria:

@@ -26,6 +26,7 @@ export const RESOURCES = [
   "itemInfo.title",
   "itemInfo.byLineInfo",
   "itemInfo.features",
+  "itemInfo.manufactureInfo",
   "images.primary.large",
   "offersV2.listings.price",
   "offersV2.listings.availability",

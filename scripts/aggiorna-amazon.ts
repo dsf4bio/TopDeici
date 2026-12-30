@@ -4,7 +4,7 @@
 //   npm run dati:aggiorna            aggiorna tutte le categorie
 //   npm run dati:aggiorna -- monitor tv solo alcune categorie
 //
-// Pensato per girare ogni giorno (vedi .github/workflows/aggiorna-dati.yml).
+// Pensato per girare due volte al giorno (vedi .github/workflows/aggiorna-dati.yml).
 // I prezzi aggiornati qui hanno fonte "api": sono gli unici che il sito mostra, e solo entro 24 ore.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";

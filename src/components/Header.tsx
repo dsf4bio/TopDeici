@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getDeals, getMacros } from "@/lib/catalog";
+import { getCategories, getDeals, getMacros } from "@/lib/catalog";
 import { Logo } from "./Logo";
 import { MacroMenu } from "./MacroMenu";
 
@@ -13,7 +13,7 @@ export function Header() {
         <Logo />
         <div className="nav">
           <div className="nav-desktop">
-            <MacroMenu label="Categorie" items={items} />
+            <MacroMenu label="Categorie" items={items} total={getCategories().length} />
             {hasDeals && <Link href="/offerte" className="nav-deals">Offerte</Link>}
             <Link href="/cerca" className="nav-search" aria-label="Cerca">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
@@ -29,7 +29,7 @@ export function Header() {
             </Link>
           </div>
           <div className="nav-mobile">
-            <MacroMenu label="Menu" items={items} showDeals={hasDeals} />
+            <MacroMenu label="Menu" items={items} total={getCategories().length} showDeals={hasDeals} />
           </div>
         </div>
       </div>

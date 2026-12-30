@@ -6,7 +6,7 @@ import { useEffect, useRef } from "react";
 
 export type MenuItem = { slug: string; code: string; name: string };
 
-export function MacroMenu({ label, items, showDeals = false }: { label: string; items: MenuItem[]; showDeals?: boolean }) {
+export function MacroMenu({ label, items, total, showDeals = false }: { label: string; items: MenuItem[]; total: number; showDeals?: boolean }) {
   const ref = useRef<HTMLDetailsElement>(null);
   const pathname = usePathname();
 
@@ -56,7 +56,7 @@ export function MacroMenu({ label, items, showDeals = false }: { label: string; 
           </Link>
         ))}
         <Link href="/categorie" onClick={close}>
-          <span>150+</span>
+          <span>{total}</span>
           <span>Tutte le categorie</span>
         </Link>
       </nav>

@@ -10,11 +10,10 @@ export const metadata = pageMetadata({
   noindex: true,
 });
 
-type Props = { searchParams: Promise<{ q?: string | string[] }> };
+// Pagina statica e in cache come le altre: il testo cercato (?q=) lo legge il browser.
+export const revalidate = 3600;
 
-export default async function SearchPage({ searchParams }: Props) {
-  const raw = (await searchParams).q;
-  const q = (Array.isArray(raw) ? raw[0] : raw)?.slice(0, 80) ?? "";
+export default function SearchPage() {
   return (
     <div className="container">
       <div className="page-head">
@@ -22,7 +21,7 @@ export default async function SearchPage({ searchParams }: Props) {
         <h1>Cerca</h1>
       </div>
       <div className="doc">
-        <SearchResults index={getSearchIndex()} initial={q} />
+        <SearchResults index={getSearchIndex()} />
       </div>
     </div>
   );
