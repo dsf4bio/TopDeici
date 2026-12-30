@@ -31,6 +31,7 @@ const categories = only.includes("in-attesa")
   ? pending
   : [...getCategories(), ...pending].filter((c) => (only.length === 0 ? !pending.includes(c) : only.includes(c.slug)));
 
+// Si passa al reparto "All" quando nel reparto della categoria restano meno di 5 prodotti pertinenti.
 async function search(c: Category, sortBy: "AvgCustomerReviews" | "Relevance", pages: number): Promise<ApiItem[]> {
   const keywords = c.query ?? c.name.toLowerCase();
   const indexes = [c.searchIndex ?? getMacro(c.macro)?.searchIndex ?? "All", "All"];
@@ -42,7 +43,7 @@ async function search(c: Category, sortBy: "AvgCustomerReviews" | "Relevance", p
         items.push(...batch);
         if (batch.length < 10) break;
       }
-      if (items.length >= 5 || searchIndex === "All") return items;
+      if (items.filter(usable(c)).length >= 5 || searchIndex === "All") return items;
     } catch (e) {
       console.warn(`  ${c.slug}: ricerca nel reparto ${searchIndex} non riuscita (${(e as Error).message.slice(0, 160)})`);
     }
@@ -53,13 +54,16 @@ async function search(c: Category, sortBy: "AvgCustomerReviews" | "Relevance", p
 const usable = (c: Category) => (i: ApiItem) =>
   Boolean(i.title && i.image && i.price !== undefined && i.price >= RANKING.minPrice && i.available !== false && pertinent(i.title, c));
 
-/** Una sola variante per modello (colore, taglia, memoria): resta la prima, cioè la più pertinente. */
+/**
+ * Una sola variante per modello (colore, taglia, memoria): resta la prima, cioè la più pertinente.
+ * Stessa marca e stesso prezzo valgono come stesso modello: sono quasi sempre inserzioni doppie con titoli diversi.
+ */
 function onePerModel(items: ApiItem[]): ApiItem[] {
   const seen = new Set<string>();
   return items.filter((i) => {
-    const key = modelKey(i.title!, i.brand ?? "");
-    if (seen.has(key)) return false;
-    seen.add(key);
+    const keys = [modelKey(i.title!, i.brand ?? ""), `${(i.brand ?? "").toLowerCase()}|${i.price}`];
+    if (keys.some((k) => seen.has(k))) return false;
+    keys.forEach((k) => seen.add(k));
     return true;
   });
 }
@@ -71,15 +75,8 @@ async function populate(c: Category) {
   const now = new Date().toISOString();
   const candidates = new Map<string, { item: ApiItem; reviewSortRank: number }>();
   // reviewSortRank: posizione nella ricerca per recensioni; chi c'è solo per rilevanza viene dopo.
-  const keys = new Set<string>();
-  byReviews.forEach((item, i) => {
-    candidates.set(item.asin, { item, reviewSortRank: i + 1 });
-    keys.add(modelKey(item.title!, item.brand ?? ""));
-  });
-  byRelevance.forEach((item, i) => {
-    if (!candidates.has(item.asin) && !keys.has(modelKey(item.title!, item.brand ?? "")))
-      candidates.set(item.asin, { item, reviewSortRank: byReviews.length + i + 1 });
-  });
+  // onePerModel sull'elenco unito toglie anche i doppioni tra le due ricerche.
+  onePerModel([...byReviews, ...byRelevance]).forEach((item, i) => candidates.set(item.asin, { item, reviewSortRank: i + 1 }));
 
   const file = path.join(DATA_DIR, `${c.slug}.json`);
   const previous = existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as Product[]) : [];

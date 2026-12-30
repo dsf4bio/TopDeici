@@ -26,6 +26,7 @@ const ACCESSORY = [
   "pellicol", "protezion", "cavo", "cavi", "cavett", "tapp", "guarnizion", "prolung", "alimentator", "staff", "coperch",
   "contenitor", "vas", "cuscinett", "distanzial", "ventol", "tappetin", "lam", "punt", "disch", "disco", "cart",
   "abrasiv", "puleggi", "leash", "organizer", "copertur", "supporto", "adattator", "kit pulizi", "set copertur",
+  "bombol", "cilindr", "ricarich", "cinghi", "strap", "correa",
 ];
 
 /**
