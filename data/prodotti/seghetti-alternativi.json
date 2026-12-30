@@ -1,30 +1,5 @@
 [
   {
-    "asin": "B01N07KE46",
-    "category": "seghetti-alternativi",
-    "title": "Bosch Professional 06015A5104 Seghe Alternative GST 18V Li S, 2 x 5.0 Ah, in L-Boxx, Blu",
-    "brand": "Bosch Professional",
-    "model": "06015A5104",
-    "image": "https://m.media-amazon.com/images/I/41b1iPQElgL._SL500_.jpg",
-    "price": {
-      "value": 485,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
-    },
-    "features": [
-      "18 Volt",
-      "Impugnatura a pomolo, profondità di taglio in legno 120 mm",
-      "2 batterie da 5 Ah, caricabatterie rapido GAL 1880 CV, L-BOXX",
-      "AMPShare: Batterie e caricabatteria sono completamente compatibili con il Bosch Professional 18V System e con molti altri utensili del sistema di batterie condiviso multi-marchio AMPShare."
-    ]
-  },
-  {
     "asin": "B00K194J8E",
     "category": "seghetti-alternativi",
     "title": "Makita XVJ03Z 18V LXT - Seghetto alternativo a batteria agli ioni di litio, solo strumento",
@@ -34,13 +9,13 @@
     "price": {
       "value": 338.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
+      "reviewSortRank": 1,
+      "checkedAt": "2026-12-30T11:15:01.268Z"
     },
     "features": [
       "Il motore a velocità variabile costruito in Makita offre 0-2.600 colpi al minuto per un taglio più veloce ed efficiente",
@@ -48,6 +23,81 @@
       "La leva di cambio lama senza attrezzi consente un'installazione e una rimozione più rapide della lama per una maggiore produttività",
       "Grande grilletto a velocità variabile a 2 dita per una maggiore comodità",
       "Calibro pesante, base lavorata con precisione per un taglio liscio e una maggiore durata"
+    ]
+  },
+  {
+    "asin": "B0BDGQKRLS",
+    "category": "seghetti-alternativi",
+    "title": "Makita XVJ04Z 18V LXT® - Seghetto alternativo senza spazzole agli ioni di litio senza spazzole, solo strumento",
+    "brand": "Makita",
+    "model": "XVJ04Z",
+    "image": "https://m.media-amazon.com/images/I/41D4ui-zC6L._SL500_.jpg",
+    "price": {
+      "value": 276.28,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "checkedAt": "2026-12-30T11:15:01.268Z"
+    },
+    "features": [
+      "Makita - Il motore brushless a velocità variabile offre 0-3.000 colpi al minuto per un taglio più veloce ed efficiente",
+      "3 impostazioni orbitali più taglio dritto per l'uso in una vasta gamma di materiali",
+      "La modalità soft no-load crea un taglio iniziale più accurato rallentando aumentando la velocità della lama quando si impegna il materiale",
+      "LED integrato. la luce illumina l'area di lavoro",
+      "Grande grilletto a velocità variabile a 2 dita per una maggiore comodità con pulsante di blocco"
+    ]
+  },
+  {
+    "asin": "B07HJDXV97",
+    "category": "seghetti-alternativi",
+    "title": "Milwaukee (MLW273721) M18 FUEL D-Handle Kit seghetto alternativo",
+    "brand": "Milwaukee",
+    "model": "2737-21",
+    "image": "https://m.media-amazon.com/images/I/31f3In3gZOL._SL500_.jpg",
+    "price": {
+      "value": 865.12,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "checkedAt": "2026-12-30T11:15:01.268Z"
+    },
+    "features": [
+      "Questo prodotto ricondizionato è testato e certificato per apparire e funzionare come nuovo. Il processo di ristrutturazione include test di funzionalità, pulizia di base, ispezione e riconfezionamento. Il prodotto viene spedito con tutti gli accessori pertinenti e può arrivare in una scatola generico"
+    ]
+  },
+  {
+    "asin": "B006WXBD1O",
+    "category": "seghetti-alternativi",
+    "title": "DeWalt, DᴇWALT DCS331N, XJ Seghetto Alternativo a Batteria, in Scatola di Cartone senza Batterie e Caricabatterie, 18V",
+    "brand": "DEWALT",
+    "model": "DCS331N-XJ",
+    "image": "https://m.media-amazon.com/images/I/41Xk32vx58L._SL500_.jpg",
+    "price": {
+      "value": 171,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 2,
+      "salesRank": 34193,
+      "checkedAt": "2026-12-30T11:15:01.268Z"
+    },
+    "features": [
+      "Batteria XR Litio, 18V, potenza resa 400W, corse al minuto 0-3000, lunghezza corsa 26mm, taglio inclinato 45°, max profondità di taglio [legno] 135mm, max profondità [Metallo] 10mm, peso 2.4Kg",
+      "Interruttore di sicurezza contro le partenze accidentali",
+      "Scarpa con possibilità di inclinazione a 45° in entrambi i lati, attacco rapido della lama brevettato senza l'utilizzo della chiave",
+      "Meccanismo bilanciato a basse vibrazioni 3 regolazioni del movimento pendolare",
+      "In dotazione: accessorio per aspirazione, scarpa antigraffio"
     ]
   },
   {
@@ -60,14 +110,14 @@
     "price": {
       "value": 29.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 4,
+      "reviewSortRank": 6,
       "salesRank": 3133,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
+      "checkedAt": "2026-12-30T11:15:01.268Z"
     },
     "features": [
       "DESIGN COMPATTO ED ERGONOMIA: per un utilizzo confortevole e prolungato",
@@ -77,30 +127,30 @@
     ]
   },
   {
-    "asin": "B006WXBD1O",
+    "asin": "B09TB9NF8Y",
     "category": "seghetti-alternativi",
-    "title": "DeWalt, DᴇWALT DCS331N, XJ Seghetto Alternativo a Batteria, in Scatola di Cartone senza Batterie e Caricabatterie, 18V",
-    "brand": "DEWALT",
-    "model": "DCS331N-XJ",
-    "image": "https://m.media-amazon.com/images/I/41Xk32vx58L._SL500_.jpg",
+    "title": "WORX WX542.9 Seghetto alternativo 20V, senza batteria e caricabatterie | Motore brushless, seghetto alternativo professionale con adattatore di aspirazione, ideale per tagli obliqui, PowerShare",
+    "brand": "WORX",
+    "model": "WX542.9",
+    "image": "https://m.media-amazon.com/images/I/41hzqRtY-9L._SL500_.jpg",
     "price": {
-      "value": 170.99,
+      "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 3,
-      "salesRank": 34188,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
+      "reviewSortRank": 5,
+      "salesRank": 29170,
+      "checkedAt": "2026-12-30T11:15:01.268Z"
     },
     "features": [
-      "Batteria XR Litio, 18V, potenza resa 400W, corse al minuto 0-3000, lunghezza corsa 26mm, taglio inclinato 45°, max profondità di taglio [legno] 135mm, max profondità [Metallo] 10mm, peso 2.4Kg",
-      "Interruttore di sicurezza contro le partenze accidentali",
-      "Scarpa con possibilità di inclinazione a 45° in entrambi i lati, attacco rapido della lama brevettato senza l'utilizzo della chiave",
-      "Meccanismo bilanciato a basse vibrazioni 3 regolazioni del movimento pendolare",
-      "In dotazione: accessorio per aspirazione, scarpa antigraffio"
+      "Tecnologia del motore brushless: il motore della sega a batteria WORX ha il 50% di tempo di esercizio in più, il 25% di potenza in più e una durata 10 volte superiore rispetto agli utensili elettrici con motore brush tradizionale.",
+      "Prestazioni di taglio professionali: il nostro seghetto alternativo a batteria WORX è adatto per il taglio di vari materiali. Ha una profondità di taglio massima. 120mm in legno, 50mm in tubo PVC e 10mm in acciaio L'eccellente prestazione di taglio garantisce tagli lisci. La luce LED offre una migliore visibilità nelle aree buie e consente di vedere chiaramente la linea di taglio.",
+      "Cambio della lama senza bisogno di utensili e scarpa per sega regolabile: l'attacco della lama della sega consente un cambio rapido e facile della lama senza strumenti aggiuntivi. Per tagli a mitreggia da 0-45° a destra e sinistra, la lama della sega può essere regolata con precisione senza utensili.",
+      "Velocità variabile: devi solo premere il grilletto per avviare lo strumento e controllare la velocità di taglio, rendendo questa sega perfetta per lavori precisi. Con funzione di blocco per un funzionamento continuo.",
+      "Contenuto della confezione: 1 x sega a pendolo senza filo WORX WX542.9 senza batteria e caricatore, 1 x adattatore di aspirazione, 1 x lama per legno"
     ]
   },
   {
@@ -113,14 +163,14 @@
     "price": {
       "value": 65.92,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 5,
+      "reviewSortRank": 7,
       "salesRank": 9450,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
+      "checkedAt": "2026-12-30T11:15:01.268Z"
     },
     "features": [
       "Seghetto alternativo compact easy da 500 watt",
@@ -140,14 +190,14 @@
     "price": {
       "value": 39.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 6,
+      "reviewSortRank": 8,
       "salesRank": 5362,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
+      "checkedAt": "2026-12-30T11:15:01.268Z"
     },
     "features": [
       "Basse vibrazioni in uso",
@@ -167,14 +217,14 @@
     "price": {
       "value": 87.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 7,
-      "salesRank": 26937,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
+      "reviewSortRank": 9,
+      "salesRank": 26938,
+      "checkedAt": "2026-12-30T11:15:01.268Z"
     },
     "features": [
       "MOTORE POTENTE: offre capacità di taglio pulite ed efficienti, ideali per tagli complessi, curvi e smussati",
@@ -194,14 +244,14 @@
     "price": {
       "value": 53.06,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 8,
+      "reviewSortRank": 10,
       "salesRank": 15941,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
+      "checkedAt": "2026-12-30T11:15:01.268Z"
     },
     "features": [
       "800W MOTORE UND 6 VELOCITÀ VARIABILI: Il potente motore in rame puro da 800 W. garantisce un'esperienza eccellente: la profondità di taglio massima del legno è di 110 mm e la profondità di taglio massima del metallo di 10 mm. Una corsa di taglio di 22 mm offre un taglio di alta qualità. 6 velocità regolabili per un facile taglio di materiali diversi",
@@ -219,16 +269,16 @@
     "model": "0.603.3A0.200",
     "image": "https://m.media-amazon.com/images/I/41FeOazOUjL._SL500_.jpg",
     "price": {
-      "value": 113.92,
+      "value": 113.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 9,
+      "reviewSortRank": 11,
       "salesRank": 9724,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
+      "checkedAt": "2026-12-30T11:15:01.268Z"
     },
     "features": [
       "Seghetto alternativo PST 900 PEL precisione in tutti i materiali",
@@ -248,14 +298,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 10,
+      "reviewSortRank": 12,
       "salesRank": 13554,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
+      "checkedAt": "2026-12-30T11:15:01.268Z"
     },
     "features": [
       "Potenza Senza Fili per Progetti Ovunque: Questo seghetto elettrico funziona con due batterie al litio da 21V, offrendo autonomia affidabile e libertà senza fili. Taglia legno o plastica ovunque la tua creatività ti porti—nessun cavo, nessun limite",
@@ -275,14 +325,14 @@
     "price": {
       "value": 83.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:09:11.374Z",
+      "checkedAt": "2026-12-30T11:15:01.268Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 11,
-      "salesRank": 59878,
-      "checkedAt": "2026-12-30T11:09:11.374Z"
+      "reviewSortRank": 13,
+      "salesRank": 59883,
+      "checkedAt": "2026-12-30T11:15:01.268Z"
     },
     "features": [
       "Impugnatura a staffa, 500-3200 corse/min, lunghezza corsa 20mm, capacità taglio legno, alluminio, acciaio; 85, 20, 10 mm, attacco lama rapido universale",

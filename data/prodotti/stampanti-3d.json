@@ -1,24 +1,5 @@
 [
   {
-    "asin": "B0CBVB1GLR",
-    "category": "stampanti-3d",
-    "title": "ELEGOO Stampante 3D Resina 8K 1kg UV Standard 405nm stampante 3D per Saturn 2 Saturn 3 Saturn 3 Ultra Mars 4 Mars 4 Ultra 3D Stampante Vaniglia",
-    "brand": "ELEGOO",
-    "model": "8K Baunilha 1KG",
-    "image": "https://m.media-amazon.com/images/I/41lYaktQeFL._SL500_.jpg",
-    "price": {
-      "value": 67.22,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:20.809Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T11:07:20.809Z"
-    }
-  },
-  {
     "asin": "B0HJG79K35",
     "category": "stampanti-3d",
     "title": "LONGER LK10 Plus Stampante 3D 500mm/s 320x320x400mm | Klipper, 500 mm/s, accelerazione 10.000 mm/s², autolivellamento, estrusore 9,5:1 e hotend 300 °C",
@@ -28,14 +9,14 @@
     "price": {
       "value": 363.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:20.809Z",
+      "checkedAt": "2026-12-30T11:12:54.491Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 4760,
-      "checkedAt": "2026-12-30T11:07:20.809Z"
+      "checkedAt": "2026-12-30T11:12:54.491Z"
     },
     "features": [
       "500 mm/s ad alta velocità: firmware Klipper, velocità di stampa fino a 500 mm/s e accelerazione di 10.000 mm/s² per una stampa FDM efficiente e veloce",
@@ -54,13 +35,13 @@
     "price": {
       "value": 2075.12,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:20.809Z",
+      "checkedAt": "2026-12-30T11:12:54.491Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T11:07:20.809Z"
+      "reviewSortRank": 2,
+      "checkedAt": "2026-12-30T11:12:54.491Z"
     },
     "features": [
       "Sistema a 4 testine con cambio utensile in 5 secondi: alimentata dal sistema SnapSwap, la stampante 3D multicolore Snapmaker U1 dispone di quattro testine indipendenti con filamenti precaricati e preriscaldati, consentendo una vera stampa multicolore senza scambio manuale di filamenti o spurgo. Il cambio automatico degli utensili riduce il tempo di sostituzione degli utensili da circa 2 minuti a sole 5 secondi. Il suo robusto meccanismo di bloccaggio è stato testato per oltre 1.000.000 di interazioni senza guasti, facilitando e accelerando la creazione di parti funzionali, prototipi dettagliati e modelli finali in un'unica stampa.",
@@ -79,14 +60,14 @@
     "price": {
       "value": 474.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:20.809Z",
+      "checkedAt": "2026-12-30T11:12:54.491Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 4,
+      "reviewSortRank": 3,
       "salesRank": 1291,
-      "checkedAt": "2026-12-30T11:07:20.809Z"
+      "checkedAt": "2026-12-30T11:12:54.491Z"
     },
     "features": [
       "Da Rigido a Flessibile: Una gestione senza sforzo. ACE GEN 2 è dotato di una compensazione adattiva della forza di estrusione che si adatta costantemente e in modo completamente automatico alla durezza del filamento utilizzato. Ciò consente transizioni fluide e impeccabili durante il cambio di materiale, anche quando si combina il PLA con il TPU 68D o il PVA. Non noterete mai il cambio, ma solo il risultato finale perfetto.",
@@ -94,6 +75,59 @@
       "7 Colori di Base e Fino a 19 Colori: Il pacchetto Anycubic Kobra X Combo include 1 unità ACE 2 Pro, che garantisce la stampa nativa a 7 colori fin dal primo utilizzo. Ottieni stampe multicolori vivaci e professionali per giocattoli, decorazioni per la casa e progetti creativi senza alcuna configurazione aggiuntiva. Espandi la gamma fino a 19 colori con 4 unità ACE 2 Pro per sbloccare un potenziale creativo illimitato.",
       "Migliore Controllo Dell'umidità: Mantieni i tuoi filamenti perfettamente asciutti senza interrompere il tuo flusso di lavoro. L'ACE 2 Pro asciuga attivamente a 65 °C durante la stampa, mentre sensori in tempo reale e una valvola elettromagnetica rimuovono attivamente l'umidità, garantendo stampe impeccabili e prive di bolle.",
       "Garanzia e Assistenza: Anycubic Kobra X Combo viene fornita con un diritto di restituzione di 30 giorni e una garanzia limitata di un anno. (La garanzia copre 3 mesi per la testina di stampa e i componenti dell'estrusore, 6 mesi/12 mesi per altri componenti principali, esclusi gli utensili). Inoltre, il produttore offre assistenza tecnica professionale a vita."
+    ]
+  },
+  {
+    "asin": "B0C5JM4WF6",
+    "category": "stampanti-3d",
+    "title": "ELEGOO Saturn 3 Ultra 12K MSLA Stampante 3D | LCD monocromatico da 10 pollici 12K, trasferimento Wi-Fi, pellicola di rivestimento del rilascio ACF",
+    "brand": "ELEGOO",
+    "model": "SATURN 3 ULTRA",
+    "image": "https://m.media-amazon.com/images/I/51plONc-0yL._SL500_.jpg",
+    "price": {
+      "value": 649.36,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:12:54.491Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "checkedAt": "2026-12-30T11:12:54.491Z"
+    },
+    "features": [
+      "LCD mono da 10 pollici 12 K: con un LCD mono da 10 pollici 12K che vanta un'incredibile risoluzione di 11520 × 5120 e una risoluzione XY di 19 × 24 μm, è possibile stampare modelli altamente dettagliati con chiarezza e precisione straordinarie. Il vetro temperato 9H sopra il display LCD offre un'eccellente durata e resistenza ai graffi, proteggendo efficacemente lo schermo LCD da graffi e danni.",
+      "Grande volume di costruzione: con un ampio volume di costruzione di 218,88 × 122,88 × 260 mm³/21,89 × 12,29 × 26 cm, è possibile stampare oggetti più grandi con facilità o più modelli più piccoli contemporaneamente, aumentando la produttività.",
+      "Sistema operativo Linux: la stampante 3D ELEGOO Saturn 3 UItra Resin è alimentata da un nuovo sistema operativo Linux con RAM 4G, che garantisce un trasferimento stabile dei file e una velocità di esecuzione più veloce, rendendo la tua esperienza di stampa più fluida ed efficiente.",
+      "Trasferimento Wi-Fi: la stampante in resina ELEGOO Saturn 3 UItra supporta il trasferimento Wi-Fi di file, con velocità di trasferimento di 6-10 Mbps, ed è compatibile con reti 2,4G e 5G, offrendo la flessibilità di trasferire i file dal computer o dal dispositivo mobile con facilità.",
+      "Prestazioni di stampa affidabili: il sistema di livellamento a 4 punti della stampante in resina ELEGOO Saturn 3 Ultra è facile da usare e non è necessario ripetere il livellamento dopo un livellamento. La piastra di costruzione incisa al laser offre un'eccellente adesione durante il processo di stampa e modelli facili da rimuovere. La nuova pellicola ACF release liner con meno tensione di rilascio per una stampa più veloce."
+    ]
+  },
+  {
+    "asin": "B0GCYVZNVH",
+    "category": "stampanti-3d",
+    "title": "ANYCUBIC Photon P1 Stampante 3D Resina 14K, Grandi Dimensioni 223x126x230mm | 14K Precisione e LightTurbo COB 4.0, Vite a Ricircolo di Sfere per la Massima Stabilità, Compatibile con Resina 8000 cps",
+    "brand": "ANYCUBIC",
+    "model": "AMZ-PP10BK0A-1",
+    "image": "https://m.media-amazon.com/images/I/41httCYWYoL._SL500_.jpg",
+    "price": {
+      "value": 549.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:12:54.491Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 24585,
+      "checkedAt": "2026-12-30T11:12:54.491Z"
+    },
+    "features": [
+      "【Struttura Robusta, Nessuna Oscillazione】 Anycubic Photon P1 utilizza viti a ricircolo di sfere stabili e guide di precisione, combinate con una piattaforma di stampa progettata con precisione, per creare una struttura di stampa stabile. Ciò riduce al minimo le vibrazioni dovute al movimento, consentendo un sollevamento e un abbassamento più fluidi e garantendo una precisione dei dettagli impeccabile",
+      "【Facile Rilascio, Maggiore Percentuale di Successo】 La tecnologia Wave Release genera un microflusso d'aria durante il sollevamento della piastra, riducendo la forza di rilascio del 60%. I modelli 3D si staccano più facilmente, riducendo i tassi di errore e garantendo una stampa affidabile a lungo termine",
+      "【Pronta per la Stampa, Livellamento Automatico】 Smart Leveling 3.0 di Anycubic Photon P1 è calibrata in fabbrica, esegue un autocontrollo automatico prima di ogni stampa e fornisce un feedback in tempo reale sulla pressione nei quattro angoli per una regolazione di precisione. Non è più necessario livellare manualmente il piano di stampa, basta concentrarsi sulla creazione",
+      "【Monitoraggio AI per Una Stampa Senza Preoccupazioni】 Il sistema di ispezione basato sull'intelligenza artificiale esegue una doppia verifica dell'installazione della piastra di costruzione e della separazione dello strato inferiore. Integrato con il monitoraggio del livello della resina e il rilevamento dei residui nella vasca, identifica tempestivamente i potenziali problemi, garantendo una stampa affidabile in ogni occasione",
+      "【Stampa Istantanea di Resine Industriali】 Anycubic Photon P1 è in grado di gestire resine ad altissima viscosità con una viscosità fino a 8000 cps, 40 volte superiore a quella delle resine standard, soddisfacendo le esigenze dei creatori più esigenti. Le impostazioni preconfigurate per le resine Anycubic consentono di iniziare a stampare immediatamente senza necessità di calibrazione manuale"
     ]
   },
   {
@@ -105,14 +139,14 @@
     "price": {
       "value": 249,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:20.809Z",
+      "checkedAt": "2026-12-30T11:12:54.491Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 1719,
-      "checkedAt": "2026-12-30T11:07:20.809Z"
+      "checkedAt": "2026-12-30T11:12:54.491Z"
     },
     "features": [
       "【Riuscire con un primo strato perfetto】 Il livellamento automatico con un clic calibra e livella correttamente il letto, rendendolo un primo strato perfetto per ogni stampa 3D. Fornisce una superficie accurata e liscia per ottenere prestazioni di stampa di qualità.",
@@ -120,32 +154,6 @@
       "【Compensazione delle vibrazioni e meno tempo di attesa】Compensazione delle vibrazioni, eliminando il ghosting nelle stampe. Ugello con un flusso di 32mm³/s, 50w potenza di riscaldamento, 200℃ riscaldamento in 35 secondi. Estrusione precisa e costante per stampe fluide e senza sfocature.",
       "【Sensore di esaurimento del filamento e recupero della perdita di energia】Eliminare il problema delle bobine vuote durante la stampa. Cambia filamento quando vuoto e Riprendi. Senza preoccupazioni da un'interruzione di corrente, è possibile riprendere la stampa da dove si è interrotta.",
       "【Design robusti per una qualità superiore】Stampante 3D aperta, adatta per l'uso in ambienti aperti e ben ventilati, supporto flessibile in acciaio PEI rimovibile PLA/PETG/TPU (ugello 0,4 mm) e PLA-CF/PETG-CF (ugello 0,6 mm)."
-    ]
-  },
-  {
-    "asin": "B0H6LVT69C",
-    "category": "stampanti-3d",
-    "title": "Anycubic Kobra S1 Max Combo Stampante 3D(Modello Grande) | Riscaldamento Attivo Della Camera a 65 °C, Struttura CoreXY Completamente Chiusa, Stampa Fino a 16 Colori",
-    "brand": "ANYCUBIC",
-    "image": "https://m.media-amazon.com/images/I/410zQY3aU-L._SL500_.jpg",
-    "price": {
-      "value": 849.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:20.809Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 7,
-      "salesRank": 1291,
-      "checkedAt": "2026-12-30T11:07:20.809Z"
-    },
-    "features": [
-      "Stampate Tutto Ciò Che Volete su una Struttura Estremamente Solida: Con un volume di 350 x 350 x 350 mm³ avrete spazio a sufficienza per caschi completi, supporti di grandi dimensioni o assemblaggi in più parti stampati come un unico pezzo. Alla base, un telaio CoreXY interamente in metallo garantisce movimenti precisi. Stampe di grandi dimensioni, idee audaci: date libero sfogo alla vostra creatività.",
-      "Stampe Più Pulite, Meno Filamenti: Aspirando aria esterna direttamente nella camera, il sistema dissipa rapidamente il calore residuo e garantisce così una solidificazione quasi immediata del filamento, escludendo praticamente la formazione di filamenti e la deformazione. Questo flusso d'aria continuo stabilizza inoltre le temperature nel tubo di alimentazione e nell'estrusore, impedendo così il surriscaldamento e mantenendo la vostra stampante libera da intasamenti.",
-      "Primo Strato, con Precisione Millimetrica: Il livellamento automatico LeviQ 3.0 utilizza 49 punti di misurazione su tutto il piano riscaldato per rilevare e correggere anche le più piccole deviazioni orizzontali, garantendo un primo strato uniforme, aderente e assolutamente impeccabile.",
-      "Risparmio di Tempo ed Efficienza: Con il nuovissimo ACE 2 Pro, quattro motori brushless indipendenti + un buffer di nuova generazione assicurano un avanzamento del filamento fluido e senza intoppi su ogni canale. A ciò si aggiunge un'asciugatura a 65 °C durante la stampa – senza problemi ed efficiente.",
-      "Garanzia e Assistenza: Anycubic Kobra S1 Max Combo viene fornita con un diritto di restituzione di 30 giorni e una garanzia limitata di un anno. (La garanzia copre 3 mesi per la testina di stampa e i componenti dell'estrusore, 6 mesi/12 mesi per gli altri componenti principali, ad eccezione degli utensili). Inoltre, il produttore offre assistenza tecnica professionale a vita."
     ]
   }
 ]

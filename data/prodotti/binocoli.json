@@ -1,5 +1,30 @@
 [
   {
+    "asin": "B004803YTW",
+    "category": "binocoli",
+    "title": "Diamondback - Binocolo Vortex, 10 x 42",
+    "brand": "Vortex",
+    "model": "D241",
+    "image": "https://m.media-amazon.com/images/I/41U9Up5OJlL._SL500_.jpg",
+    "price": {
+      "value": 234.39,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 1,
+      "checkedAt": "2026-12-30T11:14:40.532Z"
+    },
+    "features": [
+      "Diamondback 10 x 42.",
+      "Tenendo loro piombo dal nome del Diamondback, questi robusto binocolo sono straordinari in quanto essi rilevano colori.",
+      "Non solo il Diamondbacks vantare il più ampio campo di vista intorno, ma bello ottica che nelle zone con ombra forare scuro, brillante, Steady opinioni.",
+      "Nessuna meraviglia il Diamondbacks sono un preferito per praticamente qualsiasi attività all' aperto."
+    ]
+  },
+  {
     "asin": "B00BBXUGY0",
     "category": "binocoli",
     "title": "STEINER Binocolo Safari UltraSharp 10x26 - qualità del marchio tedesco, 10 anni di garanzia, vincitore del test, per adulti e bambini, compatto e leggero, robusto, ideale per escursioni o viaggi",
@@ -9,14 +34,14 @@
     "price": {
       "value": 129,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
       "salesRank": 8792,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
+      "checkedAt": "2026-12-30T11:14:40.532Z"
     },
     "features": [
       "COMPATTO E LEGGERO - Grazie al suo design compatto e leggero, il Safari 10x26 è il compagno ideale per viaggi, sport o lunghe escursioni.",
@@ -27,29 +52,30 @@
     ]
   },
   {
-    "asin": "B01BNSHJIS",
+    "asin": "B0B7CNPNJV",
     "category": "binocoli",
-    "title": "Bushnell Trophy 2016 10X42 Binocolo Camo",
-    "brand": "Bushnell",
-    "model": "334211",
-    "image": "https://m.media-amazon.com/images/I/51xaSDdD5tL._SL500_.jpg",
+    "title": "Celestron Nature DX 8x42 Binocolo impermeabile birdwatching/esterni | Prismi BaK-4 con rivestimento di fase, campo visivo ampio 7,4°, lenti obiettivo 42mm, sistema ottico multistrato, ad azoto",
+    "brand": "Celestron",
+    "model": "72322",
+    "image": "https://m.media-amazon.com/images/I/412sirXkokL._SL500_.jpg",
     "price": {
-      "value": 226.14,
+      "value": 176.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 1,
-      "salesRank": 1245089,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
+      "reviewSortRank": 2,
+      "salesRank": 265577,
+      "checkedAt": "2026-12-30T11:14:40.532Z"
     },
     "features": [
-      "Strumento ottico: binocolo di dimensioni standard con ingrandimento 10x e una lente obiettivo 42 mm",
-      "Tipo di prismi a tetto",
-      "Vetro del prisma Bak 4",
-      "Distanza minima di focalizzazione 3 m"
+      "BINOCOLO VERSATILE DA OGNI PUNTO DI VISTA: Questi binocoli sono ideali per birdwatching, osservazione della natura, stadio, arena o qualsiasi luogo in cui desiderate avere una vista ravvicinata dell’azione senza sacrificare luminosità o dettagli",
+      "PRISMI BaK-4: I prismi in Nature DX sono dotati di vetro BaK-4 con rivestimento di fase applicato per accrescere al massimo la trasmissione di luce e migliorare le immagini luminose e molto dettagliate",
+      "RESISTENTI, IMPERMEABILI, CON SPURGO DI AZOTO: L’alloggiamento di policarbonato rivestito in gomma protegge il binocolo da danni e resiste anche alle condizioni meteorologiche più difficili, lo spurgo di azoto evita l’appannamento interno delle lenti",
+      "COMODI CON GLI OCCHIALI: Sollievo generoso per gli occhi e conchiglie oculari robuste e twist-up con arresti multipli",
+      "MESSA A FUOCO RAVVICINATA A 6,5': Idonei per il birdwatching"
     ]
   },
   {
@@ -62,14 +88,14 @@
     "price": {
       "value": 119,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 8792,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
+      "checkedAt": "2026-12-30T11:14:40.532Z"
     },
     "features": [
       "COMPATTO E LEGGERO - Grazie al suo design compatto e leggero, il Safari 8x22 è il compagno ideale per viaggi, sport o lunghe escursioni",
@@ -80,57 +106,30 @@
     ]
   },
   {
-    "asin": "B00T9N2SOA",
+    "asin": "B0CGVP8V9S",
     "category": "binocoli",
-    "title": "Bushnell - Binocolo Legend L-Series - 10x42 - Realtree - Prisma a tetto - Rainguard HD - Rivestimento a banda ultra larga - Vetro ED - 198105",
-    "brand": "Bushnell",
-    "model": "198105",
-    "image": "https://m.media-amazon.com/images/I/519fLmct8GL._SL500_.jpg",
+    "title": "Vortex GlassPak™ - Imbracatura per binocolo sportivo, custodia piccola, | Si adatta alla maggior parte dei binocoli da 42 mm e più piccoli, imbracatura facile da regolare, fibbie a sgancio rapido",
+    "brand": "Vortex",
+    "model": "P500-S",
+    "image": "https://m.media-amazon.com/images/I/5145PForb5L._SL500_.jpg",
     "price": {
-      "value": 315.83,
+      "value": 94.23,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 2,
-      "salesRank": 648517,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
-    },
-    "features": [
-      "ED Prime Glass - il vetro multistrato di alta qualità fornisce immagini cristalline, una risoluzione nitidissima e un contrasto elevato con colori naturali, anche al crepuscolo e in condizioni di scarsa luminosità.",
-      "Tecnologia RainGuard - è un rivestimento delle lenti idrorepellente di alta qualità che protegge anche dall'appannamento e dalle impronte digitali.",
-      "Estrema robustezza - il corpo robusto con un rivestimento robusto rende questo binocolo il compagno perfetto per sfidare le condizioni più dure!",
-      "Design moderno - la forma ergonomica combinata con materiali di alta qualità offre la comprovata qualità Bushnell in un design moderno.",
-      "Nessuna domanda di garanzia Bushnell! - Abbiamo fiducia nella nostra qualità e nel prodotto. La garanzia copre qualsiasi danno per i prossimi 30 anni. (Non se usato impropriamente)"
-    ]
-  },
-  {
-    "asin": "B00SKO4G6C",
-    "category": "binocoli",
-    "title": "Pentax Binocolo SP 10x50 WP",
-    "brand": "Pentax",
-    "model": "SP 10x50 WP",
-    "image": "https://m.media-amazon.com/images/I/41AVbowbvJL._SL500_.jpg",
-    "price": {
-      "value": 309.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 351038,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
+      "salesRank": 462573,
+      "checkedAt": "2026-12-30T11:14:40.532Z"
     },
     "features": [
-      "Pentax Serie SComprende modelli con prismi a tetto e di porro con obiettivi da 40mm in su per definire con immediatezza le preferenze personali",
-      "Oltre ai nuovi trattamenti ottici che migliorano la trasmissione della luce, i modelli impermeabili a prismi di porro vantano il trattamento idrorepellente, per cui si hanno osservazioni brillanti e ricche di contrasto anche nelle condizioni outdoor più impegnative.Nuove ottiche completamente trattate multistratoLe lenti completamente trattate multistrato puntano allo scopo essenziale di massimizzare la quantità di luce che attraversa l'ottica de",
-      "PENTAX applica rivestimenti multipli su ciascuna superficie di ogni lente e prisma in tutta la gamma Sport Optics",
-      "Queste ottiche completamente trattate multistrato assicurano la massima trasmissione luminosa per una visione chiara e perfettamente nitida del mondo",
-      "Nuovi trattamenti ottici migliorano la trasmissione della luceI binocoli PENTAX portano le ottiche di qualità ad un nuovo livello applicando una nuova tecnologia ottimizzata per depositare sottilissimi rivestimenti sulle superfici di lenti e prismi, aumentando la trasmissione della luce e creando immagini brillanti e con un'accurata resa del colore.Rivestimenti ottici protettiviTutte le superfici ottiche sono delicate e vanno trattate con cura pe"
+      "Imbracatura binoculare montata sul petto con un coperchio ribaltabile per un accesso rapido e silenzioso con una sola mano nel campo",
+      "Progettato per adattarsi a binocoli con obiettivi fino a 42 mm",
+      "Interno foderato in microfibra per proteggere il binocolo dai graffi",
+      "Alloggiamento robusto e resistente alle intemperie che protegge il binocolo da pioggia, sporco e urti",
+      "Le cinghie facili da regolare e le fibbie a sgancio rapido consentono di indossare l'imbracatura e contrassegnarla rapidamente"
     ]
   },
   {
@@ -143,14 +142,14 @@
     "price": {
       "value": 58.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
       "salesRank": 21259,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
+      "checkedAt": "2026-12-30T11:14:40.532Z"
     },
     "features": [
       "Visore notturno caccia Comfortevole e Duratura： Questa visore notturno realizzata in materiale in silicone di alta qualità con una grande superficie di contatto: garantisce comfort durante l’uso, offre una presa antiscivolo nelle attività notturne e non causa stanchezza anche se utilizzata per lungo tempo. Sia che tu sia impegnato in campeggio, caccia o pattuglia, essa si adatta facilmente a ogni situazione. Gli occhiali per la Visore notturno sono un'eccellente attrezzatura per la caccia.",
@@ -170,46 +169,19 @@
     "price": {
       "value": 250.86,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 157059,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
+      "checkedAt": "2026-12-30T11:14:40.532Z"
     },
     "features": [
       "Il binocolo marino Bushnell è perfetto per l'uso in mare.",
       "Ermeticamente sigillato - La costruzione ermetica e a tenuta stagna permette al binocolo di galleggiare se caduto in mare; resiste alla corrosione dell'acqua salata.",
       "Armatura in gomma antiscivolo - protegge il binocolo dagli urti e offre una presa sicura in ambienti marini umidi."
-    ]
-  },
-  {
-    "asin": "B00004SABC",
-    "category": "binocoli",
-    "title": "Bushnell - Bushnell - Powerview - 10x25 - Nero - Prisma di Porro - Binocolo compatto - Osservazione degli uccelli - In viaggio - La fauna selvatica - All'aperto - Multi rivestito - 132516",
-    "brand": "Bushnell",
-    "model": "132516",
-    "image": "https://m.media-amazon.com/images/I/41Ouo-TXO3L._SL500_.jpg",
-    "price": {
-      "value": 33.45,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 8,
-      "salesRank": 164011,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
-    },
-    "features": [
-      "Ottimo binocolo compatto pieghevole con ingrandimento 10x pronto ad essere trasportato ovunque",
-      "Ottica completamente rivestita - Singolo strato di rivestimento su tutte le superfici da aria a vetro per una visione brillante.",
-      "Prismi di Porro",
-      "Binocolo compatto",
-      "Estrema robustezza - il corpo robusto con rivestimento robusto rende questo binocolo il compagno perfetto Le superfici offrono una presa molto buona e sono facili da lavare."
     ]
   },
   {
@@ -222,14 +194,14 @@
     "price": {
       "value": 97.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 9,
+      "reviewSortRank": 8,
       "salesRank": 247271,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
+      "checkedAt": "2026-12-30T11:14:40.532Z"
     },
     "features": [
       "KONUS SUPREME-2: Il Binocolo Supreme 2 10x26 W.A. è il modello perfetto per la caccia alla cerca nei boschi, offrendo prestazioni ottiche eccellenti e una costruzione robusta progettata per affrontare ogni sfida.",
@@ -237,6 +209,33 @@
       "ACCESSORI MULTIPLI: Custodia e cinghette incluse per un trasporto comodo e sicuro.",
       "ISTRUZIONI COMPLETE IN PIÙ LINGUE: Istruzioni disponibili in 8 lingue per una facile configurazione e utilizzo.",
       "DESIGN FANTASTICO: Nuova costruzione a ponte aperto per un binocolo leggero e luminoso, ideale per la caccia nei boschi."
+    ]
+  },
+  {
+    "asin": "B00004SABC",
+    "category": "binocoli",
+    "title": "Bushnell - Bushnell - Powerview - 10x25 - Nero - Prisma di Porro - Binocolo compatto - Osservazione degli uccelli - In viaggio - La fauna selvatica - All'aperto - Multi rivestito - 132516",
+    "brand": "Bushnell",
+    "model": "132516",
+    "image": "https://m.media-amazon.com/images/I/41Ouo-TXO3L._SL500_.jpg",
+    "price": {
+      "value": 33.45,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 9,
+      "salesRank": 164011,
+      "checkedAt": "2026-12-30T11:14:40.532Z"
+    },
+    "features": [
+      "Ottimo binocolo compatto pieghevole con ingrandimento 10x pronto ad essere trasportato ovunque",
+      "Ottica completamente rivestita - Singolo strato di rivestimento su tutte le superfici da aria a vetro per una visione brillante.",
+      "Prismi di Porro",
+      "Binocolo compatto",
+      "Estrema robustezza - il corpo robusto con rivestimento robusto rende questo binocolo il compagno perfetto Le superfici offrono una presa molto buona e sono facili da lavare."
     ]
   },
   {
@@ -249,14 +248,14 @@
     "price": {
       "value": 59.07,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 172971,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
+      "checkedAt": "2026-12-30T11:14:40.532Z"
     },
     "features": [
       "Ingrandimento 8x. Obiettivo grande da 42 mm",
@@ -276,14 +275,14 @@
     "price": {
       "value": 90.65,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
       "salesRank": 270058,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
+      "checkedAt": "2026-12-30T11:14:40.532Z"
     },
     "features": [
       "Ottica Multirivestito - Più rivestito strati multipli su tutte le superfici delle lenti aumentano la trasmissione della luce e la luminosità dell'immagine.",
@@ -303,14 +302,14 @@
     "price": {
       "value": 159.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:51.750Z",
+      "checkedAt": "2026-12-30T11:14:40.532Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
       "salesRank": 195567,
-      "checkedAt": "2026-12-30T11:08:51.750Z"
+      "checkedAt": "2026-12-30T11:14:40.532Z"
     },
     "features": [
       "COSTRUZIONE IMPERMEABILE E ANTIFUGHE La costruzione impermeabile IPX7 è stata testata immergendo il binocolo a 1 metro di profondità per 30 minuti senza alcuna penetrazione. L'incorporazione del grado di protezione IPX7 significa che questo binocolo è pronto ad affrontare le condizioni più avverse e gli elementi più difficili.",

@@ -9,13 +9,13 @@
     "price": {
       "value": 60.56,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "Friggitoio e vapore 4 in 1: crea schiuma calda densa, schiuma fredda liscia, latte al cioccolato o latte caldo con un apparecchio compatto. Questo montalatte elettrico riscalda il latte fino a circa 149°F / 65 °C, contribuendo a esaltare la sua naturale dolcezza e la sua consistenza liscia come la seta.",
@@ -35,14 +35,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 346,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "4-in-1 Funzioni Per Ogni Momento del Caffè: Con un solo pulsante puoi scegliere tra schiuma calda, schiuma densa, riscaldamento del latte o schiuma fredda. Ideale per preparare a casa cappuccino cremoso, latte macchiato, flat white o una cioccolata calda vellutata, proprio come al bar",
@@ -62,43 +62,16 @@
     "price": {
       "value": 86.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "CIRCLE JOY Montalatte KJBQ-F65DX-PRO-33-NEW-DE"
-    ]
-  },
-  {
-    "asin": "B0H69ZZJJJ",
-    "category": "montalatte",
-    "title": "Olvy Montalatte Elettrico Cappuccinatore con Display Temperatura, 4 in 1 | Display temperatura | 4 programmi caldo e freddo | Caraffa in vetro 400 ml | 500 W | Spazzolino di pulizia incluso",
-    "brand": "Olvy",
-    "model": "DS-M0205",
-    "image": "https://m.media-amazon.com/images/I/41rM2tEVi7L._SL500_.jpg",
-    "price": {
-      "value": 45.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 4,
-      "salesRank": 4204,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
-    },
-    "features": [
-      "DISPLAY DELLA TEMPERATURA: lo schermo mostra in tempo reale la temperatura del latte (da 0 a 99 °C). Un tocco sul tasto lo accende o lo spegne, così sai sempre quando il latte è pronto.",
-      "4 IN 1 PER OGNI BEVANDA: schiuma calda densa per cappuccino, schiuma calda morbida per latte macchiato, schiuma fredda per caffè freddo e latte caldo senza schiuma per la cioccolata. Un solo tasto.",
-      "CARAFFA IN VETRO GRADUATA: da 80 a 160 ml di latte per la schiuma o fino a 400 ml da scaldare. Tacche MIN e MAX sul vetro. Ideale con latte intero o bevande vegetali Barista.",
-      "SEMPLICE E SICURO: versa il latte, chiudi il coperchio, premi il tasto. 500 W, avvio automatico, spegnimento automatico a fine ciclo, protezione da surriscaldamento e funzionamento a secco.",
-      "FACILE DA PULIRE, SPAZZOLINO INCLUSO: coperchio, guarnizione e frusta si staccano e si sciacquano a mano; lo spazzolino in dotazione rimuove i residui di latte dal fondo. Senza BPA e PFAS."
     ]
   },
   {
@@ -111,14 +84,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 8,
+      "reviewSortRank": 7,
       "salesRank": 336,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "Montalatte elettrico per gli amanti del cappuccino",
@@ -126,6 +99,33 @@
       "Interno con rivestimento antiaderente, facile da pulire",
       "Grazie alla base fredda indipendente, si può appoggiare su qualsiasi superficie",
       "Capacità: 150 ml"
+    ]
+  },
+  {
+    "asin": "B0H69ZZJJJ",
+    "category": "montalatte",
+    "title": "Olvy Montalatte Elettrico Cappuccinatore con Display Temperatura, 4 in 1 | Display temperatura | 4 programmi caldo e freddo | Caraffa in vetro 400 ml | 500 W | Spazzolino di pulizia incluso",
+    "brand": "Olvy",
+    "model": "DS-M0205",
+    "image": "https://m.media-amazon.com/images/I/41rM2tEVi7L._SL500_.jpg",
+    "price": {
+      "value": 45.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 4204,
+      "checkedAt": "2026-12-30T11:14:23.214Z"
+    },
+    "features": [
+      "DISPLAY DELLA TEMPERATURA: lo schermo mostra in tempo reale la temperatura del latte (da 0 a 99 °C). Un tocco sul tasto lo accende o lo spegne, così sai sempre quando il latte è pronto.",
+      "4 IN 1 PER OGNI BEVANDA: schiuma calda densa per cappuccino, schiuma calda morbida per latte macchiato, schiuma fredda per caffè freddo e latte caldo senza schiuma per la cioccolata. Un solo tasto.",
+      "CARAFFA IN VETRO GRADUATA: da 80 a 160 ml di latte per la schiuma o fino a 400 ml da scaldare. Tacche MIN e MAX sul vetro. Ideale con latte intero o bevande vegetali Barista.",
+      "SEMPLICE E SICURO: versa il latte, chiudi il coperchio, premi il tasto. 500 W, avvio automatico, spegnimento automatico a fine ciclo, protezione da surriscaldamento e funzionamento a secco.",
+      "FACILE DA PULIRE, SPAZZOLINO INCLUSO: coperchio, guarnizione e frusta si staccano e si sciacquano a mano; lo spazzolino in dotazione rimuove i residui di latte dal fondo. Senza BPA e PFAS."
     ]
   },
   {
@@ -138,14 +138,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 9,
+      "reviewSortRank": 8,
       "salesRank": 1160,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "4 Funzioni in 1 Pulsante: schiuma di latte caldo denso, schiuma di latte caldo sottile, schiuma di latte a temperatura ambiente, latte caldo. A casa tua puoi preparare un caffè che non ha nulla da invidiare a quello del bar",
@@ -165,14 +165,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
       "salesRank": 147982,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "[Schiuma densa da bar per il tuo cappuccino] : COLDFILL crea una schiuma fine, cremosa e stabile per cappuccino, latte macchiato, caffè freddo e colazioni gourmet. Il sistema a sospensione magnetica con frullino fino a 3500 giri/min aiuta a ottenere una consistenza vellutata e uniforme, per trasformare il caffè di ogni mattina in un piccolo momento da bar a casa.",
@@ -192,14 +192,14 @@
     "price": {
       "value": 75,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 10,
+      "reviewSortRank": 9,
       "salesRank": 1392,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "Aeroccino 4 Nespresso è un sistema ancora più versatile e pratico, ti permette di provare numerose ricette a base di latte e caffè",
@@ -219,14 +219,14 @@
     "price": {
       "value": 106.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 11,
+      "reviewSortRank": 10,
       "salesRank": 1177,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "Schiuma di latte di qualità barista - Grazie all'innovativo sistema a induzione, il montalatte Severin evita che il latte si bruci. Il bricco per il latte è lavabile in lavastoviglie.",
@@ -246,14 +246,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 167243,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "4 IN 1 FUNZIONE - Un pulsante con quattro funzioni, calda shiuma densa, calda shiuma ariosa, latte caldo, schiuma fredda",
@@ -273,14 +273,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 12,
+      "reviewSortRank": 11,
       "salesRank": 5730,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "Schiumatore ultraveloce: solo 120 secondi. Per una schiuma di latte perfetta e 180 secondi. Per latte caldo cremoso - più efficiente della schiumatura manuale. Anche senza esperienza da barista, puoi facilmente preparare il tuo caffè con un solo clic.",
@@ -300,14 +300,14 @@
     "price": {
       "value": 56.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 14,
+      "reviewSortRank": 12,
       "salesRank": 3424,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "Montalatte elettrico; capacità: 115 ml di latte caldo montato o 240 ml di latte caldo",
@@ -325,14 +325,14 @@
     "price": {
       "value": 39.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 15,
-      "salesRank": 5239,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "reviewSortRank": 13,
+      "salesRank": 5237,
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "Schiuma latte calda, fredda e densa: ideale per cappuccino e latte macchiato, per una crema soffice e vellutata a casa.",
@@ -352,14 +352,14 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 16,
+      "reviewSortRank": 14,
       "salesRank": 2297,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "4 in 1 Multifunzionale: Questo montalatte elettrico può essere utilizzato per preparare schiuma di latte calda, schiuma di latte fredda, cioccolata calda e latte caldo. Soddisfa le tue diverse esigenze di preparazione delle bevande.",
@@ -379,14 +379,14 @@
     "price": {
       "value": 39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 17,
+      "reviewSortRank": 15,
       "salesRank": 4297,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "Capacità: 150ml per montare e 300ml per scaldare",
@@ -406,14 +406,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 18,
+      "reviewSortRank": 16,
       "salesRank": 13220,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "🥛【Qualità da caffè a casa】 Con il montalatte elettrico Aigostar, crea facilmente schiuma di latte calda o fredda per cappuccino, caffè, schiuma latte cioccolate calde, con la semplice pressione di un pulsante. (Consiglia di utilizzare latte intero (contenuto di grassi> 3%) per un risultato migliore.)",
@@ -433,14 +433,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 19,
+      "reviewSortRank": 17,
       "salesRank": 19052,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "MULTIFUNZIONE: cappuccinatore e mescolatore per bevande calde ma anche mescolatore per bevande fredde come il caffè shakerato, frappè, crema di latte",
@@ -460,14 +460,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 20,
+      "reviewSortRank": 18,
       "salesRank": 13398,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "Monta scaldalatte elettrico",
@@ -487,14 +487,14 @@
     "price": {
       "value": 49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:08:35.748Z",
+      "checkedAt": "2026-12-30T11:14:23.214Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 21,
+      "reviewSortRank": 19,
       "salesRank": 4297,
-      "checkedAt": "2026-12-30T11:08:35.748Z"
+      "checkedAt": "2026-12-30T11:14:23.214Z"
     },
     "features": [
       "Capacità: 250ml: Choco-Lat ha una capacità di 250 ml, perfetta per montare o scaldare le tue bevande preferite, che si tratti di un delizioso cappuccino o di una cioccolata calda.",

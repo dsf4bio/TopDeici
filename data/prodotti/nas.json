@@ -1,29 +1,27 @@
 [
   {
-    "asin": "B0DDC9ZK8R",
+    "asin": "B0CBZ11HVD",
     "category": "nas",
-    "title": "UGREEN NASync US3000 UPS da 120 W per NAS | Protezione da sovratensione, UGOS Pro, controllo via app; per UGREEN DH2300, DH4300 Plus, serie DXP2800 e DXP4800",
-    "brand": "UGREEN",
-    "model": "US3000",
-    "image": "https://m.media-amazon.com/images/I/31cF79l8XXL._SL500_.jpg",
+    "title": "Synology Disk Station DS124 - NAS-Server - RAM 1 GB",
+    "brand": "Synology",
+    "model": "DS124",
+    "image": "https://m.media-amazon.com/images/I/31H4+0m4RAL._SL500_.jpg",
     "price": {
-      "value": 109.99,
+      "value": 184,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 2457,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
+      "salesRank": 10911,
+      "checkedAt": "2026-12-30T11:13:02.165Z"
     },
     "features": [
-      "Protezione contro le interruzioni di corrente, integrità dei dati garantita: In caso di blackout, l’alimentazione UPS passa a batteria in 0 secondi. In questo modo i trasferimenti NAS vengono completati in sicurezza, il sistema si spegne in modo ordinato e si prevengono danni a dati e dischi rigidi.",
-      "Controllo intelligente, monitoraggio remoto: Con l’app UGREEN puoi monitorare in qualsiasi momento lo stato dell’UPS, della batteria e delle funzioni di protezione. Spegnimento automatico del NAS, standby in caso di interruzione e riavvio al ritorno della corrente proteggono in modo affidabile dischi e dati.",
-      "Perfettamente adattato ai NAS UGREEN: Uscita costante da 120W, calibrata esattamente sui requisiti di tensione dei NAS UGREEN. Garantisce un’alimentazione ottimale e sicura per NAS e dischi, protegge in modo affidabile e ne prolunga la durata. Compatibile con DXP2800/DXP2800 GT/DXP4800/DXP4800 Plus/DXP4800 GT/DXP4800 Pro/DXP480T Plus e DH2300/DH4300 Plus.",
-      "Protezione a nove livelli, stabile e affidabile: Protezione da sovratensione e tecnologie di sicurezza multilivello filtrano disturbi come fulmini o fluttuazioni di rete, garantendo energia pulita e stabile anche in condizioni di alimentazione instabile, per il funzionamento sicuro dei tuoi dispositivi.",
-      "Compatto e potente: La batteria agli ioni di litio ad alte prestazioni da 12.000 mAh è integrata in un corpo compatto, risparmia spazio sulla scrivania e offre un’autonomia prolungata per alimentare in sicurezza i dispositivi più importanti anche in caso di improvvisa interruzione di corrente."
+      "CPU Realtek RTD1619B",
+      "Quantità CPU 1",
+      "Vani unità: 1"
     ]
   },
   {
@@ -36,17 +34,67 @@
     "price": {
       "value": 213.83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 3,
+      "salesRank": 5439,
+      "checkedAt": "2026-12-30T11:13:02.165Z"
+    },
+    "features": [
+      "Cpu Realtek RTD1619B",
+      "Quantità CPU 1",
+      "Vani unità: 2"
+    ]
+  },
+  {
+    "asin": "B0B2RN4SJT",
+    "category": "nas",
+    "title": "Synology DiskStation DS1522+ NAS/storage server Tower Ethernet LAN Black R1600",
+    "brand": "Synology",
+    "model": "DS1522+",
+    "image": "https://m.media-amazon.com/images/I/31xM0j-bTfL._SL500_.jpg",
+    "price": {
+      "value": 977.29,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 5439,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
+      "salesRank": 75064,
+      "checkedAt": "2026-12-30T11:13:02.165Z"
     },
     "features": [
-      "Cpu Realtek RTD1619B",
+      "Data hub versatile per la casa e l'ufficio",
+      "Gestione flessibile dei dati per usi privati e piccole aziende",
+      "Velocità effettiva: Oltre 736/796 MB/s di lettura/scrittura sequenziale"
+    ]
+  },
+  {
+    "asin": "B0CBYZWF3Z",
+    "category": "nas",
+    "title": "SYNOLOGY NAS DS224+ DS224+",
+    "brand": "Synology",
+    "model": "DS224+",
+    "image": "https://m.media-amazon.com/images/I/31vz6WiFQ2L._SL500_.jpg",
+    "price": {
+      "value": 459,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 4,
+      "salesRank": 13967,
+      "checkedAt": "2026-12-30T11:13:02.165Z"
+    },
+    "features": [
+      "Cpu Intel Celeron J4125",
       "Quantità CPU 1",
       "Vani unità: 2"
     ]
@@ -61,14 +109,14 @@
     "price": {
       "value": 419.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 3,
+      "reviewSortRank": 6,
       "salesRank": 2308,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
+      "checkedAt": "2026-12-30T11:13:02.165Z"
     },
     "features": [
       "DS225+ richiede unità compatibili. Si prega di fare riferimento alla lista di compatibilità Synology",
@@ -76,6 +124,32 @@
       "DDR4 SODIMM non ECC da 2 GB per impostazione predefinita, aggiornabile a 6 GB (2 GB + 4 GB)",
       "Supporta il nuovo modulo di memoria: D4NS01-4G",
       "1 porta LAN RJ-45 integrata da 2,5 GbE e 1 x 1 GbE"
+    ]
+  },
+  {
+    "asin": "B0BRNBVTJK",
+    "category": "nas",
+    "title": "Synology NAS DS223 a 2 alloggiamenti (senza disco) Nero",
+    "brand": "Synology",
+    "model": "DS223",
+    "image": "https://m.media-amazon.com/images/I/21VvdqtKHoL._SL500_.jpg",
+    "price": {
+      "value": 356.77,
+      "currency": "EUR",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
+      "source": "api"
+    },
+    "amazon": {
+      "minStars": 4,
+      "reviewSortRank": 5,
+      "salesRank": 24635,
+      "checkedAt": "2026-12-30T11:13:02.165Z"
+    },
+    "features": [
+      "Archiviazione dati centralizzata: consolida i tuoi dati con la proprietà dei dati al 100% e l'accesso multi-piattaforma",
+      "Condivisione e sincronizzazione facili: condividi file e contenuti multimediali in un attimo e mantieni clienti e collaboratori sulla stessa pagina",
+      "Semplice protezione dei dati: backup della libreria multimediale o del repository di documenti aziendali in una varietà di destinazioni",
+      "Sorveglianza intelligente: proteggi ciò che conta tenendo d'occhio la tua casa con strumenti di monitoraggio flessibili"
     ]
   },
   {
@@ -88,14 +162,14 @@
     "price": {
       "value": 319.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 4,
+      "reviewSortRank": 7,
       "salesRank": 10139,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
+      "checkedAt": "2026-12-30T11:13:02.165Z"
     },
     "features": [
       "Prestazioni potenti: Dotato di un processore quad-core Intel x86 e di 4 GB di RAM, lo storage collegato alla rete F2-425 gestisce senza problemi la transcodifica 4K e il multitasking. La porta da 2,5 GbE garantisce trasferimenti di file ultraveloci e supporta l'accesso simultaneo di più utenti.",
@@ -115,14 +189,14 @@
     "price": {
       "value": 192,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 5,
+      "reviewSortRank": 8,
       "salesRank": 13052,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
+      "checkedAt": "2026-12-30T11:13:02.165Z"
     },
     "features": [
       "Dotato di processore quad-core Realtek RTD1619B da 1,7 GHz. Ethernet superveloce da 2,5 Gigabit",
@@ -130,31 +204,6 @@
       "Potente display interno aggiornato, transcodifica fluida dei video in 4K",
       "Supporta Wake on LAN e Wake on WAN",
       "Installazione senza attrezzi"
-    ]
-  },
-  {
-    "asin": "B0CBZ11HVD",
-    "category": "nas",
-    "title": "Synology Disk Station DS124 - NAS-Server - RAM 1 GB",
-    "brand": "Synology",
-    "model": "DS124",
-    "image": "https://m.media-amazon.com/images/I/31H4+0m4RAL._SL500_.jpg",
-    "price": {
-      "value": 184,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 6,
-      "salesRank": 10911,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
-    },
-    "features": [
-      "CPU Realtek RTD1619B",
-      "Quantità CPU 1",
-      "Vani unità: 1"
     ]
   },
   {
@@ -167,14 +216,14 @@
     "price": {
       "value": 559,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 7,
+      "reviewSortRank": 9,
       "salesRank": 24845,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
+      "checkedAt": "2026-12-30T11:13:02.165Z"
     },
     "features": [
       "Processore AMD Ryzen 5 7640HS: il NAS da desktop MINISFORUM N5 Air è alimentato da un processore AMD Ryzen 5 7640HS (6 core, 12 thread, velocità boost fino a 5,0 GHz) e un'unità grafica AMD Radeon 760M (8 core, 2600 MHz). en. en. Supporta l'accesso da più utenti, la riproduzione simultanea dei file e la decodifica audio/video ultraveloce. Dite addio ai flussi di lavoro inefficienti dei metodi di archiviazione tradizionali e optate per una soluzione di gestione dei dati centralizzata che combina memoria centrale, backup automatici, accesso remoto e varie modalità RAID.",
@@ -193,14 +242,14 @@
     "price": {
       "value": 200.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 8,
+      "reviewSortRank": 10,
       "salesRank": 30170,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
+      "checkedAt": "2026-12-30T11:13:02.165Z"
     },
     "features": [
       "1"
@@ -216,14 +265,14 @@
     "price": {
       "value": 413.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
+      "checkedAt": "2026-12-30T11:13:02.165Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
-      "reviewSortRank": 9,
+      "reviewSortRank": 11,
       "salesRank": 10139,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
+      "checkedAt": "2026-12-30T11:13:02.165Z"
     },
     "features": [
       "Potente: dotato di un processore quad-core Intel x86 e 4 GB di RAM, lo storage di rete F4-425 gestisce senza sforzo la transcodifica 4K e il multitasking. La porta 2.5GbE garantisce trasferimenti di file ultraveloci e supporta l'accesso simultaneo di più utenti.",
@@ -231,57 +280,6 @@
       "Controllo completo TNAS Mobile: inizializzare la configurazione del vostro storage NAS F4-425 tramite l'App TNAS Mobile senza un PC. L'app mobile supporta backup automatici di foto e video, nonché la sincronizzazione locale/remota in tempo reale, il tutto gestito da un unico client.",
       "Ultra silenzioso e facile da usare: il server NAS F4-425 funziona a soli 22 dB(A), rendendolo ideale per ambienti silenziosi come le camere da letto. Grazie al suo design push-lock senza attrezzi, gli alloggiamenti del disco rigido possono essere installati in soli 10 secondi.",
       "Enorme capacità di archiviazione e sicurezza: il NAS a 4 alloggiamenti F4-425 supporta fino a 120 TB di spazio di archiviazione (4 x 30 TB per alloggiamento), oltre 50 account utente indipendenti e array TRAID flessibili, risparmiando il 30% di spazio di archiviazione in più rispetto ai sistemi RAID tradizionali, garantendo al contempo la ridondanza dei dati. Il modulo di sicurezza SPC e CloudSync (supporta Google Drive, OneDrive, Dropbox) garantiscono una protezione dei dati senza preoccupazioni. Inoltre, TerraSync consente la sincronizzazione bidirezionale tra F4-425 e PC/Mac."
-    ]
-  },
-  {
-    "asin": "B0CBYZWF3Z",
-    "category": "nas",
-    "title": "SYNOLOGY NAS DS224+ DS224+",
-    "brand": "Synology",
-    "model": "DS224+",
-    "image": "https://m.media-amazon.com/images/I/31vz6WiFQ2L._SL500_.jpg",
-    "price": {
-      "value": 459,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 10,
-      "salesRank": 13967,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
-    },
-    "features": [
-      "Cpu Intel Celeron J4125",
-      "Quantità CPU 1",
-      "Vani unità: 2"
-    ]
-  },
-  {
-    "asin": "B0CB5VP5YK",
-    "category": "nas",
-    "title": "Synology DS223j - Diskstation NAS a 2 alloggiamenti (Realtek RTD1619B 4-Core 1,7 GHz 1 GB DDR4 RAM, 1 porta LAN RJ-45 1GbE), bundle da 8 TB con 2 dischi rigidi NAS IronWolf Seagate da 4 TB",
-    "brand": "Synology",
-    "image": "https://m.media-amazon.com/images/I/2116wBMZHyL._SL500_.jpg",
-    "price": {
-      "value": 699.92,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T11:07:27.528Z",
-      "source": "api"
-    },
-    "amazon": {
-      "minStars": 4,
-      "reviewSortRank": 11,
-      "salesRank": 11404,
-      "checkedAt": "2026-12-30T11:07:27.528Z"
-    },
-    "features": [
-      "Archiviazione dati centrale",
-      "File system di nuova generazione",
-      "Condivisione e sincronizzazione sicure",
-      "Backup dei dati semplice",
-      "Videosorveglianza versatile"
     ]
   }
 ]
