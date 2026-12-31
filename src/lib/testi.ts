@@ -43,6 +43,8 @@ function firstClause(s: string): string {
   return (m ? m[1]! + (m[2] === "?" ? "?" : "") : s).trim();
 }
 
+const GENERIC = /^(contenuto( della confezione)?|cosa (ricevi|ottieni|c'è nella scatola)|nella confezione|in dotazione|garanzia|servizio clienti|assistenza|note?|attenzione|specifiche|dettagli)\b[\s.:]*$/iu;
+
 /** Tre vantaggi brevi (uno per riga) e una mezza descrizione presa da un punto elenco non usato per i vantaggi. */
 export function cardTexts(features: string[], max = 3): { benefits: string[]; blurb?: string } {
   const benefits: string[] = [];
@@ -51,8 +53,8 @@ export function cardTexts(features: string[], max = 3): { benefits: string[]; bl
     if (benefits.length === max) return;
     const { head, body } = splitFeature(f);
     const text = capitalize(head ?? firstClause(body));
-    // Le domande di marketing ("Utilizzi ancora…?") non sono vantaggi.
-    if (!text || text.endsWith("?")) return;
+    // Le domande di marketing ("Utilizzi ancora…?") e i titoletti generici ("Contenuto", "Garanzia") non sono vantaggi.
+    if (!text || text.endsWith("?") || GENERIC.test(text)) return;
     if (benefits.some((o) => o.toLowerCase() === text.toLowerCase())) return;
     benefits.push(text);
     used.add(i);

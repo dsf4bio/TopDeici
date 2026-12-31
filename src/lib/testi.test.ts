@@ -48,3 +48,7 @@ test("caratteri decorativi, titoletti lunghi in maiuscolo, domande e minuscole i
   assert.equal(blurbOf(["a", "b", "c", "Doppio cestello – cestelli lavabili in lavastoviglie"]), "Cestelli lavabili in lavastoviglie");
   assert.deepEqual(benefitsOf(["Schermo IPS da 21,5 pollici.Applicazioni per PC"]), ["Schermo IPS da 21,5 pollici"]);
 });
+
+test("titoletti generici come 'Contenuto' non sono vantaggi", () => {
+  assert.deepEqual(benefitsOf(["Contenuto: soundbar, telecomando, cavo HDMI", "Dolby Atmos – suono avvolgente", "Garanzia: 2 anni"]), ["Dolby Atmos"]);
+});

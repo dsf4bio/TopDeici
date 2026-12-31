@@ -110,7 +110,8 @@ export function ProductCard({
               ))}
             </ul>
           )}
-          {p.blurb && <p className="pdialog-blurb">{p.blurb}</p>}
+          {/* La mezza descrizione solo se non ripete uno dei vantaggi già elencati. */}
+          {p.blurb && !p.highlights.some((h) => p.blurb!.toLowerCase().startsWith(h.toLowerCase())) && <p className="pdialog-blurb">{p.blurb}</p>}
           <div className="pdialog-buy">
             {price}
             {p.priceNote && <span className={`price-note is-${p.priceNote.tone}`}>{p.priceNote.text}</span>}
