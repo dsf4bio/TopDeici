@@ -1,3 +1,4 @@
+import { cardTexts, shortTitle } from "./testi";
 import { productUrl } from "./affiliate";
 import { displayablePrice, formatDate, formatInt, formatRating, formatSpec } from "./format";
 import { dealOf, opinionsOf, priceNote, type Badge, type Deal, type Opinions, type PriceNote } from "./insights";
@@ -17,6 +18,14 @@ export type CardModel = {
   price?: { value: number; text: string; at: string };
   specs: { key: string; label: string; value: string }[];
   features: string[];
+  /** Titolo esplicativo per la scheda (senza l'elenco di parole chiave dei titoli Amazon). */
+  shortTitle: string;
+  /** Tre vantaggi brevi, uno per riga. */
+  benefits: string[];
+  /** Mezza descrizione (due righe sulla scheda). */
+  blurb?: string;
+  /** Fino a 5 vantaggi brevi per la finestra di dettaglio. */
+  highlights: string[];
   strengths: string[];
   weaknesses: string[];
   breakdown: { adjusted: string; rating: number; volume: number; editorial: number };
@@ -51,6 +60,9 @@ export function toCardModel(p: RankedProduct, category: Category, now = new Date
     price: price && { value: p.price!.value, ...price },
     specs: category.specs.map((s) => ({ key: s.key, label: s.label, value: formatSpec(p.specs?.[s.key], s.unit) })),
     features: (p.features ?? []).map((f) => (f.length > 180 ? f.slice(0, 177).trimEnd() + "…" : f)).slice(0, 5),
+    shortTitle: shortTitle(p.title),
+    ...cardTexts(p.features ?? []),
+    highlights: cardTexts(p.features ?? [], 5).benefits,
     strengths: (p.strengths ?? []).slice(0, 4),
     weaknesses: (p.weaknesses ?? []).slice(0, 3),
     breakdown: {
