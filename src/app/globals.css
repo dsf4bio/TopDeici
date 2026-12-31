@@ -17,6 +17,8 @@
 
 @layer tokens {
   :root {
+    /* Solo tema chiaro: i browser in modalità scura non devono invertire i colori del sito. */
+    color-scheme: only light;
     /* Colori */
     --ink: #121211;
     --ink-2: #2b2b29;
@@ -176,6 +178,11 @@
   .menu-panel a span:first-child { font-family: var(--ff-mono); font-size: var(--fs-xs); color: var(--steel); width: 2.4rem; padding-top: 0.15em; }
   @keyframes drop { from { opacity: 0; transform: translateY(-6px); } }
   .nav-desktop { display: none; }
+  /* Telefono: cerca, preferiti e menu sulla stessa riga. */
+  .nav-mobile { display: flex; align-items: center; gap: 0.25rem; }
+  .nav-mobile .menu { margin-left: 0.35rem; }
+  .nav-icon { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; color: var(--ink); transition: background var(--t-fast); }
+  .nav-icon:hover { background: rgb(18 18 17 / 0.06); color: var(--ink); }
   @media (min-width: 52rem) {
     .nav-desktop { display: contents; }
     .nav-mobile { display: none; }
@@ -619,10 +626,18 @@
 /* ---------- Schede prodotto (dimensione fissa), finestra di dettaglio e preferiti ---------- */
 @layer components {
   /* Link e pagina preferiti */
-  .nav-wish { display: inline-flex; align-items: center; gap: 0.35rem; text-decoration: none; font-weight: 600; }
-  .nav-wish svg { fill: var(--signal); }
-  .nav-wish-count { font-family: var(--ff-mono); font-size: var(--fs-xs); background: var(--signal); color: var(--white); padding: 0 0.4rem; border-radius: 1rem; }
-  @media (max-width: 45.99rem) { .nav-wish-label { display: none; } }
+  /* Preferiti nell'intestazione: cuore nel colore del testo, numero in un pallino arancione appena sopra a destra. */
+  .nav-wish {
+    position: relative; display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; flex: none;
+    color: var(--ink); text-decoration: none; border-radius: 50%; transition: background var(--t-fast);
+  }
+  .nav-wish:hover { background: rgb(18 18 17 / 0.06); }
+  .nav-wish svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; }
+  .nav-wish-count {
+    position: absolute; top: 0.05rem; right: -0.05rem; min-width: 1.25rem; height: 1.25rem; padding: 0 0.3rem; box-sizing: border-box;
+    display: grid; place-items: center; border-radius: 1rem; background: var(--signal); color: var(--white);
+    font-family: var(--ff-mono); font-size: 0.7rem; font-weight: 700; line-height: 1; border: 2px solid var(--paper);
+  }
   .wishlist { list-style: none; padding: 0; display: grid; gap: var(--s-4); }
   .wishlist li { display: grid; grid-template-columns: 6rem 1fr; gap: var(--s-4); align-items: center; background: var(--white); border: 1px solid var(--rule-strong); padding: var(--s-4); }
   .wishlist img { width: 6rem; height: 6rem; object-fit: contain; background: #fff; }
@@ -655,11 +670,23 @@
   .pcard-media {
     all: unset; grid-area: media; box-sizing: border-box; position: relative; align-self: center;
     width: var(--media); aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center;
-    padding: 0.4rem; background: #fff; cursor: zoom-in;
+    padding: 0; overflow: hidden; background: #fff; cursor: zoom-in; isolation: isolate;
   }
   .pcard-media:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
-  .pcard-media img { width: 100%; height: 100%; object-fit: contain; transition: transform var(--t-med) var(--ease); }
-  .pcard:hover .pcard-media img { transform: scale(1.03); }
+
+  /* Foto a tutto riquadro: dietro la stessa foto sfocata, davanti la foto ingrandita con i bordi sfumati. */
+  .photo-bg {
+    position: absolute; inset: -12%; z-index: -1; width: 124%; height: 124%; max-width: none;
+    object-fit: cover; filter: blur(18px) saturate(1.15); opacity: 0.65;
+  }
+  .photo {
+    position: relative; width: 100%; height: 100%; object-fit: contain; transform: scale(1.16);
+    -webkit-mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
+    mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
+    -webkit-mask-size: 118% 118%; mask-size: 118% 118%; -webkit-mask-position: center; mask-position: center; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+    transition: transform var(--t-med) var(--ease);
+  }
+  .pcard:hover .pcard-media .photo { transform: scale(1.21); }
   .pcard-media .noimg { font-family: var(--ff-mono); font-size: var(--fs-xs); color: var(--steel-2); text-align: center; }
 
   .pcard-rank {
@@ -759,8 +786,7 @@
     width: 2.5rem; height: 2.5rem; text-align: center; background: var(--white); border-radius: 50%;
   }
   .pdialog-close:focus-visible { outline: 2px solid var(--signal); }
-  .pdialog-media { position: sticky; top: 0; display: flex; align-items: center; justify-content: center; aspect-ratio: 1 / 1; padding: 1.25rem; background: #fff; }
-  .pdialog-media img { width: 100%; height: 100%; object-fit: contain; }
+  .pdialog-media { position: sticky; top: 0; display: flex; align-items: center; justify-content: center; aspect-ratio: 1 / 1; padding: 0; overflow: hidden; background: #fff; isolation: isolate; }
   .pdialog-text { display: grid; gap: 0.85rem; align-content: start; padding: 1.75rem 1.75rem 1.5rem; border-left: 1px solid var(--rule); }
   .pcard .pdialog-title { margin-right: 2.25rem; font-size: 1.3rem; line-height: 1.25; height: auto; display: block; -webkit-line-clamp: unset; overflow: visible; }
   .pdialog-fulltitle { font-size: var(--fs-xs); color: var(--steel); line-height: 1.45; }
@@ -777,7 +803,7 @@
   .btn-block { width: 100%; justify-content: center; box-sizing: border-box; }
   @media (max-width: 47.99rem) {
     .pdialog-inner { grid-template-columns: minmax(0, 1fr); }
-    .pdialog-media { position: static; aspect-ratio: auto; height: 13rem; padding: 2.5rem 1rem 0.75rem; border-bottom: 1px solid var(--rule); }
+    .pdialog-media { position: static; aspect-ratio: auto; height: 15rem; padding: 0; border-bottom: 1px solid var(--rule); }
     .pdialog-text { padding: 1.1rem 1.1rem 0; border-left: 0; }
     .pdialog-buy { margin-inline: -1.1rem; padding: 0.8rem 1.1rem 1rem; box-shadow: 0 -8px 12px -8px rgb(18 18 17 / 0.15); }
   }

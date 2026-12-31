@@ -30,7 +30,9 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#121211",
+  // Il sito è solo chiaro: la barra del browser prende il colore della carta e nessuna "modalità scura automatica".
+  themeColor: "#efeee9",
+  colorScheme: "only light",
   width: "device-width",
   initialScale: 1,
 };

@@ -80,16 +80,19 @@ export function WishButton({ item }: { item: WishItem }) {
   );
 }
 
-/** Link "Preferiti" nell'intestazione, con il numero di prodotti salvati. */
+/** Link "Preferiti" nell'intestazione: cuore con il numero dei prodotti salvati in un pallino arancione. */
 export function WishLink() {
   const n = useWishlist().length;
   return (
-    <Link href="/preferiti" className="nav-wish" aria-label={n ? `Preferiti: ${n}` : "Preferiti"}>
-      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+    <Link href="/preferiti" className="nav-wish" aria-label={n ? `Preferiti: ${n} prodotti` : "Preferiti"} title="Preferiti">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
         <path d="M12 20.5s-7.5-4.6-9.4-9.3C1.3 7.9 3.4 4.5 6.9 4.5c2 0 3.6 1.1 5.1 3 1.5-1.9 3.1-3 5.1-3 3.5 0 5.6 3.4 4.3 6.7-1.9 4.7-9.4 9.3-9.4 9.3z" />
       </svg>
-      <span className="nav-wish-label">Preferiti</span>
-      {n > 0 && <span className="nav-wish-count">{n}</span>}
+      {n > 0 && (
+        <span className="nav-wish-count" aria-hidden="true">
+          {n > 99 ? "99+" : n}
+        </span>
+      )}
     </Link>
   );
 }

@@ -26,10 +26,13 @@ export function Header() {
             </Link>
           </div>
           <div className="nav-mobile">
-            <WishLink />
-            <Link href="/cerca" className="nav-search" aria-label="Cerca">
-              Cerca
+            <Link href="/cerca" className="nav-icon" aria-label="Cerca una categoria" title="Cerca">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
             </Link>
+            <WishLink />
           </div>
           <div className="nav-mobile">
             <MacroMenu label="Menu" items={items} total={getCategories().length} showDeals={hasDeals} />

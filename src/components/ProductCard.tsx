@@ -50,10 +50,14 @@ export function ProductCard({
       )}
     </p>
   );
+  // Foto servita da Amazon (non va ottimizzata né copiata sui nostri server). Dietro, la stessa foto sfocata
+  // riempie tutto il riquadro; davanti la foto è ingrandita e i suoi bordi sfumano nello sfocato.
   const image = (size: number, eager: boolean) =>
     p.image ? (
-      // Immagine servita da Amazon: non va ottimizzata né copiata sui nostri server.
-      <img src={p.image} alt={p.title} width={size} height={size} loading={eager ? "eager" : "lazy"} decoding="async" referrerPolicy="no-referrer" />
+      <>
+        <img className="photo-bg" src={p.image} alt="" aria-hidden="true" width={size} height={size} loading={eager ? "eager" : "lazy"} decoding="async" referrerPolicy="no-referrer" />
+        <img className="photo" src={p.image} alt={p.title} width={size} height={size} loading={eager ? "eager" : "lazy"} decoding="async" referrerPolicy="no-referrer" />
+      </>
     ) : (
       <span className="noimg">Foto su Amazon.it</span>
     );
