@@ -8,7 +8,7 @@
     "price": {
       "value": 32.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -41,11 +41,15 @@
       {
         "value": 32.5,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 32.5,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 44.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -57,7 +61,7 @@
     "price": {
       "value": 32.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -88,6 +92,10 @@
       {
         "value": 32.5,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 32.5,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -100,7 +108,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -130,11 +138,15 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -147,14 +159,14 @@
     "price": {
       "value": 93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 653,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 829,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Diametro ruote da 12\"",
@@ -167,11 +179,15 @@
       {
         "value": 93,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 93,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 99.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -184,14 +200,14 @@
     "price": {
       "value": 109,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 13235,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 9359,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "HOT WHEELS 12 POLLICI: La bicicletta Dino Bikes Hot Wheels da 12 pollici è indicata per statura 87-110 cm, secondo il produttore. La dimensione delle ruote va valutata insieme alla statura e alla possibilità di raggiungere pedali, manubrio e comandi.",
@@ -204,6 +220,10 @@
       {
         "value": 109,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 109,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -216,7 +236,7 @@
     "price": {
       "value": 35.92,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -247,11 +267,15 @@
       {
         "value": 35.92,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 35.92,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 44.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -263,7 +287,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -296,6 +320,10 @@
       {
         "value": 69.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -308,14 +336,14 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 47677,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 51617,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Pronto per l'Avventura】 Questa bicicletta per bambini è dotata di un portaborraccia ed è perfetta per le avventure all'aperto. Il telaio in acciaio ad alta resistenza e gli pneumatici robusti garantiscono stabilità e carico duraturi.",
@@ -328,6 +356,10 @@
       {
         "value": 229.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 229.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -340,14 +372,14 @@
     "price": {
       "value": 42.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 46084,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 46953,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Marca leader nei sistemi di rimorchio: il team di Trax Bike è stato il primo a sviluppare questo sistema auto-retrattile senza attrezzi. Anni di esperienza e migliaia di ciclisti ci approvano.",
@@ -360,6 +392,10 @@
       {
         "value": 42.5,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 42.5,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -373,14 +409,14 @@
     "price": {
       "value": 90.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 9489,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 12803,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "12 POLLICI, SCEGLI LA MISURA GIUSTA: Dino Bikes indica una statura compresa tra 87 e 110 cm. Per trovare la bici corretta, considera anche la regolazione della sella e la possibilità di raggiungere comodamente manubrio, pedali e comandi. Le ruote hanno diametro 12 pollici.",
@@ -393,6 +429,10 @@
       {
         "value": 90.79,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 90.79,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -406,14 +446,14 @@
     "price": {
       "value": 242.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 151645,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 151013,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "ADATTA DAI 5 ANNI IN SU: Questa mountain bike in alluminio superleggera è adatta per bambine e bambini a partire dai 5 anni d’età (circa 114 cm d’altezza) ed è perfetta per l’utilizzo quotidiano per andare a scuola, in città o su percorsi accidentati.",
@@ -425,6 +465,10 @@
       {
         "value": 242.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 242.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -438,14 +482,14 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 7350,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 11074,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "🚴 ADATTA AI BAMBINI IN CRESCITA (120-160 CM): Progettata per i piccoli esploratori, questa bici bambino 20 pollici è l'ideale per affrontare i percorsi di tutti i giorni. Grazie alla sella regolabile e alla portata di 80 kg, questa mountain bike bambini offre stabilità e sicurezza, rappresentando la perfetta bicicletta junior per la scuola, il tempo libero e le gite in famiglia.",
@@ -458,11 +502,15 @@
       {
         "value": 229.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 229.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 249.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -475,14 +523,14 @@
     "price": {
       "value": 98.07,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 36054,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 36250,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "12 POLLICI, SCEGLI LA MISURA GIUSTA: Dino Bikes indica una statura compresa tra 87 e 110 cm. Per trovare la bici corretta, considera anche la regolazione della sella e la possibilità di raggiungere comodamente manubrio, pedali e comandi. Le ruote hanno diametro 12 pollici.",
@@ -495,6 +543,10 @@
       {
         "value": 98.07,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 98.07,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -507,14 +559,14 @@
     "price": {
       "value": 185,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 8840,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 7708,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Telaio in Acciaio Al Carbonio】Questo bicicletta è dotato di un telaio in acciaio al carbonio di alta qualità, con una struttura robusta e resistente agli urti, in grado di supportare un carico massimo di 75 kg. Che si tratti di strade asfaltate in città o di sterrate in campagna, potrete pedalare in tutta sicurezza, con un supporto stabile e affidabile per bambini e adulti durante gli spostamenti quotidiani e le avventure all'aria aperta.",
@@ -527,6 +579,10 @@
       {
         "value": 185,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 185,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -540,14 +596,14 @@
     "price": {
       "value": 100,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 19952,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 25042,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "12 POLLICI, SCEGLI LA MISURA GIUSTA: Dino Bikes indica una statura compresa tra 87 e 110 cm. Per trovare la bici corretta, considera anche la regolazione della sella e la possibilità di raggiungere comodamente manubrio, pedali e comandi. Le ruote hanno diametro 12 pollici.",
@@ -560,6 +616,10 @@
       {
         "value": 100,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 100,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -573,14 +633,14 @@
     "price": {
       "value": 75.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 58141,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 59164,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "1. 【Sicuro a tutto tondo per i giovani ciclisti】: i freni anteriori e posteriori reattivi garantiscono una decelerazione affidabile – adatto ai bambini con corsa corta della leva del freno per mani piccole. Il campanello sul manubrio avvisa i pedoni in tempo, mentre i pedali e le maniglie antiscivolo garantiscono una presa stabile.",
@@ -593,6 +653,10 @@
       {
         "value": 75.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 75.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -606,14 +670,14 @@
     "price": {
       "value": 113.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1246,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1242,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "pneumatici",
@@ -626,6 +690,10 @@
       {
         "value": 113.84,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 113.84,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -639,14 +707,14 @@
     "price": {
       "value": 116.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 11536,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 17778,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "14 POLLICI, SCEGLI LA MISURA GIUSTA: Dino Bikes indica una statura compresa tra 95 e 115 cm. Per trovare la bici corretta, considera anche la regolazione della sella e la possibilità di raggiungere comodamente manubrio, pedali e comandi. Le ruote hanno diametro 14 pollici.",
@@ -659,6 +727,10 @@
       {
         "value": 116.87,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 116.87,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -672,14 +744,14 @@
     "price": {
       "value": 143.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 25672,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 10610,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "🚲 Adatta a bambini 3-5 anni: bicicletta 14 pollici con stabilizzatori removibili per favorire equilibrio e autonomia",
@@ -692,6 +764,10 @@
       {
         "value": 143.93,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 143.93,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -705,14 +781,14 @@
     "price": {
       "value": 116.27,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 11006,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 17323,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "16 POLLICI, SCEGLI LA MISURA GIUSTA: Dino Bikes indica una statura compresa tra 107 e 125 cm. Per trovare la bici corretta, considera anche la regolazione della sella e la possibilità di raggiungere comodamente manubrio, pedali e comandi. Le ruote hanno diametro 16 pollici.",
@@ -725,6 +801,10 @@
       {
         "value": 116.27,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 116.27,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -738,14 +818,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 45122,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 14058,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【IDEALE PER BAMBINI DA 3 A 7 ANNI】：La bicicletta bambini 14 pollici è progettata per un'altezza indicativa di 95-115 cm. Le due rotelle ausiliarie incluse offrono un supporto aggiuntivo durante le prime esperienze di pedalata e aiutano i piccoli ciclisti a esercitarsi con maggiore stabilità.",
@@ -758,6 +838,10 @@
       {
         "value": 89.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -771,14 +855,14 @@
     "price": {
       "value": 124,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 12173,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 8911,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "PRO-CROSS 16 POLLICI: Bicicletta Dino Bikes Pro-Cross con ruote da 16 pollici, pensata per avvicinarsi alla pedalata con la grafica di questa linea. Il produttore consiglia la misura per statura 107-125 cm; prima dell’acquisto verifica che sella, manubrio e comandi siano raggiungibili.",
@@ -791,6 +875,10 @@
       {
         "value": 124,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 124,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -804,14 +892,14 @@
     "price": {
       "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 48052,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 48850,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Robusto acciaio al carbonio e stabile struttura triangolare】: realizzato in acciaio al carbonio di alta qualità con elegante struttura triangolare. Due ruote di supporto e una portata di 40 kg (88 lbs) garantiscono una guida sicura.",
@@ -824,6 +912,10 @@
       {
         "value": 55.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 55.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -837,14 +929,14 @@
     "price": {
       "value": 135.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 18448,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 8651,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "SONIC 16 POLLICI: La bicicletta Dino Bikes Sonic da 16 pollici è indicata per statura 107-125 cm, secondo il produttore. La dimensione delle ruote va valutata insieme alla statura e alla possibilità di raggiungere pedali, manubrio e comandi.",
@@ -857,6 +949,10 @@
       {
         "value": 135.63,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 135.63,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -870,14 +966,14 @@
     "price": {
       "value": 93.15,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 1246,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1242,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "12 POLLICI, SCEGLI LA MISURA GIUSTA: Dino Bikes indica una statura compresa tra 87 e 110 cm. Per trovare la bici corretta, considera anche la regolazione della sella e la possibilità di raggiungere comodamente manubrio, pedali e comandi. Le ruote hanno diametro 12 pollici.",
@@ -890,6 +986,10 @@
       {
         "value": 93.15,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 93.15,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -902,7 +1002,7 @@
     "price": {
       "value": 64.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -922,6 +1022,10 @@
       {
         "value": 64.51,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 64.51,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -934,7 +1038,7 @@
     "price": {
       "value": 53.08,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -954,6 +1058,10 @@
       {
         "value": 53.08,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 53.08,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },

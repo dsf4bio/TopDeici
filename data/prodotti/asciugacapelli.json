@@ -8,14 +8,14 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 1777,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2577,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Motore Super Veloce, Asciugatura Lampo】 Il phon capelli professionale AOWOKA è dotato di un motore brushless all'avanguardia che raggiunge un'incredibile velocità di 160.000 giri/min, significativamente più veloce dei modelli tradizionali. Il flusso d'aria ad altissima velocità asciuga rapidamente ogni ciocca, riducendo drasticamente i tempi di asciugatura e l'esposizione al calore. Questo protegge i capelli dai danni. Ideale per mattine frenetiche o appuntamenti dell'ultimo minuto, ti permette di ottenere la tua pettinatura perfetta in pochi minuti. Un vero phon professionale per risultati da salone.",
@@ -28,6 +28,10 @@
       {
         "value": 129.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 129.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -41,14 +45,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 65,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 69,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "ASCIUGATURA VELOCE 2200W: Dimentica attese infinite, i 2200 Watt di potenza ti garantiscono capelli asciutti in un soffio, liberando più tempo per te ogni mattina.",
@@ -61,11 +65,15 @@
       {
         "value": 26.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 26.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 34.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -78,14 +86,14 @@
     "price": {
       "value": 32.83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 153,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 161,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Asciuga i capelli senza stress grazie alla tecnologia ThermoShield: il sensore di rilevamento del surriscaldamento ottimizza e controlla attivamente la temperatura dell'aria, proteggendo i capelli da eventuali danni¹",
@@ -98,11 +106,15 @@
       {
         "value": 32.83,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 32.83,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 64.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -113,7 +125,7 @@
     "price": {
       "value": 37.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -148,14 +160,18 @@
       {
         "value": 37.88,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 37.88,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "45506560100",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1284,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1539,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -166,7 +182,7 @@
     "price": {
       "value": 125.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -200,6 +216,10 @@
       {
         "value": 125.51,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 125.51,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -211,16 +231,16 @@
     "model": "4322-0470",
     "image": "https://m.media-amazon.com/images/I/31310cnRgGL._SL500_.jpg",
     "price": {
-      "value": 89.93,
+      "value": 89.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 37443,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 27144,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Precisione a Ogni Passata: motore digitale ad alta velocità con 101.000 RPM che garantisce un flusso d'aria forte e costante per un'asciugatura più uniforme e rapida",
@@ -233,6 +253,10 @@
       {
         "value": 89.93,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.94,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -246,14 +270,14 @@
     "price": {
       "value": 56.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 6422,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 4644,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Asciugatura rapida, più tempo per te: Il phon capelli professionale Haokoo combina un motore brushless da 150.000 giri/min, 1500 W e un flusso d'aria di 20 m/s per asciugare rapidamente anche i capelli lunghi e folti. Capelli corti: circa 1 min; medi: 3 min; lunghi: 5 min. Ideale dopo la doccia, nelle mattine di fretta, prima di uscire o dopo lo sport. I tempi variano in base allo spessore e all'umidità dei capelli.",
@@ -266,11 +290,15 @@
       {
         "value": 56.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 56.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -283,14 +311,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 18174,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 14182,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Motore ad Alta Velocità, Asciugatura Rapida】‌ Asciugacapelli è dotato di un avanzato motore brushless ad alta velocità, con una velocità fino a ‌160.000 giri/min‌, molto più rapido dei modelli tradizionali. Grazie alla nuovissima tecnologia ‌ADM‌ di moltiplicazione e ottimizzazione del flusso d'aria, il getto ad alta velocità asciuga ogni ciocca in pochi secondi, riducendo notevolmente i tempi di asciugatura e l'esposizione al calore, proteggendo i capelli dai danni termici. È perfetto per le mattine frenetiche o per gli impegni dell'ultimo minuto: styling e messa in piega in pochi minuti.",
@@ -303,6 +331,10 @@
       {
         "value": 59.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -314,16 +346,16 @@
     "model": "45711560100",
     "image": "https://m.media-amazon.com/images/I/41GYJBMJZ5L._SL500_.jpg",
     "price": {
-      "value": 29.19,
+      "value": 29.04,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1095,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1304,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "ASCIUGATURA DA 2200 W – Potenza adatta alla routine quotidiana, con flusso d'aria regolabile in base allo styling.",
@@ -336,6 +368,10 @@
       {
         "value": 29.19,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.04,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -347,7 +383,7 @@
     "price": {
       "value": 115.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -379,18 +415,22 @@
       {
         "value": 115.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 115.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 159,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "model": "99350147068",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 1318,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1217,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -402,14 +442,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 155902,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 160061,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Asciugatura rapida 5 volte. Questo potente asciugacapelli dispone di un motore brushless ad alta velocità da 160.000 giri/min e un flusso d'aria di 36 m/s. Il potente flusso d'aria rimuove l'umidità rapidamente: i capelli fini lunghi alle spalle sono in soli circa 2 minuti di asciugatura. Il pratico asciugacapelli agli ioni ti consente di risparmiare tempo prezioso ogni giorno.",
@@ -422,6 +462,10 @@
       {
         "value": 59.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -434,14 +478,14 @@
     "price": {
       "value": 47.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1893,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1898,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Asciugatura ultrarapida: Alimentato da un motore da 160.000 giri/min e un flusso d'aria di 65 m/s, questo asciugacapelli professionale asciuga i capelli fini in 2 minuti e quelli spessi in 5. Guadagna 10 minuti preziosi per dormire o fare colazione. Mostrati al meglio ogni mattina, senza sforzo.",
@@ -454,11 +498,15 @@
       {
         "value": 47.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 47.49,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 82.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -470,13 +518,13 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Flusso d’aria potente】Motore AC per uno styling rapido ed efficiente. Il nostro asciugacapelli è dotato di un motore AC ad alta velocità, in grado di fornire un flusso d’aria più potente per un’asciugatura rapida e uno styling efficace, offrendo inoltre una durata maggiore rispetto agli asciugacapelli con motore DC.",
@@ -489,6 +537,10 @@
       {
         "value": 139.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 139.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -502,14 +554,14 @@
     "price": {
       "value": 28.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1505,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1193,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "ASCIUGACAPELLI: Pro Expert di Rowenta è dotato di una tecnologia avanzata che offre una potenza di asciugatura di livello professionale e assicura una piega come dal parrucchiere con un tocco di lucentezza in più",
@@ -522,11 +574,15 @@
       {
         "value": 28.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 28.49,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 34.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -539,14 +595,14 @@
     "price": {
       "value": 34.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 597,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 515,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Asciugacapelli AC potente e resistente da 2400 watt per risultati simili a quelli di un parrucchiere",
@@ -559,6 +615,10 @@
       {
         "value": 34.88,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 34.88,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -572,14 +632,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 3555,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 4752,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "POTENTE 2400W PER ASCIUGATURA RAPIDA: Il phon capelli 2400W con motore AC genera un flusso d’aria potente e stabile per un’asciugatura rapida capelli in pochi minuti. Perfetto per capelli lunghi, spessi o bagnati, riduce i tempi di asciugatura quotidiana migliorando comfort ed efficienza",
@@ -592,6 +652,10 @@
       {
         "value": 25.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 25.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -605,14 +669,14 @@
     "price": {
       "value": 37.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 2166,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1855,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "2200W e una velocità dell'aria fino a 130 * KM/H per risultati professionali",
@@ -625,11 +689,15 @@
       {
         "value": 37.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 37.49,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 62.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -642,14 +710,14 @@
     "price": {
       "value": 34.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 8142,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 6684,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "ASCIUGATURA RAPIDA ANCHE CON LE IMPOSTAZIONI DI TEMPERATURA PIÙ BASSE: motore da 2200 W con un potente flusso d'aria ad alta velocità",
@@ -662,11 +730,15 @@
       {
         "value": 34.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 34.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 54.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -679,14 +751,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 2128,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1731,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Tecnologia Ionica】Sistema avanzato di ionizzazione che riduce l'effetto crespo e l'elettricità statica, lasciando i capelli morbidi, lucenti e facili da gestire",
@@ -699,11 +771,15 @@
       {
         "value": 39.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -716,14 +792,14 @@
     "price": {
       "value": 28.4,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 3273,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2915,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "ASCIUGACAPELLI COMPATTO AD ALTA POTENZA — Ottieni risultati di asciugatura rapidi con l’asciugacapelli Cosmos ultra compatto e leggero. Il suo design elegante offre 2100W di potenza con un flusso d’aria potente per uno styling efficiente e una facile maneggevolezza.",
@@ -736,11 +812,15 @@
       {
         "value": 28.4,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 28.4,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 49.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -749,9 +829,9 @@
     "title": "Remington Asciugacapelli Professionale 2400 W",
     "brand": "Remington",
     "price": {
-      "value": 44.98,
+      "value": 47.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -785,6 +865,10 @@
       {
         "value": 44.98,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 47.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -797,7 +881,7 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -828,6 +912,10 @@
       {
         "value": 89.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -840,7 +928,7 @@
     "price": {
       "value": 155.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -872,11 +960,15 @@
       {
         "value": 155.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 155.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 229,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -888,7 +980,7 @@
     "price": {
       "value": 75.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -908,6 +1000,10 @@
       {
         "value": 75.79,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 75.79,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -943,6 +1039,18 @@
       "Style shot ottimizza la temperatura",
       "Tre temperature e due velocità",
       "Griglia posteriore rimovibile e facile da pulire"
+    ],
+    "price": {
+      "value": 28.82,
+      "currency": "EUR",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 28.82,
+        "at": "2026-12-31T12:18:51.373Z"
+      }
     ]
   },
   {

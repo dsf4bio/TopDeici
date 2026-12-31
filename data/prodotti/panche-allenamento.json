@@ -9,14 +9,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 63,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 61,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Certificato ENISO, capacità 375 KG, peso massimo dell'utente 150 KG】Testato da enti indipendenti e certificato ASTM per 827 libbre: una specifica che la maggior parte delle panche in questa fascia di prezzo non riesce nemmeno ad avvicinare. Telaio in acciaio a doppio triangolo progettato per garantire stabilità e silenziosità durante le press con manubri pesanti, gli hip thrust con carico e gli esercizi con il bilanciere. Ogni componente è stato testato e certificato. Non è una promessa: è un risultato di test.",
@@ -29,11 +29,15 @@
       {
         "value": 79.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -42,18 +46,18 @@
     "title": "Panca pesi regolabile,professionale,sistema di regolazione rapida,facile da ripiegare e riporre,schienale allungato adatto per la panca piana, montata al 80%",
     "brand": "FLYBIRD",
     "model": "FBxNP",
-    "image": "https://m.media-amazon.com/images/I/41gX2HrFo+L._SL500_.jpg",
+    "image": "https://m.media-amazon.com/images/I/41iuhHRtRpL._SL500_.jpg",
     "price": {
-      "value": 79.99,
+      "value": 63.64,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 213,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 297,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Ideale per il fitness domestico】La panca per pesi base è facile da montare e completamente funzionale, la soluzione perfetta per tutti i principianti del fitness. Su richiesta vi inviamo inoltre una guida di allenamento dettagliata. Grazie alle dimensioni compatte, si adatta senza sforzo a ogni palestra domestica.",
@@ -66,8 +70,16 @@
       {
         "value": 79.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 63.64,
+        "at": "2026-12-31T12:18:51.373Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 66.99,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
+    }
   },
   {
     "asin": "B0D3SZK6F5",
@@ -76,15 +88,15 @@
     "brand": "TYRSEN",
     "image": "https://m.media-amazon.com/images/I/41bf3FLvEGL._SL500_.jpg",
     "price": {
-      "value": 552.76,
+      "value": 565.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Realizzata in acciaio a tubo quadrato allargato di grado commerciale, questa panca per pesi vanta un'impressionante capacità di peso di 544,3 kg. Il telaio principale integrale saldato offre resistenza, stabilità e durata eccezionali per la panca e l'esperienza di allenamento della forza di tutto il corpo.",
@@ -97,6 +109,10 @@
       {
         "value": 552.76,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 565.3,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -110,14 +126,14 @@
     "price": {
       "value": 189.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 27953,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 32079,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【CAPACITÀ DI PESO 450 KG】JOROTO MD80 è progettato come panca addominali regolabile , pieghevole e resistente con un peso netto di 24 kg , strutture triangolari multiple, materiale in acciaio commerciale da 77 mm * 70 mm * 2 mm, doppi tubi di supporto posteriore e stabilizzatore antiscivolo allargato da 100 mm. Il limite di carico di questa panca è di 550 kg in più di 200 test e la CAPACITÀ DI PESO SICURA è di 450 kg .",
@@ -130,11 +146,15 @@
       {
         "value": 189.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 189.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -145,15 +165,15 @@
     "model": "8010",
     "image": "https://m.media-amazon.com/images/I/41cJXpZjJaL._SL500_.jpg",
     "price": {
-      "value": 428.38,
+      "value": 428.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Design più ampio e spazioso: il telaio extra largo, più lungo e più alto ospita utenti di tutte le dimensioni. L'imbottitura di alta qualità con rivestimento resistente fornisce un supporto ottimale durante gli allenamenti intensi. Il sistema a doppia chiusura garantisce un supporto stabile della schiena",
@@ -166,6 +186,10 @@
       {
         "value": 428.38,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 428.37,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -179,14 +203,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 601,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 699,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Panca Allenamento Regolabile】La Panca Pesi Pieghevole ha 10 posizioni dello schienale che possono soddisfare tutte le tue esigenze durante l'allenamento. Puoi fare molti esercizi per gli arti superiori e inferiori mentre usi i manubri per aiutarti a raggiungere i tuoi obiettivi e lavorare / mantenere i muscoli.Il design a fessura consente di regolare la posizione ideale dello schienale semplicemente sollevando l'asta di supporto dello schienale.",
@@ -199,6 +223,10 @@
       {
         "value": 79.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -211,14 +239,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 55451,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 55095,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Pieghevole e salvaspazio: massimizza lo spazio con il design pieghevole della panca regolabile MAHAO. Basta regolare il pulsante per piegare la panca e riporla quando non in uso. Questo li rende ideali per palestre domestiche. Le dimensioni da piegato sono di 41 x 11 x 5,4 pollici. Risparmia spazio e mantieni in ordine la tua area di allenamento",
@@ -231,6 +259,10 @@
       {
         "value": 89.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -243,14 +275,14 @@
     "price": {
       "value": 66.48,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 452,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 351,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Robusto telaio in acciaio e capacità di carico di 300 kg: la panchina di peso regolabile è realizzata in acciaio spessore di alta qualità ed è realizzata con tecnologia di saldatura robotica completamente automatica. Di conseguenza, la panchina di allenamento offre la massima stabilità, alta durata e una capacità di carico fino a 300 kg - ideale per allenamenti intensivi di forza, banchetta e fitness domestico.",
@@ -263,11 +295,15 @@
       {
         "value": 66.48,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 66.48,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 75.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -279,14 +315,14 @@
     "price": {
       "value": 125.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 52716,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 60062,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Qualità da palestra commerciale: la panca da allenamento Pooboo è realizzata in acciaio quadrato di grado commerciale, offrendo un'eccellente stabilità e una capacità di carico di 680 kg. Il telaio principale integrato offre resistenza, stabilità e durata senza pari, rendendo questa panca regolabile una scelta affidabile per la tua routine di fitness per gli anni a venire",
@@ -299,11 +335,15 @@
       {
         "value": 125.6,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 125.6,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 148.86,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -316,14 +356,14 @@
     "price": {
       "value": 85.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 213,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 297,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【FLYBIRD】Progettiamo e produciamo attrezzature per il fitness da 20 anni. I nostri designer sviluppano in particolare le panche per pesi con la consulenza di istruttori professionisti di fitness, e tutti i prodotti vengono sottoposti a rigorosi test prima della spedizione.",
@@ -336,11 +376,15 @@
       {
         "value": 85.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 85.49,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -352,14 +396,14 @@
     "price": {
       "value": 189.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 2818,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1763,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【La panca pesi professionale ad alta stabilità】 La panca pesi YOLEO è la scelta perfetta per un allenamento di forza impegnativo, su cui è possibile eseguire diversi esercizi con o senza pesi e manubri, ideale per allenamenti intensi. La panca pesi YOLEO è un attrezzo completamente commerciale e progettato appositamente per l'uso nelle palestre.",
@@ -372,11 +416,15 @@
       {
         "value": 189.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 189.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -388,14 +436,14 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 2245,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 3251,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "La panca per allenamento con manubri è dotata di uno schienale regolabile in 7 diverse posizioni, permettendo di modificare l'inclinazione in base alle proprie esigenze di esercizio. Una soluzione versatile per chi desidera una panca regolabile, con una struttura progettata per offrire diverse configurazioni di utilizzo durante le sessioni di allenamento.",
@@ -407,6 +455,10 @@
       {
         "value": 49.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 49.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -420,14 +472,14 @@
     "price": {
       "value": 59.83,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 2493,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 3465,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "96 Configurazioni di Allenamento: Schienale in 8 posizioni, seduta in 4 e supporto gambe in 3 creano 96 combinazioni su questa panca pesi regolabile. Allenati in posizione declinata, piana, inclinata o verticale con distensioni, rematori, addominali ed esercizi per il core",
@@ -440,6 +492,10 @@
       {
         "value": 59.83,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 59.83,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -453,14 +509,14 @@
     "price": {
       "value": 62.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1488,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1197,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Panca regolabile – La panca multifunzione Rockvale ha uno schienale regolabile in 9 posizioni (da -30° a 90°) per soddisfare tutte le vostre esigenze durante l'allenamento per tutto il corpo. Usalo anche in combinazione con manubri per raggiungere obiettivi e costruire/mantenere i muscoli",
@@ -473,11 +529,15 @@
       {
         "value": 62.69,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 62.69,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -489,14 +549,14 @@
     "price": {
       "value": 62.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 4967,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 5238,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Adatta il banco a diverse routine di forza: La configurazione permette di lavorare petto, spalle, schiena, braccia e addome con manubri ed esercizi di appoggio a casa.",
@@ -509,6 +569,10 @@
       {
         "value": 62.7,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 62.7,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -521,14 +585,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 3771,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 3153,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Panca Regolabile: La panca regolabile multifunzione ha uno schienale regolabile in 8 posizioni per tutte le vostre esigenze durante l'allenamento per tutto il corpo, può essere utilizzato anche in combinazione con manubri corti per raggiungere obiettivi e sviluppare muscoli. Come ad esempio panca, pressa sul petto, spalline, volantini inversi, canottaggio, riccioli incline e tricipiti dips"
@@ -537,11 +601,15 @@
       {
         "value": 59.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 65.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -554,14 +622,14 @@
     "price": {
       "value": 185.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 2818,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1763,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【La panca pesi professionale ad alta stabilità】 La panca pesi YOLEO è la scelta perfetta per un allenamento di forza impegnativo, su cui è possibile eseguire diversi esercizi con o senza pesi e manubri, ideale per allenamenti intensi. La panca pesi YOLEO è un attrezzo completamente commerciale e progettato appositamente per l'uso nelle palestre.",
@@ -574,11 +642,15 @@
       {
         "value": 185.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 185.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -591,14 +663,14 @@
     "price": {
       "value": 132.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 1727,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2027,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "MULTIFUNZIONALE PER L'ALLENAMENTO DEL CORPO TOTALE: Dispone di 7 posizioni regolabili dello schienale (modalità eretta, inclinata, declinata e sdraiata) + 2 livelli di aggancio per i piedi. Con le bande di resistenza incluse e il cuscinetto per lo schienale della sedia romana, è possibile eseguire una varietà di allenamenti per panca, sit-up, leg curl e altro ancora. Con alcuni manubri (diametro del foro 2,5 cm) appesi alla base della panca per manubri, è anche possibile eseguire sollevamenti ponderati delle gambe per allenare i muscoli delle gambe.",
@@ -611,11 +683,15 @@
       {
         "value": 132.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 132.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 159.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -628,14 +704,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 2001,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1931,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Panca regolabile per sollevamento pesi, allenamento della forza e allenamenti",
@@ -648,6 +724,10 @@
       {
         "value": 69.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -660,14 +740,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 3831,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 4738,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Capacità di carico di 300 kg: la panca pesi pieghevole Roygym è realizzata in acciaio legato rinforzato con tubolari di spessore commerciale e gambe di supporto allargate, per un sostegno stabile e sicuro in una vasta gamma di esercizi. I piedini antiscivolo regolabili mantengono la stabilità durante l'allenamento e proteggono il pavimento dai graffi.",
@@ -680,6 +760,10 @@
       {
         "value": 69.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -693,14 +777,14 @@
     "price": {
       "value": 169.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 9479,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 16772,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "PANCA PALESTRA PROFESSIONALE: La panca pesi JOROTO MD65 è realizzata in acciaio rinforzato e utilizza la tecnologia di saldatura antideflagrante ad alta densità. I test dimostrano che la capacità di carico massima è fino a 800KG(1700LBS). La struttura non si allenta nemmeno durante l'esecuzione di allenamenti di forza a lungo termine (come stacchi da terra e distensioni su panca). È una panca da palestra regolabile ideale per l'uso domestico.",
@@ -713,6 +797,10 @@
       {
         "value": 169.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 169.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -726,14 +814,14 @@
     "price": {
       "value": 75.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 3270,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 4148,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "ALLENAMENTO VERSATILE - La panca è adatta a esercizi con manubri e a corpo libero, oltre a sit-up e allenamenti per petto e spalle nella palestra di casa, per svolgere sessioni di forza complete usando un solo attrezzo.",
@@ -746,6 +834,10 @@
       {
         "value": 75.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 75.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   }

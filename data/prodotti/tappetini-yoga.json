@@ -7,7 +7,7 @@
     "price": {
       "value": 41.48,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -26,14 +26,18 @@
       {
         "value": 41.48,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 41.48,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "05-63947",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 374263,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 374179,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -44,7 +48,7 @@
     "price": {
       "value": 60.91,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -65,6 +69,10 @@
       {
         "value": 60.91,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 60.91,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -76,15 +84,15 @@
     "model": "05-66000",
     "image": "https://m.media-amazon.com/images/I/31pmTHFJ01L._SL500_.jpg",
     "price": {
-      "value": 37.72,
+      "value": 38.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Tappetino da yoga per bambini: Questi tappetini yoga per bambini sono ideali per bambini dai 5 agli 8 anni e sono progettati per essere divertenti e fornire uno sfogo salutare che insegna un'immagine corporea sana, concentrazione, equilibrio e calma, anche di fronte a troppa sciocchezza.",
@@ -97,6 +105,10 @@
       {
         "value": 37.72,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 38.1,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -106,9 +118,9 @@
     "title": "Gaiam Premium Print - Tappetino da yoga, motivo melanzana, 6 mm",
     "brand": "Gaiam",
     "price": {
-      "value": 58.85,
+      "value": 65.15,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -128,14 +140,18 @@
       {
         "value": 58.85,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 65.15,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "05-62892",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 102807,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 104102,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -146,7 +162,7 @@
     "price": {
       "value": 37.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -167,6 +183,10 @@
       {
         "value": 37.84,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 37.84,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -179,18 +199,22 @@
     "price": {
       "value": 393,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "priceHistory": [
       {
         "value": 393,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 393,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -200,9 +224,9 @@
     "title": "Gaiam Essentials Premium - Tappetino da yoga",
     "brand": "Gaiam",
     "price": {
-      "value": 45.54,
+      "value": 44.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -223,6 +247,10 @@
       {
         "value": 45.54,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 44.63,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -234,7 +262,7 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -266,6 +294,10 @@
       {
         "value": 37.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 37.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -279,14 +311,14 @@
     "price": {
       "value": 219.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 68953,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 70483,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Presa rivoluzionaria: goditi il rivoluzionario materiale Liforme GripForm che offre una presa senza pari durante la pratica. Riteniamo che questo tappetino antiscivolo di alta qualità sia il tappetino da yoga più aderente al momento disponibile (rimane anche aderente quando è \"umido\"), rendendolo un accessorio essenziale per qualsiasi Yogi.",
@@ -299,6 +331,10 @@
       {
         "value": 219.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 219.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -310,7 +346,7 @@
     "price": {
       "value": 48.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -331,6 +367,10 @@
       {
         "value": 48.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 48.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -342,16 +382,16 @@
     "model": "05-62068",
     "image": "https://m.media-amazon.com/images/I/41NFjTx0g1L._SL500_.jpg",
     "price": {
-      "value": 72.42,
+      "value": 71.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 163485,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 165479,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Tappetino da yoga leggero e spesso: questi tappetini da yoga stenti ma leggeri sono extra spessi per l'ammortizzazione aggiuntiva di cui le articolazioni hanno bisogno durante qualsiasi routine di yoga o fitness",
@@ -363,6 +403,10 @@
       {
         "value": 72.42,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 71.37,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -376,14 +420,14 @@
     "price": {
       "value": 64.03,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 401223,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 401081,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Gli articoli Global Store hanno termini separati, sono venduti dall'estero e possono differire dalla versione del Regno Unito, inclusi adattabilità, classificazioni per età ed etichettatura."
@@ -392,6 +436,10 @@
       {
         "value": 64.03,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 64.03,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -405,14 +453,14 @@
     "price": {
       "value": 42.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 40133,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 13668,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "E vai! Hai deciso di fare di più per te stesso e vuoi fare yoga? Con questa classico ed economico tappetino yoga aderente sei pronto ad iniziare!",
@@ -424,6 +472,10 @@
       {
         "value": 42.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 42.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -436,14 +488,14 @@
     "price": {
       "value": 43.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 377315,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 377225,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Set da yoga multiparti: il set di tappetini da yoga include un blocco da yoga di alta qualità (22,8 x 14,9 x 7,6 cm), una pratica tracolla per un comodo trasporto del tappetino** e una borsa a rete con coulisse. Il nostro tappetino sportivo di alta qualità è realizzato in materiale TPE ecologico di alta qualità. La struttura solida garantisce una tenuta ottimale e una comoda stabilità e rimane assolutamente indeformabile anche in caso di uso a lungo termine.",
@@ -456,6 +508,10 @@
       {
         "value": 43.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 43.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -468,14 +524,14 @@
     "price": {
       "value": 40.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 279821,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 279576,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Le sostanze cancerogene contengono innumerevoli sostanze cancerogene, che possono essere staccate dal materiale attraverso il sudore, il calore o l'abrasione e penetrare nella pelle. Grazie alla tecnologia a catena corta, possiamo rinunciare all'uso di paraffine cloro a catena corta e pentaclorofenoli – per il benessere della vostra salute.",
@@ -488,6 +544,10 @@
       {
         "value": 40.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 40.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -500,14 +560,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 525,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 649,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "PORTA I TUOI ALLENAMENTI AL LIVELLO SUCCESSIVO CON YOGII – Migliora le tue sessioni con il tappetino yoga Yogii, ideale per yoga, Pilates, stretching, allenamento di forza e fitness completo a casa o in palestra.",
@@ -520,6 +580,10 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -533,14 +597,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1672,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2273,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "TAPPETINO A DUE LATI: Tappeto Yoga Antiscivolo con tracolla - La struttura a doppio strato offre una presa ottimale, un'eccellente ammortizzazione e una trama antiscivolo su entrambi i lati, ideale per praticare molte forme di yoga. Materassino Yoga antiscivolo su pavimento in legno, piastrelle, pavimento in cemento. È un tappetino palestra leggero, un'attrezzatura perfetta per pilates ed esercizi di fitness!",
@@ -553,11 +617,15 @@
       {
         "value": 32.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 32.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 35,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -569,14 +637,14 @@
     "price": {
       "value": 32.65,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 427,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 393,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "IDEALE PER OGNI OCCASIONE: il tappetino fitness ti consente un allenamento sportivo versatile con maggiore comfort e protezione. Lo spessore di 1,0 cm offre un'ammortizzazione ottimale durante i movimenti intensi e protegge le articolazioni e i piedi durante gli esercizi. Il materassino isolante è adatto come base sotto diverse attrezzature per il fitness, protegge il pavimento e riduce il rumore durante l'allenamento.",
@@ -589,6 +657,10 @@
       {
         "value": 32.65,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 32.65,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -602,14 +674,14 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1596,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1786,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Il tappetino yoga pieghevole è realizzato interamente in TPE (Elastomeri Termoplastici), una gomma naturale, atossico e inodore. Biodegradabile con buona resilienza, ammortizzazione e resistenza allo strappo. Il materiale TPE ecologico offre una maggiore densità, durata e resistenza rispetto al PVC o al NBR.",
@@ -622,11 +694,15 @@
       {
         "value": 36.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 36.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 44.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -639,14 +715,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 884,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 672,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Marca di alta qualità per il fitness, sport, yoga, pilati, aerobica e ginnastica di gravidanza TRESKO. Con un spessore di 10mm oppure 15mm il tappetino isola il freddo del pavimento, protegge le articolazioni, molleggia cadute, protegge la schiena e si adatta perfettamente al vostro Corpo. Si puo usare anche esternamente o nei spazi di campeggio.",
@@ -659,6 +735,10 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -672,14 +752,14 @@
     "price": {
       "value": 28.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 1036,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1507,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Materiale TPE: il tappetino fitness pieghevole Good Nite è realizzato in materiale TPE, resistente alla pressione, rapido rimbalzo, morbido e confortevole e ha poco odore.",
@@ -692,6 +772,10 @@
       {
         "value": 28.77,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 28.77,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -704,14 +788,14 @@
     "price": {
       "value": 53.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 2170,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1493,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Materiali certificati di alta qualità】 Questo tappetino da yoga è realizzato in gomma naturale e PU opaco. Materiali certificati SGS, delicati sulla pelle, sicuri e sostenibili.",
@@ -724,6 +808,10 @@
       {
         "value": 53.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 53.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -736,14 +824,14 @@
     "price": {
       "value": 42.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 6034,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 5571,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "UTILIZZO UNIVERSALE: il tappetino per yoga è ugualmente adatto per principianti e avanzati e può essere usato come tappetino pilates o yoga. Dimensione: 183 x 60 x 0,5 cm",
@@ -756,6 +844,10 @@
       {
         "value": 42.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 42.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -766,16 +858,16 @@
     "brand": "Haninj",
     "image": "https://m.media-amazon.com/images/I/51qe-SRzx1L._SL500_.jpg",
     "price": {
-      "value": 37.8,
+      "value": 42.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 3965,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 3524,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【 Tappetini in sughero antiscivolo】superficie in sughero naturale al 100% ecologico + retro in TPE nero riciclabile e biodegradabile. È resistente all'acqua e al sudore, poiché il tappo fornisce una presa ancora più forte quando è leggermente bagnato.",
@@ -788,12 +880,12 @@
       {
         "value": 37.8,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 42.7,
+        "at": "2026-12-31T12:18:51.373Z"
       }
-    ],
-    "listPrice": {
-      "value": 39.79,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
-    }
+    ]
   },
   {
     "asin": "B0FPDQTNNX",
@@ -804,14 +896,14 @@
     "price": {
       "value": 25.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 167,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 131,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Mantieni una base stabile durante gli esercizi: La superficie testurizzata aumenta il grip di mani e piedi su yoga, pilates e fitness, aiutando a ridurre gli scivolamenti su parquet, ceramica o tappeti.",
@@ -824,6 +916,10 @@
       {
         "value": 25.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 25.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -835,7 +931,7 @@
     "price": {
       "value": 54.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -869,6 +965,10 @@
       {
         "value": 54.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 54.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },

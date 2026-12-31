@@ -7,7 +7,7 @@
     "price": {
       "value": 110.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -39,11 +39,15 @@
       {
         "value": 110.88,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 110.88,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 118.91,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -54,7 +58,7 @@
     "price": {
       "value": 118.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -87,6 +91,10 @@
       {
         "value": 118.98,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 118.98,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -98,7 +106,7 @@
     "price": {
       "value": 65.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -129,6 +137,10 @@
       {
         "value": 65.6,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 65.6,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -137,12 +149,6 @@
     "category": "valigette-utensili",
     "title": "Brüder Mannesmann M29084 - Cassetta degli attrezzi con 87 pezzi | Set di pinze, martello da fabbro e livella a bolla in valigetta di plastica a 2 livelli, per montaggio mobili e bicicletta",
     "brand": "Mannesmann",
-    "price": {
-      "value": 53.91,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 6549,
@@ -178,8 +184,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 2971,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 4305,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -190,7 +196,7 @@
     "price": {
       "value": 128.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -211,6 +217,10 @@
       {
         "value": 128.09,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 128.09,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -234,15 +244,19 @@
       "Dotazione: pinze combinate da 180 mm, cricchetto da 1/4\", avvitatore a cricchetto, avvitatore a cricchetto con manico a T, 4 avvitatori di precisione, martello a granchio da 340 g / 12 oz, metro da 5 m / 16 ft, pinza per matita, livella a bolla d'aria da 25 cm, seghetto da 150 mm, 4 lame per seghetto da 24 TPI, 6 chiavi combinate, matita per il contrassegno dei fori profondi, 6 fili multicolore, 20 punte da 25 mm, 2 aste di prolunga, 2 adattatori per punte, 10 bussole, custodia"
     ],
     "price": {
-      "value": 121.67,
+      "value": 123.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 121.67,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 123.37,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -252,9 +266,9 @@
     "title": "Högert Technik - Cassetta Attrezzi, Set Attrezzi, Valigetta Attrezzi",
     "brand": "Högert",
     "price": {
-      "value": 31.72,
+      "value": 31.73,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -286,6 +300,10 @@
       {
         "value": 31.72,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 31.73,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -297,7 +315,7 @@
     "price": {
       "value": 52.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -332,14 +350,18 @@
       {
         "value": 52.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 52.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "DKMT126",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 778,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 853,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -350,7 +372,7 @@
     "price": {
       "value": 79.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -382,6 +404,10 @@
       {
         "value": 79.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 79.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -395,14 +421,14 @@
     "price": {
       "value": 64.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 7360,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 11887,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "88 utensili sempre a portata di mano: Set attrezzi da lavoro per riparazioni, fai-da-te e lavori in officina. Include chiavi combinate, bussole, pinze, cacciaviti, martello, cutter, metro e molti altri strumenti indispensabili.",
@@ -415,11 +441,15 @@
       {
         "value": 64.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 64.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 79.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -432,14 +462,14 @@
     "price": {
       "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 2260,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2389,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Set di 131 utensili per riparazioni domestiche comuni e progetti manuali della vita quotidiana; include 16 chiavi a brugola, 6 chiavi a tubo, 4 cacciaviti di precisione, martello americano da 8 once (226 g), pinza a becco lungo da 6” (15,2 cm), e molto altro ancora",
@@ -452,6 +482,10 @@
       {
         "value": 33.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 33.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -463,16 +497,16 @@
     "model": "9095070",
     "image": "https://m.media-amazon.com/images/I/41EQG5LlvDL._SL500_.jpg",
     "price": {
-      "value": 46.12,
+      "value": 43.03,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 2394,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1675,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "FLESSIBILE NELL'USO: Per la conservazione ordinata di attrezzi, strumenti di misura o piccoli oggetti | Per conservare l'attrezzatura fotografica o dispositivi elettronici | Ideale per riporre avvitatori a batteria e altro",
@@ -484,11 +518,15 @@
       {
         "value": 46.12,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 43.03,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 48.8,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -501,14 +539,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 7831,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 12420,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Kit di attrezzi versatile】Il kit di attrezzi manuali Enventor da 128 pezzi è adatto alla maggior parte delle piccole riparazioni e dei lavori di fai da te di base. È ideale per proprietari di casa, appassionati di bricolage e hobbisti e permette di svolgere attività quotidiane come riparare mobili, installare elettrodomestici e realizzare lavori di decorazione domestica.",
@@ -521,6 +559,10 @@
       {
         "value": 35.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 35.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },

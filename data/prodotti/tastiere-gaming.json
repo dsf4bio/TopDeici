@@ -9,14 +9,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 92,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 87,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Porta le tue abilità di gioco al livello successivo: Logitech G413 SE è una tastiera gaming di dimensioni standard che offre la durata e le prestazioni necessarie per vincere le tue competizioni",
@@ -29,11 +29,15 @@
       {
         "value": 49.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 79.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -46,14 +50,14 @@
     "price": {
       "value": 62.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 80,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 78,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【CALIBRAZIONE INIZIALE OBBLIGATORIA】Per ottenere i punti di attuazione più precisi, calibrare la tastiera una volta prima del primo utilizzo. Questo può essere fatto tramite Web Driver o il nostro software. Le istruzioni passo per passo sono riportate nella descrizione dettagliata del prodotto in fondo alla pagina.",
@@ -66,6 +70,10 @@
       {
         "value": 62.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 62.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -79,14 +87,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 1023,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1573,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Tastiera Meccanica Gaming dal Design Incantevole: La tastiera gaming YUNZII C98 unisce un design ispirato al mondo delle tastiere meccaniche a un layout compatto 98 tasti con tastierino numerico. I suoi keycaps PBT dye-sub garantiscono una digitazione fluida e precisa, ideale per il gaming e l’ufficio",
@@ -99,11 +107,15 @@
       {
         "value": 99.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 124.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -114,7 +126,7 @@
     "price": {
       "value": 111.46,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -144,6 +156,10 @@
       {
         "value": 111.46,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 111.46,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -169,13 +185,17 @@
     "price": {
       "value": 254.16,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 254.16,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 254.16,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -187,7 +207,7 @@
     "price": {
       "value": 105.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -219,6 +239,10 @@
       {
         "value": 105.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 105.49,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -230,7 +254,7 @@
     "price": {
       "value": 114.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -251,6 +275,10 @@
       {
         "value": 114.39,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 114.39,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -262,7 +290,7 @@
     "price": {
       "value": 82.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -292,11 +320,15 @@
       {
         "value": 82.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 82.49,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 109.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -309,14 +341,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 476,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 426,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Design Compatto 60%: Tastiera meccanica da gaming con layout ridotto a 61 tasti che ottimizza lo spazio sulla scrivania, una soluzione salvaspazio senza rinunciare alle funzionalità essenziali per il gaming e la produttività quotidiana",
@@ -329,6 +361,10 @@
       {
         "value": 34.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 34.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -340,7 +376,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -361,11 +397,15 @@
       {
         "value": 99.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 124.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -377,14 +417,14 @@
     "price": {
       "value": 131.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 10106,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 10242,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Design Compatto ed Ergonomico al 96%】 La tastiera meccanica Phantom98 Lite adotta un layout a 97 tasti, ereditando la filosofia di design della Phantom81 Lite. Raggiunge l'equilibrio ideale tra efficienza di spazio e funzionalità completa, integrando tutti i tasti essenziali senza ingombranti spazi vuoti: perfetta per scrivanie piccole o setup minimalisti. Questa tastiera garantisce prestazioni costanti e affidabili, ideali sia per chi scrive occasionalmente che per i gamer competitivi che cercano un dispositivo compatto e completo, senza scendere a compromessi su funzionalità o comfort.",
@@ -397,6 +437,10 @@
       {
         "value": 131.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 131.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -410,14 +454,14 @@
     "price": {
       "value": 28.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 609,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 421,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Tastiera da gioco con LAYOUT ITALIANO altamente sensibile e reattivo paragonabile ad una tastiera meccanica I tasti di alta qualità hanno una corsa profonda e sono incisi al laser rivestiti con materiale antiscivolo e durano almeno 5 milioni di battute",
@@ -429,6 +473,10 @@
       {
         "value": 28.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 28.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -442,14 +490,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 148,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 173,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Minimalismo:La T68se è una tastiera meccanica da gioco a 68 tasti con tutte le funzioni implementate attraverso la combinazione di tasti \"FN\". La struttura ultracompatta consente di massimizzare l'uso dello spazio sulla scrivania e sul mouse. È dotata di tasti freccia indipendenti, tasti di cancellazione e tasti funzione aggiuntivi, che la rendono più pratica delle tastiere con layout al 60%.",
@@ -462,11 +510,15 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -479,13 +531,13 @@
     "price": {
       "value": 98.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Reattività quasi istantanea: sperimenta prestazioni di gaming di alto livello con una velocità di aggiornamento di 8 kHz per una rapida trasmissione del segnale e tempi di risposta precisi, perfetti per il gioco",
@@ -498,11 +550,15 @@
       {
         "value": 98.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 98.49,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -513,16 +569,16 @@
     "model": "23483",
     "image": "https://m.media-amazon.com/images/I/61evxwMcXqL._SL500_.jpg",
     "price": {
-      "value": 40.05,
+      "value": 30.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 44,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 46,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "DIVERTITI IN GRANDE – Tutto ciò che serve, a portata di mano. Con questa tastiera integrale dotata di 12 tasti funzione multimediali, potrai giocare e divertirti in tutta semplicità",
@@ -535,6 +591,10 @@
       {
         "value": 40.05,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 30.84,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -548,14 +608,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 348,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 332,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Realizzata su misura per i professionisti – Progettata con e per gli atleti di eSport per prestazioni, velocità e precisione di livello competitivo",
@@ -568,11 +628,15 @@
       {
         "value": 79.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 109.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -583,16 +647,16 @@
     "model": "24912",
     "image": "https://m.media-amazon.com/images/I/61qI+lFRY0L._SL500_.jpg",
     "price": {
-      "value": 49.99,
+      "value": 45.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 238,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 190,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "PRECISIONE MECCANICA – Stile, prestazioni e comfort: a Torix non manca nulla. Con interruttori meccanici lineari Huano e copritasti a basso profilo, garantisce rapidità e fino a 50 milioni di battute",
@@ -605,11 +669,15 @@
       {
         "value": 49.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 45.3,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -622,14 +690,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1546,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 976,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Tastiera Gaming cablata con LAYOUT ITALIANO altamente sensibile e reattiva, paragonabile ad una tastiera meccanica.",
@@ -642,6 +710,10 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -653,16 +725,16 @@
     "model": "26119",
     "image": "https://m.media-amazon.com/images/I/416V5j67rWL._SL500_.jpg",
     "price": {
-      "value": 52.18,
+      "value": 52.2,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 536,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 535,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "VINCENTE, CON O SENZA CAVO – Con la possibilità di scegliere tra connessione con ricevitore USB-A, Bluetooth x2 o cablata, questa tastiera meccanica è perfetta per giocare a modo tuo",
@@ -675,6 +747,10 @@
       {
         "value": 52.18,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 52.2,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -688,14 +764,14 @@
     "price": {
       "value": 154.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 573,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 598,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "ROG Strix Scope II 96 Wireless è una tastiera da gioco completa, racchiusa in un layout efficiente al 96% per liberare spazio sulla scrivania",
@@ -708,11 +784,15 @@
       {
         "value": 154.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 154.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 189.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -725,14 +805,14 @@
     "price": {
       "value": 47.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1697,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1606,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Switch tattili TUF Gaming con rollover a 19 tasti per prestazioni reattive e affidabili in ogni gioco che affronterai",
@@ -745,11 +825,15 @@
       {
         "value": 47.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 47.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 59.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -762,8 +846,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 1207,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 987,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "WIRELESS SENZA LAG – Dothix offre connessione a bassissima latenza grazie al ricevitore USB-A a 2,4 G riponibile. Collegalo e sei subito pronto a partire!",

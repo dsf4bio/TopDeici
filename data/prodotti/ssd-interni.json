@@ -9,14 +9,14 @@
     "price": {
       "value": 238.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 200,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 218,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "SSD 990 PRO offre una velocità di lettura fino a 7.450 MB/s, e fino a 6.900 MB/s in scrittura.",
@@ -29,11 +29,15 @@
       {
         "value": 238.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 238.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 359.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -44,16 +48,16 @@
     "model": "MZ-V8V1T0B/AM",
     "image": "https://m.media-amazon.com/images/I/31wVWTltr-L._SL500_.jpg",
     "price": {
-      "value": 347.9,
+      "value": 347.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 7538,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 11042,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Tecnologia 1.NVMe PCIe 3.0",
@@ -66,6 +70,10 @@
       {
         "value": 347.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 347.96,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -79,14 +87,14 @@
     "price": {
       "value": 469.2,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 38602,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 39535,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Migliora le prestazioni di archiviazione sulla PS5 con la tecnologia Gen4: aumenta la capacità di archiviazione della tua PS5 con un'unità SSD PCIe Gen4 x 4, che raggiunge fino a 7.100 MB/sec.",
@@ -99,6 +107,10 @@
       {
         "value": 469.2,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 469.2,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -112,14 +124,26 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 223,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 243,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Prestazioni di livello Gen 4x4 NVMe PCIe, upgrade del sistema con velocità in lettura/scrittura fino a 6.000/5.000MB/s¹",
       "Piccola taglia, grande resa, NV3 2280 e 2230 si integrano facilmente in laptop sottili e PC ultra piccoli con connettori M.2 e spazio limitato",
       "Espansione dello spazio di storage, disponibile con ampie capacità che arrivano fino a 4 TB², offre uno spazio di storage pressocché infinito, adatto a file, video, documenti e giochi",
       "Più spazio, più giochi, con NV3 2230 è possibile aggiornare i sistemi di gaming portatili compatibili per tuffarsi nel gioco più rapidamente⁵"
+    ],
+    "price": {
+      "value": 157.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 157.99,
+        "at": "2026-12-31T12:18:51.373Z"
+      }
     ]
   },
   {
@@ -132,14 +156,14 @@
     "price": {
       "value": 447.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 40433,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 40795,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "SSD 970 EVO PLUS offre una Lettura casuale (4 KB, QD32) Fino a 250.000 IOPS* Le prestazioni possono variare in base all'hardware e alla configurazione del sistema",
@@ -152,6 +176,10 @@
       {
         "value": 447.22,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 447.22,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -165,14 +193,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 328,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 235,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Velocità di lettura incredibili: Con l'SSD FA100 M.2, goditi velocità di lettura fino a 3500 Mo/s, grazie alla NAND 3D di alta qualità, alla lettura e scrittura HMB e alla cache SLC a simulazione dinamica. Ideale per aumentare l'efficienza del lavoro e ottenere prestazioni di gioco eccezionali.",
@@ -185,11 +213,15 @@
       {
         "value": 79.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 94.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -202,14 +234,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 164,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 211,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Flusso dati fluido: Alte prestazioni, con velocità di lettura/scrittura sequenziale fino a 6.400/2.900 MB/s, che garantiscono velocità di trasferimento fulminee che eliminano il ritardo e migliorano la reattività",
@@ -222,6 +254,10 @@
       {
         "value": 99.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -235,14 +271,14 @@
     "price": {
       "value": 460.3,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 44319,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 45275,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Velocità di lettura sequenziale fino a 550 MB/s e velocità di scrittura sequenziale fino a 520 MB/s",
@@ -255,6 +291,10 @@
       {
         "value": 460.3,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 460.3,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -268,14 +308,14 @@
     "price": {
       "value": 239.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 474,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 487,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "SSD interno progettato per appassionati di gaming e professionisti, Perfetto per montare video in 4K, generare contenuti con l’AI, creare elaborazioni grafiche in 3D e per il gaming più estremo",
@@ -288,11 +328,15 @@
       {
         "value": 239.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 239.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 379.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -305,14 +349,14 @@
     "price": {
       "value": 467.11,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 230558,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 230453,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Interfaccia M.2 PCIe Gen3 x4.",
@@ -325,6 +369,10 @@
       {
         "value": 467.11,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 467.11,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -338,14 +386,14 @@
     "price": {
       "value": 92.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 314,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 315,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "PCIe Gen 4×4 per prestazioni eccezionali: NV7400 supporta PCIe Gen 4x4 e utilizza la memoria flash NAND di ultima generazione, che offre una velocità di trasferimento fino a 7400 MB/s e una velocità di lettura/scrittura casuale fino a 1000K IOPS, soddisfacendo le esigenze della maggior parte dei professionisti creativi e degli appassionati di gaming",
@@ -358,11 +406,15 @@
       {
         "value": 92.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 92.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   }
 ]

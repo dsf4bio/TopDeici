@@ -21,20 +21,24 @@
     "price": {
       "value": 1199.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 1199.17,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1199.17,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "EX2510",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -81,16 +85,16 @@
     "model": "9S6-3CE51T-011",
     "image": "https://m.media-amazon.com/images/I/51LoedAbRCL._SL500_.jpg",
     "price": {
-      "value": 140.17,
+      "value": 140.04,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 410,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 637,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Qualità Rapid IPS e design frameless – I monitor MSI offrono colori intensi e angoli di visione da 178°. Il design senza cornici riduce i bordi tra più schermi per un’esperienza di gioco più immersiva",
@@ -103,6 +107,10 @@
       {
         "value": 140.17,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 140.04,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -114,7 +122,7 @@
     "price": {
       "value": 573.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -135,6 +143,10 @@
       {
         "value": 573.51,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 573.51,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -143,12 +155,6 @@
     "category": "monitor-gaming",
     "title": "BenQ GW2790E Eye-Care Monitor Gaming 27 Pollici, IPS, 100Hz",
     "brand": "BenQ",
-    "price": {
-      "value": 132.24,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 1831,
@@ -189,9 +195,9 @@
     "title": "Acer KB272 EBI 27\" IPS Full HD Zero-Frame Gaming Office",
     "brand": "Acer",
     "price": {
-      "value": 470.62,
+      "value": 473.11,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -212,6 +218,10 @@
       {
         "value": 470.62,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 473.11,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -225,14 +235,14 @@
     "price": {
       "value": 104.36,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 5043,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 5242,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Monitor da gioco da 23,8 pollici Full HD Fast IPS (1920x1080) con frequenza di aggiornamento di 200 Hz e tempo di risposta di 0,3 ms (min), progettato per giocatori professionisti e gameplay coinvolgente",
@@ -245,6 +255,10 @@
       {
         "value": 104.36,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 104.36,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -256,7 +270,7 @@
     "price": {
       "value": 411.78,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -277,6 +291,10 @@
       {
         "value": 411.78,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 411.78,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -288,7 +306,7 @@
     "price": {
       "value": 228,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -309,6 +327,10 @@
       {
         "value": 228,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 228,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -322,14 +344,14 @@
     "price": {
       "value": 104,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 1255,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1159,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Monitor Gaming da 27\" con risoluzione FHD IPS (1920x1080) e dotato di un design senza cornice con un ampio angolo di visione da 178°",
@@ -342,11 +364,15 @@
       {
         "value": 104,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 104,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 119,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -358,7 +384,7 @@
     "price": {
       "value": 159,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -378,14 +404,18 @@
       {
         "value": 159,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 159,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "90LM0A90-B01170",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 23059,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 26684,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -398,14 +428,14 @@
     "price": {
       "value": 824.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 12374,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 7543,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "LA VISIONE ULTRAWIDE INCONTRA LA TECNOLOGIA QD-OLED DI NUOVA GENERAZIONE: Scopri la brillantezza della tecnologia QD-OLED Penta Tandem con un display ultrawide 21:9, curva 1800R e luminosità di picco di 1300 nit.",
@@ -418,6 +448,10 @@
       {
         "value": 824.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 824.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -431,8 +465,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 851,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 909,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Monitor da gioco da 27 pollici Quad HD (2560x1440) con frequenza di aggiornamento di 210 Hz (OC), progettato per giocatori professionisti e gameplay coinvolgente",
@@ -450,16 +484,16 @@
     "model": "4711377402385",
     "image": "https://m.media-amazon.com/images/I/51T94XgAsmL._SL500_.jpg",
     "price": {
-      "value": 158.63,
+      "value": 158.25,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 596,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 900,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Qualità d’Immagine Rapid IPS e Gaming Senza Cornice – I monitor con pannello Rapid IPS MSI offrono colori intensi e supportano angoli di visione ampi 178°; il design frameless riduce le linee della cornice tra i monitor",
@@ -472,6 +506,10 @@
       {
         "value": 158.63,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 158.25,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -485,14 +523,14 @@
     "price": {
       "value": 119.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 547,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 586,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "✅ RISOLUZIONE WQHD (2560x1440): date vita ai vostri spettacoli e film preferiti. Sperimentate dettagli più nitidi e colori più precisi con il monitor 27 pollici con risoluzione WQHD",
@@ -505,11 +543,15 @@
       {
         "value": 119.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 119.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 139.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -522,14 +564,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 247,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 287,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Display IPS Full HD 27\" per immagini nitide e colori accurati: schermo da 27 pollici con risoluzione 1920x1080 e tecnologia IPS per una resa cromatica fedele e ampi angoli di visione",
@@ -542,11 +584,15 @@
       {
         "value": 99.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 109.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -559,14 +605,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 449,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 486,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "MONITOR 24\" FHD IPS: immergiti in colori brillanti e immagini nitide da qualsiasi angolo di visione con lo schermo Full HD (1920x1080), ideale per lavoro, studio e contenuti multimediali.",
@@ -579,6 +625,10 @@
       {
         "value": 79.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -592,14 +642,14 @@
     "price": {
       "value": 121.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1924,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2209,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Qualità d’Immagine Rapid IPS e Gaming Senza Cornice – I monitor con pannello Rapid IPS MSI offrono colori intensi e supportano angoli di visione ampi 178°; il design frameless riduce le linee della cornice tra i monitor",
@@ -612,6 +662,10 @@
       {
         "value": 121.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 121.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -625,14 +679,14 @@
     "price": {
       "value": 115.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 3539,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 3650,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Monitor da gioco Full HD (1920x1080) da 23,8 pollici con frequenza di aggiornamento di 200 Hz, progettato per giocatori professionisti e gameplay coinvolgente",
@@ -645,6 +699,10 @@
       {
         "value": 115.94,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 115.94,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -658,14 +716,14 @@
     "price": {
       "value": 99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1384,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1400,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "👾 Gioca, trasmetti, crea e lascia il segno: Gioca, trasmetti, crea e conquista la lega più grande con Lenovo LOQ 24‑10: il suo display IPS da 23,8'' con risoluzione FHD (1920 × 1080), formato 16:9 e cornici NearEdgeless su 3 lati ti offre un’esperienza straordinaria e realistica che apre un mondo di gaming, video e creazione di contenuti.",
@@ -678,11 +736,15 @@
       {
         "value": 99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 119,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -695,14 +757,14 @@
     "price": {
       "value": 101.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 8218,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 9536,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Display IPS senza cornice Full HD (1920x1080) da 23,8\" con ampi angoli di visione di 178°, 16,7 milioni di colori e rivestimento antiriflesso per immagini nitide e uniformi da qualsiasi angolazione.",
@@ -715,6 +777,10 @@
       {
         "value": 101.22,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 101.22,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -728,14 +794,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 2541,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2857,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Il monitor curvo LC-Power da 24 pollici offre una risoluzione FHD (1920 x 1080 pixel) e una frequenza di aggiornamento 165 Hz, garantendo immagini nitide, video fluidi e scene dinamiche prive di scatti.",
@@ -748,6 +814,10 @@
       {
         "value": 99.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -761,14 +831,14 @@
     "price": {
       "value": 239,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 2038,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2141,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Samsung Monitor Gaming Odyssey G5, 34\", Curvo (1000R)",
@@ -781,6 +851,10 @@
       {
         "value": 239,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 239,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -794,14 +868,14 @@
     "price": {
       "value": 164.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 286,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 316,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "REFRESH RATE 180HZ: visualizza più velocemente il frame successivo, per un'esperienza di gioco più fluida e una maggiore competitività sugli avversari.",
@@ -814,6 +888,10 @@
       {
         "value": 164.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 164.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -827,14 +905,14 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 1612,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1737,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "✅ RISOLUZIONE WQHD (2560x1440): i giochi sono più coinvolgenti e le funzionalità nascoste più evidenti con il monitor 27 pollici con risoluzione WQHD",
@@ -847,11 +925,15 @@
       {
         "value": 149,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 149,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 179.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -920,15 +1002,19 @@
       "REGOLAZIONI COMPLETE: Regola altezza, inclinazione, rotazione e orientamento. Ampia connettività: 1x DP 1.4, 2x HDMI 2.1, 3x USB 3.2."
     ],
     "price": {
-      "value": 248.89,
+      "value": 248.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 248.89,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 248.6,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   }

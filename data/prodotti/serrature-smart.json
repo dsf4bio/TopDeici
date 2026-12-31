@@ -9,13 +9,13 @@
     "price": {
       "value": 60.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Stile di design e sicurezza superiore con questo prodotto della serie Kwikset Signature",
@@ -28,6 +28,10 @@
       {
         "value": 60.54,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 60.54,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -67,21 +71,25 @@
     "price": {
       "value": 449.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 449.93,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 449.93,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "221145",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 65702,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 64983,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -93,7 +101,7 @@
     "price": {
       "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -124,6 +132,10 @@
       {
         "value": 299.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 299.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -133,12 +145,6 @@
     "title": "Nuki 220.519 Combo 2.0 (Smart Lock Elettronica Porta Blocc",
     "brand": "Nuki",
     "image": "https://m.media-amazon.com/images/I/31-fb-DYS7L._SL500_.jpg",
-    "price": {
-      "value": 232.57,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.4,
       "count": 1852,
@@ -167,15 +173,15 @@
     "model": "96600-882",
     "image": "https://m.media-amazon.com/images/I/31nGmVtNTML._SL500_.jpg",
     "price": {
-      "value": 48.76,
+      "value": 48.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Chiave: da utilizzare su porte che richiedono un alto livello di sicurezza, girare il blocco interno del pezzo, chiusura esterna utilizzando una chiave. Consigliato per porte rivolte verso l'esterno",
@@ -188,6 +194,10 @@
       {
         "value": 48.76,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 48.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -200,7 +210,7 @@
     "price": {
       "value": 125,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -231,11 +241,15 @@
       {
         "value": 125,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 125,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 148.8,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -247,7 +261,7 @@
     "price": {
       "value": 104.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -263,6 +277,10 @@
       {
         "value": 104.52,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 104.52,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -275,7 +293,7 @@
     "price": {
       "value": 150,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -295,6 +313,10 @@
       {
         "value": 150,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 150,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -307,7 +329,7 @@
     "price": {
       "value": 189,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -340,11 +362,15 @@
       {
         "value": 189,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 189,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 226.8,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -356,7 +382,7 @@
     "price": {
       "value": 199,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -376,6 +402,10 @@
       {
         "value": 199,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 199,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -387,16 +417,16 @@
     "model": "W5600000",
     "image": "https://m.media-amazon.com/images/I/41nJQDiNFYL._SL500_.jpg",
     "price": {
-      "value": 199.99,
+      "value": 249.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 2560,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 3123,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Ultra veloce, silenziosa e intelligente: SwitchBot Lock Ultra apre la porta in soli 1,75 secondi grazie al motore di nuova generazione. Prima dell’installazione, verificare che la serratura sia compatibile, che il chiavistello giri facilmente a mano e che la porta si chiuda correttamente; se la serratura richiede troppa forza o la porta non è allineata, regolare la serratura o l’incontro prima dell’uso. Risultati possono variare in base all’ambiente di utilizzo e alle condizioni della porta.",
@@ -409,12 +439,12 @@
       {
         "value": 199.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 249.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
-    ],
-    "listPrice": {
-      "value": 249.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
-    }
+    ]
   },
   {
     "asin": "B0BMQ3B3SC",

@@ -5,9 +5,9 @@
     "title": "THERMOS Funtainer - Borraccia con cannuccia, 350 ml, costruzione",
     "brand": "THERMOS",
     "price": {
-      "value": 38.27,
+      "value": 38.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -28,6 +28,10 @@
       {
         "value": 38.27,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 38.19,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -39,7 +43,7 @@
     "price": {
       "value": 36.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -71,6 +75,10 @@
       {
         "value": 36.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 36.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -82,7 +90,7 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -116,11 +124,15 @@
       {
         "value": 37.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 37.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 45.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -131,7 +143,7 @@
     "price": {
       "value": 42.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -152,6 +164,10 @@
       {
         "value": 42.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 42.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -161,9 +177,9 @@
     "title": "Owala FreeSip borraccia in acciaio inox con beccuccio 2-in-1, Denim",
     "brand": "Owala",
     "price": {
-      "value": 42.99,
+      "value": 35.23,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -184,8 +200,16 @@
       {
         "value": 42.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 35.23,
+        "at": "2026-12-31T12:18:51.373Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 42.99,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
+    }
   },
   {
     "asin": "B0FLDPB191",
@@ -197,14 +221,14 @@
     "price": {
       "value": 40,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 98559,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 55573,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "BEVANDE GHIACCIATE PER 3 GIORNI: Idratati più a lungo, ovunque ti porti la tua giornata. La IceFlow Bottle mantiene le bevande ghiacciate per 3 giorni e fresche per 12 ore grazie all’isolamento sottovuoto a doppia parete firmato Stanley.",
@@ -217,6 +241,10 @@
       {
         "value": 40,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 40,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -230,14 +258,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 95,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 110,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "🌊 Design unico: questa borraccia sportiva ha un tappo magnetico che non tocca il naso quando si beve. E con il tappo a vite integrato nel coperchio, il design è ancora più ecologico e pratico.",
@@ -250,6 +278,10 @@
       {
         "value": 27.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 27.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -261,16 +293,16 @@
     "model": "C06156",
     "image": "https://m.media-amazon.com/images/I/21X1U65IYWL._SL500_.jpg",
     "price": {
-      "value": 36.99,
+      "value": 30.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 505,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 744,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "710 ml DI CAPACITÀ: Borraccia in acciaio inox per lo sport, l’ufficio e i viaggi. L’isolamento mantiene le bevande fredde fino a 24 ore.",
@@ -283,8 +315,16 @@
       {
         "value": 36.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 30.1,
+        "at": "2026-12-31T12:18:51.373Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 36.99,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
+    }
   },
   {
     "asin": "B0C9DLL9BF",
@@ -296,14 +336,14 @@
     "price": {
       "value": 59.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 181806,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 184610,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "48 ore fredde e 24 ore calde: la borraccia termica Raymylo con isolamento sottovuoto a tripla parete placcata in rame, è testata per mantenere le bevande fredde fino a 48 ore e riscaldarle per 24 ore. Prendi questa bottiglia d'acqua iconica per migliorare la tua pista fitness, ti innamorerai perché ogni sorso è assolutamente cool",
@@ -316,6 +356,10 @@
       {
         "value": 59.17,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 59.17,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -329,14 +373,14 @@
     "price": {
       "value": 35,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 53035,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 45128,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "✅ BOTTIGLIA DI QUALITÀ IN ACCIAIO INOSSIDABILE – Realizzata in acciaio inox 304 (18/8), questa borraccia termica 1 litro è senza BPA, resistente e riutilizzabile. Perfetta per l’uso quotidiano, aiuta a ridurre i rifiuti di plastica garantendo un contatto alimentare sicuro.",
@@ -349,6 +393,10 @@
       {
         "value": 35,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 35,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -361,14 +409,14 @@
     "price": {
       "value": 34.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 159641,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 159250,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "✔ SEI SODDISFATTO AL 100% O TI RESTITUISCE I SOLDI - Assicurati del tuo investimento. 720°DGREE è l'acronimo di EXCELLENT SERVIZIO CLIENTI con migliaia di CLIENTI FELICI. Se non amate assolutamente la \"noLimit\", rispeditela entro 60 giorni e vi rimborseremo l'intero importo - no se & mas! Mettete la vostra bottiglia premium isolata nel vostro carrello della spesa ORA"
@@ -377,6 +425,10 @@
       {
         "value": 34.97,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 34.97,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -390,14 +442,14 @@
     "price": {
       "value": 26.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 1492,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1700,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "CALDO FINO A 12H, FREDDO FINO A 24H – Che si tratti di acqua ghiacciata durante l’allenamento o di tè caldo fuori casa, l’isolamento sottovuoto a doppia parete mantiene le bevande calde fino a 12H o fredde fino a 24H.",
@@ -410,11 +462,15 @@
       {
         "value": 26.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 26.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 32.95,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -427,14 +483,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 287,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 253,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Con cannuccia e manico sul coperchio: nessun problema nel passaggio sul coperchio. Il coperchio a tenuta stagna con cannuccia e manico consente di bere comodamente e facilmente.",
@@ -447,6 +503,10 @@
       {
         "value": 26.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 26.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -460,14 +520,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1883,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2447,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "✅ DESIGN FUNZIONALE: La bottiglia in acciaio inossidabile \"Nåde\" di LARS NYSØM è l'alternativa riutilizzabile alle bottiglie di plastica. Altezza: 30,5 cm, Ø 8.2 cm, Vol.: 1000 ml, Peso: 436g. Perfetto per l'ufficio, lo yoga, il fitness o l'auto.",
@@ -480,11 +540,15 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 35.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -497,14 +561,14 @@
     "price": {
       "value": 28.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 618,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 846,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Borraccia sportiva termica in acciaio inossidabile con tappo a cannuccia, chiusura a doppia funzione e portapillole nascosto alla base, 850 ml",
@@ -516,11 +580,15 @@
       {
         "value": 28.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 28.49,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 29.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {

@@ -9,14 +9,14 @@
     "price": {
       "value": 329,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 5538,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 10303,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Ricarica completa in 1 ora】4 metodi di alimentazione: alimentazione CA (220V-240V, 400W) + pannello solare (200W, 50V, MC4-XT60) simultaneamente, il generatore può essere ricaricato completamente in solo 1 ora; Caricalo solo con l'ingresso CA 400W, ci vorrà solo 1,5 ore; Caricalo con un caricabatteria per auto o solo con il pannello solare. Il controller MPPT è dotato di un sistema che consente di ottenere la massima potenza in tutte le condizioni meteorologiche.",
@@ -29,6 +29,10 @@
       {
         "value": 329,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 329,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -54,13 +58,17 @@
     "price": {
       "value": 1199.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 1199.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1199.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -86,13 +94,17 @@
     "price": {
       "value": 1949.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 1949.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1949.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -105,7 +117,7 @@
     "price": {
       "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -137,6 +149,10 @@
       {
         "value": 1299,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1299,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -149,7 +165,7 @@
     "price": {
       "value": 929,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -182,14 +198,18 @@
       {
         "value": 929,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 929,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "F2400",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 21361,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 22031,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -202,14 +222,14 @@
     "price": {
       "value": 199.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 5305,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 4314,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Massima Efficienza Solare per un ROI Più Rapido】La AP400 come power station solare offre un tasso di conversione solare significativamente superiore alla concorrenza. Con un potente pannello solare portatile da 100W, l'accumulatore di batteria si carica velocemente. A differenza di molti generatori elettrici per esterni, questa power station portatile utilizza l'energia solare in modo ottimale, trasformandosi in un generatore di corrente solare ad alto rendimento.",
@@ -222,6 +242,10 @@
       {
         "value": 199.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 199.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -234,7 +258,7 @@
     "price": {
       "value": 749,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -254,11 +278,15 @@
       {
         "value": 749,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 749,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 805,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -294,13 +322,17 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 699,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 699,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -337,13 +369,17 @@
     "price": {
       "value": 279,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 279,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 279,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -357,14 +393,14 @@
     "price": {
       "value": 869,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 64134,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 9017,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "POTENZA ESPANDIBILE E GRANDE CAPACITÀ: Questa power station portatile AFERIY P280 è una centrale elettrica portatile con batteria LiFePO4 da 2048Wh e potenza di uscita AC massima 2800W; puoi aggiungere fino a 4 batterie supplementari per trasformarla in un accumulatore di energia portatile con capacità massima 10,24kWh, perfetta come batteria portatile campeggio, batteria da campeggio e batteria campeggio per viaggi, camper e utilizzi domestici di emergenza.",
@@ -377,6 +413,10 @@
       {
         "value": 869,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 869,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -390,14 +430,14 @@
     "price": {
       "value": 371.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 326498,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 326128,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Alimenta le tue aspettative: dispone di 2 prese AC, 1 porta USB-C PD da 60 W (ingresso/uscita supportata), 1 porta Quick Charge 3.0, 1 porta USB-A e 1 porta DC per auto, 1 porta DC (ingresso/uscita supportata) La centrale elettrica portatile può essere ricaricata e caricata (fino a 7 dispositivi (ad es. Droni, MacBook, fotocamere, ecc.) allo stesso tempo per soddisfare le vostre esigenze in aria Free.",
@@ -410,6 +450,10 @@
       {
         "value": 371.84,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 371.84,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -423,13 +467,13 @@
     "price": {
       "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Potente: il generatore solare AFERIY è una stazione di alimentazione portatile da 800 W e un pannello solare pieghevole da 100 W. Può convertire l'energia solare in corrente e quindi caricare i dispositivi multipli in qualsiasi momento. Power station portatile e pannelli solari pieghevoli in uno! Un prodotto ideale per brevi gite in famiglia.",
@@ -442,6 +486,10 @@
       {
         "value": 1299,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1299,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -455,14 +503,14 @@
     "price": {
       "value": 759.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 134064,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 136556,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Capacità Gigante 2304Wh e Potenza 2500W】 — Il modello SolarPlay Q2402M alimenta il 99% dei tuoi elettrodomestici (macchine del caffè, forni a microonde, asciugacapelli) con una batteria LiFePO4 ultra-resistente. Grazie ai suoi 4000+ cicli di vita e un peso ottimizzato del 23% rispetto alla concorrenza, è il compagno ideale per camper, officine mobili e avventure off-grid di lunga durata.",
@@ -475,6 +523,10 @@
       {
         "value": 759.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 759.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -488,14 +540,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 139105,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 142077,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【89,6 Wh di enorme capacità】: la centralina portatile ha una capacità totale di 89,6 Wh e offre 3,2 V a 28000 mAh con capacità estremamente elevata, sufficiente per le vostre esigenze di ricarica quotidiane. Compatibile con una presa CA da 230 V, supporta una potenza CA fino a 100 W e può alimentare la maggior parte dei dispositivi ad alte prestazioni come TV, laptop, proiettori, radio e dispositivi CPAP. Carica anche dispositivi USB fino a 100 W, come ad esempio telefoni cellulari, iPad, piccoli ventilatori, mini frigoriferi per auto, tablet, fotocamere, droni, luci a LED e molto altro ancora.",
@@ -508,6 +560,10 @@
       {
         "value": 69.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -521,14 +577,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 143804,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 148378,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "SUPER POTENZA DA 240W E RICARICA FINO A 6 DISPOSITIVI: Alimenta contemporaneamente fino a 6 dispositivi con una sola stazione da scrivania. La soluzione ideale per eliminare il disordine dei cavi e mantenere laptop, tablet, smartphone e accessori sempre carichi e pronti all'uso in casa o in ufficio.",
@@ -541,11 +597,15 @@
       {
         "value": 99.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -558,14 +618,14 @@
     "price": {
       "value": 372.14,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 242175,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 242281,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Capacità espandibile fino a 999 Wh: onda sinusoidale pura da 1000 W (2000 W) supporta la maggior parte dei laptop, tablet, telefoni, luci, ventilatori, dispositivi medici CPAP, proiettori, TV, mini-frigoriferi, altoparlanti, fotocamere e alcuni cuociriso. L'enorme capacità di 999 Wh pesa solo 7,7 kg, il che lo rende compatto e perfetto per gli elementi essenziali del campeggio estivo, viaggi in auto e altre gite in famiglia."
@@ -574,6 +634,10 @@
       {
         "value": 372.14,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 372.14,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -587,14 +651,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 522,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 547,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Ricarica Veloce Potente da 45W: Il Power Bank CUKTECH da 20.000mAh offre una rapida uscita da 45W, ricaricando velocemente il tuo iPhone 15 Pro Max, MacBook Air, Samsung Galaxy S24 Ultra, ecc. Perfetto per una ricarica rapida mentre sei in movimento, questo caricatore portatile assicura che i tuoi dispositivi rimangano alimentati durante viaggi, lavoro o situazioni di emergenza.（Peso: 498g，Dimensioni: 16,21 x 7,19 x 2,97 cm）",
@@ -607,6 +671,10 @@
       {
         "value": 25.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 25.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -620,14 +688,14 @@
     "price": {
       "value": 172.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 392859,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 398361,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Accumulatore di energia portatile (power bank) con luce led",
@@ -638,6 +706,10 @@
       {
         "value": 172.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 172.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -651,14 +723,14 @@
     "price": {
       "value": 100.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 274321,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 281737,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "VELOCE ED EFFICIENTE: la PROTECT Powerbank Extreme 100 ha una capacità di 99,9 Wh (27.000 mAh) ed è quindi un compagno potente e affidabile che non ti lascia mai a piedi.",
@@ -671,6 +743,10 @@
       {
         "value": 100.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 100.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -683,14 +759,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 61101,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 36701,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "1. 【Ricarica Rapida PD 65W Bidirezionale – Potenza Lampo per Laptop】 Grazie all'ultra-velocità Power Delivery da 65W, questo power bank ricarica un MacBook Air, MacBook Pro 14\" o Dell XPS fino al 50% in soli 30 minuti. Con un'elevata potenza di ingresso da 65W tramite la porta Type-C o il cavo integrato, l'enorme batteria si ricarica completamente a velocità record quando collegata a un caricatore da parete PD 65W.",
@@ -703,6 +779,10 @@
       {
         "value": 49.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -716,14 +796,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 25191,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 38569,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "USB-C1 Ricarica Rapida: supporta la ricarica superveloce PD 3.1 da 140W Max per laptop, in 30 minuti avrai un MacBook Pro 16\" al 59%, SteamDeck al 36%, iPhone 15 Pro Max al 68% e Samsung S23 Ultra al 58%. E specificatamente progettati per i dispositivi Samsung compatibili con Super Fast Charging 2.0. Il tuo Galaxy S23 Ultra può raggiungere la batteria completa in meno di 60 minuti.",
@@ -736,11 +816,15 @@
       {
         "value": 89.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -753,14 +837,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 1903,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1625,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "✅【30000mAh di Mega Capacità Reale per Massima Autonomia】Le vere celle di marca ad alta capacità da 30000mAh richiedono spazio e comportano un peso di 612g. Questo non è un power bank tascabile ultraleggero, ma una potente riserva di energia! Perfetta per giorni di campeggio all'aperto, festival, escursioni o viaggi in auto. Offre la massima potenza e un'autonomia affidabile quando sei lontano da una presa di corrente.",
@@ -773,11 +857,15 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 46.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -789,7 +877,7 @@
     "price": {
       "value": 729,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -809,6 +897,10 @@
       {
         "value": 729,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 729,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },

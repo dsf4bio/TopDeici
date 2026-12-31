@@ -9,13 +9,13 @@
     "price": {
       "value": 249,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "ALIMENTAZIONE PIÙ SANA: Prepara pane e dolci con gli ingredienti che scegli tu, per un maggiore controllo su cosa mangia la tua famiglia ogni giorno",
@@ -28,6 +28,10 @@
       {
         "value": 249,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 249,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -41,13 +45,13 @@
     "price": {
       "value": 42.52,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Fits Cuisinart modello bmkr-200 e cbk-100",
@@ -58,6 +62,10 @@
       {
         "value": 42.52,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 42.52,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -71,13 +79,13 @@
     "price": {
       "value": 129,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Con 19 programmi automatici: con 19 programmi automatici puoi ottenere pane bianco, cereali integrali, pane senza glutine, varianti dolci, pizza o pasta, persino marmellata e yogurt. In questo modo puoi sorprendere la tua famiglia ogni giorno con nuove idee di ricette e godere della massima varietà durante la cottura del pane.",
@@ -90,6 +98,10 @@
       {
         "value": 129,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 129,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -102,18 +114,22 @@
     "price": {
       "value": 35.36,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "priceHistory": [
       {
         "value": 35.36,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 35.36,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -127,14 +143,14 @@
     "price": {
       "value": 41.76,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 490663,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 500893,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Pezzo di ricambio originale.",
@@ -145,6 +161,10 @@
       {
         "value": 41.76,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 41.76,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -155,9 +175,9 @@
     "brand": "Moulinex",
     "image": "https://m.media-amazon.com/images/I/31GCailYAsL._SL500_.jpg",
     "price": {
-      "value": 122.79,
+      "value": 128.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -190,14 +210,18 @@
       {
         "value": 122.79,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 128.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "OW210130",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 6018,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 6940,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -210,14 +234,14 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 27708,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 30320,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【19 Programmi & 1000g】19 programmi: pane bianco, integrale, senza glutine, torta, pizza, yogurt, marmellata. Questa macchina del pane cuoce fino a 1000g per tutta la famiglia",
@@ -230,11 +254,15 @@
       {
         "value": 109.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 109.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -247,14 +275,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 13472,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 15176,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【12 Programmi Preimpostati】Il nostro breadmaker offre 12 programmi per preparare facilmente pane integrale, pane senza glutine e perfino marmellate. Puoi personalizzare ogni pagnotta scegliendo tra 3 livelli di doratura e 2 dimensioni (600 g o 900 g). I comandi semplici e gli indicatori chiari rendono l’uso intuitivo anche per i principianti. Perfetto per gli amanti del pane fatto in casa: funziona sia come impastatrice sia come forno per il pane, ideale per realizzare toast per la colazione o morbidi sandwich per il tè del pomeriggio.",
@@ -267,6 +295,10 @@
       {
         "value": 79.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -280,14 +312,14 @@
     "price": {
       "value": 128.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 15686,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 20595,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "PANE FRESCO OGNI GIORNO: Godetevi il delizioso sapore del pane appena sfornato a casa grazie alla tecnologia Panasonic, che offre ogni giorno pagnotte all'altezza della panetteria",
@@ -300,12 +332,12 @@
       {
         "value": 128.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 128.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
-    ],
-    "listPrice": {
-      "value": 149.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
-    }
+    ]
   },
   {
     "asin": "B019HKBGPG",
@@ -314,9 +346,9 @@
     "brand": "Unold",
     "image": "https://m.media-amazon.com/images/I/41FVNGoNpTL._SL500_.jpg",
     "price": {
-      "value": 179.13,
+      "value": 168.55,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -334,6 +366,10 @@
       {
         "value": 179.13,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 168.55,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -346,7 +382,7 @@
     "price": {
       "value": 88.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -380,18 +416,22 @@
       {
         "value": 88.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 88.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 114.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "model": "G10078",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 3272,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 3379,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -403,7 +443,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -437,14 +477,18 @@
       {
         "value": 119.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 119.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "OW220830",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 6018,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 6940,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -457,14 +501,14 @@
     "price": {
       "value": 102,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 24759,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 20287,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Macchina per il pane con 15 programmi automatici per preparare deliziosi pane, pasta, biscotti, marmellate, yogurt e una serie di fantastici prodotti fatti in casa. Dispone di 2 elementi riscaldanti all'interno per ottenere la migliore cottura in tutte le preparazioni.",
@@ -477,6 +521,10 @@
       {
         "value": 102,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 102,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -490,14 +538,14 @@
     "price": {
       "value": 157.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 27774,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 19494,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "SENSORI A DOPPIA TEMPERATURA: Questa macchina per il pane di qualità superiore è dotata di 2 sensori integrati che determinano la temperatura interna ed esterna per ottimizzare ogni programma in ogni fase, garantendo la massima qualità del pane",
@@ -510,6 +558,10 @@
       {
         "value": 157.09,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 157.09,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -533,23 +585,27 @@
       "Variabilità: Scoprite molte possibilità di cottura con 12 programmi di cottura e 53 opzioni di combinazione"
     ],
     "price": {
-      "value": 86.06,
+      "value": 95.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 86.06,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 95.96,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "263966",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 142906,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 141043,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -562,14 +618,14 @@
     "price": {
       "value": 99.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 31537,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 50456,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "14 PROGRAMMI : Grande varietà per pagnotte da 900g a 1350g. Include un programma personalizzabile per risultati perfetti, dal pane bianco al pane integrale",
@@ -582,6 +638,10 @@
       {
         "value": 99.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 99.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -595,14 +655,14 @@
     "price": {
       "value": 74.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 199106,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 202546,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Diversità creativa in cucina: grazie alla scelta tra 13 programmi automatici, incluso un programma liberamente configurabile, è possibile preparare un'ampia gamma di varietà di pane nelle dimensioni da 700 g o 900 g",
@@ -615,6 +675,10 @@
       {
         "value": 74.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 74.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -628,31 +692,35 @@
     "price": {
       "value": 149.24,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 190061,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 44356,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
-      "Nessun PFAS rilevabile: il rivestimento in ceramica dello stampo è stato testato in laboratorio nell'aprile 2026 per 679 composti PFAS (EN 17681-1:2025), nessuno è risultato rilevabile. Il pane si stacca facilmente, basta un breve risciacquo e lo stampo è pulito.",
-      "Fare il pane, anche per i principianti: inserisci gli ingredienti nello stampo, seleziona il programma e avvia. La macchina impasta e cuoce completamente in automatico; la funzione mantenimento caldo tiene il pane caldo fino a 1 ora. Grazie alla finestra di visione, puoi osservare l'impasto.",
-      "Libro di ricette in tedesco: il libro di ricette multilingue con numerose ricette è disponibile anche in tedesco, con codici QR per video esplicativi. Indica quando il gancio per impastare esce dall'impasto; è incluso un gancio per ogni programma. Display in inglese.",
-      "Riempi la sera, pane fresco al mattino: preimpostazione fino a 15 ore per ricette con acqua (non con latte, uova o pasta lievitata). Lo scomparto ingredienti aggiunge automaticamente noci tritate e uvetta. In caso di interruzione di corrente fino a 15 minuti, il programma riprende.",
-      "Dal lievito madre al senza glutine: programmi personalizzati per pane con lievito naturale, pane senza glutine, pane integrale, torte, confettura, yogurt e impasti per panini o pizza. Peso del pane: 500, 750 o 1000 g, doratura chiara, media o scura."
+      "Nessun PFAS rilevabile: il rivestimento in ceramica dello stampo è stato testato in laboratorio nell'aprile 2026 per 679 composti PFAS (EN 17681-1:2025), nessuno dei quali è risultato rilevabile. Il pane si stacca facilmente, basta un breve risciacquo e lo stampo torna pulito.",
+      "Cuocere il pane anche per i principianti: inserisci gli ingredienti nello stampo, seleziona il programma e avvia. La panificatrice impasta e cuoce completamente in automatico; la funzione mantenimento temperatura tiene il pane caldo fino a 1 ora. Grazie alla finestra di visione puoi osservare l'impasto.",
+      "Libro di ricette multilingue: il libro con numerose ricette è disponibile anche in tedesco, con codici QR per video esplicativi. Indica quando il gancio per impastare è fuori dall'impasto; è incluso un gancio per ogni programma. Display in inglese.",
+      "Riempi la sera, pane fresco al mattino: timer di preselezione fino a 15 ore per ricette a base d'acqua (non con latte, uova o lievito naturale). Il distributore di ingredienti aggiunge automaticamente noci tritate e uvetta. In caso di interruzione di corrente fino a 15 minuti, il programma riprende.",
+      "Dal lievito naturale al senza glutine: programmi personalizzati per pane con lievito madre, pane senza glutine, pane integrale, torte, confetture, yogurt e impasti per panini o pizza. Peso del pane: 500, 750 o 1000 g, doratura chiara, media o scura."
     ],
     "priceHistory": [
       {
         "value": 149.24,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 149.24,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 185.92,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -665,14 +733,14 @@
     "price": {
       "value": 99.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 137091,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 65665,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "[15 programmi e 3 livelli di doratura] La macchina per il pane dispone di 15 programmi preimpostati per una varietà di pani, impasti, marmellate e yogurt | inoltre, è possibile selezionare tre livelli di doratura (chiaro, medio e scuro) per cuocere il pane secondo i propri gusti",
@@ -685,6 +753,10 @@
       {
         "value": 99.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 99.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -697,7 +769,7 @@
     "price": {
       "value": 119.2,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -713,6 +785,10 @@
       {
         "value": 119.2,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 119.2,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -725,7 +801,7 @@
     "price": {
       "value": 187.08,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -745,6 +821,10 @@
       {
         "value": 187.08,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 187.08,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -757,7 +837,7 @@
     "price": {
       "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -786,6 +866,10 @@
       {
         "value": 219.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 219.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },

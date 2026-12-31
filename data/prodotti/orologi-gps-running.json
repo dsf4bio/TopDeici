@@ -30,18 +30,22 @@
     "price": {
       "value": 310.08,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 310.08,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 310.08,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 419.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -52,7 +56,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -87,11 +91,15 @@
       {
         "value": 229.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 229.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 299.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -104,14 +112,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 44943,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 34138,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Torcia + Bussola】 Questo smartwatch da uomo è dotato di una luce LED con modalità fissa e lampeggiante, ideale per passeggiate notturne, campeggio o situazioni di emergenza. Pensato per gli sport all’aria aperta, include anche una bussola antimagnetica ad alta precisione, resistente alle interferenze ambientali, in grado di fornire una navigazione affidabile e precisa anche in territori sconosciuti",
@@ -124,6 +132,10 @@
       {
         "value": 99.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -137,13 +149,13 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【GPS integrato e Batteria da 1100 mAh】 Questo smartwatch uomo è dotato di GPS integrato per un monitoraggio preciso della posizione e dei percorsi. È dotato di una batteria da 1100 mAh: fino a 30 giorni di utilizzo e 100 giorni in standby. Grazie alla resistenza all'acqua IP68, è ideale per il campeggio, l'escursionismo e le avventure all'aria aperta. Include due cinturini in silicone di colori diversi, adatti a qualsiasi stile e occasione.",
@@ -156,6 +168,10 @@
       {
         "value": 139.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 139.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -167,7 +183,7 @@
     "price": {
       "value": 254.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -198,6 +214,10 @@
       {
         "value": 254.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 254.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -209,7 +229,7 @@
     "price": {
       "value": 424.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -230,11 +250,15 @@
       {
         "value": 424.22,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 424.22,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 549.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -247,14 +271,14 @@
     "price": {
       "value": 39.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 9764,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 10848,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "👍【Quadranti AI e funzionalità GPT】Questo orologio può generare quadranti utilizzando l'intelligenza artificiale, integra l'assistente AI ChatGPT e il controllo vocale, ed è controllabile tramite \"Da Fit\". Il sistema intelligente di domande e risposte AI-GPT comprende istantaneamente le tue esigenze, fornendo risposte immediate e assistenza intelligente. I quadranti AI possono essere generati con una sola frase, il tutto controllato tramite comandi vocali. Gestisci facilmente le attività quotidiane, soddisfa la tua curiosità e goditi la comodità delle mani libere sempre e ovunque",
@@ -267,11 +291,15 @@
       {
         "value": 39.98,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 39.98,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 59.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -284,14 +312,14 @@
     "price": {
       "value": 129,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 2439,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1834,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Polar Pacer è un running watch che offre tutte le funzioni utili per chi vuole iniziare a correre: tempo, andatura, distanza, lap, GPS, monitoraggio della frequenza cardiaca dal polso, funzioni per l'allenamento, sonno e recupero",
@@ -304,6 +332,10 @@
       {
         "value": 129,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 129,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -316,14 +348,14 @@
     "price": {
       "value": 53.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 17077,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 19333,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "🎖️【Smartwatch GPS con bussola e torcia integrata】Lo orologio uomo è dotato di un chip GPS e di una bussola ad alta precisione, in grado di fornire un tracciamento accurato e in tempo reale del percorso durante tutte le tue avventure all’aria aperta; abbinato all’app GloryFit, è possibile visualizzare le mappe dei percorsi delle città pertinenti. La funzione torcia LED sul lato watches è la scelta ideale per corse notturne, attività all'aperto, emergenze e ambienti con scarsa illuminazione.",
@@ -336,11 +368,15 @@
       {
         "value": 53.19,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 53.19,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -436,12 +472,6 @@
       "🥇 OLTRE 90 APP PRECARICATE 🥇 Puoi praticare ogni tipo di sport e sfruttare i piani gratutiti per la corsa Garmin Coach e le metriche avanzate di allenamento come dinamiche di corsa, VO2 max calcolato in base alla temperatura e alla quota, tempi di recupero, Training Load, Training Status, Training Readiness e molti altri ancora.",
       "❤️ MONITORA LA TUA SALUTE ❤️ Monitora la tua salute 24 ore su 24, 7 giorni su 7. Ascolta e conosci il tuo corpo grazie ai dati sul sonno, il monitoraggio della respirazione, dell'energia con Body Battery, del ciclo mestruale e della gravidanza, dell'idratazione, dello stress e della frequenza cardiaca."
     ],
-    "price": {
-      "value": 279.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
-      "source": "api"
-    },
     "priceHistory": [
       {
         "value": 279.99,
@@ -484,6 +514,18 @@
       "GRANDE AUTONOMIA DELLA BATTERIA: Allenati più a lungo senza interruzioni. Con 41 ore di utilizzo continuo del GPS e fino a 19 giorni di autonomia giornaliera, il tuo allenamento non sarà più legato al caricabatterie.",
       "NUOVO MODO DI ALLENARSI con le funzioni VOICE: utilizzando lo strumento di registrazione vocale di PACE 4, registra dove ti trovavi, cosa hai visto e come ti sei sentito durante gli allenamenti e acquisisci i registri di allenamento dopo l'attività. Utilizza il controllo vocale per impostare una sveglia per domani mattina, creare un allenamento mirato e altro ancora.",
       "CONTROLLO SEMPLICE E INTUITIVO: una combinazione di corona digitale tattile, due pulsanti facilmente accessibili e un touchscreen fluido garantisce un controllo immediato anche durante attività ad alta intensità. Il pulsante Azioni può essere personalizzato per accedere con un solo tocco alle funzioni principali, come controlli multimediali, navigazione breadcrumb o registrazione dei Voice Pin, rendendo l’esperienza dell’smartwatch GPS ancora più comoda e versatile."
+    ],
+    "price": {
+      "value": 289,
+      "currency": "EUR",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 289,
+        "at": "2026-12-31T12:18:51.373Z"
+      }
     ]
   },
   {

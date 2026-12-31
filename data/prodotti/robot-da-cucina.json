@@ -9,13 +9,13 @@
     "price": {
       "value": 919.27,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Artisan Frullatore da 5 quarti, ciotola in acciaio inox lucido con impugnatura",
@@ -28,6 +28,10 @@
       {
         "value": 919.27,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 919.27,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -41,13 +45,13 @@
     "price": {
       "value": 879.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Grazie all'alloggiamento in metallo pieno e ben bilanciato, il robot da cucina GRAEF MYestro raggiunge una stabilità unica, anche quando si lavorano impasti pesanti, grazie al peso solido del prodotto di 18 kg.",
@@ -60,6 +64,10 @@
       {
         "value": 879.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 879.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -73,14 +81,14 @@
     "price": {
       "value": 58.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 2000,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2643,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "MULTIPRO GO: il MultiPro Go è il Robot Tritatutto di Kenwood, alto solo 30 cm quando montato; Le grandi idee iniziano in piccolo, ecco perché con il MultiPro Go Tagliaverdure Elettrico potrete preparare qualsiasi ricetta senza rinunciare a spazio e funzionalità, occupa uno spazio sufficientemente piccolo da poter essere riposto sul piano di lavoro della cucina o in un cassetto",
@@ -93,11 +101,15 @@
       {
         "value": 58.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 58.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 89.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -110,8 +122,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 439,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 290,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Crea innumerevoli ricette con le sue 37 funzioni, tra cui la funzione in umido, impastare e Smoothie-maker. Scopri il nuovo design più compatto che si adatta meglio alla tua cucina senza perdere la sua grande capacità di 3,3 litri.",
@@ -119,7 +131,23 @@
       "Con il sistema OneClick, gli accessori si sostituiscono facilmente senza dover estrarre la brocca dal tuo robot. Nuova funzione autopulente in pochi secondi, la caraffa si lava da sola in modo comodo e veloce.",
       "Caraffa in acciaio inox di alta qualità con fino a 3,3 litri per le lavorazioni quotidiane e progettata per la lavastoviglie.",
       "4 lavorazioni contemporaneamente utilizzando la brocca, il cestello e il piroscafo a due livelli. Il tuo menu completo in meno tempo. Incorpora bilancia di precisione che pesa il cibo depositato nella caraffa per lavorare con quantità esatte e ottenere risultati eccellenti."
-    ]
+    ],
+    "price": {
+      "value": 168.99,
+      "currency": "EUR",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 168.99,
+        "at": "2026-12-31T12:18:51.373Z"
+      }
+    ],
+    "listPrice": {
+      "value": 299.99,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
+    }
   },
   {
     "asin": "B0D5YR2Y3Q",
@@ -131,14 +159,14 @@
     "price": {
       "value": 64.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 771,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 700,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "VERSATILITÀ: grazie a questo robot da cucina elettrico potrai preparare qualsiasi piatto desideri con un solo elettrodomestico; trita, affetta, grattugia, trita, purea, impasta e persino frulla e spremi con facilità",
@@ -151,6 +179,10 @@
       {
         "value": 64.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 64.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -164,7 +196,7 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -189,13 +221,17 @@
     "price": {
       "value": 72.73,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 72.73,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 72.73,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -209,14 +245,14 @@
     "price": {
       "value": 327,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
       "salesRank": 440778,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Utilizzi:impastare, mescolare, sbattere.",
@@ -229,6 +265,10 @@
       {
         "value": 327,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 327,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -242,8 +282,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 771,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 700,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "MULTIPRO EXPRESS Prepara piatti freschi e gustosi in pochi secondi. MultiPro Express rende il cibo fatto in casa facile e veloce",
@@ -263,14 +303,14 @@
     "price": {
       "value": 349,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 13481,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 12037,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "✅Potenza Totale: 1700 W (700 W motore + 1000 W elemento riscaldante)",
@@ -283,6 +323,10 @@
       {
         "value": 349,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 349,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -294,7 +338,7 @@
     "price": {
       "value": 70.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -328,14 +372,18 @@
       {
         "value": 70.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 70.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "MCM3100W",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 3026,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2594,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -348,14 +396,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 6649,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 4933,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "EASY FORCE è un robot da cucina con 6 accessori indispensabili che offre 25 diverse funzioni tra cui affettare, sminuzzare, grattugiare, tritare, impastare, frullare, emulsionare e altro ancora",
@@ -368,11 +416,15 @@
       {
         "value": 59.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 74.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -385,14 +437,14 @@
     "price": {
       "value": 120,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 8225,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 10640,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Materiali: Struttura in plastica con lama PowelixLife per il taglio di vari tipi di ingredienti e tre dischi reversibili in acciaio inossidabile per grattugiare",
@@ -405,11 +457,15 @@
       {
         "value": 120,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 120,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 209.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -420,7 +476,7 @@
     "price": {
       "value": 248.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -454,14 +510,18 @@
       {
         "value": 248.97,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 248.97,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "MC812M844",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 10744,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 15000,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -474,14 +534,14 @@
     "price": {
       "value": 111.04,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 8252,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 6829,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "SOLUZIONE UNICA: crea gustosi piatti con questo robot da cucina con una struttura compatta in metallo e finitura in colore silver; facile da utilizzare",
@@ -494,11 +554,15 @@
       {
         "value": 111.04,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 111.04,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 141.68,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -511,14 +575,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 24647,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 37285,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Robot da Cucina Multifunzione: Domina quasi ogni preparazione senza sforzo con questo gioiello versatile. Affetta, taglia, grattugia (fino e grosso), mescola, impasta alla perfezione e estrae succhi da frutta fresca – tutto in un unico elettrodomestico. Basta affollare il piano cottura: prepara il succo della colazione in un attimo, impasta il pane della domenica o trita montagne di verdure per il pranzo in famiglia. Risultati perfetti senza complicazioni, per semplificarti la vita in cucina. Più creatività, meno fatica!",
@@ -531,6 +595,10 @@
       {
         "value": 89.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -544,14 +612,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 41714,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 38937,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Robot da cucina 6 in 1: La grande potenza del robot da cucina 6 in 1 da 900 W è perfetta per la maggior parte delle vostre esigenze di preparazione dei cibi, progettato per tritare, affettare, sminuzzare, mescolare e impastare, il robot da cucina multifunzione offre una gamma di funzioni versatili per soddisfare le vostre esigenze quotidiane in cucina, adatto anche per la preparazione di alimenti nutrienti per bambini, la ciotola e gli accessori sono facili da pulire con la spazzola bonus, lavabile in lavastoviglie libera le mani da compiti impegnativi",
@@ -564,11 +632,15 @@
       {
         "value": 69.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -581,14 +653,14 @@
     "price": {
       "value": 43.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 12362,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 14892,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "STRUMENTI DI PREPARAZIONE TUTTO-IN-UNO: Include una lama in acciaio inox per tritare, un disco reversibile per grattugiare e una lama per montare - ti offre la flessibilità di tritare, grattugiare, frullare e montare con un unico apparecchio compatto.",
@@ -601,11 +673,15 @@
       {
         "value": 43.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 43.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 79.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -618,14 +694,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 4012,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 3477,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "POTENTE MOTORE DA 800 WATT: per lavorare con semplicità gli ingredienti difficicili.",
@@ -638,11 +714,15 @@
       {
         "value": 89.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 129,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -653,7 +733,7 @@
     "price": {
       "value": 329.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -683,6 +763,10 @@
       {
         "value": 329.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 329.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -694,7 +778,7 @@
     "price": {
       "value": 206.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -715,6 +799,10 @@
       {
         "value": 206.43,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 206.43,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -753,13 +841,17 @@
     "price": {
       "value": 89.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 89.87,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.87,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -771,7 +863,7 @@
     "price": {
       "value": 183.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -792,6 +884,10 @@
       {
         "value": 183.7,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 183.7,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -865,12 +961,6 @@
       "TECNOLOGIA AUTO-IQ: la tecnologia Auto-iQ si occupai di tutto: il robot da cucina lavora gli ingredienti in pochi secondi con sequenze di miscelazione, pause e impulsi mirati",
       "INCLUDE: unità principale, ciotola, coperchio e pressino dello scivolo di alimentazione, lama da taglio, lama da impasto, disco per affettare/grattugiare reversibile, mandrino e ricettario. Dimensioni: H: xx cm L: xx cm P: xx cm. Peso: xx kg. Colore: Verde Salvia"
     ],
-    "price": {
-      "value": 119.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
-      "source": "api"
-    },
     "priceHistory": [
       {
         "value": 119.99,

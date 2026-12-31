@@ -7,7 +7,7 @@
     "price": {
       "value": 1138.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -28,14 +28,18 @@
       {
         "value": 1138.95,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1138.95,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "4728C006",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 659257,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 658488,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -48,14 +52,14 @@
     "price": {
       "value": 859.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 12667,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 16345,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Sensore APS-C X-Trans CMOS 4 (BSI) da 26MP, con X-Processor 5 HIGH SPEED, scatto a raffica 8fps (MS), 20fps (ES no-crop), 30fps (ES crop1.25x)",
@@ -68,6 +72,10 @@
       {
         "value": 859.89,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 859.89,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -79,7 +87,7 @@
     "price": {
       "value": 1149,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -113,6 +121,10 @@
       {
         "value": 1149,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1149,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -124,7 +136,7 @@
     "price": {
       "value": 469.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -156,18 +168,22 @@
       {
         "value": 469.81,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 469.81,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 739.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "model": "6052C013",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 3622,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 3555,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -180,14 +196,14 @@
     "price": {
       "value": 1949,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 26031,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 18702,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Fotocamera Mirrorless Full Frame Professionale – La Canon EOS R6 Mark II è una fotocamera mirrorless full frame progettata per i creatori ibridi, capace di offrire qualità d’immagine straordinaria e velocità sia per la fotografia che per i video.",
@@ -200,11 +216,15 @@
       {
         "value": 1949,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1949,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 2059,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -225,18 +245,22 @@
     "price": {
       "value": 1749,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 1749,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1749,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
-      "value": 1868.88,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "value": 1875.07,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -247,7 +271,7 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -279,6 +303,10 @@
       {
         "value": 699,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 699,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -290,7 +318,7 @@
     "price": {
       "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -326,6 +354,10 @@
       {
         "value": 1299,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1299,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -339,14 +371,14 @@
     "price": {
       "value": 649,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 17079,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 17846,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "AUTOFOCUS VELOCE E PRECISO: sfrutta l'AF in 0,02s, Real Time Eye AF e Real Time Tracking per mantenere il tuo soggetto a fuoco in ogni situazione",
@@ -359,11 +391,15 @@
       {
         "value": 649,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 649,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 999,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -374,16 +410,16 @@
     "model": "NMZ752",
     "image": "https://m.media-amazon.com/images/I/413v7Z4tJ7L._SL500_.jpg",
     "price": {
-      "value": 1315.05,
+      "value": 1279.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 18726,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 16031,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Compattezza e prestazioni: amplia le tue possibilità creative con la Nikon Z50II, che unisce potenza di elaborazione delle immagini a un’interfaccia intuitiva; che si tratti di foto, video, vlog o streaming live, esprimi al meglio la tua creatività. Garanzia Estesa Nital V.I.P. – acquistando da Nikon Store Amazon Italia ricevi 6 anni di garanzia totale su fotocamere mirrorless Z e obiettivi NIKKOR Z: un'estensione gratuita esclusiva Nital che protegge il tuo investimento nel tempo. Estensione valida solo su prodotti nuovi. Non applicabile all'usato",
@@ -396,11 +432,15 @@
       {
         "value": 1315.05,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 1279.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 1399,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -413,14 +453,14 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 14539,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 9787,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "COMPATIBILE CON OBIETTIVI RF: inclusi RF-S 55-210mm, RF 100-400mm e RF 75-300mm – ideali per fauna selvatica, viaggi e fotografia quotidiana – scopri di più nel Canon Brand Store",
@@ -433,11 +473,15 @@
       {
         "value": 699,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 699,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 731.96,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -450,14 +494,14 @@
     "price": {
       "value": 888,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 10928,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 12088,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Sensore APS-C X-Trans CMOS 4 (BSI) da 26MP, con X-Processor 5 HIGH SPEED",
@@ -470,11 +514,15 @@
       {
         "value": 888,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 888,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 1049.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -485,16 +533,16 @@
     "model": "DZ16",
     "image": "https://m.media-amazon.com/images/I/41HGC4EQRoL._SL500_.jpg",
     "price": {
-      "value": 132.49,
+      "value": 132.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 339041,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 347058,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Praktica – Combinando oltre 70 anni di eccellenza ottica con innovazione moderna. Affidabile dal 1949, con assistenza clienti con sede nel Regno Unito per la massima tranquillità",
@@ -507,6 +555,10 @@
       {
         "value": 132.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 132.43,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },

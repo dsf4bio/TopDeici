@@ -9,14 +9,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 7908,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 5886,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Aerosol Tre dispositivi di spruzzo regolabili dotati di schermo digitale a LED nero con cronometro separato: Gear 1 produce uno spruzzo continuo intenso con un conto alla rovescia automatico di 10 minuti sullo schermo, su misura per l'uso quotidiano degli adulti; Il Gear 2 offre un morbido e stabile spray continuo con un conto alla rovescia di 20 minuti ed è ideale per i bambini; Con la modalità spray intermittente e il conto alla rovescia di 5 minuti, Gear 3 è adatto agli utenti di tutte le età per ridurre efficacemente il consumo di liquidi.",
@@ -29,11 +29,15 @@
       {
         "value": 25.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 25.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 29.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -43,9 +47,9 @@
     "brand": "medisana",
     "image": "https://m.media-amazon.com/images/I/416UXgvVukL._SL500_.jpg",
     "price": {
-      "value": 55.58,
+      "value": 71.82,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -78,6 +82,10 @@
       {
         "value": 55.58,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 71.82,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -89,16 +97,16 @@
     "model": "58038220000100",
     "image": "https://m.media-amazon.com/images/I/31+aSaR5dPL._SL500_.jpg",
     "price": {
-      "value": 38.2,
+      "value": 41.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 102,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 129,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Dispositivo per aerosol terapia",
@@ -111,11 +119,15 @@
       {
         "value": 38.2,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 41.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 44.82,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -127,7 +139,7 @@
     "price": {
       "value": 115.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -158,14 +170,18 @@
       {
         "value": 115.62,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 115.62,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "401123",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 2824,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2724,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -178,14 +194,14 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 45,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 35,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Funzionamento Silenzioso: Una delle caratteristiche eccezionali del nostro aerosol è il suo funzionamento silenzioso. A differenza di altre macchine, il nostro aerosol portatile silenzioso per adulti e bambini funziona in modo silenzioso, permettendoti di continuare con le tue attività quotidiane o addirittura di usarlo mentre stai lavorando, guardando la TV, dormendo e così via senza alcun disturbo, il che consente un'esperienza più confortevole e priva di stress durante i atomizzazione.",
@@ -198,6 +214,10 @@
       {
         "value": 31.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 31.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -210,7 +230,7 @@
     "price": {
       "value": 65,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -243,6 +263,10 @@
       {
         "value": 65,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 65,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -255,7 +279,7 @@
     "price": {
       "value": 41.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -289,14 +313,18 @@
       {
         "value": 41.93,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 41.93,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "NE2014",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1142,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 982,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -308,7 +336,7 @@
     "price": {
       "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -342,6 +370,10 @@
       {
         "value": 44.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 44.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -354,7 +386,7 @@
     "price": {
       "value": 92.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -385,14 +417,18 @@
       {
         "value": 92.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 92.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "NE-C105-EO",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 12579,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 17492,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -402,9 +438,9 @@
     "brand": "Beurer",
     "image": "https://m.media-amazon.com/images/I/31ThscA3WGL._SL500_.jpg",
     "price": {
-      "value": 35.49,
+      "value": 34.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -434,14 +470,22 @@
       {
         "value": 35.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 34.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "601.04",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 2653,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2716,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
+    },
+    "listPrice": {
+      "value": 36.9,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -453,7 +497,7 @@
     "price": {
       "value": 89.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -486,14 +530,18 @@
       {
         "value": 89.66,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.66,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "model": "400150",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 12797,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 11214,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -506,14 +554,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 39106,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 46965,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【LEGGERO (85 G) CON SPEGNIMENTO AUTOMATICO】Dimensioni 43×61×121 mm, peso 85 g, entra in qualsiasi borsa. Il chip intelligente interrompe il funzionamento dopo l’uso, previene il surriscaldamento e garantisce massima sicurezza per grandi e piccini."
@@ -522,6 +570,10 @@
       {
         "value": 39.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -535,14 +587,14 @@
     "price": {
       "value": 60,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 17272,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 14090,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "AEROSOL SILENZIOSO: Questa macchina aerosol dal design classico è ideale per terapie frequenti. È compatibile con doccia nasale accessorio Rhino Clear",
@@ -555,6 +607,10 @@
       {
         "value": 60,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 60,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -568,14 +624,14 @@
     "price": {
       "value": 30.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 501,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 516,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "TORNA A RESPIRARE LIBERAMENTE: l'aerosol Beurer IH 18 è adatto per il trattamento delle vie respiratorie superiori e inferiori e per l'uso in caso di raffreddore, asma o altri disturbi respiratori",
@@ -588,11 +644,15 @@
       {
         "value": 30.49,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 30.49,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 49.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -605,14 +665,14 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 158,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 194,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "[Ricarica USB-C comoda]: Il dispositivo aerosol è dotato di una batteria ricaricabile integrata (non sostituibile) e può essere utilizzato o ricaricato tramite il cavo USB in dotazione con alimentazione 5V/2A. Una volta caricato, l’aerosol può essere utilizzato comodamente ovunque: a letto, davanti al computer o durante i viaggi, senza bisogno di essere sempre collegato a una presa di corrente.",
@@ -625,6 +685,10 @@
       {
         "value": 36.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 36.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -638,14 +702,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 189,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 150,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【3,5 μm Nebbia Ultra Fina per un Sollievo Profondo】Questo aerosol per adulti e bambini utilizza una tecnologia avanzata a maglia per produrre particelle di nebbia fini fino a 3,5 μm che raggiungono in profondità le vie respiratorie. Tre modalità intelligenti — Delicata, Potente e Autopulente — soddisfano le esigenze quotidiane di cura di tutta la famiglia.",
@@ -658,6 +722,10 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -671,14 +739,14 @@
     "price": {
       "value": 49.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 861,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 794,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "AEROSOL PER ADULTI E BAMBINI – Terapia respiratoria olistica efficace per il trattamento e la prevenzione di raffreddore, bronchite, asma e altri disturbi delle vie aeree.",
@@ -691,11 +759,15 @@
       {
         "value": 49.98,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 49.98,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -706,16 +778,16 @@
     "model": "IH 26",
     "image": "https://m.media-amazon.com/images/I/41NeGCSx+iL._SL500_.jpg",
     "price": {
-      "value": 49.29,
+      "value": 49.78,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 861,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 794,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "NEBULIZZAZIONE RAPIDA ED EFFICACE: Tecnologia ad aria compressa con elevata percentuale di particelle respirabili per arrivare in profondità nelle vie respiratorie",
@@ -728,11 +800,15 @@
       {
         "value": 49.29,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 49.78,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 70.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -744,7 +820,7 @@
     "price": {
       "value": 86.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -777,6 +853,10 @@
       {
         "value": 86.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 86.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },

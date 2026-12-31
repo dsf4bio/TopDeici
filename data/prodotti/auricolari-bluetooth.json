@@ -9,14 +9,14 @@
     "price": {
       "value": 30.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 23,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 21,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Cancellazione adattiva rumore in tempo reale L’ANC riduce il rumore fino a 52 dB. La tecnologia adattiva rileva l’ambiente circostante e seleziona la cancellazione del rumore più adatta a te.",
@@ -29,11 +29,15 @@
       {
         "value": 30.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 30.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -44,16 +48,16 @@
     "model": "X27",
     "image": "https://m.media-amazon.com/images/I/51mBe+i3ZFL._SL500_.jpg",
     "price": {
-      "value": 27.99,
+      "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 17148,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 12638,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Audio personalizzato con l'app Zemyee Life – 48 modalità EQ e equalizzatore a 10 bande】Personalizza il suono dei tuoi auricolari Bluetooth con l'app Zemyee Life. Scegli tra 48 modalità EQ preimpostate, organizzate per genere musicale, e visualizza le caratteristiche sonore attraverso il grafico radar. Regola le 10 bande dell'equalizzatore per creare il tuo profilo audio: bassi più potenti per il fitness, voci più chiare per i podcast o un suono equilibrato per la musica quotidiana. Con EQ Community puoi scoprire, applicare e condividere le configurazioni audio di altri utenti. Puoi inoltre personalizzare i comandi touch in base alle tue preferenze.",
@@ -66,12 +70,12 @@
       {
         "value": 27.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
-    ],
-    "listPrice": {
-      "value": 89.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
-    }
+    ]
   },
   {
     "asin": "B0GXVSD8BD",
@@ -83,14 +87,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 9640,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 9421,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Stereo HiFi e Chiamate Chiare: Cuffie wireless utilizzano altoparlanti professionali da 13 mm, aggiungono un design a diaframma composito, offrono un fantastico suono coinvolgente con bassi profondi, medi pastosi e alti nitidi. può captare la tua voce con maggiore precisione anche in un ambiente affollato. Auricolare bluetooth con doppio microfono crea un suono avvolgente e calibrato sul tuo orecchio, ti fa immergere nella tua musica e nei tuoi film preferiti.",
@@ -103,6 +107,10 @@
       {
         "value": 89.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -116,14 +124,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 616,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 629,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "COMODITÀ PER TUTTO IL GIORNO, OVUNQUE TU VADA: Il design con clip auricolare si aggancia delicatamente e rimane stabile. Perfetto per il tragitto mattutino, il lavoro alla scrivania o una chiacchierata mentre porti a spasso il cane",
@@ -136,11 +144,15 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -153,8 +165,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 333008,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 331325,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Design compatto: gli auricolari Huawei Free Buds 6i T0019 presentano una struttura elegante e leggera per un comodo utilizzo tutto il giorno.",
@@ -172,7 +184,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -193,6 +205,10 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -206,14 +222,14 @@
     "price": {
       "value": 35.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 577,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 373,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "VI PRESENTIAMO LE CUFFIE SONY WF-C510: Incredibilmente comode, con una fantastica qualità del suono e ricche di funzioni, i suoi auricolari sono tra i più piccoli e leggeri di sempre!",
@@ -226,11 +242,15 @@
       {
         "value": 35.9,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 35.9,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 59.9,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -243,14 +263,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 18397,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 16420,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "SECUREFIT COMODO: I gommini auricolari testurizzati assicurano una vestibilità più leggera e stabile con una tenuta forte per un ascolto migliore",
@@ -263,6 +283,10 @@
       {
         "value": 39.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -274,7 +298,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -304,6 +328,10 @@
       {
         "value": 29.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -317,14 +345,14 @@
     "price": {
       "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 89555,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 88809,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Cancellazione attiva del rumore 55dB con banda ultra ampia 5000Hz】 Le OPPO Enco Air5 Pro offrono una cancellazione attiva del rumore profonda di 55dB su una banda ultra ampia di 5000Hz. L'algoritmo ANC dinamico si adatta in tempo reale al condotto uditivo e all'ambiente, riducendo efficacemente voci umane e rumori di fondo. Protezione IP55 contro sudore e pioggia.",
@@ -337,11 +365,15 @@
       {
         "value": 55.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 55.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 59.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -354,14 +386,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1547,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1614,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "La tua musica sempre con te: con le cuffie JBL Endurance Race 2 potrai goderti 12 ore di ascolto, più altre 36 ore nella custodia di ricarica; e con soli 10 minuti di ricarica tramite USB-C otterrai 4 ore extra",
@@ -374,11 +406,15 @@
       {
         "value": 49.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 79.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -391,14 +427,14 @@
     "price": {
       "value": 70.1,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 1729,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1863,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Suono di qualità: gli auricolari senza fili JBL Tune Beam 2 offrono il potente suono JBL Pure Bass con cancellazione adattiva del rumore per filtrare i suoni indesiderati e Smart Ambient per controllare ciò che vuoi sentire del mondo esterno",
@@ -411,11 +447,15 @@
       {
         "value": 70.1,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 70.1,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -428,8 +468,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1445,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1178,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Bassi audaci, suono bilanciato: goditi un suono accuratamente realizzato con alti chiari e bassi profondi e ben sintonizzati che rimangono fedeli al ritmo.",
@@ -449,14 +489,14 @@
     "price": {
       "value": 27.26,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 616,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 629,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "COMODITÀ PER TUTTO IL GIORNO, OVUNQUE TU VADA: Il design con clip auricolare si aggancia delicatamente e rimane stabile. Perfetto per il tragitto mattutino, il lavoro alla scrivania o una chiacchierata mentre porti a spasso il cane",
@@ -469,11 +509,15 @@
       {
         "value": 27.26,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 27.26,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -486,14 +530,14 @@
     "price": {
       "value": 72.28,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 4127,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 3241,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Suono di qualità: gli auricolari senza fili JBL Tune Flex 2 offrono il potente suono JBL Pure Bass con cancellazione adattiva del rumore per filtrare i suoni indesiderati e Smart Ambient per controllare ciò che vuoi sentire del mondo esterno",
@@ -506,11 +550,15 @@
       {
         "value": 72.28,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 72.28,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -523,14 +571,14 @@
     "price": {
       "value": 25.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 59,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 61,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Nuova Tecnologia Bluetooth 5.4 e ENC Chiari Chiamate: Cuffie bluetooth dotate di bluetooth 5.4 e di una nuova generazione di antenne di segnale, un miglioramento del 75% del segnale,un'eccellente stabilità della connessione(raggio di trasmissione 15 metri) e forti capacità anti-interferenza. Le auricolari bluetooth sfruttano un potente e innovativo algoritmo di cancellazione dei rumori di fondo che garantisce chiamate chiare e cristalline anche negli ambienti più rumorosi.",
@@ -543,11 +591,15 @@
       {
         "value": 25.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 25.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {
@@ -558,7 +610,7 @@
     "price": {
       "value": 54.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -590,6 +642,10 @@
       {
         "value": 54.6,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 54.6,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -601,7 +657,7 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -635,6 +691,10 @@
       {
         "value": 31.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 31.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -646,7 +706,7 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "rating": {
@@ -681,11 +741,15 @@
       {
         "value": 39.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ],
     "listPrice": {
       "value": 49,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     }
   },
   {

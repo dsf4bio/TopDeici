@@ -7,16 +7,16 @@
     "model": "LK10",
     "image": "https://m.media-amazon.com/images/I/412fJuIZgNL._SL500_.jpg",
     "price": {
-      "value": 363.3,
+      "value": 378.85,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 4766,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 4572,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "500 mm/s ad alta velocità: firmware Klipper, velocità di stampa fino a 500 mm/s e accelerazione di 10.000 mm/s² per una stampa FDM efficiente e veloce",
@@ -29,12 +29,12 @@
       {
         "value": 363.3,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 378.85,
+        "at": "2026-12-31T12:18:51.373Z"
       }
-    ],
-    "listPrice": {
-      "value": 382.42,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
-    }
+    ]
   },
   {
     "asin": "B0GYP89RTN",
@@ -43,15 +43,15 @@
     "brand": "snapmaker",
     "image": "https://m.media-amazon.com/images/I/41qpKUZLCvL._SL500_.jpg",
     "price": {
-      "value": 2075.12,
+      "value": 2216.01,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Sistema a 4 testine con cambio utensile in 5 secondi: alimentata dal sistema SnapSwap, la stampante 3D multicolore Snapmaker U1 dispone di quattro testine indipendenti con filamenti precaricati e preriscaldati, consentendo una vera stampa multicolore senza scambio manuale di filamenti o spurgo. Il cambio automatico degli utensili riduce il tempo di sostituzione degli utensili da circa 2 minuti a sole 5 secondi. Il suo robusto meccanismo di bloccaggio è stato testato per oltre 1.000.000 di interazioni senza guasti, facilitando e accelerando la creazione di parti funzionali, prototipi dettagliati e modelli finali in un'unica stampa.",
@@ -64,6 +64,10 @@
       {
         "value": 2075.12,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 2216.01,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -76,14 +80,14 @@
     "price": {
       "value": 474.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 1291,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 1104,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "Da Rigido a Flessibile: Una gestione senza sforzo. ACE GEN 2 è dotato di una compensazione adattiva della forza di estrusione che si adatta costantemente e in modo completamente automatico alla durezza del filamento utilizzato. Ciò consente transizioni fluide e impeccabili durante il cambio di materiale, anche quando si combina il PLA con il TPU 68D o il PVA. Non noterete mai il cambio, ma solo il risultato finale perfetto.",
@@ -96,6 +100,10 @@
       {
         "value": 474.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 474.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -109,14 +117,14 @@
     "price": {
       "value": 549.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 24963,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 25896,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Struttura Robusta, Nessuna Oscillazione】 Anycubic Photon P1 utilizza viti a ricircolo di sfere stabili e guide di precisione, combinate con una piattaforma di stampa progettata con precisione, per creare una struttura di stampa stabile. Ciò riduce al minimo le vibrazioni dovute al movimento, consentendo un sollevamento e un abbassamento più fluidi e garantendo una precisione dei dettagli impeccabile",
@@ -129,6 +137,10 @@
       {
         "value": 549.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 549.99,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   },
@@ -141,14 +153,14 @@
     "price": {
       "value": 249,
       "currency": "EUR",
-      "checkedAt": "2026-12-30T22:05:06.686Z",
+      "checkedAt": "2026-12-31T12:18:51.373Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1719,
-      "checkedAt": "2026-12-30T22:05:06.686Z"
+      "salesRank": 2457,
+      "checkedAt": "2026-12-31T12:18:51.373Z"
     },
     "features": [
       "【Riuscire con un primo strato perfetto】 Il livellamento automatico con un clic calibra e livella correttamente il letto, rendendolo un primo strato perfetto per ogni stampa 3D. Fornisce una superficie accurata e liscia per ottenere prestazioni di stampa di qualità.",
@@ -161,6 +173,10 @@
       {
         "value": 249,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 249,
+        "at": "2026-12-31T12:18:51.373Z"
       }
     ]
   }
