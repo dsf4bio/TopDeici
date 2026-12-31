@@ -618,18 +618,22 @@
 
 /* ---------- Schede prodotto a dimensione fissa, "Scopri di più" e preferiti ---------- */
 @layer components {
-  .pcard { --card-h: 16.5rem; overflow: hidden; }
+  .pcard { --card-h: 16rem; overflow: hidden; }
   /* Il primo ha il bordo spesso disegnato all'interno: stessa altezza degli altri. */
   .pcard.is-first { border: 1px solid var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
   .pcard.is-first:hover { box-shadow: inset 0 0 0 1px var(--ink), 6px 6px 0 var(--ink); }
   .pcard-media { overflow: hidden; }
-  .pcard-body { padding: var(--s-4) var(--s-5); gap: var(--s-2); grid-template-rows: auto auto 1fr auto auto; min-width: 0; }
+  /* Una sola colonna che non si allarga oltre la scheda, anche con righe lunghe che non vanno a capo. */
+  .pcard-body { padding: var(--s-4) var(--s-5); gap: var(--s-2); grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr) auto auto; min-width: 0; min-height: 0; }
+  .pcard-features { overflow: hidden; min-height: 0; }
+  .pcard-body > * { min-width: 0; }
   .pcard-top { display: flex; gap: var(--s-3); align-items: center; min-height: 1.4rem; overflow: hidden; white-space: nowrap; padding-right: 2.6rem; }
   .pcard-top .pcard-brand { overflow: hidden; text-overflow: ellipsis; }
   .pcard-top .pcard-badge { flex: none; margin: 0; }
-  .pcard h3 { font-size: var(--fs-lg, 1.15rem); line-height: 1.2; height: 2.4em; -webkit-line-clamp: 2; }
-  .pcard-features { gap: 0.25rem; align-content: start; }
-  .pcard-features li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* Titolo e descrizione discreti: due righe ciascuno, il resto è in "Scopri di più". */
+  .pcard h3 { font-size: 1.05rem; font-weight: 700; line-height: 1.25; height: 2.5em; -webkit-line-clamp: 2; letter-spacing: -0.005em; }
+  .pcard-features { gap: 0.25rem; align-content: start; font-size: var(--fs-sm); line-height: 1.35; }
+  .pcard-features li { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .pcard-more {
     justify-self: start; background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink);
     font-family: var(--ff-mono); font-size: var(--fs-xs); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
@@ -642,16 +646,45 @@
   .pcard > .pcard-body > .pcard-buy .btn { flex: none; }
   .pcard-media .noimg { text-align: center; }
 
+  /* La foto si adatta sempre al suo riquadro: intera, mai tagliata. */
+  .pcard-media { display: flex; align-items: center; justify-content: center; }
+  .pcard-media img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
+
   @media (min-width: 46rem) {
     .pcard { height: var(--card-h); }
     .pcard-media { min-height: 0; height: var(--card-h); }
-    .pcard-media img { max-height: calc(var(--card-h) - 2rem); }
   }
+  @media (min-width: 46rem) and (max-width: 63.99rem) {
+    .pcard { grid-template-columns: 5rem 10rem minmax(0, 1fr); }
+    .pcard-rank small { font-size: 0.58rem; letter-spacing: 0.03em; }
+  }
+  /* Prezzo e sconto sempre sulla stessa riga. */
+  .pcard .price strong, .pcard .price .deal-tag { white-space: nowrap; }
+  .pcard .price .deal-tag { margin-left: 0.4rem; }
+  .pcard .price { white-space: nowrap; }
+
+  /* Schermi piccoli: foto a sinistra (intera), testo a destra; numero e cuore sopra la foto e sopra il testo. */
   @media (max-width: 45.99rem) {
-    .pcard-rank { height: 4.2rem; }
-    .pcard-media { height: 11rem; }
-    .pcard-body { height: 19.5rem; }
-    .pcard > .pcard-body > .pcard-buy { flex-wrap: wrap; }
+    .pcard { --card-h: 15.5rem; --media-w: 7.75rem; grid-template-columns: var(--media-w) minmax(0, 1fr); height: var(--card-h); }
+    .pcard-rank {
+      position: absolute; top: 0; left: 0; z-index: 2; height: auto; padding: 0.15rem 0.5rem;
+      font-size: 1rem; line-height: 1.4; border: 0; background: var(--ink); color: var(--paper);
+    }
+    .pcard-rank small { display: none; }
+    .pcard.is-first .pcard-rank { background: var(--signal); color: var(--white); }
+    .pcard-media { grid-column: 1; grid-row: 1; height: var(--card-h); padding: 2.75rem 0.5rem 0.6rem; border-bottom: 0; border-right: 1px solid var(--rule); }
+    .pcard-body { grid-column: 2; grid-row: 1; height: var(--card-h); padding: 0.7rem 0.8rem 0.75rem; gap: 0.35rem; }
+    .pcard-top { padding-right: 0; min-height: 1.2rem; }
+    .pcard-top .pcard-badge { font-size: 0.62rem; padding: 0.1rem 0.35rem; }
+    .pcard h3 { font-size: 0.95rem; }
+    .pcard-features { font-size: var(--fs-xs); }
+    .pcard > .pcard-body > .pcard-buy { flex-direction: column; align-items: stretch; gap: 0.4rem; padding-top: 0.5rem; }
+    .pcard > .pcard-body > .pcard-buy .price strong { font-size: 1.05rem; }
+    .pcard > .pcard-body > .pcard-buy .price small { font-size: 0.62rem; }
+    .pcard > .pcard-body > .pcard-buy .btn { justify-content: center; padding: 0.5rem 0.75rem; font-size: var(--fs-sm); }
+    /* Il cuore sta sopra la foto, accanto al numero: il testo resta libero. */
+    .wish { top: 0.35rem; right: auto; left: calc(var(--media-w) - 2.35rem); width: 2rem; height: 2rem; }
+    .wish svg { width: 17px; height: 17px; }
   }
 
   /* Cuore dei preferiti */

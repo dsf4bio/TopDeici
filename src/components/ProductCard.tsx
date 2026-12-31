@@ -73,7 +73,7 @@ export function ProductCard({
         </p>
         <h3 title={p.title}>{p.title}</h3>
         <ul className="pcard-features">
-          {p.features.slice(0, 2).map((f) => (
+          {p.features.slice(0, 1).map((f) => (
             <li key={f} title={f}>{f}</li>
           ))}
         </ul>
