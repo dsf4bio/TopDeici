@@ -1,7 +1,7 @@
 import type { CardModel } from "@/lib/view";
 import { hasRealBrand } from "@/lib/seo";
 import { AffiliateLink } from "./AffiliateLink";
-import { OpenDetails, ProductDialog } from "./MoreInfo";
+import { BlurbMore, OpenDetails, ProductDialog } from "./MoreInfo";
 import { WishButton } from "./Preferiti";
 
 export function Stars({ value, label }: { value: number; label: string }) {
@@ -50,14 +50,10 @@ export function ProductCard({
       )}
     </p>
   );
-  // Foto servita da Amazon (non va ottimizzata né copiata sui nostri server). Dietro, la stessa foto sfocata
-  // riempie tutto il riquadro; davanti la foto è ingrandita e i suoi bordi sfumano nello sfocato.
+  // Foto servita da Amazon (non va ottimizzata né copiata sui nostri server): ingrandita su fondo bianco.
   const image = (size: number, eager: boolean) =>
     p.image ? (
-      <>
-        <img className="photo-bg" src={p.image} alt="" aria-hidden="true" width={size} height={size} loading={eager ? "eager" : "lazy"} decoding="async" referrerPolicy="no-referrer" />
-        <img className="photo" src={p.image} alt={p.title} width={size} height={size} loading={eager ? "eager" : "lazy"} decoding="async" referrerPolicy="no-referrer" />
-      </>
+      <img className="photo" src={p.image} alt={p.title} width={size} height={size} loading={eager ? "eager" : "lazy"} decoding="async" referrerPolicy="no-referrer" />
     ) : (
       <span className="noimg">Foto su Amazon.it</span>
     );
@@ -101,13 +97,8 @@ export function ProductCard({
         </ul>
       )}
 
-      {/* Mezza descrizione: si interrompe dopo due righe e finisce con "Scopri di più", che apre la finestra. */}
-      <div className="pcard-blurb">
-        {p.blurb ? <p>{p.blurb}</p> : null}
-        <OpenDetails id={dialogId} className="pcard-more">
-          Scopri di più
-        </OpenDetails>
-      </div>
+      {/* Mezza descrizione: due righe, con "Scopri di più…" subito dopo l'ultima parola visibile. */}
+      <BlurbMore text={p.blurb} dialogId={dialogId} />
 
       <div className="pcard-buy">
         {price("price-buy")}

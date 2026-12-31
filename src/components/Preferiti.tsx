@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AffiliateLink } from "./AffiliateLink";
-import { ShareBar } from "./Condividi";
+import { ShareMenu } from "./Condividi";
 
 // Preferiti salvati nel browser (localStorage): niente account, niente dati sui nostri server.
 // Il salvataggio può non essere disponibile (navigazione privata, browser che lo bloccano): in quel caso
@@ -173,7 +173,12 @@ export function WishList() {
   }
   return (
     <>
-      {url && <ShareBar url={url} text="Guarda la mia lista di prodotti su TopDieci:" label="Condividi la tua lista" />}
+      <div className="wish-toolbar">
+        <p>
+          <strong>{list.length}</strong> {list.length === 1 ? "prodotto salvato" : "prodotti salvati"}
+        </p>
+        {url && <ShareMenu url={url} text="Guarda la mia lista di prodotti su TopDieci:" />}
+      </div>
       <Items list={list} />
     </>
   );

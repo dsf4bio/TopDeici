@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { useLayoutEffect, useRef, type ReactNode } from "react";
 
 // Finestra di dettaglio del prodotto. Si apre dalla foto e da "Scopri di più";
 // il contenuto è già nella pagina (anche per i motori di ricerca).
@@ -69,5 +69,51 @@ export function ProductDialog({ id, title, children }: { id: string; title: stri
         {children}
       </div>
     </dialog>
+  );
+}
+
+/**
+ * Mezza descrizione su `lines` righe con "Scopri di più…" subito dopo l'ultima parola visibile.
+ * Il testo viene accorciato parola per parola finché testo e scritta stanno nelle righe disponibili,
+ * e ricalcolato quando cambia la larghezza.
+ */
+export function BlurbMore({ text, dialogId, lines = 2 }: { text?: string; dialogId: string; lines?: number }) {
+  const ref = useRef<HTMLParagraphElement>(null);
+  useLayoutEffect(() => {
+    const p = ref.current;
+    const span = p?.querySelector<HTMLSpanElement>(".blurb-text");
+    if (!p || !span || !text) return;
+    const words = text.split(/\s+/);
+    let width = -1;
+    const fit = () => {
+      if (p.clientWidth === width) return;
+      width = p.clientWidth;
+      const max = parseFloat(getComputedStyle(p).lineHeight) * lines + 1;
+      const show = (n: number) => (span.textContent = words.slice(0, n).join(" "));
+      show(words.length);
+      if (p.scrollHeight <= max) return;
+      let lo = 0;
+      let hi = words.length - 1;
+      while (lo < hi) {
+        const mid = Math.ceil((lo + hi) / 2);
+        show(mid);
+        if (p.scrollHeight <= max) lo = mid;
+        else hi = mid - 1;
+      }
+      show(lo);
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(p);
+    return () => ro.disconnect();
+  }, [text, lines]);
+
+  return (
+    <p className="pcard-blurb" ref={ref}>
+      {text ? <span className="blurb-text">{text}</span> : null}{" "}
+      <OpenDetails id={dialogId} className="pcard-more">
+        Scopri di più…
+      </OpenDetails>
+    </p>
   );
 }

@@ -1,5 +1,3 @@
-import { SITE } from "@/lib/config";
-import { ShareBar } from "@/components/Condividi";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AffiliateLink } from "@/components/AffiliateLink";
@@ -116,7 +114,6 @@ export default async function CategoryPage({ params }: Props) {
           <li className="trust-extra">Niente doppioni</li>
           <li className="trust-extra">Resi su Amazon</li>
         </ul>
-        <ShareBar url={`${SITE.url}${categoryPath(category)}`} text={`Le 10 migliori ${category.name.toLowerCase()} su TopDieci:`} label="Condividi questa classifica" />
       </div>
 
       <div className="container cat-body">

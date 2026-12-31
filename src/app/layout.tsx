@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   description: SITE.description,
   applicationName: SITE.name,
   formatDetection: { telephone: false },
+  // Brave (iPhone e Android) e l'estensione Dark Reader scuriscono i siti da soli: questo "lucchetto" glielo impedisce.
+  other: { "darkreader-lock": "true" },
   // favicon.ico (48 px) per Google e i browser vecchi, SVG nitido a ogni misura, PNG per Android e iOS.
   icons: {
     icon: [
