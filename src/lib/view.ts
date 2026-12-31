@@ -1,4 +1,4 @@
-import { cardTexts, shortTitle } from "./testi";
+import { cardTexts, descriptionOf, shortTitle } from "./testi";
 import { productUrl } from "./affiliate";
 import { displayablePrice, formatDate, formatInt, formatRating, formatSpec } from "./format";
 import { dealOf, opinionsOf, priceNote, type Badge, type Deal, type Opinions, type PriceNote } from "./insights";
@@ -26,6 +26,8 @@ export type CardModel = {
   blurb?: string;
   /** Fino a 5 vantaggi brevi per la finestra di dettaglio. */
   highlights: string[];
+  /** Descrizione più lunga per la finestra di dettaglio. */
+  description?: string;
   strengths: string[];
   weaknesses: string[];
   breakdown: { adjusted: string; rating: number; volume: number; editorial: number };
@@ -63,6 +65,7 @@ export function toCardModel(p: RankedProduct, category: Category, now = new Date
     shortTitle: shortTitle(p.title),
     ...cardTexts(p.features ?? []),
     highlights: cardTexts(p.features ?? [], 5).benefits,
+    description: descriptionOf(p.features ?? []),
     strengths: (p.strengths ?? []).slice(0, 4),
     weaknesses: (p.weaknesses ?? []).slice(0, 3),
     breakdown: {

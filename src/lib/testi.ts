@@ -77,3 +77,20 @@ export function shortTitle(title: string): string {
   const main = title.split(/\s[|｜]\s/u)[0]!.trim();
   return main.length >= 20 ? main : title;
 }
+
+/** Descrizione per la finestra di dettaglio: le spiegazioni dei punti elenco, fino a circa `max` caratteri. */
+export function descriptionOf(features: string[], max = 420): string | undefined {
+  let out = "";
+  for (const f of features) {
+    const body = splitFeature(f).body.replace(/\s+/g, " ").trim();
+    if (!body || firstClause(body).endsWith("?")) continue;
+    const sentence = capitalize(/[.!]$/.test(body) ? body : body + ".");
+    if (out && out.length + sentence.length + 1 > max) break;
+    out = out ? `${out} ${sentence}` : sentence;
+    if (out.length >= max) break;
+  }
+  if (!out) return undefined;
+  if (out.length <= max) return out;
+  const cut = out.slice(0, max);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:\s]+$/, "") + "…";
+}

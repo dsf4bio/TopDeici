@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { benefitsOf, blurbOf, shortTitle, splitFeature } from "./testi";
+import { benefitsOf, blurbOf, descriptionOf, shortTitle, splitFeature } from "./testi";
 
 // Punti elenco reali di Amazon.it.
 const rhox = [
@@ -51,4 +51,11 @@ test("caratteri decorativi, titoletti lunghi in maiuscolo, domande e minuscole i
 
 test("titoletti generici come 'Contenuto' non sono vantaggi", () => {
   assert.deepEqual(benefitsOf(["Contenuto: soundbar, telecomando, cavo HDMI", "Dolby Atmos – suono avvolgente", "Garanzia: 2 anni"]), ["Dolby Atmos"]);
+});
+
+test("descrizione per la finestra: spiegazioni dei punti elenco, tagliata a fine parola", () => {
+  const d = descriptionOf(rhox)!;
+  assert.ok(d.startsWith("Con una potenza di picco di 12 W"));
+  assert.ok(d.length <= 421);
+  assert.equal(descriptionOf(["Utilizzi ancora il cacciavite? Prova questo"]), undefined);
 });
