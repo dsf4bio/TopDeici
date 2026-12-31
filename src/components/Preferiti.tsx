@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AffiliateLink } from "./AffiliateLink";
+import { ShareBar } from "./Condividi";
 
 // Preferiti salvati nel browser (localStorage): niente account, niente dati sui nostri server.
 // Il salvataggio può non essere disponibile (navigazione privata, browser che lo bloccano): in quel caso
@@ -97,18 +98,11 @@ export function WishLink() {
   );
 }
 
-/** Pagina /preferiti: l'elenco salvato in questo browser. */
-export function WishList() {
-  const list = useWishlist();
-  if (!list.length) {
-    return (
-      <div className="empty-deals">
-        <p><strong>Non hai ancora salvato nessun prodotto.</strong></p>
-        <p>Tocca il cuore su una scheda per ritrovarla qui. I preferiti restano in questo browser, senza bisogno di account.</p>
-        <p><Link href="/categorie">Sfoglia le classifiche</Link></p>
-      </div>
-    );
-  }
+/** Link condivisibile della lista: /preferiti?lista=slug.ASIN_slug.ASIN */
+const shareUrl = (list: WishItem[]) =>
+  `${window.location.origin}/preferiti?lista=${list.map((i) => `${i.category}.${i.asin}`).join("_")}`;
+
+function Items({ list }: { list: WishItem[] }) {
   return (
     <ul className="wishlist">
       {list.map((i) => (
@@ -130,5 +124,57 @@ export function WishList() {
         </li>
       ))}
     </ul>
+  );
+}
+
+/** Pagina /preferiti: l'elenco salvato in questo browser, oppure una lista ricevuta da qualcuno. */
+export function WishList() {
+  const list = useWishlist();
+  const [shared, setShared] = useState<WishItem[] | null>(null);
+  const [url, setUrl] = useState("");
+
+  useEffect(() => {
+    const p = new URLSearchParams(window.location.search).get("lista");
+    if (!p) return;
+    fetch(`/api/lista?p=${encodeURIComponent(p)}`)
+      .then((r) => (r.ok ? r.json() : []))
+      .then((items: WishItem[]) => setShared(Array.isArray(items) ? items : []))
+      .catch(() => setShared([]));
+  }, []);
+  useEffect(() => {
+    if (list.length) setUrl(shareUrl(list));
+  }, [list]);
+
+  if (shared) {
+    const saveAll = () => write([...read().filter((i) => !shared.some((s) => s.asin === i.asin)), ...shared]);
+    return (
+      <div className="wish-shared">
+        <div className="wish-shared-head">
+          <p><strong>Lista condivisa con te</strong> · {shared.length} {shared.length === 1 ? "prodotto" : "prodotti"}</p>
+          {shared.length > 0 && (
+            <button type="button" className="btn btn-ghost" onClick={saveAll}>
+              Salva tutti nei miei preferiti
+            </button>
+          )}
+        </div>
+        {shared.length ? <Items list={shared} /> : <p>Questa lista non contiene prodotti disponibili.</p>}
+        <p><Link href="/preferiti">Vai ai tuoi preferiti</Link></p>
+      </div>
+    );
+  }
+  if (!list.length) {
+    return (
+      <div className="empty-deals">
+        <p><strong>Non hai ancora salvato nessun prodotto.</strong></p>
+        <p>Tocca il cuore su una scheda per ritrovarla qui. I preferiti restano in questo browser, senza bisogno di account.</p>
+        <p><Link href="/categorie">Sfoglia le classifiche</Link></p>
+      </div>
+    );
+  }
+  return (
+    <>
+      {url && <ShareBar url={url} text="Guarda la mia lista di prodotti su TopDieci:" label="Condividi la tua lista" />}
+      <Items list={list} />
+    </>
   );
 }

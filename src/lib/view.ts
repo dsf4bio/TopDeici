@@ -65,7 +65,7 @@ export function toCardModel(p: RankedProduct, category: Category, now = new Date
     shortTitle: shortTitle(p.title),
     ...cardTexts(p.features ?? []),
     highlights: cardTexts(p.features ?? [], 5).benefits,
-    description: descriptionOf(p.features ?? []),
+    description: descriptionOf(p.features ?? [], 420, cardTexts(p.features ?? [], 5).benefits),
     strengths: (p.strengths ?? []).slice(0, 4),
     weaknesses: (p.weaknesses ?? []).slice(0, 3),
     breakdown: {

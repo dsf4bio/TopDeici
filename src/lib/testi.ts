@@ -79,11 +79,14 @@ export function shortTitle(title: string): string {
 }
 
 /** Descrizione per la finestra di dettaglio: le spiegazioni dei punti elenco, fino a circa `max` caratteri. */
-export function descriptionOf(features: string[], max = 420): string | undefined {
+export function descriptionOf(features: string[], max = 420, skip: string[] = []): string | undefined {
   let out = "";
+  const already = skip.map((s) => s.toLowerCase().replace(/[.…]+$/, ""));
   for (const f of features) {
     const body = splitFeature(f).body.replace(/\s+/g, " ").trim();
     if (!body || firstClause(body).endsWith("?")) continue;
+    // Niente testi già mostrati come vantaggi.
+    if (already.some((a) => a.length > 12 && body.toLowerCase().startsWith(a))) continue;
     const sentence = capitalize(/[.!]$/.test(body) ? body : body + ".");
     if (out && out.length + sentence.length + 1 > max) break;
     out = out ? `${out} ${sentence}` : sentence;

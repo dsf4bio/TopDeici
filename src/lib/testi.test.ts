@@ -59,3 +59,8 @@ test("descrizione per la finestra: spiegazioni dei punti elenco, tagliata a fine
   assert.ok(d.length <= 421);
   assert.equal(descriptionOf(["Utilizzi ancora il cacciavite? Prova questo"]), undefined);
 });
+
+test("la descrizione non ripete i vantaggi", () => {
+  const f = ["Pasti completi ed equilibrati sono più facili che mai: Supporta una cucina bilanciata", "Doppia resistenza – Il cestello inferiore ha due resistenze."];
+  assert.equal(descriptionOf(f, 420, ["Pasti completi ed equilibrati sono più facili che mai: Supporta una cucina bilanciata"]), "Il cestello inferiore ha due resistenze.");
+});

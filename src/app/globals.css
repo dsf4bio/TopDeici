@@ -777,17 +777,27 @@
     .wish { top: 0.6rem; right: 0.6rem; width: 2.25rem; height: 2.25rem; }
   }
 
-  /* Finestra di dettaglio: molte più informazioni della scheda, e il collegamento alla pagina Amazon. */
-  .pdialog { margin: auto; padding: 0; border: 2px solid var(--ink); width: min(58rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); background: var(--white); color: var(--ink); }
-  .pdialog::backdrop { background: rgb(18 18 17 / 0.6); }
-  .pdialog-inner { position: relative; display: grid; grid-template-columns: minmax(0, 21rem) minmax(0, 1fr); align-items: start; }
+  /* Finestra di dettaglio: fondo bianco, sito dietro sfocato e fermo, scorrimento solo dentro (senza barra). */
+  html.dialog-open { overflow: hidden; }
+  .pdialog {
+    margin: auto; padding: 0; border: 0; border-radius: 14px; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain;
+    width: min(58rem, calc(100vw - 2rem)); max-height: calc(100dvh - 3rem); background: #fff; color: var(--ink);
+    box-shadow: 0 30px 80px -20px rgb(18 18 17 / 0.45), 0 0 0 1px rgb(18 18 17 / 0.06);
+    scrollbar-width: none; -ms-overflow-style: none;
+  }
+  .pdialog::-webkit-scrollbar { display: none; }
+  .pdialog[open] { animation: pdialog-in 0.22s var(--ease); }
+  .pdialog::backdrop { background: rgb(239 238 233 / 0.35); -webkit-backdrop-filter: blur(10px) saturate(1.1); backdrop-filter: blur(10px) saturate(1.1); }
+  @keyframes pdialog-in { from { opacity: 0; transform: translateY(12px) scale(0.98); } }
+  .pdialog-inner { position: relative; display: grid; grid-template-columns: minmax(0, 21rem) minmax(0, 1fr); align-items: start; background: #fff; }
   .pdialog-close {
-    all: unset; position: absolute; top: 0.5rem; right: 0.75rem; z-index: 3; cursor: pointer; font-size: 2rem; line-height: 1; color: var(--ink);
-    width: 2.5rem; height: 2.5rem; text-align: center; background: var(--white); border-radius: 50%;
+    all: unset; position: absolute; top: 0.75rem; right: 0.75rem; z-index: 3; cursor: pointer; font-size: 1.6rem; line-height: 2.4rem; color: var(--ink);
+    width: 2.4rem; height: 2.4rem; text-align: center; background: #fff; border-radius: 50%; box-shadow: 0 2px 10px rgb(18 18 17 / 0.15);
   }
   .pdialog-close:focus-visible { outline: 2px solid var(--signal); }
-  .pdialog-media { position: sticky; top: 0; display: flex; align-items: center; justify-content: center; aspect-ratio: 1 / 1; padding: 0; overflow: hidden; background: #fff; isolation: isolate; }
-  .pdialog-text { display: grid; gap: 0.85rem; align-content: start; padding: 1.75rem 1.75rem 1.5rem; border-left: 1px solid var(--rule); }
+  .pdialog-media { position: relative; align-self: stretch; display: flex; align-items: center; justify-content: center; min-height: 21rem; padding: 0; overflow: hidden; background: #fff; isolation: isolate; }
+  .pdialog-media .photo { max-height: 26rem; }
+  .pdialog-text { display: grid; gap: 0.85rem; align-content: start; padding: 1.75rem 1.75rem 1.5rem; border-left: 1px solid var(--rule); background: #fff; }
   .pcard .pdialog-title { margin-right: 2.25rem; font-size: 1.3rem; line-height: 1.25; height: auto; display: block; -webkit-line-clamp: unset; overflow: visible; }
   .pdialog-fulltitle { font-size: var(--fs-xs); color: var(--steel); line-height: 1.45; }
   .pdialog-benefits { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.35rem; font-size: var(--fs-sm); }
@@ -799,12 +809,41 @@
   .pdialog-specs dt { font-family: var(--ff-mono); font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--steel); }
   .pdialog-specs dd { margin: 0; font-weight: 600; font-size: var(--fs-sm); }
   .pdialog-opinions { font-size: var(--fs-sm); line-height: 1.5; }
-  .pdialog-buy { position: sticky; bottom: 0; display: grid; gap: 0.5rem; padding: 0.9rem 0 0.2rem; background: var(--white); border-top: 1px dashed var(--rule-strong); }
+  .pdialog-buy { position: sticky; bottom: 0; display: grid; gap: 0.5rem; padding: 0.9rem 0 1rem; background: #fff; border-top: 1px dashed var(--rule-strong); }
   .btn-block { width: 100%; justify-content: center; box-sizing: border-box; }
+  @keyframes pdialog-up { from { transform: translateY(100%); } }
   @media (max-width: 47.99rem) {
+    /* Telefono: pannello che sale dal basso, a tutta larghezza. */
+    .pdialog { margin: auto 0 0; width: 100vw; max-width: 100vw; max-height: 92dvh; border-radius: 18px 18px 0 0; }
+    .pdialog[open] { animation: pdialog-up 0.26s var(--ease); }
     .pdialog-inner { grid-template-columns: minmax(0, 1fr); }
-    .pdialog-media { position: static; aspect-ratio: auto; height: 15rem; padding: 0; border-bottom: 1px solid var(--rule); }
+    .pdialog-media { position: relative; aspect-ratio: auto; height: 15rem; padding: 0; border-bottom: 1px solid var(--rule); }
     .pdialog-text { padding: 1.1rem 1.1rem 0; border-left: 0; }
     .pdialog-buy { margin-inline: -1.1rem; padding: 0.8rem 1.1rem 1rem; box-shadow: 0 -8px 12px -8px rgb(18 18 17 / 0.15); }
   }
+}
+
+/* ---------- Condivisione (Facebook, WhatsApp, copia link) ---------- */
+@layer components {
+  .share { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: var(--s-4); }
+  .share-label { font-family: var(--ff-mono); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 0.08em; color: var(--steel); margin-right: 0.25rem; }
+  .share-btn {
+    all: unset; box-sizing: border-box; cursor: pointer; display: inline-flex; align-items: center; gap: 0.45rem;
+    height: 2.4rem; padding: 0 0.9rem; border-radius: 2rem; font-size: var(--fs-sm); font-weight: 600; line-height: 1; white-space: nowrap;
+    border: 1px solid var(--rule-strong); background: var(--white); color: var(--ink); transition: background var(--t-fast), border-color var(--t-fast), color var(--t-fast);
+  }
+  .share-btn:hover { border-color: var(--ink); }
+  .share-btn:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+  .share-btn.is-fb svg { color: #1877f2; }
+  .share-btn.is-wa svg { color: #25d366; }
+  .share-btn.is-fb:hover { background: #1877f2; border-color: #1877f2; color: #fff; }
+  .share-btn.is-wa:hover { background: #1fae54; border-color: #1fae54; color: #fff; }
+  .share-btn.is-fb:hover svg, .share-btn.is-wa:hover svg { color: #fff; }
+  @media (max-width: 47.99rem) {
+    .share { gap: 0.4rem; }
+    .share-label { flex-basis: 100%; }
+    .share-btn { flex: 1 1 0; min-width: 0; justify-content: center; padding: 0 0.5rem; gap: 0.35rem; font-size: 0.8rem; }
+  }
+  .wish-shared { display: grid; gap: var(--s-4); }
+  .wish-shared-head { display: flex; flex-wrap: wrap; gap: var(--s-3); align-items: center; justify-content: space-between; }
 }
