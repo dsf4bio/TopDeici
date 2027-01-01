@@ -485,11 +485,24 @@
   .site-footer ul { list-style: none; padding: 0; display: grid; gap: 0.35rem; }
   .site-footer a { text-decoration: none; }
   .site-footer a:hover { color: var(--signal); }
+  .footer-button { all: unset; cursor: pointer; }
+  .footer-button:hover { color: var(--signal); }
+  .footer-button:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
   .site-footer .logo { color: var(--paper); }
   .site-footer .logo-mark { background: var(--paper); color: var(--ink); }
   .affiliate-box { border: 1px solid rgb(255 255 255 / 0.12); padding: var(--s-2) var(--s-3); color: #a9a79f; font-size: var(--fs-xs); line-height: 1.5; max-width: 70ch; }
   .affiliate-box a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
   .legal-line { border-top: 1px solid rgb(255 255 255 / 0.14); padding-top: var(--s-4); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-3); font-family: var(--ff-mono); font-size: var(--fs-xs); }
+
+  /* ---------- Consenso ai cookie statistici ---------- */
+  .consent {
+    position: fixed; z-index: 40; inset-inline: var(--s-3); bottom: calc(var(--s-3) + env(safe-area-inset-bottom)); margin-inline: auto; max-width: 38rem;
+    display: grid; gap: var(--s-3); padding: var(--s-4); background: var(--white); border: 1.5px solid var(--ink);
+    box-shadow: 0 18px 40px -12px rgb(18 18 17 / 0.45); font-size: var(--fs-sm); line-height: 1.5;
+  }
+  .consent h2 { font-size: var(--fs-lg); padding-right: 2.5rem; }
+  .consent-close { position: absolute; top: 0; right: 0; width: 2.75rem; height: 2.75rem; border: 0; background: none; font-size: 1.5rem; line-height: 1; }
+  .consent-actions { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-3); }
 
   /* ---------- Pagine di testo ---------- */
   .doc { padding-block: var(--s-6) var(--s-8); }

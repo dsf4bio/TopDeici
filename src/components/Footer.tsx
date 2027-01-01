@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getMacros } from "@/lib/catalog";
-import { SITE } from "@/lib/config";
+import { ANALYTICS_ID, SITE } from "@/lib/config";
+import { ConsensoButton } from "./Consenso";
 import { Logo } from "./Logo";
 
 export function Footer() {
@@ -38,6 +39,7 @@ export function Footer() {
               <li><Link href="/affiliazione">Link affiliati</Link></li>
               <li><Link href="/privacy">Privacy</Link></li>
               <li><Link href="/cookie">Cookie</Link></li>
+              {ANALYTICS_ID && <li><ConsensoButton /></li>}
               <li><Link href="/termini">Condizioni d&apos;uso</Link></li>
               <li><a href="https://fyndo.click/">FYNDO, offerte e sconti su Amazon</a></li>
             </ul>

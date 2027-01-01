@@ -13,6 +13,12 @@ export const SITE = {
   owner: "Fabio Dos Santos",
 };
 
+/**
+ * Google Analytics, solo sul sito pubblicato: in sviluppo e nelle anteprime non c'è nemmeno il banner.
+ * È la statistica contenuta nel tag GTM-542PZFMX, caricata da Consenso.tsx solo dopo il consenso.
+ */
+export const ANALYTICS_ID = process.env.VERCEL_ENV === "production" ? "G-YPD2FN3H5V" : null;
+
 export const RANKING = {
   /** Prezzo minimo per entrare in classifica, in euro. */
   minPrice: 25,

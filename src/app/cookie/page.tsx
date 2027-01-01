@@ -3,21 +3,41 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Cookie policy",
-  description: "Quali cookie usa TopDieci: nessun cookie di profilazione né di statistica.",
+  description: "Quali cookie usa TopDieci, a cosa servono, quanto durano e come cambiare la tua scelta.",
   path: "/cookie",
 });
 
 export default function CookiePage() {
   return (
-    <DocPage title="Cookie policy" path="/cookie" eyebrow="Cookie e tecnologie simili" updated="26 novembre 2026">
+    <DocPage title="Cookie policy" path="/cookie" eyebrow="Cookie e tecnologie simili" updated="1 gennaio 2027">
       <p>
-        TopDieci non installa cookie di profilazione, pubblicitari o di statistica e non carica strumenti di terze parti che li
-        utilizzano. Per questo non ti chiediamo un consenso all&apos;ingresso.
+        TopDieci usa pochi strumenti tecnici e, solo se accetti, i cookie statistici di Google Analytics. Nessun cookie pubblicitario
+        o di profilazione.
       </p>
-      <h2>Cosa può essere memorizzato sul tuo dispositivo</h2>
+      <h2>Strumenti tecnici</h2>
+      <p>Servono al funzionamento del sito e non richiedono il consenso.</p>
       <ul>
-        <li>Cookie o archivi tecnici strettamente necessari al funzionamento del sito e alla sua sicurezza, gestiti dall&apos;hosting.</li>
+        <li><code>consenso</code>: cookie che ricorda la tua scelta sulle statistiche. Dura sei mesi.</li>
+        <li>
+          <code>topdieci:preferiti</code>: i prodotti che salvi con il cuore. Restano nella memoria del tuo browser finché non li togli
+          e non vengono inviati a noi, a meno che tu non condivida la lista.
+        </li>
       </ul>
+      <h2>Cookie statistici</h2>
+      <p>
+        Sono di Google Analytics e si attivano solo se premi &ldquo;Accetta&rdquo;. Ci dicono quante persone visitano il sito e quali
+        pagine sono utili. Non inviamo a Google il testo delle ricerche e non usiamo le funzioni pubblicitarie.
+      </p>
+      <ul>
+        <li><code>_ga</code>: distingue un visitatore dall&apos;altro con un codice casuale. Dura sei mesi dall&apos;ultima visita.</li>
+        <li><code>_ga_</code> seguito da un codice: tiene insieme le pagine di una stessa visita. Dura sei mesi dall&apos;ultima visita.</li>
+      </ul>
+      <p>Google spiega come tratta i dati nella sua <a href="https://policies.google.com/privacy" rel="noopener">informativa</a>.</p>
+      <h2>Come cambiare idea</h2>
+      <p>
+        Premi &ldquo;Preferenze cookie&rdquo; in fondo a ogni pagina. Se passi a &ldquo;Rifiuta&rdquo;, cancelliamo i cookie statistici dal
+        tuo browser. Se rifiuti o chiudi il riquadro con la X, non te lo chiediamo di nuovo per sei mesi.
+      </p>
       <h2>Statistiche sui clic</h2>
       <p>
         Misuriamo quante volte vengono premuti i pulsanti verso Amazon con una richiesta anonima al nostro server, senza cookie e
@@ -32,8 +52,6 @@ export default function CookiePage() {
         Le foto dei prodotti arrivano dai server di immagini di Amazon: sono semplici immagini, senza cookie né sistemi di
         tracciamento.
       </p>
-      <h2>Se in futuro aggiungeremo altri strumenti</h2>
-      <p>Prima di usare cookie non tecnici aggiorneremo questa pagina e ti chiederemo il consenso, come previsto dalle Linee guida del Garante del 10 giugno 2021.</p>
     </DocPage>
   );
 }

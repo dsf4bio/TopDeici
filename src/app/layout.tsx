@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo, JetBrains_Mono } from "next/font/google";
+import { Consenso } from "@/components/Consenso";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
-import { SITE } from "@/lib/config";
+import { ANALYTICS_ID, SITE } from "@/lib/config";
 import { websiteJsonLd } from "@/lib/seo";
 import "./globals.css";
 
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main id="contenuto">{children}</main>
         <Footer />
+        {ANALYTICS_ID && <Consenso analyticsId={ANALYTICS_ID} />}
         <JsonLd data={websiteJsonLd()} />
       </body>
     </html>

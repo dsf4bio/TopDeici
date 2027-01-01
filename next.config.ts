@@ -12,12 +12,13 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
       // Next.js inserisce script inline per l'idratazione.
-      "script-src 'self' 'unsafe-inline'",
+      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com",
       "style-src 'self' 'unsafe-inline'",
       // Le immagini prodotto arrivano dai server Amazon, come previsto dalle regole del programma.
-      "img-src 'self' data: https://m.media-amazon.com https://images-eu.ssl-images-amazon.com",
+      "img-src 'self' data: https://m.media-amazon.com https://images-eu.ssl-images-amazon.com https://www.googletagmanager.com https://*.google-analytics.com",
       "font-src 'self'",
-      "connect-src 'self'",
+      // Google Analytics: parte solo dopo il consenso (src/components/Consenso.tsx).
+      "connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com",
       "frame-ancestors 'none'",
       "base-uri 'self'",
       "form-action 'self'",

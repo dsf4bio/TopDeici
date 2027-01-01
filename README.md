@@ -135,7 +135,9 @@ e l'interfaccia può nasconderli modificando `ProductCard.tsx` e `ComparisonTabl
   per vedere in Associates Central quali aree vendono di più.
 - Ogni clic su "Vedi su Amazon" invia a `/api/clic` un evento anonimo (ASIN, categoria, posizione, punto della pagina:
   scheda, tabella o analisi). Gli eventi sono nei log di Vercel e, se imposti `CLICK_WEBHOOK_URL`, vengono inoltrati
-  dove vuoi (un foglio, un database, uno strumento di analytics). Nessun cookie: niente banner di consenso.
+  dove vuoi (un foglio, un database, uno strumento di analytics). Nessun cookie.
+- Google Analytics (`ANALYTICS_ID` in `src/lib/config.ts`) parte solo sul sito pubblicato e solo dopo il consenso
+  (`src/components/Consenso.tsx`). Nella pagina `/cerca` resta spento: il testo cercato non va a Google.
 
 ## Prima della pubblicazione
 
