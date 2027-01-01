@@ -9,13 +9,13 @@
     "price": {
       "value": 178.54,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Identificatore unico: questo prodotto è elencato sotto ASIN B0HDYMQYBK per una facile consultazione e riordinazione.",
@@ -35,7 +35,7 @@
       },
       {
         "value": 178.54,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -49,13 +49,13 @@
     "price": {
       "value": 113.45,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "【Radio 3 in 1 con quadrante analogico: bagliore è una sveglia, luce notturna e radio FM, tutto in uno. Colore della luce notturna personalizzabile, luminosità, suono dell'allarme, livello del volume. Glow dispone anche di un dimmer a quadrante variabile che consente di impostarlo come luminoso o debole come si desidera facilmente",
@@ -75,7 +75,7 @@
       },
       {
         "value": 113.45,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -89,8 +89,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 3956,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 3976,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Luce ad accendimento graduale con 5 livelli di luce: dalla luce dolce del mattino alla luce naturale del giorno.",
@@ -98,7 +98,23 @@
       "Display con regolazione automatica della luminosità e innovativi tasti touch",
       "Le 10 impostazioni di luminosità differenti ti consentono di utilizzarla come lampada per il comodino",
       "Funzione Smart Snooze: premete la luce al risveglio e la suoneria risuona in 9 minuti."
-    ]
+    ],
+    "price": {
+      "value": 178.17,
+      "currency": "EUR",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 178.17,
+        "at": "2027-01-01T22:15:29.031Z"
+      }
+    ],
+    "listPrice": {
+      "value": 209.99,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
+    }
   },
   {
     "asin": "B0CP6SJDB3",
@@ -110,13 +126,13 @@
     "price": {
       "value": 51.56,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "2"
@@ -132,7 +148,7 @@
       },
       {
         "value": 51.56,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -146,14 +162,14 @@
     "price": {
       "value": 38.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 210,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 213,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Svegliati in Modo Naturale: Prova una simulazione dell'alba delicata e graduale che imita il sorgere del sole, passando dall'oscurità a una luce morbida e calda, accompagnata da rilassanti suoni della natura. L'intero processo di risveglio può durare fino a 60 minuti, offrendo un'alternativa rinfrescante alle sveglie fastidiose.",
@@ -173,7 +189,7 @@
       },
       {
         "value": 38.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -187,14 +203,14 @@
     "price": {
       "value": 43.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 3048,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 3063,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Protezione post-vendita senza preoccupazioni: in caso di problemi, non esitate a contattare il nostro team post-vendita, vi forniremo soluzioni adeguate e servizi di assistenza",
@@ -214,12 +230,12 @@
       },
       {
         "value": 43.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ],
     "listPrice": {
       "value": 49.99,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     }
   },
   {
@@ -232,14 +248,14 @@
     "price": {
       "value": 200.82,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 17842,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 17981,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "delicatamente pulsazione luce garantisce rilassamento e facilita il sonno",
@@ -259,12 +275,12 @@
       },
       {
         "value": 200.82,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ],
     "listPrice": {
       "value": 217.9,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     }
   },
   {
@@ -277,14 +293,14 @@
     "price": {
       "value": 97.66,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 941,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 952,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Ottima sveglia con luce diurna: luce graduale a 5 livelli da dolce mattina a luce naturale",
@@ -304,12 +320,12 @@
       },
       {
         "value": 97.66,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ],
     "listPrice": {
       "value": 149.99,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     }
   },
   {
@@ -322,14 +338,14 @@
     "price": {
       "value": 94.39,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 13832,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 13975,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Simulatore di alba e tramonto: Bodyclock Rise 100 ti aiuta ad abbandonarti al sonno utilizzando le tonalità rilassanti di un tramonto naturale e a svegliarti dolcemente grazie a una luce che aumenta gradualmente di intensità",
@@ -347,12 +363,12 @@
       },
       {
         "value": 94.39,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ],
     "listPrice": {
       "value": 115,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     }
   },
   {
@@ -365,14 +381,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 2309,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 2325,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Simulazione dell'alba e luce dinamica: la sveglia con simulazione dell'alba offre un'esperienza di risveglio naturale e piacevole, con 9 opzioni di colori dinamici e 20 livelli di luminosità regolabili per adattarsi alle tue preferenze"
@@ -388,7 +404,7 @@
       },
       {
         "value": 39.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -402,14 +418,14 @@
     "price": {
       "value": 42.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 937,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 948,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "[Sveglia dolce all'alba]:Inizia la giornata in modo naturale e rigenerante con la nostra innovativa funzione di simulazione dell'alba. Questa sveglia luminosa si illumina gradualmente per un massimo di 60 minuti, accompagnata da rilassanti suoni naturali, permettendoti di svegliarti dolcemente. Premi leggermente il pulsante della manopola per attivare la funzione snooze di 9 minuti.",
@@ -429,7 +445,7 @@
       },
       {
         "value": 42.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -443,14 +459,14 @@
     "price": {
       "value": 42.89,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1740,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 1752,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Macchina del rumore per dormire, sonno profondo: dopo aver attivato modalità Sleep Companion, tramonto simulato viene gradualmente attenuato dalla luminosità iniziale fino a spegnersi completamente (durata regolabile da 10-480 minuti) . Allo stesso tempo, è possibile attivare rumore bianco/i suoni della natura (30 suoni), con volume che diminuisce in sincronia con l'intensità della luce, per creare un ambiente sonno coinvolgente che conduce corpo in modo naturale al sonno profondo.",
@@ -470,12 +486,12 @@
       },
       {
         "value": 42.89,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ],
     "listPrice": {
       "value": 43.99,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     }
   },
   {
@@ -488,14 +504,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 1715,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 1727,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "【Simulazione alba/tramonto】Questa sveglia è progettata per tutti, soprattutto per chi ha il sonno pesante e i bambini. La luce di simulazione dell'alba si accenderà gradualmente dal 10% di luminosità al 100% prima dell'orario di impostazione della sveglia con una scelta di orari di alba da 10 a 60 minuti. Svegliati in modo naturale. Durante il sonno, la luce della sveglia si attenua gradualmente dal 100% allo 0% (10-120-180-480 minuti)",
@@ -515,7 +531,7 @@
       },
       {
         "value": 35.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -529,14 +545,14 @@
     "price": {
       "value": 169.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1486,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 1497,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "CREA ABITUDINI DI SONNO SANE, SENZA SCHERMI : La sveglia con simulazione dell’alba Hatch Restore 3 è una sveglia naturale progettata per aiutarti a creare routine di sonno migliori. Rilassati senza schermi grazie alle routine di tramonto e svegliati riposato con un delicato allarme alba. Questa luce sveglia supporta il tuo ritmo circadiano e trasforma la camera da letto in uno spazio rilassante, sostituendo le sveglie brusche.",
@@ -556,7 +572,7 @@
       },
       {
         "value": 169.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   }

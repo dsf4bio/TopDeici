@@ -9,14 +9,14 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
       "salesRank": 6,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Streaming 4K all'avanguardia: arricchisci il tuo intrattenimento e goditi migliori prestazioni di streaming con l'ultima generazione del nostro dispositivo Fire TV 4K più venduto.",
@@ -36,7 +36,7 @@
       },
       {
         "value": 84.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -51,7 +51,7 @@
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 3,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Potenzia la tua TV in un batter d’occhio: Fire TV Stick HD è il nostro dispositivo per lo streaming in HD più veloce di sempre, con una navigazione semplificata che ti porta direttamente ai tuoi film, serie TV e TV in diretta. Porta il tuo intrattenimento sempre con te grazie al nuovo design ultra-portatile. E guarda i contenuti prendere vita con immagini nitide in Full HD e supporto Wi-Fi 6.",
@@ -69,16 +69,16 @@
     "model": "3840R",
     "image": "https://m.media-amazon.com/images/I/41e-agPzh7L._SL500_.jpg",
     "price": {
-      "value": 54.41,
+      "value": 55.1,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 35798,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 35791,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Streaming HD semplificato: con la piattaforma di streaming TV numero 1 in America, esplorare app popolari, oltre a tonnellate di film, spettacoli e TV in diretta gratuiti è tanto semplice quanto divertente. *In base alle ore di streaming — Hypothesis Group",
@@ -97,8 +97,8 @@
         "at": "2026-12-31T21:52:13.529Z"
       },
       {
-        "value": 54.41,
-        "at": "2027-01-01T12:48:02.189Z"
+        "value": 55.1,
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -111,7 +111,7 @@
     "price": {
       "value": 97.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "rating": {
@@ -152,15 +152,15 @@
       },
       {
         "value": 97.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ],
     "model": "LEAP-NOVA X",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 1693,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 1695,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     }
   },
   {
@@ -173,8 +173,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 851397,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 852098,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Non compatibile con bbc iplayer, voce telecomando modello",
@@ -188,14 +188,14 @@
         "at": "2026-12-30T22:05:06.686Z"
       },
       {
-        "value": 146.06,
-        "at": "2027-01-01T12:48:02.189Z"
+        "value": 128.24,
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ],
     "price": {
-      "value": 146.06,
+      "value": 128.24,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     }
   },
@@ -208,7 +208,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "rating": {
@@ -248,7 +248,7 @@
       },
       {
         "value": 229.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -258,12 +258,6 @@
     "title": "Xiaomi Mi TV Box S 3rd Gen, 2GB RAM + 32GB ROM, Wi-FI 6, Streaming 4K Ultra HD, Bluetooth, Soporta Google TV, Nero",
     "brand": "Xiaomi",
     "image": "https://m.media-amazon.com/images/I/31PzY6-nmAL._SL500_.jpg",
-    "price": {
-      "value": 109.9,
-      "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 678,
@@ -306,8 +300,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 6624,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 6634,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     }
   },
   {
@@ -319,7 +313,7 @@
     "price": {
       "value": 109.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "rating": {
@@ -361,7 +355,7 @@
       },
       {
         "value": 109.9,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -374,7 +368,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "rating": {
@@ -397,7 +391,7 @@
       },
       {
         "value": 99.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -411,14 +405,14 @@
     "price": {
       "value": 69.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1590,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 1593,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "Czterordzeniowy chip 12nm ze skokiem wydajności.",
@@ -438,7 +432,7 @@
       },
       {
         "value": 69.9,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -451,7 +445,7 @@
     "price": {
       "value": 73.94,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "rating": {
@@ -478,19 +472,19 @@
       },
       {
         "value": 73.94,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ],
     "listPrice": {
       "value": 79.9,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "model": "152 Go Cast",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 5844,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 5846,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     }
   },
   {
@@ -503,14 +497,14 @@
     "price": {
       "value": 53.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 10474,
-      "checkedAt": "2027-01-01T12:48:02.189Z"
+      "salesRank": 10466,
+      "checkedAt": "2027-01-01T22:15:29.031Z"
     },
     "features": [
       "【Android 14 e 64-bit Quad-Core】I giocatori occasionali possono utilizzare questo stick TV per giochi Android compatibili su uno schermo HDMI. Combina Android 14 a un processore RK3518 Quad-Core 64-bit Cortex-A53 e a una GPU Mali-450 MP2. Gli aggiornamenti OTA vengono effettuati online quando disponibili.",
@@ -530,7 +524,7 @@
       },
       {
         "value": 53.99,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
@@ -543,7 +537,7 @@
     "price": {
       "value": 219,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "checkedAt": "2027-01-01T22:15:29.031Z",
       "source": "api"
     },
     "rating": {
@@ -570,7 +564,7 @@
       },
       {
         "value": 219,
-        "at": "2027-01-01T12:48:02.189Z"
+        "at": "2027-01-01T22:15:29.031Z"
       }
     ]
   },
