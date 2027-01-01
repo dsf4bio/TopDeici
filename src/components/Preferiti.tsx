@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { ProductPhoto } from "./ProductPhoto";
 import { useEffect, useState } from "react";
 import { AffiliateLink } from "./AffiliateLink";
 import { ShareMenu } from "./Condividi";
@@ -107,7 +108,7 @@ function Items({ list }: { list: WishItem[] }) {
     <ul className="wishlist">
       {list.map((i) => (
         <li key={i.asin}>
-          {i.image ? <img src={i.image} alt="" width={96} height={96} loading="lazy" referrerPolicy="no-referrer" /> : <span />}
+          {i.image ? <span className="photo-box"><ProductPhoto src={i.image} size={96} /></span> : <span />}
           <div>
             <p className="pcard-brand">{i.brand}</p>
             <p className="wishlist-title">{i.title}</p>

@@ -3,6 +3,7 @@ import { hasRealBrand } from "@/lib/seo";
 import { AffiliateLink } from "./AffiliateLink";
 import { BlurbMore, OpenDetails, ProductDialog } from "./MoreInfo";
 import { WishButton } from "./Preferiti";
+import { ProductPhoto } from "./ProductPhoto";
 
 export function Stars({ value, label }: { value: number; label: string }) {
   return (
@@ -53,7 +54,7 @@ export function ProductCard({
   // Foto servita da Amazon (non va ottimizzata né copiata sui nostri server): ingrandita su fondo bianco.
   const image = (size: number, eager: boolean) =>
     p.image ? (
-      <img className="photo" src={p.image} alt={p.title} width={size} height={size} loading={eager ? "eager" : "lazy"} decoding="async" referrerPolicy="no-referrer" />
+      <ProductPhoto src={p.image} alt={p.title} size={size} eager={eager} />
     ) : (
       <span className="noimg">Foto su Amazon.it</span>
     );

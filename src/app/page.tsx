@@ -1,3 +1,4 @@
+import { ProductPhoto } from "@/components/ProductPhoto";
 import Link from "next/link";
 import { SearchForm } from "@/components/SearchForm";
 import { categoryPath, coverOf, getCategoriesOf, getFeaturedCategories, getMacros, getRanking } from "@/lib/catalog";
@@ -48,7 +49,7 @@ export default function HomePage() {
                     <span className="feature-thumbs" aria-hidden="true">
                       {top.length
                         ? top.map((p) =>
-                            p.image ? <img key={p.asin} src={p.image} alt="" loading="lazy" referrerPolicy="no-referrer" /> : null,
+                            p.image ? <span key={p.asin} className="photo-box"><ProductPhoto src={p.image} size={96} /></span> : null,
                           )
                         : <span className="feature-empty">10</span>}
                     </span>

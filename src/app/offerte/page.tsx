@@ -1,3 +1,4 @@
+import { ProductPhoto } from "@/components/ProductPhoto";
 import Link from "next/link";
 import { AffiliateLink } from "@/components/AffiliateLink";
 import { Breadcrumb } from "@/components/Breadcrumb";
@@ -45,7 +46,7 @@ export default function DealsPage() {
                 const href = productUrl(product, category.macro);
                 return (
                   <li key={product.asin} className="deal-row">
-                    {product.image && <img src={product.image} alt="" width={96} height={96} loading="lazy" referrerPolicy="no-referrer" />}
+                    {product.image && <span className="photo-box"><ProductPhoto src={product.image} size={96} /></span>}
                     <div>
                       <p className="pcard-brand"><Link href={categoryPath(category)}>{category.name}</Link> · n. {product.position} in classifica</p>
                       <h2 className="deal-title">{product.title}</h2>

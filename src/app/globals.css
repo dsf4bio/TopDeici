@@ -290,7 +290,7 @@
   }
   .feature-tile:hover { border-color: var(--ink); transform: translate(-3px, -3px); box-shadow: 4px 4px 0 var(--ink); color: inherit; }
   .feature-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-2); height: 6.5rem; background: #fff; align-items: center; }
-  .feature-thumbs img { width: 100%; height: 6rem; object-fit: contain; }
+  .feature-thumbs .photo-box { max-width: 6.5rem; margin-inline: auto; }
   .feature-empty { grid-column: 1 / -1; display: grid; place-items: center; height: 100%; font-family: var(--ff-display); font-weight: 900; font-size: 3.5rem; color: var(--rule-strong); }
   .feature-cover { width: 100%; height: auto; aspect-ratio: 16 / 10; display: block; transition: transform var(--t-med) var(--ease); }
   .feature-tile { overflow: hidden; }
@@ -390,8 +390,6 @@
   }
   .pcard-media { display: grid; place-items: center; padding: var(--s-4); height: 15rem; background: #fff; border-bottom: 1px solid var(--rule); }
   @media (min-width: 46rem) { .pcard-media { border-bottom: 0; border-right: 1px solid var(--rule); height: auto; min-height: 13rem; } }
-  .pcard-media img { max-height: 100%; width: auto; object-fit: contain; transition: transform var(--t-med) var(--ease); }
-  .pcard:hover .pcard-media img { transform: scale(1.04); }
   .pcard-media .noimg { font-family: var(--ff-mono); font-size: var(--fs-xs); color: var(--steel-2); }
   .pcard-body { padding: var(--s-5); display: grid; gap: var(--s-4); }
   .pcard-brand { font-family: var(--ff-mono); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 0.1em; color: var(--steel); }
@@ -592,9 +590,8 @@
 @layer components {
   .deal-list { list-style: none; padding: 0; display: grid; gap: var(--s-3); }
   .deal-row { display: grid; grid-template-columns: 96px 1fr auto; gap: var(--s-4); align-items: center; padding: var(--s-4); border: 1px solid var(--rule); background: var(--white); }
-  .deal-row img { object-fit: contain; width: 96px; height: 96px; }
   .deal-title { font-size: var(--fs-md, 1rem); line-height: 1.35; margin: 0.2rem 0 0.4rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  @media (max-width: 40rem) { .deal-row { grid-template-columns: 72px 1fr; } .deal-row img { width: 72px; height: 72px; } .deal-row .btn { grid-column: 1 / -1; } }
+  @media (max-width: 40rem) { .deal-row { grid-template-columns: 72px 1fr; } .deal-row .btn { grid-column: 1 / -1; } }
   .empty-deals { padding: var(--s-6, 2rem); border: 1px dashed var(--rule-strong); display: grid; gap: var(--s-2); max-width: 40rem; }
 }
 @layer components { .nav-deals { font-weight: 600; color: var(--signal-ink); text-decoration: none; } }
@@ -640,7 +637,6 @@
   }
   .wishlist { list-style: none; padding: 0; display: grid; gap: var(--s-4); }
   .wishlist li { display: grid; grid-template-columns: 6rem 1fr; gap: var(--s-4); align-items: center; background: var(--white); border: 1px solid var(--rule-strong); padding: var(--s-4); }
-  .wishlist img { width: 6rem; height: 6rem; object-fit: contain; background: #fff; }
   .wishlist-title { font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .wishlist-cat { font-size: var(--fs-sm); margin-top: var(--s-1); }
   .wishlist-actions { grid-column: 1 / -1; display: flex; gap: var(--s-3); align-items: center; justify-content: flex-end; }
@@ -674,15 +670,10 @@
   }
   .pcard-media:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
 
-  /* Foto a tutto riquadro su fondo bianco: ingrandita, i bordi sfumano nel bianco. */
-  .photo {
-    position: relative; width: 100%; height: 100%; object-fit: contain; transform: scale(1.16);
-    -webkit-mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
-    mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
-    -webkit-mask-size: 118% 118%; mask-size: 118% 118%; -webkit-mask-position: center; mask-position: center; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
-    transition: transform var(--t-med) var(--ease);
-  }
-  .pcard:hover .pcard-media .photo { transform: scale(1.21); }
+  /* Foto in un riquadro quadrato: ProductPhoto porta ogni prodotto alla stessa misura, intero, senza mai superare il bordo. */
+  .photo { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; }
+  .photo-box { display: block; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; background: #fff; }
+
   .pcard-media .noimg { font-family: var(--ff-mono); font-size: var(--fs-xs); color: var(--steel-2); text-align: center; }
 
   .pcard-rank {
@@ -790,7 +781,7 @@
   }
   .pdialog-close:focus-visible { outline: 2px solid var(--signal); }
   .pdialog-media { position: relative; align-self: stretch; display: flex; align-items: center; justify-content: center; min-height: 21rem; padding: 0; overflow: hidden; background: #fff; isolation: isolate; }
-  .pdialog-media .photo { max-height: 26rem; }
+  .pdialog-media .photo { width: min(100%, 26rem); }
   .pdialog-text { display: grid; gap: 0.85rem; align-content: start; padding: 1.75rem 1.75rem 1.5rem; border-left: 1px solid var(--rule); background: #fff; }
   .pcard .pdialog-title { margin-right: 2.25rem; font-size: 1.3rem; line-height: 1.25; height: auto; display: block; -webkit-line-clamp: unset; overflow: visible; }
   .pdialog-fulltitle { font-size: var(--fs-xs); color: var(--steel); line-height: 1.45; }
@@ -811,7 +802,8 @@
     .pdialog { margin: auto 0 0; width: 100vw; max-width: 100vw; max-height: 92dvh; border-radius: 18px 18px 0 0; }
     .pdialog[open] { animation: pdialog-up 0.26s var(--ease); }
     .pdialog-inner { grid-template-columns: minmax(0, 1fr); }
-    .pdialog-media { position: relative; aspect-ratio: auto; height: 15rem; padding: 0; border-bottom: 1px solid var(--rule); }
+    .pdialog-media { position: relative; aspect-ratio: auto; height: auto; min-height: 0; padding: 0; border-bottom: 1px solid var(--rule); }
+    .pdialog-media .photo { width: min(100%, 17rem); }
     .pdialog-text { padding: 1.1rem 1.1rem 0; border-left: 0; }
     .pdialog-buy { margin-inline: -1.1rem; padding: 0.8rem 1.1rem 1rem; box-shadow: 0 -8px 12px -8px rgb(18 18 17 / 0.15); }
   }
