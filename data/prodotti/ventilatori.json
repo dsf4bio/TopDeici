@@ -9,13 +9,13 @@
     "price": {
       "value": 65.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Importato"
@@ -28,6 +28,10 @@
       {
         "value": 65.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 65.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -39,7 +43,7 @@
     "price": {
       "value": 52.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -61,6 +65,10 @@
       {
         "value": 52.5,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 52.5,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -73,13 +81,13 @@
     "price": {
       "value": 30.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Materiale cristallo: i tiri del ventilatore sono realizzati con sfera di cristallo di alta qualità incrinata di ghiaccio, non plastica o acrilico.",
@@ -96,6 +104,10 @@
       {
         "value": 30.37,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 30.37,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -107,7 +119,7 @@
     "price": {
       "value": 142.62,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -145,14 +157,18 @@
       {
         "value": 142.62,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 142.62,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "model": "DR-HPF002 Silver",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 62939,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 72940,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -165,13 +181,13 @@
     "price": {
       "value": 278.7,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Installazione Plug and Play: il ventilatore da soffitto per esterni viene fornito con un cavo di alimentazione da 3 m (pronto per il collegamento) per una facile configurazione e non richiede cablaggio. Tutti gli accessori di montaggio e le istruzioni chiare sono inclusi per un'installazione rapida e senza problemi.",
@@ -188,6 +204,10 @@
       {
         "value": 278.7,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 278.7,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -197,9 +217,9 @@
     "title": "SWEETFULL Mini ventilatore da tavolo USB, 3 velocità, regolabile a 360°",
     "brand": "SWEETFULL",
     "price": {
-      "value": 33.49,
+      "value": 31.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -224,6 +244,10 @@
       {
         "value": 33.49,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 31.17,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -234,17 +258,11 @@
     "brand": "Senelux",
     "model": "SN2003",
     "image": "https://m.media-amazon.com/images/I/51uJ8tJDx-L._SL500_.jpg",
-    "price": {
-      "value": 44.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 9412,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 6451,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Tre impostazioni di velocità: con questo ventilatore da pavimento in metallo è possibile scegliere tra impostazioni di bassa, media o alta potenza. Così puoi impostare la temperatura perfetta: sia a casa che in palestra, questo ventilatore è ideale per qualsiasi ambiente.",
@@ -272,7 +290,7 @@
     "price": {
       "value": 30.21,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -297,6 +315,10 @@
       {
         "value": 30.21,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 30.21,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -306,9 +328,9 @@
     "title": "Craftsman V20 Ventilatore personale senza fili, compatto e pieghevole, solo strumento nudo (CMCE010B)",
     "brand": "Craftsman",
     "price": {
-      "value": 59.21,
+      "value": 59.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -333,13 +355,17 @@
       {
         "value": 59.21,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.22,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "model": "CMCE010B",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -352,14 +378,14 @@
     "price": {
       "value": 29.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 15198,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 15802,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Leggero e trasportabile: la dimensione di 17,8 cm lo rende adatto per l'uso in spazi ridotti, su scrivanie, comodini e piani di lavoro in camera da letto, soggiorno o cucina.",
@@ -376,11 +402,15 @@
       {
         "value": 29.9,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 29.9,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 34.9,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -393,14 +423,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 42509,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 44556,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "🔄【Funzione di oscillazione automatica】Questa ventola da tavolo è dotata di oscillazione automatica a 120° (attivabile tramite il tasto S) e di inclinazione manuale regolabile a 90°. Garantisce un’ottimale circolazione dell’aria in tutta la stanza e previene dolori al collo e mal di testa causati dal flusso d’aria diretto prolungato.",
@@ -417,11 +447,15 @@
       {
         "value": 27.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 27.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 29.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -431,17 +465,11 @@
     "brand": "Cecotec",
     "model": "05993",
     "image": "https://m.media-amazon.com/images/I/314Ht66V7nL._SL500_.jpg",
-    "price": {
-      "value": 55.9,
-      "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 10083,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 8329,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Il ventilatore a soffitto è stato progettato per formare un apparecchio misto che garantisce un'illuminazione elegante senza diminuire l'efficienza nella distribuzione dell'aria. Le pale sono retrattili, in modo da poterle nascondere quando lo si desidera, a differenza di altri ventole.",
@@ -475,14 +503,14 @@
     "price": {
       "value": 52.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 18258,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 12709,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Design moderno con pale retrattili: ventilatore a soffitto bianco con pale pieghevoli che aggiungono un tocco contemporaneo a soggiorni e camere da letto",
@@ -499,6 +527,10 @@
       {
         "value": 52.9,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 52.9,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -512,14 +544,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 551,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 595,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Design rivoluzionario: si trasforma da elegante lampada a ventilatore in pochi secondi. Le sue pale si nascondono per offrire una luce LED minimalista, o si dispiegano per una brezza fresca. La soluzione 2 in 1 perfetta per modernizzare il tuo soggiorno o la tua camera da letto.Il design compatto lo rende ideale per stanze con spazio limitato. Goditi bellezza e praticità in un lampadario ventilatore.",
@@ -536,11 +568,15 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 64.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -551,16 +587,16 @@
     "model": "DC1663-EU",
     "image": "https://m.media-amazon.com/images/I/31AsPVbseDL._SL500_.jpg",
     "price": {
-      "value": 50.63,
+      "value": 50.64,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 45112,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 51445,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "RINFRESCA L’INTERO AMBIENTE: scegli tra le 3 velocità per rinfrescare il soggiorno, la camera da letto, l’ufficio o la cucina. Premendo un pulsante puoi attivare l’oscillazione a 60° per far circolare l’aria in tutta la stanza",
@@ -577,6 +613,10 @@
       {
         "value": 50.63,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 50.64,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -590,14 +630,14 @@
     "price": {
       "value": 33.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 255049,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 259675,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Potente motore da 45 watt per un flusso d'aria rinfrescante",
@@ -614,6 +654,10 @@
       {
         "value": 33.9,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 33.9,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -627,14 +671,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 61435,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 37894,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Potente ventilatore da tavolo: questo mini ventilatore da 20 cm di diametro con pinza presenta un potente motore da 15W e una clip ad alta resistenza che ne consente il montaggio su qualsiasi superficie, rendendolo ideale per letti, tavoli, scrivanie e scaffali.",
@@ -651,6 +695,10 @@
       {
         "value": 32.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 32.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -664,14 +712,14 @@
     "price": {
       "value": 54.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 41251,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 55768,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "RAFFRESCA GLI AMBIENTI CON POTENZA EFFICIENTE DA 50W: Il ventilatore da parete Duronic FN42 è dotato di un motore da 50W progettato per offrire una potente circolazione dell’aria e un funzionamento affidabile anche durante utilizzi prolungati, riducendo il rischio di surriscaldamento.",
@@ -688,6 +736,10 @@
       {
         "value": 54.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 54.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },

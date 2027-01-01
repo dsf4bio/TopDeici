@@ -9,14 +9,14 @@
     "price": {
       "value": 27.07,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 18,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 19,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Lampada da Scrivania LED a Doppia Testa con Fascio Luminoso da 120° e Ampia Copertura】Migliora la tua postazione con questa lampada da scrivania LED a doppia testa, ideale come lampada ufficio, lampada per computer e luce da tavolo per smart working. Grazie all'estensione massima di 47 cm e all'angolo di illuminazione ultra ampio di 120°, i 120 LED ad alta efficienza diffondono una luce uniforme su una superficie fino a 180 × 150 cm. Perfetta come lampada studio, lampada da lettura o lampada da tavolo LED per casa e ufficio. Rispetto alle tradizionali lampadine a incandescenza, questa luce LED da scrivania consuma fino all'85% in meno di energia, offrendo elevata luminosità e lunga durata",
@@ -33,11 +33,15 @@
       {
         "value": 27.07,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 27.07,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 29.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -50,13 +54,13 @@
     "price": {
       "value": 194.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Alte prestazioni: la nostra lampada per unghie Unipy curva al chiaro di luna utilizza lampade a LED ad alte prestazioni per un'illuminazione eccezionale. Ideale per professionisti delle unghie e appassionati di unghie domestiche, offre una lunga durata e un basso consumo energetico. Il design curvo fornisce una distribuzione uniforme della luce, riducendo le ombre per risultati impeccabili ogni volta",
@@ -73,6 +77,10 @@
       {
         "value": 194.98,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 194.98,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -84,7 +92,7 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -120,6 +128,10 @@
       {
         "value": 34.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 34.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -133,13 +145,13 @@
     "price": {
       "value": 56.96,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Design a doppia testa e telecomando: design a doppia testa della lampada rotante, regolabile da diverse angolazioni. Questa lampada per monitor è dotata di un telecomando wireless per un uso più conveniente. Si adatta perfettamente a schermi singoli o doppi, offrendo un ambiente luminoso ideale per il lavoro, lo studio, il disegno, ecc",
@@ -156,6 +168,10 @@
       {
         "value": 56.96,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 56.96,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -167,7 +183,7 @@
     "price": {
       "value": 58.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -205,14 +221,18 @@
       {
         "value": 58.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 58.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "model": "HD20203",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 6452,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 7538,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -223,7 +243,7 @@
     "price": {
       "value": 37.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -261,6 +281,10 @@
       {
         "value": 37.39,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 37.39,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -272,7 +296,7 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -308,14 +332,18 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "model": "3907",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 2615,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 3784,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -327,7 +355,7 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -362,6 +390,10 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -373,7 +405,7 @@
     "price": {
       "value": 51.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -409,6 +441,10 @@
       {
         "value": 51.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 51.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -422,14 +458,14 @@
     "price": {
       "value": 25.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 106,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 120,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Risparmio di nervi, protezione degli occhi: la lampada da scrivania a LED non produce sfarfallio. È quindi adatto per la lettura a lungo termine e per il tudio. La lampada non fa ombra e illumina la mano migliore, vitando la stanchezza oculare e la luce lampeggiante e la radiazione. È confortevole per gli occhi, e l'intensità della luce può variare a seconda del vostro sguardo, della vostra vista e dell'ambiente",
@@ -446,11 +482,15 @@
       {
         "value": 25.79,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 25.79,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 27.69,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -463,14 +503,14 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 10218,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 11913,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Blivuself Lampada Da Tavolo Tiffany Dimensioni: Lampadario In Vetro Colorato Dimensioni Paralume: Larghezza 30 Cm, Altezza Totale 48 Cm (19 in), Larghezza Base 16,6 Cm (6.5 in), Spina Nera E Cavo, Con Interruttore A Pressione Sul Cavo, Lunghezza Cavo 145 Cm (57in), Sorgente Di Luce: E26x1, (Lampadina Led Inclusa) Ac110v L'Olio Minerale Che Abbiamo Aggiunto Alla Lampada Può Essere Pulito Con Un Panno Asciutto. Questa Bella Lampada Di Stile Mid Century Si Adatta Perfetto Per Una Mensola Della Camera Da Letto. Lampara De Mesa De Noche",
@@ -487,6 +527,10 @@
       {
         "value": 119.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 119.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -500,14 +544,14 @@
     "price": {
       "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 11359,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 11519,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Stile artistico： La copertina di un libro d'arte in rilievo vintage è un drago volante con un tocco irregolare. La lampada libro emana un'aura mitologica/fantastica. Questa lampada estetica è un regalo drago per gli uomini",
@@ -524,6 +568,10 @@
       {
         "value": 32.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 32.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -537,14 +585,14 @@
     "price": {
       "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 305,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 283,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Personalizza la tua luce】: Con 3 modalità a 5 colori, i livelli di luminosità, il timer e la funzione di memoria, la lampada da tavolo a LED può essere utilizzata per adattarsi in modo ottimale alle tue esigenze.",
@@ -561,11 +609,15 @@
       {
         "value": 33.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 33.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 37.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -578,14 +630,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 87,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 92,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Crea un ambiente di lavoro confortevole iniziando con una lampada da scrivania: La lampada da scrivania a LED SKYLEO non solo offre un'illuminazione brillante fino a 1300 lumen (112 sfere della lampada), ma fornisce anche varie temperature di colore e opzioni di colore per mantenere vivace il tuo spazio di lavoro",
@@ -602,11 +654,15 @@
       {
         "value": 29.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -619,14 +675,14 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 276,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 206,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Telecomando e touch: il telecomando ti permette di regolare la luminosità e la temperatura del colore con precisione a distanza senza doverti alzare, mentre il pulsante touch sulla testa della lampada la accende e alterna le modalità di temperatura del colore con un solo tocco, e la spegne con una pressione prolungata.",
@@ -643,6 +699,10 @@
       {
         "value": 37.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 37.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -656,14 +716,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 87,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 92,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Design minimalista: La base ultrasottile della lampada da tavolo e robusta, stabile e libera piu spazio di lavoro, potendo essere incastrata direttamente in vari scenari.Posando una pianta sulla base, ottieni uno spazio pratico ed estetico",
@@ -680,6 +740,10 @@
       {
         "value": 39.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -692,14 +756,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1593,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1890,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "✅【Cura degli occhi, dimmerazione continua temperatura colore regolabile】 - Testa della lampada da 34 cm che fornisce un'emissione luminosa uniforme Sorgente luminosa brillante che copre l'intera scrivania. Temperature di colore regolabili con dimmerazione continua (da 3000K a 5500K) con funzione di memoria, ideale per ogni occasione: lettura, lavoro, gioco, disegno, hobby, artigianato, ecc.",
@@ -716,6 +780,10 @@
       {
         "value": 39.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -729,14 +797,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 1403,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 861,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "REGOLAZIONE CONTINUA DELLA TEMPERATURA DI COLORE & LUMINOSITÀ – Sia la temperatura di colore che la luminosità supportano la regolazione continua, rendendo lampada da scrivania estremamente adattabile a qualsiasi ambiente. Regolate in modo continuo la temperatura da 3000K caldi a 6500K freddi e variate la luminosità dal 10% al 100% – per una personalizzazione precisa, dal lavoro concentrato all’illuminazione rilassante.",
@@ -753,6 +821,10 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -766,14 +838,14 @@
     "price": {
       "value": 45.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 964,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1088,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Illuminazione Ultra-Ampia 200cm per Cure Oculari: Questa lampada da scrivania a LED eroga 1500 lumen con 24W di potenza. Con CRI>90 per colori realistici e tecnologia flicker-free, riduce l'affaticamento degli occhi. Il braccio allargato garantisce luce uniforme fino a 200cm.",
@@ -790,6 +862,10 @@
       {
         "value": 45.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 45.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -803,14 +879,14 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 20,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 21,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "🛡️🔌 Protezione della batteria durante la ricarica: Questa lampada è progettata per una ricarica USB delicata, in modo da proteggere la durata della batteria. Si consiglia di utilizzare, quando possibile, il cavo di ricarica USB incluso. Con alcuni caricabatterie rapidi, come PD/QC, la ricarica potrebbe non avviarsi correttamente",
@@ -827,6 +903,10 @@
       {
         "value": 36.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 36.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -840,14 +920,14 @@
     "price": {
       "value": 28.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 575,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 606,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Luminosità Variabile: Accendete la Lampade LED quando e dove volete e regolate il livello di luce e la modalità che vi serve (3 modalità di luce x 10 livelli di luminosità)",
@@ -864,11 +944,15 @@
       {
         "value": 28.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 28.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -881,14 +965,14 @@
     "price": {
       "value": 46.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 1693,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 2258,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Lampada da scrivania a LED per la protezione degli occhi】-- la piccola lampada da scrivania HWT-H01 adotta le sfere della lampada a LED a spettro completo Bridgelux Vesta Thrive per emettere una luce naturale morbida e persino stabile, senza sfarfallio, senza immagini fantasma. Il design del tallone della lampada RG0 può assorbire il 99% della luce blu ad alta energia, la lampada da lettura certificata IEC non danneggerà gli occhi.",
@@ -905,6 +989,10 @@
       {
         "value": 46.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 46.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -918,14 +1006,14 @@
     "price": {
       "value": 77.39,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 3158,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 2963,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【82,5 CM Lampada da Scrivania Pieghevole con Retroilluminazione】La lampada da scrivania Quntis presenta un design pieghevole a 3 sezioni brevettato. La sua luce frontale si accende per segmenti: ① accensione simultanea; ② centrale; ③ 2 estremi. Il suo paralume si piega orizzontalmente e la sua altezza massima raggiunge i 78 cm, illuminando uniformemente una superficie del tavolo di 1 × 1,8 m. La nuova illuminazione posteriore riduce efficacemente l'abbagliamento del contrasto chiaro-scuro, offrendo una doppia protezione per gli occhi.",
@@ -942,11 +1030,15 @@
       {
         "value": 77.39,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 77.39,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 85.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -959,14 +1051,14 @@
     "price": {
       "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 2727,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 4000,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【AMPIA ILLUMINAZIONE DA 80 CM PER GRANDI SUPERFICI DI LAVORO】 Questa lampada da scrivania LED con morsetto è dotata di una barra luminosa lunga 80 cm e larga 4 cm, offrendo un’illuminazione ampia e uniforme su scrivanie, banchi da lavoro o postazioni da cucito. Perfetta per ufficio, smart working, lettura, studio, disegno, cucito, montaggio video, videoconferenze e altri lavori di precisione.",
@@ -983,11 +1075,15 @@
       {
         "value": 55.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 55.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 59.49,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -998,7 +1094,7 @@
     "price": {
       "value": 31.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1034,14 +1130,18 @@
       {
         "value": 31.19,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 31.19,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "model": "PR310006-DWW",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 1132,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1408,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -1052,7 +1152,7 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1077,6 +1177,10 @@
       {
         "value": 35.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 35.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -1088,7 +1192,7 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1113,6 +1217,10 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -1150,7 +1258,17 @@
       {
         "value": 38.99,
         "at": "2026-12-31T12:18:51.373Z"
+      },
+      {
+        "value": 38.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ]
+    ],
+    "price": {
+      "value": 38.99,
+      "currency": "EUR",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "source": "api"
+    }
   }
 ]

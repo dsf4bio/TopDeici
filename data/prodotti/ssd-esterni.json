@@ -5,9 +5,9 @@
     "title": "Samsung MU-PC1T0T/WW T7 - SSD Esterno Portatile da 1 TB, USB 3.2 Gen 2, 10 Gbps, Tipo-C, Grigio Titanio",
     "brand": "Samsung",
     "price": {
-      "value": 242.61,
+      "value": 245,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -43,18 +43,22 @@
       {
         "value": 242.61,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 245,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 299.9,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "MU-PC1T0T/WW",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 104,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 83,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -65,16 +69,16 @@
     "model": "MU-PD1T0G/WW",
     "image": "https://m.media-amazon.com/images/I/215iBXX287L._SL500_.jpg",
     "price": {
-      "value": 160,
+      "value": 169.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 104,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 83,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "LA TUA MEMORIA, RINATA: Scopri l'SSD Portatile T7 Resurrected, un veloce SSD esterno da 1 TB con un robusto involucro in alluminio riciclato al 100% e protezione con password. Memoria portatile per PC, Mac, Android, iPhone 15, gaming e altro ancora",
@@ -91,6 +95,10 @@
       {
         "value": 160,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 169.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -102,7 +110,7 @@
     "price": {
       "value": 178.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -137,6 +145,10 @@
       {
         "value": 178.95,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 178.95,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -175,8 +187,18 @@
       {
         "value": 179.99,
         "at": "2026-12-30T22:05:06.686Z"
+      },
+      {
+        "value": 179.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ]
+    ],
+    "price": {
+      "value": 179.99,
+      "currency": "EUR",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "source": "api"
+    }
   },
   {
     "asin": "B087DFFJRD",
@@ -184,9 +206,9 @@
     "title": "Samsung T7 Portable SSD - 2 TB",
     "brand": "Samsung",
     "price": {
-      "value": 299.99,
+      "value": 375.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -224,11 +246,15 @@
       {
         "value": 299.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 375.05,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 599.9,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -278,14 +304,14 @@
     "price": {
       "value": 65.87,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 236,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 216,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Alta velocità: l'unità SSD esterna dotata di interfaccia USB 3.2 Gen 1, fino a 500 MB/s in lettura e 450 MB/s in scrittura ultra veloce",
@@ -302,11 +328,15 @@
       {
         "value": 65.87,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 65.87,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 72.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -317,16 +347,16 @@
     "model": "MU-PE1T0S/EU",
     "image": "https://m.media-amazon.com/images/I/21yTFWyhDkL._SL500_.jpg",
     "price": {
-      "value": 280,
+      "value": 289.72,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 3162,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 3489,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "SSD Portatile T7 Shield offre una velocità di lettura/scrittura sequenziali ultra-elevate fino a 1.050/1.000 MB/s per operazioni di editing istantaneo direttamente dal drive.",
@@ -343,11 +373,15 @@
       {
         "value": 280,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 289.72,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 319.9,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -360,14 +394,14 @@
     "price": {
       "value": 509.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 3162,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 3489,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "SSD Portatile T7 Shield offre una velocità di lettura/scrittura sequenziali ultra-elevate fino a 1.050/1.000 MB/s per operazioni di editing istantaneo direttamente dal drive.",
@@ -384,11 +418,15 @@
       {
         "value": 509.95,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 509.95,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 619.9,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -401,14 +439,14 @@
     "price": {
       "value": 107.44,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 236,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 216,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Alta velocità: l'unità SSD esterna dotata di interfaccia USB 3.2 Gen 1, fino a 500 MB/s in lettura e 450 MB/s in scrittura ultra veloce.",
@@ -425,11 +463,15 @@
       {
         "value": 107.44,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 107.44,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -440,16 +482,16 @@
     "model": "MU-PE4T0S/EU",
     "image": "https://m.media-amazon.com/images/I/31YHBSyU4nL._SL500_.jpg",
     "price": {
-      "value": 1118.09,
+      "value": 1029,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 3162,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 3489,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "SSD portatile ad ottima velocità con un design durevole e una protezione aggiuntiva contro l'ingresso di acqua e polvere grazie alla certificazione IP65",
@@ -465,6 +507,10 @@
       {
         "value": 1118.09,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 1029,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -476,16 +522,16 @@
     "model": "MU-PE1T0K/EU",
     "image": "https://m.media-amazon.com/images/I/31TCqGIo6GL._SL500_.jpg",
     "price": {
-      "value": 319.9,
+      "value": 289.37,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 3162,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 3489,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "SSD Portatile T7 Shield offre una velocità di lettura/scrittura sequenziali ultra-elevate fino a 1.050/1.000 MB/s per operazioni di editing istantaneo direttamente dal drive.",
@@ -502,8 +548,16 @@
       {
         "value": 319.9,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 289.37,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 319.9,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
+    }
   },
   {
     "asin": "B09SB35ZTW",
@@ -515,14 +569,14 @@
     "price": {
       "value": 620.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 3162,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 3489,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "SSD Portatile T7 Shield offre una velocità di lettura/scrittura sequenziali ultra-elevate fino a 1.050/1.000 MB/s per operazioni di editing istantaneo direttamente dal drive.",
@@ -539,6 +593,10 @@
       {
         "value": 620.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 620.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -552,14 +610,14 @@
     "price": {
       "value": 199.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 671,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 756,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "FINO A 5 VOLTE PIÙ VELOCE RISPETTO AGLI HARD DISK PORTATILI DI VECCHIA GENERAZIONE. Trasferisci rapidamente file di grandi dimensioni con velocità di lettura fino a 1.000 MB/s, così avrai più tempo per creare i tuoi contenuti, senza inutili attese.",
@@ -576,6 +634,10 @@
       {
         "value": 199.98,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 199.98,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -589,14 +651,14 @@
     "price": {
       "value": 41.51,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 236,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 216,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Alta Velocità: L'SSD Esterno dotato di interfaccia USB 3.2 Gen 1, velocità ultra fino a 500 MB/s di lettura e 450 MB/s di scrittura",
@@ -613,11 +675,15 @@
       {
         "value": 41.51,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 41.51,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 45.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -628,16 +694,16 @@
     "model": "SDSSDE31-500G-G25",
     "image": "https://m.media-amazon.com/images/I/41wIe7KK-mL._SL500_.jpg",
     "price": {
-      "value": 123.68,
+      "value": 123.63,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 671,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 756,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "FINO A 5 VOLTE PIÙ VELOCE RISPETTO AGLI HARD DISK PORTATILI DI VECCHIA GENERAZIONE. Trasferisci rapidamente file di grandi dimensioni con velocità di lettura fino a 1.000 MB/s, così avrai più tempo per creare i tuoi contenuti, senza inutili attese.",
@@ -654,6 +720,10 @@
       {
         "value": 123.68,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 123.63,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -667,14 +737,14 @@
     "price": {
       "value": 100,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 1531,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1369,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "VELOCITÀ DI TRASFERIMENTO FINO A 4 VOLTE SUPERIORI RISPETTO AGLI HARD DISK PORTATILI DI VECCHIA GENERAZIONE. Evita inutili attese durante il trasferimento di file di grandi dimensioni, grazie a velocità di lettura fino a 600 MB/s.",
@@ -691,6 +761,10 @@
       {
         "value": 100,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 100,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -704,14 +778,14 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 2514,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1484,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Design ispirato al calcio argentino d'élite: progettato per rispecchiare gli standard di eccellenza della Federazione calcistica argentina, offre una soluzione di archiviazione performante e affidabile per immortalare i momenti più importanti. Caratterizzato dalle iconiche strisce blu e bianche dell'Argentina e dal leggendario numero 10.",
@@ -728,11 +802,15 @@
       {
         "value": 149,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 149,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 164.98,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -745,14 +823,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 2241,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 2657,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Trasferimento ad alta velocità: dotato di una porta USB 3.2 Gen 1, supporta velocità di trasferimento dati fino a 560 MB/s in lettura e 430 MB/s in scrittura. Consente di salvare e trasferire facilmente i dati di uso quotidiano come foto, video e documenti",
@@ -769,6 +847,10 @@
       {
         "value": 149.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 149.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -782,14 +864,14 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 2276,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1867,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Velocità sostenuta: USB 3.2 Gen 2 offre fino a 1050 MB/s in lettura e 1000 MB/s in scrittura, per girato 4K e file RAW in pochi minuti. Richiede host e cavo USB 3.2 Gen 2; su porte più datate, come alcuni Mac, la velocità cala.",
@@ -806,6 +888,10 @@
       {
         "value": 109.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 109.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -819,14 +905,14 @@
     "price": {
       "value": 249,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 4195,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 4538,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "SSD PORTATILE PER UTENTI PROFESSIONISTI E IA: L'SSD esterno Samsung P7 da 1 TB con USB4 Gen 3x2 offre trasferimenti dati veloci per i creatori di contenuti, i flussi di lavoro basati sull'intelligenza artificiale e il gaming, oltre a un consumo energetico eccezionalmente basso.",
@@ -843,6 +929,10 @@
       {
         "value": 249,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 249,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -856,14 +946,14 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 4412,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 5892,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Trasferimenti dati ad alta velocità fino a 2100 MB/s: con USB 3.2 Gen 2x2, otterrai trasferimenti di dati estremamente rapidi per grandi progetti, media ad alta risoluzione e flussi di lavoro professionali – più lunga attesa",
@@ -880,6 +970,10 @@
       {
         "value": 149,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 149,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -893,14 +987,14 @@
     "price": {
       "value": 176.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 236,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 216,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Alta velocità: l'unità SSD esterna dotata di interfaccia USB 3.2 Gen 1, fino a 500 MB/s in lettura e 450 MB/s in scrittura ultra veloce.",
@@ -917,11 +1011,15 @@
       {
         "value": 176.88,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 176.88,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 195.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -932,16 +1030,16 @@
     "model": "PD450-500GB",
     "image": "https://m.media-amazon.com/images/I/31FeU4324wL._SL500_.jpg",
     "price": {
-      "value": 82.99,
+      "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 5651,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 7191,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Il Biwin PD450 offre prestazioni elevate costanti con velocità di lettura fino a 430 MB/s e velocità di scrittura fino a 400 MB/s, supportate da un'interfaccia USB 3.2 Gen1 a 5 Gbit/s.",
@@ -958,12 +1056,12 @@
       {
         "value": 82.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ],
-    "listPrice": {
-      "value": 89.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
-    }
+    ]
   },
   {
     "asin": "B0DQWY417S",
@@ -975,14 +1073,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 6148,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 6018,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "SSD ad alte prestazioni con velocità straordinaria: l'unità SSD esterna TX800 di Intenso offre velocità di trasferimento dati ultra veloci fino a 2100 MB/s, grazie all'interfaccia USB 3.2 Gen 2x2 Super Speed (20 Gbps), ideale per applicazioni ad uso intensivo di dati, backup e condivisione rapida di file di grandi dimensioni.",
@@ -997,6 +1095,10 @@
       {
         "value": 89.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -1008,7 +1110,7 @@
     "price": {
       "value": 248.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1043,6 +1145,10 @@
       {
         "value": 248.8,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 248.8,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -1054,7 +1160,7 @@
     "price": {
       "value": 329,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1079,6 +1185,10 @@
       {
         "value": 329,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 329,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -1112,12 +1222,6 @@
       "La scocca in gomma high-tech con Dynamic Thermal Guard tiene sotto controllo il calore per mantenere prestazioni costanti anche durante la gestione dei progetti più complessi.",
       "Contenuto: 1x Samsung PSSD T7 Shield (MU-PE2T0K/EU) 2TB USB 3.2 Gen 2 (fino a 10 Gbps), retrocompatibile. Cavi inclusi nella confezione: USB tipo C-C, USB Tipo C-A."
     ],
-    "price": {
-      "value": 467.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
-      "source": "api"
-    },
     "priceHistory": [
       {
         "value": 467.99,

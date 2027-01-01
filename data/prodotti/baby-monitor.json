@@ -8,7 +8,7 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -45,14 +45,18 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "model": "VB603",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1162,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 924,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -64,7 +68,7 @@
     "price": {
       "value": 85.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -99,11 +103,15 @@
       {
         "value": 85.49,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 85.49,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 109.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -114,15 +122,15 @@
     "model": "JBM360-1C",
     "image": "https://m.media-amazon.com/images/I/41r8TlQiEgL._SL500_.jpg",
     "price": {
-      "value": 380.16,
+      "value": 376.06,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "baby monitor"
@@ -135,6 +143,10 @@
       {
         "value": 380.16,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 376.06,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -148,14 +160,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 35,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 32,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Design compatto e conveniente: Con uno schermo da 3,2\", è compatto e facile da trasportare; non richiede il WiFi domestico per proteggere la privacy. È semplice da usare e adatto ai neogenitori.",
@@ -172,11 +184,15 @@
       {
         "value": 39.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 45,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -188,7 +204,7 @@
     "price": {
       "value": 113.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -212,6 +228,10 @@
       {
         "value": 113.98,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 113.98,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -225,13 +245,13 @@
     "price": {
       "value": 31.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Collega la fotocamera Tapo ovunque per vedere meglio il tuo bambino",
@@ -248,6 +268,10 @@
       {
         "value": 31.66,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 31.66,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -260,7 +284,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -295,6 +319,10 @@
       {
         "value": 69.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -308,14 +336,14 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 4853,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 4363,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Configurazione semplice Plug-and-Play: non servono Wi-Fi né app; basta accendere il dispositivo per godersi lo schermo da 5 pollici e la telecamera con rotazione a 360°, inclinazione e zoom 4x, per tenere sempre d'occhio il bambino.",
@@ -332,6 +360,10 @@
       {
         "value": 84.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 84.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -344,7 +376,7 @@
     "price": {
       "value": 54.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -382,6 +414,10 @@
       {
         "value": 54.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 54.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -395,13 +431,13 @@
     "price": {
       "value": 112.35,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Facile da configurare, collegare fino a 4 fotocamere: bastano 5 secondi per accoppiare l'unità telecamera aggiuntiva con il baby monitor Momcozy BM01 (B0BG83KWQT), e fino a 4 unità fotocamera possono essere collegate alla volta. Soddisfa le tue esigenze per prenderti cura di più bambini e può essere posizionato in stanze diverse in modo da non perdere nessuna attività del bambino.",
@@ -417,6 +453,10 @@
       {
         "value": 112.35,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 112.35,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -429,7 +469,7 @@
     "price": {
       "value": 106.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -466,18 +506,22 @@
       {
         "value": 106.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 106.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 126.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "Baby 2TM-IT",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 918,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 999,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -490,7 +534,7 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "1.【Schermo grande da 6 pollici】: schermo IPS da 6 pollici con monitoraggio cristallino – Goditi una sorveglianza grandangolare senza preoccupazioni su un vivace display IPS da 6 pollici, che consente di visualizzare in remoto stanze o qualsiasi angolo con chiarezza HD. Progettato per ridurre l'affaticamento degli occhi per genitori e anziani, lo schermo antiriflesso offre immagini nitide e in tempo reale di giorno e di notte, perfetto per monitorare neonati, animali domestici, anziani e proteggere la tua casa"
@@ -516,14 +560,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 310,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 409,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Rilevamento Intelligente】Baby monitor Wi-Fi con rilevazione movimenti, rumori e allarme zone pericolose. Imposta liberamente le aree a rischio: notifiche istantanee sull’app se il bambino piange o accede a zone pericolose, per intervenire tempestivamente e sorvegliarlo in ogni momento. tue esigenze e quando il tuo bambino piange o entra in una zona pericolosa, invierà una notifica di emergenza al tuo dispositivo. Ti permette di agire rapidamente per evitare rischi potenziali e tenere sempre sotto controllo l'ultimo stato del tuo bambino.",
@@ -540,6 +584,10 @@
       {
         "value": 79.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -551,16 +599,16 @@
     "model": "ABM800-EU",
     "image": "https://m.media-amazon.com/images/I/41pvOuzaWkL._SL500_.jpg",
     "price": {
-      "value": 28.49,
+      "value": 32.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 514,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 371,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "[Sicurezza rinforzata con tecnologia wireless a 2,4 GHz] - Il baby monitor GHB con fotocamera utilizza una connessione wireless affidabile a 2,4 GHz per un funzionamento stabile al 100% e sicuro senza WiFi. Così puoi stare tranquillo mentre il tuo bambino dorme",
@@ -577,12 +625,12 @@
       {
         "value": 28.49,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 32.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ],
-    "listPrice": {
-      "value": 32.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
-    }
+    ]
   },
   {
     "asin": "B0DX27MWZJ",
@@ -593,7 +641,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -628,18 +676,22 @@
       {
         "value": 109.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 109.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 129.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "1",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 1544,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1767,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -652,14 +704,14 @@
     "price": {
       "value": 36.09,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 759,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 780,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "2,8\" IPS 720P e zoom digitale per immagini chiare: Il baby monitor video e audio OBVHNUA dispone di uno schermo IPS a colori da 2,8 pollici con risoluzione 720P, offrendo immagini nitide per controllare il bambino in ogni momento. Lo zoom digitale permette di osservare meglio i dettagli. La telecamera deve essere collegata all'alimentazione durante l'utilizzo.",
@@ -676,11 +728,15 @@
       {
         "value": 36.09,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 36.09,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -692,7 +748,7 @@
     "price": {
       "value": 103.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -727,6 +783,10 @@
       {
         "value": 103.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 103.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -763,18 +823,22 @@
     "price": {
       "value": 63.16,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "priceHistory": [
       {
         "value": 63.16,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 63.16,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {

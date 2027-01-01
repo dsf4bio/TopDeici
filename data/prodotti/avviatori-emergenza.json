@@ -9,14 +9,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 347,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 314,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "👍【Avviatore di Emergenza per Auto】Questo versatile avviatore di emergenza presenta 9 funzioni premium integrate che vanno oltre gli avviatori di emergenza generali. Funge da avviatore di emergenza portatile per auto, pompa per pneumatici, manometro per pneumatici, power bank portatile e dispone di 4 modalità di illuminazione (torcia, strobo-bianco, strobo-rosso, SOS) e guanti isolanti di emergenza. Compatto e pratico, questo strumento all-in-one è un compagno essenziale per viaggi su strada e avventure all'aria aperta.",
@@ -33,11 +33,15 @@
       {
         "value": 89.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 129.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -50,14 +54,14 @@
     "price": {
       "value": 47.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 82,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 92,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "🚗【Potenza di picco 7000a – avvio rapido per ogni emergenza】 il booster avviamento auto NexCyber eroga una corrente di picco di 7000a, in grado di far ripartire in pochi secondi veicoli a 12v con batteria completamente scarica, compatibile con tutti i motori a benzina e diesel fino a 10.0l. auto, suv, furgoni, camion e moto ripartono senza l'attesa del soccorso stradale: collega i morsetti, avvia e riparti subito.",
@@ -74,6 +78,10 @@
       {
         "value": 47.49,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 47.49,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -84,23 +92,18 @@
     "brand": "BRPOM",
     "model": "BM150",
     "image": "https://m.media-amazon.com/images/I/41HGJORyNvL._SL500_.jpg",
-    "price": {
-      "value": 45.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 8,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 7,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
-      "[Potente Avviatore di Emergenza per Auto da ] L'avviatore BRPOM BM150 offre una corrente di picco di BM150 e consente di avviare veicoli a 12V in pochi secondi. È adatto a motori a benzina fino a 7,0L e diesel fino a 5,5L. Può essere utilizzato anche con auto, motociclette, SUV, motoslitte, tosaerba, imbarcazioni e altri veicoli a 12V. Progettato per funzionare in modo affidabile anche a temperature estreme da -20 °C a 60 °C.",
-      "[4 Modalità di Illuminazione LED] Questo avviatore batteria auto dispone di 4 modalità di illuminazione LED (luce intensa, stroboscopica, SOS e segnalazione di emergenza), per soddisfare le diverse esigenze di illuminazione durante le avventure all'aperto, il campeggio, le emergenze, ecc. (Nota: BRPOM BM150 non include la custodia per il trasporto)",
-      "[Power Bank Portatile e Ricarica USB] Oltre a funzionare come avviatore di emergenza per auto, BRPOM BM150 può essere utilizzato anche come batteria esterna per ricaricare dispositivi elettronici. È dotato di due porte USB di uscita (USB1 e USB2) da 5V/3A, ideali per ricaricare smartphone, tablet e altri dispositivi compatibili. Inoltre, dispone di un ingresso Type-C (5V/2A e 9V/2A) che consente di ricaricare l'avviatore in modo comodo ed efficiente. Ideale per viaggi, attività all'aperto e situazioni di emergenza.",
-      "[Protezioni di Sicurezza] Non dovrai preoccuparti di collegamenti errati o scintille durante l'utilizzo dell'avviatore di emergenza per auto. Il dispositivo è dotato di un sistema antiscintilla e di protezioni contro l'inversione di polarità, la sovracorrente, le alte temperature e il sovraccarico. L'indicatore appositamente progettato segnala eventuali utilizzi errati tramite un segnale acustico e luci lampeggianti."
+      "【Avviamento potente da 7000A】Grazie alla corrente di picco di 7000A, l’avviatore di emergenza BRPOM consente di riavviare rapidamente veicoli a 12V con motori fino a 7,0L benzina o 5,5L diesel. Adatto per auto, SUV, furgoni, moto, ATV, motoslitte, rasaerba e imbarcazioni.",
+      "【Prestazioni affidabili anche in condizioni estreme】Progettato per funzionare a temperature comprese tra -20°C e 60°C, questo booster per batteria auto offre un supporto affidabile sia durante l’inverno sia nelle giornate più calde. Con una carica completa può effettuare fino a 30 avviamenti, a seconda del veicolo e delle condizioni della batteria.",
+      "【Power Bank con ricarica rapida QC 3.0】Oltre alla funzione di avviamento, il dispositivo può essere utilizzato come power bank portatile. La porta USB compatibile con QC 3.0 permette di ricaricare rapidamente smartphone, tablet, fotocamere e altri dispositivi elettronici durante i viaggi o le emergenze.",
+      "【Morsetti intelligenti con 8 protezioni】I morsetti aggiornati integrano protezioni contro polarità inversa, cortocircuito, sovracorrente, sovratensione, sovraccarico, scarica eccessiva e surriscaldamento. I cavi più lunghi e robusti garantiscono una buona conduttività e un’apertura più ampia, rendendo il collegamento alla batteria semplice e sicuro.",
+      "【Torcia LED a 4 modalità e garanzia di 2 anni】La torcia LED integrata offre quattro modalità: luce fissa, strobo, SOS e allarme, utili in caso di guasto, campeggio o emergenza notturna. Il prodotto è coperto da una garanzia di 2 anni. Nota: la confezione non include una custodia rigida per il trasporto."
     ],
     "priceHistory": [
       {
@@ -123,13 +126,13 @@
     "price": {
       "value": 235.42,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Potente corrente di picco di 4000 A: offre una corrente di picco di 4000 A per avviare motori a benzina fino a 10 litri e motori diesel fino a 10 litri con facilità.",
@@ -146,6 +149,10 @@
       {
         "value": 235.42,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 235.42,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -157,7 +164,7 @@
     "price": {
       "value": 149.18,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -195,14 +202,18 @@
       {
         "value": 149.18,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 149.18,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "model": "GBX45",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 112,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 131,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -215,14 +226,14 @@
     "price": {
       "value": 57.01,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
       "salesRank": 30,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "➤ 【Prestazioni elevate, Avvio rapido】 Con corrente di picco potenziata di 10000A e morsetti intelligenti rinforzati, il pacco batteria M03 può avviare in modo affidabile batterie da 12 V in modo semplice e sicuro in pochi secondi (fino a tutti i gas/diesel da 10,0 litri) anche a -4 ~ 140 ℉. universalmente compatibile con auto, camion, moto, tosaerba, SUV, motoslitte, barche, ecc. Non aspettare mai più con ansia per ore l'assistenza stradale.",
@@ -239,11 +250,15 @@
       {
         "value": 57.01,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 57.01,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 69,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -254,15 +269,15 @@
     "model": "BOOKOO H5 Jump Starter",
     "image": "https://m.media-amazon.com/images/I/41xHbtI3BSL._SL500_.jpg",
     "price": {
-      "value": 247.1,
+      "value": 247.03,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Potente avviatore di emergenza per auto: batteria reale da 24000 mAh e 6000 A per tutti i motori a gas e motori diesel fino a 12,0 litri; abbastanza compatto per il vano portaoggetti ma abbastanza potente da far rivivere qualsiasi veicolo da 12 V (tosaerba, auto, camion, persino barche); questo booster è l'essenziale di emergenza che sarai sempre felice di avere.",
@@ -279,6 +294,10 @@
       {
         "value": 247.1,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 247.03,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -290,7 +309,7 @@
     "price": {
       "value": 283.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -328,11 +347,15 @@
       {
         "value": 283.05,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 283.05,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 375.95,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -345,14 +368,14 @@
     "price": {
       "value": 132.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 1397,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1558,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "[Avvia Batterie Completamente Scariche]: Questo avviatore di emergenza per auto eroga una potente corrente di picco di 2000A, capace di riattivare batterie completamente scariche su veicoli fino a 8.5L benzina / 6.0L diesel. Con fino a 60 avviamenti per singola carica, garantisce che tu non resti mai bloccato.",
@@ -369,11 +392,15 @@
       {
         "value": 132.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 132.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 149.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -386,14 +413,14 @@
     "price": {
       "value": 45.12,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 64,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 68,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【POTENZA DI PICCO 10000A】 YUSMAN F10 è un potente avviatore batteria auto da 10000A, progettato per fornire un'elevata potenza di avviamento in caso di batteria scarica. La tecnologia FORCE START offre un supporto aggiuntivo per affrontare le situazioni di emergenza e rimettere in moto il veicolo.",
@@ -410,11 +437,15 @@
       {
         "value": 45.12,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 45.12,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -425,7 +456,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -463,18 +494,22 @@
       {
         "value": 99.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 113.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "JS2000",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 872,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 809,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -487,14 +522,14 @@
     "price": {
       "value": 109.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 8642,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 11830,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Avviatore di emergenza ad alta capacità da 3000 A: questo avviatore di emergenza a batteria per auto con una robusta batteria da 59.2Wh, è ideale per veicoli da 12 V, tra cui auto, camion, barche e veicoli più grandi. Può far rivivere rapidamente le batterie scariche in caso di emergenza, sia che tu abbia un'auto a benzina sotto 8L o un veicolo diesel a casa.",
@@ -511,6 +546,10 @@
       {
         "value": 109.84,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 109.84,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -519,12 +558,6 @@
     "category": "avviatori-emergenza",
     "title": "BRPOM Avviatore Batteria Auto, Booster di Emergenza Ampere di Picco (Benzina max 8,5 L/Diesel max 6,5 L), Starter Portatile per Auto e Moto con Torcia LED e Porta USB",
     "brand": "BRPOM",
-    "price": {
-      "value": 49.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 1751,
@@ -547,7 +580,7 @@
     },
     "features": [
       "【Standby prolungato per 12 mesi】: un'auto da 12 V completamente carica può essere avviata fino a 40 volte. Utilizziamo l'ultima versione di morsetti per rallentare l'autoscarica della batteria, consentendo all'avviatore di continuare a caricarsi fino a 12 mesi quando non è in uso. Inoltre, le sue dimensioni sono molto ridotte, il che lo rende facile da trasportare o da mettere in valigia.",
-      "【Ricarica comoda】: l'avviatore di emergenza per auto è in grado di ricaricarsi rapidamente ed è compatibile con QC3.0. Può essere utilizzato per telefoni cellulari, tablet, fotocamere o altri dispositivi elettronici. Se dimentichi spesso di portare il cavo di ricarica, questa batteria per auto è la scelta migliore.",
+      "【Ricarica comoda da 21800 mAh】: l'avviatore di emergenza per auto è in grado di ricaricarsi rapidamente ed è compatibile con QC3.0. Può essere utilizzato per telefoni cellulari, tablet, fotocamere o altri dispositivi elettronici. Se dimentichi spesso di portare il cavo di ricarica, questa batteria per auto è la scelta migliore.",
       "【Morsetti intelligenti migliorati e aggiornat】]: la linea di collegamento intelligente di questo avviatore di emergenza è stata aggiornata con 8 tecnologie di protezione avanzate per inversione di polarità, cortocircuito, sovrascarica, sovratemperatura, sovracorrente, sovraccarico, sovratensione e sovraccarico. Utilizziamo il filo più lungo e più spesso, che ha una migliore conduttività e un intervallo di apertura più ampio. Grazie alla sua semplicità d'uso, vi libererà da ogni preoccupazione relativa a funzionamento improprio e scintille.",
       "【Torcia LED a 4 modalità】: l'avviatore a batteria è dotato di una potente torcia LED con 4 modalità: illuminazione, luce stroboscopica e luce SOS, allarme che rappresentano un potenziale salvavita durante il campeggio, la pesca o i picnic. La garanzia è di due anni, quindi non dovrai preoccuparti di danni o altri problemi relativi al prodotto."
     ],
@@ -569,8 +602,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 8,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 7,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -583,14 +616,14 @@
     "price": {
       "value": 56.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 189,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 142,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "[Display a LED] Il display LCD dell'avviatore di emergenza per auto mostra chiaramente tutte le informazioni rilevanti. Lo stato operativo dell'M02 è chiaramente visibile: stato della batteria, indicazione di ingresso, indicazione di uscita e indicazione di sovratemperatura o sottotemperatura. Questo garantisce la ricarica puntuale del booster di batteria ed evita la spiacevole situazione di batteria scarica durante l'uso.",
@@ -606,6 +639,10 @@
       {
         "value": 56.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 56.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -616,20 +653,14 @@
     "brand": "BRPOM",
     "model": "DI-DE-BM502",
     "image": "https://m.media-amazon.com/images/I/517MD2libBL._SL500_.jpg",
-    "price": {
-      "value": 56.99,
-      "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
-      "source": "api"
-    },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 150,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 149,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
-      "【Avviatore di emergenza potente da 10000 A】Con una corrente di picco di 10000 A e morsetti intelligenti rinforzati, il booster di batteria BM502 può avviare in modo affidabile tutte le batterie da 12 V scariche, in modo semplice e sicuro, in 1-3 secondi. Con una singola carica completa, funziona fino a 50 volte per avviare auto, moto, camion, barche e altro ancora, in particolare quelli pesanti (fino a TUTTI i motori a benzina/diesel da 10 litri), anche a temperature estreme -20 ℃~60 ℃.",
+      "【Avviatore di emergenza potente da 9000 A】Con una corrente di picco di 9000 A e morsetti intelligenti rinforzati, il booster di batteria BM502 può avviare in modo affidabile tutte le batterie da 12 V scariche, in modo semplice e sicuro, in 1-3 secondi. Con una singola carica completa, funziona fino a 50 volte per avviare auto, moto, camion, barche e altro ancora, in particolare quelli pesanti (fino a TUTTI i motori a benzina/diesel da 10 litri), anche a temperature estreme -20 ℃~60 ℃.",
       "【Power Bank con caricabatteria di riserva】Il jump box è dotato di 2 porte USB intelligenti (porta di ricarica rapida da 18 W inclusa) per caricare contemporaneamente il tuo cellulare e tablet in modo rapido e sicuro. (Ricarica completa del tipo C in 4,5 ore). Con un'autoscarica estremamente bassa e una durata in standby di 12 mesi, questo avviatore di emergenza portatile ti offre sempre supporto e ti permette di viaggiare in tutta tranquillità.",
       "【Torce di emergenza】Il jumper per batteria ha un'area luminosa più ampia e utilizza una torcia a LED luminosa con 3 modalità (illuminazione/flash/SOS) in diverse circostanze e può essere utilizzato per 48 ore consecutive. Un jumper per batteria portatile per auto è utile e ti aiuterà a trovare la soluzione in caso di emergenza o durante un viaggio avventuroso.",
       "【Cavi a morsetto resistenti】Avviatori di emergenza per auto aggiornati con lunghezza estesa per raggiungere diversi terminali della batteria, cavo più robusto per una migliore conduttività, intervallo di apertura più ampio per facilità d'uso, 8 protezioni integrate e allarmi visibili per rilevare automaticamente la connessione, ti libereranno da tutte le preoccupazioni relative a funzionamento errato e scintille.",
@@ -656,14 +687,14 @@
     "price": {
       "value": 114,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 49,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 48,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "AVVIA BATTERIE SCARICHE: 1000 A di picco per far ripartire in pochi secondi un veicolo con la batteria a terra; fino a 20 avviamenti con una sola carica, su motori a benzina fino a 6,0 L e diesel fino a 3,0 L.",
@@ -680,11 +711,15 @@
       {
         "value": 114,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 114,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 129.95,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -697,14 +732,14 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 288,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 249,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【3000A Battery Booster】The Alltolink battery booster is equipped with a powerful peak current of 3000A, the booster is able to start 12V gasoline and diesel engines. This car jump starter is suitable for motorcycles, cars, trucks, tractors, lawn mowers, snow blowers, SUVs, etc. This jump starter works even in extreme conditions, with a temperature range from -30°C to 65°C È pensato principalmente per l’avvio di motori in emergenza. Alcuni monopattini elettrici non hanno un motore a combustione e non possono essere avviati con questo prodotto.",
@@ -721,6 +756,10 @@
       {
         "value": 35.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 35.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -734,14 +773,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 324,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 472,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Avviamento potente e rapido：Dotato di una corrente di picco fino a 10000A, questo avviatore è in grado di avviare veicoli a 12V in pochi secondi. Compatibile con tutti i motori a benzina e con motori diesel fino a 10,0L, è ideale per auto, SUV, motociclette, camion, tosaerba e imbarcazioni, consentendo di affrontare con facilità situazioni di batteria scarica",
@@ -758,11 +797,15 @@
       {
         "value": 39.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 42.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -773,16 +816,16 @@
     "model": "‎JN-8148",
     "image": "https://m.media-amazon.com/images/I/417vzWe3yTL._SL500_.jpg",
     "price": {
-      "value": 45.99,
+      "value": 43.69,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 48,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 51,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "[Avviatore Auto ad Alte Prestazioni] Il booster avviamento auto JDMCAR è un affidabile avviatore batteria auto per veicoli di grande cilindrata. 𝟏𝟏𝟎𝟎𝟎𝐀 Corrente di picco consente a questo starter batteria auto di avviare batterie 12V fino a 9.0L benzina e 8.5L diesel in pochi secondi. L’elevata capacità permette fino a 50 avviamenti con una sola carica, ideale come avviatore emergenza per auto durante viaggi lunghi o situazioni impreviste.",
@@ -799,11 +842,15 @@
       {
         "value": 45.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 43.69,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 156.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -816,14 +863,14 @@
     "price": {
       "value": 63.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 169,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 129,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Avviatore di Batteria per Auto 10000A】Booster di Emergenza per Motori Benzina e Diesel fino a 12L, Compressore d’Aria, Gonfiatore per Pneumatici, Power Bank USB e Luce LED",
@@ -840,11 +887,15 @@
       {
         "value": 63.17,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 63.17,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -855,7 +906,7 @@
     "price": {
       "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -892,14 +943,18 @@
       {
         "value": 55.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 55.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "model": "TK10",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 393,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 377,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -912,14 +967,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 525,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 567,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Avviatore Batteria Auto 12V Potente e Affidabile】Avvia il tuo veicolo in pochi secondi con l’avviatore auto NACKEO 12V. Grazie alla batteria ad alte prestazioni e all’elevata corrente di picco, questo starter batteria auto consente di avviare facilmente auto, SUV e moto senza bisogno di un secondo veicolo. Ideale come avviatore emergenza per auto in caso di freddo intenso o dopo lunghi periodi di inattività.",
@@ -936,6 +991,10 @@
       {
         "value": 49.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -949,14 +1008,14 @@
     "price": {
       "value": 45.12,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 449,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 546,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "✔️ [Avviatore Batteria Auto 8000A] L'avviatore batteria auto dispone di una corrente di picco di 8000A, in grado di avviare il veicolo in modo rapido e affidabile. È adatto a tutti i veicoli a 12V. Questo avviatore è compatibile con motori a benzina con cilindrata fino a 9,0L o diesel fino a 6,5L. Inoltre, garantisce prestazioni stabili a temperature comprese tra -20 °C ~ 60 °C. Quando la batteria del veicolo è molto scarica o quasi completamente esaurita, è sufficiente premere il pulsante sul morsetto intelligente per passare alla modalità di avviamento d'emergenza (forzato).",
@@ -973,11 +1032,15 @@
       {
         "value": 45.12,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 45.12,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -988,7 +1051,7 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1013,6 +1076,10 @@
       {
         "value": 129.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 129.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -1024,7 +1091,7 @@
     "price": {
       "value": 214.43,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1062,6 +1129,10 @@
       {
         "value": 214.43,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 214.43,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -1073,7 +1144,7 @@
     "price": {
       "value": 65.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1109,11 +1180,15 @@
       {
         "value": 65.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 65.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 77.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {

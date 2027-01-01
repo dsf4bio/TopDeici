@@ -8,7 +8,7 @@
     "price": {
       "value": 179.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -43,11 +43,15 @@
       {
         "value": 179.9,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 179.9,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 190.94,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -60,14 +64,14 @@
     "price": {
       "value": 49.04,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 111,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 114,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Utilizzi ancora gli utensili manuali tradizionali?: Utilizzi ancora un cacciavite manuale per girare le viti? Sei ancora preoccupato per come installare un armadio? Lasciati alle spalle il tradizionale cacciavite a mano! Questo potente avvitatore a batteria rompe i limiti degli avvitatori tradizionali. Con esso, puoi facilmente serrare le viti, installare facilmente mobili, praticare fori nel legno e nel metallo.",
@@ -84,6 +88,10 @@
       {
         "value": 49.04,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 49.04,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -95,7 +103,7 @@
     "price": {
       "value": 97,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -131,6 +139,10 @@
       {
         "value": 97,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 97,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -142,7 +154,7 @@
     "price": {
       "value": 300.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -179,6 +191,10 @@
       {
         "value": 300.88,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 300.88,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -190,7 +206,7 @@
     "price": {
       "value": 199.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -224,6 +240,10 @@
       {
         "value": 199.9,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 199.9,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -235,16 +255,16 @@
     "model": "MR5806",
     "image": "https://m.media-amazon.com/images/I/51WYSe73i8L._SL500_.jpg",
     "price": {
-      "value": 37.71,
+      "value": 48.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 771,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1106,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Motore senza spazzole | Coppia 45 Nm】 - Il trapano avvitatore a batteria JYGMPRO 21V con motore senza spazzole genera meno attrito e calore rispetto ai modelli tradizionali, garantendo maggiore durata ed efficienza. Con 45 Nm di coppia massima, fora legno, metallo e plastica e svolge tutte le avvitature comuni. Ideale per montaggio mobili, installazione mensole e lavori di fai da te in casa e giardino.",
@@ -261,12 +281,12 @@
       {
         "value": 37.71,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 48.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ],
-    "listPrice": {
-      "value": 39.7,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
-    }
+    ]
   },
   {
     "asin": "B076BCZH84",
@@ -276,7 +296,7 @@
     "price": {
       "value": 55.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -314,6 +334,10 @@
       {
         "value": 55.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 55.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -327,14 +351,14 @@
     "price": {
       "value": 130.66,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 78755,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 87292,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "La linea Advanced Bosch – solo il meglio per i tuoi progetti più ambiziosi",
@@ -351,6 +375,10 @@
       {
         "value": 130.66,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 130.66,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -364,14 +392,14 @@
     "price": {
       "value": 27.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 726,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 501,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "TRAPANO AVVITATORE POTENTE 21V: Con coppia massima fino a 42 Nm, questo trapano BETENST è perfetto per progetti fai‑da‑te, montaggio mobili e riparazioni domestiche. Fora e avvita su legno, metallo e plastica per ogni lavoro in casa.",
@@ -388,11 +416,15 @@
       {
         "value": 27.05,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 27.05,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 49.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -403,7 +435,7 @@
     "price": {
       "value": 153.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -439,6 +471,10 @@
       {
         "value": 153.89,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 153.89,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -452,14 +488,14 @@
     "price": {
       "value": 339,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 86448,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 91406,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "SOSTITUZIONE BIT EFFICIENTE: con GDR 18V-215, installazione a spinta singola per sostituzioni rapide e pratiche dei bit.",
@@ -476,6 +512,10 @@
       {
         "value": 339,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 339,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -489,14 +529,14 @@
     "price": {
       "value": 543.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 100882,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 99828,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Potente e compatto: il trapano-avvitatore a batteria GSR 12V-35 FC Bosch Professional è compatto, potente, 35 Nm, 1.750 giri/min, e maneggevole, ottimo per punti poco accessibili",
@@ -513,6 +553,10 @@
       {
         "value": 543.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 543.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -526,14 +570,14 @@
     "price": {
       "value": 400,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 205730,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 209192,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "caratteristiche e vantaggi: (1) 2504-20 M12 FUEL trapano a percussione da 1/2\" (1) 2553-20 M12 FUEL avvitatore a impulsi esagonale da 1/4\" (1) 48-11-2440 M12 4\"",
@@ -548,6 +592,10 @@
       {
         "value": 400,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 400,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -561,14 +609,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1416,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1437,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Motore Brushless che Non Richiede Manutenzione: Siete ancora preoccupati per l'usura delle tradizionali spazzole di carbone, le scintille e il rumore? Questo avvitatore a batteria da 21 V è dotato di un motore senza spazzole con una coppia fino a 120 Nm, più stabile ed efficiente dei modelli tradizionali, senza scintille e a bassa rumorosità! Il design esente da manutenzione elimina la necessità di sostituire le spazzole di carbone e prolunga la vita utile. Il motore è dotato di un chip di protezione da sovraccarico integrato da 55A, che non solo protegge l'apparecchiatura ma evita anche i rischi di funzionamento",
@@ -585,6 +633,10 @@
       {
         "value": 89.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -598,14 +650,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 693,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1054,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Trapano a percussione 3-in-1 a batteria da 21 V: Questo trapano combina le funzioni di foratura, avvitatura e foratura a percussione, adatto a tutte le riparazioni domestiche. È ideale sia per serrare viti e per forature convenzionali su pannelli, sia per forare a percussione cartongesso, soffitti e blocchi di cemento. Un unico attrezzo sostituisce diversi dispositivi, rendendo semplici ed efficienti i vostri lavori di bricolage e ristrutturazione domestica.",
@@ -622,6 +674,10 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -635,14 +691,14 @@
     "price": {
       "value": 61.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 3790,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 3817,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "800W Motore brushless ad alte prestazioni per una maggiore resistenza, una durata più lunga e un design più compatto: il trapano a percussione con motore senza spazzole offre una coppia fino a 50 Nm, un basso consumo energetico, bassa rumorosità e senza spazzole di carbone. Grazie alla struttura robusta, la macchina ha una durata doppia rispetto ai motori a spazzole di carbone convenzionali. Ideale per lavori di avvitatura, foratura e smontaggio, garantisce risultati precisi",
@@ -659,11 +715,15 @@
       {
         "value": 61.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 61.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -676,14 +736,14 @@
     "price": {
       "value": 33.24,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 472,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 638,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "COPPIA MASSIMA DI 42 Nm PER FORARE E AVVITARE: Il trapano avvitatore a batteria MHPRO è adatto a lavori su legno, metallo e plastica. Il funzionamento senza cavo facilita l'uso nei lavori di fai da te, in casa o in cantiere.",
@@ -700,11 +760,15 @@
       {
         "value": 33.24,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 33.24,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 34.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -717,14 +781,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 3676,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 4241,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Motore Brushless per Prestazioni e Durata: Il kit combina trapano avvitatore e avvitatore a impulsi, entrambi con motore brushless avanzato per massima efficienza e lunga vita. Trapano avvitatore coppia max 60 Nm, ideale per lavori di precisione. Dotato di cambio a 2 velocità (0–350 / 0–1500 giri/min) e frizione regolabile su 21+1 posizioni per un controllo preciso, evitando slittamenti o danni. Avvitatore a impulsi coppia potente di 300 Nm, perfetto per applicazioni gravose come l'avvitamento di bulloni su legno duro",
@@ -741,6 +805,10 @@
       {
         "value": 79.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -754,14 +822,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 1324,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1087,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Momento di torsione di 42N.m, Foratura Efficiente】 Questo Trapano Avvitatore Batteria, dotato di un momento di torsione di 42 N.m, è in grado di gestire senza problemi diverse operazioni di foratura e di avvitamento. Grazie alla sua capacità di adattarsi a diversi materiali, il Avvitatore a Batteria può aumentare l'efficienza del lavoro e garantire la precisione delle operazioni",
@@ -778,6 +846,10 @@
       {
         "value": 39.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -791,14 +863,14 @@
     "price": {
       "value": 122.94,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1659,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1391,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Power X-Change: il trapano a percussione a batteria fa parte della famiglia Power X-Change, in cui tutte le batterie possono essere combinate con tutti i dispositivi del sistema.",
@@ -815,11 +887,15 @@
       {
         "value": 122.94,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 122.94,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 184.95,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -832,14 +908,14 @@
     "price": {
       "value": 52.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 984,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 576,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【3 in 1 con percussione e coppia di 42 Nm】Il trapano avvitatore a percussione LEEIKOO 18 V offre tre modalità: avvitatura, foratura e foratura a percussione. Ideale per lavorare legno, metallo, plastica, mattoni e muratura, montare mobili, fissare mensole alle pareti ed eseguire riparazioni domestiche",
@@ -856,11 +932,15 @@
       {
         "value": 52.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 52.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -873,14 +953,14 @@
     "price": {
       "value": 42.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 2053,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 2191,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Trapano Avvitatore Batteria 21V: Trapano a Percussione con mandrino autoserrante grande da 3/8” (10 mm) in grado di fornire una ritenzione superiore del bit, dotato di modalità di lavoro 3 in 1, avvitamento, foratura e foratura a percussione, questo trapano a 2 velocità variabile (0-450RPM, 0-1500RPM) e 25+3 Coppie è un potente aiutante a tutto tondo, perfetto per professionisti e amanti del fai da te.",
@@ -897,6 +977,10 @@
       {
         "value": 42.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 42.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -910,14 +994,14 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 5752,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 5892,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Nota: questo trapano non è dotato di funzione martello e non deve essere utilizzato per forare pareti",
@@ -934,6 +1018,10 @@
       {
         "value": 37.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 37.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -945,7 +1033,7 @@
     "price": {
       "value": 290.59,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -970,6 +1058,10 @@
       {
         "value": 290.59,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 290.59,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -981,7 +1073,7 @@
     "price": {
       "value": 239.8,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1006,6 +1098,10 @@
       {
         "value": 239.8,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 239.8,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },

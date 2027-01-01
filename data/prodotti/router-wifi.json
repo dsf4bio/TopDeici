@@ -9,14 +9,14 @@
     "price": {
       "value": 349,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 7449,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 4137,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Connessione flessibile per fibra ottica: Supporta gli standard GPON e AON, offrendo la massima compatibilità con le diverse connessioni in fibra ottica.",
@@ -33,11 +33,15 @@
       {
         "value": 349,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 349,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 369,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -50,14 +54,14 @@
     "price": {
       "value": 59.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 4973,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 5368,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Wi-Fi 6 AX3000 e Ampia Copertura: Wi-Fi 6 dual-band a 4 stream con velocità fino a 2402 Mbps su 5 GHz e 574 Mbps su 2,4 GHz; copre fino a 130 m² (1.400 ft²) e migliora la copertura del segnale grazie alla tecnologia Beamforming",
@@ -74,6 +78,10 @@
       {
         "value": 59.9,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.9,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -87,14 +95,14 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1785,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1754,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Velocità WiFi a 1900 Mbps - Goditi le tue serie preferite in 4K con velocità combinate fino a 1900 Mbps (600 Mbps su 2,4 GHz e 1300 Mbps su 5 GHz) con tecnologia MIMO 3×3 MU-MIMO",
@@ -111,6 +119,10 @@
       {
         "value": 129.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 129.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -122,7 +134,7 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -158,6 +170,10 @@
       {
         "value": 89.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -171,14 +187,14 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 26948,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 29963,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Wi-Fi 6 AX3000 e ampia copertura: Wi-Fi 6 dual band a 4 stream con velocità fino a 2402 Mbps su 5 GHz e 574 Mbps su 2,4 GHz; 1 unità: 90 m² (970 sq.ft), 2 unità: 200 m² (2100 sq.ft), 3 unità: 270 m² (2900 sq.ft)",
@@ -195,6 +211,10 @@
       {
         "value": 49.9,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 49.9,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -207,7 +227,7 @@
     "price": {
       "value": 219.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -244,11 +264,15 @@
       {
         "value": 219.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 219.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 329.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -259,16 +283,16 @@
     "model": "NVWA-AX30-23",
     "image": "https://m.media-amazon.com/images/I/31aWDJbv68L._SL500_.jpg",
     "price": {
-      "value": 109.99,
+      "value": 129,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 2919,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 2206,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "HUAWEI WiFi 6 Plus supporta connessioni a 3.000 Mbps velocissime, supportato dalla tecnologia Wi-Fi 6 a doppia banda, per consentire lo streaming, il download e la navigazione in un batter d'occhio",
@@ -285,6 +309,10 @@
       {
         "value": 109.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 129,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -297,7 +325,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -334,11 +362,15 @@
       {
         "value": 109.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 109.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 149.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -349,7 +381,7 @@
     "price": {
       "value": 38,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -387,11 +419,15 @@
       {
         "value": 38,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 38,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -402,7 +438,7 @@
     "price": {
       "value": 101.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -438,6 +474,10 @@
       {
         "value": 101.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 101.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -451,14 +491,14 @@
     "price": {
       "value": 193.44,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 100917,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 100341,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Router rete Wi-Fi 6 (WLAN AX) per velocità di 2.400 Mbit/s (5 GHz) e 600 Mbit/s (2,4 GHz), tutte le bande di frequenza sono retrocompatibili con IEEE 802.11a/g/n/ac",
@@ -475,6 +515,10 @@
       {
         "value": 193.44,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 193.44,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -486,7 +530,7 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -522,14 +566,18 @@
       {
         "value": 149.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 149.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "model": "Deco X1500(3-pack)",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 1292,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1612,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -542,14 +590,14 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1415,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1509,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Velocità fino a 1500 Mbps – 1201 Mbps su 5 GHz e 300 Mbps su 2,4 GHz.",
@@ -566,6 +614,10 @@
       {
         "value": 109.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 109.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -577,16 +629,16 @@
     "model": "Deco BE3600(3-pack)",
     "image": "https://m.media-amazon.com/images/I/31vECz-lh6L._SL500_.jpg",
     "price": {
-      "value": 269.99,
+      "value": 271.13,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1440,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1444,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "𝐖𝐢-𝐅𝐢 𝐃𝐮𝐚𝐥-𝐁𝐚𝐧𝐝 𝐚 𝟑,𝟔 𝐆𝐛𝐩𝐬: 2882 Mbps (5 GHz) + 688 Mbps (2,4 GHz).",
@@ -603,11 +655,15 @@
       {
         "value": 269.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 271.13,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 299.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -618,16 +674,16 @@
     "model": "MW6",
     "image": "https://m.media-amazon.com/images/I/2140DFl7krL._SL500_.jpg",
     "price": {
-      "value": 99.99,
+      "value": 105.29,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 1420,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1406,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Rete WI-FI per tutta la casa: supporta 802.11S per una vera rete mesh WiFi, progettata per le tue case intelligenti con zone morte WiFi a casa",
@@ -644,11 +700,15 @@
       {
         "value": 99.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 105.29,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -661,14 +721,14 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1502,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1640,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "AX3000 Dual Band WiFi - WiFi 6 super veloce con velocità fino a 3,0 Gbps",
@@ -685,6 +745,10 @@
       {
         "value": 89.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -698,14 +762,14 @@
     "price": {
       "value": 100.79,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 2576,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1891,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Una rete unificata: grazie all'avanzata tecnologia Mesh, le unità Halo lavorano insieme per formare un'unica rete domestica unificata con un unico nome WiFi e password.",
@@ -722,6 +786,10 @@
       {
         "value": 100.79,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 100.79,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -735,14 +803,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 996,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 934,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "[Mesh Wi-Fi] - Grazie alla tecnologia Mesh i sistemi Deco consentono di creare una rete wireless unificata senza interruzioni di segnale, stabile e diffusa in tutta la casa",
@@ -759,6 +827,10 @@
       {
         "value": 99.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -770,16 +842,16 @@
     "model": "Deco BE25(3-pack)",
     "image": "https://m.media-amazon.com/images/I/31B9c1ZL+sL._SL500_.jpg",
     "price": {
-      "value": 287.89,
+      "value": 287.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1440,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1444,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "WiFi Dual-Band da 3,6 Gbps: 2882 Mbps (5 GHz) + 688 Mbps (2,4 GHz). Connessioni cablate da 2,5 Gbps: 2 porte da 2,5 Gbps offrono la massima flessibilità e una maggiore produttività.",
@@ -796,11 +868,15 @@
       {
         "value": 287.89,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 287.88,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 359.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -811,16 +887,16 @@
     "model": "RX12 Pro",
     "image": "https://m.media-amazon.com/images/I/41RAWWs3OIL._SL500_.jpg",
     "price": {
-      "value": 45.99,
+      "value": 56.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1876,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1548,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Router WiFi 6 - Compatibile IEEE 802.11b/g/n/ac/ax, 2402 Mbps su 5 GHz e 574 Mbps su banda 2,4 GHz, perfetto per giochi online, streaming video 4K e download più veloci. Supporto larghezza di banda 160MHz per un'esperienza di rete più fluida.",
@@ -837,11 +913,15 @@
       {
         "value": 45.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 56.49,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 63.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -854,8 +934,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 1576,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1393,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Nessun punto morto, area di copertura fino a 370m² (confezione da 3), per una copertura maggiore è sufficiente aggiungere più unità decorative",
@@ -872,11 +952,21 @@
       {
         "value": 115,
         "at": "2026-12-31T12:18:51.373Z"
+      },
+      {
+        "value": 115.09,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 129.99,
-      "checkedAt": "2026-12-31T12:18:51.373Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
+    },
+    "price": {
+      "value": 115.09,
+      "currency": "EUR",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
+      "source": "api"
     }
   },
   {
@@ -889,14 +979,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 4154,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 4494,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Velocità Wi-Fi a 1900 Mbps: divertiti a guardare le tue serie preferite in 4K con velocità combinate fino a 1900 Mbps (600 Mbps su 2,4 GHz e 1300 Mbps su 5 GHz) con la tecnologia 3×3 MU-MIMO.",
@@ -913,6 +1003,10 @@
       {
         "value": 49.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -924,7 +1018,7 @@
     "price": {
       "value": 327.5,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -962,6 +1056,10 @@
       {
         "value": 327.5,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 327.5,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -973,7 +1071,7 @@
     "price": {
       "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1012,6 +1110,10 @@
       {
         "value": 44.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 44.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -1023,7 +1125,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1059,6 +1161,10 @@
       {
         "value": 69.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },

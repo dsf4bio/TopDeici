@@ -9,14 +9,14 @@
     "price": {
       "value": 89.98,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 3326,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 5339,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Motore Brushless Potenziato, Potente ed Efficiente: MUMIK soffiatore elettrico unisce una durata eccezionale all'efficienza energetica. Sfrutta una tecnologia a turbina avanzata e un design a ventola assiale per massimizzare il flusso d'aria in uscita. Il dispositivo eroga una velocità massima dell'aria di 250 km/h e una portata di 9 m³/min, consentendo di rimuovere facilmente grandi accumuli di foglie cadute e detriti del giardino.",
@@ -33,6 +33,10 @@
       {
         "value": 89.98,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 89.98,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -44,7 +48,7 @@
     "price": {
       "value": 219.34,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -69,6 +73,10 @@
       {
         "value": 219.34,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 219.34,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -78,9 +86,9 @@
     "title": "BLACK+DECKER Soffiatore assiale da 1850 W, BEBL185-QS",
     "brand": "Black+Decker",
     "price": {
-      "value": 52.94,
+      "value": 53.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -117,6 +125,10 @@
       {
         "value": 52.94,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 53.95,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -128,16 +140,16 @@
     "model": "06008B1001",
     "image": "https://m.media-amazon.com/images/I/41WV+VR+eUL._SL500_.jpg",
     "price": {
-      "value": 112.87,
+      "value": 99.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 490,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 435,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Gli utensili da giardino Universal di Bosch: flessibili e potenti per un'ampia gamma di attività",
@@ -154,8 +166,16 @@
       {
         "value": 112.87,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 99.9,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 112.67,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
+    }
   },
   {
     "asin": "B0HNVXN95R",
@@ -167,14 +187,14 @@
     "price": {
       "value": 102.02,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 9982,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 4421,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "[Potenza turbo in stile drone per un'asciugatura più rapida]: questo soffiatore turbo senza fili per auto offre un flusso d'aria fino a 750 CFM e una velocità del vento di 260 MPH per soffiare acqua da vernice, specchi, ruote, griglie, finiture e spazi ristretti senza contatto con l'asciugamano. Progettato per proprietari di auto e dettagliatori che desiderano un'asciugatura più rapida, meno rischio di graffi e un flusso d'aria più forte rispetto ai piccoli spolverini ad aria.",
@@ -191,11 +211,15 @@
       {
         "value": 102.02,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 102.02,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 139,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -206,7 +230,7 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -242,6 +266,10 @@
       {
         "value": 129.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 129.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -253,7 +281,7 @@
     "price": {
       "value": 292.22,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -278,6 +306,10 @@
       {
         "value": 292.22,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 292.22,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -289,7 +321,7 @@
     "price": {
       "value": 36.84,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -327,11 +359,15 @@
       {
         "value": 36.84,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 36.84,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 44.95,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -340,9 +376,9 @@
     "title": "Einhell Professional Soffiatore a batteria GP-LB 36/210 Li E-Solo",
     "brand": "Einhell",
     "price": {
-      "value": 138.78,
+      "value": 136.33,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -381,6 +417,10 @@
       {
         "value": 138.78,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 136.33,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -390,9 +430,9 @@
     "title": "Einhell Soffiatore universale a batteria GE-UB 18/250 Li E-Solo",
     "brand": "Einhell",
     "price": {
-      "value": 62.65,
+      "value": 68.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -432,6 +472,10 @@
       {
         "value": 62.65,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 68.95,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -445,14 +489,14 @@
     "price": {
       "value": 35.91,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 406,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 534,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Nuovo Aspiratore per foglie con rotelle per alleggerire il lavoro con tracolla inclusa, ancora più potente ( 3000W ), soffia ad una velocità pari a 270 Km/h",
@@ -469,6 +513,10 @@
       {
         "value": 35.91,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 35.91,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -482,14 +530,14 @@
     "price": {
       "value": 61.95,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 4525,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 5472,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "𝟑 𝐟𝐮𝐧𝐳𝐢𝐨𝐧𝐢 𝐢𝐧 𝟏 𝐮𝐭𝐞𝐧𝐬𝐢𝐥𝐞: Passa facilmente da 𝐬𝐨𝐟𝐟𝐢𝐚𝐭𝐨𝐫𝐞 𝐚 𝐚𝐬𝐩𝐢𝐫𝐚𝐭𝐨𝐫𝐞 𝐞 𝐭𝐫𝐢𝐭𝐮𝐫𝐚𝐭𝐨𝐫𝐞 con un solo gesto. Il trituratore integrato riduce foglie e residui fino a 𝟏/𝟏𝟎 𝐝𝐞𝐥 𝐥𝐨𝐫𝐨 𝐯𝐨𝐥𝐮𝐦𝐞, per uno smaltimento rapido e ordinato.",
@@ -506,6 +554,10 @@
       {
         "value": 61.95,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 61.95,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -519,14 +571,14 @@
     "price": {
       "value": 143.81,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 4391,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 5833,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Pala della girante a 2 stadi",
@@ -543,11 +595,15 @@
       {
         "value": 143.81,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 143.81,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 179.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -556,9 +612,9 @@
     "title": "WORX WG547E.9 Soffiatore 20 V, 600 m³/h, senza batteria e caricabatterie",
     "brand": "WORX",
     "price": {
-      "value": 71.57,
+      "value": 71.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -596,11 +652,15 @@
       {
         "value": 71.57,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 71.77,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 109.79,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -609,9 +669,9 @@
     "title": "Einhell Professional Soffiatore a batteria GP-LB 18/200 Li E-Solo",
     "brand": "Einhell",
     "price": {
-      "value": 89.99,
+      "value": 95.89,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -651,6 +711,10 @@
       {
         "value": 89.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 95.89,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -663,7 +727,7 @@
     "price": {
       "value": 198,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -697,6 +761,10 @@
       {
         "value": 198,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 198,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   }

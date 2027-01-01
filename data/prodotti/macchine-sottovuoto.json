@@ -9,14 +9,14 @@
     "price": {
       "value": 40.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 78,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 77,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Sigillatura rapida e funzionamento continuo: Dotata della tecnologia Globefish per il lavoro continuo ad alta velocità, la macchina sottovuoto Bonsenkitchen sigilla sottovuoto 30 sacchetti continuamente in soli 15 minuti, risparmiando tempo per la lavorazione di grandi quantità di cibo. Con pulsanti di controllo intuitivi e istruzioni chiare, la sigillatura sottovuoto è facile e veloce da padroneggiare, anche per i principianti.",
@@ -33,6 +33,10 @@
       {
         "value": 40.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 40.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -46,14 +50,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 78,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 77,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Sigillatura sottovuoto rapida: Dotata della tecnologia Globefish che funziona ad alta velocità, la macchina per il sottovuoto Bonsenkitchen può sottovuoto 30 sacchetti in soli 15 minuti, facendoti risparmiare tempo quando hai a che fare con grandi quantità di cibo.",
@@ -70,6 +74,10 @@
       {
         "value": 39.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -83,14 +91,14 @@
     "price": {
       "value": 123.42,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 352,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 325,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Alte Prestazioni per un Sottovuoto Professionale - La Doppia Pompa di Aspirazione (20L/min) e le funzioni avanzate e automatiche garantiscono una conservazione ottimale degli alimenti, proteggendoli dall’aria e preservando freschezza e qualità nutrizionali fino a 5 volte più a lungo.",
@@ -107,11 +115,15 @@
       {
         "value": 123.42,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 123.42,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 169.9,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -122,15 +134,15 @@
     "model": "ZB-S95",
     "image": "https://m.media-amazon.com/images/I/51BR4TvBHDL._SL500_.jpg",
     "price": {
-      "value": 170.47,
+      "value": 149.73,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Doppia modalità di vuoto: conserva tutto, dalle bacche tenere alle carni dure senza sforzo con questa sigillatrice sottovuoto per alimenti. Utilizza la \"modalità automatica\" per cibi solidi e preparazione dei pasti; i sensori di pressione integrati si spengono automaticamente quando si raggiunge una perfetta tenuta ermetica. Per oggetti fragili come mirtilli freschi, biscotti o formaggi morbidi, passa alla \"Modalità manuale\". Basta premere e rilasciare per controllare l'esatto livello di aspirazione, bloccando la freschezza senza schiacciare o schiacciare i tuoi ingredienti delicati",
@@ -147,6 +159,10 @@
       {
         "value": 170.47,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 149.73,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -159,7 +175,7 @@
     "price": {
       "value": 89.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -194,18 +210,22 @@
       {
         "value": 89.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 89.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "VS6601S",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 9200,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 6874,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -218,14 +238,14 @@
     "price": {
       "value": 129.9,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 352,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 325,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "ALTE PRESTAZIONI CON DOPPIA POMPA – La doppia pompa di aspirazione da 20L/min, con pressione massima di -0.9 bar, protegge gli alimenti dall’aria e li mantiene freschi fino a 5 volte più a lungo, aiutandoti a ridurre gli sprechi alimentari.",
@@ -242,11 +262,15 @@
       {
         "value": 129.9,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 129.9,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 169.9,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -259,14 +283,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 41579,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 24911,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【𝐒𝐢𝐠𝐢𝐥𝐥𝐚𝐭𝐮𝐫𝐚 𝐀𝐮𝐭𝐨𝐦𝐚𝐭𝐢𝐜𝐚 & 𝐌𝐨𝐝𝐚𝐥𝐢𝐭à 𝐌𝐮𝐥𝐭𝐢𝐩𝐥𝐞】 Premi il pulsante Vac/Seal per avviare automaticamente il processo di aspirazione dell’aria e sigillatura in circa 12–18 secondi, oppure premi Seal per sigillare i sacchetti senza aspirare l’aria. Per un controllo manuale, tieni premuto il pulsante Vac/Pulse, quindi premi Seal quando viene raggiunto il livello di vuoto desiderato. Premi brevemente Vac/Pulse per mettere sottovuoto contenitori e bottiglie compatibili utilizzando il tubo in dotazione.",
@@ -283,11 +307,15 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -297,16 +325,16 @@
     "brand": "Vihoom",
     "image": "https://m.media-amazon.com/images/I/41VasxDCyfL._SL500_.jpg",
     "price": {
-      "value": 29.99,
+      "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 1169,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1094,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Freschezza Duratura】Macchina sottovuoto alimenti mantiene la freschezza degli alimenti fino a 8 volte più a lungo ed è completamente naturale, senza conservanti e più sicura, consentendo ai cibi congelati di perdere meno umidità",
@@ -323,11 +351,15 @@
       {
         "value": 29.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 27.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 32.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -340,14 +372,14 @@
     "price": {
       "value": 359.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 194367,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 202991,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Capacità da 6 L e compatibilità con diversi sacchetti】 La camera da 6 L (31,2 × 26,4 × 8,1 cm) offre spazio sufficiente per alimenti di grandi dimensioni e porzioni familiari. Sigilla facilmente cibi solidi e liquidi come zuppe e marinate senza fuoriuscite. Compatibile con sacchetti lisci per macchina a campana e con rotoli goffrati o zigrinati, per la massima versatilità nell'uso quotidiano.",
@@ -364,11 +396,15 @@
       {
         "value": 359.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 359.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 399.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -380,7 +416,7 @@
     "price": {
       "value": 142.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -415,6 +451,10 @@
       {
         "value": 142.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 142.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -427,7 +467,7 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -461,18 +501,22 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 64.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "VS3019-V2",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 3205,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 2724,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -485,14 +529,14 @@
     "price": {
       "value": 28.21,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 1202,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 933,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "℉【Temp+/Temp & Automatico】La macchina per sottovuoto migliorata di ESoundvol consente un controllo flessibile della temperatura per evitare che il sacchetto si bruci a causa di temperature troppo elevate. Basta toccare \"Temp+\" o \"Temp-\" per controllare il processo di sottovuoto e sigillare i tuoi alimenti. Grazie al sistema di sigillatura automatica, i cibi possono essere conservati fino a 10 volte più a lungo senza l'uso di conservanti. Ciò riduce lo spreco alimentare e previene efficacemente la perdita di umidità, vitamine, nutrienti e aromi. Adatta per carne, pesce, frutta, verdura, polveri, formaggi, ecc.",
@@ -509,11 +553,15 @@
       {
         "value": 28.21,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 28.21,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 32.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -526,14 +574,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1231,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1448,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "8L/min Forte Potenza di Aspirazione: La pompa del vuoto migliorata da 125W ad alte prestazioni fornisce una potenza di aspirazione forte e stabile, la tecnologia globefish per il funzionamento continuo ad alta velocità,aspira gli alimenti più velocemente e più strettamente rispetto alle macchine ordinarie.La sigillatrice sottovuoto è adatta alla cottura sous-vide e può anche rimuovere efficacemente l'aria dal sacchetto per evitare il congelamento e mantenere gli alimenti freschi fino a 25 giorni",
@@ -550,6 +598,10 @@
       {
         "value": 69.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -560,16 +612,16 @@
     "brand": "Vpcok Direct",
     "image": "https://m.media-amazon.com/images/I/51ZfF2FlmOL._SL500_.jpg",
     "price": {
-      "value": 36.99,
+      "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1654,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 2408,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Elementi Essenziali per Cucina】Utilizzare macchina sottovuoto alimenti per la conservazione degli alimenti sottovuoto, il tempo di freschezza può essere esteso di 6-8 volte, riducendo lo spreco di cibo, e prevenire efficacemente la perdita di umidità, mantenendo i nutrienti originali, in modo che la vostra famiglia mangiare più sano.",
@@ -586,8 +638,16 @@
       {
         "value": 36.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 33.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 36.99,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
+    }
   },
   {
     "asin": "B003F0WKDM",
@@ -599,14 +659,14 @@
     "price": {
       "value": 80.42,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 16065,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 12611,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "🌿 PIÙ FRESCHI PIÙ A LUNGO – Che si tratti di carne fresca, pesce, frutta o verdura, con la macchina sottovuoto alimenti CASO VC 10 i tuoi cibi dureranno fino a 8 volte di più e saranno protetti dalle bruciature da congelamento.",
@@ -623,6 +683,10 @@
       {
         "value": 80.42,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 80.42,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -636,14 +700,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 4433,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 5918,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Prestazioni potenti: Dotata di quattro pompe per vuoto aggiornate e della tecnologia avanzata Globefish, la nostra sigillatrice per alimenti ad alta potenza offre una forte aspirazione, sigillando sottovuoto 50 sacchetti in soli 20 minuti. Ottieni un'aspirazione più rapida e sigillature più strette rispetto alle normali macchine sigillatrici. Perfetto per la conservazione degli alimenti sfusi, facendoti risparmiare tempo e denaro.",
@@ -660,6 +724,10 @@
       {
         "value": 99.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -671,16 +739,16 @@
     "model": "QH-215",
     "image": "https://m.media-amazon.com/images/I/41HX-GhM2iL._SL500_.jpg",
     "price": {
-      "value": 59.99,
+      "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 4739,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 6493,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Potente Motore Doppia Pompa in Rame da 85KPA】La macchina sottovuoto alimenti Acmeenjoy con motore in rame puro garantisce una potente aspirazione di 85Kpa, rimuove efficacemente l'aria e preserva la freschezza degli alimenti 5 volte più a lungo",
@@ -697,8 +765,16 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 59.99,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
+    }
   },
   {
     "asin": "B0F838CXZ5",
@@ -710,14 +786,14 @@
     "price": {
       "value": 27.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 7678,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 7905,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Sigillatura Eccellente & Freschezza Duratura: La macchina sottovuoto con barra saldante da 30 cm per chiusura ermetica – protegge carne, pesce e verdure dalle bruciature da freezer e mantiene intatti sapore e consistenza. Una macchina sottovuoto che fa la differenza in freschezza.",
@@ -734,6 +810,10 @@
       {
         "value": 27.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 27.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -747,14 +827,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 9962,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 8549,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Funzionamento completamente automatico: La macchina sottovuoto alimenti adotta un design a doppia camera e un rilevamento intelligente delle partizioni. La zona del vuoto (zona verde) viene automaticamente evacuata e sigillata; Dopo aver inserito il sacchetto, la zona chiusa (coperchio rosso) si chiude automaticamente, senza dover premere ulteriormente il coperchio.",
@@ -771,6 +851,10 @@
       {
         "value": 69.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -784,14 +868,14 @@
     "price": {
       "value": 31.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 4905,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 4932,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "1.【fresco più a lungo】: sistema di sigillatura macchina sottovuoto per alimenti automatico, il cibo può essere conservato fino a 10 volte più a lungo senza conservanti. vengono mantenute vitamine, sostanze nutritive e aromi. adatto per carne, pesce, frutta, verdura, polvere, formaggio, ecc.",
@@ -808,6 +892,10 @@
       {
         "value": 31.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 31.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -820,7 +908,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -844,18 +932,22 @@
       {
         "value": 109.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 109.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 139.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "VS8001G",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 14503,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 15295,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -867,7 +959,7 @@
     "price": {
       "value": 86.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -891,11 +983,15 @@
       {
         "value": 86.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 86.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 139.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -907,7 +1003,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -931,6 +1027,10 @@
       {
         "value": 69.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -943,7 +1043,7 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -967,6 +1067,10 @@
       {
         "value": 119.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 119.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -1008,12 +1112,16 @@
       {
         "value": 90.93,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 90.93,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "price": {
       "value": 90.93,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     }
   },
@@ -1026,7 +1134,7 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -1064,11 +1172,15 @@
       {
         "value": 139.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 139.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 149,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {

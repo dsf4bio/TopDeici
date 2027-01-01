@@ -9,14 +9,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 292,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 287,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Regolabarba uomo PRO King C. Gillette con selettore di precisione dotato di 40 impostazioni di lunghezza",
@@ -33,6 +33,10 @@
       {
         "value": 34.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 34.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -46,14 +50,14 @@
     "price": {
       "value": 42.05,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 1512,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1568,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Tecnologia OneBlade: la lama dai movimenti estremamente rapidi (12.000 al minuto) è efficace anche sui peli più lunghi; il doppio sistema di protezione, costituito da un rivestimento scorrevole e punte arrotondate, rende la rasatura più semplice e confortevole",
@@ -70,11 +74,15 @@
       {
         "value": 42.05,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 42.05,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 54.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -87,14 +95,14 @@
     "price": {
       "value": 34.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 22,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 24,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Tecnologia OneBlade: la lama dai movimenti estremamente rapidi (12.000 al minuto) è efficace anche sui peli più lunghi. Il doppio sistema di protezione, costituito da un rivestimento scorrevole e punte arrotondate, rende la rasatura più semplice e confortevole",
@@ -111,11 +119,15 @@
       {
         "value": 34.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 34.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 49.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -128,14 +140,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 1114,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1184,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Lame autoaffilanti con punte arrotondate progettate per essere delicate sulla pelle, rimanendo sempre affilate senza bisogno di lubrificazione; le lame non corrosive facilitano anche la pulizia",
@@ -152,11 +164,15 @@
       {
         "value": 29.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -168,7 +184,7 @@
     "price": {
       "value": 70.19,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -205,6 +221,10 @@
       {
         "value": 70.19,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 70.19,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -216,7 +236,7 @@
     "price": {
       "value": 62.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -252,11 +272,15 @@
       {
         "value": 62.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 62.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 84.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -265,9 +289,9 @@
     "title": "Panasonic ER-GB62-H503 Regolabarba e Tagliacapelli da Uomo",
     "brand": "Panasonic",
     "price": {
-      "value": 40.3,
+      "value": 38.82,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -306,11 +330,15 @@
       {
         "value": 40.3,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 38.82,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 64.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -319,9 +347,9 @@
     "title": "Panasonic ER-GB37-K503 Regolabarba e Tagliacapelli Wet & Dry",
     "brand": "Panasonic",
     "price": {
-      "value": 29.9,
+      "value": 27.73,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -361,8 +389,16 @@
       {
         "value": 29.9,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 27.73,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 29.99,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
+    }
   },
   {
     "asin": "B0HC6GMHSS",
@@ -374,14 +410,14 @@
     "price": {
       "value": 109.97,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 1976,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 2204,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "PRECISIONE PROFESSIONALE E 100% CONTROLLO: il miglior regolabarba uomo di Braun, ti permette di tagliare, radere, rifinire e curare i dettagli con strumenti da barbiere di alta qualità per linee perfette, sfumature morbide e finiture uniformi",
@@ -398,11 +434,15 @@
       {
         "value": 109.97,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 109.97,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 179.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -413,7 +453,7 @@
     "price": {
       "value": 42.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -453,18 +493,22 @@
       {
         "value": 42.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 42.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "7500435245029",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 474,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 481,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -475,7 +519,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -511,18 +555,22 @@
       {
         "value": 49.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 74.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "7500435244947",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 1408,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 1391,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -533,16 +581,16 @@
     "model": "BT7660/15",
     "image": "https://m.media-amazon.com/images/I/41TzYp6rw-L._SL500_.jpg",
     "price": {
-      "value": 55.75,
+      "value": 55.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 3807,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 3612,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Le lame in metallo autoaffilanti offrono maggiore resistenza per la massima precisione, rimanendo sempre affilate senza bisogno di lubrificazione; queste lame non corrosive facilitano anche la pulizia",
@@ -559,11 +607,15 @@
       {
         "value": 55.75,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 55.77,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 79.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -574,16 +626,16 @@
     "model": "7500435244824",
     "image": "https://m.media-amazon.com/images/I/41-+QFPawjL._SL500_.jpg",
     "price": {
-      "value": 153.2,
+      "value": 152.6,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 3585,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 3706,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "PRECISIONE PROFESSIONALE E 100% CONTROLLO: il miglior regolabarba uomo di Braun, ti permette di tagliare, radere, rifinire e curare i dettagli con strumenti da barbiere di alta qualità per linee perfette, sfumature morbide e finiture uniformi",
@@ -600,8 +652,16 @@
       {
         "value": 153.2,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 152.6,
+        "at": "2027-01-01T12:48:02.189Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 159.99,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
+    }
   },
   {
     "asin": "B0F71KRBPP",
@@ -613,14 +673,14 @@
     "price": {
       "value": 48.77,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 6610,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 6424,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Le lame in metallo autoaffilanti offrono maggiore resistenza per la massima precisione, rimanendo sempre affilate senza bisogno di lubrificazione; le lame non corrosive facilitano anche la pulizia",
@@ -637,11 +697,15 @@
       {
         "value": 48.77,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 48.77,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -654,14 +718,14 @@
     "price": {
       "value": 25.17,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 6291,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 6482,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "LAME IN CERAMICA – Rivestimento ceramico per una regolazione controllata della barba; lame autoaffilanti progettate per mantenere la capacità di taglio.",
@@ -678,11 +742,15 @@
       {
         "value": 25.17,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 25.17,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 29.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -692,9 +760,9 @@
     "brand": "kensen",
     "image": "https://m.media-amazon.com/images/I/41FWq2MVLOL._SL500_.jpg",
     "price": {
-      "value": 44.83,
+      "value": 45.23,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -718,11 +786,15 @@
       {
         "value": 44.83,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 45.23,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 49.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {

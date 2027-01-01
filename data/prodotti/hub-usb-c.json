@@ -9,14 +9,14 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 653,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 671,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "[ Espansione 10 In 1 ] Questo hub USB C 10 in 1 offre due porte HDMI 8K30Hz/4K60Hz, una porta Ethernet gigabit rj45, una porta di ricarica USB C 100W Power Delivery, due slot per lettori di schede SD/TF, due porte dati USB C 3.0/USB A 3.0 e due porte dati USB A 2.0. Nota: verificare che la porta USB C del computer host supporti la trasmissione video per far funzionare la porta HDMI dell'hub.",
@@ -33,11 +33,15 @@
       {
         "value": 37.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 37.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -50,14 +54,14 @@
     "price": {
       "value": 135.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 8569,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 11782,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Docking station dual HDMI: Dock Plug & Play con 2x HDMI, 1x DisplayPort, 2x USB-C 10Gb, 4x USB-A 5Gb, 2.5G Ethernet, jack audio da 3,5 mm e 1x porta DC. Include sia un adattatore caricatore 130W che un cavo USB-C. Collega il tuo PC a più periferiche con un solo cavo USB-C, semplificando il flusso di lavoro.",
@@ -74,6 +78,10 @@
       {
         "value": 135.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 135.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -85,7 +93,7 @@
     "price": {
       "value": 35.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -123,11 +131,15 @@
       {
         "value": 35.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 35.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -140,14 +152,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1088,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 969,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "【Plug-Play ,Forte Dissipazione del Calore , Dimensioni Portatili】: Lemorele Hub usb c docking station ethernet plug and play senza driver, impostazioni o software. Microchip intelligente integrato e una varietà di sistemi di protezione per prevenire sovracorrente, sovratensione, cortocircuito e alta temperatura, per garantire la sicurezza del trasferimento e dell'archiviazione dei file. Hub usb c dimensioni portatili: 17 * 4.2 * 1.6 cm, cavo: 20 cm, adatto per tasca, borsa per laptop, portafoglio.",
@@ -164,6 +176,10 @@
       {
         "value": 39.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -175,7 +191,7 @@
     "price": {
       "value": 31,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -209,6 +225,10 @@
       {
         "value": 31,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 31,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -220,7 +240,7 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -259,6 +279,10 @@
       {
         "value": 36.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 36.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -270,7 +294,7 @@
     "price": {
       "value": 35.54,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -310,11 +334,15 @@
       {
         "value": 35.54,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 35.54,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 39.49,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -327,14 +355,14 @@
     "price": {
       "value": 169.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 167612,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 169565,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "La docking station per switch KVM USB-C per 2 laptop e 2 monitor consente l'utilizzo simultaneo di due laptop con due monitor, oltre a una tastiera, un mouse e altre periferiche USB. Passa rapidamente e facilmente tra i computer tramite pulsante frontale o controller esterno e crea una postazione di lavoro a doppio laptop ordinata per l'ufficio domestico e il lavoro. Si prega di notare: le porte host USB-C dei laptop devono supportare Thunderbolt 3 o superiore e consentire l'uscita video tramite USB-C.",
@@ -351,6 +379,10 @@
       {
         "value": 169.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 169.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -362,7 +394,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -400,18 +432,22 @@
       {
         "value": 79.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "Spacemate Air Win",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 999,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 989,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -422,7 +458,7 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -458,6 +494,10 @@
       {
         "value": 29.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -471,14 +511,14 @@
     "price": {
       "value": 93.49,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 6323,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 9010,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "[13-in-1, Espansione Completa] Questa Docking Station integra tutte le funzioni di conversione, un solo dispositivo centralizza le tue esigenze da scrivania. 2 porte HDMI 4K 60 Hz, 1 porta DisplayPort 4K 120 Hz, 5 porte dati USB A/C (1×USB‑A 3.2 10 Gbps, 1×USB‑C 3.2 10 Gbps, 2×USB‑A 5 Gbps, 1×USB‑C 5 Gbps), 1 porta Ethernet 2,5 G, 1 porta USB‑C PD 140 W, 1 lettore SD/TF, 1 jack audio 3,5 mm.",
@@ -495,11 +535,15 @@
       {
         "value": 93.49,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 93.49,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 98.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -510,16 +554,16 @@
     "model": "40AY0090EU",
     "image": "https://m.media-amazon.com/images/I/21vypiT7vcL._SL500_.jpg",
     "price": {
-      "value": 159.74,
+      "value": 157.16,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 4485,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 4845,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Compatibilità USB-C universale: Funziona con qualsiasi notebook dotato di USB-C Alt-Mode o Thunderbolt. Supporta Windows, macOS e Linux. Pensato per ambienti ibridi e modalità di lavoro flessibili.",
@@ -536,6 +580,10 @@
       {
         "value": 159.74,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 157.16,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -549,14 +597,14 @@
     "price": {
       "value": 26.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 823,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 815,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "[ 6 In 1 Più Efficiente ] Grazie a questo hub USB C 6 in 1, il vostro laptop non è più limitato dalle sue porte originali. Collegando questo hub alla porta USB C, è possibile aggiungere immediatamente una porta Gigabit Ethernet, una porta HDMI 4K, una porta di ricarica da 100 W e tre porte USB 3.0 per il PC, migliorando notevolmente l'efficienza.",
@@ -573,11 +621,15 @@
       {
         "value": 26.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 26.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 29.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -590,14 +642,14 @@
     "price": {
       "value": 53.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 5199,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 3189,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "[ 12 in 1 Extension ] Questo hub USB C dispone di 2 porte HDMI 4K@60Hz, 1 porta DisplayPort 4K@120Hz, 2 porte USB-C 10Gbps, 2 porte USB-A 2.0, 1 porta RJ45 Gigabit, 1 porta di ricarica USB-C PD100W, lettore di schede SD/TF e 1 porta audio da 3,5 mm. Nota: verificare che la porta USB-C del computer supporti l'uscita del segnale video (modalità DP Alt) per far funzionare le porte HDMI e la porta DP dell'hub.",
@@ -614,11 +666,15 @@
       {
         "value": 53.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 53.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 79.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -631,14 +687,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 6579,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 8181,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Espansione potente: trasforma una delle porte USB-C del tuo laptop con questa docking station in 11 potenti funzioni, con una porta dati USB-C da 10 Gbps, una porta dati USB-A da 10 Gbps, una porta HDMI 4K, una porta di ingresso USB-C da 100 W, due porte dati USB-A da 480 Mbit/s, una porta di ingresso Ethernet. un connettore AUX e Slot per schede di memoria microSD/SD.",
@@ -655,11 +711,15 @@
       {
         "value": 59.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -672,14 +732,14 @@
     "price": {
       "value": 82.88,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 7037,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 7216,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Ricarica veloce fino a 100W: Alimenta il proprio laptop USB-C con 65W (incluso) o spingi fino a 100W con l’adattatore opzionale da 135W.",
@@ -696,11 +756,15 @@
       {
         "value": 82.88,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 82.88,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 106.9,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -712,14 +776,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 2352,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 2118,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "features": [
       "Opzioni di visualizzazione versatili: il nostro hub USB-C si collega a un proiettore o a un monitor tramite HDMI (4K) o VGA (1080p). Basta scegliere l'opzione più adatta al proprio schermo per godersi immagini nitide. Perfetto per sale riunioni, presentazioni ai clienti e attività multitasking su più dispositivi",
@@ -736,6 +800,10 @@
       {
         "value": 29.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -747,7 +815,7 @@
     "price": {
       "value": 34.44,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -785,18 +853,22 @@
       {
         "value": 34.44,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 34.44,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 36.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     },
     "model": "6 in 1",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 2029,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "salesRank": 2300,
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   },
   {
@@ -807,7 +879,7 @@
     "price": {
       "value": 32.58,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -832,6 +904,10 @@
       {
         "value": 32.58,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 32.58,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -843,7 +919,7 @@
     "price": {
       "value": 129.04,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -868,6 +944,10 @@
       {
         "value": 129.04,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 129.04,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ]
   },
@@ -879,7 +959,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2026-12-31T21:52:13.529Z",
+      "checkedAt": "2027-01-01T12:48:02.189Z",
       "source": "api"
     },
     "rating": {
@@ -917,11 +997,15 @@
       {
         "value": 79.99,
         "at": "2026-12-31T21:52:13.529Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2027-01-01T12:48:02.189Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2026-12-31T21:52:13.529Z"
+      "checkedAt": "2027-01-01T12:48:02.189Z"
     }
   }
 ]
