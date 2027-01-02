@@ -9,14 +9,14 @@
     "price": {
       "value": 239.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 15334,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 12630,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "🌪️【Potente Aspirazione 10000 Pa & Doppio Sistema Anti-Groviglio】Il robot aspirapolvere MONSGA MR7 PRO dispone di 3 livelli di aspirazione regolabili con picco di 10000 Pa. Il doppio sistema anti-groviglio blocca l’arrotolamento dei peli, evitandoti la fastidiosa pulizia frequente del rullo spazzola. Grazie alla modalità boost automatica per tappeti, la potenza di aspirazione cresce istantaneamente del 200% per una pulizia profonda. Rimuove facilmente sporco ostinato, peli animali e briciole su tappeti, pavimenti in legno e piastrelle, eliminando polvere e detriti da ogni angolo della casa. Il compagno perfetto, affidabile ed efficiente per tutte le tue pulizie domestiche quotidiane.",
@@ -37,11 +37,15 @@
       {
         "value": 239.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 239.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 349.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -52,15 +56,15 @@
     "model": "Qrevo L",
     "image": "https://m.media-amazon.com/images/I/31eVbrlyaXL._SL500_.jpg",
     "price": {
-      "value": 414.26,
+      "value": 413.92,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Area di applicazione: Superfici rigide, Larghezza: 381 mm, Lunghezza: 488 mm, Profondità: 353 mm, Peso (kg): 9,65 kg",
@@ -81,6 +85,10 @@
       {
         "value": 414.26,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 413.92,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -92,15 +100,15 @@
     "model": "W9",
     "image": "https://m.media-amazon.com/images/I/41B6PQSiXwL._SL500_.jpg",
     "price": {
-      "value": 205.56,
+      "value": 185.03,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Eccellente potenza di aspirazione da 8000 Pa per una pulizia profonda: sperimentate una nuova dimensione di purezza con il robot aspirapolvere Vexilar W9. Con un'estrema potenza di aspirazione di 8000 Pa, questo robot aspirapolvere rimuove facilmente polvere, peli di animali domestici e sporco ostinato da pavimenti duri e dalle fibre di moquette profonde. Grazie alla regolazione della potenza di aspirazione a 3 livelli, si adatta in modo flessibile a qualsiasi attività di pulizia",
@@ -121,6 +129,10 @@
       {
         "value": 205.56,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 185.03,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -132,7 +144,7 @@
     "price": {
       "value": 599.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -173,14 +185,18 @@
       {
         "value": 599.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 599.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "roborock Qrevo S Pro",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 21,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 18,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -193,14 +209,14 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 118,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 129,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Tecnologia intelligente brevettata Freemove 3.0】Il robot aspirapolvere Lefant M210 è dotato dell’esclusiva tecnologia Freemove 3.0 a 720°, che utilizza sensori a infrarossi ad alta precisione per evitare urti, ostacoli e cadute dalle scale. Rileva in tempo reale mobili, pareti e cavi, adattandosi all’ambiente della casa senza bloccarsi. Questa navigazione intelligente garantisce una pulizia fluida e continua, ideale per chi desidera una casa ordinata ogni giorno senza interventi manuali.",
@@ -221,11 +237,15 @@
       {
         "value": 99.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 199.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -238,14 +258,14 @@
     "price": {
       "value": 360,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 612053,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 621312,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Funzioni: aspirazione e scopa",
@@ -266,6 +286,10 @@
       {
         "value": 360,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 360,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -277,7 +301,7 @@
     "price": {
       "value": 699.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -317,6 +341,10 @@
       {
         "value": 699.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 699.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -328,16 +356,16 @@
     "model": "RLL88HE",
     "image": "https://m.media-amazon.com/images/I/31rEZ63HTxL._SL500_.jpg",
     "price": {
-      "value": 719.17,
+      "value": 718.35,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1897,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2414,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Mantiene pulita la stazione mentre affronta le macchie ostinate: Il sistema di auto-pulizia dei moci ThermoHub a 100 °C utilizza un vassoio di lavaggio riscaldato con PTC per pulire i panni per mocio con un lavaggio ad alta temperatura, offrendo un risultato più igienico. Il calore aiuta a sciogliere i residui di unto, riduce l'accumulo di cattivi odori e favorisce l'igiene dei moci dopo l'uso regolare, contribuendo a mantenere una casa più pulita e pavimenti più freschi con meno interventi di pulizia manuale",
@@ -358,6 +386,10 @@
       {
         "value": 719.17,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 718.35,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -371,14 +403,14 @@
     "price": {
       "value": 398.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 20329,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 24211,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "𝐏𝐨𝐭𝐞𝐧𝐳𝐚 𝐝𝐢 𝐚𝐬𝐩𝐢𝐫𝐚𝐳𝐢𝐨𝐧𝐞 𝟐𝟓.𝟎𝟎𝟎 𝐏𝐚: La potente aspirazione raccoglie polvere fine, peli di animali, briciole e detriti più grandi in tutta la casa.",
@@ -399,6 +431,10 @@
       {
         "value": 398.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 398.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -410,7 +446,7 @@
     "price": {
       "value": 440.11,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -449,6 +485,10 @@
       {
         "value": 440.11,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 440.11,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -496,8 +536,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 2896,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 4639,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -510,14 +550,14 @@
     "price": {
       "value": 79.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 1210,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1668,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Pulizia organizzata in ogni angolo: grazie alla navigazione giroscopica e al design compatto (300 mm di diametro e 80 mm di altezza), il robot si muove con efficienza in ogni stanza e accede facilmente sotto i mobili e negli spazi ristretti.",
@@ -538,11 +578,15 @@
       {
         "value": 79.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 79.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 89.9,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -555,14 +599,14 @@
     "price": {
       "value": 142.49,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 4582,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 3199,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "🏠 【FINO A 90 GIORNI SENZA SVUOTARE – STAZIONE DI AUTOSVUOTAMENTO DA 2,5 L】 Il robot aspirapolvere lavapavimenti VONKO S6 Pro è dotato di una stazione di autosvuotamento automatico da 2,5 L, che trasferisce la polvere dal contenitore del robot al sacchetto in soli 10 secondi. Il sistema di filtrazione trattiene il 99,9% delle particelle, riducendo il contatto diretto con la polvere. Il sacchetto può durare fino a 90 giorni prima della sostituzione, per una pulizia quotidiana più pratica e meno manutenzione. Ideale per famiglie, persone allergiche e case con animali domestici.",
@@ -583,11 +627,15 @@
       {
         "value": 142.49,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 142.49,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 299.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -600,14 +648,14 @@
     "price": {
       "value": 119,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 2707,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 4194,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Navigazione laser per una pulizia precisa. Utilizza una tecnologia avanzata per creare una mappa interattiva della tua casa, consentendo una pulizia accurata e personalizzata di ogni ambiente, indipendentemente dalla quantità di luce ambientale. La mappatura rapida e precisa, unita al posizionamento accurato, riduce gli errori di navigazione e garantisce l'identificazione perfetta di ogni area.",
@@ -628,11 +676,15 @@
       {
         "value": 119,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 119,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 139,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -645,14 +697,14 @@
     "price": {
       "value": 379.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 519,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 419,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Robot aspirapolvere da 25.000 Pa per una pulizia profonda Elimina polvere, peli di animali domestici, briciole e detriti con la potenza di aspirazione HyperForce da 25.000 Pa. Questo robot aspirapolvere e lavapavimenti roborock Qrevo 2 Pro aumenta automaticamente la potenza di aspirazione sui tappeti, garantendo al contempo una pulizia efficace su pavimenti in legno, piastrelle e altre superfici dure.",
@@ -673,11 +725,15 @@
       {
         "value": 379.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 379.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 449.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -688,7 +744,7 @@
     "price": {
       "value": 1099,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -715,6 +771,10 @@
       {
         "value": 1099,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1099,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -726,7 +786,7 @@
     "price": {
       "value": 699.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -768,6 +828,10 @@
       {
         "value": 699.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 699.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -779,7 +843,7 @@
     "price": {
       "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -808,6 +872,10 @@
       {
         "value": 299.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 299.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -863,7 +931,7 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -878,6 +946,10 @@
       {
         "value": 139.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 139.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },

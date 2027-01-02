@@ -9,13 +9,13 @@
     "price": {
       "value": 2706.89,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "TV 77 POLLICI LG OLED CON PIXEL AUTO-ILLUMINANTI: la miglior tecnologia per goderti film, sport e videogiochi, grazie ai pixel autoilluminanti che ti danno colori perfetti, nero perfetto e contrasto infinito",
@@ -36,6 +36,10 @@
       {
         "value": 2706.89,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 2706.89,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -49,14 +53,14 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 95,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 75,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【4K HDR10】Guarda i tuoi contenuti preferiti in una nitidissima risoluzione 4K. L’HDR10 migliora la qualità dell’immagine offrendo contrasti più intensi e colori più ricchi. Goditi ogni dettaglio, sia nelle scene più scure che in quelle più luminose. Un grande passo avanti rispetto all’HD standard.",
@@ -77,6 +81,10 @@
       {
         "value": 299,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 299,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -90,13 +98,13 @@
     "price": {
       "value": 1348.49,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "La vera esperienza OLED ti dà solo i creatori dell'unico nero puro, ora con l'unico bianco puro perché sviluppiamo la tecnologia che porta il piacere dei tuoi contenuti a un livello superiore: pannello LG OLED evo, smart TV personalizzato e processore intelligente.",
@@ -117,6 +125,10 @@
       {
         "value": 1348.49,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1348.49,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -130,14 +142,14 @@
     "price": {
       "value": 249,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 225,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 245,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "AI 4K UPSCALER: Dai vita ai tuoi contenuti preferiti in qualità 4K. I modelli di deep learning analizzano texture e contorni nelle immagini a bassa risoluzione, ricostruiscono i dettagli mancanti, affinano le texture e riducono il rumore, portando i tuoi classici preferiti e i tuoi streaming preferiti ai nostri standard moderni.",
@@ -158,6 +170,10 @@
       {
         "value": 249,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 249,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -169,7 +185,7 @@
     "price": {
       "value": 208.34,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -209,14 +225,18 @@
       {
         "value": 208.34,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 208.34,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "32LQ63006LA.API",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 4340,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 3794,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -229,14 +249,14 @@
     "price": {
       "value": 1202.6,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 89795,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 87908,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "RGB MINILED: Ogni LED di questa retroilluminazione utilizza tre diodi singoli, uno rosso, uno verde e uno blu, che funzionano in modo indipendente per creare il colore direttamente dalla sorgente. Questa retroilluminazione RGB MiniLED raggiunge fino al 100% della copertura cromatica BT.2020, offrendo prestazioni cromatiche superiori con tonalità più ricche e precise in ogni scena.",
@@ -257,6 +277,10 @@
       {
         "value": 1202.6,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1202.6,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -270,13 +294,13 @@
     "price": {
       "value": 511.15,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "La smart TV che ha senso: i televisori Roku Select Series sono costruiti da Roku per offrire agli spettatori un'esperienza di streaming brillante a un valore incredibile.",
@@ -297,6 +321,10 @@
       {
         "value": 511.15,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 511.15,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -310,14 +338,14 @@
     "price": {
       "value": 130,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 131,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 86,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【QLED】Vivi immagini mozzafiato con la tecnologia QLED, che offre colori vivaci, contrasti intensi e una nitidezza straordinaria. Grazie alla tecnologia Quantum Dot, oltre un miliardo di colori realistici prendono vita sullo schermo. Goditi neri più profondi, bianchi più luminosi e un’esperienza visiva davvero immersiva.",
@@ -338,6 +366,10 @@
       {
         "value": 130,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 130,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -351,14 +383,14 @@
     "price": {
       "value": 379,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 557,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 468,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "HI-QLED COLOUR: Goditi uno spettacolo con colori vividi e autentici. Ogni fotogramma è ricco, luminoso e fedele alla realtà, assicurando che ogni tonalità, dai pastelli più delicati ai toni più intensi, risalti con una chiarezza straordinaria.",
@@ -379,11 +411,15 @@
       {
         "value": 379,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 379,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 449,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -394,7 +430,7 @@
     "price": {
       "value": 1185.29,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -436,14 +472,18 @@
       {
         "value": 1185.29,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1185.29,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "OLED48A16LA.APID",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 1096483,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1095686,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -456,14 +496,14 @@
     "price": {
       "value": 339,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 296279,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 296646,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Smart TV",
@@ -481,6 +521,10 @@
       {
         "value": 339,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 339,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -492,7 +536,7 @@
     "price": {
       "value": 904.93,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -521,13 +565,17 @@
       {
         "value": 904.93,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 904.93,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "55R5D5",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -540,8 +588,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 40424,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 52997,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "TV 32\"\" LG FULLHD EU SMART BIANCO USB DVBT2 DVBS2 4CORE AI WEBOS"
@@ -567,14 +615,14 @@
     "price": {
       "value": 729.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 58220,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 72657,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "DISPLAY 4K HDR: TV TCL C7L da 55\" con risoluzione 3840 x 2160, tecnologia SQD-Mini LED e luminosità schermo di 2700 cd/m².",
@@ -595,6 +643,10 @@
       {
         "value": 729.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 729.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -644,8 +696,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 11560,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 14194,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -658,14 +710,14 @@
     "price": {
       "value": 279.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 3293,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1864,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "L'esperienza Fire TV integrata ha tutto ciò che ami in un unico posto. Accedi ai tuoi contenuti preferiti, tutto tramite un'unica schermata iniziale.",
@@ -686,6 +738,10 @@
       {
         "value": 279.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 279.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -699,14 +755,14 @@
     "price": {
       "value": 319,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 15439,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 12930,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "QLED E RISOLUZIONE 4K: il televisore Haier H6 da 43 pollici offre immagini 4K Ultra HD nitide e dettagliate con la tecnologia QLED, per colori vividi e realistici in film, serie TV, sport e giochi",
@@ -727,6 +783,10 @@
       {
         "value": 319,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 319,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -740,14 +800,14 @@
     "price": {
       "value": 329,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 1582,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1168,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "4K HDR intuitivo: Sperimenta una straordinaria qualità dell'immagine 4K HDR. Goditi i dettagli luminosi, i neri profondi e i colori ricchi. Un'esperienza cinematografica a casa tua. Supporta HDR10, HDR10+ e HLG.",
@@ -768,11 +828,15 @@
       {
         "value": 329,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 329,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 499,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -784,14 +848,14 @@
     "price": {
       "value": 129,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 95,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 75,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Dolby Audio】Lasciati avvolgere da un suono cinematografico con Dolby Audio. Le tecnologie audio avanzate offrono un audio surround multidimensionale che si muove intorno a te, come nella realtà. Ascolta ogni dettaglio con assoluta chiarezza — dai dialoghi più sussurrati alle scene d’azione più intense. È come essere al centro dell’azione, sia che tu stia guardando un film, sia che stia giocando.",
@@ -812,6 +876,10 @@
       {
         "value": 129,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 129,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -823,16 +891,16 @@
     "model": "43V6D",
     "image": "https://m.media-amazon.com/images/I/414ttYu3HDL._SL500_.jpg",
     "price": {
-      "value": 304.82,
+      "value": 304.88,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 1582,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1168,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "4K HDR intuitivo: Sperimenta una straordinaria qualità dell'immagine 4K HDR. Goditi i dettagli luminosi, i neri profondi e i colori ricchi. Un'esperienza cinematografica a casa tua. Supporta HDR10, HDR10+ e HLG.",
@@ -853,6 +921,10 @@
       {
         "value": 304.82,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 304.88,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -866,14 +938,14 @@
     "price": {
       "value": 335.56,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 35800,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 38540,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "RISOLUZIONE CRISTALLINA 4K UHD: Godi dei dettagli mozzafiato e della chiarezza stupefacente con 4K Ultra HD. Ogni scena è più nitida, ogni colore più vibrante e ogni momento più immersivo per un’esperienza di visione definitiva",
@@ -894,6 +966,10 @@
       {
         "value": 335.56,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 335.56,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -907,14 +983,14 @@
     "price": {
       "value": 349,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 4747,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 4780,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "ESPERIENZA VISIVA SENZA PARI: Lo Smart TV Samsung Crystal UHD 50\" U7000H offre colori vivaci e realistici. Il processore Crystal 4K ottimizza ogni scena, mentre la tecnologia PurColor perfeziona i colori e HDR10+ aggiunge profondità e contrasto.",
@@ -935,11 +1011,15 @@
       {
         "value": 349,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 349,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 399,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -952,14 +1032,14 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 23,
-      "salesRank": 19273,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 15606,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "✅IMMAGINE: La tecnologia QLED, con 1 miliardo di colori grazie ai Quantum Dot e risoluzione 4K, offre un’esperienza visiva premium",
@@ -980,6 +1060,10 @@
       {
         "value": 299,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 299,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -993,14 +1077,14 @@
     "price": {
       "value": 299,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 24,
-      "salesRank": 11632,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 7328,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Hisense Smart TV QLED 43\" 4K Dèco TV 43S5Q",
@@ -1021,11 +1105,15 @@
       {
         "value": 299,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 299,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 329,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -1038,14 +1126,14 @@
     "price": {
       "value": 219,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 25,
-      "salesRank": 908,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 812,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Smart tv 32 pollici, Processore Hyper Real, Tecnologia PurColor per una resa cromatica precisa, Slim Look Design per goderti la visione dei tuoi contenuti in un TV dal design minimalista che porta dritto nel cuore della scena",
@@ -1066,6 +1154,10 @@
       {
         "value": 219,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 219,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1105,7 +1197,7 @@
     "price": {
       "value": 620,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -1120,6 +1212,10 @@
       {
         "value": 620,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 620,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1156,7 +1252,7 @@
     "price": {
       "value": 520,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -1171,6 +1267,10 @@
       {
         "value": 520,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 520,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1211,7 +1311,7 @@
     "price": {
       "value": 842,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -1226,6 +1326,10 @@
       {
         "value": 842,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 842,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1260,7 +1364,7 @@
     "price": {
       "value": 599,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -1275,6 +1379,10 @@
       {
         "value": 599,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 599,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1296,7 +1404,7 @@
     "price": {
       "value": 599,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -1311,6 +1419,10 @@
       {
         "value": 599,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 599,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },

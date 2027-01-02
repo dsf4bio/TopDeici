@@ -9,14 +9,14 @@
     "price": {
       "value": 29,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 156,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 179,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Potenza 2000W per un riscaldamento rapido e immediato",
@@ -37,11 +37,15 @@
       {
         "value": 29,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 29,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 44.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -53,7 +57,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -92,6 +96,10 @@
       {
         "value": 49.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -105,14 +113,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 41534,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 37382,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Riscaldamento rapido in ceramica PTC】La ventola Termoventilatore in ceramica è riscaldata utilizzando ceramica 1500W PTC e combinata con una ventola ad alta efficienza per massimizzare l'efficienza. Può riscaldarsi rapidamente in 3 secondi e il calore viene distribuito uniformemente, regalandoti una sensazione di comfort e calore in breve tempo, rendendolo perfetto per uffici e camere da letto.",
@@ -133,6 +141,10 @@
       {
         "value": 39.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -145,7 +157,7 @@
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -184,6 +196,10 @@
       {
         "value": 74.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 74.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -196,7 +212,7 @@
     "price": {
       "value": 68.63,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -235,11 +251,15 @@
       {
         "value": 68.63,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 68.63,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 84.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -251,7 +271,7 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -290,6 +310,10 @@
       {
         "value": 49.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -302,7 +326,7 @@
     "price": {
       "value": 72.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -344,11 +368,15 @@
       {
         "value": 72.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 72.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 110,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -358,9 +386,9 @@
     "brand": "De'Longhi",
     "image": "https://m.media-amazon.com/images/I/41-3Ww5LhiL._SL500_.jpg",
     "price": {
-      "value": 110,
+      "value": 136.09,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -399,6 +427,10 @@
       {
         "value": 110,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 136.09,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -411,7 +443,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -450,6 +482,10 @@
       {
         "value": 69.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -462,7 +498,7 @@
     "price": {
       "value": 72.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -501,6 +537,10 @@
       {
         "value": 72.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 72.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -514,14 +554,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 4076,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 5946,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Riscaldamento rapido, calore istantaneo: Il termoventilatore da 1500 W utilizza un sistema di stufa elettrica PTC che migliora l'efficienza termica del 50% e accelera la circolazione dell'aria, riscaldando rapidamente gli ambienti ed eliminando i lunghi tempi di attesa del preriscaldamento. Ideale per le mattine fredde, i bagni gelidi o quando tornate a casa in una serata glaciale.",
@@ -542,6 +582,10 @@
       {
         "value": 49.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -555,14 +599,14 @@
     "price": {
       "value": 50.94,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 9366,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 12836,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Termoventilatore verticale",
@@ -581,6 +625,10 @@
       {
         "value": 50.94,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 50.94,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -594,14 +642,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1485,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2091,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "CALORE ISTANTANEO E MIRATO: Termoventilatore compatto da 2000 W per riscaldare rapidamente ambienti fino a 35 m²",
@@ -622,6 +670,10 @@
       {
         "value": 49.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -657,7 +709,7 @@
     "price": {
       "value": 39.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -672,11 +724,15 @@
       {
         "value": 39.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 47.9,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {

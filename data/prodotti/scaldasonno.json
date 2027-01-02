@@ -9,14 +9,14 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 126,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 157,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Tecnologia brevettata Adapto: raggiunge il livello di calore desiderato e lo mantiene stabile tutta la notte autoregolandosi sulla base della temperatura corporea e dellâ€ambiente",
@@ -37,11 +37,15 @@
       {
         "value": 84.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 84.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 109.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -53,7 +57,7 @@
     "price": {
       "value": 170.28,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -92,18 +96,22 @@
       {
         "value": 170.28,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 170.28,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 239.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "model": "16729",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 567,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 496,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -115,7 +123,7 @@
     "price": {
       "value": 71.92,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -156,11 +164,15 @@
       {
         "value": 71.92,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 71.92,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 109.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -172,7 +184,7 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -213,6 +225,10 @@
       {
         "value": 109.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 109.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -225,7 +241,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -264,11 +280,15 @@
       {
         "value": 79.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 119.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -321,14 +341,14 @@
     "price": {
       "value": 69.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 693,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 898,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Modello singolo 150x80 cm, comando a 2 temperature",
@@ -349,11 +369,15 @@
       {
         "value": 69.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 69.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 79.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -389,9 +413,9 @@
       "Calore delicato: il calore delicato promuove il benessere dopo una giornata intensa"
     ],
     "price": {
-      "value": 45.85,
+      "value": 45.13,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -406,6 +430,10 @@
       {
         "value": 45.85,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 45.13,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -418,7 +446,7 @@
     "price": {
       "value": 128,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -460,6 +488,10 @@
       {
         "value": 128,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 128,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -473,14 +505,14 @@
     "price": {
       "value": 44.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 861,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 779,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "SCALDASONNO MATRIMONIALE CON DOPPIO TELECOMANDO – Due telecomandi separati regolano il calore in modo indipendente sul tuo lato e su quello di chi dorme accanto: lo scaldasonno matrimoniale Comfy+ mette d'accordo chi ha sempre freddo e chi preferisce un tepore leggero, nello stesso letto.",
@@ -501,6 +533,10 @@
       {
         "value": 44.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 44.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -514,14 +550,14 @@
     "price": {
       "value": 131.86,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 1627,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1532,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Morbido tessuto italiano anallergico in fibra riciclata; tecnologia brevettata Adapto: garantisce performance elevate in termini di rapidità, personalizzazione, comfort, sicurezza grazie ad un software certificato",
@@ -542,6 +578,10 @@
       {
         "value": 131.86,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 131.86,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -555,14 +595,14 @@
     "price": {
       "value": 39.89,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 4874,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 5675,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Scaldasonno Singolo 150x80 cm: sottoletto termico e materassino riscaldante studiato per il letto singolo. Si inserisce tra lenzuolo e materasso e riscalda il letto in modo uniforme senza aggiungere spessore. La misura 150x80 cm è pensata per un posto letto singolo.",
@@ -583,11 +623,15 @@
       {
         "value": 39.89,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.89,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 41.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -598,16 +642,16 @@
     "model": "16633",
     "image": "https://m.media-amazon.com/images/I/41d7+m0JhvL._SL500_.jpg",
     "price": {
-      "value": 149.97,
+      "value": 127.88,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 770,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 864,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Tecnologia brevettata Adapto: raggiunge il livello di calore desiderato e lo mantiene stabile tutta la notte autoregolandosi sulla base della temperatura corporea e dell’ambiente",
@@ -628,8 +672,16 @@
       {
         "value": 149.97,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 127.88,
+        "at": "2027-01-02T11:28:39.285Z"
       }
-    ]
+    ],
+    "listPrice": {
+      "value": 149.99,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
+    }
   },
   {
     "asin": "B09JLVRFW3",

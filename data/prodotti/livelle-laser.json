@@ -9,14 +9,14 @@
     "price": {
       "value": 30.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 221,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 203,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Linee laser verdi luminose e distanza di lavoro di 30 metri】: Il laser a croce verde CMG02 con luce verde è 4 volte più luminoso del rosso. L'intervallo di lavoro di questo laser a linee è fino a 30 metri con un'alta precisione di ±0.3mm/m. Livello di sicurezza - Classe II, potenza in uscita <1mW.",
@@ -37,6 +37,10 @@
       {
         "value": 30.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 30.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -50,13 +54,13 @@
     "price": {
       "value": 1435.28,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Aumenta la produttività con configurazioni veloci, meno parti meccaniche e autolivellante automatico"
@@ -73,6 +77,10 @@
       {
         "value": 1435.28,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1435.28,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -84,7 +92,7 @@
     "price": {
       "value": 135.85,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -126,6 +134,10 @@
       {
         "value": 135.85,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 135.85,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -139,14 +151,14 @@
     "price": {
       "value": 75.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 1091,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1306,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "📏 Misurazione ad Alta Precisione – Sistema Professionale di Allineamento Completo Questa livella laser dispone di 4 piani laser orizzontali con copertura completa a 4×360°, permettendo un allineamento preciso dal pavimento al soffitto e da parete a parete con una sola installazione. La tecnologia laser di classe II garantisce una precisione fino a ±1 mm a 5 m per risultati professionali. Le linee laser verdi ad alta luminosità sono facilmente visibili in ambienti interni e con luce moderata, riducendo errori di misurazione e lavori ripetuti. Ideale per posa di piastrelle, installazione cucine, falegnameria, controsoffitti, pavimenti e ristrutturazioni.",
@@ -167,11 +179,15 @@
       {
         "value": 75.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 75.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 79.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -182,7 +198,7 @@
     "price": {
       "value": 336.5,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -211,14 +227,18 @@
       {
         "value": 336.5,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 336.5,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "0601063S00",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 24547,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 18309,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -230,13 +250,13 @@
     "price": {
       "value": 165.61,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "LIVELLAMENTO IN ORIZZONTALE E VERTICALE: impiego versatile su pavimenti, soffitti e pareti con una linea laser orizzontale e una verticale",
@@ -257,11 +277,15 @@
       {
         "value": 165.61,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 165.61,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 166.02,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -274,14 +298,14 @@
     "price": {
       "value": 35.98,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1787,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2546,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "✦ Modalità autolivellante e modalità manuale: il laser a linee incrociate con interruttore a scorrimento che consente di impostare la modalità 2 tipi. Quando funziona in modalità autolivellante, intervallo di livellamento e compensazione: 4 ° ± 1 °, consente l'autolivellamento se inclinato a meno di 4 gradi. In modalità manuale la funzione autolivellante è disattivata e la croce è bloccata per utilizzare il dispositivo da qualsiasi angolazione.",
@@ -302,6 +326,10 @@
       {
         "value": 35.98,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 35.98,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -315,14 +343,14 @@
     "price": {
       "value": 32.29,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 436,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 398,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Livello laser verde a linea incrociata】 Il livello laser autolivellante Nikotek proietterà una linea orizzontale di 110° e una linea verticale di 110° durante il lavoro e dotato di impugnatura morbida, peso leggero e design delle dimensioni di un palmo, facile da trasportare e rettifica resistente alle cadute , resistente alla polvere e all'acqua IP54. Classe laser II, potenza di uscita <1 mW, sicuro da usare.",
@@ -343,11 +371,15 @@
       {
         "value": 32.29,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 32.29,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -360,14 +392,14 @@
     "price": {
       "value": 109.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 9370,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 15996,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Alta visibilità】 La linea laser verde ha 4 volte la luminosità del raggio rosso, che può fornire una distanza di lavoro fino a 30m / 100 piedi, disponibile all'aperto. Livello di sicurezza-Classe II, potenza di uscita <1 mW.",
@@ -388,6 +420,10 @@
       {
         "value": 109.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 109.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -399,7 +435,7 @@
     "price": {
       "value": 208.85,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -439,6 +475,10 @@
       {
         "value": 208.85,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 208.85,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -452,14 +492,14 @@
     "price": {
       "value": 338.84,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 692593,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 692173,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Feedback LED di allineamento a lunga distanza",
@@ -480,6 +520,10 @@
       {
         "value": 338.84,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 338.84,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -489,9 +533,9 @@
     "title": "Bosch Professional Livella Laser GCL 2-50 G",
     "brand": "Bosch",
     "price": {
-      "value": 264.35,
+      "value": 265.98,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -520,14 +564,18 @@
       {
         "value": 264.35,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 265.98,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "0601066M01",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 84890,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 90143,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -540,14 +588,14 @@
     "price": {
       "value": 76.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 2754,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1808,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "🏆【Alta Visibilità E Alta Precisione】: La livella laser verde adotta la più recente tecnologia a diodi, 4 volte più luminosa del raggio rosso. Precisione professionale di ±1,5 mm a 7 m e fino a 30 m di raggio di lavoro – per applicazioni su larga scala. Classe II, potenza <1 mW, luminosità regolabile in continuo, per interni ed esterni.",
@@ -568,6 +616,10 @@
       {
         "value": 76.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 76.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -581,8 +633,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 5101,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 8937,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "🟢 LASER VERDE PER ALLINEAMENTI PRECISI – La livella laser proietta linee verdi ben visibili, offrendo un riferimento chiaro durante le operazioni di allineamento, montaggio e misurazione. Ideale per appendere quadri, installare mensole, posizionare mobili, posare piastrelle e realizzare lavori di ristrutturazione con maggiore precisione e praticità.",
@@ -612,14 +664,14 @@
     "price": {
       "value": 43.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 221,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 203,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Linee laser verdi luminose e distanza di lavoro di 30 metri】: Il laser a croce verde CM-G01 con luce verde è 4 volte più luminoso del rosso. L'intervallo di lavoro di questo laser a linee è fino a 30 metri con un'alta precisione di ±0.3mm/m. Livello di sicurezza - Classe II, potenza in uscita <1mW",
@@ -640,6 +692,10 @@
       {
         "value": 43.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 43.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -653,13 +709,13 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【16 Linee e 4×360° Copertura Totale】 Quattro piani laser (2 orizzontali, 2 verticali) per un allineamento completo a 360°. Il raggio verde è nettamente più luminoso del rosso, garantendo visibilità anche in piena luce: perfetto per pareti, soffitti e posa piastrelle",
@@ -680,6 +736,10 @@
       {
         "value": 49.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -693,14 +753,14 @@
     "price": {
       "value": 59.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 11770,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 12413,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "📏 PRECISIONE PROFESSIONALE ±1mm – Livella laser ad alta precisione con accuratezza di ±1 mm a 10 metri per allineamenti perfetti in lavori di edilizia e montaggio.",
@@ -721,6 +781,10 @@
       {
         "value": 59.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 59.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -734,14 +798,14 @@
     "price": {
       "value": 82.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 9206,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 10593,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Alta Visibilità e Alta Precisione】Il nostro livello laser autolivellante a 360 gradi con 16 linee offre l'ultima tecnologia a diodi, che è 4 volte più luminoso del raggio rosso e una maggiore precisione. Il livello laser autolivellante 4D fornisce una copertura di livellamento completa con una precisione di ±0,8 cm a 2,4 metri e un raggio di lavoro massimo di 30 metri. La luminosità può essere regolata dall'1% al 100%. Livello di sicurezza: classe II, <1 mW di potenza in uscita, adatto per interni ed esterni.",
@@ -762,6 +826,10 @@
       {
         "value": 82.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 82.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -775,14 +843,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 1997,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2228,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Livello laser 30M】Livello laser autolivellante Huepar B011G 30M livello laser fai-da-te. Grazie all'avanzata tecnologia tedesca a diodi verdi, sono più luminosi, più precisi e durano più a lungo rispetto ad altri laser di linea. La livella a bolla d'aria proietta una linea orizzontale di 110° e una linea verticale di 110° con una precisione di ±3mm/10m di pollice durante il lavoro. La livella laser a linea incrociata Huepar è un ottimo strumento per il lavoro fai-da-te.",
@@ -803,6 +871,10 @@
       {
         "value": 39.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -816,14 +888,14 @@
     "price": {
       "value": 29.13,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 505,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 484,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "INCLINOMETRO DIGITALE 4 LATI CON LASER INTEGRATO: Goniometro Digitale XUNTOP con Laser Elettronico Bidirezionale, Realizzato in Lega di Alluminio Aeronautico. Precisione ±0.1° a 0°/90° e ±0.2° su Altri Angoli, con Funzione di Azzeramento Istantaneo per Confronti Rapidi. Inclinometro Magnetico a 4 Lati Aderisce a Superfici Metalliche Piane o Curve (Tubi, Travi) Senza Scivolamenti",
@@ -844,11 +916,15 @@
       {
         "value": 29.13,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 29.13,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 30.67,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -861,14 +937,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 6248,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 7776,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Alta Visibilità e Alta Precisione】Grazie alla più recente tecnologia a diodo verde, il fascio è fino a 4 volte più luminoso rispetto al raggio rosso, con una visibilità notevolmente migliorata sia in ambienti interni che esterni. La livella laser autolivellante 4D offre una copertura di livellamento completa con una precisione di ±2,5 mm a 2,5 m e una portata di lavoro fino a 30 m. La luminosità può essere regolata dall'1 % al 100 % in base alle condizioni di luce. Classe di sicurezza II, potenza di uscita inferiore a 1 mW.",
@@ -889,6 +965,10 @@
       {
         "value": 69.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -902,8 +982,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 4506,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 5183,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Alta visibilità e alta precisione】 livella laser autolivellante 360 offre la più recente tecnologia a diodi, con una luminosità 4 volte superiore al raggio rosso e una maggiore precisione. La livella laser 4D offre una copertura di livellamento circolare con una precisione di ±1/10 in a 8 piedi e una portata massima di lavoro di 100 piedi. La luminosità può essere regolata dall'1% al 100%. Livello di sicurezza II, potenza di uscita <1mW, adatta per uso interno ed esterno.",
@@ -937,14 +1017,14 @@
     "price": {
       "value": 39.09,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 4638,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 6105,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Livella Laser Verde ad Alta Precisione】 : HYCHIKA livella laser autolivellante proietta linee laser verdi a croce ultra luminose, con una visibilità fino a 4 volte superiore rispetto ai laser rossi tradizionali. Ideale per un allineamento preciso durante i lavori di fai da te, allestimento pareti, posa di piastrelle, scaffali e quadri.",
@@ -965,11 +1045,15 @@
       {
         "value": 39.09,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.09,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 45.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -982,14 +1066,14 @@
     "price": {
       "value": 34.06,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 4261,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 4958,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "UTENSILE 3-IN-1: combina la funzionalità di una livella a bolla, una livella a linee laser e una livella laser a punti. Proietta linee laser a qualsiasi angolazione (fino a 5 m) o un punto laser (fino a 20 m) con una precisione di ± 0,5 mm/m",
@@ -1010,6 +1094,10 @@
       {
         "value": 34.06,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 34.06,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1023,14 +1111,14 @@
     "price": {
       "value": 25.92,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 23,
-      "salesRank": 4760,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 4453,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "LINEA INCROCIATA VERDE AUTOLIVELLANTE: Il livello laser crea un ausilio visivo per una precisione ottimale durante il posizionamento di piastrelle, l'installazione di quadri, l'installazione di finestre e altro ancora. La funzione di autolivellamento funziona entro ±4 gradi. Se l'unità si trova al di fuori dell'intervallo di autolivellamento, la linea laser continuerà a lampeggiare per ricordare di regolare l'angolazione del dispositivo.",
@@ -1051,11 +1139,15 @@
       {
         "value": 25.92,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 25.92,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 28.49,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -1066,7 +1158,7 @@
     "price": {
       "value": 170.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -1106,11 +1198,15 @@
       {
         "value": 170.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 170.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 179.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -1121,7 +1217,7 @@
     "price": {
       "value": 221.94,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -1150,6 +1246,10 @@
       {
         "value": 221.94,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 221.94,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1187,7 +1287,7 @@
     "price": {
       "value": 255,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -1216,6 +1316,10 @@
       {
         "value": 255,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 255,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1227,7 +1331,7 @@
     "price": {
       "value": 1072.48,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -1256,6 +1360,10 @@
       {
         "value": 1072.48,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1072.48,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },

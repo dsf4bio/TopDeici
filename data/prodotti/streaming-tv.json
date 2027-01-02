@@ -9,14 +9,14 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 6,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 5,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Streaming 4K all'avanguardia: arricchisci il tuo intrattenimento e goditi migliori prestazioni di streaming con l'ultima generazione del nostro dispositivo Fire TV 4K più venduto.",
@@ -37,6 +37,10 @@
       {
         "value": 84.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 84.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -51,7 +55,7 @@
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 3,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Potenzia la tua TV in un batter d’occhio: Fire TV Stick HD è il nostro dispositivo per lo streaming in HD più veloce di sempre, con una navigazione semplificata che ti porta direttamente ai tuoi film, serie TV e TV in diretta. Porta il tuo intrattenimento sempre con te grazie al nuovo design ultra-portatile. E guarda i contenuti prendere vita con immagini nitide in Full HD e supporto Wi-Fi 6.",
@@ -69,16 +73,16 @@
     "model": "3840R",
     "image": "https://m.media-amazon.com/images/I/41e-agPzh7L._SL500_.jpg",
     "price": {
-      "value": 55.1,
+      "value": 55.52,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 35791,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 54922,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Streaming HD semplificato: con la piattaforma di streaming TV numero 1 in America, esplorare app popolari, oltre a tonnellate di film, spettacoli e TV in diretta gratuiti è tanto semplice quanto divertente. *In base alle ore di streaming — Hypothesis Group",
@@ -99,6 +103,10 @@
       {
         "value": 55.1,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 55.52,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -111,7 +119,7 @@
     "price": {
       "value": 97.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -153,14 +161,18 @@
       {
         "value": 97.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 97.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "LEAP-NOVA X",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 1695,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1936,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -173,8 +185,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 852098,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 851328,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Non compatibile con bbc iplayer, voce telecomando modello",
@@ -190,12 +202,16 @@
       {
         "value": 128.24,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 161.47,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "price": {
-      "value": 128.24,
+      "value": 161.47,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     }
   },
@@ -208,7 +224,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -249,6 +265,10 @@
       {
         "value": 229.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 229.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -300,8 +320,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 6634,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 6722,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -313,7 +333,7 @@
     "price": {
       "value": 109.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -356,6 +376,10 @@
       {
         "value": 109.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 109.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -365,12 +389,6 @@
     "title": "Xiaomi Tv Stick 4K Wi-Fi 6 AX, supporta Google TV e Comand",
     "brand": "Xiaomi",
     "image": "https://m.media-amazon.com/images/I/316IvkO9tIL._SL500_.jpg",
-    "price": {
-      "value": 99.99,
-      "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.4,
       "count": 692,
@@ -405,14 +423,14 @@
     "price": {
       "value": 69.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1593,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1046,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Czterordzeniowy chip 12nm ze skokiem wydajności.",
@@ -433,6 +451,10 @@
       {
         "value": 69.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 69.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -445,7 +467,7 @@
     "price": {
       "value": 73.94,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -473,18 +495,22 @@
       {
         "value": 73.94,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 73.94,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 79.9,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "model": "152 Go Cast",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 5846,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 5327,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -497,21 +523,21 @@
     "price": {
       "value": 53.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 10466,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 13857,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
-      "【Android 14 e 64-bit Quad-Core】I giocatori occasionali possono utilizzare questo stick TV per giochi Android compatibili su uno schermo HDMI. Combina Android 14 a un processore RK3518 Quad-Core 64-bit Cortex-A53 e a una GPU Mali-450 MP2. Gli aggiornamenti OTA vengono effettuati online quando disponibili.",
-      "【4GB/32GB & USB 2.0】 Per le famiglie che raggruppano applicazioni e video personali sulla TV, questa chiavetta TV dispone di 4 GB RAM e 32 GB ROM. L'USB 2.0 di questa chiavetta Android TV ospita una chiavetta USB, un mouse o una tastiera compatibili per leggere i file riconosciuti, sfogliare le applicazioni e digitare testo.",
-      "【4K HDMI & H.265 Decoding】 Questo stick TV Android offre un'uscita HDMI che supporta 4K UHD fino a 60fps e decodifica H.265. Per gli appassionati di cinema che proiettano un film a casa, questa chiave TV si collega a un televisore o proiettore compatibile. Le capacità dello schermo, il file sorgente e l'applicazione determinano la risoluzione e la cadenza disponibili.",
-      "WiFi 6 Dual Band e BT 5.0: i viaggiatori che cercano dispositivi per lo streaming per TV possono collegare questo lettore a una rete disponibile in WiFi 6 Dual-Band 2.4GHz/5GHz. Il Bluetooth 5.0 consente di associare accessori wireless compatibili, ad esempio un auricolare, per un ascolto personale su un televisore HDMI adatto durante il loro soggiorno.",
-      "【HDMI Extender & Type-C 5V/2A】Per gli occupanti di un piccolo soggiorno, la prolunga HDMI aiuta a posizionare questa chiavetta Android dietro lo schermo; il suo formato libera spazio di fronte a un case classico. La confezione contiene la chiavetta TV, un telecomando bimodale Bluetooth/IR, una prolunga HDMI, un cavo USB e un foglietto illustrativo. Ingresso Type-C: 5V/2A."
+      "Android 14 e quad-core a 64 bit: i gamer occasionali possono usare questa TV stick per giochi Android compatibili su un display HDMI. Combina Android 14 con un processore quad-core RK3518 Cortex-A53 a 64 bit e una GPU Mali-450 MP2. Gli aggiornamenti OTA saranno effettuati online non appena disponibili.",
+      "4GB/32GB e USB 2.0: per le famiglie che raggruppano app e video personali sulla TV, questa TV stick dispone di 4GB di RAM e 32GB di ROM. La porta USB 2.0 supporta chiavette USB, mouse o tastiere compatibili per leggere file riconosciuti, navigare tra le app e inserire testi.",
+      "HDMI 4K e decodifica H.265: questa Android TV stick offre un'uscita HDMI con 4K UHD fino a 60fps e decodifica H.265. Per gli amanti del cinema che desiderano proiettare un film in casa, questa TV stick si collega a una TV o a un proiettore compatibile. La risoluzione e la frequenza dipendono dalle capacità del display, dal file sorgente e dall'app.",
+      "Wi-Fi 6 dual-band e BT 5.0: chi viaggia e cerca dispositivi di streaming per la TV può collegare questo player a una rete Wi-Fi 6 dual-band 2,4GHz/5GHz. Il Bluetooth 5.0 permette di collegare accessori wireless compatibili, come ad esempio le cuffie, per l'ascolto personale su una TV HDMI adatta durante il soggiorno.",
+      "Estensore HDMI e Type-C 5V/2A: per chi ha un soggiorno piccolo, il cavo di estensione HDMI aiuta a posizionare la Android TV stick dietro lo schermo; il suo formato libera spazio rispetto a un case classico. La confezione include la TV stick, un telecomando Bluetooth/IR, un cavo di estensione HDMI, un cavo USB e un manuale d'istruzioni. Ingresso Type-C: 5V/2A"
     ],
     "priceHistory": [
       {
@@ -525,6 +551,10 @@
       {
         "value": 53.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 53.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -537,7 +567,7 @@
     "price": {
       "value": 219,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -565,6 +595,10 @@
       {
         "value": 219,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 219,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },

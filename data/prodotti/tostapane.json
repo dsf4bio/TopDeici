@@ -9,14 +9,14 @@
     "price": {
       "value": 162,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 8581,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 7252,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "TOSTAPANE 2X2: Con 2 scomparti da 36 mm per tostare fino a 2 fette di pane a tuo piacimento",
@@ -37,6 +37,10 @@
       {
         "value": 162,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 162,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -73,9 +77,9 @@
       "PERFORMANCE E STILE: Con il suo mix di tecnologia e di stile un po’ retro, il tostapane Smeg rende ogni momento in cucina più speciale"
     ],
     "price": {
-      "value": 167.54,
+      "value": 169,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -90,12 +94,12 @@
       {
         "value": 167.54,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 169,
+        "at": "2027-01-02T11:28:39.285Z"
       }
-    ],
-    "listPrice": {
-      "value": 179,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
-    }
+    ]
   },
   {
     "asin": "B0HFLTZYYQ",
@@ -105,15 +109,15 @@
     "model": "DSB10003",
     "image": "https://m.media-amazon.com/images/I/419rD2ztOzL._SL500_.jpg",
     "price": {
-      "value": 82.08,
+      "value": 82.22,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Onde con il cibo: questo tostapane a forma di libro delle fate fa panini caldi e caldi con Disney Arielle di The Little Mermaid per i pasti che tutta la famiglia adoreranno",
@@ -134,6 +138,10 @@
       {
         "value": 82.08,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 82.22,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -147,14 +155,14 @@
     "price": {
       "value": 33.64,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 651,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 764,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "OTTIMO PER OGNI UTILIZZO: Il tostapane 2 fette con pinze De’Longhi preparerà in pochi minuti sandwich e toast farciti con diversi tipi di pane; Godetevi a casa una deliziosa colazione con toast, pane tagliato, fette di sandwich, waffle e molto altro ancora; Ottimo anche come scalda panini e scalda brioches",
@@ -175,11 +183,15 @@
       {
         "value": 33.64,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 33.64,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 59.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -214,9 +226,9 @@
       "PERFORMANCE E STILE: Con il suo mix di tecnologia e di stile retrò, il tostapane Smeg rende ogni momento in cucina più speciale"
     ],
     "price": {
-      "value": 203.54,
+      "value": 205.6,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -231,14 +243,18 @@
       {
         "value": 203.54,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 205.6,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "TSF02WHEU",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 27710,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 29988,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -251,14 +267,14 @@
     "price": {
       "value": 54.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1211,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1615,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "TOAST EXTRA FARCITI SENZA SFORZI: Le fessure extra-large e le pinze apribili ti permettono di preparare toast extra-farciti senza schiacciarli, per un risultato sempre croccante e gustoso.",
@@ -279,11 +295,15 @@
       {
         "value": 54.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 54.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -296,14 +316,14 @@
     "price": {
       "value": 34.84,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 65884,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 98267,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Scalda panini senza forno: si applica al tostapane KitchenAid per riscaldare panini, fette di baguette e altri prodotti da forno con il calore del tostapane",
@@ -324,6 +344,10 @@
       {
         "value": 34.84,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 34.84,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -335,7 +359,7 @@
     "price": {
       "value": 40.32,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -375,11 +399,15 @@
       {
         "value": 40.32,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 40.32,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 49.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -390,7 +418,7 @@
     "price": {
       "value": 45.14,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -419,6 +447,10 @@
       {
         "value": 45.14,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 45.14,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -430,16 +462,16 @@
     "model": "22591-70",
     "image": "https://m.media-amazon.com/images/I/31gbPmeBsOL._SL500_.jpg",
     "price": {
-      "value": 61.13,
+      "value": 62.13,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 207526,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 234258,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Product 1: Finiture in plastica nera di alta qualità, dettagli lucidi e in acciaio inox",
@@ -460,6 +492,10 @@
       {
         "value": 61.13,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 62.13,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -471,7 +507,7 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -500,14 +536,18 @@
       {
         "value": 49.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 49.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "2080",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 285112,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 295291,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -520,14 +560,14 @@
     "price": {
       "value": 46.37,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 3335,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 4034,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "TOSTATURA UNIFORME: i 2 ampi vani di tostatura a fessura lunga permettono di tostare contemporaneamente fino a 4 fette di pane; il dispositivo di centratura automatico posiziona il pane per una doratura uniforme su entrambi i lati",
@@ -548,11 +588,15 @@
       {
         "value": 46.37,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 46.37,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 69.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -565,14 +609,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 981,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 919,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "TOAST CROCCANTI E DORATI: Tostapane Philips Daily Collection per pane perfettamente tostato ogni giorno - 2 fessure per fette spesse o sottili per risultati perfetti con qualsiasi formato di pane",
@@ -593,6 +637,10 @@
       {
         "value": 39.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -606,8 +654,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 2865,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 4978,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Stile mediterraneo: ispirati ai colori di Capri e Positano con finiture curate e raffinate;",
@@ -637,14 +685,14 @@
     "price": {
       "value": 29.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 13702,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 14912,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Design senza tempo: aggiungi un tocco di design alla tua cucina e assicurati un utilizzo duraturo con il tostapane compatto MyMoment di Bosch, dal design satinato e con finiture lucide",
@@ -665,6 +713,10 @@
       {
         "value": 29.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 29.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -678,14 +730,14 @@
     "price": {
       "value": 55.43,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 2049,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2231,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "6 GRADI DI TOSTATURA: potrai scegliere il livello di tostatura del pane che più ti piace, semplicemente regolando l’apposita manopola; in pochi attimi avrai fette di pane tostate e dorate al punto giusto",
@@ -706,11 +758,15 @@
       {
         "value": 55.43,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 55.43,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 65,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -723,14 +779,14 @@
     "price": {
       "value": 53,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 981,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 919,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "TOAST CROCCANTI E DORATI: il Tostapane Philips Viva Collection offre risultati perfetti con fette sottili, spesse o tagliate a mano - Alloggiamenti più ampi del 10%*",
@@ -751,6 +807,10 @@
       {
         "value": 53,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 53,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -764,14 +824,14 @@
     "price": {
       "value": 33.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 7290,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 7456,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Materiale in acciaio inox: Realizzato in acciaio inox di alta qualità, questo tostapane è resistente all'usura quotidiana e garantisce una lunga durata, la struttura metallica è stabile e sicura, donando alla cucina un tocco moderno ed elegante",
@@ -792,6 +852,10 @@
       {
         "value": 33.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 33.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -805,14 +869,14 @@
     "price": {
       "value": 35.14,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 6076,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 10608,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Finiture nere in plastica con dettagli in acciaio inox; ampie fessure, adatte per la cottura di tutti i tipi di pane;",
@@ -832,11 +896,15 @@
       {
         "value": 35.14,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 35.14,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 40,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -847,16 +915,16 @@
     "model": "AT 2591",
     "image": "https://m.media-amazon.com/images/I/31KD+d1-vfL._SL500_.jpg",
     "price": {
-      "value": 39.73,
+      "value": 39.74,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 11976,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 15958,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "TOSTAPANE A FESSURA LUNGA: il tostapane automatico Severin a 2 fessure permette di tostare fino a 4 fette contemporaneamente; con una potenza di 1.400 W e un elegante design nero opaco, è ideale per fette di toast classiche o grandi fette di pane casereccio",
@@ -877,6 +945,10 @@
       {
         "value": 39.73,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.74,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -890,14 +962,14 @@
     "price": {
       "value": 34.65,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 5297,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 3732,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "3 FUNZIONI: il tostapane ha tre diverse funzioni: Annullare, il processo di tostatura si interrompe e il toast sale in superficie; Riscaldare, per riscaldare toast già pronti; e Scongelare, per tostare il pane congelato senza bruciarlo",
@@ -918,6 +990,10 @@
       {
         "value": 34.65,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 34.65,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -931,14 +1007,14 @@
     "price": {
       "value": 42.49,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 6183,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 7218,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Tostapane in acciaio inox lucido a 2 fette",
@@ -959,6 +1035,10 @@
       {
         "value": 42.49,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 42.49,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -970,16 +1050,16 @@
     "model": "D2DTN01IRVEA",
     "image": "https://m.media-amazon.com/images/I/31MRWlKZgFL._SL500_.jpg",
     "price": {
-      "value": 37.76,
+      "value": 34,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 21,
-      "salesRank": 10166,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 8860,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Corpo in materiale plastico cool-touch",
@@ -1000,6 +1080,10 @@
       {
         "value": 37.76,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 34,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1013,14 +1097,14 @@
     "price": {
       "value": 27.92,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 22,
-      "salesRank": 31176,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 44550,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【7 LIVELLI DI TOSTATURA】Scegli tra 7 gradi di doratura per un gusto personalizzato. Che sia leggermente dorato o extra croccante, la centratura automatica del pane assicura una tostatura perfettamente uniforme su entrambi i lati.",
@@ -1041,6 +1125,10 @@
       {
         "value": 27.92,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 27.92,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1066,7 +1154,7 @@
     "price": {
       "value": 49.4,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -1081,11 +1169,15 @@
       {
         "value": 49.4,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 49.4,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 57.22,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -1108,7 +1200,7 @@
     "price": {
       "value": 62.89,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -1123,6 +1215,10 @@
       {
         "value": 62.89,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 62.89,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1134,7 +1230,7 @@
     "price": {
       "value": 225.83,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -1162,6 +1258,10 @@
       {
         "value": 225.83,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 225.83,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1173,7 +1273,7 @@
     "price": {
       "value": 41.54,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -1202,6 +1302,10 @@
       {
         "value": 41.54,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 41.54,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },

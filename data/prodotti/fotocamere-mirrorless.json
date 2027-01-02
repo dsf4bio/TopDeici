@@ -7,7 +7,7 @@
     "price": {
       "value": 1138.95,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -36,14 +36,18 @@
       {
         "value": 1138.95,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1138.95,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "4728C006",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 658636,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 657451,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -56,14 +60,14 @@
     "price": {
       "value": 859.89,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 9812,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 12124,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Sensore APS-C X-Trans CMOS 4 (BSI) da 26MP, con X-Processor 5 HIGH SPEED, scatto a raffica 8fps (MS), 20fps (ES no-crop), 30fps (ES crop1.25x)",
@@ -84,6 +88,10 @@
       {
         "value": 859.89,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 859.89,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -95,7 +103,7 @@
     "price": {
       "value": 1149,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -137,6 +145,10 @@
       {
         "value": 1149,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1149,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -148,7 +160,7 @@
     "price": {
       "value": 469.81,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -188,18 +200,22 @@
       {
         "value": 469.81,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 469.81,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 739.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "model": "6052C013",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 3552,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 3526,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -212,14 +228,14 @@
     "price": {
       "value": 1949,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 18023,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 18811,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Fotocamera Mirrorless Full Frame Professionale – La Canon EOS R6 Mark II è una fotocamera mirrorless full frame progettata per i creatori ibridi, capace di offrire qualità d’immagine straordinaria e velocità sia per la fotografia che per i video.",
@@ -240,6 +256,10 @@
       {
         "value": 1949,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1949,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -259,9 +279,9 @@
       "QUALITÀ d'IMMAGINE MOZZAFIATO: il sensore retroilluminato Exmor R full-frame da 33 MP abbinato al potente processore Bionz XR offre una qualità d'immagine eccezionale anche in condizioni di poca luce."
     ],
     "price": {
-      "value": 1749,
+      "value": 1822.39,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -276,12 +296,12 @@
       {
         "value": 1749,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1822.39,
+        "at": "2027-01-02T11:28:39.285Z"
       }
-    ],
-    "listPrice": {
-      "value": 1875.07,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
-    }
+    ]
   },
   {
     "asin": "B07X69YCZQ",
@@ -291,7 +311,7 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -331,6 +351,10 @@
       {
         "value": 699,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 699,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -342,7 +366,7 @@
     "price": {
       "value": 1299,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -386,6 +410,10 @@
       {
         "value": 1299,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1299,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -399,14 +427,14 @@
     "price": {
       "value": 649,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 10908,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 9300,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "AUTOFOCUS VELOCE E PRECISO: sfrutta l'AF in 0,02s, Real Time Eye AF e Real Time Tracking per mantenere il tuo soggetto a fuoco in ogni situazione",
@@ -427,11 +455,15 @@
       {
         "value": 649,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 649,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 999,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -444,14 +476,14 @@
     "price": {
       "value": 1279.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 16130,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 24275,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Compattezza e prestazioni: amplia le tue possibilità creative con la Nikon Z50II, che unisce potenza di elaborazione delle immagini a un’interfaccia intuitiva; che si tratti di foto, video, vlog o streaming live, esprimi al meglio la tua creatività. Garanzia Estesa Nital V.I.P. – acquistando da Nikon Store Amazon Italia ricevi 6 anni di garanzia totale su fotocamere mirrorless Z e obiettivi NIKKOR Z: un'estensione gratuita esclusiva Nital che protegge il tuo investimento nel tempo. Estensione valida solo su prodotti nuovi. Non applicabile all'usato",
@@ -472,11 +504,15 @@
       {
         "value": 1279.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 1279.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 1399,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -489,14 +525,14 @@
     "price": {
       "value": 699,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 10297,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 7981,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "COMPATIBILE CON OBIETTIVI RF: inclusi RF-S 55-210mm, RF 100-400mm e RF 75-300mm – ideali per fauna selvatica, viaggi e fotografia quotidiana – scopri di più nel Canon Brand Store",
@@ -517,11 +553,15 @@
       {
         "value": 699,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 699,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 731.96,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -534,14 +574,14 @@
     "price": {
       "value": 888,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 11598,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 18131,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Sensore APS-C X-Trans CMOS 4 (BSI) da 26MP, con X-Processor 5 HIGH SPEED",
@@ -562,11 +602,15 @@
       {
         "value": 888,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 888,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 1049.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -577,16 +621,16 @@
     "model": "DZ16",
     "image": "https://m.media-amazon.com/images/I/41HGC4EQRoL._SL500_.jpg",
     "price": {
-      "value": 132.43,
+      "value": 132.5,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 356017,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 363646,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Praktica – Combinando oltre 70 anni di eccellenza ottica con innovazione moderna. Affidabile dal 1949, con assistenza clienti con sede nel Regno Unito per la massima tranquillità",
@@ -607,6 +651,10 @@
       {
         "value": 132.43,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 132.5,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -623,11 +671,23 @@
     },
     "image": "https://m.media-amazon.com/images/I/411Ym0F-SgL._SL500_.jpg",
     "features": [
-      "SENSORE CMOS A PIENO FORMATO: 24,2 megapixel effettivi (circa) Consente di acquisire immagini nitide e dettagliate anche in condizioni di scarsa illuminazione all'interno e all'esterno (compatibile con Dual Pixel CMOS AF).",
-      "PROCESSORE IMMAGINE DIGIC X: Migliora le prestazioni e i processi della fotocamera digitale, includendo stabilizzazione dell'immagine, elaborazione delle immagini e funzionalità video, per immagini e video nitidi ad alta risoluzione con rumore o granulosità minimi.",
-      "Scatto continuo ad alta velocità: la velocità dell'otturatore elettronico fino a 40 fps a 20 MP ti consente di catturare scatti dinamici di atleti, animali, veicoli in movimento o persino i cambiamenti in una frazione di secondo nelle espressioni facciali per i ritratti.",
-      "ACQUISIZIONE MIGLIORATA DEL SOGGETTO: Oltre alle persone, ai piccoli animali, alle auto e alle moto, la R6 Mark II rileva facilmente anche cavalli, treni e velivoli, con l'opzione di selezionare automaticamente il tipo di soggetto senza dover cambiare manualmente.",
-      "Rilevamento avanzato di testa, viso, occhi: rileva e mette a fuoco automaticamente la testa, il viso o l'occhio di una persona, anche l'occhio sinistro o destro; inoltre, traccia efficacemente tutto il corpo, il viso o l'occhio degli animali per un'acquisizione rapida e precisa di immagini o video."
+      "SENSORE CMOS FULL-FRAME: Circa 24,2 megapixel effettivi consentono di catturare immagini nitide e dettagliate anche in condizioni di scarsa illuminazione, sia all'interno che all'esterno (compatibile con Dual Pixel CMOS AF).",
+      "PROCESSORE D'IMMAGINE DIGIC X: Migliora le prestazioni e i processi della fotocamera, inclusi la stabilizzazione dell'immagine, l'elaborazione delle immagini e le funzionalità video, per ottenere foto e video nitidi e ad alta risoluzione con un minimo di rumore o grana.",
+      "SCATTO CONTINUO AD ALTA VELOCITÀ: L'otturatore elettronico con velocità fino a 40 fps a 20 MP permette di catturare scatti d'azione dinamici di atleti, animali, veicoli in movimento o anche i cambiamenti istantanei nelle espressioni facciali per i ritratti.",
+      "ACQUISIZIONE DEL SOGGETTO POTENZIATA: Oltre a persone, piccoli animali, auto e motociclette, la R6 Mark II rileva facilmente anche cavalli, treni e aeromobili, con l'opzione di selezionare automaticamente il tipo di soggetto senza dover commutare manualmente.",
+      "RILEVAMENTO AVANZATO DI TESTA, VISO E OCCHIO: Rileva e mette a fuoco automaticamente la testa, il viso o l'occhio di una persona, anche l'occhio destro o sinistro; inoltre, segue efficacemente l'intero corpo, il viso o l'occhio degli animali per una cattura di immagini o video rapida e accurata."
+    ],
+    "price": {
+      "value": 1749,
+      "currency": "EUR",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
+      "source": "api"
+    },
+    "priceHistory": [
+      {
+        "value": 1749,
+        "at": "2027-01-02T11:28:39.285Z"
+      }
     ]
   },
   {

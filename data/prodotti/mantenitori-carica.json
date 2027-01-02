@@ -7,7 +7,7 @@
     "price": {
       "value": 81.83,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -47,18 +47,22 @@
       {
         "value": 81.83,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 81.83,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 99.9,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "model": "MXS 5.0",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 66,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 77,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -71,14 +75,14 @@
     "price": {
       "value": 39.49,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 31,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 27,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "TUTTO IN UNO: caricabatterie intelligente da 1 A, mantenitore di carica e desolfatatore in un solo dispositivo compatto; ricarica batterie fino a 30 Ah e mantiene cariche quelle di qualsiasi capacità.",
@@ -99,6 +103,10 @@
       {
         "value": 39.49,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.49,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -110,7 +118,7 @@
     "price": {
       "value": 68.3,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -150,13 +158,17 @@
       {
         "value": 68.3,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 68.3,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "56-309",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -167,7 +179,7 @@
     "price": {
       "value": 59,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -207,11 +219,15 @@
       {
         "value": 59,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 59,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 61.9,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -222,7 +238,7 @@
     "price": {
       "value": 81.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -264,14 +280,18 @@
       {
         "value": 81.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 81.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "GENIUS5EU",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 76,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 92,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -282,7 +302,7 @@
     "price": {
       "value": 30.01,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -311,11 +331,15 @@
       {
         "value": 30.01,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 30.01,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 34.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -324,9 +348,9 @@
     "title": "NOCO GENIUS2X2 Caricabatterie 4A 6/12V a 2 Canali e Mantenitore di Carica | 2 A per canale. Batterie al piombo (AGM, gel, EFB) e litio (LiFePO4). Ricarica intelligente, desolfatatore. Auto, moto ecc.",
     "brand": "NOCO",
     "price": {
-      "value": 114.27,
+      "value": 112.98,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -369,14 +393,18 @@
       {
         "value": 114.27,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 112.98,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "GENIUS2X2",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 5432,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 5508,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -387,7 +415,7 @@
     "price": {
       "value": 55.89,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -416,6 +444,10 @@
       {
         "value": 55.89,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 55.89,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -427,7 +459,7 @@
     "price": {
       "value": 126.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -467,6 +499,10 @@
       {
         "value": 126.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 126.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -479,14 +515,14 @@
     "price": {
       "value": 36.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
       "salesRank": 164,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【AMPIA COMPATIBILITÀ】Un solo dispositivo per tutto il garage. Adatto a batterie da 12V (2 Ah–200 Ah) e 24V (2 Ah–100 Ah), è ampiamente compatibile con moto, auto, SUV, furgoni, macchine agricole, camper e barche. Supporta batterie al piombo (WET, MF, EFB, AGM, GEL) e batterie al litio LiFePO4 (con BMS integrato), soddisfacendo ogni esigenza di ricarica per tutti i mezzi di famiglia.",
@@ -507,6 +543,10 @@
       {
         "value": 36.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 36.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -519,14 +559,14 @@
     "price": {
       "value": 49.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 446,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 461,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【AMPIA COMPATIBILITÀ】 Caricabatterie auto professionale: un solo caricabatterie per tutto il garage. Il microprocessore intelligente riconosce automaticamente se la batteria è a 12V o a 24V e gestisce batterie da 2 Ah fino a 300 Ah (12V) e da 2 Ah fino a 150 Ah (24V). Ideale per ricaricare in tutta sicurezza la batteria di auto, moto, camion, camper, trattori e veicoli agricoli.",
@@ -547,6 +587,10 @@
       {
         "value": 49.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 49.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -560,14 +604,14 @@
     "price": {
       "value": 25.49,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 876,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 820,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "🔋【Compatibilità universale 6V/12V】Caricabatterie auto intelligente compatibile con batterie al piombo-acido (AGM, GEL, EFB, SLA, Flooded) e batterie LiFePO4 al litio. Ideale per auto, moto, scooter, camper e altri veicoli. Un unico dispositivo per tutte le esigenze di ricarica quotidiana.",
@@ -588,11 +632,15 @@
       {
         "value": 25.49,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 25.49,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 29.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {

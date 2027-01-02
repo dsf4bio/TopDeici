@@ -9,13 +9,13 @@
     "price": {
       "value": 60.54,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Stile di design e sicurezza superiore con questo prodotto della serie Kwikset Signature",
@@ -36,6 +36,10 @@
       {
         "value": 60.54,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 60.54,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -75,7 +79,7 @@
     "price": {
       "value": 449.22,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -90,14 +94,18 @@
       {
         "value": 449.22,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 449.22,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "221145",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 24490,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 36887,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -109,7 +117,7 @@
     "price": {
       "value": 299.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -148,6 +156,10 @@
       {
         "value": 299.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 299.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -187,13 +199,13 @@
     "price": {
       "value": 48.92,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Chiave: da utilizzare su porte che richiedono un alto livello di sicurezza, girare il blocco interno del pezzo, chiusura esterna utilizzando una chiave. Consigliato per porte rivolte verso l'esterno",
@@ -214,6 +226,10 @@
       {
         "value": 48.92,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 48.92,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -226,7 +242,7 @@
     "price": {
       "value": 125,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -265,11 +281,15 @@
       {
         "value": 125,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 125,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 148.8,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -279,9 +299,9 @@
     "brand": "Homematic",
     "image": "https://m.media-amazon.com/images/I/31pogQTzyxL._SL500_.jpg",
     "price": {
-      "value": 105.29,
+      "value": 102.04,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -305,6 +325,10 @@
       {
         "value": 105.29,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 102.04,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -317,7 +341,7 @@
     "price": {
       "value": 150,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -345,6 +369,10 @@
       {
         "value": 150,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 150,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -357,7 +385,7 @@
     "price": {
       "value": 189,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -398,11 +426,15 @@
       {
         "value": 189,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 189,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 226.8,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -414,7 +446,7 @@
     "price": {
       "value": 199,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -442,6 +474,10 @@
       {
         "value": 199,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 199,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -455,14 +491,14 @@
     "price": {
       "value": 249.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 2826,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2692,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Ultra veloce, silenziosa e intelligente: SwitchBot Lock Ultra apre la porta in soli 1,75 secondi grazie al motore di nuova generazione. Prima dell’installazione, verificare che la serratura sia compatibile, che il chiavistello giri facilmente a mano e che la porta si chiuda correttamente; se la serratura richiede troppa forza o la porta non è allineata, regolare la serratura o l’incontro prima dell’uso. Risultati possono variare in base all’ambiente di utilizzo e alle condizioni della porta.",
@@ -483,6 +519,10 @@
       {
         "value": 249.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 249.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },

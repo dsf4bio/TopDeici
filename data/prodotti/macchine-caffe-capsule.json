@@ -9,14 +9,14 @@
     "price": {
       "value": 25.68,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 35,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 39,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Caffè Espresso Napoli da gustare in tazza corta, intensità 13/13",
@@ -37,11 +37,15 @@
       {
         "value": 25.68,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 25.68,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 30.24,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -54,14 +58,14 @@
     "price": {
       "value": 143.89,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
       "salesRank": 12,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Macchina per Caffè con sistema Nespresso Original Line e pompa ad alta pressione (19 bar)",
@@ -82,6 +86,10 @@
       {
         "value": 143.89,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 143.89,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -95,14 +103,14 @@
     "price": {
       "value": 25.14,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 172,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 193,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Caffè intenso dalla tostatura medio-scura da gustare in tazza corta",
@@ -123,6 +131,10 @@
       {
         "value": 25.14,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 25.14,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -136,14 +148,14 @@
     "price": {
       "value": 69,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 83,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 87,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Macchina automatica per capsule di caffé espresso e altre bevande Nescafé Dolce Gusto, pratica e moderna",
@@ -164,11 +176,15 @@
       {
         "value": 69,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 69,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 89.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -180,14 +196,14 @@
     "price": {
       "value": 35.89,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 62736,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 62083,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Confezione assortita di Cortado Espresso Macchiato e Cortado Espresso Macchiato Deca, per rendere speciale ogni tua pausa",
@@ -208,6 +224,10 @@
       {
         "value": 35.89,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 35.89,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -261,7 +281,7 @@
     "price": {
       "value": 72.4,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -300,6 +320,10 @@
       {
         "value": 72.4,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 72.4,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "D40-ME-BK-NE4",
@@ -307,11 +331,11 @@
       "minStars": 4,
       "reviewSortRank": 8,
       "salesRank": 12,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "listPrice": {
       "value": 79,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -322,16 +346,16 @@
     "model": "KF-JN-02",
     "image": "https://m.media-amazon.com/images/I/41P0V7sCGOL._SL500_.jpg",
     "price": {
-      "value": 59.99,
+      "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 42077,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 26945,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Autopanasciante ed estrazione automatica】 Questa macchina da caffè portatile da viaggio è dotata di una funzione di autopanasciamento. Riscalda 50 ml di acqua a 86-92 °C in 5 minuti per preparare un espresso. Una pressione di 20 bar assicura un'estrazione perfetta delle capsule NS/del caffè macinato e garantisce un aroma ottimale. Il risultato: un espresso corposo e morbido, paragonabile a quello ottenuto con le macchine professionali da ufficio!",
@@ -352,12 +376,12 @@
       {
         "value": 59.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
-    ],
-    "listPrice": {
-      "value": 69.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
-    }
+    ]
   },
   {
     "asin": "B07M8J4ZXK",
@@ -368,7 +392,7 @@
     "price": {
       "value": 101.77,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -407,6 +431,10 @@
       {
         "value": 101.77,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 101.77,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -420,14 +448,14 @@
     "price": {
       "value": 101.65,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 313,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 429,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "MACCHINA DA CAFFÈ TINY E CAPSULE QUALITÀ ROSSA: La confezione include la macchina per caffè A Modo Mio Tiny e 64 capsule Qualità Rossa",
@@ -448,6 +476,10 @@
       {
         "value": 101.65,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 101.65,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -461,14 +493,14 @@
     "price": {
       "value": 79,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 942,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1086,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Macchina automatica per capsule di caffé espresso e altre bevande Nescafé Dolce Gusto, semplice e pratica da utilizzare. Genio S Plus ti permette di preparare in pochi secondi un espresso ancora più corposo e intenso",
@@ -489,11 +521,15 @@
       {
         "value": 79,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 79,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -506,14 +542,14 @@
     "price": {
       "value": 53.6,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 1312,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1277,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Compattezza e colore: 14 cm di larghezza, 28 cm di altezza, 27 cm di profondità.",
@@ -534,6 +570,10 @@
       {
         "value": 53.6,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 53.6,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -547,14 +587,14 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1925,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2185,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【WARRIORS1 5 IN 1, PIÙ SCELTA】: La macchina da caffè compatta Warriors1 (28,5 × 13,7 × 27,5 cm; P × L × A) è compatibile con capsule per Nespresso Original, Dolce Gusto, Lavazza A Modo Mio e Lavazza Espresso Point in formato FAP, oltre al caffè macinato. Prepara ristretto, espresso o lungo; con le capsule per bevande e latte adatte consente anche di realizzare cappuccino, latte macchiato, caffellatte e cioccolata calda. Un'unica macchina per gusti diversi a casa e in ufficio",
@@ -575,6 +615,10 @@
       {
         "value": 129.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 129.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -588,14 +632,14 @@
     "price": {
       "value": 138.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 1246,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1710,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【VERSATILITÀ 5 IN 1 ED ESPANDIBILITÀ】: La macchina da caffè Magician1 Mini include 5 adattatori compatibili con capsule Nespresso Original, Dolce Gusto e Lavazza A Modo Mio, cialde E.S.E. da 44 mm e caffè macinato. È inoltre possibile acquistare separatamente adattatori compatibili con i sistemi Lavazza Blue, Caffitaly/Caffissimo e Bialetti. Prepara diverse bevande, dall’espresso alle bevande tipo cappuccino, utilizzando un solo apparecchio compatto e salvaspazio",
@@ -616,11 +660,15 @@
       {
         "value": 138.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 138.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 149.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -632,7 +680,7 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -671,6 +719,10 @@
       {
         "value": 79.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -683,7 +735,7 @@
     "price": {
       "value": 83,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -722,6 +774,10 @@
       {
         "value": 83,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 83,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -734,7 +790,7 @@
     "price": {
       "value": 57,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -769,11 +825,15 @@
       {
         "value": 57,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 57,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 69,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -785,7 +845,7 @@
     "price": {
       "value": 53.51,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -813,6 +873,10 @@
       {
         "value": 53.51,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 53.51,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },

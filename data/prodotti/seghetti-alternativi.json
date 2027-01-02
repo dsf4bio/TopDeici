@@ -9,13 +9,13 @@
     "price": {
       "value": 342.24,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Il motore a velocità variabile costruito in Makita offre 0-2.600 colpi al minuto per un taglio più veloce ed efficiente",
@@ -36,6 +36,10 @@
       {
         "value": 342.24,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 342.24,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -47,15 +51,15 @@
     "model": "XVJ04Z",
     "image": "https://m.media-amazon.com/images/I/41D4ui-zC6L._SL500_.jpg",
     "price": {
-      "value": 276.28,
+      "value": 285.17,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Makita - Il motore brushless a velocità variabile offre 0-3.000 colpi al minuto per un taglio più veloce ed efficiente",
@@ -76,6 +80,10 @@
       {
         "value": 276.28,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 285.17,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -89,13 +97,13 @@
     "price": {
       "value": 865.02,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Questo prodotto ricondizionato è testato e certificato per apparire e funzionare come nuovo. Il processo di ristrutturazione include test di funzionalità, pulizia di base, ispezione e riconfezionamento. Il prodotto viene spedito con tutti gli accessori pertinenti e può arrivare in una scatola generico"
@@ -112,6 +120,10 @@
       {
         "value": 865.02,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 865.02,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -123,16 +135,16 @@
     "model": "DCS331N-XJ",
     "image": "https://m.media-amazon.com/images/I/41Xk32vx58L._SL500_.jpg",
     "price": {
-      "value": 171.22,
+      "value": 171.28,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 17813,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 34215,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Batteria XR Litio, 18V, potenza resa 400W, corse al minuto 0-3000, lunghezza corsa 26mm, taglio inclinato 45°, max profondità di taglio [legno] 135mm, max profondità [Metallo] 10mm, peso 2.4Kg",
@@ -153,6 +165,10 @@
       {
         "value": 171.22,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 171.28,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -166,14 +182,14 @@
     "price": {
       "value": 29.95,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 4228,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 5879,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "DESIGN COMPATTO ED ERGONOMIA: per un utilizzo confortevole e prolungato",
@@ -193,11 +209,15 @@
       {
         "value": 29.95,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 29.95,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 36.35,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -208,16 +228,16 @@
     "model": "WX542.9",
     "image": "https://m.media-amazon.com/images/I/41hzqRtY-9L._SL500_.jpg",
     "price": {
-      "value": 119.98,
+      "value": 149.98,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 48285,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 7312,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Tecnologia del motore brushless: il motore della sega a batteria WORX ha il 50% di tempo di esercizio in più, il 25% di potenza in più e una durata 10 volte superiore rispetto agli utensili elettrici con motore brush tradizionale.",
@@ -238,6 +258,10 @@
       {
         "value": 119.98,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 149.98,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -251,8 +275,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 9850,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 12962,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Seghetto alternativo compact easy da 500 watt",
@@ -272,14 +296,14 @@
     "price": {
       "value": 39.89,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 10382,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 7855,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Basse vibrazioni in uso",
@@ -300,6 +324,10 @@
       {
         "value": 39.89,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.89,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -313,14 +341,14 @@
     "price": {
       "value": 85.29,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 25854,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 36627,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "MOTORE POTENTE: offre capacità di taglio pulite ed efficienti, ideali per tagli complessi, curvi e smussati",
@@ -341,6 +369,10 @@
       {
         "value": 85.29,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 85.29,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -354,14 +386,14 @@
     "price": {
       "value": 53.06,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 13188,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 20896,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "800W MOTORE UND 6 VELOCITÀ VARIABILI: Il potente motore in rame puro da 800 W. garantisce un'esperienza eccellente: la profondità di taglio massima del legno è di 110 mm e la profondità di taglio massima del metallo di 10 mm. Una corsa di taglio di 22 mm offre un taglio di alta qualità. 6 velocità regolabili per un facile taglio di materiali diversi",
@@ -382,6 +414,10 @@
       {
         "value": 53.06,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 53.06,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -393,16 +429,16 @@
     "model": "0.603.3A0.200",
     "image": "https://m.media-amazon.com/images/I/41FeOazOUjL._SL500_.jpg",
     "price": {
-      "value": 114.89,
+      "value": 114.88,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 17397,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 26548,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Seghetto alternativo PST 900 PEL precisione in tutti i materiali",
@@ -423,6 +459,10 @@
       {
         "value": 114.89,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 114.88,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -436,14 +476,14 @@
     "price": {
       "value": 83.52,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 59759,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 62776,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Impugnatura a staffa, 500-3200 corse/min, lunghezza corsa 20mm, capacità taglio legno, alluminio, acciaio; 85, 20, 10 mm, attacco lama rapido universale",
@@ -462,11 +502,15 @@
       {
         "value": 83.52,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 83.52,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 101.81,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -479,14 +523,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 9824,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 10583,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Potenza Senza Fili per Progetti Ovunque: Questo seghetto elettrico funziona con due batterie al litio da 21V, offrendo autonomia affidabile e libertà senza fili. Taglia legno o plastica ovunque la tua creatività ti porti—nessun cavo, nessun limite",
@@ -507,6 +551,10 @@
       {
         "value": 79.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   }

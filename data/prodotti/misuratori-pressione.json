@@ -9,14 +9,14 @@
     "price": {
       "value": 32.79,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 45,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 60,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Misurazioni affidabili: Con la macchina pressione da braccio OMRON, ottieni misurazioni affidabili con un solo tocco, è ideale per un monitoraggio e uso quotidiano",
@@ -37,6 +37,10 @@
       {
         "value": 32.79,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 32.79,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -50,13 +54,13 @@
     "price": {
       "value": 49,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Il misuratore automatico della pressione arteriosa con bracciale Medium (22-32 cm) può memorizzare fino a 30 letture",
@@ -77,6 +81,10 @@
       {
         "value": 49,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 49,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -89,7 +97,7 @@
     "price": {
       "value": 48.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -128,6 +136,10 @@
       {
         "value": 48.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 48.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -141,14 +153,14 @@
     "price": {
       "value": 32.73,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 914,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1175,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Convalidato clinicamente secondo il protocollo internazionale ESH 2010",
@@ -169,6 +181,10 @@
       {
         "value": 32.73,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 32.73,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -181,8 +197,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 186879,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 186507,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Memoria fino a 30 misurazioni, custodia protettiva",
@@ -207,7 +223,7 @@
     "price": {
       "value": 84.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -248,14 +264,18 @@
       {
         "value": 84.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 84.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "HEM-7196T1-FLEO",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 45,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 60,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -267,7 +287,7 @@
     "price": {
       "value": 44.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -308,14 +328,18 @@
       {
         "value": 44.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 44.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "HEM-7188T1-LEO",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 45,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 60,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -327,7 +351,7 @@
     "price": {
       "value": 40.31,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -368,14 +392,18 @@
       {
         "value": 40.31,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 40.31,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "02022525000000",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 1577,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1825,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -388,14 +416,14 @@
     "price": {
       "value": 39.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 1885,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2320,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "[Alta precisione e affidabilità] Runstar ha raccolto dati clinici da decine di migliaia di pazienti ipertesi e ha condotto decenni di attente ricerche. Utilizzando sensori avanzati e algoritmi esclusivi, il Misuratore di Pressione Sanguigna Runstar può adattarsi meglio a molte persone e fornire risultati di misurazione ad altissima precisione entro 30 secondi",
@@ -416,11 +444,15 @@
       {
         "value": 39.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 53.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -432,7 +464,7 @@
     "price": {
       "value": 38.04,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -471,6 +503,10 @@
       {
         "value": 38.04,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 38.04,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -484,14 +520,14 @@
     "price": {
       "value": 135.91,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 192570,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 192273,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Lo sfigmomanometro boso medicus family offre due memorie separate per 30 misurazioni l’una e consente così un monitoraggio ottimale della pressione per una famiglia di due persone.",
@@ -512,6 +548,10 @@
       {
         "value": 135.91,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 135.91,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -524,7 +564,7 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -565,14 +605,18 @@
       {
         "value": 69.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "HEM-7196-FLEO",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 1675,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2138,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -584,7 +628,7 @@
     "price": {
       "value": 112.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -625,13 +669,17 @@
       {
         "value": 112.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 112.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "HEM-7600T-E",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -642,16 +690,16 @@
     "model": "HEM-7920-FLE0",
     "image": "https://m.media-amazon.com/images/I/41W-5J+5c1L._SL500_.jpg",
     "price": {
-      "value": 28.92,
+      "value": 28.93,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 1643,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1967,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "MONITORAGGIO SEMPLICE DELLA PRESSIONE ARTERIA: progettato per un uso domestico intuitivo; basta avvolgere il bracciale, premere il pulsante e visualizzare i risultati",
@@ -672,6 +720,10 @@
       {
         "value": 28.92,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 28.93,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -684,14 +736,14 @@
     "price": {
       "value": 49.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 2354,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 3580,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "MONITORAGGIO ACCURATO DELLA SALUTE: Questo misuratore di pressione da braccio ti offre un controllo preciso della pressione arteriosa e della frequenza cardiaca, aiutandoti a monitorare costantemente la tua salute con comodità. Basta posizionare il dispositivo, avviare la misurazione e ricevere risultati di precisione clinica immediatamente. E’ dotato inoltre di un sistema automatico per la rilevazione dei battiti irregolari (IHB) durante la misurazione.",
@@ -712,6 +764,10 @@
       {
         "value": 49.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 49.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -725,14 +781,14 @@
     "price": {
       "value": 63.55,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 2321,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2796,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Omron M3 Comfort Upper arm Automatic 2 user(s)"
@@ -749,6 +805,10 @@
       {
         "value": 63.55,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 63.55,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -762,14 +822,14 @@
     "price": {
       "value": 32.81,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1925,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1961,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "PRODOTTI DI ALTA QUALITÀ SU CUI SI PUÒ FARE AFFIDAMENTO macchinetta pressione",
@@ -790,11 +850,15 @@
       {
         "value": 32.81,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 32.81,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 34.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -805,16 +869,16 @@
     "model": "BP-204",
     "image": "https://m.media-amazon.com/images/I/51pwoXITPFL._SL500_.jpg",
     "price": {
-      "value": 29.34,
+      "value": 29.33,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 6573,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 8439,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Risultati di misurazione precisi: Il misuratore di pressione da braccio utilizza sensori e algoritmi all'avanguardia per garantire valori affidabili con uno scarto di soli ±3 mmHg. Il controllo posizionamento bracciale segnala sul display se il bracciale è indossato correttamente, riducendo gli errori di misurazione. Le aritmie vengono rilevate e visualizzate automaticamente.",
@@ -835,11 +899,15 @@
       {
         "value": 29.34,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 29.33,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 42.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -852,14 +920,14 @@
     "price": {
       "value": 24.97,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 72,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 88,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Dispositivo completo che offre una pratica esperienza di misurazione della pressione",
@@ -880,6 +948,10 @@
       {
         "value": 24.97,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 24.97,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -893,14 +965,14 @@
     "price": {
       "value": 37.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 25316,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 29562,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "❤️Alta precisione & Monitoraggio della Frequenza Cardiaca - Lo misuratore di pressione utilizza un nuovo chip e dispone di un algoritmo di media più scientifico integrato. Calcola i dati medi misurando più serie di dati e infine ottiene il valore della pressione sanguigna per evitare deviazioni. Il misuratore pressione da braccio può anche riflettere la salute del corpo in modo più scientifico combinando i valori della frequenza cardiaca e della pressione sanguigna."
@@ -917,11 +989,15 @@
       {
         "value": 37.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 37.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 39.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -934,14 +1010,14 @@
     "price": {
       "value": 159.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 4055,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 4107,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "PRESSIONE ARTERIOSA ED ECG IN UN UNICO DISPOSITIVO: misura la pressione arteriosa e registra contemporaneamente un ECG a derivazione singola, per una visione più completa della salute cardiovascolare",
@@ -962,6 +1038,10 @@
       {
         "value": 159.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 159.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -975,14 +1055,14 @@
     "price": {
       "value": 149.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 20,
-      "salesRank": 11397,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 12120,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "RILEVAMENTO DOMICILIARE DELLA FIBRILLAZIONE ATRIALE (AFib): La macchina pressione misura l' AFib che si associa a un rischio di ictus e insufficienza cardiaca",
@@ -1003,6 +1083,10 @@
       {
         "value": 149.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 149.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1015,7 +1099,7 @@
     "price": {
       "value": 46.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -1052,6 +1136,10 @@
       {
         "value": 46.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 46.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1095,7 +1183,7 @@
     "price": {
       "value": 21.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -1130,11 +1218,15 @@
       {
         "value": 21.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 21.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 32.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   }
 ]

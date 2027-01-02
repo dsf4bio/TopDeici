@@ -50,7 +50,7 @@
     "price": {
       "value": 229.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -93,11 +93,15 @@
       {
         "value": 229.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 229.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 299.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -110,14 +114,14 @@
     "price": {
       "value": 94.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 50460,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 67096,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【Torcia + Bussola】 Questo smartwatch da uomo è dotato di una luce LED con modalità fissa e lampeggiante, ideale per passeggiate notturne, campeggio o situazioni di emergenza. Pensato per gli sport all’aria aperta, include anche una bussola antimagnetica ad alta precisione, resistente alle interferenze ambientali, in grado di fornire una navigazione affidabile e precisa anche in territori sconosciuti",
@@ -138,11 +142,15 @@
       {
         "value": 94.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 94.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 99.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -155,13 +163,13 @@
     "price": {
       "value": 139.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "【GPS integrato e Batteria da 1100 mAh】 Questo smartwatch uomo è dotato di GPS integrato per un monitoraggio preciso della posizione e dei percorsi. È dotato di una batteria da 1100 mAh: fino a 30 giorni di utilizzo e 100 giorni in standby. Grazie alla resistenza all'acqua IP68, è ideale per il campeggio, l'escursionismo e le avventure all'aria aperta. Include due cinturini in silicone di colori diversi, adatti a qualsiasi stile e occasione.",
@@ -182,6 +190,10 @@
       {
         "value": 139.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 139.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -193,7 +205,7 @@
     "price": {
       "value": 249.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -232,6 +244,10 @@
       {
         "value": 249.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 249.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -240,12 +256,6 @@
     "category": "orologi-gps-running",
     "title": "Garmin Instinct 3 - Tactical Edition, 50mm Smartwatch GPS, Black",
     "brand": "Garmin",
-    "price": {
-      "value": 422.13,
-      "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
-      "source": "api"
-    },
     "rating": {
       "average": 4.6,
       "count": 673,
@@ -289,14 +299,14 @@
     "price": {
       "value": 39.98,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 10049,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 10290,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "👍【Quadranti AI e funzionalità GPT】Questo orologio può generare quadranti utilizzando l'intelligenza artificiale, integra l'assistente AI ChatGPT e il controllo vocale, ed è controllabile tramite \"Da Fit\". Il sistema intelligente di domande e risposte AI-GPT comprende istantaneamente le tue esigenze, fornendo risposte immediate e assistenza intelligente. I quadranti AI possono essere generati con una sola frase, il tutto controllato tramite comandi vocali. Gestisci facilmente le attività quotidiane, soddisfa la tua curiosità e goditi la comodità delle mani libere sempre e ovunque",
@@ -317,11 +327,15 @@
       {
         "value": 39.98,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 39.98,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 59.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -334,14 +348,14 @@
     "price": {
       "value": 129,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 2088,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1513,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Polar Pacer è un running watch che offre tutte le funzioni utili per chi vuole iniziare a correre: tempo, andatura, distanza, lap, GPS, monitoraggio della frequenza cardiaca dal polso, funzioni per l'allenamento, sonno e recupero",
@@ -362,6 +376,10 @@
       {
         "value": 129,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 129,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -374,14 +392,14 @@
     "price": {
       "value": 69.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 26050,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 22682,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "🎖️【Smartwatch GPS con bussola e torcia integrata】Lo orologio uomo è dotato di un chip GPS e di una bussola ad alta precisione, in grado di fornire un tracciamento accurato e in tempo reale del percorso durante tutte le tue avventure all’aria aperta; abbinato all’app GloryFit, è possibile visualizzare le mappe dei percorsi delle città pertinenti. La funzione torcia LED sul lato watches è la scelta ideale per corse notturne, attività all'aperto, emergenze e ambienti con scarsa illuminazione.",
@@ -402,6 +420,10 @@
       {
         "value": 69.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 69.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -544,7 +566,7 @@
     "price": {
       "value": 289,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "priceHistory": [
@@ -555,6 +577,10 @@
       {
         "value": 289,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 289,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },

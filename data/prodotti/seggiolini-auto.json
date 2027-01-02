@@ -7,7 +7,7 @@
     "price": {
       "value": 88.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -47,18 +47,22 @@
       {
         "value": 88.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 88.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 94,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "model": "IMVS040000DP53DX13",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 1,
-      "salesRank": 2518,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1696,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -69,7 +73,7 @@
     "price": {
       "value": 74.5,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -111,18 +115,22 @@
       {
         "value": 74.5,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 74.5,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 84.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "model": "LO-HUGO I-SIZE BLACK CARBON",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 10,
-      "salesRank": 324,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 316,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -133,7 +141,7 @@
     "price": {
       "value": 45.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -173,11 +181,15 @@
       {
         "value": 45.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 45.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 54,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -190,14 +202,14 @@
     "price": {
       "value": 250.81,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 3,
-      "salesRank": 1189,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1362,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Seggiolino 2 in 1 stabile e di alta qualità con rivestimento in tessuto mesh altamente traspirante – Lunga durata di utilizzo per bambini di età compresa tra circa 15 mesi e circa 12 anni (9-50 kg)",
@@ -218,11 +230,15 @@
       {
         "value": 250.81,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 250.81,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 289.95,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -233,7 +249,7 @@
     "price": {
       "value": 129.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -275,6 +291,10 @@
       {
         "value": 129.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 129.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -286,7 +306,7 @@
     "price": {
       "value": 99.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -328,6 +348,10 @@
       {
         "value": 99.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 99.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -337,9 +361,9 @@
     "title": "Chicco Unico Evo I-Size, Seggiolino Auto 0-36 Kg, omologato ECE R129/03, Isofix Girevole A 360° E Reclinabile, Gruppo 0+/1/2/3 Da 0 A 12 Anni",
     "brand": "Chicco",
     "price": {
-      "value": 190,
+      "value": 188,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -381,18 +405,22 @@
       {
         "value": 190,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 188,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 269,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "model": "06087030950000",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 6,
-      "salesRank": 351,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 444,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -403,7 +431,7 @@
     "price": {
       "value": 156.37,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -432,6 +460,10 @@
       {
         "value": 156.37,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 156.37,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -443,7 +475,7 @@
     "price": {
       "value": 74.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -483,6 +515,10 @@
       {
         "value": 74.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 74.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -496,14 +532,14 @@
     "price": {
       "value": 159.14,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 7,
-      "salesRank": 459,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 396,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "EVOLUTIVO 4-IN-1: Il seggiolino Lionelo Bastiaan i-Size si adatta alle esigenze del tuo bambino, offrendo 4 modalità d'uso, accompagnandolo dalla nascita fino a 12 anni (40-150 cm).",
@@ -524,6 +560,10 @@
       {
         "value": 159.14,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 159.14,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -535,7 +575,7 @@
     "price": {
       "value": 174.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -575,14 +615,18 @@
       {
         "value": 174.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 174.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "model": "9700414302",
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 2,
-      "salesRank": 858,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1417,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -593,16 +637,16 @@
     "model": "8694940111",
     "image": "https://m.media-amazon.com/images/I/41FX1hqXyAL._SL500_.jpg",
     "price": {
-      "value": 32.85,
+      "value": 31.87,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 4,
-      "salesRank": 4518,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 6365,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Il parapioggia ovetto è un pratico accessorio che può essere fissato alla maggior parte dei seggiolini auto del gruppo 0+: il montaggio è rapido e semplice grazie alla fascia elastica che lo fissa facilmente",
@@ -623,11 +667,15 @@
       {
         "value": 32.85,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 31.87,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 34.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -640,14 +688,14 @@
     "price": {
       "value": 79.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 5,
-      "salesRank": 5561,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 5613,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "SEGGIOLINO AUTO 100–150 CM – Conforme alla norma R129 i-Size, per bambini da 3,5 a 12 anni. Il poggiatesta regolabile in 10 posizioni si adatta all’altezza del bambino.",
@@ -668,6 +716,10 @@
       {
         "value": 79.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 79.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -681,14 +733,14 @@
     "price": {
       "value": 154.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 8,
-      "salesRank": 928,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 995,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "SEGGIOLINO AUTO 0-36 KG: seggiolino auto evolutivo gruppo 0123 per bambini 0-12 anni (40-150 cm) - si utilizza dalla nascita, con il riduttore neonati incluso, in senso contrario di marcia fino a 4 anni oppure in senso di marcia a partire dai 15 mesi",
@@ -709,6 +761,10 @@
       {
         "value": 154.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 154.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -722,14 +778,14 @@
     "price": {
       "value": 79.9,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 9,
-      "salesRank": 299,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 479,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "FUNZIONALE: seggiolino auto per i bambini di altezza da 76-150 cm (circa 15 mesi fino a 12 anni oppure 9-36 kg). È conforme alla più recente normativa R129 i-Size. Ha superato con esiti positivi tutti i test d’impatto",
@@ -750,6 +806,10 @@
       {
         "value": 79.9,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 79.9,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -763,14 +823,14 @@
     "price": {
       "value": 127.39,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 11,
-      "salesRank": 834,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 772,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "➤ Conforme allo standard di sicurezza UE ECE R129 (E4-040413). Adatto a bambini dalla nascita fino a 150 cm (da neonato a 12 anni). Rivolto indietro (40-105 cm); Rivolto in avanti (75-150 cm).",
@@ -791,11 +851,15 @@
       {
         "value": 127.39,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 127.39,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 147.99,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -808,8 +872,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 12,
-      "salesRank": 828,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1528,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Conforme alla più recente normativa europea sulla sicurezza ECE R129 (I-Size). Oltre ai requisiti normativi obbligatori, il nostro sedile è stato sottoposto a rigorosi crash test interni con criteri di valutazione ancora più severi durante la fase di progettazione del prodotto.",
@@ -827,13 +891,7 @@
         "value": 159.99,
         "at": "2027-01-01T22:15:29.031Z"
       }
-    ],
-    "price": {
-      "value": 159.99,
-      "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
-      "source": "api"
-    }
+    ]
   },
   {
     "asin": "B0HDQ1FNWW",
@@ -844,14 +902,14 @@
     "price": {
       "value": 119.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 13,
-      "salesRank": 2289,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1871,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "SEGGIOLINO AUTO EVOLUTIVO 40-150 CM - GRUPPO 0+, 1, 2, 3: seggiolino auto per neonati fin dalla nascita in posizione dosso alla marcia con cuscino riduttore e cuscino per neonato (0 - 4 anni) e seggiolino auto per bambini in posizione fronte alla marcia (15 mesi - 12 anni)",
@@ -872,6 +930,10 @@
       {
         "value": 119.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 119.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -885,14 +947,14 @@
     "price": {
       "value": 82.34,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 14,
-      "salesRank": 1319,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1295,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Seggiolino auto per bambini da 76 a 150 cm di altezza, da 15 mesi a 12 anni circa.",
@@ -913,6 +975,10 @@
       {
         "value": 82.34,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 82.34,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -925,14 +991,14 @@
     "price": {
       "value": 51.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 15,
-      "salesRank": 1117,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1267,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "PER BAMBINI DA 4 A 12 ANNI: Un seggiolino auto per bambini da 100 a 150 cm (15 - 36 kg). È installato di fronte alla strada con una cintura per auto. . È possibile rimuovere facilmente lo schienale del seggiolino auto per trasformare il Belem in un alzasedia da macchina senza schienale (Raccomandiamo di mantenere lo schienale il più a lungo possibile per garantire la protezione laterale in caso di urto) Seggiolino auto Non Isofix e non reclinabile",
@@ -953,6 +1019,10 @@
       {
         "value": 51.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 51.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -965,14 +1035,14 @@
     "price": {
       "value": 119,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 16,
-      "salesRank": 1176,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1616,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "👶 UTILIZZO 40–150 CM (0–12 ANNI) – Seggiolino evolutivo i-Size adatto dalla nascita fino a circa 12 anni, un’unica soluzione per tutte le fasi di crescita",
@@ -993,6 +1063,10 @@
       {
         "value": 119,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 119,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1006,14 +1080,14 @@
     "price": {
       "value": 79.99,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 17,
-      "salesRank": 1612,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 1552,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "SEGGIOLINO AUTO GRUPPO 2/3: Ride 2-in-1 i-Size è un seggiolino auto per bambini di 100–150 cm (circa 3,5–12 anni) dotato di installazione ISOFIX e schienale rimovibile - si converte in rialzo auto per bambini più grandi(135–150 cm)",
@@ -1034,6 +1108,10 @@
       {
         "value": 79.99,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 79.99,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   },
@@ -1047,8 +1125,8 @@
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 18,
-      "salesRank": 4187,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 6020,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Certificato secondo lo standard ECE R129 (i-Size), adatto a bambini dalla nascita fino a 12 anni (da 40 a 150 cm) per un utilizzo a lungo termine.",
@@ -1068,14 +1146,14 @@
     "price": {
       "value": 149,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "amazon": {
       "minStars": 4,
       "reviewSortRank": 19,
-      "salesRank": 2267,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "salesRank": 2099,
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     },
     "features": [
       "Mokita I-Size è il seggiolino Chicco omologato secondo l'ultima normativa ECE R129/03 per il trasporto di bambini di altezza compresa tra 76 e 150 cm utilizzabile a partire dai 15 mesi",
@@ -1096,11 +1174,15 @@
       {
         "value": 149,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 149,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ],
     "listPrice": {
       "value": 199,
-      "checkedAt": "2027-01-01T22:15:29.031Z"
+      "checkedAt": "2027-01-02T11:28:39.285Z"
     }
   },
   {
@@ -1111,7 +1193,7 @@
     "price": {
       "value": 429,
       "currency": "EUR",
-      "checkedAt": "2027-01-01T22:15:29.031Z",
+      "checkedAt": "2027-01-02T11:28:39.285Z",
       "source": "api"
     },
     "rating": {
@@ -1153,6 +1235,10 @@
       {
         "value": 429,
         "at": "2027-01-01T22:15:29.031Z"
+      },
+      {
+        "value": 429,
+        "at": "2027-01-02T11:28:39.285Z"
       }
     ]
   }
